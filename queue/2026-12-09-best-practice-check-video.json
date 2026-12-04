@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-09-best-practice-check-video",
+ "format": "stat-video",
+ "schedule": {
+  "instagram": "2026-12-09T12:30:00+11:00",
+  "tiktok": "2026-12-09T12:45:00+11:00",
+  "youtube": "2026-12-09T18:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "We ran 12,612 Australian small-business websites through Google’s best-practice check, part of its lab test. 48.4% scored under 90 out of 100.\n\nIt flags things people notice without knowing why. Photos stretched to fit, or too small for a sharp phone screen. Pages that ask for your location, or to send notifications, the moment they open. Pages without the padlock.\n\nMost are small jobs. Save photos at the size they show. Ask for location only when someone taps for directions. Put the whole site on a secure connection.\n\nFree review at prycedigital.com/book\n\n#webdesign #smallbusiness #ux #websitetips #australia",
+  "tiktok": "Stretched photos and pop-ups asking for your location. 48.4% of sites scored under 90 on Google’s best-practice check. #webdesign #smallbusiness #ux",
+  "youtube": {
+   "title": "Stretched photos and surprise pop-ups: 48.4% fall short",
+   "description": "We ran 12,612 Australian small-business websites through Google’s best-practice check. 48.4% scored under 90 out of 100. What it flags, and the fixes. Free review: prycedigital.com/book"
+  }
+ },
+ "alt": [],
+ "sources": [
+  "Pryce Digital Lighthouse study 2026, 12,621 Australian small-business sites (prycedigital.com/research)",
+  "overall_scores.best_practices good_pct (51.6; 48.4 scored under 90) and n (12,612), data/lighthouse-2026.json"
+ ],
+ "data": {
+  "hook": "Stretched photos. Surprise pop-ups.",
+  "footer": "12,621 Australian small-business sites",
+  "slides": [
+   {
+    "type": "percent",
+    "kicker": "Google’s lab test · best practices",
+    "value": "48.4%",
+    "body": "of 12,612 sites scored under 90 on Google’s best-practice check."
+   },
+   {
+    "type": "list",
+    "kicker": "What it flags",
+    "title": "Things visitors notice",
+    "size": 84,
+    "items": [
+     {
+      "title": "Stretched or blurry photos",
+      "body": "Squashed to fit, or too small for a sharp phone screen."
+     },
+     {
+      "title": "Pop-ups on arrival",
+      "body": "Asking for your location, or to send you notifications."
+     },
+     {
+      "title": "No padlock",
+      "body": "Pages that aren’t on a secure connection."
+     }
+    ],
+    "foot": "Some of what Google’s check looks for"
+   },
+   {
+    "type": "statement",
+    "kicker": "Why it matters",
+    "size": 80,
+    "title": "Small things make a business look careless.",
+    "body": "A squashed photo, or a page that asks where you are before you’ve read a word. People notice, even if they can’t say why.",
+    "foot": "Google’s lab test · 51.6% scored 90 or more"
+   },
+   {
+    "type": "statement",
+    "kicker": "The fix",
+    "size": 72,
+    "title": "Mostly small jobs.",
+    "facts": [
+     {
+      "label": "Photos",
+      "value": "Save them at the size they show, in their real shape."
+     },
+     {
+      "label": "Location",
+      "value": "Only ask when someone taps for directions."
+     }
+    ],
+    "body": "And put the whole site on a secure connection, not just the contact page.",
+    "foot": "prycedigital.com/research"
+   },
+   {
+    "type": "cta",
+    "cta": "review"
+   }
+  ]
+ },
+ "published": {}
+}

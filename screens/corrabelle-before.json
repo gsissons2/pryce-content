@@ -1,0 +1,148 @@
+{
+ "business": "Corrabelle Pizza",
+ "state": "before",
+ "theme": {
+  "bg": "#FFFFFF",
+  "ink": "#222222",
+  "muted": "#777777",
+  "accent": "#A32020",
+  "line": "#E6E6E6",
+  "display": "'Playfair Display'"
+ },
+ "blocks": [
+  {
+   "type": "photoOverlay",
+   "id": "hero",
+   "height": 400,
+   "photo": "cafe/pizza-oven.jpg",
+   "shade": "rgba(0,0,0,0.42)",
+   "blocks": [
+    {
+     "type": "status",
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "header",
+     "height": 60,
+     "logo": "Corrabelle",
+     "logoFont": "'Playfair Display'",
+     "logoItalic": true,
+     "logoSize": 28,
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "spacer"
+    },
+    {
+     "type": "sliderCaption",
+     "kicker": "AUTHENTIC WOODFIRED",
+     "title": "Pizza & Vino",
+     "tag": "Yarraville"
+    },
+    {
+     "type": "spacer",
+     "h": 40
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "padding": "22px 20px 0",
+   "gap": 12,
+   "blocks": [
+    {
+     "type": "h1",
+     "text": "Our Menu",
+     "size": 24,
+     "weight": 400,
+     "font": "'Playfair Display'",
+     "ls": 0
+    },
+    {
+     "type": "group",
+     "id": "menu-photo",
+     "bg": "#2B2A27",
+     "padding": "16px 18px 18px",
+     "gap": 5,
+     "blocks": [
+      {
+       "type": "para",
+       "size": 11,
+       "font": "'Playfair Display'",
+       "color": "rgba(237,230,214,0.45)",
+       "text": "ROSSE"
+      },
+      {
+       "type": "para",
+       "size": 12,
+       "font": "'Playfair Display'",
+       "color": "rgba(237,230,214,0.62)",
+       "text": "Margherita · Diavola · Capricciosa · Funghi"
+      },
+      {
+       "type": "para",
+       "size": 12,
+       "font": "'Playfair Display'",
+       "color": "rgba(237,230,214,0.62)",
+       "text": "Prosciutto e rucola · Napoletana · Marinara"
+      },
+      {
+       "type": "para",
+       "size": 11,
+       "font": "'Playfair Display'",
+       "color": "rgba(237,230,214,0.45)",
+       "text": "BIANCHE"
+      },
+      {
+       "type": "para",
+       "size": 12,
+       "font": "'Playfair Display'",
+       "color": "rgba(237,230,214,0.62)",
+       "text": "Quattro formaggi · Patate · Salsiccia e friarielli"
+      },
+      {
+       "type": "para",
+       "size": 12,
+       "font": "'Playfair Display'",
+       "color": "rgba(237,230,214,0.62)",
+       "text": "Zucca · Tartufo · Mortadella e pistacchio"
+      },
+      {
+       "type": "para",
+       "size": 11,
+       "font": "'Playfair Display'",
+       "color": "rgba(237,230,214,0.45)",
+       "text": "DOLCI"
+      },
+      {
+       "type": "para",
+       "size": 12,
+       "font": "'Playfair Display'",
+       "color": "rgba(237,230,214,0.62)",
+       "text": "Tiramisu · Nutella calzone · Affogato"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "order-note",
+     "padding": "2px 60px 0 0",
+     "blocks": [
+      {
+       "type": "para",
+       "text": "Takeaway available. Find our number on the Contact page.",
+       "size": 14,
+       "font": "'Open Sans'",
+       "color": "#888888"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "igLoading",
+   "title": "Follow us on Instagram",
+   "sub": "Loading feed…"
+  }
+ ]
+}

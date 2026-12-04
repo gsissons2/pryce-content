@@ -1,0 +1,127 @@
+{
+ "business": "Pennycress House",
+ "state": "after",
+ "theme": {
+  "bg": "#F3EFE8",
+  "ink": "#2C2A26",
+  "muted": "#6D675E",
+  "accent": "#55684A",
+  "accent2": "#8A4B2A",
+  "box": "#F8F5EF",
+  "line": "#E2DBCF",
+  "display": "'DM Serif Display'"
+ },
+ "blocks": [
+  {
+   "type": "photoOverlay",
+   "id": "photo-header",
+   "height": 210,
+   "photo": "motel/room-lamp.jpg",
+   "pos": "center 40%",
+   "shade": "linear-gradient(180deg, rgba(24,22,18,0.72) 0%, rgba(24,22,18,0.15) 50%, rgba(24,22,18,0.72) 100%)",
+   "blocks": [
+    {
+     "type": "status",
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "header",
+     "height": 52,
+     "logo": "Pennycress House",
+     "logoFont": "'DM Serif Display'",
+     "logoSize": 24,
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "spacer"
+    },
+    {
+     "type": "group",
+     "padding": "0 20px 8px",
+     "blocks": [
+      {
+       "type": "chip",
+       "id": "stepfree",
+       "text": "Step-free room available",
+       "bg": "#55684A",
+       "dot": "#CDE8B5"
+      }
+     ]
+    },
+    {
+     "type": "caption",
+     "text": "Guesthouse · Daylesford"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "padding": "14px 20px 0",
+   "gap": 12,
+   "blocks": [
+    {
+     "type": "menuList",
+     "id": "access",
+     "title": "The Garden Room",
+     "link": "Floor plan",
+     "items": [
+      [
+       "Entry",
+       "Level, no steps"
+      ],
+      [
+       "Doorways",
+       "90 cm wide"
+      ],
+      [
+       "Shower",
+       "Walk-in, with seat"
+      ],
+      [
+       "Parking",
+       "At the door"
+      ]
+     ]
+    },
+    {
+     "type": "jobPhotos",
+     "id": "access-photos",
+     "height": 88,
+     "photos": [
+      "motel/shower-bench.jpg",
+      "motel/bathroom-walk-in.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "padding": "12px 16px 0",
+   "blocks": [
+    {
+     "type": "bookingCard",
+     "id": "booking",
+     "dates": [
+      [
+       "CHECK IN",
+       "Fri 18 Dec"
+      ],
+      [
+       "CHECK OUT",
+       "Sun 20 Dec"
+      ]
+     ],
+     "guests": [
+      "GUESTS",
+      "2 adults"
+     ],
+     "room": "Garden Room, 2 nights",
+     "roomSub": "Step-free · walk-in shower",
+     "price": "",
+     "button": "Book the Garden Room",
+     "note": "Questions? Call 0491 570 313"
+    }
+   ]
+  }
+ ]
+}

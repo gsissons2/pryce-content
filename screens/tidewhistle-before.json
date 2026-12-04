@@ -1,0 +1,110 @@
+{
+ "business": "Tidewhistle Cabins",
+ "state": "before",
+ "theme": {
+  "bg": "#EDEDED",
+  "ink": "#333333",
+  "muted": "#777777",
+  "accent": "#2F6E8E",
+  "line": "#DADADA",
+  "display": "Roboto"
+ },
+ "blocks": [
+  {
+   "type": "group",
+   "id": "top",
+   "bg": "#24423A",
+   "blocks": [
+    {
+     "type": "status",
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "header",
+     "height": 52,
+     "padX": 16,
+     "logo": "Tidewhistle Cabins",
+     "logoFont": "Roboto",
+     "logoWeight": 700,
+     "logoSize": 16,
+     "color": "#FFFFFF",
+     "right": "MENU  ☰",
+     "rightColor": "rgba(255,255,255,0.8)"
+    }
+   ]
+  },
+  {
+   "type": "photoOverlay",
+   "id": "hero",
+   "height": 220,
+   "photo": "motel/park-cabin.jpg",
+   "shade": "rgba(0,0,0,0.28)",
+   "blocks": [
+    {
+     "type": "spacer"
+    },
+    {
+     "type": "caption",
+     "text": "Welcome to Tidewhistle Cabins, Gippsland Lakes"
+    }
+   ]
+  },
+  {
+   "type": "engineForm",
+   "id": "engine",
+   "title": "Book Your Stay",
+   "buttonBg": "#2F6E8E",
+   "button": "SEARCH",
+   "rows": [
+    [
+     {
+      "label": "Check-in *",
+      "placeholder": "dd/mm/yyyy",
+      "icon": "calendar"
+     },
+     {
+      "label": "Check-out *",
+      "placeholder": "dd/mm/yyyy",
+      "icon": "calendar"
+     }
+    ],
+    [
+     {
+      "label": "Adults",
+      "value": "2",
+      "icon": "chevron"
+     },
+     {
+      "label": "Children",
+      "value": "0",
+      "icon": "chevron"
+     }
+    ]
+   ],
+   "note": "Park rules and conditions apply. See our Terms page.",
+   "secure": "Secure online booking"
+  },
+  {
+   "type": "group",
+   "id": "facilities",
+   "padding": "22px 60px 0 20px",
+   "gap": 8,
+   "blocks": [
+    {
+     "type": "h1",
+     "text": "Park Facilities",
+     "size": 20,
+     "weight": 700,
+     "font": "Roboto",
+     "ls": 0
+    },
+    {
+     "type": "para",
+     "text": "Camp kitchen, BBQ area, boat ramp, kayak hire, laundry and free wifi.",
+     "size": 14,
+     "font": "Roboto"
+    }
+   ]
+  }
+ ]
+}
