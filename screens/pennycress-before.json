@@ -1,0 +1,134 @@
+{
+ "business": "Pennycress House",
+ "state": "before",
+ "theme": {
+  "bg": "#F4F1EC",
+  "ink": "#3A3631",
+  "muted": "#7A746B",
+  "accent": "#7B5E3B",
+  "line": "#DDD6CB",
+  "display": "'Playfair Display'"
+ },
+ "blocks": [
+  {
+   "type": "photoOverlay",
+   "id": "hero",
+   "height": 380,
+   "photo": "motel/stairs-wooden.jpg",
+   "shade": "rgba(20,16,12,0.34)",
+   "blocks": [
+    {
+     "type": "status",
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "header",
+     "height": 56,
+     "logo": "Pennycress House",
+     "logoFont": "'Playfair Display'",
+     "logoItalic": true,
+     "logoSize": 24,
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "spacer"
+    },
+    {
+     "type": "group",
+     "padding": "0 24px 26px",
+     "gap": 8,
+     "blocks": [
+      {
+       "type": "h1",
+       "text": "A country escape in Daylesford",
+       "size": 30,
+       "weight": 400,
+       "font": "'Playfair Display'",
+       "color": "#FFFFFF",
+       "ls": 0
+      },
+      {
+       "type": "para",
+       "text": "Boutique guesthouse · six rooms",
+       "size": 15,
+       "font": "'Open Sans'",
+       "color": "rgba(255,255,255,0.85)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "padding": "22px 20px 0",
+   "gap": 10,
+   "blocks": [
+    {
+     "type": "h1",
+     "text": "Our Rooms",
+     "size": 24,
+     "weight": 400,
+     "font": "'Playfair Display'",
+     "ls": 0
+    },
+    {
+     "type": "group",
+     "id": "rooms-copy",
+     "padding": "0 52px 0 0",
+     "blocks": [
+      {
+       "type": "para",
+       "text": "Each room is individually styled, with period features, luxurious linens and garden views.",
+       "size": 14,
+       "font": "'Open Sans'"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "id": "contact",
+     "padding": "0 40px 0 0",
+     "blocks": [
+      {
+       "type": "para",
+       "text": "Special requirements? Please contact us to discuss.",
+       "size": 14,
+       "font": "'Open Sans'",
+       "color": "#9A9389"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "engineForm",
+   "id": "engine",
+   "title": "Check Availability",
+   "buttonBg": "#7B5E3B",
+   "button": "SEARCH",
+   "rows": [
+    [
+     {
+      "label": "Arrive *",
+      "placeholder": "dd/mm/yyyy",
+      "icon": "calendar"
+     },
+     {
+      "label": "Depart *",
+      "placeholder": "dd/mm/yyyy",
+      "icon": "calendar"
+     }
+    ],
+    [
+     {
+      "label": "Guests",
+      "value": "2",
+      "icon": "chevron"
+     }
+    ]
+   ],
+   "note": "Rooms are allocated on arrival.",
+   "secure": "Secure booking"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "business": "Tarrowby Roofing",
+ "state": "after",
+ "theme": {
+  "bg": "#F4F2EE",
+  "ink": "#1E2228",
+  "muted": "#5E6570",
+  "accent": "#C2410C",
+  "line": "#DDD8CF",
+  "display": "Archivo"
+ },
+ "blocks": [
+  {
+   "type": "status",
+   "color": "#1E2228"
+  },
+  {
+   "type": "header",
+   "id": "header",
+   "height": 58,
+   "logo": "Tarrowby Roofing",
+   "logoFont": "Archivo",
+   "logoWeight": 800,
+   "logoSize": 19,
+   "logoLs": -0.01,
+   "color": "#1E2228",
+   "sub": "VBA Lic. 12345 · Ringwood and Croydon",
+   "subColor": "#5E6570"
+  },
+  {
+   "type": "group",
+   "padding": "6px 20px 0",
+   "gap": 14,
+   "blocks": [
+    {
+     "type": "chip",
+     "id": "storm",
+     "text": "Storm leaks · weekend call-outs",
+     "bg": "#1E2228",
+     "dot": "#F59E0B"
+    },
+    {
+     "type": "group",
+     "gap": 10,
+     "blocks": [
+      {
+       "type": "h1",
+       "id": "headline",
+       "text": "Roof leaking? We’ll make it safe.",
+       "size": 31,
+       "weight": 800,
+       "lh": 1.04
+      },
+      {
+       "type": "para",
+       "text": "Leaks, storm damage, gutters and re-roofing in Ringwood, Croydon and Mooroolbark.",
+       "size": 15
+      }
+     ]
+    },
+    {
+     "type": "jobPhotos",
+     "id": "job-photos",
+     "height": 100,
+     "photos": [
+      "trades/roof-tiles-close.jpg",
+      "trades/roof-gutter.jpg",
+      "trades/roof-dark-tiles.jpg"
+     ]
+    },
+    {
+     "type": "quoteForm",
+     "id": "quote",
+     "title": "Tell us what’s leaking",
+     "sub": "We call back to book a time.",
+     "button": "Request a call-back",
+     "fields": [
+      {
+       "label": "Where is it leaking?",
+       "value": "Ceiling, back bedroom",
+       "filled": true
+      },
+      {
+       "label": "Suburb",
+       "value": "Croydon",
+       "filled": true
+      },
+      {
+       "label": "Mobile",
+       "value": "Your number"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "stickyCall",
+   "id": "call",
+   "text": "Call 0491 570 158",
+   "bg": "#C2410C",
+   "glass": "rgba(244,242,238,0.92)"
+  }
+ ]
+}

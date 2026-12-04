@@ -1,0 +1,122 @@
+{
+ "business": "Tarrowby Roofing",
+ "state": "before",
+ "theme": {
+  "bg": "#FFFFFF",
+  "ink": "#222222",
+  "muted": "#666666",
+  "accent": "#B23A2B",
+  "line": "#E5E5E5",
+  "display": "Montserrat"
+ },
+ "blocks": [
+  {
+   "type": "photoOverlay",
+   "id": "page",
+   "height": 844,
+   "photo": "stock/roof-sky.jpg",
+   "shade": "rgba(12,12,12,0.52)",
+   "blocks": [
+    {
+     "type": "status",
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "header",
+     "id": "header",
+     "height": 64,
+     "padX": 16,
+     "burgerColor": "#FFFFFF",
+     "logoParts": [
+      {
+       "text": "TARROWBY",
+       "w": 800,
+       "size": 18,
+       "fam": "Montserrat",
+       "ls": 0.08,
+       "color": "#FFFFFF"
+      },
+      {
+       "text": "ROOFING PTY LTD",
+       "w": 400,
+       "size": 9,
+       "fam": "Montserrat",
+       "ls": 0.24,
+       "color": "rgba(255,255,255,0.7)"
+      }
+     ],
+     "right": "PH 0491 570 158",
+     "rightFont": "Montserrat",
+     "rightColor": "rgba(255,255,255,0.9)"
+    },
+    {
+     "type": "group",
+     "padding": "64px 28px 0",
+     "gap": 10,
+     "blocks": [
+      {
+       "type": "h1",
+       "id": "headline",
+       "text": "QUALITY ROOFING SOLUTIONS",
+       "size": 26,
+       "weight": 800,
+       "font": "Montserrat",
+       "ls": 0.01,
+       "color": "#FFFFFF"
+      },
+      {
+       "type": "para",
+       "text": "Servicing Melbourne’s east",
+       "size": 15,
+       "font": "'Open Sans'",
+       "color": "rgba(255,255,255,0.85)"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "padding": "30px 28px 0",
+     "blocks": [
+      {
+       "type": "button",
+       "text": "GET A FREE QUOTE",
+       "bg": "#B23A2B",
+       "color": "#FFFFFF",
+       "arrow": false,
+       "height": 46,
+       "radius": 3,
+       "font": "Montserrat",
+       "size": 13
+      }
+     ]
+    },
+    {
+     "type": "spacer"
+    },
+    {
+     "type": "group",
+     "id": "hours",
+     "bg": "rgba(0,0,0,0.6)",
+     "padding": "18px 28px 34px",
+     "gap": 4,
+     "blocks": [
+      {
+       "type": "para",
+       "text": "OFFICE HOURS",
+       "size": 11,
+       "font": "Montserrat",
+       "color": "rgba(255,255,255,0.6)"
+      },
+      {
+       "type": "para",
+       "text": "Monday to Friday, 8am to 4pm",
+       "size": 14,
+       "font": "'Open Sans'",
+       "color": "rgba(255,255,255,0.9)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

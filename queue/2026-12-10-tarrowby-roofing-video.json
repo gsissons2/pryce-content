@@ -1,0 +1,96 @@
+{
+ "id": "2026-12-10-tarrowby-roofing-video",
+ "format": "redesign-video",
+ "schedule": {
+  "instagram": "2026-12-10T12:30:00+11:00",
+  "tiktok": "2026-12-10T12:45:00+11:00",
+  "youtube": "2026-12-10T18:00:00+11:00",
+  "linkedin": "2026-12-10T08:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "Concept. Not a client project. Tarrowby Roofing is a fictional business.\n\nA storm comes through on a Saturday and water is getting in. You find a local roofer. The homepage says “quality roofing solutions”, the phone number is part of the logo so you can’t tap it, and the only hours listed are Monday to Friday, 8 to 4.\n\nWe made leaks the headline, put weekend call-outs on the first screen, added real roof photos and a short call-back form, and kept a real call button on screen the whole way down.\n\nDoes your site say when you actually answer? Free review at prycedigital.com/book\n\n#roofing #tradies #webdesign #smallbusiness #melbourne",
+  "tiktok": "Leaking roof on a Saturday, and the site says weekdays 8 to 4. Concept. Not a client project. #roofing #tradies #webdesign",
+  "youtube": {
+   "title": "Roofing website redesign concept: leaks first, weekends too",
+   "description": "Concept. Not a client project. A fictional roofer’s homepage, redesigned for storm season. Free review: prycedigital.com/book"
+  },
+  "linkedin": "Concept. Not a client project. A fictional roofing business, redesigned for the phone.\n\nStorm season is when roofers get found online, often on a weekend. The old homepage leads with “quality roofing solutions” over a stock photo of a roof. The phone number is part of the logo image, so it can’t be tapped, and the only hours are Monday to Friday, 8 to 4. Nothing about leaks, storms or weekends.\n\nThe new version makes the job the headline: “Roof leaking? We’ll make it safe.” Weekend call-outs sit above it, real roof photos below, then a three-field call-back form and a call button that stays on screen.\n\nIf your trade site only talks about office hours, I’m happy to take a look: prycedigital.com/book"
+ },
+ "alt": [],
+ "data": {
+  "business": "Tarrowby Roofing",
+  "post": "20",
+  "hook": "Leaking roof. It’s Saturday.",
+  "hookSub": "This roofer’s homepage says weekdays, 8 to 4. Here’s the fix.",
+  "before": {
+   "screen": "screens/tarrowby-before.json",
+   "title": "Office hours. No leaks.",
+   "stat": "Weekends: not mentioned",
+   "items": [
+    {
+     "title": "A number you can’t tap",
+     "body": "It’s part of the logo image. No tap to call.",
+     "mark": "header",
+     "anchor": {
+      "x": 0.62,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "A slogan, not a service",
+     "body": "Nothing says they fix leaks or storm damage.",
+     "mark": "headline",
+     "anchor": {
+      "x": 0.92,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "Weekdays, 8 to 4",
+     "body": "No word on storms, weekends or after hours.",
+     "mark": "hours",
+     "anchor": {
+      "x": 0.9,
+      "y": 0.45
+     }
+    }
+   ]
+  },
+  "after": {
+   "screen": "screens/tarrowby-after.json",
+   "title": "Leaks first. Weekends too.",
+   "stat": "Weekends: first screen",
+   "items": [
+    {
+     "title": "Leaks, said up top",
+     "body": "The job you came for is the headline.",
+     "mark": "headline",
+     "anchor": {
+      "x": 0.95,
+      "y": 0.3
+     }
+    },
+    {
+     "title": "Weekend call-outs",
+     "body": "Storm-season hours on the first screen.",
+     "mark": "storm",
+     "anchor": {
+      "x": 1.12,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "One tap to call",
+     "body": "A real button that stays as you scroll.",
+     "mark": "call",
+     "anchor": {
+      "x": 0.9,
+      "y": 0.32
+     }
+    }
+   ]
+  },
+  "cta": "review"
+ },
+ "published": {}
+}

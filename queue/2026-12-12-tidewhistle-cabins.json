@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-12-tidewhistle-cabins",
+ "format": "redesign-carousel",
+ "schedule": {
+  "instagram": "2026-12-12T19:00:00+11:00",
+  "tiktok": "2026-12-12T19:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Concept. Not a client project. Tidewhistle Cabins is a fictional business.\n\nSummer holidays, and the dog is part of the family. This cabin park’s homepage has a nice photo and a booking form for adults and children. Dogs? Not a word, just “conditions apply, see our Terms page”.\n\nWe put “Dogs welcome in six cabins” on the first photo, added the dog to the booking, wrote the rules in one line and pictured the dog-friendly cabins.\n\nDoes your site answer the question people actually have? Free review at prycedigital.com/book\n\n#dogfriendly #holidaypark #webdesign #smallbusiness #victoria",
+  "tiktok": "Bringing the dog? This cabin park’s site won’t tell you. Concept. Not a client project. #dogfriendly #webdesign #travel"
+ },
+ "alt": [
+  "Title slide: Bringing the dog? A phone shows a cabin park homepage with a cabin photo and a booking form.",
+  "Before: the homepage with numbered problems: a facilities list with no mention of dogs, a search with only adults and children, and ‘conditions apply’ pointing to the Terms page.",
+  "After: the redesign with a dog jumping off a jetty, a ‘Dogs welcome in six cabins’ label, a booking card for 2 adults and 1 dog with the pet rules in one line, and two dog-friendly cabins pictured.",
+  "Before and after phones side by side.",
+  "Call to action: book a free review at prycedigital.com/book."
+ ],
+ "data": {
+  "business": "Tidewhistle Cabins",
+  "post": "22",
+  "hook": "Bringing the dog?",
+  "hookSub": "This cabin park’s homepage never says. Here’s the fix.",
+  "before": {
+   "screen": "screens/tidewhistle-before.json",
+   "title": "Dogs? No idea.",
+   "stat": "Dogs: not mentioned",
+   "items": [
+    {
+     "title": "Dogs? Not a word",
+     "body": "Facilities, a form, but nothing on pets.",
+     "mark": "facilities",
+     "anchor": {
+      "x": 0.97,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "Adults and kids only",
+     "body": "The search has nowhere to add a dog.",
+     "mark": "engine-card",
+     "anchor": {
+      "x": 0.93,
+      "y": 0.43
+     }
+    },
+    {
+     "title": "“Conditions apply”",
+     "body": "The pet rules are somewhere in the Terms.",
+     "mark": "engine-note",
+     "anchor": {
+      "x": 0.95,
+      "y": 0.5
+     }
+    }
+   ]
+  },
+  "after": {
+   "screen": "screens/tidewhistle-after.json",
+   "title": "Dogs welcome. Book it.",
+   "stat": "Dogs: on the first photo",
+   "items": [
+    {
+     "title": "Dogs welcome, up top",
+     "body": "On the first photo, with how many cabins.",
+     "mark": "dogs",
+     "anchor": {
+      "x": 1.12,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "Add the dog to booking",
+     "body": "Guests: 2 adults, 1 dog. Done.",
+     "mark": "booking",
+     "anchor": {
+      "x": 0.75,
+      "y": 0.33
+     }
+    },
+    {
+     "title": "The rules in one line",
+     "body": "On a lead, never left alone. That’s it.",
+     "mark": "booking",
+     "anchor": {
+      "x": 0.95,
+      "y": 0.94
+     }
+    },
+    {
+     "title": "See the dog cabins",
+     "body": "Which ones, pictured, before you book.",
+     "mark": "cabins",
+     "anchor": "center"
+    }
+   ]
+  },
+  "cta": "review"
+ },
+ "published": {}
+}
