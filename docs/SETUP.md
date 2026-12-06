@@ -96,3 +96,17 @@ Taps are picked up every 10 minutes, so an approval can take up to 10 minutes (s
 | `TELEGRAM_CHAT_ID` | secret | your Telegram chat id (the bot tells you) |
 
 The workflows use GitHub's built-in token for everything inside the repo, so there is no GitHub token to create.
+
+
+## G. Outside timer (keeps posts on time)
+
+GitHub runs scheduled jobs only every few hours on busy days, and Publish drops a slot that is more than 6 hours late. A free cron-job.org job starts the Tick workflow every 10 minutes, which starts the Telegram poll and Publish.
+
+1. Make a GitHub token: github.com/settings/personal-access-tokens/new. Name it "pryce-content tick". Expiration: 1 year. Repository access: Only select repositories, pryce-content. Permissions, Repository: Actions, Read and write. Generate and copy it.
+2. Make a free account at cron-job.org and choose Create cronjob.
+3. Title: Pryce tick. URL: https://api.github.com/repos/gsissons2/pryce-content/actions/workflows/tick.yml/dispatches
+4. Schedule: every 10 minutes.
+5. Advanced tab. Request method: POST. Headers: Authorization = Bearer (then a space and the token), Accept = application/vnd.github+json, X-GitHub-Api-Version = 2022-11-28. Request body: {"ref":"main"}
+6. Save, then use Test run. A 204 response means it worked, and a Tick run appears under the Actions tab.
+
+Put a reminder in your calendar for 11 months' time to renew the token and paste the new one into the cron-job.org header.
