@@ -97,7 +97,9 @@ def summary_entry(spec: dict, code: int, assets: Assets | None, urls: dict) -> d
                 images = [urls[assets.cover.name]]
             video = urls.get(assets.video.name, "")
     return {"id": spec["id"], "format": spec.get("format", "?"), "status": "PASS" if code == 0 else "FAIL",
-            "schedule": spec.get("schedule") or {}, "caption": caption, "images": images, "video": video}
+            "schedule": spec.get("schedule") or {}, "caption": caption,
+            "captions": {k: v for k, v in caps.items() if isinstance(v, str) and v.strip()},
+            "images": images, "video": video}
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -151,8 +153,13 @@ def main(argv: list[str] | None = None) -> int:
     else:
         head.append(f"{len(paths)} spec(s) rendered. {'Some checks FAILED, fix before merging.' if failed else 'All checks passed.'}")
         head.append("Merging this PR approves these posts for publishing on their schedule.")
+    summary_json = json.dumps({"posts": summary_posts}, indent=2)
     if args.summary:
-        Path(args.summary).write_text(json.dumps({"posts": summary_posts}, indent=2), encoding="utf-8")
+        Path(args.summary).write_text(summary_json, encoding="utf-8")
+    if media_root is not None and paths:
+        # Kept on the media branch so the Telegram bot can resend the full batch on /pending.
+        media_root.mkdir(parents=True, exist_ok=True)
+        (media_root / "summary.json").write_text(summary_json, encoding="utf-8")
     Path(args.comment).write_text("\n".join(head) + "\n\n" + "\n---\n\n".join(sections), encoding="utf-8")
     return 1 if failed else 0
 

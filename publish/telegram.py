@@ -28,6 +28,7 @@ import requests
 
 API = "https://api.telegram.org"
 GITHUB = "https://api.github.com"
+MEDIA_RAW = "https://raw.githubusercontent.com/gsissons2/pryce-content/media/"
 PREVIEW_CHECK = "preview"  # job name in render-preview.yml
 
 
@@ -90,6 +91,16 @@ class GitHub:
             return "pending"
         return "success" if r.get("conclusion") == "success" else "failure"
 
+    def preview_summary(self, n: int) -> dict | None:
+        """The batch summary the render job saved on the media branch, or None."""
+        r = self.s.get(f"{MEDIA_RAW}previews/pr-{n}/summary.json", timeout=30)
+        if r.status_code != 200:
+            return None
+        try:
+            return r.json()
+        except ValueError:
+            return None
+
     def merge(self, n: int, sha: str) -> None:
         r = self.s.put(f"{GITHUB}/repos/{self.repo}/pulls/{n}/merge",
                        json={"merge_method": "squash", "sha": sha}, timeout=30)
@@ -102,47 +113,70 @@ class GitHub:
 
 # ---------------------------------------------------------------- notify
 
+PLATFORM_NAMES = {"instagram": "Instagram", "tiktok": "TikTok", "youtube": "YouTube", "linkedin": "LinkedIn",
+                  "facebook": "Facebook"}
+
+
 def _caption(post: dict) -> str:
+    """Short caption under the album: which post, when, and whether it passed its checks."""
     sched = post.get("schedule") or {}
-    first = min(sched.values()) if sched else ""
     lines = [f"{post['id']} ({post.get('format', '?')})"]
-    if first:
-        lines.append(f"First slot: {first}")
+    for platform, when in sorted(sched.items(), key=lambda kv: kv[1]):
+        lines.append(f"{PLATFORM_NAMES.get(platform, platform)}: {str(when).replace('T', ' ')[:16]}")
     if post.get("status") != "PASS":
         lines.append("CHECKS FAILED, this batch can't be approved until it's fixed.")
-    text = (post.get("caption") or "").strip()
-    if text:
-        lines += ["", text]
     return "\n".join(lines)[:1000]
 
 
-def notify(bot: Bot, chat_id: str, pr: int, summary: dict, pr_url: str) -> int:
+def _caption_messages(post: dict) -> list[str]:
+    """The text each platform will show, grouped when platforms share the same text."""
+    caps = post.get("captions") or ({"instagram": post["caption"]} if post.get("caption") else {})
+    groups: dict[str, list[str]] = {}
+    for platform, text in caps.items():
+        groups.setdefault(text.strip(), []).append(PLATFORM_NAMES.get(platform, platform))
+    out = []
+    for text, names in groups.items():
+        msg = f"{' / '.join(names)} caption:\n\n{text}"
+        out += [msg[i:i + 4000] for i in range(0, len(msg), 4000)]
+    return out
+
+
+def send_post(bot: Bot, chat_id: str, post: dict) -> None:
+    images = post.get("images") or []
+    cap = _caption(post)
+    if post.get("video"):
+        try:
+            payload = {"chat_id": chat_id, "video": post["video"], "caption": cap, "supports_streaming": True}
+            bot.call("sendVideo", payload, timeout=120)
+        except TelegramError:
+            bot.call("sendMessage", {"chat_id": chat_id, "text": f"{cap}\n\nVideo (too big to show here): {post['video']}"})
+    elif len(images) >= 2:
+        media = [{"type": "photo", "media": u} for u in images[:10]]
+        media[0]["caption"] = cap
+        bot.call("sendMediaGroup", {"chat_id": chat_id, "media": media}, timeout=90)
+    elif images:
+        bot.call("sendPhoto", {"chat_id": chat_id, "photo": images[0], "caption": cap}, timeout=60)
+    else:
+        bot.call("sendMessage", {"chat_id": chat_id, "text": cap})
+    for text in _caption_messages(post):
+        bot.call("sendMessage", {"chat_id": chat_id, "text": text})
+
+
+def notify(bot: Bot, chat_id: str, pr: int, summary: dict, pr_url: str = "") -> int:
     posts = summary.get("posts", [])
     if not posts:
         return 0
-    bot.call("sendMessage", {"chat_id": chat_id, "text": f"New batch to approve: {len(posts)} posts (PR #{pr})."})
+    bot.call("sendMessage", {"chat_id": chat_id, "text": f"Batch to approve: {len(posts)} posts (PR #{pr})."})
     for post in posts:
-        images = post.get("images") or []
-        cap = _caption(post)
-        if post.get("video"):
-            cap += f"\n\nVideo: {post['video']}"
-        if len(images) >= 2:
-            media = [{"type": "photo", "media": u} for u in images[:10]]
-            media[0]["caption"] = cap
-            bot.call("sendMediaGroup", {"chat_id": chat_id, "media": media}, timeout=90)
-        elif images:
-            bot.call("sendPhoto", {"chat_id": chat_id, "photo": images[0], "caption": cap}, timeout=60)
-        else:
-            bot.call("sendMessage", {"chat_id": chat_id, "text": cap})
+        send_post(bot, chat_id, post)
     failed = any(p.get("status") != "PASS" for p in posts)
-    text = ("Some checks failed, so this batch can't go out yet." if failed
-            else "Approve to post these on their schedule, or hold to keep them back.")
-    buttons = [[{"text": "Approve all", "callback_data": f"approve:{pr}"},
-                {"text": "Hold", "callback_data": f"hold:{pr}"}],
-               [{"text": "Open on GitHub", "url": pr_url}]]
-    if failed:
-        buttons = buttons[1:]
-    bot.call("sendMessage", {"chat_id": chat_id, "text": text, "reply_markup": {"inline_keyboard": buttons}})
+    text = (f"Some checks failed, so batch #{pr} can't go out yet." if failed
+            else f"That's all {len(posts)} posts in batch #{pr}. Approve to post them on schedule, or hold.")
+    payload = {"chat_id": chat_id, "text": text}
+    if not failed:
+        payload["reply_markup"] = {"inline_keyboard": [[{"text": "Approve all", "callback_data": f"approve:{pr}"},
+                                                        {"text": "Hold", "callback_data": f"hold:{pr}"}]]}
+    bot.call("sendMessage", payload)
     return 0
 
 
@@ -202,11 +236,13 @@ def handle(update: dict, bot: Bot, gh: GitHub, chat_id: str) -> None:
             if not prs:
                 bot.call("sendMessage", {"chat_id": chat_id, "text": "Nothing waiting for approval."})
             for p in prs:
-                bot.call("sendMessage", {
-                    "chat_id": chat_id, "text": f"PR #{p['number']}: {p['title']}",
-                    "reply_markup": {"inline_keyboard": [[
-                        {"text": "Approve all", "callback_data": f"approve:{p['number']}"},
-                        {"text": "Open", "url": p["html_url"]}]]}})
+                summary = gh.preview_summary(p["number"])
+                if summary and summary.get("posts"):
+                    notify(bot, chat_id, p["number"], summary)
+                else:
+                    bot.call("sendMessage", {"chat_id": chat_id, "text": (
+                        f"Batch #{p['number']} ({p['title']}) has no previews yet. They're probably still "
+                        "rendering, so try /pending again in a few minutes.")})
 
 
 def poll(bot: Bot, gh: GitHub | None, chat_id: str | None) -> int:
