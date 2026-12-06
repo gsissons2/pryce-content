@@ -7,7 +7,7 @@ class FakeBot(telegram.Bot):
     def __init__(self, updates=None):
         self.calls = []
         self.updates = updates or []
-        super().__init__("123:SECRET", post=self._post)
+        super().__init__("123:SECRET", post=self._post, sleep=lambda s: None)
 
     def _post(self, url, payload, timeout):
         method = url.rsplit("/", 1)[1]
@@ -109,6 +109,13 @@ class TestPoll(unittest.TestCase):
         bot = FakeBot([{"update_id": 1, "message": {"chat": {"id": 555}, "text": "/start"}}])
         telegram.poll(bot, None, None)
         self.assertIn("555", bot.calls[1][1]["text"])
+
+    def test_rate_limit_waits_and_retries(self):
+        replies = [(429, {"ok": False, "parameters": {"retry_after": 3}}), (200, {"ok": True, "result": 1})]
+        waits = []
+        bot = telegram.Bot("1:X", post=lambda u, p, t: replies.pop(0), sleep=waits.append)
+        self.assertEqual(bot.call("sendMessage", {}), 1)
+        self.assertEqual(waits, [3.5])
 
     def test_token_never_in_errors(self):
         bot = telegram.Bot("123:SECRET", post=lambda u, p, t: (401, {"ok": False, "description": "bad 123:SECRET"}))
