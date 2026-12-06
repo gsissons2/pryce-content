@@ -84,6 +84,24 @@ def build_section(spec: dict, code: int, log: str, checks, assets: Assets | None
     return "\n".join(lines)
 
 
+def summary_entry(spec: dict, code: int, assets: Assets | None, urls: dict) -> dict:
+    """One post for the Telegram notifier: image links, video link, first caption."""
+    caps = spec.get("captions") or {}
+    caption = next((caps[k] for k in ("instagram", "tiktok", "linkedin") if caps.get(k)), "")
+    images, video = [], ""
+    if assets and urls:
+        if assets.kind == "carousel":
+            images = [urls[p.name] for p in assets.slides if p.name in urls]
+        else:
+            if assets.cover and assets.cover.name in urls:
+                images = [urls[assets.cover.name]]
+            video = urls.get(assets.video.name, "")
+    return {"id": spec["id"], "format": spec.get("format", "?"), "status": "PASS" if code == 0 else "FAIL",
+            "schedule": spec.get("schedule") or {}, "caption": caption,
+            "captions": {k: v for k, v in caps.items() if isinstance(v, str) and v.strip()},
+            "images": images, "video": video}
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="python -m publish.preview")
     ap.add_argument("--pr", required=True)
@@ -92,11 +110,13 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--queue", default=str(ROOT / "queue"))
     ap.add_argument("--out", default=str(ROOT / "out"))
     ap.add_argument("--media-dir", help="media branch checkout to stage previews into")
+    ap.add_argument("--summary", help="also write a JSON summary here (for the Telegram notifier)")
     args = ap.parse_args(argv)
 
     queue_dir = Path(args.queue).resolve()
     paths = specs_to_render(Path(args.changed).read_text(encoding="utf-8").splitlines(), queue_dir)
     sections, failed = [], False
+    summary_posts = []
     media_root = None
     if args.media_dir:
         media_root = Path(args.media_dir) / "previews" / f"pr-{args.pr}"
@@ -125,6 +145,7 @@ def main(argv: list[str] | None = None) -> int:
         except PublishError as e:
             note = f"Previews not staged: {e}"
         sections.append(build_section(spec, code, log, checks, assets, urls, note))
+        summary_posts.append(summary_entry(spec, code, assets, urls))
 
     head = [MARKER, "## Render preview", ""]
     if not paths:
@@ -132,6 +153,13 @@ def main(argv: list[str] | None = None) -> int:
     else:
         head.append(f"{len(paths)} spec(s) rendered. {'Some checks FAILED, fix before merging.' if failed else 'All checks passed.'}")
         head.append("Merging this PR approves these posts for publishing on their schedule.")
+    summary_json = json.dumps({"posts": summary_posts}, indent=2)
+    if args.summary:
+        Path(args.summary).write_text(summary_json, encoding="utf-8")
+    if media_root is not None and paths:
+        # Kept on the media branch so the Telegram bot can resend the full batch on /pending.
+        media_root.mkdir(parents=True, exist_ok=True)
+        (media_root / "summary.json").write_text(summary_json, encoding="utf-8")
     Path(args.comment).write_text("\n".join(head) + "\n\n" + "\n---\n\n".join(sections), encoding="utf-8")
     return 1 if failed else 0
 

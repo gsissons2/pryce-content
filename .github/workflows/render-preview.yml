@@ -85,7 +85,8 @@ jobs:
           cat "$RUNNER_TEMP/changed.txt"
           set +e
           python -m publish.preview --pr "$PR" --changed "$RUNNER_TEMP/changed.txt" \
-            --comment "$RUNNER_TEMP/preview-comment.md" --media-dir _media
+            --comment "$RUNNER_TEMP/preview-comment.md" --media-dir _media \
+            --summary "$RUNNER_TEMP/preview-summary.json"
           echo "code=$?" >> "$GITHUB_OUTPUT"
 
       - name: Push previews to the media branch
@@ -108,6 +109,13 @@ jobs:
           else
             gh api -X POST "repos/$REPO/issues/$PR/comments" -F body=@"$COMMENT" > /dev/null
           fi
+
+      - name: Send the batch to Telegram for approval
+        if: always() && github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m publish.telegram notify --pr "$PR" --summary "$RUNNER_TEMP/preview-summary.json"
 
       - name: Fail if any render check failed
         if: steps.preview.outputs.code != '0'
