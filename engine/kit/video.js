@@ -98,6 +98,121 @@
     const e = prog(t, T.end[0] + 0.2, T.end[0] + 0.8); const end = q("#v .end"); end.style.opacity = e; end.style.transform = `translateY(${(1 - e) * 40}px)`;
   }
 
+
+  // ---------------- story video (script-led) ----------------
+  // data.beats: [{show: "hook"|"before"|"after"|"end", text, vo, focus?, tap?, zoom?, secs?}]
+  // Each beat lasts as long as its spoken line (data.voDurations[i], filled by render.py from the
+  // voiceover audio, or estimated at 2.6 words a second), and never less than the on-screen line
+  // needs to be read (0.6 s + 3 words a second).
+  const words = s => (s || "").trim().split(/\s+/).filter(Boolean).length;
+  const STORY_CAM = { x0: 540, winTop: 560, winH: 1360, top: 40, focusY: 620, bottomPad: 40 };
+  function storyTiming(d) {
+    const vd = d.voDurations || [];
+    let t = 0;
+    return d.beats.map((b, i) => {
+      const read = 0.6 + words(b.text) / 3;
+      const voice = vd[i] != null ? vd[i] + 0.35 : (b.vo ? 0.3 + words(b.vo) / 2.6 : 0);
+      const min = b.show === "end" ? 3.4 : b.show === "hook" ? 2.4 : 2.0;
+      const len = b.secs || Math.max(read, voice, min);
+      const r = [t, t + len]; t += len; return r;
+    });
+  }
+  function buildStory(spec) {
+    const d = spec.data, S = 1.9;
+    const T = storyTiming(d), duration = T[T.length - 1][1];
+    const PW = Math.round(390 * S) + 20, PH = Math.round(844 * S) + 20;
+    const c = typeof d.cta === "object" ? d.cta : window.KIT.CTA[d.cta || "review"];
+    const caps = d.beats.map((b, i) => b.show === "end" ? "" :
+      `<div class="scap${b.show === "hook" ? " shook" : ""}" data-b="${i}">${b.show === "before" || b.show === "after" ? `<em class="mono ${b.show}">${b.show === "before" ? "Before" : "After"}</em>` : ""}<span class="mart" data-max-lines="3">${esc(b.text || "")}</span></div>`).join("");
+    const html = shell(LABEL) + caps +
+      `<div id="win" style="position:absolute;left:0;right:0;top:${STORY_CAM.winTop}px;height:${STORY_CAM.winH}px;overflow:hidden">
+       <div id="cam" style="position:absolute;left:0;top:0;width:${PW}px;height:${PH}px;transform-origin:0 0">
+         <div id="lb" style="position:absolute;left:0;top:0">${window.KIT.phone("phb", d.before.screen, S)}</div>
+         <div id="la" style="position:absolute;left:0;top:0">${window.KIT.phone("pha", d.after.screen, S)}</div>
+         <div class="wipe" id="wipe"></div>
+       </div><div id="tap"><i></i></div></div>` +
+      `<div class="end"><div style="display:flex;flex-direction:column;gap:28px"><span class="kick mono" style="font-size:30px">${esc(c.kicker)}</span><h2 class="mart" data-max-lines="3">${esc(c.headline)}</h2><p class="sub" data-max-lines="2">${esc(c.sub)}</p></div>
+         <div class="card"><span class="mono">${esc(c.label)}</span><span class="u mart">${esc(c.url)}</span></div></div></div>` +
+      `<style>
+        #v .scap{position:absolute;left:72px;right:72px;top:210px;opacity:0}
+        #v .scap span{display:block;font-size:84px;line-height:1.02;letter-spacing:-.04em}
+        #v .scap.shook span{font-size:104px;line-height:.98}
+        #v .scap em{display:block;font-style:normal;font-size:28px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:22px;color:#8A867D}
+        #v .scap em.after{color:#EAFF00}
+        #v #tap{position:absolute;left:0;top:0;width:0;height:0;opacity:0;z-index:80}
+        #v #tap i{position:absolute;left:-46px;top:-46px;width:92px;height:92px;border-radius:46px;background:rgba(15,15,15,.38);border:4px solid #fff;box-shadow:0 6px 30px rgba(0,0,0,.45)}
+        #v #tap b{position:absolute;left:-46px;top:-46px;width:92px;height:92px;border-radius:46px;border:4px solid #EAFF00}
+        #v .fring{position:absolute;border:5px solid #EAFF00;border-radius:14px;box-shadow:0 0 0 9999px rgba(11,11,11,.0);opacity:0;pointer-events:none;z-index:50}
+      </style>`;
+    return { html, T, duration, coverAt: 1.2, PW, PH, S };
+  }
+  function storyMeasure(d, checks) {
+    // focus rectangles in phone-local px (camera at identity), one per beat
+    const cam = document.getElementById("cam"); cam.style.transform = "none";
+    const cr = cam.getBoundingClientRect();
+    return d.beats.map((b, i) => {
+      if (!b.focus || (b.show !== "before" && b.show !== "after")) return null;
+      const ph = document.getElementById(b.show === "before" ? "phb" : "pha");
+      const el = ph.querySelector(`[data-block="${CSS.escape(b.focus)}"]`);
+      if (!el) { checks.push({ level: "error", msg: `Beat ${i + 1}: no block "${b.focus}" in the ${b.show} screen` }); return null; }
+      const r = el.getBoundingClientRect(), scr = ph.querySelector(".scr"), sr = scr.getBoundingClientRect();
+      const ring = document.createElement("div"); ring.className = "fring"; ring.dataset.b = i;
+      const pad = 8;
+      ring.style.left = `${r.left - sr.left - pad}px`; ring.style.top = `${Math.max(0, r.top - sr.top - pad)}px`;
+      ring.style.width = `${r.width + pad * 2}px`; ring.style.height = `${Math.min(r.height + pad * 2, sr.height)}px`;
+      scr.appendChild(ring);
+      return { x: r.left - cr.left + r.width / 2, y: r.top - cr.top + r.height / 2, h: r.height };
+    });
+  }
+  function storyCamFor(i) {
+    const { spec, focus, PW, PH } = TL; const b = spec.data.beats[i];
+    if (b.show === "hook" || b.show === "end" || !focus[i]) return { z: 1, tx: STORY_CAM.x0 - PW / 2, ty: STORY_CAM.top };
+    const f = focus[i], z = b.zoom || 1.12;
+    const tx = STORY_CAM.x0 - z * PW / 2;
+    let ty = STORY_CAM.focusY - z * f.y;
+    ty = Math.min(ty, STORY_CAM.top); ty = Math.max(ty, STORY_CAM.winH - STORY_CAM.bottomPad - z * PH);
+    return { z, tx, ty };
+  }
+  function poseStory(t) {
+    const { T, duration, spec } = TL; const d = spec.data; const q = s => document.querySelector(s);
+    q("#v .bar i").style.width = `${(t / duration * 100).toFixed(2)}%`;
+    let i = T.findIndex(([a, b]) => t >= a && t < b); if (i < 0) i = T.length - 1;
+    const [a, bEnd] = T[i], b = d.beats[i], lt = t - a;
+    // captions
+    document.querySelectorAll("#v .scap").forEach(el => {
+      const k = +el.dataset.b, [ka, kb] = T[k];
+      const pin = k === 0 ? 1 : prog(t, ka, ka + 0.3), pout = prog(t, kb - 0.2, kb);
+      el.style.opacity = t >= ka && t < kb ? pin * (1 - pout) : 0;
+      el.style.transform = `translateY(${(1 - pin) * 28}px)`;
+    });
+    // camera eases from the previous beat's framing to this one's over 0.7 s
+    const cur = storyCamFor(i), prev = i > 0 ? storyCamFor(i - 1) : cur, m = prog(t, a, a + 0.7);
+    const z = prev.z + (cur.z - prev.z) * m, tx = prev.tx + (cur.tx - prev.tx) * m, ty = prev.ty + (cur.ty - prev.ty) * m;
+    const endP = b.show === "end" ? prog(t, a, a + 0.6) : 0;
+    const cam = q("#cam"); cam.style.transform = `translate(${tx}px,${ty + endP * 300}px) scale(${z})`;
+    cam.style.opacity = 1 - endP;
+    // before / after: the after phone wipes in at the first "after" beat
+    const firstAfter = d.beats.findIndex(x => x.show === "after");
+    const w = firstAfter < 0 ? 0 : prog(t, T[firstAfter][0], T[firstAfter][0] + 0.8);
+    q("#la").style.clipPath = `inset(0 ${(100 - w * 100).toFixed(2)}% 0 0)`;
+    const wipe = q("#wipe"); wipe.style.opacity = w > 0 && w < 1 ? 1 : 0; wipe.style.left = `${w * TL.PW - 3}px`;
+    // focus ring on this beat's block
+    document.querySelectorAll("#v .fring").forEach(r => { const k = +r.dataset.b; r.style.opacity = k === i ? prog(t, a + 0.5, a + 0.8) : 0; });
+    // thumb: moves in, presses, ripples
+    const tap = q("#tap"); const f = TL.focus[i];
+    if (b.tap && f) {
+      const sx = tx + z * f.x, sy = ty + z * f.y;
+      const inP = prog(t, a + 0.5, a + 0.9), press = clamp((lt - 1.0) / 0.25), rip = clamp((lt - 1.1) / 0.6);
+      tap.style.opacity = inP * (1 - prog(t, bEnd - 0.3, bEnd));
+      tap.style.transform = `translate(${sx}px,${sy + (1 - inP) * 160}px)`;
+      tap.querySelector("i").style.transform = `scale(${1 - 0.18 * Math.sin(press * Math.PI)})`;
+      let ring = tap.querySelector("b"); if (!ring) { ring = document.createElement("b"); tap.appendChild(ring); }
+      ring.style.opacity = rip > 0 && rip < 1 ? 1 - rip : 0; ring.style.transform = `scale(${1 + rip * 0.9})`;
+    } else tap.style.opacity = 0;
+    // end card
+    const e = b.show === "end" ? prog(t, a + 0.2, a + 0.8) : 0; const end = q("#v .end"); end.style.opacity = e; end.style.transform = `translateY(${(1 - e) * 40}px)`;
+  }
+
   // ---------------- stat video (stat-carousel data, animated) ----------------
   function buildStat(spec) {
     const d = spec.data; const fmt = window.FORMATS["stat-carousel"];
@@ -135,6 +250,7 @@
     let built;
     if (spec.format === "redesign-video") built = buildRedesign(spec);
     else if (spec.format === "stat-video") built = buildStat(spec);
+    else if (spec.format === "story-video") built = buildStory(spec);
     else return { checks: [{ level: "error", msg: `Unknown video format ${spec.format}` }], fps: 30, duration: 0 };
     stage.innerHTML = built.html;
     await window.KIT.checkFonts(checks);
@@ -146,20 +262,31 @@
       TL.markIdx.before = built.T.before; TL.markIdx.after = built.T.after;
       document.querySelectorAll("#v .mk").forEach(m => { m.style.opacity = 0; });
     }
+    if (spec.format === "story-video") {
+      TL.focus = storyMeasure(spec.data, checks);
+      spec.data.beats.forEach((b, i) => {
+        if (b.show !== "end" && words(b.text) > 6) checks.push({ level: "warn", msg: `Beat ${i + 1}: on-screen line has ${words(b.text)} words, keep it to 6 or fewer` });
+        if (!b.vo) checks.push({ level: "error", msg: `Beat ${i + 1}: no spoken line (vo)` });
+        if (b.vo && b.text && b.vo.toLowerCase().includes(b.text.toLowerCase())) checks.push({ level: "warn", msg: `Beat ${i + 1}: the voiceover reads the screen out, say it differently` });
+      });
+    }
     // layout checks on every caption (they exist in the DOM even while hidden)
     document.querySelectorAll("#v [data-max-lines]").forEach(el => {
       const cs = getComputedStyle(el), lh = parseFloat(cs.lineHeight) || parseFloat(cs.fontSize) * 1.2;
       const n = Math.round(el.getBoundingClientRect().height / lh), max = +el.dataset.maxLines;
       if (n > max) checks.push({ level: "error", msg: `Too long for video (${n} lines, max ${max}): "${el.textContent.trim().slice(0, 60)}"` });
     });
-    if (spec.format === "redesign-video" && !document.getElementById("v").textContent.toLowerCase().includes("not a client project"))
+    if ((spec.format === "redesign-video" || spec.format === "story-video") && !document.getElementById("v").textContent.toLowerCase().includes("not a client project"))
       checks.push({ level: "error", msg: "Missing the 'not a client project' label" });
     window.frame(0);
-    return { fps: 30, duration: Math.round(built.duration * 30) / 30, coverAt: built.coverAt, checks };
+    const starts = spec.format === "story-video" ? built.T.map(r => r[0]) : null;
+    return { fps: 30, duration: Math.round(built.duration * 30) / 30, coverAt: built.coverAt, checks, starts };
   };
 
   window.frame = function (t) {
     if (!TL) return;
-    if (TL.spec.format === "redesign-video") poseRedesign(t); else poseStat(t);
+    if (TL.spec.format === "redesign-video") poseRedesign(t);
+    else if (TL.spec.format === "story-video") poseStory(t);
+    else poseStat(t);
   };
 })();

@@ -56,6 +56,10 @@ jobs:
     if: needs.check.outputs.due == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 75
+    env:
+      # story-video voiceover (engine/voiceover.py). The voice can be swapped with the repo variable.
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
     permissions:
       contents: write   # push the media branch and the queue results
       issues: write

@@ -8,7 +8,7 @@ from pathlib import Path
 
 PLATFORMS = ("instagram", "tiktok", "youtube", "linkedin")
 CAROUSEL_FORMATS = {"redesign-carousel", "stat-carousel"}
-VIDEO_FORMATS = {"redesign-video", "stat-video"}
+VIDEO_FORMATS = {"redesign-video", "stat-video", "story-video"}
 MAX_FAILURES = 3
 # A slot more than this late is dropped, not posted late (a backlog must never all go out at once).
 MAX_LATE_HOURS = 6

@@ -1,0 +1,61 @@
+"""Voiceover for story-video specs, from ElevenLabs.
+
+Each beat's `vo` line becomes one audio clip. Clips are cached by text + voice + settings, so
+re-rendering an unchanged spec costs nothing. Neighbouring lines are sent as context
+(previous_text / next_text) so the delivery flows like one read, not a list of sentences.
+
+Settings (env): ELEVENLABS_API_KEY (secret), ELEVENLABS_VOICE_ID (optional, default below),
+ELEVENLABS_MODEL (optional).
+"""
+import hashlib, json, os, subprocess
+from pathlib import Path
+
+API = "https://api.elevenlabs.io/v1/text-to-speech/{voice}"
+# "Charlie", an Australian English premade voice in the ElevenLabs library. Swap with the
+# ELEVENLABS_VOICE_ID variable (e.g. Graham's own cloned voice) without touching code.
+DEFAULT_VOICE = "IKne3meq5aSn9XLyUdCD"
+DEFAULT_MODEL = "eleven_multilingual_v2"
+# Calmer than the defaults: plain, even delivery, not an ad read.
+SETTINGS = {"stability": 0.6, "similarity_boost": 0.75, "style": 0.1, "use_speaker_boost": True, "speed": 1.0}
+
+
+def _secs(path: Path) -> float:
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(path)],
+                         capture_output=True, text=True, check=True).stdout.strip()
+    return float(out)
+
+
+def synthesize(spec: dict, cache: Path, silent: bool = False):
+    """Returns ([{"path", "secs"} or None per beat], checks)."""
+    beats = spec.get("data", {}).get("beats", [])
+    key = os.environ.get("ELEVENLABS_API_KEY")
+    if silent:
+        return [], [{"level": "warn", "msg": "Rendered without voiceover (--silent)"}]
+    if not key:
+        return [], [{"level": "error", "msg": "No ELEVENLABS_API_KEY, so no voiceover. Add the secret, or render with --silent for a local preview"}]
+    import requests
+    voice = os.environ.get("ELEVENLABS_VOICE_ID") or DEFAULT_VOICE
+    model = os.environ.get("ELEVENLABS_MODEL") or DEFAULT_MODEL
+    cache.mkdir(parents=True, exist_ok=True)
+    lines = [(b.get("vo") or "").strip() for b in beats]
+    out, checks = [], []
+    for i, text in enumerate(lines):
+        if not text:
+            out.append(None)
+            continue
+        body = {"text": text, "model_id": model, "voice_settings": SETTINGS,
+                "previous_text": " ".join(l for l in lines[:i] if l)[-600:] or None,
+                "next_text": " ".join(l for l in lines[i + 1:] if l)[:600] or None}
+        h = hashlib.sha256(json.dumps([voice, body], sort_keys=True).encode()).hexdigest()[:20]
+        path = cache / f"{h}.mp3"
+        if not path.exists():
+            r = requests.post(API.format(voice=voice), params={"output_format": "mp3_44100_128"},
+                              headers={"xi-api-key": key, "accept": "audio/mpeg"},
+                              json={k: v for k, v in body.items() if v is not None}, timeout=120)
+            if r.status_code != 200:
+                checks.append({"level": "error", "msg": f"Voiceover beat {i + 1}: ElevenLabs HTTP {r.status_code} {r.text[:160]}"})
+                out.append(None)
+                continue
+            path.write_bytes(r.content)
+        out.append({"path": path, "secs": round(_secs(path), 3)})
+    return out, checks

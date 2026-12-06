@@ -55,6 +55,8 @@ jobs:
     env:
       PR: ${{ github.event.pull_request.number }}
       BASE_REF: ${{ github.base_ref }}
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
     steps:
       - uses: actions/checkout@v4
         with:

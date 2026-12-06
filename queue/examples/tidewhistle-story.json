@@ -1,0 +1,73 @@
+{
+ "id": "tidewhistle-story",
+ "format": "story-video",
+ "schedule": {},
+ "captions": {},
+ "alt": [],
+ "published": {},
+ "data": {
+  "business": "Tidewhistle Cabins",
+  "before": {
+   "screen": "screens/tidewhistle-before.json"
+  },
+  "after": {
+   "screen": "screens/tidewhistle-after.json"
+  },
+  "cta": "review",
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Bringing the kelpie?",
+    "vo": "Right. It's January. Two kids, one kelpie, and I need a cabin by the water."
+   },
+   {
+    "show": "before",
+    "focus": "hero",
+    "text": "Looks great.",
+    "vo": "This place looks perfect. So, do they take dogs?"
+   },
+   {
+    "show": "before",
+    "focus": "facilities",
+    "text": "Dogs? Not a word.",
+    "vo": "Barbecue, boat ramp, kayaks. Nothing about dogs."
+   },
+   {
+    "show": "before",
+    "focus": "engine-card",
+    "tap": true,
+    "text": "Adults. Children. No dog.",
+    "vo": "Booking form wants adults and kids. There's nowhere to put him."
+   },
+   {
+    "show": "before",
+    "focus": "engine-note",
+    "text": "“Conditions apply.”",
+    "vo": "Oh, there's a line. Conditions apply, see our Terms. I'm not reading the Terms."
+   },
+   {
+    "show": "before",
+    "text": "Back to the app.",
+    "vo": "So I go back to Booking.com, tick pets allowed, and book there. And the park pays commission on a guest who wanted them."
+   },
+   {
+    "show": "after",
+    "focus": "dogs",
+    "text": "Dogs welcome. Up top.",
+    "vo": "Here's the fix. Dogs welcome, on the first photo, with how many cabins."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "tap": true,
+    "text": "Two adults, one dog.",
+    "vo": "Add the dog in the booking, see the rules in one line, and you're done."
+   },
+   {
+    "show": "end",
+    "text": "",
+    "vo": "Does your site answer the question people actually ask? Get a free review at pryce digital dot com."
+   }
+  ]
+ }
+}
