@@ -21,6 +21,7 @@ import argparse
 import json
 import os
 import sys
+import time
 from pathlib import Path
 from typing import Any, Callable
 
@@ -51,12 +52,21 @@ def _default_post(url: str, payload: dict, timeout: float) -> tuple[int, Any]:
 
 
 class Bot:
-    def __init__(self, token: str, post: Callable[[str, dict, float], tuple[int, Any]] = _default_post):
+    def __init__(self, token: str, post: Callable[[str, dict, float], tuple[int, Any]] = _default_post,
+                 sleep: Callable[[float], None] = time.sleep):
         self.token = token
         self._post = post
+        self._sleep = sleep
 
     def call(self, method: str, payload: dict, timeout: float = 30) -> Any:
-        status, body = self._post(f"{API}/bot{self.token}/{method}", payload, timeout)
+        # Telegram allows about one message a second per chat. When it says "slow down" (429),
+        # wait as long as it asks and try again, so a long batch always arrives whole.
+        for _ in range(8):
+            status, body = self._post(f"{API}/bot{self.token}/{method}", payload, timeout)
+            if status != 429:
+                break
+            wait = (body.get("parameters") or {}).get("retry_after", 5)
+            self._sleep(min(float(wait), 60) + 0.5)
         if status != 200 or not body.get("ok"):
             desc = str(body.get("description", ""))[:300].replace(self.token, "***")
             raise TelegramError(f"Telegram {method}: HTTP {status} {desc}")
