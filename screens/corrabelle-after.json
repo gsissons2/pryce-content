@@ -1,0 +1,114 @@
+{
+ "business": "Corrabelle Pizza",
+ "state": "after",
+ "theme": {
+  "bg": "#FBF7F1",
+  "ink": "#2A1F1A",
+  "muted": "#6E625A",
+  "accent": "#B4361E",
+  "line": "#E8DFD3",
+  "display": "Fraunces"
+ },
+ "blocks": [
+  {
+   "type": "photoOverlay",
+   "id": "photo-header",
+   "height": 196,
+   "photo": "cafe/pizza-table.jpg",
+   "pos": "center 60%",
+   "shade": "linear-gradient(180deg, rgba(20,14,10,0.70) 0%, rgba(20,14,10,0.10) 55%, rgba(20,14,10,0.55) 100%)",
+   "blocks": [
+    {
+     "type": "status",
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "header",
+     "height": 52,
+     "logo": "Corrabelle Pizza",
+     "logoFont": "Fraunces",
+     "logoWeight": 600,
+     "logoSize": 22,
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "spacer"
+    },
+    {
+     "type": "caption",
+     "text": "Wood-fired pizza · Yarraville"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "padding": "16px 20px 0",
+   "gap": 14,
+   "blocks": [
+    {
+     "type": "openRow",
+     "pill": "Open tonight",
+     "pillBg": "#F6E3DC",
+     "dot": "#2E9E5B",
+     "sub": "Pickup and dine-in"
+    },
+    {
+     "type": "group",
+     "gap": 8,
+     "blocks": [
+      {
+       "type": "h1",
+       "id": "answer",
+       "text": "Gluten free? Yes, every pizza.",
+       "size": 28,
+       "weight": 600
+      },
+      {
+       "type": "para",
+       "text": "GF gluten-free base · V vegetarian · VG vegan cheese",
+       "size": 13
+      }
+     ]
+    },
+    {
+     "type": "menuList",
+     "id": "menu",
+     "title": "Tonight’s pizzas",
+     "link": "Full menu",
+     "items": [
+      [
+       "Margherita",
+       "V · GF"
+      ],
+      [
+       "Diavola",
+       "GF"
+      ],
+      [
+       "Funghi",
+       "V · VG · GF"
+      ],
+      [
+       "Marinara",
+       "VG · GF"
+      ],
+      [
+       "Salsiccia",
+       "GF"
+      ]
+     ]
+    },
+    {
+     "type": "button",
+     "id": "call",
+     "text": "Call to order 0491 570 006",
+     "bg": "#B4361E"
+    },
+    {
+     "type": "map",
+     "title": "Find us"
+    }
+   ]
+  }
+ ]
+}
