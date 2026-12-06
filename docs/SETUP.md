@@ -65,6 +65,19 @@ Every 60 days: redo steps 5, 6 and 7. Self-serve LinkedIn tokens cannot be refre
 4. **[Graham]** Run Token check. You want four identity lines (Instagram, LinkedIn, TikTok, YouTube) and no warnings.
 5. **[Graham]** First real post: merge a spec scheduled 30 minutes ahead for one platform and watch the next Publish runs. The spec file gets a `published` entry with the link.
 
+## F. Telegram approvals (about 5 minutes)
+
+Each weekly batch arrives in Telegram as photo albums with **Approve all** and **Hold** buttons. Approve merges the PR, which is the same approval as merging on GitHub. Only your chat can approve.
+
+1. **[Graham]** In Telegram, open **@BotFather**, send `/newbot`, give it a name (for example `Pryce Posts`) and a username ending in `bot`. BotFather replies with a token.
+2. **[Graham]** In GitHub, Settings, Secrets and variables, Actions, New repository secret: name `TELEGRAM_BOT_TOKEN`, value the token.
+3. **[Graham]** In Telegram, open your new bot and send it `/start`.
+4. Within 10 minutes the bot replies with your chat id (or run **Telegram approvals** from the Actions tab to make it reply now).
+5. **[Graham]** Add a second secret: `TELEGRAM_CHAT_ID`, value that number.
+6. Done. The next batch is sent to you as soon as it renders. Send `/pending` to the bot at any time to see batches still waiting.
+
+Taps are picked up every 10 minutes, so an approval can take up to 10 minutes (sometimes 20 when GitHub is busy) to show as merged.
+
 ## All secrets and variables
 
 | Name | Type | What |
@@ -79,5 +92,7 @@ Every 60 days: redo steps 5, 6 and 7. Self-serve LinkedIn tokens cannot be refre
 | `LINKEDIN_TOKEN_EXPIRES` | variable | LinkedIn token expiry, `YYYY-MM-DD` |
 | `ZERNIO_TIKTOK_PRIVACY` | variable, optional | TikTok privacy level, default `PUBLIC_TO_EVERYONE` |
 | `IG_REELS_UPLOAD` | variable, optional | `url` to always send Reels by link instead of direct upload |
+| `TELEGRAM_BOT_TOKEN` | secret | Telegram bot token from @BotFather |
+| `TELEGRAM_CHAT_ID` | secret | your Telegram chat id (the bot tells you) |
 
 The workflows use GitHub's built-in token for everything inside the repo, so there is no GitHub token to create.

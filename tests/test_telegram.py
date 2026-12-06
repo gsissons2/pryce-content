@@ -1,0 +1,104 @@
+import unittest
+
+from publish import telegram
+
+
+class FakeBot(telegram.Bot):
+    def __init__(self, updates=None):
+        self.calls = []
+        self.updates = updates or []
+        super().__init__("123:SECRET", post=self._post)
+
+    def _post(self, url, payload, timeout):
+        method = url.rsplit("/", 1)[1]
+        self.calls.append((method, payload))
+        if method == "getUpdates":
+            return 200, {"ok": True, "result": [] if "offset" in payload else self.updates}
+        return 200, {"ok": True, "result": {}}
+
+    def methods(self):
+        return [m for m, _ in self.calls]
+
+
+class FakeGitHub:
+    def __init__(self, state="success", merged=False, open_=True):
+        self.state, self.merged_flag, self.open_ = state, merged, open_
+        self.merged, self.comments = [], []
+
+    def pr(self, n):
+        return {"merged": self.merged_flag, "state": "open" if self.open_ else "closed", "head": {"sha": "abc"}}
+
+    def preview_state(self, sha):
+        return self.state
+
+    def merge(self, n, sha):
+        self.merged.append((n, sha))
+
+    def comment(self, n, body):
+        self.comments.append(n)
+
+    def open_prs(self):
+        return [{"number": 7, "title": "Posts", "html_url": "https://x/7", "user": {"login": "a"}}]
+
+
+def tap(data, chat=42):
+    return {"update_id": 5, "callback_query": {"id": "cb", "data": data, "message": {"chat": {"id": chat}}}}
+
+
+class TestNotify(unittest.TestCase):
+    def test_album_and_buttons(self):
+        bot = FakeBot()
+        summary = {"posts": [
+            {"id": "a", "format": "stat-carousel", "status": "PASS", "schedule": {"instagram": "2026-12-08T08:00"},
+             "caption": "hi", "images": ["https://i/1.jpg", "https://i/2.jpg"], "video": ""},
+            {"id": "b", "format": "stat-video", "status": "PASS", "schedule": {}, "caption": "",
+             "images": ["https://i/c.jpg"], "video": "https://i/v.mp4"}]}
+        telegram.notify(bot, "42", 9, summary, "https://github.com/r/pull/9")
+        self.assertEqual(bot.methods(), ["sendMessage", "sendMediaGroup", "sendPhoto", "sendMessage"])
+        kb = bot.calls[-1][1]["reply_markup"]["inline_keyboard"]
+        self.assertEqual(kb[0][0]["callback_data"], "approve:9")
+
+    def test_failed_batch_has_no_approve_button(self):
+        bot = FakeBot()
+        telegram.notify(bot, "42", 9, {"posts": [{"id": "a", "status": "FAIL", "images": []}]}, "u")
+        kb = bot.calls[-1][1]["reply_markup"]["inline_keyboard"]
+        self.assertNotIn("approve:9", str(kb))
+
+
+class TestPoll(unittest.TestCase):
+    def test_approve_merges(self):
+        bot, gh = FakeBot([tap("approve:9")]), FakeGitHub()
+        telegram.poll(bot, gh, "42")
+        self.assertEqual(gh.merged, [(9, "abc")])
+        self.assertEqual(bot.calls[-1], ("getUpdates", {"offset": 6, "timeout": 0}))
+
+    def test_other_chat_cannot_approve(self):
+        bot, gh = FakeBot([tap("approve:9", chat=99)]), FakeGitHub()
+        telegram.poll(bot, gh, "42")
+        self.assertEqual(gh.merged, [])
+
+    def test_failed_checks_block_merge(self):
+        bot, gh = FakeBot([tap("approve:9")]), FakeGitHub(state="failure")
+        telegram.poll(bot, gh, "42")
+        self.assertEqual(gh.merged, [])
+        self.assertIn("can't be approved", str(bot.calls))
+
+    def test_hold_does_not_merge(self):
+        bot, gh = FakeBot([tap("hold:9")]), FakeGitHub()
+        telegram.poll(bot, gh, "42")
+        self.assertEqual(gh.merged, [])
+
+    def test_setup_mode_replies_with_chat_id(self):
+        bot = FakeBot([{"update_id": 1, "message": {"chat": {"id": 555}, "text": "/start"}}])
+        telegram.poll(bot, None, None)
+        self.assertIn("555", bot.calls[1][1]["text"])
+
+    def test_token_never_in_errors(self):
+        bot = telegram.Bot("123:SECRET", post=lambda u, p, t: (401, {"ok": False, "description": "bad 123:SECRET"}))
+        with self.assertRaises(telegram.TelegramError) as e:
+            bot.call("getMe", {})
+        self.assertNotIn("SECRET", str(e.exception))
+
+
+if __name__ == "__main__":
+    unittest.main()
