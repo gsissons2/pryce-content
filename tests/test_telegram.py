@@ -37,6 +37,9 @@ class FakeGitHub:
     def comment(self, n, body):
         self.comments.append(n)
 
+    def preview_summary(self, n):
+        return {"posts": [{"id": "a", "status": "PASS", "images": ["https://i/1.jpg"], "caption": "hi"}]}
+
     def open_prs(self):
         return [{"number": 7, "title": "Posts", "html_url": "https://x/7", "user": {"login": "a"}}]
 
@@ -54,15 +57,23 @@ class TestNotify(unittest.TestCase):
             {"id": "b", "format": "stat-video", "status": "PASS", "schedule": {}, "caption": "",
              "images": ["https://i/c.jpg"], "video": "https://i/v.mp4"}]}
         telegram.notify(bot, "42", 9, summary, "https://github.com/r/pull/9")
-        self.assertEqual(bot.methods(), ["sendMessage", "sendMediaGroup", "sendPhoto", "sendMessage"])
+        self.assertEqual(bot.methods(), ["sendMessage", "sendMediaGroup", "sendMessage", "sendVideo", "sendMessage"])
         kb = bot.calls[-1][1]["reply_markup"]["inline_keyboard"]
         self.assertEqual(kb[0][0]["callback_data"], "approve:9")
 
     def test_failed_batch_has_no_approve_button(self):
         bot = FakeBot()
         telegram.notify(bot, "42", 9, {"posts": [{"id": "a", "status": "FAIL", "images": []}]}, "u")
-        kb = bot.calls[-1][1]["reply_markup"]["inline_keyboard"]
-        self.assertNotIn("approve:9", str(kb))
+        self.assertNotIn("approve:9", str(bot.calls[-1][1]))
+
+    def test_each_platform_caption_shown(self):
+        bot = FakeBot()
+        post = {"id": "a", "status": "PASS", "images": ["https://i/1.jpg"],
+                "captions": {"instagram": "same", "tiktok": "same", "linkedin": "longer one"}}
+        telegram.notify(bot, "42", 9, {"posts": [post]})
+        texts = [p.get("text", "") for m, p in bot.calls if m == "sendMessage"]
+        self.assertTrue(any(t.startswith("Instagram / TikTok caption") for t in texts))
+        self.assertTrue(any(t.startswith("LinkedIn caption") and "longer one" in t for t in texts))
 
 
 class TestPoll(unittest.TestCase):
@@ -87,6 +98,12 @@ class TestPoll(unittest.TestCase):
         bot, gh = FakeBot([tap("hold:9")]), FakeGitHub()
         telegram.poll(bot, gh, "42")
         self.assertEqual(gh.merged, [])
+
+    def test_pending_resends_full_batch(self):
+        bot = FakeBot([{"update_id": 1, "message": {"chat": {"id": 42}, "text": "/pending"}}])
+        telegram.poll(bot, FakeGitHub(), "42")
+        self.assertIn("sendPhoto", bot.methods())
+        self.assertIn("approve:7", str(bot.calls))
 
     def test_setup_mode_replies_with_chat_id(self):
         bot = FakeBot([{"update_id": 1, "message": {"chat": {"id": 555}, "text": "/start"}}])
