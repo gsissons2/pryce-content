@@ -37,6 +37,9 @@ class FakeGitHub:
     def comment(self, n, body):
         self.comments.append(n)
 
+    def feedback_issue(self):
+        return 12
+
     def preview_summary(self, n):
         return {"posts": [{"id": "a", "status": "PASS", "images": ["https://i/1.jpg"], "caption": "hi"}]}
 
@@ -104,6 +107,15 @@ class TestPoll(unittest.TestCase):
         telegram.poll(bot, FakeGitHub(), "42")
         self.assertIn("sendPhoto", bot.methods())
         self.assertIn("approve:7", str(bot.calls))
+
+    def test_reply_to_post_saved_as_feedback(self):
+        msg = {"chat": {"id": 42}, "text": "Make the hook bigger",
+               "reply_to_message": {"caption": "2026-12-08-pennycress-house (redesign-carousel)\nInstagram: x"}}
+        bot, gh = FakeBot([{"update_id": 1, "message": msg}]), FakeGitHub()
+        telegram.poll(bot, gh, "42")
+        self.assertEqual(gh.comments, [12])
+        self.assertIn("2026-12-08-pennycress-house", bot.calls[1][1]["text"])
+        self.assertEqual(gh.merged, [])
 
     def test_setup_mode_replies_with_chat_id(self):
         bot = FakeBot([{"update_id": 1, "message": {"chat": {"id": 555}, "text": "/start"}}])
