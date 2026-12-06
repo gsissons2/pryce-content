@@ -29,6 +29,7 @@ import requests
 
 API = "https://api.telegram.org"
 GITHUB = "https://api.github.com"
+FEEDBACK_LABEL = "content-feedback"
 MEDIA_RAW = "https://raw.githubusercontent.com/gsissons2/pryce-content/media/"
 PREVIEW_CHECK = "preview"  # job name in render-preview.yml
 
@@ -110,6 +111,17 @@ class GitHub:
             return r.json()
         except ValueError:
             return None
+
+    def feedback_issue(self) -> int:
+        """The open "Content feedback" issue, created the first time it's needed."""
+        for issue in self._get(f"/repos/{self.repo}/issues?state=open&labels={FEEDBACK_LABEL}&per_page=10"):
+            return issue["number"]
+        r = self.s.post(f"{GITHUB}/repos/{self.repo}/issues", timeout=30, json={
+            "title": "Content feedback (from Telegram)", "labels": [FEEDBACK_LABEL],
+            "body": "Graham's notes on posts, sent to the Telegram bot. Read these before making the next batch, "
+                    "and close this issue once everything here has been dealt with (a new one opens next time)."})
+        r.raise_for_status()
+        return r.json()["number"]
 
     def merge(self, n: int, sha: str) -> None:
         r = self.s.put(f"{GITHUB}/repos/{self.repo}/pulls/{n}/merge",
@@ -238,8 +250,12 @@ def handle(update: dict, bot: Bot, gh: GitHub, chat_id: str) -> None:
         return
     if msg:
         from_chat = str(msg.get("chat", {}).get("id", ""))
-        text = (msg.get("text") or "").strip().lower()
+        raw = (msg.get("text") or "").strip()
+        text = raw.lower()
         if from_chat != chat_id:
+            return
+        if raw and not raw.startswith("/"):
+            save_feedback(bot, gh, chat_id, msg, raw)
             return
         if text.startswith("/pending"):
             prs = [p for p in gh.open_prs() if p.get("user", {}).get("login") != "dependabot[bot]"]
@@ -253,6 +269,26 @@ def handle(update: dict, bot: Bot, gh: GitHub, chat_id: str) -> None:
                     bot.call("sendMessage", {"chat_id": chat_id, "text": (
                         f"Batch #{p['number']} ({p['title']}) has no previews yet. They're probably still "
                         "rendering, so try /pending again in a few minutes.")})
+
+
+def _post_id(msg: dict) -> str:
+    """The post a reply is about: the first word of the bot message it replies to, if it's a post id."""
+    replied = msg.get("reply_to_message") or {}
+    first = ((replied.get("caption") or replied.get("text") or "").split() or [""])[0]
+    return first if first[:4].isdigit() and "-" in first else ""
+
+
+def save_feedback(bot: Bot, gh: GitHub, chat_id: str, msg: dict, text: str) -> None:
+    post = _post_id(msg)
+    about = f"On `{post}`" if post else "General"
+    try:
+        n = gh.feedback_issue()
+        gh.comment(n, f"{about}:\n\n> " + text.replace("\n", "\n> "))
+        reply = (f"Saved your note on {post}." if post else "Saved your note.") + \
+            " It'll be used when the next batch is made."
+    except (requests.RequestException, KeyError) as e:
+        reply = f"Couldn't save that note ({type(e).__name__}). Please send it again later."
+    bot.call("sendMessage", {"chat_id": chat_id, "text": reply})
 
 
 def poll(bot: Bot, gh: GitHub | None, chat_id: str | None) -> int:

@@ -110,3 +110,8 @@ GitHub runs scheduled jobs only every few hours on busy days, and Publish drops 
 6. Save, then use Test run. A 204 response means it worked, and a Tick run appears under the Actions tab.
 
 Put a reminder in your calendar for 11 months' time to renew the token and paste the new one into the cron-job.org header.
+
+
+## H. Feedback from Telegram
+
+Any plain message Graham sends the bot (not a /command) is saved as a comment on the open GitHub issue labelled `content-feedback`, titled "Content feedback (from Telegram)". If he replies to a post's preview, the comment names that post. Whoever makes the next batch reads that issue first, applies the notes, and closes it.
