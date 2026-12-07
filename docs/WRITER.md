@@ -17,7 +17,7 @@ This is the instruction file for the weekly writing run (a scheduled Claude task
 
 | Per week | What | Becomes |
 |---|---|---|
-| 4 | Concept redesigns (fictional business) | 4 `redesign-carousel` + 4 `story-video` |
+| 4 | Redesigns (invented business) | 4 `redesign-carousel` + 4 `story-video` |
 | 3 | Data posts from the study | 3 `stat-carousel` (no video) |
 
 That is 7 carousels and 4 videos a week. Videos are `story-video` only (Graham, 7 Dec 2026): do not write `redesign-video` or `stat-video` any more, they are too fast to read and have no voice. Put the 4 videos on Mon, Tue, Thu, Sat. Daily slots (Melbourne time):
@@ -43,7 +43,9 @@ The video for each redesign is a `story-video` (spec in `docs/FORMATS.md`), usin
 - The voice is Emma on Eleven v4 (the code default). Don't set `data.voice` in weekly specs.
 - No "concept", "fictional" or "not a client project" wording anywhere, the same as the carousel.
 
-## Concept redesigns
+## Redesigns
+
+- Every new spec has `"design": 2` (see `docs/FORMATS.md`). A redesign carousel then has 6 slides and needs 6 alt texts, and needs `data.closeup` naming the before problem and after fix that make the most obvious picture when magnified.
 
 - The business is invented. Before using a name, web search it with "Australia" and the trade. If a real business uses it, pick another. Never use the name of any real hotel, restaurant, venue or trade business.
 - Use only industries the block kit supports (see `docs/BLOCKS.md`): cafes, bakeries, restaurants (the cafe kit), plumbers, electricians, other trades (the trades kit), motels, B&Bs, caravan parks, small hotels (the booking kit). For a new industry, write it in the PR body under "Needs a new kit" instead of forcing it.
@@ -63,7 +65,7 @@ The video for each redesign is a `story-video` (spec in `docs/FORMATS.md`), usin
 - Every number comes from `data/lighthouse-2026.json`. The render fails if a number is not in it. Put the source line in `sources`.
 - Respect the caveats in `data/README.md`: lab test wording, medians, groups of 80 plus.
 - Good angles: one industry against the median, platform comparisons, the lab vs real-visitor gap, how many sites take over 4 or 10 seconds, best and worst industries, a state comparison, page weight.
-- One idea per post. The first slide carries the hook number. Last slide is the call to action.
+- One idea per post. With `"design": 2` the cover is `data.hook` on a full blue slide, so write the hook as a question or tension the number answers, and add one alt text for the cover. The first slide in `data.slides` carries the hook number. Last slide is the call to action.
 
 ## Words
 

@@ -26,10 +26,76 @@
       <div class="list">${items.map((it, i) => `<div class="item"><span class="n mart">${String(i + 1).padStart(2, "0")}</span><div class="t"><span class="tt" data-max-lines="2">${esc(it.title)}</span><span class="tb" data-max-lines="3">${esc(it.body)}</span></div></div>`).join("")}</div></div>`;
   }
 
+  // ---------- design 2 (Dec 2026) ----------
+  const keep = t => esc(t).replace(/(\S+-\S+)/g, '<span style="white-space:nowrap">$1</span>');
+  const isV2 = spec => ((spec && spec.design) || 1) >= 2;
+  const cls = (extra) => `slide v2${extra ? " " + extra : ""}`;
+  const pick = (items, k) => items[Math.min(Math.max(k || 0, 0), items.length - 1)];
+  function closeup(d) {
+    const c = d.closeup || {};
+    return { b: pick(d.before.items, c.before), a: pick(d.after.items, c.after), title: c.title };
+  }
+  function ctaSlide(c, num, total, footL) {
+    return `<div class="${cls("band")}">${head(num, total)}<div class="cta"><div class="t"><span class="kick mono">${esc(c.kicker)}</span><h2 class="mart" data-max-lines="3" style="font-size:92px">${esc(c.headline)}</h2><p class="sub" data-max-lines="2" style="font-size:38px">${esc(c.sub)}</p></div>
+      <div class="card"><span class="mono">${esc(c.label)}</span><span class="u mart">${esc(c.url)}</span></div></div>${foot(footL, "prycedigital.com")}</div>`;
+  }
+  function redesignV2(d, i) {
+    const total = 6;
+    if (i === 1) return `<div class="${cls("start")}">${head(1, total)}
+      <div class="hook2"><span class="kick mono">${esc(d.kicker || "Homepage redesign")}</span><h1 class="mart" data-max-lines="3">${keep(d.hook)}</h1><p class="sub" data-max-lines="2">${esc(d.hookSub)}</p></div>
+      <div class="pair"><div class="p b"><span class="chip b">Before</span>${phone("ph0", d.before.screen, 0.92)}</div><div class="p a"><span class="chip a">After</span>${phone("ph1", d.after.screen, 0.92)}</div></div></div>`;
+    if (i === 2 || i === 3) {
+      const side = i === 2 ? d.before : d.after;
+      return `<div class="${cls(i === 2 ? "warn" : "")}">${head(i, total)}<div class="mid">${phone("ph", side.screen, 1.1)}${callouts(i === 2 ? "Before · what’s wrong" : "After · what changed", side.title, side.items)}</div>${foot(d.business || LABEL, "Swipe →")}</div>`;
+    }
+    if (i === 4) {
+      const c = closeup(d);
+      if (!d.closeup) (window.__checks || []).push({ level: "warn", msg: "No data.closeup: pick the before problem and after fix for the Up close slide" });
+      return `<div class="${cls()}">${head(4, total)}<div class="close"><div style="display:flex;flex-direction:column;gap:18px"><span class="kick mono">Up close</span><h2 class="mart" data-max-lines="2">${esc(c.title || "The change that matters most")}</h2></div>
+        <div class="panel" style="--tone:var(--warn)"><div class="crop" id="cb"></div><div class="cap"><span class="mono">Before</span><span class="tt" data-max-lines="1">${esc(c.b.title)}</span></div></div>
+        <div class="panel" style="--tone:var(--acc)"><div class="crop" id="ca"></div><div class="cap"><span class="mono">After</span><span class="tt" data-max-lines="1">${esc(c.a.title)}</span></div></div>
+        </div>${foot(d.business || LABEL, "Swipe →")}</div>`;
+    }
+    if (i === 5) return `<div class="${cls()}">${head(5, total)}<div class="sbs">
+      <div class="c"><div class="lbl"><span class="mono" style="color:var(--warn)">Before</span><span class="stat" data-max-lines="2">${esc(d.before.stat)}</span></div>${phone("ph0", d.before.screen, 0.98)}</div>
+      <div class="c"><div class="lbl"><span class="mono" style="color:var(--acc)">After</span><span class="stat" data-max-lines="2">${esc(d.after.stat)}</span></div>${phone("ph1", d.after.screen, 0.98)}</div>
+      </div>${foot(d.business || LABEL, "Swipe →")}</div>`;
+    const c = typeof d.cta === "object" ? d.cta : CTA[d.cta || "review"];
+    return ctaSlide(c, 6, total, LABEL);
+  }
+
+  // zoomed crop of one block of a phone screen, centred, clamped to the screen
+  function placeCrops(cropMap, d, checks) {
+    const jobs = [];
+    for (const [id, c] of Object.entries(cropMap)) {
+      const box = document.getElementById(id); if (!box) continue;
+      box.innerHTML = `<div class="inner">${renderScreen(d[c.screen].screen)}</div>`;
+      const inner = box.firstChild, scr = inner.firstChild;
+      const el = scr.querySelector(`[data-block="${CSS.escape(c.mark || "")}"]`);
+      if (!el) { checks.push({ level: "error", msg: `Up close: no block "${c.mark}" in the ${c.screen} screen` }); continue; }
+      const sr = scr.getBoundingClientRect(), r = el.getBoundingClientRect();
+      const bw = box.clientWidth;
+      // the block plus a little of the screen around it, kept inside the screen
+      const x0 = Math.max(0, r.left - sr.left - 18), x1 = Math.min(390, r.right - sr.left + 18);
+      const y0 = Math.max(0, r.top - sr.top - 8), y1 = Math.min(844, r.bottom - sr.top + 8);
+      jobs.push({ box, inner, bw, x: x0, y: y0, w: x1 - x0, h: y1 - y0 });
+    }
+    // each window shows exactly its block, as wide as the panel; if both won't fit, shrink both evenly
+    const budget = 680;
+    for (const j of jobs) j.k = Math.min(j.bw / j.w, 2.6);
+    const sum = jobs.reduce((t, j) => t + j.h * j.k, 0), f = Math.min(1, budget / Math.max(sum, 1));
+    for (const j of jobs) {
+      const k = j.k * f, W = Math.round(j.w * k), H = Math.round(j.h * k);
+      j.box.style.width = `${W}px`; j.box.style.height = `${H}px`;
+      j.inner.style.transform = `translate(${-j.x * k}px,${-j.y * k}px) scale(${k})`;
+    }
+  }
+
   const FORMATS = {
     "redesign-carousel": {
-      count: () => 5,
-      slide(d, i) {
+      count: (d, spec) => isV2(spec) ? 6 : 5,
+      slide(d, i, spec) {
+        if (isV2(spec)) return redesignV2(d, i);
         const total = 5;
         if (i === 1) return `<div class="slide start">${head(1, total)}
           <div class="hook"><span class="kick mono">Redesign</span><h1 class="mart" data-max-lines="3">${esc(d.hook)}</h1><p class="sub" data-max-lines="2">${esc(d.hookSub)}</p></div>
@@ -50,6 +116,11 @@
         if (i === 2) return { ph: d.before.items };
         if (i === 3) return { ph: d.after.items };
         return {};
+      },
+      crops(d, i, spec) {
+        if (!isV2(spec) || i !== 4) return {};
+        const c = closeup(d);
+        return { cb: { screen: "before", mark: c.b.mark }, ca: { screen: "after", mark: c.a.mark } };
       },
       needsLabel: false
     }
@@ -90,9 +161,11 @@
     list: d => `<div style="display:flex;flex-direction:column;gap:56px"><div style="display:flex;flex-direction:column;gap:24px"><span class="kick mono" style="font-size:26px">${esc(d.kicker)}</span><h2 class="mart" data-max-lines="3" style="font-size:${d.size || 96}px;line-height:.95;letter-spacing:-.04em">${esc(d.title)}</h2></div>
       <div style="display:flex;flex-direction:column">${d.items.map((it, i) => `<div style="display:grid;grid-template-columns:160px minmax(0,1fr);gap:24px;padding:36px 0;border-top:1px solid var(--rule);${i === d.items.length - 1 ? "border-bottom:1px solid var(--rule)" : ""}"><span class="mart" style="font-size:64px;line-height:1;color:var(--acc)">${String(i + 1).padStart(2, "0")}</span><div style="display:flex;flex-direction:column;gap:10px"><span data-max-lines="2" style="font-size:44px;font-weight:600;line-height:1.15">${esc(it.title)}</span><span data-max-lines="3" style="font-size:32px;line-height:1.3;color:var(--soft)">${esc(it.body)}</span></div></div>`).join("")}</div></div>`
   };
+  const statCover = d => !!d.hook;
   FORMATS["stat-carousel"] = {
-    count: d => d.slides.length,
-    slide(d, i) {
+    count: (d, spec) => d.slides.length + (isV2(spec) && statCover(d) ? 1 : 0),
+    slide(d, i, spec) {
+      if (isV2(spec)) return statV2(d, i);
       const total = d.slides.length, sl = d.slides[i - 1], last = i === total;
       if (sl.type === "cta") {
         const c = typeof sl.cta === "object" ? sl.cta : CTA[sl.cta || "review"];
@@ -106,8 +179,39 @@
     needsLabel: false
   };
 
+  const hookPx = t => { const n = String(t).length; return n <= 22 ? 128 : n <= 34 ? 112 : n <= 48 ? 96 : 84; };
+  function statV2(d, i) {
+    const off = statCover(d) ? 1 : 0, total = d.slides.length + off;
+    if (off && i === 1) return `<div class="${cls("band")}">${head(1, total)}
+      <div style="display:flex;flex-direction:column;gap:44px"><span class="kick mono" style="font-size:26px">${esc(d.coverKicker || "From our study")}</span>
+      <h1 class="mart" data-max-lines="5" style="font-size:${hookPx(d.hook)}px;line-height:.94;letter-spacing:-.05em">${keep(d.hook)}</h1>
+      ${d.hookSub ? `<p data-max-lines="3" style="font-size:40px;line-height:1.28;color:var(--soft);max-width:880px;text-wrap:pretty">${esc(d.hookSub)}</p>` : ""}</div>
+      ${foot(d.footer || "", "Swipe →")}</div>`;
+    const n = i - off, sl = d.slides[n - 1], last = i === total;
+    // blue bands: the cover, the first statement without facts, and the CTA unless the slide before it is blue
+    const firstStmt = d.slides.findIndex(x => x.type === "statement" && !x.facts) + 1;
+    const isBand = k => (off && k === 0) || (k + 1 - off === firstStmt && firstStmt > 0);
+    if (sl.type === "cta") {
+      const c = typeof sl.cta === "object" ? sl.cta : CTA[sl.cta || "review"];
+      const html = ctaSlide(c, i, total, sl.foot || d.footer || "");
+      return isBand(i - 2) ? html.replace('slide v2 band', 'slide v2') : html;
+    }
+    let body;
+    if (sl.type === "percent") {
+      const on = Math.round(parseFloat(sl.value));
+      body = `<div style="display:flex;flex-direction:column;gap:48px"><span class="kick mono" style="font-size:26px">${esc(sl.kicker)}</span>
+        <h2 class="mart" data-max-lines="1" style="white-space:nowrap;font-size:${big(sl.value, 300)}px;line-height:.86;letter-spacing:-.05em;color:var(--acc)">${esc(sl.value)}</h2>
+        <p data-max-lines="3" style="max-width:880px;font-size:54px;line-height:1.2;color:var(--fg);text-wrap:pretty">${esc(sl.body)}</p>
+        <div class="g100">${Array.from({ length: 100 }, (_, k) => `<span class="${k < on ? "on" : ""}"></span>`).join("")}</div>
+        <span class="mono" style="font-size:22px;letter-spacing:.14em;color:var(--dim)">Each square is 1% of sites</span></div>`;
+    } else if (STAT[sl.type]) body = STAT[sl.type](sl);
+    else { body = `<p>Unknown slide type ${esc(sl.type)}</p>`; (window.__checks || []).push({ level: "error", msg: `Unknown stat slide type ${sl.type}` }); }
+    const band = isBand(i - 1) ? "band" : "";
+    return `<div class="${cls(band)}">${head(i, total)}<div class="mid" style="display:block">${body}</div>${foot(sl.foot || d.footer || "", last ? "prycedigital.com" : "Swipe →")}</div>`;
+  }
+
   window.FORMATS = FORMATS;
-  window.KIT = { phone, placeMarkers, runChecks, waitImages, checkFonts, esc, CTA, LABEL };
+  window.KIT = { phone, placeMarkers, placeCrops, isV2, runChecks, waitImages, checkFonts, esc, CTA, LABEL };
 
   // ---------- markers ----------
   function placeMarkers(markMap, checks) {
@@ -171,15 +275,17 @@
     });
     const sr = slide.getBoundingClientRect();
     slide.querySelectorAll("h1,h2,p,span").forEach(el => {
-      if (el.closest(".bezel") || !el.textContent.trim()) return;
+      if (el.closest(".bezel,.crop") || !el.textContent.trim()) return;
       const r = el.getBoundingClientRect();
       if (r.width && (r.right > sr.right - 86 || r.left < sr.left + 86)) checks.push({ level: "error", msg: `Runs past the margin: "${el.textContent.trim().slice(0, 40)}"` });
     });
-    const foot = slide.querySelector(".s-foot"), mid = slide.querySelector(".mid,.sbs,.cta");
+    const foot = slide.querySelector(".s-foot"), mid = slide.querySelector(".mid,.sbs,.cta,.close");
     if (foot && mid && mid.getBoundingClientRect().bottom > foot.getBoundingClientRect().top - 24)
       checks.push({ level: "error", msg: "Content runs into the footer" });
     const hb = slide.querySelector(".hook");
     if (hb && hb.getBoundingClientRect().bottom > 760) checks.push({ level: "error", msg: "Hook text is too tall, phone would be hidden" });
+    const h2b = slide.querySelector(".hook2");
+    if (h2b && h2b.getBoundingClientRect().bottom > 610) checks.push({ level: "error", msg: "Hook text is too tall, it would cover the phones" });
     // No "concept / not a client project" label any more (Graham, 8 Dec 2026).
   }
 
@@ -206,12 +312,13 @@
     const fmt = FORMATS[spec.format];
     if (!fmt) return [{ level: "error", msg: `Unknown format ${spec.format}` }];
     const stage = document.getElementById("stage");
-    stage.innerHTML = fmt.slide(spec.data, params.slide);
+    stage.innerHTML = fmt.slide(spec.data, params.slide, spec);
     await checkFonts(checks);
     await waitImages(checks);
     // second pass so layout settles with real fonts
     await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
     placeMarkers(fmt.marks ? fmt.marks(spec.data, params.slide) : {}, checks);
+    if (fmt.crops) placeCrops(fmt.crops(spec.data, params.slide, spec), spec.data, checks);
     runChecks(stage.querySelector(".slide"), fmt.needsLabel, checks);
     return checks;
   };

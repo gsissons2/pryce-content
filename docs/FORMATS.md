@@ -1,5 +1,21 @@
 # Formats
 
+## Design 2 (December 2026): use it for every new spec
+
+Put `"design": 2` at the top level of every new carousel and story-video spec. Specs without it render in the old yellow look, so posts already approved don't change. Design 2 uses the brand blue (Pantone 2905 C, `#8DC8E8`) instead of hazard yellow, amber for problems, and full blue slides for the moments that matter.
+
+`redesign-carousel` with design 2 has **6 slides**, so it needs 6 `alt` texts:
+1. Cover: the hook over two tilted phones, Before (amber chip) and After (blue chip). Optional `data.kicker` (default "Homepage redesign"). Keep the hook to 2 lines, 3 at most.
+2. Before: phone with amber numbered markers and the problems.
+3. After: phone with blue numbered markers and the fixes.
+4. Up close: the single biggest change, magnified. Set `data.closeup: { "before": <index of a before item>, "after": <index of the after item that fixes it>, "title": "optional headline" }` (indexes count from 0, the item must have a `mark`). Pick the pair where the difference is obvious at a glance. Without `closeup` it uses the first item of each side and warns.
+5. Side by side with the two stats.
+6. Call to action on a full blue slide.
+
+`stat-carousel` with design 2 gets a **cover slide** made from `data.hook` (plus optional `data.coverKicker`, default "From our study", and `data.hookSub`), on a full blue slide, so it has one more slide (and alt text) than `data.slides`. Write the hook as a question or a tension that the number then answers; don't put the number on the cover. A `percent` slide becomes a grid of 100 squares. The first `statement` without `facts` goes on a full blue slide. The call to action is blue unless the slide before it is.
+
+`story-video` with design 2 swaps the yellow for the brand blue; nothing else changes.
+
 ## redesign-carousel / redesign-video
 Same `data` for both (see SPEC.md). Carousel: hook, before (numbered problems), after (numbered fixes), side by side, call to action. Video: about 20 seconds, hook, problems one at a time with markers popping on the phone, a wipe to the redesign, fixes one at a time, end card.
 

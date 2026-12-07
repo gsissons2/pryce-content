@@ -19,6 +19,7 @@ Merging a spec into `main` is the approval. The publisher only ever posts specs 
     "youtube": { "title": "Max 100 chars", "description": "Text" },
     "linkedin": "Post text."
   },
+  "design": 2,
   "alt": ["Alt text for slide 1", "..."],
   "sources": ["Only for stat posts: where every number comes from"],
   "data": { "...": "format-specific, see below" },
@@ -26,6 +27,7 @@ Merging a spec into `main` is the approval. The publisher only ever posts specs 
 }
 ```
 
+- `design`: set to 2 on every new spec (see `docs/FORMATS.md`, Design 2). One alt text per slide.
 - `schedule`: one ISO time per platform. A platform that is missing is skipped. YouTube only takes video formats.
 - `published`: written by the publisher, never by hand. Shape: `{ "instagram": { "id": "...", "url": "...", "at": "ISO time" } }`. A platform listed here is never posted again.
 - `failed`: written by the publisher on error, never by hand except to delete it for a retry. Shape: `{ "linkedin": { "at": "...", "error": "...", "history": [ { "at": "...", "error": "..." } ], "gave_up": true } }`. `at` and `error` are the latest failure, `history` has one entry per failure, and `gave_up` appears when it stops. It retries on the next run up to 3 failures, then stops and opens an issue. Errors that retrying cannot fix, or where it cannot tell whether the post went live, give up at once.
@@ -34,7 +36,7 @@ Merging a spec into `main` is the approval. The publisher only ever posts specs 
 
 | format | outputs | platforms |
 |---|---|---|
-| `redesign-carousel` | `slide-01.jpg` to `slide-05.jpg` (1080×1350), `carousel.pdf` | instagram, tiktok (photo post), linkedin (PDF) |
+| `redesign-carousel` | `slide-01.jpg` to `slide-05.jpg`, or to `slide-06.jpg` with `"design": 2` (1080×1350), `carousel.pdf` | instagram, tiktok (photo post), linkedin (PDF) |
 | `stat-carousel` | `slide-NN.jpg` (1080×1350), `carousel.pdf` | instagram, tiktok, linkedin |
 | `redesign-video` | `video.mp4` (1080×1920, H.264, AAC silent track), `cover.jpg` | instagram (Reel), tiktok, youtube (Short), linkedin |
 | `stat-video` | `video.mp4`, `cover.jpg` | instagram, tiktok, youtube, linkedin |

@@ -15,20 +15,20 @@
      background-size:80px 80px;color:#F4F1EA;font-family:Geist,system-ui,sans-serif}
   #v .vh{position:absolute;left:72px;right:72px;top:96px;display:flex;justify-content:space-between;font-size:26px;letter-spacing:.18em;color:#8A867D;white-space:nowrap}
   #v .bar{position:absolute;left:72px;right:72px;top:146px;height:4px;background:rgba(244,241,234,.12)}
-  #v .bar i{display:block;height:4px;background:#EAFF00;width:0}
+  #v .bar i{display:block;height:4px;background:var(--acc);width:0}
   #v .layer{position:absolute;left:0;right:0;opacity:0}
   #v .cap{position:absolute;left:72px;right:72px;top:236px;display:flex;flex-direction:column;gap:18px;opacity:0}
-  #v .cap .k{font-size:30px;letter-spacing:.18em;color:#EAFF00}
+  #v .cap .k{font-size:30px;letter-spacing:.18em;color:var(--acc)}
   #v .cap .h{font-size:76px;line-height:1;letter-spacing:-.04em}
   #v .cap .row{display:flex;gap:28px;align-items:flex-start}
-  #v .cap .n{font-size:64px;line-height:1;color:#EAFF00;flex:none}
+  #v .cap .n{font-size:64px;line-height:1;color:var(--acc);flex:none}
   #v .cap .tt{font-size:56px;font-weight:600;line-height:1.1}
   #v .cap .tb{font-size:38px;line-height:1.3;color:#D9D5CA;margin-top:12px}
   #v .hook{position:absolute;left:72px;right:72px;top:236px}
   #v .hook h1{font-size:96px;line-height:.98;letter-spacing:-.045em}
   #v .hook h1 span{display:inline-block;opacity:0}
   #v .ph{position:absolute;left:50%;top:600px}
-  #v .wipe{position:absolute;top:0;bottom:0;width:6px;background:#EAFF00;box-shadow:0 0 24px rgba(234,255,0,.6);z-index:60;opacity:0}
+  #v .wipe{position:absolute;top:0;bottom:0;width:6px;background:var(--acc);box-shadow:0 0 24px var(--acc);z-index:60;opacity:0}
   #v .end{position:absolute;left:72px;right:72px;top:420px;display:flex;flex-direction:column;gap:56px;opacity:0}
   #v .end h2{font-size:96px;line-height:.98;letter-spacing:-.045em}
   #v .end .sub{font-size:40px;line-height:1.3;color:#D9D5CA}
@@ -138,11 +138,11 @@
         #v .scap span{display:block;font-size:84px;line-height:1.02;letter-spacing:-.04em}
         #v .scap.shook span{font-size:104px;line-height:.98}
         #v .scap em{display:block;font-style:normal;font-size:28px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:22px;color:#8A867D}
-        #v .scap em.after{color:#EAFF00}
+        #v .scap em.after{color:var(--acc)}
         #v #tap{position:absolute;left:0;top:0;width:0;height:0;opacity:0;z-index:80}
         #v #tap i{position:absolute;left:-46px;top:-46px;width:92px;height:92px;border-radius:46px;background:rgba(15,15,15,.38);border:4px solid #fff;box-shadow:0 6px 30px rgba(0,0,0,.45)}
-        #v #tap b{position:absolute;left:-46px;top:-46px;width:92px;height:92px;border-radius:46px;border:4px solid #EAFF00}
-        #v .fring{position:absolute;border:5px solid #EAFF00;border-radius:14px;box-shadow:0 0 0 9999px rgba(11,11,11,.0);opacity:0;pointer-events:none;z-index:50}
+        #v #tap b{position:absolute;left:-46px;top:-46px;width:92px;height:92px;border-radius:46px;border:4px solid var(--acc)}
+        #v .fring{position:absolute;border:5px solid var(--acc);border-radius:14px;box-shadow:0 0 0 9999px rgba(11,11,11,.0);opacity:0;pointer-events:none;z-index:50}
       </style>`;
     return { html, T, duration, coverAt: 1.2, PW, PH, S };
   }
@@ -253,6 +253,7 @@
     else if (spec.format === "story-video") built = buildStory(spec);
     else return { checks: [{ level: "error", msg: `Unknown video format ${spec.format}` }], fps: 30, duration: 0 };
     stage.innerHTML = built.html;
+    stage.classList.toggle("v2", (spec.design || 1) >= 2);
     await window.KIT.checkFonts(checks);
     await window.KIT.waitImages(checks);
     await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));

@@ -35,10 +35,11 @@ def chrome_kwargs():
 
 def slide_count(spec):
     f = spec["format"]
+    v2 = (spec.get("design") or 1) >= 2
     if f == "redesign-carousel":
-        return 5
+        return 6 if v2 else 5
     if f == "stat-carousel":
-        return len(spec["data"]["slides"])
+        return len(spec["data"]["slides"]) + (1 if v2 and spec["data"].get("hook") else 0)
     raise ValueError(f"not a carousel: {f}")
 
 
