@@ -27,9 +27,9 @@ That is 7 carousels and 4 videos a week. Videos are `story-video` only (Graham, 
 | Instagram | 1 a day, 19:00 | 12:30 on video days (Reel) |
 | TikTok | 1 a day, 19:30 (photo post) | 12:45 on video days |
 | YouTube | none | 18:00 on video days (Short) |
-| LinkedIn | Mon, Wed, Fri 08:15 (PDF) | Tue, Thu 08:15 |
+| LinkedIn | paused, schedule nothing | paused, schedule nothing |
 
-LinkedIn caps at 5 posts a week (more cuts reach). Raise video volume only when a new video format is added (see "Formats wanted" below), not by repeating the same video.
+LinkedIn is paused (Graham, 7 Dec 2026) until posting moves to the Pryce Digital company page: no `linkedin` key in any schedule or captions. When it returns, it caps at 5 posts a week (more cuts reach). Raise video volume only when a new video format is added (see "Formats wanted" below), not by repeating the same video.
 
 ## Story videos
 
