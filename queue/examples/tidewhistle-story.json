@@ -18,49 +18,49 @@
    {
     "show": "hook",
     "text": "Bringing the kelpie?",
-    "vo": "Two kids, one kelpie, and I need a cabin."
+    "vo": "[excited] Okay! Two kids, one kelpie... [laughing] and I NEED a cabin."
    },
    {
     "show": "before",
     "focus": "facilities",
     "text": "Dogs? Not a word.",
-    "vo": "Do they take dogs? Barbecue, kayaks. Nothing."
+    "vo": "[curious] Do they take dogs? Barbecue... kayaks... [exasperated] NOTHING."
    },
    {
     "show": "before",
     "focus": "engine-card",
     "tap": true,
     "text": "Adults. Children. No dog.",
-    "vo": "Booking form? Nowhere to put him."
+    "vo": "[frustrated] Booking form? [sigh] Nowhere to put him!"
    },
    {
     "show": "before",
     "focus": "engine-note",
     "text": "“Conditions apply.”",
-    "vo": "Read the Terms? Nah."
+    "vo": "[scoffs] Read the Terms? [dry amusement] Yeah... nah."
    },
    {
     "show": "before",
     "text": "Booked on the app.",
-    "vo": "So I book on Booking.com, and the park pays the commission."
+    "vo": "[resigned] So I book on Booking.com. [pointed] And the park pays the commission."
    },
    {
     "show": "after",
     "focus": "dogs",
     "text": "Dogs welcome. Up top.",
-    "vo": "The fix. Dogs welcome, first photo."
+    "vo": "[upbeat] The fix? Dogs welcome. FIRST photo."
    },
    {
     "show": "after",
     "focus": "booking",
     "tap": true,
     "text": "Two adults, one dog.",
-    "vo": "Dog in the booking. Done."
+    "vo": "[delighted] Dog in the booking... done!"
    },
    {
     "show": "end",
     "text": "",
-    "vo": "Free review at pryce digital dot com."
+    "vo": "[warm] Free review at pryce digital dot com."
    }
   ]
  }

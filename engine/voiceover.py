@@ -11,12 +11,14 @@ import hashlib, json, os, subprocess
 from pathlib import Path
 
 API = "https://api.elevenlabs.io/v1/text-to-speech/{voice}"
-# "Charlie", an Australian English premade voice in the ElevenLabs library. Swap with the
-# ELEVENLABS_VOICE_ID variable (e.g. Graham's own cloned voice) without touching code.
-DEFAULT_VOICE = "IKne3meq5aSn9XLyUdCD"
-DEFAULT_MODEL = "eleven_multilingual_v2"
+# "Emma", an Australian English voice from the ElevenLabs library, on Eleven v4 with [audio tags]
+# in the script for delivery (Graham's pick, 7 Dec 2026). Swap the voice with the ELEVENLABS_VOICE_ID
+# variable (e.g. Graham's own cloned voice) without touching code.
+DEFAULT_VOICE = "56bWURjYFHyYyVf490Dp"
+DEFAULT_MODEL = "eleven_v4"
+DEFAULT_TEMPO = 1.15  # v4 has no speed setting; the finished clip is sped up, pitch kept
 # Plain delivery, not an ad read, but quick: Graham found 1.0 and 1.15 too slow. 1.2 is the API maximum.
-SETTINGS = {"stability": 0.5, "similarity_boost": 0.75, "style": 0.15, "use_speaker_boost": True, "speed": 1.2}
+SETTINGS = {"stability": 0.0, "similarity_boost": 0.75, "style": 0.15, "use_speaker_boost": True, "speed": 1.2}
 
 
 def _secs(path: Path) -> float:
@@ -44,7 +46,9 @@ def synthesize(spec: dict, cache: Path, silent: bool = False):
     tagged = model.startswith(("eleven_v3", "eleven_v4"))
     if tagged:
         settings = {k: settings[k] for k in ("stability", "similarity_boost")}
-    tempo = float(over.get("tempo", 1.0))
+    elif "stability" not in over:
+        settings["stability"] = 0.5  # v2 models get muddy at 0
+    tempo = float(over.get("tempo", DEFAULT_TEMPO if tagged else 1.0))
     cache.mkdir(parents=True, exist_ok=True)
     lines = [(b.get("vo") or "").strip() for b in beats]
     out, checks = [], []
