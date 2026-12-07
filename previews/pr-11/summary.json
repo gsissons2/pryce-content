@@ -1,16 +1,28 @@
 {
   "posts": [
     {
-      "id": "zz-sample-tidewhistle-story",
+      "id": "zz-emma-a-livelier",
       "format": "story-video",
       "status": "PASS",
       "schedule": {},
       "caption": "",
       "captions": {},
       "images": [
-        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-11/zz-sample-tidewhistle-story/cover.jpg?v=b444eaf2f6"
+        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-11/zz-emma-a-livelier/cover.jpg?v=5cccd9badd"
       ],
-      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-11/zz-sample-tidewhistle-story/video.mp4?v=242eba1039"
+      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-11/zz-emma-a-livelier/video.mp4?v=f315bbf28b"
+    },
+    {
+      "id": "zz-emma-b-v4-tags",
+      "format": "story-video",
+      "status": "PASS",
+      "schedule": {},
+      "caption": "",
+      "captions": {},
+      "images": [
+        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-11/zz-emma-b-v4-tags/cover.jpg?v=4aec8648fb"
+      ],
+      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-11/zz-emma-b-v4-tags/video.mp4?v=6071c9df85"
     }
   ]
 }
