@@ -113,7 +113,8 @@ jobs:
           fi
 
       - name: Send the batch to Telegram for approval
-        if: always() && github.event.pull_request.head.repo.full_name == github.repository
+        # Only weekly batches go to Telegram; code PRs (and their test renders) don't.
+        if: always() && github.event.pull_request.head.repo.full_name == github.repository && startsWith(github.head_ref, 'week/')
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
