@@ -122,7 +122,9 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_REELS_UPLOAD: ${{ vars.IG_REELS_UPLOAD }}
-          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          # LinkedIn is off (7 Dec 2026): posts must come from the Pryce Digital company page, not
+          # Graham's personal profile. With no token every LinkedIn slot is skipped. Put this line back,
+          # LINKEDIN_ACCESS_TOKEN: secrets.LINKEDIN_ACCESS_TOKEN, only once linkedin.py posts as the page.
           LINKEDIN_PERSON_URN: ${{ secrets.LINKEDIN_PERSON_URN }}
           LINKEDIN_TOKEN_EXPIRES: ${{ vars.LINKEDIN_TOKEN_EXPIRES }}
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}

@@ -114,7 +114,7 @@ class GitHub:
 
     def feedback_issue(self) -> int:
         """The open "Content feedback" issue, created the first time it's needed."""
-        for issue in self._get(f"/repos/{self.repo}/issues?state=open&labels={FEEDBACK_LABEL}&per_page=10"):
+        for issue in self._get(f"issues?state=open&labels={FEEDBACK_LABEL}&per_page=10"):
             return issue["number"]
         r = self.s.post(f"{GITHUB}/repos/{self.repo}/issues", timeout=30, json={
             "title": "Content feedback (from Telegram)", "labels": [FEEDBACK_LABEL],
@@ -294,6 +294,7 @@ def save_feedback(bot: Bot, gh: GitHub, chat_id: str, msg: dict, text: str) -> N
         reply = (f"Saved your note on {post}." if post else "Saved your note.") + \
             " It'll be used when the next batch is made."
     except (requests.RequestException, KeyError) as e:
+        print(f"::warning::feedback not saved: {type(e).__name__} {getattr(getattr(e, 'response', None), 'status_code', '')}")
         reply = f"Couldn't save that note ({type(e).__name__}). Please send it again later."
     bot.call("sendMessage", {"chat_id": chat_id, "text": reply})
 
@@ -302,6 +303,7 @@ def poll(bot: Bot, gh: GitHub | None, chat_id: str | None) -> int:
     updates = bot.call("getUpdates", {"timeout": 0, "allowed_updates": ["message", "callback_query"]})
     if not updates:
         return 0
+    print(f"{len(updates)} update(s): " + ", ".join(sorted({k for u in updates for k in u if k != "update_id"})))
     for u in updates:
         if not chat_id:
             # Setup mode: tell whoever messaged the bot their chat id, approve nothing.
