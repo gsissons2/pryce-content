@@ -15,8 +15,8 @@ API = "https://api.elevenlabs.io/v1/text-to-speech/{voice}"
 # ELEVENLABS_VOICE_ID variable (e.g. Graham's own cloned voice) without touching code.
 DEFAULT_VOICE = "IKne3meq5aSn9XLyUdCD"
 DEFAULT_MODEL = "eleven_multilingual_v2"
-# Plain delivery, not an ad read, but brisk: Graham found 1.0 speed slow enough to scroll past.
-SETTINGS = {"stability": 0.5, "similarity_boost": 0.75, "style": 0.15, "use_speaker_boost": True, "speed": 1.15}
+# Plain delivery, not an ad read, but quick: Graham found 1.0 and 1.15 too slow. 1.2 is the API maximum.
+SETTINGS = {"stability": 0.5, "similarity_boost": 0.75, "style": 0.15, "use_speaker_boost": True, "speed": 1.2}
 
 
 def _secs(path: Path) -> float:
@@ -59,6 +59,12 @@ def synthesize(spec: dict, cache: Path, silent: bool = False):
                 checks.append({"level": "error", "msg": f"Voiceover beat {i + 1}: ElevenLabs HTTP {r.status_code} {r.text[:160]}"})
                 out.append(None)
                 continue
-            path.write_bytes(r.content)
+            raw = path.with_suffix(".raw.mp3")
+            raw.write_bytes(r.content)
+            # cut the silence ElevenLabs leaves at each end, so lines run into each other
+            trim = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.03"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af",
+                            f"{trim},areverse,{trim},areverse", "-c:a", "libmp3lame", "-b:a", "128k", str(path)], check=True)
+            raw.unlink()
         out.append({"path": path, "secs": round(_secs(path), 3)})
     return out, checks

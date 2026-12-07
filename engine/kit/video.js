@@ -102,17 +102,17 @@
   // ---------------- story video (script-led) ----------------
   // data.beats: [{show: "hook"|"before"|"after"|"end", text, vo, focus?, tap?, zoom?, secs?}]
   // Each beat lasts as long as its spoken line (data.voDurations[i], filled by render.py from the
-  // voiceover audio, or estimated at 3 words a second), and never less than the on-screen line
-  // needs to be read (0.4 s + 3.2 words a second).
+  // voiceover audio, or estimated at 3.4 words a second), and never less than the on-screen line
+  // needs to be read (0.3 s + 3.8 words a second).
   const words = s => (s || "").trim().split(/\s+/).filter(Boolean).length;
   const STORY_CAM = { x0: 540, winTop: 560, winH: 1360, top: 40, focusY: 620, bottomPad: 40 };
   function storyTiming(d) {
     const vd = d.voDurations || [];
     let t = 0;
     return d.beats.map((b, i) => {
-      const read = 0.4 + words(b.text) / 3.2;
-      const voice = vd[i] != null ? vd[i] + 0.12 : (b.vo ? 0.15 + words(b.vo) / 3.0 : 0);
-      const min = b.show === "end" ? 3.0 : b.show === "hook" ? 1.8 : 1.4;
+      const read = 0.3 + words(b.text) / 3.8;
+      const voice = vd[i] != null ? vd[i] + 0.04 : (b.vo ? 0.05 + words(b.vo) / 3.4 : 0);
+      const min = b.show === "end" ? 2.4 : b.show === "hook" ? 1.4 : 1.0;
       const len = b.secs || Math.max(read, voice, min);
       const r = [t, t + len]; t += len; return r;
     });
@@ -181,28 +181,28 @@
     // captions
     document.querySelectorAll("#v .scap").forEach(el => {
       const k = +el.dataset.b, [ka, kb] = T[k];
-      const pin = k === 0 ? 1 : prog(t, ka, ka + 0.3), pout = prog(t, kb - 0.2, kb);
+      const pin = k === 0 ? 1 : prog(t, ka, ka + 0.15), pout = prog(t, kb - 0.1, kb);
       el.style.opacity = t >= ka && t < kb ? pin * (1 - pout) : 0;
       el.style.transform = `translateY(${(1 - pin) * 28}px)`;
     });
     // camera eases from the previous beat's framing to this one's over 0.7 s
-    const cur = storyCamFor(i), prev = i > 0 ? storyCamFor(i - 1) : cur, m = prog(t, a, a + 0.5);
+    const cur = storyCamFor(i), prev = i > 0 ? storyCamFor(i - 1) : cur, m = prog(t, a, a + 0.35);
     const z = prev.z + (cur.z - prev.z) * m, tx = prev.tx + (cur.tx - prev.tx) * m, ty = prev.ty + (cur.ty - prev.ty) * m;
     const endP = b.show === "end" ? prog(t, a, a + 0.6) : 0;
     const cam = q("#cam"); cam.style.transform = `translate(${tx}px,${ty + endP * 300}px) scale(${z})`;
     cam.style.opacity = 1 - endP;
     // before / after: the after phone wipes in at the first "after" beat
     const firstAfter = d.beats.findIndex(x => x.show === "after");
-    const w = firstAfter < 0 ? 0 : prog(t, T[firstAfter][0], T[firstAfter][0] + 0.8);
+    const w = firstAfter < 0 ? 0 : prog(t, T[firstAfter][0], T[firstAfter][0] + 0.45);
     q("#la").style.clipPath = `inset(0 ${(100 - w * 100).toFixed(2)}% 0 0)`;
     const wipe = q("#wipe"); wipe.style.opacity = w > 0 && w < 1 ? 1 : 0; wipe.style.left = `${w * TL.PW - 3}px`;
     // focus ring on this beat's block
-    document.querySelectorAll("#v .fring").forEach(r => { const k = +r.dataset.b; r.style.opacity = k === i ? prog(t, a + 0.5, a + 0.8) : 0; });
+    document.querySelectorAll("#v .fring").forEach(r => { const k = +r.dataset.b; r.style.opacity = k === i ? prog(t, a + 0.25, a + 0.45) : 0; });
     // thumb: moves in, presses, ripples
     const tap = q("#tap"); const f = TL.focus[i];
     if (b.tap && f) {
       const sx = tx + z * f.x, sy = ty + z * f.y;
-      const inP = prog(t, a + 0.5, a + 0.9), press = clamp((lt - 1.0) / 0.25), rip = clamp((lt - 1.1) / 0.6);
+      const inP = prog(t, a + 0.2, a + 0.5), press = clamp((lt - 0.55) / 0.2), rip = clamp((lt - 0.6) / 0.5);
       tap.style.opacity = inP * (1 - prog(t, bEnd - 0.3, bEnd));
       tap.style.transform = `translate(${sx}px,${sy + (1 - inP) * 160}px)`;
       tap.querySelector("i").style.transform = `scale(${1 - 0.18 * Math.sin(press * Math.PI)})`;
@@ -210,7 +210,7 @@
       ring.style.opacity = rip > 0 && rip < 1 ? 1 - rip : 0; ring.style.transform = `scale(${1 + rip * 0.9})`;
     } else tap.style.opacity = 0;
     // end card
-    const e = b.show === "end" ? prog(t, a + 0.2, a + 0.8) : 0; const end = q("#v .end"); end.style.opacity = e; end.style.transform = `translateY(${(1 - e) * 40}px)`;
+    const e = b.show === "end" ? prog(t, a + 0.1, a + 0.45) : 0; const end = q("#v .end"); end.style.opacity = e; end.style.transform = `translateY(${(1 - e) * 40}px)`;
   }
 
   // ---------------- stat video (stat-carousel data, animated) ----------------

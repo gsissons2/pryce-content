@@ -18,49 +18,49 @@
    {
     "show": "hook",
     "text": "Bringing the kelpie?",
-    "vo": "January. Two kids, one kelpie, and I need a cabin by the water."
+    "vo": "Two kids, one kelpie, and I need a cabin."
    },
    {
     "show": "before",
     "focus": "facilities",
     "text": "Dogs? Not a word.",
-    "vo": "Looks great. Do they take dogs? Barbecue, kayaks, boat ramp. Nothing."
+    "vo": "Do they take dogs? Barbecue, kayaks. Nothing."
    },
    {
     "show": "before",
     "focus": "engine-card",
     "tap": true,
     "text": "Adults. Children. No dog.",
-    "vo": "Booking form? Adults and kids. Nowhere to put him."
+    "vo": "Booking form? Nowhere to put him."
    },
    {
     "show": "before",
     "focus": "engine-note",
     "text": "“Conditions apply.”",
-    "vo": "See our Terms? I'm not reading the Terms."
+    "vo": "Read the Terms? Nah."
    },
    {
     "show": "before",
-    "text": "Back to the app.",
-    "vo": "So I book on Booking.com, and the park pays commission on a guest who wanted them."
+    "text": "Booked on the app.",
+    "vo": "So I book on Booking.com, and the park pays the commission."
    },
    {
     "show": "after",
     "focus": "dogs",
     "text": "Dogs welcome. Up top.",
-    "vo": "The fix. Dogs welcome, on the first photo."
+    "vo": "The fix. Dogs welcome, first photo."
    },
    {
     "show": "after",
     "focus": "booking",
     "tap": true,
     "text": "Two adults, one dog.",
-    "vo": "Dog goes in the booking. Rules in one line. Done."
+    "vo": "Dog in the booking. Done."
    },
    {
     "show": "end",
     "text": "",
-    "vo": "Does your site answer what guests actually ask? Free review at pryce digital dot com."
+    "vo": "Free review at pryce digital dot com."
    }
   ]
  }

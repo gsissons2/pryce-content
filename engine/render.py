@@ -90,7 +90,7 @@ def render_video(spec, outdir: Path, page, silent=False):
             parts = []
             for k, (path, start) in enumerate(clips):
                 cmd += ["-i", str(path)]
-                ms = int(round((start + 0.05) * 1000))
+                ms = int(round((start + 0.02) * 1000))
                 parts.append(f"[{k + 2}:a]aresample=48000,aformat=channel_layouts=stereo,adelay={ms}|{ms}[a{k}]")
             mix = "".join(f"[a{k}]" for k in range(len(clips)))
             parts.append(f"[1:a]{mix}amix=inputs={len(clips) + 1}:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[aout]")
