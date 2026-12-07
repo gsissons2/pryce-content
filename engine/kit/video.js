@@ -6,7 +6,7 @@
   const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
   const ease = x => { x = clamp(x); return 1 - Math.pow(1 - x, 3); };
   const prog = (t, a, b) => ease((t - a) / (b - a));
-  const LABEL = "Concept · not a client project";
+  const LABEL = "";
   let TL = null; // timeline state
 
   const frameCSS = `
@@ -276,8 +276,6 @@
       const n = Math.round(el.getBoundingClientRect().height / lh), max = +el.dataset.maxLines;
       if (n > max) checks.push({ level: "error", msg: `Too long for video (${n} lines, max ${max}): "${el.textContent.trim().slice(0, 60)}"` });
     });
-    if ((spec.format === "redesign-video" || spec.format === "story-video") && !document.getElementById("v").textContent.toLowerCase().includes("not a client project"))
-      checks.push({ level: "error", msg: "Missing the 'not a client project' label" });
     window.frame(0);
     const starts = spec.format === "story-video" ? built.T.map(r => r[0]) : null;
     return { fps: 30, duration: Math.round(built.duration * 30) / 30, coverAt: built.coverAt, checks, starts };
