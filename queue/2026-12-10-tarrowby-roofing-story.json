@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-10-tarrowby-roofing-story",
+ "format": "story-video",
+ "schedule": {
+  "instagram": "2026-12-10T12:30:00+11:00",
+  "tiktok": "2026-12-10T12:45:00+11:00",
+  "youtube": "2026-12-10T18:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "Concept. Not a client project. Tarrowby Roofing is a fictional business.\n\nA storm comes through on a Saturday and water is getting in. You find a local roofer. The homepage says “quality roofing solutions”, the phone number is part of the logo so you can’t tap it, and the only hours listed are Monday to Friday, 8 to 4.\n\nWe made leaks the headline, put weekend call-outs on the first screen, added real roof photos and a short call-back form, and kept a real call button on screen the whole way down.\n\nDoes your site say when you actually answer? Free review at prycedigital.com/book\n\n#roofing #tradies #webdesign #smallbusiness #melbourne",
+  "tiktok": "Leaking roof on a Saturday, and the site says weekdays 8 to 4. Concept. Not a client project. #roofing #tradies #webdesign",
+  "youtube": {
+   "title": "Roofing website redesign concept: leaks first, weekends too",
+   "description": "Concept. Not a client project. A fictional roofer’s homepage, redesigned for storm season. Free review: prycedigital.com/book"
+  }
+ },
+ "alt": [],
+ "data": {
+  "business": "Tarrowby Roofing",
+  "before": {
+   "screen": "screens/tarrowby-before.json"
+  },
+  "after": {
+   "screen": "screens/tarrowby-after.json"
+  },
+  "cta": "review",
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Leaking roof. Saturday.",
+    "vo": "[stressed] It's Saturday, it's pouring... and the roof is leaking."
+   },
+   {
+    "show": "before",
+    "focus": "headline",
+    "text": "“Quality roofing solutions.”",
+    "vo": "Quality roofing solutions? [frustrated] Do you fix LEAKS?"
+   },
+   {
+    "show": "before",
+    "focus": "header",
+    "tap": true,
+    "text": "Can't tap the number.",
+    "vo": "Tap the number... [annoyed] it's part of the logo."
+   },
+   {
+    "show": "before",
+    "focus": "hours",
+    "text": "Weekdays, 8 to 4.",
+    "vo": "[sigh] Monday to Friday, eight to four. Great."
+   },
+   {
+    "show": "before",
+    "text": "Next roofer.",
+    "vo": "[resigned] So I ring the next roofer on the list."
+   },
+   {
+    "show": "after",
+    "focus": "headline",
+    "text": "Leaks. Up top.",
+    "vo": "[upbeat] The fix? Roof leaking, we'll make it safe. Right up top."
+   },
+   {
+    "show": "after",
+    "focus": "storm",
+    "text": "Weekends, on screen.",
+    "vo": "Weekend call-outs, first screen."
+   },
+   {
+    "show": "after",
+    "focus": "call",
+    "tap": true,
+    "text": "One tap to call.",
+    "vo": "[pleased] One tap... and it's ringing."
+   },
+   {
+    "show": "end",
+    "text": "",
+    "vo": "[warm] Free review at pryce digital dot com."
+   }
+  ]
+ },
+ "published": {}
+}

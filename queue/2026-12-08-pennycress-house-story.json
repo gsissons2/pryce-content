@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-08-pennycress-house-story",
+ "format": "story-video",
+ "schedule": {
+  "instagram": "2026-12-08T12:30:00+11:00",
+  "tiktok": "2026-12-08T12:45:00+11:00",
+  "youtube": "2026-12-08T18:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "Concept. Not a client project. Pennycress House is a fictional business.\n\nYou need a room without steps. The guesthouse homepage shows a timber staircase, talks about period features and linen, and says “special requirements, please contact us”. So you email, and wait.\n\nWe put “Step-free room available” on the first photo, listed the Garden Room’s entry, doorways, shower and parking as plain text, showed the bathroom, and let you book that exact room.\n\nDoes your site answer the access question? Free review at prycedigital.com/book\n\n#accessibletravel #webdesign #smallbusiness #guesthouse #melbourne",
+  "tiktok": "Need a room without steps? This guesthouse site won’t say. Concept. Not a client project. #webdesign #accessibletravel #smallbusiness",
+  "youtube": {
+   "title": "Guesthouse website redesign concept: say it’s step-free",
+   "description": "Concept. Not a client project. A fictional guesthouse’s homepage, redesigned so guests can see a step-free room and book it. Free review: prycedigital.com/book"
+  }
+ },
+ "alt": [],
+ "data": {
+  "business": "Pennycress House",
+  "before": {
+   "screen": "screens/pennycress-before.json"
+  },
+  "after": {
+   "screen": "screens/pennycress-after.json"
+  },
+  "cta": "review",
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Need a room without steps?",
+    "vo": "[curious] Okay. Mum's coming, and she can't do stairs."
+   },
+   {
+    "show": "before",
+    "focus": "hero",
+    "text": "Lovely. Stairs everywhere.",
+    "vo": "Gorgeous place... [sigh] and the first photo is a staircase."
+   },
+   {
+    "show": "before",
+    "focus": "rooms-copy",
+    "text": "Which floor? No idea.",
+    "vo": "Linen, period features... but WHICH floor?"
+   },
+   {
+    "show": "before",
+    "focus": "contact",
+    "tap": true,
+    "text": "“Please contact us.”",
+    "vo": "[annoyed] Contact us? So I email... and wait."
+   },
+   {
+    "show": "before",
+    "text": "Booked elsewhere.",
+    "vo": "[resigned] By morning I've booked a place that just says it."
+   },
+   {
+    "show": "after",
+    "focus": "stepfree",
+    "text": "Step-free. First photo.",
+    "vo": "[upbeat] The fix? Step-free room, right on the first photo."
+   },
+   {
+    "show": "after",
+    "focus": "access",
+    "text": "Doorways, shower, parking.",
+    "vo": "How wide the door is, the shower, where to park. All in writing."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "tap": true,
+    "text": "Book that exact room.",
+    "vo": "[pleased] And she books that exact room. Done."
+   },
+   {
+    "show": "end",
+    "text": "",
+    "vo": "[warm] Free review at pryce digital dot com."
+   }
+  ]
+ },
+ "published": {}
+}
