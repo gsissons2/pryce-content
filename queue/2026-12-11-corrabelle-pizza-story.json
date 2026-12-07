@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-11-corrabelle-pizza-story",
+ "format": "story-video",
+ "schedule": {
+  "instagram": "2026-12-11T12:30:00+11:00",
+  "tiktok": "2026-12-11T12:45:00+11:00",
+  "youtube": "2026-12-11T18:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "Someone at the table can’t eat gluten. You open the pizzeria’s site and the menu is a photo of the board: small, dark, impossible to zoom or search, and not one GF or V mark. To ask, you have to find the number on another page.\n\nWe put the answer in the headline, wrote the menu out as text with GF, V and VG tags on every pizza, and put a call to order button right under it.\n\nCan people check your menu at a glance? Free review at prycedigital.com/book\n\n#glutenfree #restaurant #webdesign #smallbusiness #melbourne",
+  "tiktok": "Gluten free? The menu is a photo and it won’t say. #glutenfree #webdesign #restaurant",
+  "youtube": {
+   "title": "Pizzeria website redesign: a menu you can check",
+   "description": "A pizzeria’s homepage, redesigned so a gluten-free diner can check the menu in seconds. Free review: prycedigital.com/book"
+  }
+ },
+ "alt": [],
+ "data": {
+  "business": "Corrabelle Pizza",
+  "before": {
+   "screen": "screens/corrabelle-before.json"
+  },
+  "after": {
+   "screen": "screens/corrabelle-after.json"
+  },
+  "cta": "review",
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Is it gluten free?",
+    "vo": "[curious] Pizza night. And my mate can't do gluten."
+   },
+   {
+    "show": "before",
+    "focus": "menu-photo",
+    "text": "The menu is a photo.",
+    "vo": "Menu's a photo of the board... I can't even zoom it."
+   },
+   {
+    "show": "before",
+    "focus": "menu-photo",
+    "text": "No GF marks.",
+    "vo": "[frustrated] And not ONE GF on it."
+   },
+   {
+    "show": "before",
+    "focus": "order-note",
+    "tap": true,
+    "text": "Number? Another page.",
+    "vo": "Ring them? [sigh] Number's on another page."
+   },
+   {
+    "show": "before",
+    "text": "Ordered elsewhere.",
+    "vo": "[resigned] So we order from the place that says it."
+   },
+   {
+    "show": "after",
+    "focus": "answer",
+    "text": "Gluten free? Yes.",
+    "vo": "[upbeat] The fix? Gluten free, yes. In the headline."
+   },
+   {
+    "show": "after",
+    "focus": "menu",
+    "text": "Tags on every pizza.",
+    "vo": "Real menu. GF, V and VG on every pizza."
+   },
+   {
+    "show": "after",
+    "focus": "call",
+    "tap": true,
+    "text": "Call to order.",
+    "vo": "[pleased] Tap... and we're ordering."
+   },
+   {
+    "show": "end",
+    "text": "",
+    "vo": "[warm] Free review at pryce digital dot com."
+   }
+  ]
+ },
+ "published": {}
+}
