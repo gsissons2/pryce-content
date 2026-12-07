@@ -1,0 +1,73 @@
+{
+ "id": "zz-emma-a-livelier",
+ "format": "story-video",
+ "schedule": {},
+ "captions": {},
+ "alt": [],
+ "published": {},
+ "data": {
+  "business": "Tidewhistle Cabins",
+  "before": {
+   "screen": "screens/tidewhistle-before.json"
+  },
+  "after": {
+   "screen": "screens/tidewhistle-after.json"
+  },
+  "cta": "review",
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Bringing the kelpie?",
+    "vo": "Two kids. One kelpie. And I need a cabin!"
+   },
+   {
+    "show": "before",
+    "focus": "facilities",
+    "text": "Dogs? Not a word.",
+    "vo": "Do they take dogs? Barbecue... kayaks... nothing!"
+   },
+   {
+    "show": "before",
+    "focus": "engine-card",
+    "tap": true,
+    "text": "Adults. Children. No dog.",
+    "vo": "Booking form? Nowhere to put him."
+   },
+   {
+    "show": "before",
+    "focus": "engine-note",
+    "text": "“Conditions apply.”",
+    "vo": "Read the Terms? Yeah, nah."
+   },
+   {
+    "show": "before",
+    "text": "Booked on the app.",
+    "vo": "So I book on Booking.com. And the park pays the commission."
+   },
+   {
+    "show": "after",
+    "focus": "dogs",
+    "text": "Dogs welcome. Up top.",
+    "vo": "The fix? Dogs welcome. First photo."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "tap": true,
+    "text": "Two adults, one dog.",
+    "vo": "Dog in the booking. Done!"
+   },
+   {
+    "show": "end",
+    "text": "",
+    "vo": "Free review at pryce digital dot com."
+   }
+  ],
+  "voice": {
+   "id": "56bWURjYFHyYyVf490Dp",
+   "speed": 1.2,
+   "stability": 0.3,
+   "style": 0.55
+  }
+ }
+}

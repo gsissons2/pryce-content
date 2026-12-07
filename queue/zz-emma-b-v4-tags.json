@@ -1,5 +1,5 @@
 {
- "id": "zz-sample-tidewhistle-story",
+ "id": "zz-emma-b-v4-tags",
  "format": "story-video",
  "schedule": {},
  "captions": {},
@@ -18,37 +18,37 @@
    {
     "show": "hook",
     "text": "Bringing the kelpie?",
-    "vo": "Two kids, one kelpie, and I need a cabin."
+    "vo": "[casual] Two kids, one kelpie... and I need a cabin."
    },
    {
     "show": "before",
     "focus": "facilities",
     "text": "Dogs? Not a word.",
-    "vo": "Do they take dogs? Barbecue, kayaks. Nothing."
+    "vo": "[curious] Do they take dogs? Barbecue, kayaks... [annoyed] nothing."
    },
    {
     "show": "before",
     "focus": "engine-card",
     "tap": true,
     "text": "Adults. Children. No dog.",
-    "vo": "Booking form? Nowhere to put him."
+    "vo": "Booking form? [sigh] Nowhere to put him."
    },
    {
     "show": "before",
     "focus": "engine-note",
     "text": "“Conditions apply.”",
-    "vo": "Read the Terms? Nah."
+    "vo": "[dry amusement] Read the Terms? Yeah, nah."
    },
    {
     "show": "before",
     "text": "Booked on the app.",
-    "vo": "So I book on Booking.com, and the park pays the commission."
+    "vo": "So I book on Booking.com. And the park pays the commission."
    },
    {
     "show": "after",
     "focus": "dogs",
     "text": "Dogs welcome. Up top.",
-    "vo": "The fix. Dogs welcome, first photo."
+    "vo": "[upbeat] The fix? Dogs welcome. First photo."
    },
    {
     "show": "after",
@@ -60,14 +60,14 @@
    {
     "show": "end",
     "text": "",
-    "vo": "Free review at pryce digital dot com."
+    "vo": "[warm] Free review at pryce digital dot com."
    }
   ],
   "voice": {
    "id": "56bWURjYFHyYyVf490Dp",
-   "speed": 1.2,
-   "stability": 0.5,
-   "style": 0.1
+   "model": "eleven_v4",
+   "stability": 0.0,
+   "tempo": 1.15
   }
  }
 }

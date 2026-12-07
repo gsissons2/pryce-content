@@ -37,8 +37,14 @@ def synthesize(spec: dict, cache: Path, silent: bool = False):
     # A spec can try another voice or delivery: "voice": {"id", "speed", "stability", "style"}.
     over = spec.get("data", {}).get("voice") or {}
     voice = over.get("id") or os.environ.get("ELEVENLABS_VOICE_ID") or DEFAULT_VOICE
-    model = os.environ.get("ELEVENLABS_MODEL") or DEFAULT_MODEL
+    model = over.get("model") or os.environ.get("ELEVENLABS_MODEL") or DEFAULT_MODEL
     settings = {**SETTINGS, **{k: over[k] for k in ("speed", "stability", "style", "similarity_boost") if k in over}}
+    # v3/v4 models take [audio tags] for delivery but only stability and similarity; they have no
+    # speed control, so "tempo" speeds the finished clip up instead (pitch kept).
+    tagged = model.startswith(("eleven_v3", "eleven_v4"))
+    if tagged:
+        settings = {k: settings[k] for k in ("stability", "similarity_boost")}
+    tempo = float(over.get("tempo", 1.0))
     cache.mkdir(parents=True, exist_ok=True)
     lines = [(b.get("vo") or "").strip() for b in beats]
     out, checks = [], []
@@ -47,9 +53,9 @@ def synthesize(spec: dict, cache: Path, silent: bool = False):
             out.append(None)
             continue
         body = {"text": text, "model_id": model, "voice_settings": settings,
-                "previous_text": " ".join(l for l in lines[:i] if l)[-600:] or None,
-                "next_text": " ".join(l for l in lines[i + 1:] if l)[:600] or None}
-        h = hashlib.sha256(json.dumps([voice, body], sort_keys=True).encode()).hexdigest()[:20]
+                "previous_text": None if tagged else " ".join(l for l in lines[:i] if l)[-600:] or None,
+                "next_text": None if tagged else " ".join(l for l in lines[i + 1:] if l)[:600] or None}
+        h = hashlib.sha256(json.dumps([voice, body, tempo], sort_keys=True).encode()).hexdigest()[:20]
         path = cache / f"{h}.mp3"
         if not path.exists():
             r = requests.post(API.format(voice=voice), params={"output_format": "mp3_44100_128"},
@@ -64,7 +70,7 @@ def synthesize(spec: dict, cache: Path, silent: bool = False):
             # cut the silence ElevenLabs leaves at each end, so lines run into each other
             trim = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.03"
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af",
-                            f"{trim},areverse,{trim},areverse", "-c:a", "libmp3lame", "-b:a", "128k", str(path)], check=True)
+                            f"{trim},areverse,{trim},areverse" + (f",atempo={tempo}" if tempo != 1.0 else ""), "-c:a", "libmp3lame", "-b:a", "128k", str(path)], check=True)
             raw.unlink()
         out.append({"path": path, "secs": round(_secs(path), 3)})
     return out, checks
