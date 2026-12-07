@@ -15,3 +15,18 @@ Same `data` for both (see SPEC.md). Carousel: hook, before (numbered problems), 
 | `loading` | `title`, `body`, `button`, `status` (illustration of a page still loading) |
 | `list` | `kicker`, `title`, `items: [{title, body}]` (up to 3) |
 | `cta` | `cta`: "review" (default), "redesign", or a custom `{kicker, headline, sub, label, url}` |
+
+## story-video
+A 9:16 video led by a spoken script. Uses the same `before` and `after` phone screens as a redesign, but the story is told in `data.beats`, one beat per spoken line:
+
+| field | what |
+|---|---|
+| `show` | `hook`, `before`, `after` or `end`. The after phone wipes in on the first `after` beat. |
+| `text` | The on-screen line. Six words at most. Must work with the sound off. |
+| `vo` | The spoken line, in its own words, said the way a person talks, short and quick. Never the on-screen line read out (the render warns if it is). Required on every beat. Delivery is directed with [audio tags] at the start of a phrase ([excited], [curious], [sigh], [frustrated], [dry amusement], [warm]), CAPS on the one word to stress, and ... for a beat of hesitation. Pitch it like the Tidewhistle example: one tag on most lines, a second only where the line turns, CAPS on at most two words in the whole script, and middling tags ([annoyed], [sigh]) over extreme ones ([exasperated], [scoffs]). Graham wants it expressive, not flat, and not over the top. |
+| `focus` | Optional block id on that beat's screen. The camera moves to it and a ring marks it. |
+| `tap` | Optional `true`: a thumb taps the focused block. |
+| `zoom` | Optional camera zoom on the focus, default 1.12. |
+| `secs` | Optional fixed length. Normally left out. |
+
+Timing comes from the voice: each beat lasts as long as its spoken line (plus a short pause) and never less than the on-screen line takes to read (0.6 s + 3 words a second). The voiceover is made by ElevenLabs at render time (`engine/voiceover.py`, secret `ELEVENLABS_API_KEY`, optional variable `ELEVENLABS_VOICE_ID`): Emma on Eleven v4, sped up 1.15x. A spec can override with `data.voice` (`id`, `model`, `stability`, `tempo`). Without the key the render fails; `--silent` renders a local preview with estimated timing. Example: `queue/examples/tidewhistle-story.json`.

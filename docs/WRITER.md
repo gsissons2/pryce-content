@@ -17,19 +17,31 @@ This is the instruction file for the weekly writing run (a scheduled Claude task
 
 | Per week | What | Becomes |
 |---|---|---|
-| 4 | Concept redesigns (fictional business) | 4 `redesign-carousel` + 4 `redesign-video` |
-| 3 | Data posts from the study | 3 `stat-carousel` + 3 `stat-video` |
+| 4 | Concept redesigns (fictional business) | 4 `redesign-carousel` + 4 `story-video` |
+| 3 | Data posts from the study | 3 `stat-carousel` (no video) |
 
-That is 7 carousels and 7 videos a week. Daily slots (Melbourne time):
+That is 7 carousels and 4 videos a week. Videos are `story-video` only (Graham, 7 Dec 2026): do not write `redesign-video` or `stat-video` any more, they are too fast to read and have no voice. Put the 4 videos on Mon, Tue, Thu, Sat. Daily slots (Melbourne time):
 
 | Platform | Carousels | Videos |
 |---|---|---|
-| Instagram | 1 a day, 19:00 | 1 a day, 12:30 (Reel) |
-| TikTok | 1 a day, 19:30 (photo post) | 1 a day, 12:45 |
-| YouTube | none | 1 a day, 18:00 (Short) |
+| Instagram | 1 a day, 19:00 | 12:30 on video days (Reel) |
+| TikTok | 1 a day, 19:30 (photo post) | 12:45 on video days |
+| YouTube | none | 18:00 on video days (Short) |
 | LinkedIn | Mon, Wed, Fri 08:15 (PDF) | Tue, Thu 08:15 |
 
 LinkedIn caps at 5 posts a week (more cuts reach). Raise video volume only when a new video format is added (see "Formats wanted" below), not by repeating the same video.
+
+## Story videos
+
+The video for each redesign is a `story-video` (spec in `docs/FORMATS.md`), using the same before and after screens as its carousel. Example: `queue/examples/tidewhistle-story.json`.
+
+- Write it as a guest on their phone, in first person, at a real moment ("Two kids, one kelpie, and I NEED a cabin"). Not a presenter explaining a redesign.
+- 6 to 8 beats: hook, 3 or 4 before beats, 2 after beats, end. Aim for 18 to 25 seconds. Graham found anything slower made him want to scroll.
+- On-screen `text`: 6 words at most, must make sense with the sound off.
+- Spoken `vo`: short, quick, its own words, never the screen read out. Australian, casual ("Yeah... nah."). Direct it with audio tags as FORMATS.md describes, at the level of the example: expressive, not over the top.
+- `focus` the block the line is about on most before and after beats; `tap` where the guest would tap.
+- The voice is Emma on Eleven v4 (the code default). Don't set `data.voice` in weekly specs.
+- Captions say it is a concept of a fictional business, the same as the carousel.
 
 ## Concept redesigns
 
@@ -73,4 +85,4 @@ LinkedIn caps at 5 posts a week (more cuts reach). Raise video volume only when 
 
 - `stat-flash`: a 6 to 8 second single-number video for TikTok and Shorts volume.
 - `spot-the-problem`: a before screen shown for 3 seconds with "what's wrong here?", then the answer.
-- Voiceover: once Graham's ElevenLabs voice exists, a `vo` field per spec with a script, rendered to audio and mixed into the video.
+- A `story-video` take on the data posts (one number, a guest or owner reacting to it).
