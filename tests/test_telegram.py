@@ -21,12 +21,12 @@ class FakeBot(telegram.Bot):
 
 
 class FakeGitHub:
-    def __init__(self, state="success", merged=False, open_=True):
-        self.state, self.merged_flag, self.open_ = state, merged, open_
+    def __init__(self, state="success", merged=False, open_=True, ref="week/2026-12-14"):
+        self.state, self.merged_flag, self.open_, self.ref = state, merged, open_, ref
         self.merged, self.comments = [], []
 
     def pr(self, n):
-        return {"merged": self.merged_flag, "state": "open" if self.open_ else "closed", "head": {"sha": "abc"}}
+        return {"merged": self.merged_flag, "state": "open" if self.open_ else "closed", "head": {"sha": "abc", "ref": self.ref}}
 
     def preview_state(self, sha):
         return self.state
@@ -44,7 +44,8 @@ class FakeGitHub:
         return {"posts": [{"id": "a", "status": "PASS", "images": ["https://i/1.jpg"], "caption": "hi"}]}
 
     def open_prs(self):
-        return [{"number": 7, "title": "Posts", "html_url": "https://x/7", "user": {"login": "a"}}]
+        return [{"number": 7, "title": "Posts", "html_url": "https://x/7", "user": {"login": "a"}, "head": {"ref": "week/2026-12-14"}},
+                {"number": 8, "title": "Code", "html_url": "https://x/8", "user": {"login": "a"}, "head": {"ref": "fix"}}]
 
 
 def tap(data, chat=42):
@@ -86,6 +87,12 @@ class TestPoll(unittest.TestCase):
         self.assertEqual(gh.merged, [(9, "abc")])
         self.assertEqual(bot.calls[-1], ("getUpdates", {"offset": 6, "timeout": 0}))
 
+    def test_code_pr_cannot_be_approved(self):
+        bot, gh = FakeBot([tap("approve:9")]), FakeGitHub(ref="video-story")
+        telegram.poll(bot, gh, "42")
+        self.assertEqual(gh.merged, [])
+        self.assertIn("isn't a batch", str(bot.calls))
+
     def test_other_chat_cannot_approve(self):
         bot, gh = FakeBot([tap("approve:9", chat=99)]), FakeGitHub()
         telegram.poll(bot, gh, "42")
@@ -107,6 +114,7 @@ class TestPoll(unittest.TestCase):
         telegram.poll(bot, FakeGitHub(), "42")
         self.assertIn("sendPhoto", bot.methods())
         self.assertIn("approve:7", str(bot.calls))
+        self.assertNotIn("approve:8", str(bot.calls))
 
     def test_reply_to_post_saved_as_feedback(self):
         msg = {"chat": {"id": 42}, "text": "Make the hook bigger",

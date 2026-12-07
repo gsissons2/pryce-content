@@ -210,8 +210,15 @@ def _reply(bot: Bot, chat_id, text: str, callback_id: str | None = None):
     bot.call("sendMessage", {"chat_id": chat_id, "text": text})
 
 
+def is_batch(pr: dict) -> bool:
+    """Only weekly post batches (branches week/...) can be approved from Telegram, never code changes."""
+    return str((pr.get("head") or {}).get("ref", "")).startswith("week/")
+
+
 def approve(gh: GitHub, n: int) -> str:
     pr = gh.pr(n)
+    if not is_batch(pr):
+        return f"PR #{n} isn't a batch of posts, so it can't be approved from here."
     if pr.get("merged"):
         return f"PR #{n} is already approved."
     if pr.get("state") != "open":
@@ -258,7 +265,7 @@ def handle(update: dict, bot: Bot, gh: GitHub, chat_id: str) -> None:
             save_feedback(bot, gh, chat_id, msg, raw)
             return
         if text.startswith("/pending"):
-            prs = [p for p in gh.open_prs() if p.get("user", {}).get("login") != "dependabot[bot]"]
+            prs = [p for p in gh.open_prs() if is_batch(p)]
             if not prs:
                 bot.call("sendMessage", {"chat_id": chat_id, "text": "Nothing waiting for approval."})
             for p in prs:
