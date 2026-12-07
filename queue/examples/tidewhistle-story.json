@@ -18,55 +18,49 @@
    {
     "show": "hook",
     "text": "Bringing the kelpie?",
-    "vo": "Right. It's January. Two kids, one kelpie, and I need a cabin by the water."
-   },
-   {
-    "show": "before",
-    "focus": "hero",
-    "text": "Looks great.",
-    "vo": "This place looks perfect. So, do they take dogs?"
+    "vo": "January. Two kids, one kelpie, and I need a cabin by the water."
    },
    {
     "show": "before",
     "focus": "facilities",
     "text": "Dogs? Not a word.",
-    "vo": "Barbecue, boat ramp, kayaks. Nothing about dogs."
+    "vo": "Looks great. Do they take dogs? Barbecue, kayaks, boat ramp. Nothing."
    },
    {
     "show": "before",
     "focus": "engine-card",
     "tap": true,
     "text": "Adults. Children. No dog.",
-    "vo": "Booking form wants adults and kids. There's nowhere to put him."
+    "vo": "Booking form? Adults and kids. Nowhere to put him."
    },
    {
     "show": "before",
     "focus": "engine-note",
     "text": "“Conditions apply.”",
-    "vo": "Oh, there's a line. Conditions apply, see our Terms. I'm not reading the Terms."
+    "vo": "See our Terms? I'm not reading the Terms."
    },
    {
     "show": "before",
     "text": "Back to the app.",
-    "vo": "So I go back to Booking.com, tick pets allowed, and book there. And the park pays commission on a guest who wanted them."
+    "vo": "So I book on Booking.com, and the park pays commission on a guest who wanted them."
    },
    {
     "show": "after",
     "focus": "dogs",
     "text": "Dogs welcome. Up top.",
-    "vo": "Here's the fix. Dogs welcome, on the first photo, with how many cabins."
+    "vo": "The fix. Dogs welcome, on the first photo."
    },
    {
     "show": "after",
     "focus": "booking",
     "tap": true,
     "text": "Two adults, one dog.",
-    "vo": "Add the dog in the booking, see the rules in one line, and you're done."
+    "vo": "Dog goes in the booking. Rules in one line. Done."
    },
    {
     "show": "end",
     "text": "",
-    "vo": "Does your site answer the question people actually ask? Get a free review at pryce digital dot com."
+    "vo": "Does your site answer what guests actually ask? Free review at pryce digital dot com."
    }
   ]
  }

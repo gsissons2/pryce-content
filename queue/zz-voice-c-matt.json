@@ -1,0 +1,49 @@
+{
+ "id": "zz-voice-c-matt",
+ "format": "story-video",
+ "schedule": {},
+ "captions": {},
+ "alt": [],
+ "published": {},
+ "data": {
+  "business": "Tidewhistle Cabins",
+  "before": {
+   "screen": "screens/tidewhistle-before.json"
+  },
+  "after": {
+   "screen": "screens/tidewhistle-after.json"
+  },
+  "cta": "review",
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Bringing the kelpie?",
+    "vo": "January. Two kids, one kelpie, and I need a cabin by the water."
+   },
+   {
+    "show": "before",
+    "focus": "facilities",
+    "text": "Dogs? Not a word.",
+    "vo": "Looks great. Do they take dogs? Barbecue, kayaks, boat ramp. Nothing."
+   },
+   {
+    "show": "before",
+    "focus": "engine-card",
+    "tap": true,
+    "text": "Adults. Children. No dog.",
+    "vo": "Booking form? Adults and kids. Nowhere to put him."
+   },
+   {
+    "show": "end",
+    "text": "",
+    "vo": "Does your site answer what guests actually ask? Free review at pryce digital dot com."
+   }
+  ],
+  "voice": {
+   "id": "YCxeyFA0G7yTk6Wuv2oq",
+   "speed": 1.1,
+   "stability": 0.45,
+   "style": 0.1
+  }
+ }
+}

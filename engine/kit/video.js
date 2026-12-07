@@ -102,17 +102,17 @@
   // ---------------- story video (script-led) ----------------
   // data.beats: [{show: "hook"|"before"|"after"|"end", text, vo, focus?, tap?, zoom?, secs?}]
   // Each beat lasts as long as its spoken line (data.voDurations[i], filled by render.py from the
-  // voiceover audio, or estimated at 2.6 words a second), and never less than the on-screen line
-  // needs to be read (0.6 s + 3 words a second).
+  // voiceover audio, or estimated at 3 words a second), and never less than the on-screen line
+  // needs to be read (0.4 s + 3.2 words a second).
   const words = s => (s || "").trim().split(/\s+/).filter(Boolean).length;
   const STORY_CAM = { x0: 540, winTop: 560, winH: 1360, top: 40, focusY: 620, bottomPad: 40 };
   function storyTiming(d) {
     const vd = d.voDurations || [];
     let t = 0;
     return d.beats.map((b, i) => {
-      const read = 0.6 + words(b.text) / 3;
-      const voice = vd[i] != null ? vd[i] + 0.35 : (b.vo ? 0.3 + words(b.vo) / 2.6 : 0);
-      const min = b.show === "end" ? 3.4 : b.show === "hook" ? 2.4 : 2.0;
+      const read = 0.4 + words(b.text) / 3.2;
+      const voice = vd[i] != null ? vd[i] + 0.12 : (b.vo ? 0.15 + words(b.vo) / 3.0 : 0);
+      const min = b.show === "end" ? 3.0 : b.show === "hook" ? 1.8 : 1.4;
       const len = b.secs || Math.max(read, voice, min);
       const r = [t, t + len]; t += len; return r;
     });
@@ -186,7 +186,7 @@
       el.style.transform = `translateY(${(1 - pin) * 28}px)`;
     });
     // camera eases from the previous beat's framing to this one's over 0.7 s
-    const cur = storyCamFor(i), prev = i > 0 ? storyCamFor(i - 1) : cur, m = prog(t, a, a + 0.7);
+    const cur = storyCamFor(i), prev = i > 0 ? storyCamFor(i - 1) : cur, m = prog(t, a, a + 0.5);
     const z = prev.z + (cur.z - prev.z) * m, tx = prev.tx + (cur.tx - prev.tx) * m, ty = prev.ty + (cur.ty - prev.ty) * m;
     const endP = b.show === "end" ? prog(t, a, a + 0.6) : 0;
     const cam = q("#cam"); cam.style.transform = `translate(${tx}px,${ty + endP * 300}px) scale(${z})`;

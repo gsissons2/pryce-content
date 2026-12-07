@@ -5,7 +5,7 @@ re-rendering an unchanged spec costs nothing. Neighbouring lines are sent as con
 (previous_text / next_text) so the delivery flows like one read, not a list of sentences.
 
 Settings (env): ELEVENLABS_API_KEY (secret), ELEVENLABS_VOICE_ID (optional, default below),
-ELEVENLABS_MODEL (optional).
+ELEVENLABS_MODEL (optional). A spec's data.voice overrides the voice and delivery for that video.
 """
 import hashlib, json, os, subprocess
 from pathlib import Path
@@ -15,8 +15,8 @@ API = "https://api.elevenlabs.io/v1/text-to-speech/{voice}"
 # ELEVENLABS_VOICE_ID variable (e.g. Graham's own cloned voice) without touching code.
 DEFAULT_VOICE = "IKne3meq5aSn9XLyUdCD"
 DEFAULT_MODEL = "eleven_multilingual_v2"
-# Calmer than the defaults: plain, even delivery, not an ad read.
-SETTINGS = {"stability": 0.6, "similarity_boost": 0.75, "style": 0.1, "use_speaker_boost": True, "speed": 1.0}
+# Plain delivery, not an ad read, but brisk: Graham found 1.0 speed slow enough to scroll past.
+SETTINGS = {"stability": 0.5, "similarity_boost": 0.75, "style": 0.15, "use_speaker_boost": True, "speed": 1.15}
 
 
 def _secs(path: Path) -> float:
@@ -34,8 +34,11 @@ def synthesize(spec: dict, cache: Path, silent: bool = False):
     if not key:
         return [], [{"level": "error", "msg": "No ELEVENLABS_API_KEY, so no voiceover. Add the secret, or render with --silent for a local preview"}]
     import requests
-    voice = os.environ.get("ELEVENLABS_VOICE_ID") or DEFAULT_VOICE
+    # A spec can try another voice or delivery: "voice": {"id", "speed", "stability", "style"}.
+    over = spec.get("data", {}).get("voice") or {}
+    voice = over.get("id") or os.environ.get("ELEVENLABS_VOICE_ID") or DEFAULT_VOICE
     model = os.environ.get("ELEVENLABS_MODEL") or DEFAULT_MODEL
+    settings = {**SETTINGS, **{k: over[k] for k in ("speed", "stability", "style", "similarity_boost") if k in over}}
     cache.mkdir(parents=True, exist_ok=True)
     lines = [(b.get("vo") or "").strip() for b in beats]
     out, checks = [], []
@@ -43,7 +46,7 @@ def synthesize(spec: dict, cache: Path, silent: bool = False):
         if not text:
             out.append(None)
             continue
-        body = {"text": text, "model_id": model, "voice_settings": SETTINGS,
+        body = {"text": text, "model_id": model, "voice_settings": settings,
                 "previous_text": " ".join(l for l in lines[:i] if l)[-600:] or None,
                 "next_text": " ".join(l for l in lines[i + 1:] if l)[:600] or None}
         h = hashlib.sha256(json.dumps([voice, body], sort_keys=True).encode()).hexdigest()[:20]
