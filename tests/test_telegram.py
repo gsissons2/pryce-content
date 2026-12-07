@@ -146,3 +146,37 @@ class TestPoll(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class FakeResp:
+    def __init__(self, data, code=200):
+        self.data, self.status_code = data, code
+
+    def json(self):
+        return self.data
+
+    def raise_for_status(self):
+        if self.status_code >= 400:
+            raise telegram.requests.HTTPError(response=self)
+
+
+class FakeSession:
+    def __init__(self):
+        self.headers, self.urls = {}, []
+
+    def get(self, url, timeout):
+        self.urls.append(url)
+        ok = url.startswith("https://api.github.com/repos/o/r/issues?")
+        return FakeResp([] if ok else {}, 200 if ok else 404)
+
+    def post(self, url, timeout, json=None):
+        self.urls.append(url)
+        return FakeResp({"number": 3})
+
+
+class TestFeedbackIssue(unittest.TestCase):
+    def test_finds_or_creates_issue_on_the_right_paths(self):
+        sess = FakeSession()
+        gh = telegram.GitHub("o/r", "t", session=sess)
+        self.assertEqual(gh.feedback_issue(), 3)
+        self.assertEqual(sess.urls[1], "https://api.github.com/repos/o/r/issues")
