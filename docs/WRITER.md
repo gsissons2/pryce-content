@@ -41,7 +41,7 @@ The video for each redesign is a `story-video` (spec in `docs/FORMATS.md`), usin
 - Spoken `vo`: short, quick, its own words, never the screen read out. Australian, casual ("Yeah... nah."). Direct it with audio tags as FORMATS.md describes, at the level of the example: expressive, not over the top.
 - `focus` the block the line is about on most before and after beats; `tap` where the guest would tap.
 - The voice is Emma on Eleven v4 (the code default). Don't set `data.voice` in weekly specs.
-- Captions say it is a concept of a fictional business, the same as the carousel.
+- No "concept", "fictional" or "not a client project" wording anywhere, the same as the carousel.
 
 ## Concept redesigns
 
@@ -71,7 +71,7 @@ The video for each redesign is a `story-video` (spec in `docs/FORMATS.md`), usin
 - Australian spelling. No em dashes, use commas or full stops.
 - Hooks are questions or blunt statements a business owner would stop for: "Is this café open right now?", "11 seconds."
 - Captions: Instagram 2 to 4 short paragraphs, then 4 or 5 hashtags. TikTok one or two lines, 3 hashtags. LinkedIn plain text in Graham's voice, first person is fine, no hashtags needed. YouTube title under 70 characters.
-- Every redesign caption says it is a concept of a fictional business and not a client project.
+- No "concept", "fictional business" or "not a client project" disclaimer in captions, slides or videos (Graham, 8 Dec 2026: nobody is confused by it). The businesses are still invented, and the never-real-businesses rules above still apply.
 - The call to action is the free review at prycedigital.com/book. Never promise prices or timelines in captions.
 
 ## Never

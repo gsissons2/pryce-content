@@ -2,7 +2,7 @@
 // boot(spec, params) builds one slide into #stage and resolves with the checks for that slide.
 (function () {
   const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-  const LABEL = "Concept · not a client project";
+  const LABEL = "Pryce Digital";
   const CTA = {
     review: { kicker: "Is yours doing this?", headline: "We’ll show you what to fix first.", sub: "A free review of your homepage on a phone. Plain English, no obligation.", label: "Book a free review", url: "prycedigital.com/book" },
     redesign: { kicker: "Want one of these?", headline: "We redesign one homepage a week. Free.", sub: "Send us your link. You see it first, before anything gets posted.", label: "Send your link", url: "studio@prycedigital.com" }
@@ -32,7 +32,7 @@
       slide(d, i) {
         const total = 5;
         if (i === 1) return `<div class="slide start">${head(1, total)}
-          <div class="hook"><span class="kick mono">Concept redesign</span><h1 class="mart" data-max-lines="3">${esc(d.hook)}</h1><p class="sub" data-max-lines="2">${esc(d.hookSub)}</p><span class="disc mono">Fictional business · not a client project</span></div>
+          <div class="hook"><span class="kick mono">Redesign</span><h1 class="mart" data-max-lines="3">${esc(d.hook)}</h1><p class="sub" data-max-lines="2">${esc(d.hookSub)}</p></div>
           <div class="hook-phone">${phone("ph", d.before.screen, 1.1)}</div></div>`;
         if (i === 2 || i === 3) {
           const side = i === 2 ? d.before : d.after;
@@ -51,7 +51,7 @@
         if (i === 3) return { ph: d.after.items };
         return {};
       },
-      needsLabel: true
+      needsLabel: false
     }
   };
 
@@ -180,8 +180,7 @@
       checks.push({ level: "error", msg: "Content runs into the footer" });
     const hb = slide.querySelector(".hook");
     if (hb && hb.getBoundingClientRect().bottom > 760) checks.push({ level: "error", msg: "Hook text is too tall, phone would be hidden" });
-    if (needsLabel && !slide.textContent.toLowerCase().includes("not a client project"))
-      checks.push({ level: "error", msg: "Missing the 'not a client project' label" });
+    // No "concept / not a client project" label any more (Graham, 8 Dec 2026).
   }
 
   async function waitImages(checks) {

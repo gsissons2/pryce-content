@@ -73,6 +73,6 @@ See `docs/FORMATS.md`. Every number on a stat post must appear in `sources`.
 ## Rules every spec must follow
 
 - Businesses in redesign posts are fictional. No real business names, logos, phone numbers or addresses. Phone numbers use the ACMA fiction range (0491 570 006, 0491 570 156 to 0491 570 159, 0491 570 110, 0491 570 313, 0491 570 737).
-- Every redesign slide carries "Concept · not a client project". The renderer adds it; do not remove it.
+- No "concept / not a client project" label on slides, videos or captions (removed 8 Dec 2026 at Graham's request).
 - No made-up statistics. Stat posts only use numbers from Pryce's own dataset or a cited source.
 - No reviews, testimonials or client results that did not happen.
