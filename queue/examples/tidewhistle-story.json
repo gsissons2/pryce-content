@@ -18,31 +18,31 @@
    {
     "show": "hook",
     "text": "Bringing the kelpie?",
-    "vo": "[excited] Okay! Two kids, one kelpie... [laughing] and I NEED a cabin."
+    "vo": "[excited] Okay! Two kids, one kelpie... and I NEED a cabin."
    },
    {
     "show": "before",
     "focus": "facilities",
     "text": "Dogs? Not a word.",
-    "vo": "[curious] Do they take dogs? Barbecue... kayaks... [exasperated] NOTHING."
+    "vo": "[curious] Do they take dogs? Barbecue... kayaks... [annoyed] nothing."
    },
    {
     "show": "before",
     "focus": "engine-card",
     "tap": true,
     "text": "Adults. Children. No dog.",
-    "vo": "[frustrated] Booking form? [sigh] Nowhere to put him!"
+    "vo": "Booking form? [sigh] Nowhere to put him!"
    },
    {
     "show": "before",
     "focus": "engine-note",
     "text": "“Conditions apply.”",
-    "vo": "[scoffs] Read the Terms? [dry amusement] Yeah... nah."
+    "vo": "Read the Terms? [dry amusement] Yeah... nah."
    },
    {
     "show": "before",
     "text": "Booked on the app.",
-    "vo": "[resigned] So I book on Booking.com. [pointed] And the park pays the commission."
+    "vo": "[resigned] So I book on Booking.com. And the park pays the commission."
    },
    {
     "show": "after",
@@ -55,7 +55,7 @@
     "focus": "booking",
     "tap": true,
     "text": "Two adults, one dog.",
-    "vo": "[delighted] Dog in the booking... done!"
+    "vo": "[pleased] Dog in the booking... done!"
    },
    {
     "show": "end",

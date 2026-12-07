@@ -23,7 +23,7 @@ A 9:16 video led by a spoken script. Uses the same `before` and `after` phone sc
 |---|---|
 | `show` | `hook`, `before`, `after` or `end`. The after phone wipes in on the first `after` beat. |
 | `text` | The on-screen line. Six words at most. Must work with the sound off. |
-| `vo` | The spoken line, in its own words, said the way a person talks, short and quick. Never the on-screen line read out (the render warns if it is). Required on every beat. Delivery is directed with [audio tags] at the start of a phrase ([excited], [curious], [sigh], [frustrated], [dry amusement], [warm]), CAPS on the one word to stress, and ... for a beat of hesitation. Aim for a tag or two per line: Graham wants it expressive, not flat. |
+| `vo` | The spoken line, in its own words, said the way a person talks, short and quick. Never the on-screen line read out (the render warns if it is). Required on every beat. Delivery is directed with [audio tags] at the start of a phrase ([excited], [curious], [sigh], [frustrated], [dry amusement], [warm]), CAPS on the one word to stress, and ... for a beat of hesitation. Pitch it like the Tidewhistle example: one tag on most lines, a second only where the line turns, CAPS on at most two words in the whole script, and middling tags ([annoyed], [sigh]) over extreme ones ([exasperated], [scoffs]). Graham wants it expressive, not flat, and not over the top. |
 | `focus` | Optional block id on that beat's screen. The camera moves to it and a ring marks it. |
 | `tap` | Optional `true`: a thumb taps the focused block. |
 | `zoom` | Optional camera zoom on the focus, default 1.12. |
