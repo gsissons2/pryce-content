@@ -8,57 +8,9 @@
       "caption": "",
       "captions": {},
       "images": [
-        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-11/zz-sample-tidewhistle-story/cover.jpg?v=d3cb468faf"
+        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-11/zz-sample-tidewhistle-story/cover.jpg?v=b444eaf2f6"
       ],
-      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-11/zz-sample-tidewhistle-story/video.mp4?v=c4b2195fe1"
-    },
-    {
-      "id": "zz-voice-a-charlie",
-      "format": "story-video",
-      "status": "PASS",
-      "schedule": {},
-      "caption": "",
-      "captions": {},
-      "images": [
-        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-11/zz-voice-a-charlie/cover.jpg?v=c38644b4bb"
-      ],
-      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-11/zz-voice-a-charlie/video.mp4?v=e44c1c7183"
-    },
-    {
-      "id": "zz-voice-b-alex",
-      "format": "story-video",
-      "status": "PASS",
-      "schedule": {},
-      "caption": "",
-      "captions": {},
-      "images": [
-        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-11/zz-voice-b-alex/cover.jpg?v=0f0a3d7ef9"
-      ],
-      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-11/zz-voice-b-alex/video.mp4?v=1b841d6d2d"
-    },
-    {
-      "id": "zz-voice-c-matt",
-      "format": "story-video",
-      "status": "PASS",
-      "schedule": {},
-      "caption": "",
-      "captions": {},
-      "images": [
-        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-11/zz-voice-c-matt/cover.jpg?v=491fba693b"
-      ],
-      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-11/zz-voice-c-matt/video.mp4?v=ab8235c81e"
-    },
-    {
-      "id": "zz-voice-d-emma",
-      "format": "story-video",
-      "status": "PASS",
-      "schedule": {},
-      "caption": "",
-      "captions": {},
-      "images": [
-        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-11/zz-voice-d-emma/cover.jpg?v=d9455f8c1a"
-      ],
-      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-11/zz-voice-d-emma/video.mp4?v=17f44b8838"
+      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-11/zz-sample-tidewhistle-story/video.mp4?v=242eba1039"
     }
   ]
 }
