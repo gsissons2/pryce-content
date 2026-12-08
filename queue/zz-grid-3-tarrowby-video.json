@@ -1,8 +1,8 @@
 {
- "id": "zz-grid-7-tarrowby-video",
+ "id": "zz-grid-3-tarrowby-video",
  "format": "story-video",
  "schedule": {
-  "instagram": "2026-12-20T12:30:00+11:00"
+  "instagram": "2026-12-16T12:30:00+11:00"
  },
  "captions": {
   "instagram": "A storm comes through on a Saturday and water is getting in. You find a local roofer. The homepage says “quality roofing solutions”, the phone number is part of the logo so you can’t tap it, and the only hours listed are Monday to Friday, 8 to 4.\n\nWe made leaks the headline, put weekend call-outs on the first screen, added real roof photos and a short call-back form, and kept a real call button on screen the whole way down.\n\nDoes your site say when you actually answer? Free review at prycedigital.com/book\n\n#roofing #tradies #webdesign #smallbusiness #melbourne",
@@ -66,7 +66,10 @@
    "before": "headline",
    "after": "headline"
   },
-  "strikeText": "This version loses the call."
+  "strikeText": "This version loses the call.",
+  "cover": {
+   "bg": "ink"
+  }
  },
  "published": {},
  "design": 2

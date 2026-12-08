@@ -26,7 +26,13 @@ Rotation rules (checked by `python engine/grid.py <specs> --render`, and shown i
 - Neighbouring Instagram posts never share a cover layout or a background.
 - No layout repeats within any three posts in a row.
 - Posts three apart sit on top of each other in the 3-column grid, so they never share a background either.
-- Video covers count as layout `video` on `ink` (their cover is a frame of the video), so put a light cover (`paper`, `blue`, `amber`) next to every video.
+- Posts 4 apart never share a background; the same business never twice within 6 posts; at most 1 video in any 3 posts; a business's carousel and video at least 2 days apart.
+- Video covers count as layout `video`; their background is measured from the rendered cover (each pixel votes for the nearest brand colour, anything dark is ink).
+- `"instagramGrid": false` on a story-video keeps its Reel off the profile grid (Reels tab only); the grid check then ignores it.
+
+Design 2 story videos get a designed Reel cover (`cover.jpg`, used as the Instagram cover): a solid band (`data.cover.bg`, default ink) with a big "Website redesign" pill and the hook beat's line (or `data.cover.text`), over a dimmed screenshot of the `closeup.before` block, ringed in amber. The logo and header stay hidden under the band.
+
+Stat covers: `data.coverStat.value` is the result, short and whole ("0", "2 in 3"), never the sample size or a decimal; the render warns otherwise.
 
 `redesign-carousel` with design 2 has **6 slides**, so it needs 6 `alt` texts:
 1. Cover: a full-width "Website redesign · Before → After" banner, the owner-facing `hook` (45 characters at most, 3 lines at 78 px), `hookSub` (the customer moment, 2 lines; the `pair` and `type` layouts leave it out, so the hook must work alone), and the layout and background from `data.cover` (above).

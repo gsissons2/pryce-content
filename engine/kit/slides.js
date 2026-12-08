@@ -250,6 +250,8 @@
     const off = statCover(d) ? 1 : 0, total = d.slides.length + off;
     const cbg = (d.cover || {}).bg || "blue";
     const clayout = (d.cover || {}).layout || "number";
+    if (off && i === 1 && d.coverStat && (/\d\.\d/.test(String(d.coverStat.value)) || String(d.coverStat.value).length > 6))
+      (window.__checks || []).push({ level: "warn", msg: `Cover number "${d.coverStat.value}" is hard to read as a grid thumbnail: use the result as a short whole number or "2 in 3" (never the sample size or a decimal)` });
     if (!["number", "type"].includes(clayout)) (window.__checks || []).push({ level: "error", msg: `Unknown stat cover layout "${clayout}" (use number or type)` });
     // type: the question huge, the study's number as a strip at the foot of the slide
     if (off && i === 1 && clayout === "type") return `<div class="${cls(`${cbg === "blue" ? "band" : cbg === "ink" ? "" : cbg} stype`)}">${head(1, total)}

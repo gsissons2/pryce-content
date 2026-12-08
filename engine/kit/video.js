@@ -141,6 +141,7 @@
          <div id="la" style="position:absolute;left:0;top:0">${window.KIT.phone("pha", d.after.screen, S)}</div>
          <div class="wipe" id="wipe"></div>
        </div><div id="tap"><i></i></div></div>` +
+      (v2 ? `<div id="vcover" class="bg-${esc(((d.cover || {}).bg) || "ink")}"><div class="vband"><span class="vpill mart">Website redesign</span><span class="vhook mart" data-max-lines="3">${esc((d.cover || {}).text || (d.beats[0] || {}).text || "")}</span></div><div class="vring"></div></div>` : "") +
       (v2 ? `<div id="endpill"><span class="mono">${esc(c.label)}</span><span class="mart">${esc(c.url)}</span></div><div id="strike"><i></i><span class="mart">${esc(d.strikeText || "This version loses the booking.")}</span></div>` : "") +
       `<div class="end"${v2 ? ' style="display:none"' : ""}><div style="display:flex;flex-direction:column;gap:28px"><span class="kick mono" style="font-size:30px">${esc(c.kicker)}</span><h2 class="mart" data-max-lines="3">${esc(c.headline)}</h2><p class="sub" data-max-lines="2">${esc(c.sub)}</p></div>
          <div class="card"><span class="mono">${esc(c.label)}</span><span class="u mart">${esc(c.url)}</span></div></div></div>` +
@@ -154,6 +155,14 @@
         #v #endpill .mono{font-size:24px;letter-spacing:.16em;color:#F4F1EA;font-weight:600}
         #v #endpill .mart{font-size:50px;letter-spacing:-.04em;color:var(--acc);white-space:nowrap}
         #v #strike{position:absolute;left:0;top:0;width:0;height:0;z-index:85;opacity:0}
+        #v #vcover{position:absolute;inset:0;z-index:95;display:none;pointer-events:none}
+        #v #vcover .vband{position:absolute;left:0;right:0;top:0;height:1000px;z-index:2;background:#0B0B0B;display:flex;flex-direction:column;justify-content:flex-end;gap:40px;padding:0 72px 64px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+        #v #vcover .vpill{align-self:flex-start;background:var(--acc);color:#0B0B0B;font-size:64px;letter-spacing:-.04em;line-height:1;padding:26px 36px;border-radius:20px;white-space:nowrap}
+        #v #vcover .vhook{font-size:92px;line-height:.98;letter-spacing:-.045em;color:#F4F1EA}
+        #v #vcover.bg-blue .vband{background:#8DC8E8}#v #vcover.bg-blue .vhook{color:#0B0B0B}#v #vcover.bg-blue .vpill{background:#0B0B0B;color:#8DC8E8}
+        #v #vcover.bg-paper .vband{background:#F4F1EA}#v #vcover.bg-paper .vhook{color:#0B0B0B}
+        #v #vcover.bg-amber .vband{background:#F5B841}#v #vcover.bg-amber .vhook{color:#0B0B0B}#v #vcover.bg-amber .vpill{background:#0B0B0B;color:#F5B841}
+        #v #vcover .vring{position:absolute;z-index:1;border:8px solid var(--warn);border-radius:20px;box-shadow:0 0 0 9999px rgba(11,11,11,.5)}
         #v #strike i{position:absolute;left:0;top:-5px;height:10px;width:0;background:#FF5C5C;border-radius:5px;box-shadow:0 4px 18px rgba(0,0,0,.4)}
         #v #strike span{position:absolute;left:0;top:34px;white-space:nowrap;font-size:40px;letter-spacing:-.03em;color:#fff;background:#FF5C5C;padding:12px 20px;border-radius:12px}` : ""}
         #v .scap em{display:block;font-style:normal;font-size:28px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:22px;color:#8A867D}
@@ -397,7 +406,29 @@
     window.frame(0);
     const starts = spec.format === "story-video" ? built.T.map(r => r[0]) : null;
     const sfx = spec.format === "story-video" && TL.v2 && TL.close && TL.close.a && TL.close.b ? [OPEN_AFTER] : [];
-    return { fps: 30, duration: Math.round(built.duration * 30) / 30, coverAt: built.coverAt, checks, starts, sfx };
+    if (TL.v2 && spec.format === "story-video" && !(TL.close && TL.close.b)) checks.push({ level: "warn", msg: "No data.closeup.before: the Reel cover needs a problem block to show" });
+    return { fps: 30, duration: Math.round(built.duration * 30) / 30, coverAt: built.coverAt, checks, starts, sfx, coverMode: TL.v2 && spec.format === "story-video" };
+  };
+
+  // design 2 story video cover (the Reel's grid tile): a solid band with a big "Website redesign" pill and
+  // the hook, over a dimmed screenshot of the usual homepage's problem block (not its logo or header)
+  window.showCover = function () {
+    if (!TL || TL.spec.format !== "story-video" || !TL.v2) return false;
+    const q = s => document.querySelector(s);
+    window.frame(TL.coverAt || 1.0);
+    document.querySelectorAll("#v .scap, #v .fring, #v #strike, #v #tap, #v #endpill").forEach(el => { el.style.opacity = 0; });
+    q("#la").style.clipPath = "inset(0 100% 0 0)";
+    q("#wipe").style.opacity = 0;
+    const f = TL.close && TL.close.b; if (!f) return false;
+    const z = 1.35, c = camOn(f, z);
+    c.ty = (1110 - CAM.winTop) - z * (f.y - f.h / 2); // the block's top sits just under the band, inside the 3:4 grid crop (y 240 to 1680)
+    q("#cam").style.transform = `translate(${c.tx}px,${c.ty}px) scale(${z})`;
+    q("#cam").style.opacity = 1;
+    const ring = q("#vcover .vring");
+    ring.style.left = `${Math.max(36, c.tx + z * (f.x - f.w / 2) - 16)}px`; ring.style.top = `${CAM.winTop + c.ty + z * (f.y - f.h / 2) - 16}px`;
+    ring.style.width = `${Math.min(1080 - 72, z * f.w + 32)}px`; ring.style.height = `${Math.min(330, z * f.h + 32)}px`;
+    q("#vcover").style.display = "block";
+    return true;
   };
 
   window.frame = function (t) {

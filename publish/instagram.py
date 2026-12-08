@@ -155,9 +155,9 @@ class Instagram:
         return str(cid)
 
     def post_reel(self, caption: str, *, video_path=None, video_url: str | None = None,
-                  cover_url: str | None = None, mode: str = "resumable") -> dict:
+                  cover_url: str | None = None, mode: str = "resumable", share_to_feed: bool = True) -> dict:
         self.ensure_quota()
-        body = {"media_type": "REELS", "caption": caption, "share_to_feed": True}
+        body = {"media_type": "REELS", "caption": caption, "share_to_feed": bool(share_to_feed)}
         if cover_url:
             body["cover_url"] = cover_url
         cid = None
@@ -193,7 +193,9 @@ def publish(http: Http, spec: dict, assets) -> dict:
             raise PermanentError(f"IG_REELS_UPLOAD must be resumable or url, not {mode!r}")
         cover = assets.urls.get(assets.cover.name) if assets.cover else None
         video_url = assets.urls.get(assets.video.name)
-        result = ig.post_reel(caption, video_path=assets.video, video_url=video_url, cover_url=cover, mode=mode)
+        # "instagramGrid": false posts the Reel to the Reels tab only, keeping it off the profile grid (WRITER.md, Grid variety)
+        result = ig.post_reel(caption, video_path=assets.video, video_url=video_url, cover_url=cover, mode=mode,
+                              share_to_feed=spec.get("instagramGrid", True) is not False)
     result["warnings"] = warnings + ig.warnings
     return result
 

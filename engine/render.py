@@ -80,6 +80,8 @@ def render_video(spec, outdir: Path, page, silent=False):
             page.screenshot(path=str(tmp / f"f{k:05d}.jpg"), type="jpeg", quality=92,
                             clip={"x": 0, "y": 0, "width": 1080, "height": 1920})
         page.evaluate("(t) => window.frame(t)", meta.get("coverAt", 1.0))
+        if meta.get("coverMode"):
+            page.evaluate("() => window.showCover()")  # design 2: a designed Reel cover, not a frame
         page.screenshot(path=str(outdir / "cover.jpg"), type="jpeg", quality=92,
                         clip={"x": 0, "y": 0, "width": 1080, "height": 1920})
         cmd = ["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(fps), "-i", str(tmp / "f%05d.jpg"),

@@ -1032,7 +1032,7 @@ def test_grid_rotation_rules():
         return d
 
     good = [spec(1, layout="type", bg="blue"), spec(2, "stat-carousel", bg="paper"), spec(3, "story-video"),
-            spec(4, layout="pair", bg="amber"), spec(5, layout="crop", bg="blue")]
+            spec(4, layout="pair", bg="amber"), spec(5, layout="crop", bg="ink")]
     assert grid.rotation_problems(good) == []
     assert grid.cover_style(spec(9, "story-video")) == ("video", "ink")
     assert grid.cover_style(spec(9, layout="type")) == ("type", "blue")
@@ -1043,3 +1043,16 @@ def test_grid_rotation_rules():
                spec(4, layout="tilt", bg="blue")]
     assert any("on top of each other" in m for m in grid.rotation_problems(stacked))
     assert [s["id"] for s in grid.grid_order(good)][0] == "p5"  # newest first, like the app
+    four = [spec(1, layout="type", bg="blue"), spec(2, layout="crop", bg="paper"), spec(3, layout="pair", bg="amber"),
+            spec(4, layout="tilt", bg="ink"), spec(5, layout="phone", bg="blue")]
+    assert any("4 posts apart" in m for m in grid.rotation_problems(four))
+    two_videos = [spec(1, "story-video"), spec(2, layout="crop", bg="paper"), spec(3, "story-video")]
+    assert any("two videos" in m for m in grid.rotation_problems(two_videos))
+    off = dict(spec(3, "story-video"), instagramGrid=False)
+    assert not any("two videos" in m for m in grid.rotation_problems([spec(1, "story-video"), spec(2, layout="crop", bg="paper"), off]))
+    a, b = spec(1, layout="type", bg="blue"), spec(4, "story-video")
+    a["data"]["business"] = b["data"]["business"] = "Tidewhistle Cabins"
+    msgs = grid.rotation_problems([a, spec(2, layout="crop", bg="paper"), spec(3, layout="pair", bg="amber"), b])
+    assert any("same business within 6" in m for m in msgs)
+    old = dict(spec(1, layout="phone", bg="ink"), design=1)
+    assert grid.rotation_problems([old, dict(spec(2, layout="phone", bg="ink"), design=1)]) == []  # older posts aren't judged

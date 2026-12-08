@@ -21,7 +21,7 @@ This is the instruction file for the weekly writing run (a scheduled Claude task
 | 4 | Redesigns (invented business) | 4 `redesign-carousel` + 4 `story-video` |
 | 3 | Data posts from the study | 3 `stat-carousel` (no video) |
 
-That is 7 carousels and 4 videos a week. Videos are `story-video` only (Graham, 7 Dec 2026): do not write `redesign-video` or `stat-video` any more, they are too fast to read and have no voice. Put the 4 videos on Mon, Tue, Thu, Sat. Daily slots (Melbourne time):
+That is 7 carousels and 4 videos a week. Videos are `story-video` only (Graham, 7 Dec 2026): do not write `redesign-video` or `stat-video` any more, they are too fast to read and have no voice. Put the 4 videos on Mon, Wed, Fri, Sat. Daily slots (Melbourne time):
 
 | Platform | Carousels | Videos |
 |---|---|---|
@@ -30,7 +30,17 @@ That is 7 carousels and 4 videos a week. Videos are `story-video` only (Graham, 
 | YouTube | none | 18:00 on video days (Short) |
 | LinkedIn | paused, schedule nothing | paused, schedule nothing |
 
-Never post the carousel and the video of the same business on the same day (it reads as auto-posted). Keep them at least 2 days apart. With redesigns A, B, C, D and videos Mon A, Tue B, Thu C, Sat D, a pattern that works: carousels Mon C, Tue D, Wed A, Thu data, Fri B, Sat data, Sun data.
+Never post the carousel and the video of the same business on the same day (it reads as auto-posted). Keep them at least 2 days apart, and on the Instagram grid at least 6 posts apart. At most 1 video in any 3 grid posts. Four videos in a week of 11 can't meet that across the week boundary, so the Friday video's Instagram Reel stays off the profile grid (`"instagramGrid": false`; it still goes to the Reels tab, TikTok and YouTube). The pattern that meets every rule, with redesigns A, B, C, D and stats S:
+
+| Day | 12:30 video | 19:00 carousel |
+|---|---|---|
+| Mon | A | D |
+| Tue | | S |
+| Wed | B | C |
+| Thu | | S |
+| Fri | C (`"instagramGrid": false`) | A |
+| Sat | D | S |
+| Sun | | B |
 
 LinkedIn is paused (Graham, 7 Dec 2026) until posting moves to the Pryce Digital company page: no `linkedin` key in any schedule or captions. When it returns, it caps at 5 posts a week (more cuts reach). Raise video volume only when a new video format is added (see "Formats wanted" below), not by repeating the same video.
 
@@ -38,7 +48,9 @@ LinkedIn is paused (Graham, 7 Dec 2026) until posting moves to the Pryce Digital
 
 People scroll past what they think they've already seen, and the profile grid is a shop window. So no two posts in a row should look like the same template, while everything still reads as Pryce.
 - Plan the week's covers before writing: give every carousel `data.cover` (`layout`, `bg`, and for redesigns `mark`), following FORMATS.md "Covers". Use at least 4 different redesign layouts and all four backgrounds in a week, and both stat layouts when there are 2 or more stat posts.
-- Rotation: neighbours never share a layout or background, no layout twice within three posts, posts three apart never share a background, and a light cover (paper, blue, amber) sits next to every video. `engine/grid.py` checks this and draws the grid; the PR preview and Telegram batch show it too.
+- Rotation: neighbours never share a layout or background, no layout twice within three posts, posts 3 or 4 apart never share a background, the same business never twice within 6 posts, and at most 1 video in any 3 posts. `engine/grid.py` checks all of this and draws the grid; the PR preview and Telegram batch show it too. It judges only design 2 posts not yet on Instagram; older posts count as neighbours.
+- Video covers: design 2 Reels get a designed cover (a solid band with a big "Website redesign" pill and the hook, over a dimmed screenshot of the problem block, never the logo or header). Set its band colour with `data.cover.bg` (ink, blue, paper, amber) and, if the hook beat's line doesn't work as a cover, `data.cover.text`. The grid check measures the rendered cover's colour, so pick the band to fit the rotation.
+- A good bg plan for the week above (posting order): pair/amber, stat/paper, video/ink, crop/blue, stat type/ink, tilt/amber, video/paper, stat/amber, type/blue. Then shift it each week.
 - Vary the phone crop on the cover: header, mid-page, booking card. Don't show the hero image on two covers in a row.
 - Match the layout to the story: `crop` when one line of the old site is the whole problem (a slogan, a photo menu), `pair` when the after is the selling point, `tilt` for booking flows, `type` when the hook is strong on its own, `phone` when the problem needs the page around it.
 - The banner, the type, the amber-for-problems and blue-for-fixes rule never change. That's what keeps it recognisably ours.
@@ -114,6 +126,7 @@ The video for each redesign is a `story-video` (spec in `docs/FORMATS.md`), usin
 - Respect the caveats in `data/README.md`: lab test wording, medians, groups of 80 plus.
 - Good angles: one industry against the median, platform comparisons, the lab vs real-visitor gap, how many sites take over 4 or 10 seconds, best and worst industries, a state comparison, page weight.
 - One idea per post. With `"design": 2` the cover is `data.hook` with `data.coverStat` as the big number (`data.cover`: layout `number` or `type`, bg per the rotation). The cover needs tension or a surprise aimed at owners ("We tested 12,621 small-business websites. Not one industry averaged a pass on Google's speed test."), never a bare average ("70 out of 100") or a question any blog could ask. Add one alt text for the cover.
+- The cover's big number (`data.coverStat.value`) is the RESULT, never the sample size: "0" industries passed, "2 in 3" sites fell short, not "12,621" sites tested. Keep it short and whole so it reads as a thumbnail: no decimals ("63.1%" becomes "2 in 3", with the exact figure in the label). Only round to a fraction when it's honest, and say "nearly" or "over" in the label when it isn't exact. The render warns on decimals or long numbers.
 - Every percentage says "of what" ("63.1% of sites fell short of Google's accessibility mark", not "63.1% fell short"). Lead with the failing side when that's the story, and don't lead with a number where most sites passed.
 - Rankings people can find themselves in ("Where does yours rank?") get saved and shared: list every industry with 80 or more sites across the bar slides, and don't highlight one without saying why.
 - Last slide is `{ "type": "cta", "cta": "save" }`.

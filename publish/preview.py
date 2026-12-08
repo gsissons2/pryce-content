@@ -104,12 +104,12 @@ def summary_entry(spec: dict, code: int, assets: Assets | None, urls: dict) -> d
 
 def grid_preview(specs: list[dict], out: Path, media_root: Path | None, pr, summary: dict) -> str:
     """The Instagram grid these posts make (newest top left) and any rotation problems (engine/grid.py)."""
-    ig = [s for s in specs if (s.get("schedule") or {}).get("instagram")]
-    if len(ig) < 3:
-        return ""
     sys.path.insert(0, str(ROOT / "engine"))
     import grid
-    problems = grid.rotation_problems(ig)
+    ig = [s for s in specs if grid.on_grid(s)]
+    if len(ig) < 3:
+        return ""
+    problems = grid.rotation_problems(ig, out)
     summary["gridNotes"] = problems
     lines = ["### Instagram grid", ""]
     try:

@@ -1,8 +1,8 @@
 {
- "id": "zz-grid-6-accessibility",
+ "id": "zz-grid-5-accessibility",
  "format": "stat-carousel",
  "schedule": {
-  "instagram": "2026-12-19T12:30:00+11:00"
+  "instagram": "2026-12-17T19:00:00+11:00"
  },
  "captions": {
   "instagram": "We ran 12,621 Australian small-business websites through Google’s lab test. On the accessibility check, 63.1% scored under 90 out of 100. Most landed in the middle, between 50 and 89.\n\nThe check looks at simple things. Is the text dark enough to read? Are the buttons big enough to tap? Does each photo have a short description for people who can’t see it? Does every form box say what it’s for?\n\nThey are some of the cheapest fixes on any site, and they help everyone, including you, squinting at your phone in the sun.\n\nFree review at prycedigital.com/book\n\n#webdesign #smallbusiness #accessibility #ux #australia",
@@ -106,13 +106,13 @@
    }
   ],
   "coverStat": {
-   "value": "63.1%",
-   "label": "of 12,621 small-business sites fell short"
+   "value": "2 in 3",
+   "label": "of small-business sites fell short (63.1%)"
   },
   "coverKicker": "Our study",
   "cover": {
    "layout": "type",
-   "bg": "paper"
+   "bg": "ink"
   }
  },
  "published": {},
