@@ -395,7 +395,7 @@
   }
 
   async function checkFonts(checks) {
-    const need = ['800 40px "Big Shoulders"', '400 40px "Instrument Serif"', 'italic 400 40px "Instrument Serif"', '500 20px "Geist Mono"', '400 20px "Geist"', '600 20px "Geist"'];
+    const need = ['800 40px "Big Shoulders"', '400 40px "Gloock"', '500 20px "Geist Mono"', '400 20px "Geist"', '600 20px "Geist"'];
     await Promise.all(need.map(q => document.fonts.load(q).catch(() => null)));
     await document.fonts.ready;
     need.forEach(q => { if (!document.fonts.check(q)) checks.push({ level: "error", msg: `Font not loaded: ${q}` }); });

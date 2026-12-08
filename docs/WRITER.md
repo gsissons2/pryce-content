@@ -136,7 +136,7 @@ The video for each redesign is a `story-video` (spec in `docs/FORMATS.md`), usin
 The kit sets the fonts; the writer's job is to write words that suit them.
 
 - **Big Shoulders Display 800, upper case:** what is read in the feed. Cover hooks, stat numbers, list numbers, the link. It is condensed and loud, so a cover hook can run to about 50 characters and still sit in three or four lines. Write it as a spoken sentence; the caps are styling, never type it in caps in the spec.
-- **Instrument Serif 400:** what is read after the swipe. Slide headlines, the closing line, the share line, and the "Website redesign" label in italic. It reads as an editor talking, so these lines should sound calm and specific ("Start again, please."), not shouty.
+- **Gloock 400 (serif):** what is read after the swipe. Slide headlines, the closing line, the share line, and the "Website redesign" label. It reads as an editor talking, so these lines should sound calm and specific ("Start again, please."), not shouty.
 - **Geist:** everything else (kickers, item titles, body, captions on slides).
 - Caps hooks: about 6 words, never more than 9. Upper case gets hard to read past that (outside audit, 8 Dec).
 - The serif never goes below 72px, and never on small labels: it is thin, and on black it breaks up.

@@ -21,11 +21,11 @@ p,h1,h2,span,div{font-kerning:normal}
 .kick{font-size:24px;letter-spacing:.18em;line-height:1;color:var(--acc)}
 .mart{font-family:"Martian Mono",ui-monospace,monospace;font-weight:800}
 /* type, Graham 8 Dec ("punch, then editorial"): Big Shoulders for what is read in the feed (cover hooks, stat numbers,
-   list numbers, the link); Instrument Serif for what is read after the swipe (slide headlines, the closing line, and the
-   "Website redesign" label in italic); Geist for everything else. Rules in docs/WRITER.md "Type". */
+   list numbers, the link); Gloock (serif) for what is read after the swipe (slide headlines, the closing line, and the
+   "Website redesign" label); Gloock replaced Instrument Serif the same day (Graham: less common); Geist for everything else. Rules in docs/WRITER.md "Type". */
 .bs{font-family:"Big Shoulders",Geist,sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.005em!important}
-.is{font-family:"Instrument Serif",Georgia,serif;font-weight:400;letter-spacing:-.015em!important}
-.is.it{font-style:italic}
+.is{font-family:"Gloock",Georgia,serif;font-weight:400;letter-spacing:-.015em!important}
+.is.it{font-style:normal}
 
 /* hook */
 .hook{display:flex;flex-direction:column;gap:28px;padding-top:84px}
@@ -167,7 +167,7 @@ p,h1,h2,span,div{font-kerning:normal}
 
 /* up close */
 .v2 .close{display:flex;flex-direction:column;gap:30px}
-.v2 .close h2{font-size:80px;line-height:1}
+.v2 .close h2{font-size:72px;line-height:1}
 .v2 .panel{display:flex;flex-direction:column;gap:16px;align-items:flex-start}
 .v2 .crop{position:relative;width:904px;height:330px;border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 0 0 2px var(--tone),0 24px 60px rgba(0,0,0,.5)}
 .v2 .crop .inner{position:absolute;left:0;top:0;transform-origin:0 0}

@@ -99,7 +99,7 @@ Graham, 8 Dec: the posts looked AI-made. What the kit does about it now:
 ## Type (design 2, Dec 2026)
 
 Classes in engine/kit/kit.css: `.bs` = Big Shoulders 800 upper case (cover hooks, stat and list numbers, the link card);
-`.is` = Instrument Serif 400 (slide headlines, closing line, share line; `.is.it` italic for the "Website redesign" label);
+`.is` = Gloock 400 serif (slide headlines, closing line, share line);
 Geist for everything else. Videos follow the same split: hook beat and cover hook in `.bs`, later captions and titles in `.is`.
 Big Shoulders is condensed, so cover hook sizes are `hookPx() * 1.32` (bsPx). Both have letter-spacing fixed by the class,
 so don't set letter-spacing inline. Fonts and OFL licences are in assets/fonts. Martian Mono is no longer used in design 2.
