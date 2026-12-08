@@ -1,79 +1,93 @@
 {
- "id": "2026-12-11-southgate-plumbing-reel",
- "format": "story-video",
- "schedule": {
-  "instagram": "2026-12-11T12:30:00+11:00",
-  "tiktok": "2026-12-11T12:45:00+11:00",
-  "youtube": "2026-12-11T18:00:00+11:00"
- },
- "captions": {
-  "instagram": "Plumbers: a burst pipe doesn’t fill in a form and wait 2–3 business days. They call the next plumber on Google.\n\nA typical plumbing homepage opens on a stock photo of a handshake, no number to tap, and a quote form that promises a reply in a few days. We put “available now” and one-tap call at the top.\n\nFree homepage review, link in bio.\n\n#plumbingbusiness #tradiebusiness #tradie #smallbusinessowner #australianbusiness",
-  "tiktok": "Plumbers: your website sends emergency jobs to the next plumber on Google. Website for tradies, fixed. #plumbingbusiness #tradie #tradiebusiness",
-  "youtube": {
-   "title": "Plumbers: why emergency jobs skip your website",
-   "description": "A typical plumbing homepage, redesigned so a customer with a burst pipe can see you’re available and call in one tap. Free homepage review: prycedigital.com/book"
-  }
- },
- "alt": [],
- "data": {
-  "business": "Southgate Plumbing",
-  "cta": "bio",
-  "beats": [
-   {
-    "show": "hook",
-    "text": "Burst pipes ring someone else.",
-    "vo": "Burst pipe... and they ring the next plumber on Google."
-   },
-   {
-    "show": "before",
-    "focus": [
-     "stock-hero",
-     "quote-form"
+  "id": "2026-12-11-southgate-plumbing-reel",
+  "format": "story-video",
+  "schedule": {
+    "instagram": "2026-12-11T12:30:00+11:00",
+    "tiktok": "2026-12-11T12:45:00+11:00",
+    "youtube": "2026-12-11T18:00:00+11:00"
+  },
+  "captions": {
+    "instagram": "Plumbers: a burst pipe doesn’t fill in a form and wait 2–3 business days. They call the next plumber on Google.\n\nA typical plumbing homepage opens on a stock photo of a handshake, no number to tap, and a quote form that promises a reply in a few days. We put “available now” and one-tap call at the top.\n\nFree homepage review, link in bio.\n\n#plumbingbusiness #tradiebusiness #tradie #smallbusinessowner #australianbusiness",
+    "tiktok": "Plumbers: your website sends emergency jobs to the next plumber on Google. Website for tradies, fixed. #plumbingbusiness #tradie #tradiebusiness",
+    "youtube": {
+      "title": "Plumbers: why emergency jobs skip your website",
+      "description": "A typical plumbing homepage, redesigned so a customer with a burst pipe can see you’re available and call in one tap. Free homepage review: prycedigital.com/book"
+    }
+  },
+  "alt": [],
+  "data": {
+    "business": "Southgate Plumbing",
+    "cta": "bio",
+    "beats": [
+      {
+        "show": "hook",
+        "text": "Burst pipes ring someone else.",
+        "vo": "Burst pipe... and they ring the next plumber on Google."
+      },
+      {
+        "show": "before",
+        "focus": [
+          "stock-hero",
+          "quote-form"
+        ],
+        "tags": [
+          "Hero: a stock handshake",
+          "Form: reply in 2–3 days"
+        ],
+        "text": "No number. A form.",
+        "vo": "[sighs] A handshake photo... no number to tap... and a form that gets back to you in two to three DAYS.",
+        "hunt": true
+      },
+      {
+        "show": "after",
+        "focus": "available",
+        "text": "Can you come today? Answered.",
+        "vo": "[brightly] Ours says it first: available now, about an hour away."
+      },
+      {
+        "show": "after",
+        "focus": "call",
+        "tap": "call",
+        "text": "One tap to call.",
+        "vo": "One tap, and they're talking to you."
+      },
+      {
+        "show": "end",
+        "text": "Is yours sending jobs away?",
+        "vo": "Link in bio."
+      }
     ],
-    "tags": [
-     "Hero: a stock handshake",
-     "Form: reply in 2–3 days"
-    ],
-    "text": "No number. A form.",
-    "vo": "[sighs] A handshake photo... no number to tap... and a form that gets back to you in two to three DAYS."
-   },
-   {
-    "show": "after",
-    "focus": "available",
-    "text": "Can you come today? Answered.",
-    "vo": "[brightly] Ours says it first: available now, about an hour away."
-   },
-   {
-    "show": "after",
-    "focus": "call",
-    "tap": "call",
-    "text": "One tap to call.",
-    "vo": "One tap, and they're talking to you."
-   },
-   {
-    "show": "end",
-    "text": "Is yours sending jobs away?",
-    "vo": "Link's in the bio if you want yours looked at."
-   }
-  ],
-  "closeup": {
-   "before": "stock-hero",
-   "after": "available"
+    "closeup": {
+      "before": "stock-hero",
+      "after": "available"
+    },
+    "strikeText": "This version loses the job.",
+    "cover": {
+      "bg": "amber",
+      "text": "Plumbers: burst pipes ring someone else."
+    },
+    "before": {
+      "screen": "screens/southgate-before.json"
+    },
+    "after": {
+      "screen": "screens/southgate-after.json"
+    },
+    "transition": "swipe",
+    "payoff": {
+      "kind": "call",
+      "title": "Southgate Plumbing",
+      "sub": "calling…"
+    },
+    "look": {
+      "before": "The usual homepage",
+      "after": "Our redesign",
+      "hookTag": "Website redesign · Before → After",
+      "bar": "thin",
+      "barText": "Website redesign",
+      "pill": "acc"
+    }
   },
-  "strikeText": "This version loses the job.",
-  "cover": {
-   "bg": "amber",
-   "text": "Plumbers: burst pipes ring someone else."
-  },
-  "before": {
-   "screen": "screens/southgate-before.json"
-  },
-  "after": {
-   "screen": "screens/southgate-after.json"
-  },
-  "transition": "swipe"
- },
- "published": {},
- "design": 2,
- "instagramGrid": false
+  "published": {},
+  "design": 2,
+  "instagramGrid": false
 }

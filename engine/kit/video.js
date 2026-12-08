@@ -123,11 +123,54 @@
       // design 2: the last line gets 0.45 s of room after it, so the loop never clips the last word
       const tail = v2 && i === d.beats.length - 1 ? 0.45 : 0.04;
       const voice = vd[i] != null ? vd[i] + tail : (b.vo ? 0.05 + words(b.vo) / 3.4 + tail : 0);
-      const min = b.show === "end" ? (v2 ? 1.8 : 2.4) : b.show === "hook" ? (v2 ? 1.9 : 1.4) : 1.0;
+      const min = b.show === "end" ? (v2 ? 1.2 : 2.4) : b.show === "hook" ? (v2 ? 1.9 : 1.4) : v2 && b.tap && d.payoff ? 2.4 : 1.0;
       const len = b.secs || Math.max(read, voice, min);
       const r = [t, t + len]; t += len; return r;
     });
   }
+  // ---- round 3 helpers (outside audit 8 Dec: captions, page that acts, variety) ----
+  // split a caption into 2 to 3 word groups, breaking at punctuation first; shorter groups go first
+  function chunkText(s) {
+    const out = [];
+    s.split(/(?<=[.?!,:;])\s+/).forEach(part => {
+      const w = part.split(/\s+/).filter(Boolean); if (!w.length) return;
+      const n = Math.ceil(w.length / 3), base = Math.floor(w.length / n), extra = w.length % n;
+      let k = 0; for (let j = 0; j < n; j++) { const len = base + (j >= n - extra ? 1 : 0); out.push(w.slice(k, k + len).join(" ")); k += len; }
+    });
+    return out.length ? out : [s];
+  }
+  // labels, top bar and end pill: data.look overrides, otherwise picked from the business name
+  function lookFor(d) {
+    let h = 7; for (const ch of (d.business || "")) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+    const L = d.look || {}, pick = (a, sh) => a[(h >>> sh) % a.length];
+    const lab = pick([["The usual homepage", "Our redesign"], ["Old site", "Rebuilt"], ["Before", "After the rebuild"]], 0);
+    return {
+      before: L.before || lab[0], after: L.after || lab[1],
+      hookTag: L.hookTag || pick(["Website redesign · Before → After", "Website redesign", "Old site → new site"], 3),
+      bar: L.bar || pick(["thin", "none", "thick"], 6), barText: L.barText || pick(["Website redesign", "Before / after", "Homepage rebuild"], 9),
+      pill: L.pill || pick(["acc", "paper", "line"], 12),
+    };
+  }
+  // what the tap does: a call screen, or a booking confirmation sheet (data.payoff), drawn inside the redesign phone
+  function payoffHTML(d) {
+    const p = d.payoff, ui = "font-family:-apple-system,Inter,Geist,sans-serif";
+    if (p.kind === "call") {
+      const ini = (p.title || d.business || "").split(/\s+/).map(w => w[0]).join("").slice(0, 2).toUpperCase();
+      return `<div id="payoff" class="po-call" style="position:absolute;inset:0;z-index:40;opacity:0;background:linear-gradient(180deg,#2a2d33,#16181c);color:#fff;${ui};display:flex;flex-direction:column;align-items:center">
+        <div style="margin-top:150px;width:96px;height:96px;border-radius:48px;background:#5b6270;display:flex;align-items:center;justify-content:center;font-size:38px;font-weight:600">${esc(ini)}</div>
+        <div style="margin-top:22px;font-size:30px;font-weight:600;letter-spacing:-.02em">${esc(p.title || d.business)}</div>
+        <div class="po-sub" style="margin-top:8px;font-size:17px;color:rgba(255,255,255,.62)">${esc(p.sub || "calling…")}</div>
+        <div style="margin-top:auto;margin-bottom:120px;width:76px;height:76px;border-radius:38px;background:#E5484D;display:flex;align-items:center;justify-content:center">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="#fff" style="transform:rotate(135deg)"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></div></div>`;
+    }
+    return `<div id="payoff" class="po-sheet" style="position:absolute;inset:0;z-index:40;opacity:0;${ui}">
+      <div class="po-dim" style="position:absolute;inset:0;background:rgba(0,0,0,.38)"></div>
+      <div class="po-card" style="position:absolute;left:18px;right:18px;top:150px;background:#fff;color:#111;border-radius:24px;padding:28px 24px 30px;display:flex;flex-direction:column;align-items:flex-start;gap:10px;box-shadow:0 -10px 40px rgba(0,0,0,.25)">
+        <div style="width:54px;height:54px;border-radius:27px;background:#1F9D55;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+        <div style="font-size:26px;font-weight:700;letter-spacing:-.02em;margin-top:6px">${esc(p.title || "Booking confirmed")}</div>
+        <div style="font-size:16px;line-height:1.4;color:#555">${esc(p.sub || "")}</div></div></div>`;
+  }
+
   function buildStory(spec) {
     const d = spec.data, S = 1.9, v2 = (spec.design || 1) >= 2;
     CAM = v2 ? STORY_CAM2 : STORY_CAM;
@@ -137,11 +180,16 @@
     const T = storyTiming(d, v2), duration = T[T.length - 1][1];
     const PW = Math.round(390 * S) + 20, PH = Math.round(844 * S) + 20;
     const c = typeof d.cta === "object" ? d.cta : window.KIT.CTA[d.cta || "review"];
-    const tag = b => b.show === "hook" ? (v2 ? `<em class="mono rd">Website redesign · Before → After</em>` : "")
-      : b.show === "before" || b.show === "after" ? `<em class="mono ${b.show}">${b.show === "before" ? (v2 ? "The usual homepage" : "Before") : (v2 ? "Our redesign" : "After")}</em>` : "";
+    // round 3 audit: vary the labels, top bar and end card between videos (seeded by the business, or data.look)
+    const V = v2 ? lookFor(d) : null;
+    const tag = b => b.show === "hook" ? (v2 ? `<em class="mono rd">${esc(V.hookTag)}</em>` : "")
+      : b.show === "before" || b.show === "after" ? `<em class="mono ${b.show}">${b.show === "before" ? (v2 ? V.before : "Before") : (v2 ? V.after : "After")}</em>` : "";
+    // round 3 audit: captions of two or three words that change about every second, not one line held for the beat
+    const capText = (b, i) => !v2 ? `<span class="${b.show === "hook" ? "bs" : "is"}" data-max-lines="3">${esc(b.text || "")}</span>`
+      : `<div class="cks">${chunkText(b.text || "").map((w, j) => `<span class="${b.show === "hook" ? "bs" : "is"} ck" data-j="${j}" data-max-lines="2">${esc(w)}</span>`).join("")}</div>`;
     const caps = d.beats.map((b, i) => b.show === "end" && !v2 ? "" :
-      `<div class="scap${b.show === "hook" ? " shook" : ""}" data-b="${i}">${tag(b)}<span class="${b.show === "hook" ? "bs" : "is"}" data-max-lines="3">${esc(b.text || "")}</span></div>`).join("");
-    const html = shell(v2 ? "Website redesign" : LABEL) + caps +
+      `<div class="scap${b.show === "hook" ? " shook" : ""}" data-b="${i}">${tag(b)}${capText(b, i)}</div>`).join("");
+    const html = shell(v2 ? V.bar : LABEL) + caps +
       `<div id="win" style="position:absolute;left:0;right:0;top:${CAM.winTop}px;height:${CAM.winH}px;overflow:hidden${v2 ? ";perspective:2400px;perspective-origin:50% 42%" : ""}${v2 ? `;-webkit-mask-image:linear-gradient(to bottom,#000 ${CAM.safeMaxY + 60 - CAM.winTop}px,transparent ${CAM.safeMaxY + 200 - CAM.winTop}px)` : ""}">
        <div id="cam" style="position:absolute;left:0;top:0;width:${PW}px;height:${PH}px;transform-origin:0 0">
          <div id="lb" style="position:absolute;left:0;top:0;z-index:1">${window.KIT.phone("phb", d.before.screen, S)}</div>
@@ -149,7 +197,7 @@
          <div class="wipe" id="wipe"></div>
        </div><div id="tap"><i></i></div></div>` +
       (v2 ? `<div id="vcover" class="bg-${esc(((d.cover || {}).bg) || "ink")}"><div class="vband"><span class="vpill is it">Website redesign</span><span class="vhook bs" data-max-lines="3">${esc((d.cover || {}).text || (d.beats[0] || {}).text || "")}</span></div><div class="vring"></div></div>` : "") +
-      (v2 ? `<div id="endpill"><span class="mono">${esc(c.label)}</span><span class="bs">${esc(c.url)}</span></div>${d.strikeText ? `<div id="strike"><i></i><span>${esc(d.strikeText)}</span></div>` : ""}` : "") +
+      (v2 ? `<div id="endpill" class="ep-${V.pill}"><span class="mono">${esc(c.label)}</span><span class="bs">${esc(c.url)}</span></div>${d.strikeText ? `<div id="strike"><i></i><span>${esc(d.strikeText)}</span></div>` : ""}` : "") +
       `<div class="end"${v2 ? ' style="display:none"' : ""}><div style="display:flex;flex-direction:column;gap:28px"><span class="kick mono" style="font-size:30px">${esc(c.kicker)}</span><h2 class="is" data-max-lines="3">${esc(c.headline)}</h2><p class="sub" data-max-lines="2">${esc(c.sub)}</p></div>
          <div class="card"><span class="mono">${esc(c.label)}</span><span class="u bs">${esc(c.url)}</span></div></div></div>` +
       `<style>
@@ -161,6 +209,11 @@
         #v #endpill{position:absolute;left:120px;right:120px;top:1130px;z-index:90;opacity:0;background:var(--acc);color:#0B0B0B;border:0;border-radius:26px;padding:30px 36px;display:flex;flex-direction:column;gap:14px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
         #v #endpill .mono{font-size:30px;color:#0B0B0B}
         #v #endpill .bs{font-size:84px;line-height:.92;color:#0B0B0B;white-space:nowrap}
+        #v #endpill.ep-paper{background:#F4F1EA}
+        #v #endpill.ep-line{background:#0B0B0B;border:5px solid var(--acc)}#v #endpill.ep-line .mono{color:#F4F1EA}#v #endpill.ep-line .bs{color:var(--acc)}
+        #v .scap .cks{display:grid}#v .scap .cks .ck{grid-area:1/1;opacity:0;transform-origin:0 70%}
+        #v.bar-none .bar{display:none}#v.bar-none .vh{opacity:0}
+        #v.bar-thick .bar{height:10px}#v.bar-thick .bar i{background:var(--acc)}
         #v #strike{position:absolute;left:0;top:0;width:0;height:0;z-index:85;opacity:0}
         #v #vcover{position:absolute;inset:0;z-index:95;display:none;pointer-events:none}
         #v #vcover .vband{position:absolute;left:0;right:0;top:0;height:1000px;z-index:2;background:#0B0B0B;display:flex;flex-direction:column;justify-content:flex-end;gap:40px;padding:0 72px 64px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
@@ -186,7 +239,7 @@
         #v .fring.before{border-color:var(--warn);box-shadow:0 0 0 9999px rgba(11,11,11,.32)}
         #v .fring .ftag{position:absolute;left:-7px;top:calc(100% + 12px);white-space:nowrap;background:var(--warn);color:#0B0B0B;font-family:Geist,system-ui,sans-serif;font-weight:600;font-size:30px;letter-spacing:-.02em;padding:10px 16px;border-radius:10px}` : ""}
       </style>`;
-    return { html, T, duration, coverAt: v2 ? 1.6 : 1.2, PW, PH, S, flip };
+    return { html, T, duration, coverAt: v2 ? 1.6 : 1.2, PW, PH, S, flip, look: V };
   }
   function storyMeasure(d, checks) {
     // focus rectangles in phone-local px (camera at identity), one per beat
@@ -244,6 +297,7 @@
   }
   function storyCamFor(i) {
     const { spec, focus, PW } = TL; const b = spec.data.beats[i];
+    if (TL.v2 && b.show === "end" && spec.data.payoff) return { z: 1, tx: CAM.x0 - PW / 2, ty: CAM.top };
     if (TL.v2 && b.show === "end" && TL.close && TL.close.a) return camOn(TL.close.a, 1);
     if (b.show === "hook" || b.show === "end" || !focus[i]) return { z: 1, tx: CAM.x0 - PW / 2, ty: CAM.top };
     const f = focus[i];
@@ -271,16 +325,31 @@
       const pin = k === 0 ? 1 : prog(t, ka, ka + 0.15), pout = prog(t, kb - 0.1, kb);
       el.style.opacity = t >= ka && t < kb ? pin * (1 - pout) : 0;
       el.style.transform = `translateY(${(1 - pin) * 28}px)`;
+      // word groups: each one cuts in with a small pop, spread over the beat by word count
+      const cks = el.querySelectorAll(".ck"); if (!cks.length) return;
+      const wc = [...cks].map(c => c.textContent.split(/\s+/).length), tot = wc.reduce((x, y) => x + y, 0);
+      let cum = 0;
+      cks.forEach((c, j) => {
+        const s0 = j === 0 ? ka : ka + (kb - ka) * cum / tot; cum += wc[j];
+        const s1 = j === cks.length - 1 ? kb : ka + (kb - ka) * cum / tot;
+        const on = t >= s0 && t < s1, p = clamp((t - s0) / 0.16);
+        c.style.opacity = on ? 1 : 0;
+        c.style.transform = `scale(${j === 0 && k === 0 && t < 0.05 ? 1 : 1.08 - 0.08 * ease(p)})`;
+      });
     });
     // camera eases from the previous beat's framing to this one's over 0.7 s
     let cur = storyCamFor(i), prev = i > 0 ? storyCamFor(i - 1) : cur, m = prog(t, a, a + 0.35);
+    if (TL.v2 && i > 0 && d.payoff && d.beats[i - 1].tap) prev = { z: 1, tx: CAM.x0 - TL.PW / 2, ty: CAM.top };
     // design 2 cold open: 0 to 0.8 s the redesign, pushing in on the fix; hard cut to the old site with a strike
     const cold = TL.v2 && i === 0 && TL.close && TL.close.a && TL.close.b;
     const inAfterOpen = cold && t < OPEN_AFTER;
+    const HW = TL.v2 && !d.coldOpen ? 1.0 : 0;
     if (cold) {
       const zc = 1.45;
       if (inAfterOpen) { const p = ease(t / OPEN_AFTER); cur = prev = camOn(TL.close.a, zc + 0.25 * p); }
-      else { const p = ease((t - OPEN_AFTER) / (bEnd - OPEN_AFTER)); cur = prev = camOn(TL.close.b, zc + 0.05 * p); }
+      // round 3: the first second shows the whole old page (whip in, cookie bar and chat pop), then a hard cut to the problem
+      else if (t < HW) { const zw = (CAM.safeMaxY - CAM.winTop - 30) / TL.PH; cur = prev = { z: zw, tx: CAM.x0 - zw * TL.PW / 2, ty: 10 }; }
+      else { const p = ease((t - OPEN_AFTER - HW) / (bEnd - OPEN_AFTER - HW)); cur = prev = camOn(TL.close.b, zc + 0.05 * p); }
       m = 1;
     }
     if (TL.v2 && i === 1 && cold) { prev = camOn(TL.close.b, 1.5 * 1.07); }
@@ -293,6 +362,11 @@
       const fz = cut ? cut.f : (cold && i === 0) ? TL.close.b : (TL.tapAt && TL.tapAt[i]) || (TL.focus[i] && !TL.focus[i].many ? TL.focus[i] : null);
       const px = fz ? tx + z * fz.x : 540, py = fz ? ty + z * fz.y : CAM.winH / 3;
       tx = px - (px - tx) * k; ty = py - (py - ty) * k; z *= k;
+      // the tap's payoff: once the button is pressed the camera pulls back to show the whole phone answering
+      if (b.tap && d.payoff) {
+        const pb = prog(t, a + 0.8, a + 1.25), full = { z: 1, tx: CAM.x0 - TL.PW / 2, ty: CAM.top };
+        z += (full.z - z) * pb; tx += (full.tx - tx) * pb; ty += (full.ty - ty) * pb;
+      }
     }
     const endP = b.show === "end" && !TL.v2 ? prog(t, a, a + 0.6) : 0;
     const firstAfter = d.beats.findIndex(x => x.show === "after");
@@ -307,7 +381,7 @@
       // swipe: a thumb drags the old site off to the left and the redesign comes in behind it, like changing tabs
       const sp = TL.flip ? 0 : inAfterOpen ? 1 : ease(clamp((t - fa + 0.15) / 0.5));
       if (!TL.flip) {
-        q("#lb").style.transform = `translateX(${-sp * TL.PW * 1.08}px)`; q("#la").style.transform = `translateX(${(1 - sp) * TL.PW * 1.08}px)`;
+        q("#lb").style.transform = `translateX(${-sp * TL.PW * 1.08}px)`; q("#la").style.transform = `translateX(${(1 - sp) * TL.PW * 1.08}px)`; q("#la").style.visibility = sp > 0 ? "visible" : "hidden";
       }
       // something changes about every second: inside a long beat, hard punch-in cuts alternate the framing
       const punch = (b.show === "before" || b.show === "after") && !b.tap && !(TL.focus[i] && TL.focus[i].many) && lt > 0.3
@@ -316,7 +390,12 @@
       const tapCalm = b.tap ? 1 - 0.75 * prog(t, a, a + 0.3) : 1;
       let yaw, pitch;
       if (inAfterOpen) { yaw = -9 + 6 * ease(t / OPEN_AFTER); pitch = 6; }
-      else if (b.show === "hook") { yaw = -16 + 9 * ease(clamp(lt / Math.max(0.6, bEnd - a))); pitch = 9 - 3 * ease(clamp(lt / 1.2)); }
+      else if (b.show === "hook") {
+        // round 3: the phone whips in from a hard angle in the first half second, then settles
+        const w = i === 0 ? ease(clamp(lt / 0.5)) : 1;
+        yaw = -16 - 34 * (1 - w) + 9 * ease(clamp(lt / Math.max(0.6, bEnd - a))); pitch = 9 + 10 * (1 - w) - 3 * ease(clamp(lt / 1.2));
+        z *= 1 + 0.25 * (1 - w); tx = 540 - (540 - tx) * (1 + 0.25 * (1 - w)); ty = CAM.focusY - (CAM.focusY - ty) * (1 + 0.25 * (1 - w));
+      }
       else if (b.show === "end") { yaw = 12 * ease(prog(t, a, a + 0.8)) + 10 * clamp((lt - 0.8) / 2.5); pitch = 7 * ease(prog(t, a, a + 0.8)); }
       else { const dir = b.show === "after" ? 1 : -1; yaw = dir * (7 - 4 * clamp(lt / 2)) * tapCalm + 1.5 * Math.sin(t * 1.3); pitch = (4 + 1.2 * Math.sin(t * 0.9)) * tapCalm; }
       const turn = 180 * fp, mid = Math.sin(Math.PI * fp);
@@ -327,6 +406,17 @@
       q("#lb").style.opacity = dim; q("#la").style.opacity = dim; cam.style.opacity = 1;
       if (TL.flip) { const front = Math.cos((turn + yaw) * Math.PI / 180) > 0; q("#lb").style.visibility = front ? "visible" : "hidden"; q("#la").style.visibility = front ? "hidden" : "visible"; }
       q("#la").style.clipPath = "none"; q("#wipe").style.opacity = 0;
+      // round 3: the old site acts up in the first second: the cookie bar slams up, the chat bubble pops
+      const t0 = T[0][0], ck = q('#phb [data-block="cookie"]'), ch = q('#phb [data-block="chat"]');
+      if (ck) { const u = clamp((t - t0 - 0.55) / 0.22), o = u < 1 ? 1 - Math.pow(1 - u, 3) * 1 + Math.sin(u * Math.PI) * 0.12 : 1; ck.style.transform = `translateY(${(1 - o) * 110}%)`; ck.style.opacity = t - t0 < 0.55 ? 0 : 1; }
+      if (ch) { const u = clamp((t - t0 - (ck ? 0.9 : 0.6)) / 0.25); ch.style.transform = `scale(${u <= 0 ? 0 : u < 1 ? 1.25 * Math.sin(u * Math.PI / 2) - 0.25 * u * u : 1})`; }
+      const po = q("#payoff");
+      if (po) {
+        const ti = d.beats.findIndex(x => x.tap && x.show === "after"), pa = ti >= 0 ? T[ti][0] + 0.8 : Infinity, pp = ease(clamp((t - pa) / 0.32));
+        po.style.opacity = t >= pa ? (po.classList.contains("po-call") ? pp : 1) : 0;
+        if (po.classList.contains("po-sheet")) { po.querySelector(".po-dim").style.opacity = pp; po.querySelector(".po-card").style.transform = `translateY(${(1 - pp) * 60}px) scale(${0.9 + 0.1 * pp})`; po.querySelector(".po-card").style.opacity = pp; }
+        else { const sub = po.querySelector(".po-sub"); sub.style.opacity = 0.55 + 0.45 * Math.abs(Math.cos((t - pa) * 2.4)); }
+      }
     } else {
       cam.style.transform = `translate(${tx}px,${ty + endP * 300}px) scale(${z})`;
       cam.style.opacity = 1 - endP;
@@ -348,15 +438,15 @@
     if (TL.v2) {
       // strike-through on the old site's block after the cut
       const st = q("#strike");
-      if (st && cold && !inAfterOpen && TL.close.b) {
+      if (st && cold && !inAfterOpen && TL.close.b && t >= HW) {
         const f = TL.close.b, sx = tx + z * (f.x - f.w / 2) , sy = CAM.winTop + ty + z * f.y;
-        const p = ease((t - OPEN_AFTER - 0.1) / 0.35);
+        const p = ease((t - OPEN_AFTER - HW - 0.1) / 0.35);
         st.style.opacity = 1; st.style.transform = `translate(${Math.max(60, sx)}px,${sy}px)`;
         st.querySelector("span").style.top = `${z * f.h / 2 + 22}px`;
         st.querySelector("i").style.width = `${Math.min(z * f.w, 1080 - 120) * p}px`;
-        st.querySelector("span").style.opacity = prog(t, OPEN_AFTER + 0.35, OPEN_AFTER + 0.5);
+        st.querySelector("span").style.opacity = prog(t, OPEN_AFTER + HW + 0.35, OPEN_AFTER + HW + 0.5);
       } else if (st) st.style.opacity = 0;
-      const ep = b.show === "end" ? prog(t, a + 0.2, a + 0.5) : 0, pill = q("#endpill");
+      const ep = b.show === "end" ? prog(t, a + 0.05, a + 0.3) : 0, pill = q("#endpill");
       pill.style.opacity = ep; pill.style.transform = `translateY(${(1 - ep) * 30}px)`;
     }
     // thumb: moves in, presses, ripples
@@ -364,12 +454,22 @@
     if (b.tap && f) {
       const sx = tx + z * f.x, sy = ty + z * f.y;
       const inP = prog(t, a + 0.2, a + 0.5), press = clamp((lt - 0.55) / 0.2), rip = clamp((lt - 0.6) / 0.5);
-      tap.style.opacity = inP * (1 - prog(t, bEnd - 0.3, bEnd));
+      tap.style.opacity = inP * (1 - prog(t, d.payoff ? a + 0.85 : bEnd - 0.3, d.payoff ? a + 1.05 : bEnd));
       tap.style.transform = `translate(${sx}px,${sy + (1 - inP) * 160}px)`;
       tap.querySelector("i").style.transform = `scale(${1 - 0.18 * Math.sin(press * Math.PI)})`;
       let ring = tap.querySelector("b"); if (!ring) { ring = document.createElement("b"); tap.appendChild(ring); }
       ring.style.opacity = rip > 0 && rip < 1 ? 1 - rip : 0; ring.style.transform = `scale(${1 + rip * 0.9})`;
+    } else if (TL.v2 && b.hunt && cut) {
+      // round 3: a thumb hunting the old page for the number: it lands on each block in turn and nothing happens
+      const f2 = cut.f, u = (t - cut.s0) / cut.slot, dx = (cut.j % 2 ? -1 : 1) * 0.18 * f2.w;
+      const sx = tx + z * (f2.x + dx * (1 - ease(clamp(u / 0.35)))), sy = ty + z * (f2.y + f2.h * 0.1) + 40 * (1 - ease(clamp(u / 0.35)));
+      tap.style.opacity = Math.min(1, u * 8, (1 - u) * 8); tap.style.transform = `translate(${sx}px,${sy}px)`;
+      const pr = clamp((u - 0.42) / 0.14), rp = clamp((u - 0.5) / 0.35);
+      tap.querySelector("i").style.transform = `scale(${1 - 0.18 * Math.sin(pr * Math.PI)})`;
+      let ring = tap.querySelector("b"); if (!ring) { ring = document.createElement("b"); tap.appendChild(ring); }
+      ring.style.borderColor = "#fff"; ring.style.opacity = rp > 0 && rp < 1 ? 0.8 * (1 - rp) : 0; ring.style.transform = `scale(${1 + rp * 0.7})`;
     } else tap.style.opacity = 0;
+    { const rg = tap.querySelector("b"); if (rg && !(TL.v2 && b.hunt && cut)) rg.style.borderColor = ""; }
     if (TL.v2 && !TL.flip && firstAfter >= 0) {
       // the thumb that does the swipe
       const fa = T[firstAfter][0], sw = clamp((t - fa + 0.3) / 0.75);
@@ -425,6 +525,11 @@
     else return { checks: [{ level: "error", msg: `Unknown video format ${spec.format}` }], fps: 30, duration: 0 };
     stage.innerHTML = built.html;
     stage.classList.toggle("v2", (spec.design || 1) >= 2);
+    if (built.look) {
+      document.getElementById("v").classList.add(`bar-${built.look.bar}`);
+      const ps = document.querySelector("#pha .screen");
+      if (spec.data.payoff && ps) ps.insertAdjacentHTML("beforeend", payoffHTML(spec.data));
+    }
     await window.KIT.checkFonts(checks);
     await window.KIT.waitImages(checks);
     await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
