@@ -18,4 +18,9 @@ Text, keyword and button live in `config/comment-automations.json`.
 2. Actions, **Comment replies**, Run workflow with `apply` unticked: the log says what it would create for each connected platform.
 3. Run it again with `apply` ticked. It creates only what's missing and never edits or deletes. To change one later, delete it in the Zernio dashboard (Automations) and run again.
 
-Until step 3 is done, don't write `"cta": "comment"` in any spec: the posts would ask for comments nobody answers.
+## Status
+
+- TikTok and YouTube: **on** since 8 Dec 2026 (public replies created in Zernio).
+- Instagram: **off** until Instagram is connected in Zernio (step 1), then run step 3 again.
+
+Until Instagram is on, don't write `"cta": "comment"` in any spec: Instagram commenters would get no answer. When it's on, update this status.
