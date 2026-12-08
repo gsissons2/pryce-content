@@ -122,9 +122,12 @@
     const T = storyTiming(d), duration = T[T.length - 1][1];
     const PW = Math.round(390 * S) + 20, PH = Math.round(844 * S) + 20;
     const c = typeof d.cta === "object" ? d.cta : window.KIT.CTA[d.cta || "review"];
+    const v2 = (spec.design || 1) >= 2;
+    const tag = b => b.show === "hook" ? (v2 ? `<em class="mono rd">Website redesign · Before → After</em>` : "")
+      : b.show === "before" || b.show === "after" ? `<em class="mono ${b.show}">${b.show === "before" ? (v2 ? "Their website now" : "Before") : (v2 ? "Our redesign" : "After")}</em>` : "";
     const caps = d.beats.map((b, i) => b.show === "end" ? "" :
-      `<div class="scap${b.show === "hook" ? " shook" : ""}" data-b="${i}">${b.show === "before" || b.show === "after" ? `<em class="mono ${b.show}">${b.show === "before" ? "Before" : "After"}</em>` : ""}<span class="mart" data-max-lines="3">${esc(b.text || "")}</span></div>`).join("");
-    const html = shell(LABEL) + caps +
+      `<div class="scap${b.show === "hook" ? " shook" : ""}" data-b="${i}">${tag(b)}<span class="mart" data-max-lines="3">${esc(b.text || "")}</span></div>`).join("");
+    const html = shell(v2 ? "Website redesign" : LABEL) + caps +
       `<div id="win" style="position:absolute;left:0;right:0;top:${STORY_CAM.winTop}px;height:${STORY_CAM.winH}px;overflow:hidden">
        <div id="cam" style="position:absolute;left:0;top:0;width:${PW}px;height:${PH}px;transform-origin:0 0">
          <div id="lb" style="position:absolute;left:0;top:0">${window.KIT.phone("phb", d.before.screen, S)}</div>
@@ -139,6 +142,9 @@
         #v .scap.shook span{font-size:104px;line-height:.98}
         #v .scap em{display:block;font-style:normal;font-size:28px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:22px;color:#8A867D}
         #v .scap em.after{color:var(--acc)}
+        #v .scap em.before{color:${v2 ? "var(--warn)" : "#8A867D"}}
+        #v .scap em.rd{display:inline-block;background:var(--acc);color:#0B0B0B;font-weight:600;font-size:32px;letter-spacing:.12em;padding:18px 26px;border-radius:14px;margin-bottom:30px}
+        #v .vh span:last-child{color:${v2 ? "var(--acc)" : "inherit"}}
         #v #tap{position:absolute;left:0;top:0;width:0;height:0;opacity:0;z-index:80}
         #v #tap i{position:absolute;left:-46px;top:-46px;width:92px;height:92px;border-radius:46px;background:rgba(15,15,15,.38);border:4px solid #fff;box-shadow:0 6px 30px rgba(0,0,0,.45)}
         #v #tap b{position:absolute;left:-46px;top:-46px;width:92px;height:92px;border-radius:46px;border:4px solid var(--acc)}

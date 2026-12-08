@@ -42,23 +42,23 @@
   function redesignV2(d, i) {
     const total = 6;
     if (i === 1) return `<div class="${cls("start")}">${head(1, total)}
-      <div class="hook2"><span class="kick mono">${esc(d.kicker || "Homepage redesign")}</span><h1 class="mart" data-max-lines="3">${keep(d.hook)}</h1><p class="sub" data-max-lines="2">${esc(d.hookSub)}</p></div>
-      <div class="pair"><div class="p b"><span class="chip b">Before</span>${phone("ph0", d.before.screen, 0.92)}</div><div class="p a"><span class="chip a">After</span>${phone("ph1", d.after.screen, 0.92)}</div></div></div>`;
+      <div class="hook2"><div class="rbanner"><span class="mart">Website redesign</span><span class="mono">Before → After</span></div><h1 class="mart" data-max-lines="2">${keep(d.hook)}</h1><p class="sub" data-max-lines="2">${esc(d.hookSub)}</p></div>
+      <div class="pair"><div class="p b"><span class="chip b">Old site</span>${phone("ph0", d.before.screen, 0.92)}</div><div class="p a"><span class="chip a">Redesign</span>${phone("ph1", d.after.screen, 0.92)}</div></div></div>`;
     if (i === 2 || i === 3) {
       const side = i === 2 ? d.before : d.after;
-      return `<div class="${cls(i === 2 ? "warn" : "")}">${head(i, total)}<div class="mid">${phone("ph", side.screen, 1.1)}${callouts(i === 2 ? "Before · what’s wrong" : "After · what changed", side.title, side.items)}</div>${foot(d.business || LABEL, "Swipe →")}</div>`;
+      return `<div class="${cls(i === 2 ? "warn" : "")}">${head(i, total)}<div class="mid">${phone("ph", side.screen, 1.1)}${callouts(i === 2 ? "Old site · what’s wrong" : "Redesign · what changed", side.title, side.items)}</div>${foot(d.business || LABEL, "Swipe →")}</div>`;
     }
     if (i === 4) {
       const c = closeup(d);
       if (!d.closeup) (window.__checks || []).push({ level: "warn", msg: "No data.closeup: pick the before problem and after fix for the Up close slide" });
       return `<div class="${cls()}">${head(4, total)}<div class="close"><div style="display:flex;flex-direction:column;gap:18px"><span class="kick mono">Up close</span><h2 class="mart" data-max-lines="2">${esc(c.title || "The change that matters most")}</h2></div>
-        <div class="panel" style="--tone:var(--warn)"><div class="crop" id="cb"></div><div class="cap"><span class="mono">Before</span><span class="tt" data-max-lines="1">${esc(c.b.title)}</span></div></div>
-        <div class="panel" style="--tone:var(--acc)"><div class="crop" id="ca"></div><div class="cap"><span class="mono">After</span><span class="tt" data-max-lines="1">${esc(c.a.title)}</span></div></div>
+        <div class="panel" style="--tone:var(--warn)"><div class="crop" id="cb"></div><div class="cap"><span class="mono">Old site</span><span class="tt" data-max-lines="1">${esc(c.b.title)}</span></div></div>
+        <div class="panel" style="--tone:var(--acc)"><div class="crop" id="ca"></div><div class="cap"><span class="mono">Redesign</span><span class="tt" data-max-lines="1">${esc(c.a.title)}</span></div></div>
         </div>${foot(d.business || LABEL, "Swipe →")}</div>`;
     }
     if (i === 5) return `<div class="${cls()}">${head(5, total)}<div class="sbs">
-      <div class="c"><div class="lbl"><span class="mono" style="color:var(--warn)">Before</span><span class="stat" data-max-lines="2">${esc(d.before.stat)}</span></div>${phone("ph0", d.before.screen, 0.98)}</div>
-      <div class="c"><div class="lbl"><span class="mono" style="color:var(--acc)">After</span><span class="stat" data-max-lines="2">${esc(d.after.stat)}</span></div>${phone("ph1", d.after.screen, 0.98)}</div>
+      <div class="c"><div class="lbl"><span class="mono" style="color:var(--warn)">Old site</span><span class="stat" data-max-lines="2">${esc(d.before.stat)}</span></div>${phone("ph0", d.before.screen, 0.98)}</div>
+      <div class="c"><div class="lbl"><span class="mono" style="color:var(--acc)">Redesign</span><span class="stat" data-max-lines="2">${esc(d.after.stat)}</span></div>${phone("ph1", d.after.screen, 0.98)}</div>
       </div>${foot(d.business || LABEL, "Swipe →")}</div>`;
     const c = typeof d.cta === "object" ? d.cta : CTA[d.cta || "review"];
     return ctaSlide(c, 6, total, LABEL);
@@ -106,7 +106,7 @@
         }
         if (i === 4) return `<div class="slide">${head(4, total)}<div class="sbs">
           <div class="c"><div class="lbl"><span class="mono" style="color:var(--dim)">Before</span><span class="stat">${esc(d.before.stat)}</span></div>${phone("ph0", d.before.screen, 0.95)}</div>
-          <div class="c"><div class="lbl"><span class="mono" style="color:var(--acc)">After</span><span class="stat">${esc(d.after.stat)}</span></div>${phone("ph1", d.after.screen, 0.95)}</div>
+          <div class="c"><div class="lbl"><span class="mono" style="color:var(--acc)">Redesign</span><span class="stat">${esc(d.after.stat)}</span></div>${phone("ph1", d.after.screen, 0.95)}</div>
           </div>${foot(LABEL, "Swipe →")}</div>`;
         const c = typeof d.cta === "object" ? d.cta : CTA[d.cta || "review"];
         return `<div class="slide">${head(5, total)}<div class="cta"><div class="t"><span class="kick mono">${esc(c.kicker)}</span><h2 class="mart" data-max-lines="3">${esc(c.headline)}</h2><p class="sub" data-max-lines="2">${esc(c.sub)}</p></div>
@@ -285,7 +285,7 @@
     const hb = slide.querySelector(".hook");
     if (hb && hb.getBoundingClientRect().bottom > 760) checks.push({ level: "error", msg: "Hook text is too tall, phone would be hidden" });
     const h2b = slide.querySelector(".hook2");
-    if (h2b && h2b.getBoundingClientRect().bottom > 610) checks.push({ level: "error", msg: "Hook text is too tall, it would cover the phones" });
+    if (h2b && h2b.getBoundingClientRect().bottom > 660) checks.push({ level: "error", msg: "Hook text is too tall, it would cover the phones" });
     // No "concept / not a client project" label any more (Graham, 8 Dec 2026).
   }
 

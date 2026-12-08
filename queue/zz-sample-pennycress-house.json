@@ -19,7 +19,7 @@
   "business": "Pennycress House",
   "post": "19",
   "hook": "Need a room without steps?",
-  "hookSub": "This guesthouse never says. Here’s the redesign.",
+  "hookSub": "This guesthouse’s website never says. Here’s our redesign.",
   "before": {
    "screen": "screens/pennycress-before.json",
    "title": "Lovely rooms. No details.",

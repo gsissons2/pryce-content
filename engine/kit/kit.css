@@ -97,10 +97,13 @@ p,h1,h2,span,div{font-kerning:normal}
 .v2.warn .mk{background:var(--warn)}
 
 /* cover: hook over two tilted phones */
-.v2 .hook2{display:flex;flex-direction:column;gap:30px;padding-top:56px;position:relative;z-index:5}
-.v2 .hook2 h1{font-size:96px;line-height:.96;letter-spacing:-.05em}
+.v2 .hook2{display:flex;flex-direction:column;gap:30px;padding-top:44px;position:relative;z-index:5}
+.v2 .rbanner{align-self:stretch;display:flex;align-items:center;justify-content:space-between;gap:28px;white-space:nowrap;background:var(--acc);color:#0B0B0B;border-radius:18px;padding:20px 30px}
+.v2 .rbanner .mart{font-size:54px;line-height:1;letter-spacing:-.04em}
+.v2 .rbanner .mono{font-size:22px;letter-spacing:.1em;font-weight:600}
+.v2 .hook2 h1{font-size:88px;line-height:.96;letter-spacing:-.05em}
 .v2 .hook2 .sub{font-size:36px;line-height:1.3;color:var(--soft);text-wrap:pretty;max-width:860px}
-.v2 .pair{position:absolute;left:0;right:0;top:640px;height:900px}
+.v2 .pair{position:absolute;left:0;right:0;top:700px;height:900px}
 .v2 .pair .p{position:absolute;top:0}
 .v2 .pair .p.b{left:96px;transform:rotate(-7deg);transform-origin:50% 0;filter:saturate(.75) brightness(.8)}
 .v2 .pair .p.a{left:520px;top:-30px;transform:rotate(5deg);transform-origin:50% 0}

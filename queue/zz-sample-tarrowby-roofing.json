@@ -19,7 +19,7 @@
   "business": "Tarrowby Roofing",
   "post": "20",
   "hook": "Leaking roof. It’s Saturday.",
-  "hookSub": "This roofer’s homepage says weekdays, 8 to 4. Here’s the fix.",
+  "hookSub": "This roofer’s website says weekdays, 8 to 4. Here’s our redesign.",
   "before": {
    "screen": "screens/tarrowby-before.json",
    "title": "Office hours. No leaks.",

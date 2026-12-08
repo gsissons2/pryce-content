@@ -36,6 +36,7 @@ LinkedIn is paused (Graham, 7 Dec 2026) until posting moves to the Pryce Digital
 The video for each redesign is a `story-video` (spec in `docs/FORMATS.md`), using the same before and after screens as its carousel. Example: `queue/examples/tidewhistle-story.json`.
 
 - Write it as a guest on their phone, in first person, at a real moment ("Two kids, one kelpie, and I NEED a cabin"). Not a presenter explaining a redesign.
+- The hook beat must make it plain we're looking at a website, in the guest's own voice: "Two kids, one kelpie... and this cabin's website won't say if dogs are okay." The banner says "Website redesign" from the first frame; the voice backs it up in the first two seconds.
 - 6 to 8 beats: hook, 3 or 4 before beats, 2 after beats, end. Aim for 18 to 25 seconds. Graham found anything slower made him want to scroll.
 - On-screen `text`: 6 words at most, must make sense with the sound off.
 - Spoken `vo`: short, quick, its own words, never the screen read out. Australian, casual ("Yeah... nah."). Direct it with audio tags as FORMATS.md describes, at the level of the example: expressive, not over the top.
@@ -45,6 +46,7 @@ The video for each redesign is a `story-video` (spec in `docs/FORMATS.md`), usin
 
 ## Redesigns
 
+- **At first glance it must be obvious the post is a website redesign** (Graham, 8 Dec 2026). Design 2 puts a "Website redesign · Before → After" banner on the cover and on the video's opening, and labels the phones "Old site" and "Redesign". Your words have to do the rest: `hookSub` names the kind of business and says website or homepage ("This guesthouse's website never says. Here's our redesign."), and the story video's hook line says it's a website within the first two seconds (see Story videos). Don't open with a line that could be about anything else.
 - Every new spec has `"design": 2` (see `docs/FORMATS.md`). A redesign carousel then has 6 slides and needs 6 alt texts, and needs `data.closeup` naming the before problem and after fix that make the most obvious picture when magnified.
 
 - The business is invented. Before using a name, web search it with "Australia" and the trade. If a real business uses it, pick another. Never use the name of any real hotel, restaurant, venue or trade business.
