@@ -60,9 +60,17 @@ p,h1,h2,span,div{font-kerning:normal}
 .card .u{font-size:48px;letter-spacing:-.04em;line-height:1}
 
 /* ---------- phone ---------- */
-.bezel{position:relative;flex:none;padding:10px;background:#1A1A1A;
-  box-shadow:inset 0 0 0 1px rgba(244,241,234,0.16),0 30px 80px rgba(0,0,0,0.55),0 8px 24px rgba(0,0,0,0.4)}
-.scr{position:relative;overflow:hidden;background:#fff}
+.bezel{position:relative;flex:none;padding:10px;background:transparent;--sh:0 40px 90px rgba(0,0,0,.55),0 10px 26px rgba(0,0,0,.4)}
+/* frame image: 506x960pt, screen hole at 58pt; body is the screen + 18pt each side */
+.bezel::after{content:"";position:absolute;z-index:25;pointer-events:none;left:calc(10px - 58px * var(--s));top:calc(10px - 58px * var(--s));
+  width:calc(506px * var(--s));height:calc(960px * var(--s));background:url(img/frame-black.png) 0 0/100% 100% no-repeat}
+.bezel::before{content:"";position:absolute;z-index:0;left:calc(10px - 18px * var(--s));top:calc(10px - 18px * var(--s));
+  width:calc(426px * var(--s));height:calc(880px * var(--s));border-radius:calc(73px * var(--s));box-shadow:var(--sh)}
+.v2.paper .bezel::after{background-image:url(img/frame-silver.png)}
+/* glass: a faint sheen across the screen, as a real phone catches light */
+.scr::after{content:"";position:absolute;inset:0;z-index:19;pointer-events:none;
+  background:linear-gradient(118deg,rgba(255,255,255,.10) 0%,rgba(255,255,255,.03) 34%,rgba(255,255,255,0) 35%,rgba(255,255,255,0) 100%)}
+.scr{position:relative;z-index:1;overflow:hidden;background:#fff}
 .scr>.screen{position:absolute;left:0;top:0;transform-origin:0 0}
 .island{position:absolute;border-radius:999px;background:#000;z-index:20}
 .mk{position:absolute;z-index:30;width:48px;height:48px;border-radius:24px;background:var(--acc);display:flex;align-items:center;justify-content:center;
@@ -86,9 +94,13 @@ p,h1,h2,span,div{font-kerning:normal}
 
 /* ---------- design 2 (Dec 2026): Pantone 2905 C blue, amber for problems, blue bands ---------- */
 .v2{--acc:#8DC8E8;--warn:#F5B841}
-.slide.v2{background-image:linear-gradient(rgba(141,200,232,0.05) 1px,transparent 1px),linear-gradient(90deg,rgba(141,200,232,0.05) 1px,transparent 1px)}
+/* design 2 surfaces: no ruled grid (it read as a template). Light falls off from a soft key light (--lx/--ly, set per post),
+   with film grain over everything and paper fibre on paper, so no colour is ever a flat fill */
+.slide.v2{--lx:22%;--ly:12%;background-size:100% 100%;background-image:radial-gradient(130% 95% at var(--lx) var(--ly),rgba(255,255,255,.075),rgba(255,255,255,0) 55%,rgba(0,0,0,.28) 100%)}
+.slide.v2::after{content:"";position:absolute;inset:0;z-index:60;pointer-events:none;background:url(img/grain.png) 0 0/512px 512px;mix-blend-mode:overlay;opacity:.34}
+.slide.v2.paper::after{background:url(img/grain.png) 0 0/512px 512px,url(img/paper.png) 0 0/768px 768px;mix-blend-mode:soft-light;opacity:.85}
 .slide.v2.band{--fg:#0B0B0B;--soft:#1E3442;--dim:#2E4A5C;--rule:rgba(11,11,11,0.22);background-color:#8DC8E8;color:#0B0B0B;
-  background-image:linear-gradient(rgba(11,11,11,0.06) 1px,transparent 1px),linear-gradient(90deg,rgba(11,11,11,0.06) 1px,transparent 1px)}
+  background-image:radial-gradient(120% 90% at var(--lx) var(--ly),rgba(255,255,255,.22),rgba(255,255,255,0) 50%,rgba(60,40,0,.16) 100%)}
 .v2.band .kick{color:#0B0B0B}
 .v2.band .s-rule:before,.v2.band .s-rule:after{background:#0B0B0B}
 .v2.band .card{background:#0B0B0B;color:#8DC8E8}
@@ -110,18 +122,18 @@ p,h1,h2,span,div{font-kerning:normal}
 .v2 .covring.acc{border-color:var(--acc);box-shadow:none}
 /* cover backgrounds: paper (warm off-white) joins ink and blue */
 .slide.v2.paper{--fg:#0B0B0B;--soft:#3B3934;--dim:#6E6A60;--rule:rgba(11,11,11,0.18);background-color:#F4F1EA;color:#0B0B0B;
-  background-image:linear-gradient(rgba(11,11,11,0.05) 1px,transparent 1px),linear-gradient(90deg,rgba(11,11,11,0.05) 1px,transparent 1px)}
+  background-image:radial-gradient(120% 90% at var(--lx) var(--ly),rgba(255,255,255,.22),rgba(255,255,255,0) 50%,rgba(60,40,0,.16) 100%)}
 .v2.paper .s-rule:before,.v2.paper .s-rule:after{background:#0B0B0B}
 .v2.band .rbanner{background:#0B0B0B;color:#8DC8E8}
 .slide.v2.amber{--fg:#0B0B0B;--soft:#3A2A06;--dim:#5A4512;--rule:rgba(11,11,11,0.22);--acc:#0B0B0B;background-color:#F5B841;color:#0B0B0B;
-  background-image:linear-gradient(rgba(11,11,11,0.06) 1px,transparent 1px),linear-gradient(90deg,rgba(11,11,11,0.06) 1px,transparent 1px)}
+  background-image:radial-gradient(120% 90% at var(--lx) var(--ly),rgba(255,255,255,.22),rgba(255,255,255,0) 50%,rgba(60,40,0,.16) 100%)}
 .v2.amber .s-rule:before,.v2.amber .s-rule:after{background:#0B0B0B}
 .v2.amber .rbanner{background:#0B0B0B;color:#F5B841}
 .v2.amber .chip.b{background:#0B0B0B;color:#F5B841}
 .v2.amber .covring{border-color:#0B0B0B}
 .v2.amber .kick{color:#0B0B0B}
-.v2.amber .bezel{box-shadow:0 40px 90px rgba(11,11,11,.35)}
-.v2.paper .bezel,.v2.band .bezel,.v2.amber .bezel{box-shadow:0 40px 90px rgba(11,11,11,.35)}
+
+.v2.paper .bezel,.v2.band .bezel,
 /* cover layouts */
 .v2 .covph.tilt{left:250px;top:700px}
 .v2 .covph.tilt.angled{transform:rotate(-8deg);transform-origin:30% 0}

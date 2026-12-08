@@ -34,7 +34,10 @@
   #v .end .sub{font-size:40px;line-height:1.3;color:#D9D5CA}
   #v .stage-slide{position:absolute;left:0;top:285px;opacity:0}
   #v .stage-slide .s-head{visibility:hidden}
-  #v .stage-slide .slide{background:transparent}`;
+  #v .stage-slide .slide{background:transparent}
+  #v .stage-slide .slide::after{display:none}
+  .v2 #v{background-image:radial-gradient(120% 70% at 30% 8%,rgba(255,255,255,.06),rgba(255,255,255,0) 55%,rgba(0,0,0,.3) 100%);background-size:100% 100%}
+  .v2 #v::after{content:"";position:absolute;inset:0;z-index:400;pointer-events:none;background:url(img/grain.png) var(--gx,0) var(--gy,0)/512px 512px;mix-blend-mode:overlay;opacity:.3}`;
 
   function shell(rightLabel) {
     return `<style>${frameCSS}</style><div id="v"><div class="vh mono"><span>Pryce Digital</span><span>${esc(rightLabel)}</span></div><div class="bar"><i></i></div>`;
@@ -364,6 +367,7 @@
     const checks = []; window.__checks = checks;
     const stage = document.getElementById("stage");
     let built;
+    window.seedFeel(spec.id);
     if (spec.format === "redesign-video") built = buildRedesign(spec);
     else if (spec.format === "stat-video") built = buildStat(spec);
     else if (spec.format === "story-video") built = buildStory(spec);
@@ -433,6 +437,9 @@
 
   window.frame = function (t) {
     if (!TL) return;
+    // film grain moves every frame, like real footage (still grain reads as a dirty screen)
+    const fn = Math.round(t * 30), v = document.getElementById("v");
+    if (v) { v.style.setProperty("--gx", `${(fn * 173) % 512}px`); v.style.setProperty("--gy", `${(fn * 311) % 512}px`); }
     if (TL.spec.format === "redesign-video") poseRedesign(t);
     else if (TL.spec.format === "story-video") poseStory(t);
     else poseStat(t);

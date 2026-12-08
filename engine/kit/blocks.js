@@ -8,7 +8,7 @@
   const PHOTO = p => `url('${window.ASSET_ROOT || "../../assets/photos/"}${p}')`;
 
   const SVG = {
-    status: c => `<svg width="74" height="13" viewBox="0 0 74 13" fill="none"><g fill="${c}"><rect x="0" y="8" width="3" height="4" rx=".8"/><rect x="4.6" y="6" width="3" height="6" rx=".8"/><rect x="9.2" y="3.5" width="3" height="8.5" rx=".8"/><rect x="13.8" y="1" width="3" height="11" rx=".8"/></g><g transform="translate(22 .5)" fill="${c}"><path d="M8 2.2c2.4 0 4.6.9 6.2 2.5l1.1-1.1C13.4 1.7 10.8.6 8 .6S2.6 1.7.7 3.6l1.1 1.1C3.4 3.1 5.6 2.2 8 2.2z"/><path d="M8 5.4c1.5 0 2.9.6 3.9 1.6l1.1-1.1C11.7 4.6 9.9 3.8 8 3.8s-3.7.8-5 2.1l1.1 1.1c1-1 2.4-1.6 3.9-1.6z"/><path d="M8 8.6c.6 0 1.2.2 1.6.7L8 11 6.4 9.3c.4-.5 1-.7 1.6-.7z"/></g><rect x="44.5" y=".5" width="25" height="12" rx="3.8" stroke="${c}" stroke-opacity=".4"/><rect x="46.5" y="2.5" width="21" height="8" rx="2.2" fill="${c}"/><path d="M71 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2z" fill="${c}" fill-opacity=".45"/></svg>`,
+    status: c => `<svg width="74" height="13" viewBox="0 0 74 13" fill="none"><g fill="${c}"><rect x="0" y="8" width="3" height="4" rx=".8"/><rect x="4.6" y="6" width="3" height="6" rx=".8"/><rect x="9.2" y="3.5" width="3" height="8.5" rx=".8"/><rect x="13.8" y="1" width="3" height="11" rx=".8"/></g><g transform="translate(22 .5)" fill="${c}"><path d="M8 2.2c2.4 0 4.6.9 6.2 2.5l1.1-1.1C13.4 1.7 10.8.6 8 .6S2.6 1.7.7 3.6l1.1 1.1C3.4 3.1 5.6 2.2 8 2.2z"/><path d="M8 5.4c1.5 0 2.9.6 3.9 1.6l1.1-1.1C11.7 4.6 9.9 3.8 8 3.8s-3.7.8-5 2.1l1.1 1.1c1-1 2.4-1.6 3.9-1.6z"/><path d="M8 8.6c.6 0 1.2.2 1.6.7L8 11 6.4 9.3c.4-.5 1-.7 1.6-.7z"/></g><rect x="44.5" y=".5" width="25" height="12" rx="3.8" stroke="${c}" stroke-opacity=".4"/><rect x="46.5" y="2.5" width="${window.__feel ? window.__feel.batt : 21}" height="8" rx="2.2" fill="${c}"/><path d="M71 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2z" fill="${c}" fill-opacity=".45"/></svg>`,
     burger: c => `<svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 6.5h18M3 12h18M3 17.5h18" stroke="${c}" stroke-width="2" stroke-linecap="round"/></svg>`,
     chev: (c, d) => `<svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="${d}" stroke="${c}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
     down: c => `<svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3.5 5.5L7 9l3.5-3.5" stroke="${c}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
@@ -25,7 +25,7 @@
   const wrap = (p, type, style, inner, cls = "") => `<div class="b b-${type} ${cls}" data-block="${esc(p.id || type)}" style="${style}">${inner}</div>`;
 
   const B = {
-    status: (p) => wrap(p, "status", "", `<div class="sb"><span class="tm" style="color:${p.color}">9:41</span>${SVG.status(p.color)}</div>`),
+    status: (p) => wrap(p, "status", "", `<div class="sb"><span class="tm" style="color:${p.color}">${window.__feel ? window.__feel.clock : "9:41"}</span>${SVG.status(p.color)}</div>`),
 
     header: (p) => {
       const logo = p.logoParts
@@ -149,6 +149,17 @@
     if (!fn) { (window.__checks = window.__checks || []).push({ level: "error", msg: `Unknown block type: ${b.type}` }); return ""; }
     return fn(b, t);
   }
+
+  // small real-world details, seeded from the post id so each post differs but re-renders match:
+  // a lived-in clock (never Apple's 9:41), a part-used battery, and where the key light falls on the background
+  window.seedFeel = function (id) {
+    let h = 2166136261; for (const ch of String(id || "")) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619) >>> 0; }
+    const r = k => ((h = Math.imul(h ^ (h >>> 15), 2246822507) >>> 0) % k);
+    const hr = [7, 8, 10, 11, 12, 1, 2, 3, 4, 6, 8, 9][r(12)], mn = r(60);
+    let clock = `${hr}:${String(mn).padStart(2, "0")}`; if (clock === "9:41") clock = "9:47";
+    window.__feel = { clock, batt: 8 + r(12), lx: `${12 + r(70)}%`, ly: `${4 + r(18)}%` };
+    return window.__feel;
+  };
 
   window.renderScreen = function (screen) {
     const t = screen.theme;
