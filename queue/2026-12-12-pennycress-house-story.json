@@ -70,7 +70,8 @@
   },
   "cover": {
    "bg": "paper"
-  }
+  },
+  "transition": "swipe"
  },
  "published": {},
  "design": 2

@@ -40,7 +40,7 @@
    {
     "show": "after",
     "focus": "available",
-    "text": "Available now. Up top.",
+    "text": "Can you come today? Answered.",
     "vo": "[brightly] Ours says it first: available now, about an hour away."
    },
    {
@@ -70,7 +70,8 @@
   },
   "after": {
    "screen": "screens/southgate-after.json"
-  }
+  },
+  "transition": "swipe"
  },
  "published": {},
  "design": 2,

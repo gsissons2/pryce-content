@@ -14,8 +14,8 @@
    "type": "heroPhoto",
    "id": "hero",
    "height": 540,
-   "photo": "cand/plumb-cabinet.jpg",
-   "pos": "40% center",
+   "photo": "cand/plumb-bathroom.jpg",
+   "pos": "55% 30%",
    "shade": "linear-gradient(180deg,rgba(6,14,26,.6) 0%,rgba(6,14,26,.1) 26%,rgba(6,14,26,.12) 44%,rgba(6,14,26,.86) 100%)",
    "blocks": [
     {
@@ -93,7 +93,7 @@
      "id": "job-photos",
      "height": 112,
      "photos": [
-      "cand/plumb-heater.jpg",
+      "cand/plumb-wall-pipes.jpg",
       "trades/copper-bath-tap.jpg",
       "cand/heater-exterior.jpg"
      ]

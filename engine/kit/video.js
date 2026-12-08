@@ -65,7 +65,7 @@
       ttl("at", "After", d.after.title) + d.after.items.map((it, i) => cap(`a${i}`, i + 1, it)).join("") +
       `<div class="ph" id="phwrap" style="margin-left:${-BW / 2}px;width:${BW}px"><div style="position:relative">
          <div id="lb" style="position:relative;z-index:1">${window.KIT.phone("phb", d.before.screen, S)}</div>
-         <div id="la" style="position:absolute;left:0;top:0;z-index:2${v2 ? ";backface-visibility:hidden;-webkit-backface-visibility:hidden;transform:rotateY(180deg)" : ""}">${window.KIT.phone("pha", d.after.screen, S)}</div>
+         <div id="la" style="position:absolute;left:0;top:0;z-index:2">${window.KIT.phone("pha", d.after.screen, S)}</div>
          <div class="wipe" id="wipe"></div></div></div>` +
       `<div class="end"><div style="display:flex;flex-direction:column;gap:28px"><span class="kick mono" style="font-size:30px">${esc(c.kicker)}</span><h2 class="is" data-max-lines="3">${esc(c.headline)}</h2><p class="sub" data-max-lines="2">${esc(c.sub)}</p></div>
          <div class="card"><span class="mono">${esc(c.label)}</span><span class="u bs">${esc(c.url)}</span></div></div></div>`;
@@ -112,7 +112,9 @@
   // y 1050 and never below about y 1400, so nothing that matters sits in the bottom fifth (app UI).
   const STORY_CAM2 = { x0: 540, winTop: 610, winH: 1310, top: 40, focusY: 400, minBottom: 770, safeMaxY: 1400 };
   let CAM = STORY_CAM;
-  const OPEN_AFTER = 0.8; // design 2 cold open: the payoff first, then a hard cut to the old site
+  // design 2 cold open (payoff first, then a hard cut to the old site) only when the spec asks (data.coldOpen):
+  // the outside audit (8 Dec) found the payoff-first open read as the fix before the problem, with no cue
+  let OPEN_AFTER = 0.8;
   function storyTiming(d, v2) {
     const vd = d.voDurations || [];
     let t = 0;
@@ -129,6 +131,9 @@
   function buildStory(spec) {
     const d = spec.data, S = 1.9, v2 = (spec.design || 1) >= 2;
     CAM = v2 ? STORY_CAM2 : STORY_CAM;
+    OPEN_AFTER = v2 && !d.coldOpen ? 0 : 0.8;
+    // how the old site becomes the redesign: "flip" (the phone turns over) or "swipe" (a thumb swipes the new site in)
+    const flip = v2 && (d.transition || "flip") === "flip";
     const T = storyTiming(d, v2), duration = T[T.length - 1][1];
     const PW = Math.round(390 * S) + 20, PH = Math.round(844 * S) + 20;
     const c = typeof d.cta === "object" ? d.cta : window.KIT.CTA[d.cta || "review"];
@@ -138,9 +143,9 @@
       `<div class="scap${b.show === "hook" ? " shook" : ""}" data-b="${i}">${tag(b)}<span class="${b.show === "hook" ? "bs" : "is"}" data-max-lines="3">${esc(b.text || "")}</span></div>`).join("");
     const html = shell(v2 ? "Website redesign" : LABEL) + caps +
       `<div id="win" style="position:absolute;left:0;right:0;top:${CAM.winTop}px;height:${CAM.winH}px;overflow:hidden${v2 ? ";perspective:2400px;perspective-origin:50% 42%" : ""}${v2 ? `;-webkit-mask-image:linear-gradient(to bottom,#000 ${CAM.safeMaxY + 60 - CAM.winTop}px,transparent ${CAM.safeMaxY + 200 - CAM.winTop}px)` : ""}">
-       <div id="cam" style="position:absolute;left:0;top:0;width:${PW}px;height:${PH}px;transform-origin:0 0${v2 ? ";transform-style:preserve-3d" : ""}">
-         <div id="lb" style="position:absolute;left:0;top:0;z-index:1${v2 ? ";backface-visibility:hidden;-webkit-backface-visibility:hidden" : ""}">${window.KIT.phone("phb", d.before.screen, S)}</div>
-         <div id="la" style="position:absolute;left:0;top:0;z-index:2${v2 ? ";backface-visibility:hidden;-webkit-backface-visibility:hidden;transform:rotateY(180deg)" : ""}">${window.KIT.phone("pha", d.after.screen, S)}</div>
+       <div id="cam" style="position:absolute;left:0;top:0;width:${PW}px;height:${PH}px;transform-origin:0 0">
+         <div id="lb" style="position:absolute;left:0;top:0;z-index:1">${window.KIT.phone("phb", d.before.screen, S)}</div>
+         <div id="la" style="position:absolute;left:0;top:0;z-index:2${flip ? ";transform:scaleX(-1);visibility:hidden" : ""}">${window.KIT.phone("pha", d.after.screen, S)}</div>
          <div class="wipe" id="wipe"></div>
        </div><div id="tap"><i></i></div></div>` +
       (v2 ? `<div id="vcover" class="bg-${esc(((d.cover || {}).bg) || "ink")}"><div class="vband"><span class="vpill is it">Website redesign</span><span class="vhook bs" data-max-lines="3">${esc((d.cover || {}).text || (d.beats[0] || {}).text || "")}</span></div><div class="vring"></div></div>` : "") +
@@ -181,7 +186,7 @@
         #v .fring.before{border-color:var(--warn);box-shadow:0 0 0 9999px rgba(11,11,11,.32)}
         #v .fring .ftag{position:absolute;left:-7px;top:calc(100% + 12px);white-space:nowrap;background:var(--warn);color:#0B0B0B;font-family:Geist,system-ui,sans-serif;font-weight:600;font-size:30px;letter-spacing:-.02em;padding:10px 16px;border-radius:10px}` : ""}
       </style>`;
-    return { html, T, duration, coverAt: v2 ? 1.6 : 1.2, PW, PH, S };
+    return { html, T, duration, coverAt: v2 ? 1.6 : 1.2, PW, PH, S, flip };
   }
   function storyMeasure(d, checks) {
     // focus rectangles in phone-local px (camera at identity), one per beat
@@ -297,12 +302,22 @@
       // drifting angle like a hand-held product shot, and turns over to show the redesign: the old site is on the
       // front, the new one on the back (#la is pre-turned 180 degrees), so the before/after change is one physical move.
       const fa = firstAfter < 0 ? Infinity : T[firstAfter][0];
-      const fp = inAfterOpen ? 1 : ease(clamp((t - fa + 0.05) / 0.7));
+      // ease in and out so the phone passes edge-on in a couple of frames
+      const fx = clamp((t - fa + 0.05) / 0.7), fp = !TL.flip ? 0 : inAfterOpen ? 1 : fx * fx * (3 - 2 * fx);
+      // swipe: a thumb drags the old site off to the left and the redesign comes in behind it, like changing tabs
+      const sp = TL.flip ? 0 : inAfterOpen ? 1 : ease(clamp((t - fa + 0.15) / 0.5));
+      if (!TL.flip) {
+        q("#lb").style.transform = `translateX(${-sp * TL.PW * 1.08}px)`; q("#la").style.transform = `translateX(${(1 - sp) * TL.PW * 1.08}px)`;
+      }
+      // something changes about every second: inside a long beat, hard punch-in cuts alternate the framing
+      const punch = (b.show === "before" || b.show === "after") && !b.tap && !(TL.focus[i] && TL.focus[i].many) && lt > 0.3
+        ? (Math.floor((lt - 0.3) / 1.05) % 2 ? 1.12 : 1) : 1;
+      z *= punch; tx = 540 - (540 - tx) * punch; ty = CAM.focusY - (CAM.focusY - ty) * punch;
       const tapCalm = b.tap ? 1 - 0.75 * prog(t, a, a + 0.3) : 1;
       let yaw, pitch;
       if (inAfterOpen) { yaw = -9 + 6 * ease(t / OPEN_AFTER); pitch = 6; }
       else if (b.show === "hook") { yaw = -16 + 9 * ease(clamp(lt / Math.max(0.6, bEnd - a))); pitch = 9 - 3 * ease(clamp(lt / 1.2)); }
-      else if (b.show === "end") { yaw = 12 * ease(prog(t, a, a + 0.8)); pitch = 7 * ease(prog(t, a, a + 0.8)); }
+      else if (b.show === "end") { yaw = 12 * ease(prog(t, a, a + 0.8)) + 10 * clamp((lt - 0.8) / 2.5); pitch = 7 * ease(prog(t, a, a + 0.8)); }
       else { const dir = b.show === "after" ? 1 : -1; yaw = dir * (7 - 4 * clamp(lt / 2)) * tapCalm + 1.5 * Math.sin(t * 1.3); pitch = (4 + 1.2 * Math.sin(t * 0.9)) * tapCalm; }
       const turn = 180 * fp, mid = Math.sin(Math.PI * fp);
       const zz = z * (1 - 0.42 * mid), px = TL.PW / 2, py = (CAM.winH * 0.42 - ty) / z;
@@ -310,6 +325,7 @@
       cam.style.transform = `translate(${ttx}px,${tty}px) scale(${zz}) translate(${px}px,${py}px) rotateX(${pitch}deg) rotateY(${turn + yaw}deg) translate(${-px}px,${-py}px)`;
       const dim = b.show === "end" ? 1 - 0.62 * prog(t, a, a + 0.4) : 1;
       q("#lb").style.opacity = dim; q("#la").style.opacity = dim; cam.style.opacity = 1;
+      if (TL.flip) { const front = Math.cos((turn + yaw) * Math.PI / 180) > 0; q("#lb").style.visibility = front ? "visible" : "hidden"; q("#la").style.visibility = front ? "hidden" : "visible"; }
       q("#la").style.clipPath = "none"; q("#wipe").style.opacity = 0;
     } else {
       cam.style.transform = `translate(${tx}px,${ty + endP * 300}px) scale(${z})`;
@@ -354,6 +370,15 @@
       let ring = tap.querySelector("b"); if (!ring) { ring = document.createElement("b"); tap.appendChild(ring); }
       ring.style.opacity = rip > 0 && rip < 1 ? 1 - rip : 0; ring.style.transform = `scale(${1 + rip * 0.9})`;
     } else tap.style.opacity = 0;
+    if (TL.v2 && !TL.flip && firstAfter >= 0) {
+      // the thumb that does the swipe
+      const fa = T[firstAfter][0], sw = clamp((t - fa + 0.3) / 0.75);
+      if (sw > 0 && sw < 1) {
+        const x = 860 - 620 * ease(clamp((sw - 0.2) / 0.7)), y = CAM.winTop + 760 - 30 * Math.sin(Math.PI * sw);
+        tap.style.opacity = Math.min(1, sw * 5, (1 - sw) * 5); tap.style.transform = `translate(${x}px,${y}px)`;
+        tap.querySelector("i").style.transform = "scale(.92)"; const rg = tap.querySelector("b"); if (rg) rg.style.opacity = 0;
+      }
+    }
     // end card
     const e = b.show === "end" ? prog(t, a + 0.1, a + 0.45) : 0; const end = q("#v .end"); end.style.opacity = e; end.style.transform = `translateY(${(1 - e) * 40}px)`;
   }
