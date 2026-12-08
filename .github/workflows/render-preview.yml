@@ -2,8 +2,10 @@ name: Render preview
 
 on:
   pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
     paths:
       - 'queue/**'
+      - 'engine/**'
       - 'screens/**'
       - 'assets/photos/**'
 
@@ -120,8 +122,9 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python -m publish.telegram notify --pr "$PR" --summary "$RUNNER_TEMP/preview-summary.json"
 
+      # draft design PRs iterate quietly (Graham, 8 Dec: only show him real steps up); marking ready sends them
       - name: Send test renders from code PRs to Telegram as samples
-        if: always() && github.event.pull_request.head.repo.full_name == github.repository && !startsWith(github.head_ref, 'week/')
+        if: always() && github.event.pull_request.head.repo.full_name == github.repository && !startsWith(github.head_ref, 'week/') && !github.event.pull_request.draft
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

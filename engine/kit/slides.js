@@ -14,13 +14,14 @@
   const head = (num, total) => `<div class="s-head mono"><span>Pryce Digital</span><span>${String(num).padStart(2, "0")} / ${String(total).padStart(2, "0")}</span></div>`;
   const foot = (l, r) => `<div class="s-foot"><div class="s-rule"></div><div class="s-foot-row mono"><span>${esc(l)}</span><span>${esc(r)}</span></div></div>`;
 
-  // phone in a bezel, screen scaled by s
+  // phone: a photoreal frame rendered in three.js (engine/phone3d, img/frame-*.png) laid over the live screen.
+  // The .bezel box keeps its old size (screen + 10px) so every layout stays put; the frame image is larger
+  // and hangs over it. The frame has the island, so no HTML island.
   function phone(id, screen, s) {
-    const W = Math.round(390 * s), H = Math.round(844 * s), r = Math.round(48 * s);
-    return `<div class="bezel" id="${id}" style="width:${W + 20}px;height:${H + 20}px;border-radius:${r + 10}px">
+    const W = Math.round(390 * s), H = Math.round(844 * s), r = Math.round(55 * s);
+    return `<div class="bezel" id="${id}" style="--s:${s};width:${W + 20}px;height:${H + 20}px;border-radius:${r + 10}px">
       <div class="scr" style="width:${W}px;height:${H}px;border-radius:${r}px" data-s="${s}">
         <div style="position:absolute;left:0;top:0;transform:scale(${s});transform-origin:0 0">${renderScreen(screen)}</div>
-        <div class="island" style="top:${Math.round(11 * s)}px;left:${Math.round((W - 120 * s) / 2)}px;width:${Math.round(120 * s)}px;height:${Math.round(34 * s)}px"></div>
       </div></div>`;
   }
 
@@ -113,7 +114,7 @@
       // scrolled: keep a status bar strip in the page colour so content slides under it, like a real phone
       const bar = document.createElement("div"); bar.className = "covbar";
       bar.style.height = `${50 * s}px`; bar.style.background = getComputedStyle(inner.firstElementChild).backgroundColor;
-      bar.innerHTML = `<span style="font:600 ${17 * s}px/1 Inter,sans-serif;position:absolute;left:${42 * s}px;top:${18 * s}px;color:${getComputedStyle(inner.firstElementChild).color}">9:41</span>`;
+      bar.innerHTML = `<span style="font:600 ${17 * s}px/1 Inter,sans-serif;position:absolute;left:${42 * s}px;top:${18 * s}px;color:${getComputedStyle(inner.firstElementChild).color}">${(window.__feel || {}).clock || "10:12"}</span>`;
       scr.appendChild(bar);
     }
     const ring = document.createElement("div"); ring.className = `covring ${tone}`;
@@ -127,8 +128,13 @@
       if (cv.layout === "crop") { placeCrops({ cvc: { screen: "before", mark: cv.mark } }, d, checks, 560); return; }
       placeCover(cv.mark, checks);
       if (cv.layout === "pair") placeCover(cv.amark, checks, "ph1", "acc");
-      // angles go on after measuring, so the scroll and ring maths stay in flat screen space
-      document.querySelectorAll(".cover-tilt .covph, .cover-type .covph, .cover-pair .p").forEach(el => el.classList.add("angled"));
+      // Cover phones are posed in 3D: render.py photographs the flat screen, renders a real phone at this pose
+      // (engine/phone3d/phone.html) and lays it over. If that fails it falls back to the flat 2D angles (.angled).
+      // rx tips the top away, ry turns it, rz rolls it (degrees).
+      const POSES = { phone: { rx: 10, ry: -12, rz: -3 }, tilt: { rx: 24, ry: -24, rz: -10 }, type: { rx: 16, ry: -22, rz: 10 } };
+      const pose = (id, p) => { const b = document.getElementById(id); if (b) b.dataset.pose = JSON.stringify(p); };
+      if (cv.layout === "pair") { pose("ph0", { rx: 12, ry: 20, rz: -5, dim: 1 }); pose("ph1", { rx: 12, ry: -20, rz: 4 }); }
+      else pose("ph0", POSES[cv.layout] || POSES.phone);
       return;
     }
     const jobs = [];
@@ -199,7 +205,7 @@
       <h1 class="mart" style="display:flex;flex-direction:column;gap:8px;line-height:.88;letter-spacing:-.045em"><span data-anim="count" data-v="${esc(d.value)}" data-max-lines="1" style="font-size:${big(d.value, 420)}px;color:var(--acc);white-space:nowrap">${esc(d.value)}</span>${d.unit ? `<span data-max-lines="1" style="font-size:${big(d.unit, 140)}px;white-space:nowrap">${esc(d.unit)}</span>` : ""}</h1>
       <p data-max-lines="4" style="max-width:820px;font-size:48px;line-height:1.25;color:var(--soft);text-wrap:pretty">${esc(d.body)}</p></div>`,
     statement: d => `<div style="display:flex;flex-direction:column;gap:56px"><span class="kick mono" style="font-size:26px">${esc(d.kicker)}</span>
-      <h2 class="mart" data-max-lines="5" style="font-size:${d.size || 96}px;line-height:.98;letter-spacing:-.035em">${esc(d.title)}</h2>
+      <h2 class="mart" data-max-lines="5" style="font-size:${d.size || 96}px;line-height:1.04;letter-spacing:-.035em">${esc(d.title)}</h2>
       ${d.facts ? `<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px">${d.facts.map(f => `<div style="display:flex;flex-direction:column;gap:12px;padding-top:24px;border-top:1px solid var(--rule)"><span class="mono" style="font-size:22px;letter-spacing:.16em;color:var(--dim)">${esc(f.label)}</span><span data-max-lines="3" style="font-size:38px;line-height:1.25;color:var(--soft)">${esc(f.value)}</span></div>`).join("")}</div>` : ""}
       ${d.body ? `<p data-max-lines="4" style="font-size:40px;line-height:1.3;color:var(--soft);text-wrap:pretty">${esc(d.body)}</p>` : ""}</div>`,
     bars: d => {
@@ -224,7 +230,7 @@
         <span style="flex:1 1 auto"></span><span class="mono" style="height:64px;border:2px dashed rgba(244,241,234,.3);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:600;letter-spacing:.14em;color:var(--dim)">${esc(d.button || "Book now")}</span>
         <span class="mono" style="align-self:center;font-size:18px;letter-spacing:.12em;color:var(--acc);text-transform:none">${esc(d.status || "Still loading · 9.4 s")}</span></div>
       <div style="display:flex;flex-direction:column;gap:40px;min-width:0"><h2 class="mart" data-max-lines="6" style="font-size:${d.size || 56}px;line-height:1;letter-spacing:-.035em">${esc(d.title)}</h2><p data-max-lines="5" style="font-size:34px;line-height:1.3;color:var(--soft)">${esc(d.body)}</p></div></div>`,
-    list: d => `<div style="display:flex;flex-direction:column;gap:56px"><div style="display:flex;flex-direction:column;gap:24px"><span class="kick mono" style="font-size:26px">${esc(d.kicker)}</span><h2 class="mart" data-max-lines="3" style="font-size:${d.size || 96}px;line-height:.95;letter-spacing:-.04em">${esc(d.title)}</h2></div>
+    list: d => `<div style="display:flex;flex-direction:column;gap:56px"><div style="display:flex;flex-direction:column;gap:24px"><span class="kick mono" style="font-size:26px">${esc(d.kicker)}</span><h2 class="mart" data-max-lines="3" style="font-size:${d.size || 96}px;line-height:1.04;letter-spacing:-.04em">${esc(d.title)}</h2></div>
       <div style="display:flex;flex-direction:column">${d.items.map((it, i) => `<div style="display:grid;grid-template-columns:160px minmax(0,1fr);gap:24px;padding:36px 0;border-top:1px solid var(--rule);${i === d.items.length - 1 ? "border-bottom:1px solid var(--rule)" : ""}"><span class="mart" style="font-size:64px;line-height:1;color:var(--acc)">${String(i + 1).padStart(2, "0")}</span><div style="display:flex;flex-direction:column;gap:10px"><span data-max-lines="2" style="font-size:44px;font-weight:600;line-height:1.15">${esc(it.title)}</span><span data-max-lines="3" style="font-size:32px;line-height:1.3;color:var(--soft)">${esc(it.body)}</span></div></div>`).join("")}</div></div>`
   };
   const statCover = d => !!d.hook;
@@ -256,7 +262,7 @@
     // type: the question huge, the study's number as a strip at the foot of the slide
     if (off && i === 1 && clayout === "type") return `<div class="${cls(`${cbg === "blue" ? "band" : cbg === "ink" ? "" : cbg} stype`)}">${head(1, total)}
       <div style="display:flex;flex-direction:column;gap:40px;margin-top:110px"><span class="kick mono" style="font-size:26px">${esc(d.coverKicker || "From our study")}</span>
-      <h1 class="mart" data-max-lines="5" style="font-size:${Math.min(hookPx(d.hook) + 16, 132)}px;line-height:.92;letter-spacing:-.05em">${keep(d.hook)}</h1></div>
+      <h1 class="mart" data-max-lines="5" style="font-size:${Math.min(hookPx(d.hook) + 16, 132)}px;line-height:1.0;letter-spacing:-.05em">${keep(d.hook)}</h1></div>
       ${d.coverStat ? `<div class="sstrip"><span class="mart" data-max-lines="1">${esc(d.coverStat.value)}</span><span class="mono" data-max-lines="2">${esc(d.coverStat.label || "")}</span></div>` : ""}
       ${foot(d.footer || "", "Swipe →")}</div>`;
     if (off && i === 1) return `<div class="${cls(cbg === "blue" ? "band" : cbg === "ink" ? "" : cbg)}">${head(1, total)}
@@ -390,7 +396,9 @@
     const fmt = FORMATS[spec.format];
     if (!fmt) return [{ level: "error", msg: `Unknown format ${spec.format}` }];
     const stage = document.getElementById("stage");
+    const feel = window.seedFeel(spec.id);
     stage.innerHTML = fmt.slide(spec.data, params.slide, spec);
+    stage.querySelectorAll(".slide").forEach(el => { el.style.setProperty("--lx", feel.lx); el.style.setProperty("--ly", feel.ly); });
     await checkFonts(checks);
     await waitImages(checks);
     // second pass so layout settles with real fonts
