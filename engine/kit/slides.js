@@ -199,7 +199,7 @@
       <h1 class="mart" style="display:flex;flex-direction:column;gap:8px;line-height:.88;letter-spacing:-.045em"><span data-anim="count" data-v="${esc(d.value)}" data-max-lines="1" style="font-size:${big(d.value, 420)}px;color:var(--acc);white-space:nowrap">${esc(d.value)}</span>${d.unit ? `<span data-max-lines="1" style="font-size:${big(d.unit, 140)}px;white-space:nowrap">${esc(d.unit)}</span>` : ""}</h1>
       <p data-max-lines="4" style="max-width:820px;font-size:48px;line-height:1.25;color:var(--soft);text-wrap:pretty">${esc(d.body)}</p></div>`,
     statement: d => `<div style="display:flex;flex-direction:column;gap:56px"><span class="kick mono" style="font-size:26px">${esc(d.kicker)}</span>
-      <h2 class="mart" data-max-lines="5" style="font-size:${d.size || 96}px;line-height:.98;letter-spacing:-.035em">${esc(d.title)}</h2>
+      <h2 class="mart" data-max-lines="5" style="font-size:${d.size || 96}px;line-height:1.04;letter-spacing:-.035em">${esc(d.title)}</h2>
       ${d.facts ? `<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px">${d.facts.map(f => `<div style="display:flex;flex-direction:column;gap:12px;padding-top:24px;border-top:1px solid var(--rule)"><span class="mono" style="font-size:22px;letter-spacing:.16em;color:var(--dim)">${esc(f.label)}</span><span data-max-lines="3" style="font-size:38px;line-height:1.25;color:var(--soft)">${esc(f.value)}</span></div>`).join("")}</div>` : ""}
       ${d.body ? `<p data-max-lines="4" style="font-size:40px;line-height:1.3;color:var(--soft);text-wrap:pretty">${esc(d.body)}</p>` : ""}</div>`,
     bars: d => {
@@ -224,7 +224,7 @@
         <span style="flex:1 1 auto"></span><span class="mono" style="height:64px;border:2px dashed rgba(244,241,234,.3);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:600;letter-spacing:.14em;color:var(--dim)">${esc(d.button || "Book now")}</span>
         <span class="mono" style="align-self:center;font-size:18px;letter-spacing:.12em;color:var(--acc);text-transform:none">${esc(d.status || "Still loading · 9.4 s")}</span></div>
       <div style="display:flex;flex-direction:column;gap:40px;min-width:0"><h2 class="mart" data-max-lines="6" style="font-size:${d.size || 56}px;line-height:1;letter-spacing:-.035em">${esc(d.title)}</h2><p data-max-lines="5" style="font-size:34px;line-height:1.3;color:var(--soft)">${esc(d.body)}</p></div></div>`,
-    list: d => `<div style="display:flex;flex-direction:column;gap:56px"><div style="display:flex;flex-direction:column;gap:24px"><span class="kick mono" style="font-size:26px">${esc(d.kicker)}</span><h2 class="mart" data-max-lines="3" style="font-size:${d.size || 96}px;line-height:.95;letter-spacing:-.04em">${esc(d.title)}</h2></div>
+    list: d => `<div style="display:flex;flex-direction:column;gap:56px"><div style="display:flex;flex-direction:column;gap:24px"><span class="kick mono" style="font-size:26px">${esc(d.kicker)}</span><h2 class="mart" data-max-lines="3" style="font-size:${d.size || 96}px;line-height:1.04;letter-spacing:-.04em">${esc(d.title)}</h2></div>
       <div style="display:flex;flex-direction:column">${d.items.map((it, i) => `<div style="display:grid;grid-template-columns:160px minmax(0,1fr);gap:24px;padding:36px 0;border-top:1px solid var(--rule);${i === d.items.length - 1 ? "border-bottom:1px solid var(--rule)" : ""}"><span class="mart" style="font-size:64px;line-height:1;color:var(--acc)">${String(i + 1).padStart(2, "0")}</span><div style="display:flex;flex-direction:column;gap:10px"><span data-max-lines="2" style="font-size:44px;font-weight:600;line-height:1.15">${esc(it.title)}</span><span data-max-lines="3" style="font-size:32px;line-height:1.3;color:var(--soft)">${esc(it.body)}</span></div></div>`).join("")}</div></div>`
   };
   const statCover = d => !!d.hook;
@@ -256,7 +256,7 @@
     // type: the question huge, the study's number as a strip at the foot of the slide
     if (off && i === 1 && clayout === "type") return `<div class="${cls(`${cbg === "blue" ? "band" : cbg === "ink" ? "" : cbg} stype`)}">${head(1, total)}
       <div style="display:flex;flex-direction:column;gap:40px;margin-top:110px"><span class="kick mono" style="font-size:26px">${esc(d.coverKicker || "From our study")}</span>
-      <h1 class="mart" data-max-lines="5" style="font-size:${Math.min(hookPx(d.hook) + 16, 132)}px;line-height:.92;letter-spacing:-.05em">${keep(d.hook)}</h1></div>
+      <h1 class="mart" data-max-lines="5" style="font-size:${Math.min(hookPx(d.hook) + 16, 132)}px;line-height:1.0;letter-spacing:-.05em">${keep(d.hook)}</h1></div>
       ${d.coverStat ? `<div class="sstrip"><span class="mart" data-max-lines="1">${esc(d.coverStat.value)}</span><span class="mono" data-max-lines="2">${esc(d.coverStat.label || "")}</span></div>` : ""}
       ${foot(d.footer || "", "Swipe →")}</div>`;
     if (off && i === 1) return `<div class="${cls(cbg === "blue" ? "band" : cbg === "ink" ? "" : cbg)}">${head(1, total)}

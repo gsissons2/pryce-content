@@ -6,11 +6,11 @@
   "tiktok": "2026-12-12T19:30:00+11:00"
  },
  "captions": {
-  "instagram": "Nearly 1 in 2 small-business websites fail Google’s best-practice check.\n\nWe ran 12,612 Australian small-business sites through it: 48.4% scored under 90 out of 100. It flags what customers notice without knowing why. Photos stretched to fit. Pop-ups asking for your location the moment the page opens. Pages without the padlock.\n\nMost are small jobs. Save this for your next website tidy-up.\n\n#smallbusinessowner #webdesign #australianbusiness #hospitalitymarketing #tradiebusiness",
-  "tiktok": "Nearly 1 in 2 small-business sites fail Google’s best-practice check. #smallbusinessowner #webdesign #australianbusiness"
+  "instagram": "Nearly half of small-business websites score under 90 on Google’s best-practice check.\n\nWe ran 12,612 Australian small-business sites through it: 48.4% scored under 90 out of 100. It flags what customers notice without knowing why. Photos stretched to fit. Pop-ups asking for your location the moment the page opens. Pages without the padlock.\n\nMost are small jobs. Save this for your next website tidy-up.\n\n#smallbusinessowner #webdesign #australianbusiness #hospitalitymarketing #tradiebusiness",
+  "tiktok": "Nearly half of small-business sites score under 90 on Google’s best-practice check. #smallbusinessowner #webdesign #australianbusiness"
  },
  "alt": [
-  "Cover: nearly 1 in 2 small-business sites fail Google’s best-practice check. Stretched photos. Surprise pop-ups.",
+  "Cover: 48% of 12,612 small-business sites scored under 90 on Google’s best-practice check. Stretched photos. Surprise pop-ups.",
   "48.4% of 12,612 sites scored under 90 on Google’s best-practice check, in Google’s lab test. A row of 20 squares, 10 lit.",
   "What the check flags: stretched or blurry photos, pop-ups asking for your location or notifications on arrival, pages with no padlock.",
   "Small things make a business look careless. 51.6% scored 90 or more.",
@@ -23,7 +23,7 @@
  ],
  "data": {
   "hook": "Stretched photos. Surprise pop-ups.",
-  "footer": "12,621 Australian small-business sites",
+  "footer": "12,612 Australian small-business sites",
   "slides": [
    {
     "type": "percent",
@@ -84,8 +84,8 @@
    }
   ],
   "coverStat": {
-   "value": "1 in 2",
-   "label": "nearly: sites failing best practice (48.4%)"
+   "value": "48%",
+   "label": "of 12,612 small-business sites scored under 90 on Google’s best-practice check"
   },
   "coverKicker": "Our study",
   "cover": {
