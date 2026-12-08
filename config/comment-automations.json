@@ -10,12 +10,10 @@
   },
   "tiktok": {
     "name": "AUDIT keyword: reply",
-    "commentReply": "Thanks! Book your free homepage review from the link in our bio.",
-    "commentReplyDelaySeconds": 30
+    "commentReply": "Thanks! Book your free homepage review from the link in our bio."
   },
   "youtube": {
     "name": "AUDIT keyword: reply",
-    "commentReply": "Thanks! Book your free homepage review here: prycedigital.com/book",
-    "commentReplyDelaySeconds": 30
+    "commentReply": "Thanks! Book your free homepage review here: prycedigital.com/book"
   }
 }

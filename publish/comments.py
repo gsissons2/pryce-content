@@ -35,10 +35,8 @@ def body_for(platform: str, cfg: dict, account: dict) -> dict:
     body = {"profileId": prof, "accountId": str(account.get("_id") or account.get("id")), "name": p["name"],
             "trigger": "comment", "keywords": [cfg["keyword"]], "matchMode": "word",
             "commentReply": p["commentReply"], "repeatPolicy": {"mode": "once"}, "isActive": True}
-    if platform in REPLY_ONLY:
-        if p.get("commentReplyDelaySeconds") is not None:
-            body["commentReplyDelaySeconds"] = p["commentReplyDelaySeconds"]
-    else:
+    # TikTok and YouTube only take the public reply; Zernio rejects commentReplyDelaySeconds there
+    if platform not in REPLY_ONLY:
         body["dmMessage"] = p["dmMessage"]
         if p.get("buttons"):
             body["buttons"] = p["buttons"]
