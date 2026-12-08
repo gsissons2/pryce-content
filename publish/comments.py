@@ -1,0 +1,101 @@
+"""Comment keyword replies through Zernio's comment automations (POST /v1/comment-automations).
+
+What each platform allows (Zernio docs, Dec 2026):
+- Instagram (and Facebook): a private DM to the commenter, plus an optional public reply.
+- TikTok, YouTube: a public reply only. Neither platform lets an app start a DM from a comment.
+
+One account-wide automation per platform (no platformPostId), triggered by the keyword in
+config/comment-automations.json as a whole word. Zernio dedupes, so a person gets one DM.
+This only creates automations that don't exist yet (matched by name); it never edits or deletes.
+
+    python -m publish.comments            # dry run: prints what it would create
+    python -m publish.comments --apply    # creates the missing automations
+"""
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+
+from .common import PublishError, SkipForNow
+from .http import Http
+from . import zernio
+
+ROOT = Path(__file__).resolve().parent.parent
+CONFIG = ROOT / "config" / "comment-automations.json"
+PLATFORMS = ("instagram", "tiktok", "youtube")
+REPLY_ONLY = {"tiktok", "youtube"}
+
+
+def body_for(platform: str, cfg: dict, account: dict) -> dict:
+    p = cfg[platform]
+    prof = account.get("profileId")
+    if isinstance(prof, dict):
+        prof = prof.get("_id") or prof.get("id")
+    body = {"profileId": prof, "accountId": str(account.get("_id") or account.get("id")), "name": p["name"],
+            "trigger": "comment", "keywords": [cfg["keyword"]], "matchMode": "word",
+            "commentReply": p["commentReply"], "repeatPolicy": {"mode": "once"}, "isActive": True}
+    if platform in REPLY_ONLY:
+        if p.get("commentReplyDelaySeconds") is not None:
+            body["commentReplyDelaySeconds"] = p["commentReplyDelaySeconds"]
+    else:
+        body["dmMessage"] = p["dmMessage"]
+        if p.get("buttons"):
+            body["buttons"] = p["buttons"]
+        if p.get("dmDelaySeconds") is not None:
+            body["dmDelaySeconds"] = p["dmDelaySeconds"]
+    return body
+
+
+def plan(cfg: dict, accounts: list[dict], existing: list[dict]) -> tuple[list[dict], list[str]]:
+    """The automations to create, and a line per platform saying what happens."""
+    todo, notes = [], []
+    names = {(a.get("platform"), a.get("name")) for a in existing}
+    for platform in PLATFORMS:
+        if platform not in cfg:
+            continue
+        try:
+            acc_id = zernio.pick_account(accounts, platform)
+        except SkipForNow as e:
+            notes.append(f"{platform}: skipped, {e}")
+            continue
+        account = next(a for a in accounts if str(a.get("_id") or a.get("id")) == acc_id)
+        if (platform, cfg[platform]["name"]) in names:
+            notes.append(f"{platform}: already set up ({cfg[platform]['name']})")
+            continue
+        todo.append(body_for(platform, cfg, account))
+        kind = "public reply" if platform in REPLY_ONLY else "DM with a booking button, plus a public reply"
+        notes.append(f"{platform}: will create '{cfg[platform]['name']}' ({kind}) for comments with the word {cfg['keyword']}")
+    return todo, notes
+
+
+def main(argv: list[str]) -> int:
+    apply = "--apply" in argv
+    key = zernio.env("ZERNIO_API_KEY") if apply else "dry-run"
+    http = Http(dry_run=not apply)
+    cfg = json.loads(CONFIG.read_text())
+    auth = {"Authorization": f"Bearer {key}"}
+    accounts = zernio.accounts(http, key)
+    r = http.request("GET", f"{zernio.BASE}/comment-automations", headers=auth, dry={"automations": []})
+    existing = http.check(r, "Zernio comment automations").json().get("automations") or []
+    todo, notes = plan(cfg, accounts, existing)
+    for n in notes:
+        print(n)
+    for body in todo:
+        r = http.request("POST", f"{zernio.BASE}/comment-automations", headers=auth, json_body=body,
+                         dry={"success": True, "automation": {"id": "<new>"}})
+        res = http.check(r, f"Zernio create comment automation ({body['name']})").json()
+        for w in res.get("warnings") or []:
+            print(f"  warning: {w}")
+        print(f"  created {res.get('automation', {}).get('id')}")
+    if not apply:
+        print("\nDry run: nothing created. Run with --apply (workflow input apply=true) to create.")
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main(sys.argv[1:]))
+    except PublishError as e:
+        print(f"error: {e}", file=sys.stderr)
+        sys.exit(1)

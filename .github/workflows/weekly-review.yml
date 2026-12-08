@@ -1,0 +1,29 @@
+name: Weekly review
+
+# Monday morning in Melbourne: last week's numbers into a "weekly-review" issue for Friday's writer.
+# Off until the repository variable WEEKLY_REVIEW is set to "on" (see docs/IMPROVE.md).
+on:
+  schedule:
+    - cron: '17 21 * * 0'   # Sunday 21:17 UTC = Monday 8:17am Melbourne (summer)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  review:
+    if: vars.WEEKLY_REVIEW == 'on' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - name: Review last week
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python -m publish.review --days 7 ${{ vars.WEEKLY_REVIEW == 'on' && '--issue' || '' }}

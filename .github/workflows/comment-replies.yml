@@ -1,0 +1,28 @@
+name: Comment replies
+
+# Sets up the comment keyword replies in Zernio (see docs/COMMENTS.md). Run by hand.
+on:
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: 'Create the missing automations (false = dry run, prints what it would do)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  comments:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - name: Comment automations
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+        run: python -m publish.comments ${{ inputs.apply && '--apply' || '' }}

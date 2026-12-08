@@ -17,7 +17,7 @@ This is the instruction file for the weekly writing run (a scheduled Claude task
 
 | Per week | What | Becomes |
 |---|---|---|
-| 4 | Concept redesigns (fictional business) | 4 `redesign-carousel` + 4 `story-video` |
+| 4 | Redesigns (invented business) | 4 `redesign-carousel` + 4 `story-video` |
 | 3 | Data posts from the study | 3 `stat-carousel` (no video) |
 
 That is 7 carousels and 4 videos a week. Videos are `story-video` only (Graham, 7 Dec 2026): do not write `redesign-video` or `stat-video` any more, they are too fast to read and have no voice. Put the 4 videos on Mon, Tue, Thu, Sat. Daily slots (Melbourne time):
@@ -29,21 +29,61 @@ That is 7 carousels and 4 videos a week. Videos are `story-video` only (Graham, 
 | YouTube | none | 18:00 on video days (Short) |
 | LinkedIn | paused, schedule nothing | paused, schedule nothing |
 
+Never post the carousel and the video of the same business on the same day (it reads as auto-posted). Keep them at least 2 days apart. With redesigns A, B, C, D and videos Mon A, Tue B, Thu C, Sat D, a pattern that works: carousels Mon C, Tue D, Wed A, Thu data, Fri B, Sat data, Sun data.
+
 LinkedIn is paused (Graham, 7 Dec 2026) until posting moves to the Pryce Digital company page: no `linkedin` key in any schedule or captions. When it returns, it caps at 5 posts a week (more cuts reach). Raise video volume only when a new video format is added (see "Formats wanted" below), not by repeating the same video.
+
+## Who we're talking to (outside audit, 8 Dec 2026)
+
+An outside organic-social audit (Claude Doc "Pryce Digital: outside audit of short-form social posts") found the posts spoke to the wrong person. These rules come from it and Graham asked for them:
+
+- **Speak to the owner, not their customer.** The person we want to stop is the guesthouse, cabin park, café or trade owner. Lead every hook with what the owner is losing ("You're losing step-free bookings.", "Your website says you're closed when it rains.", "Dog owners book you on Booking.com, and you pay the commission."). The customer's moment (the stairs, the dog, the Saturday leak) is the second line, `hookSub` on a carousel and the rest of the first spoken line in a video.
+- **Money lines first.** Commission paid to Booking.com, calls going to the next result, emails that never turn into bookings: put the owner's loss in the first two seconds, not twelve seconds in.
+- **Typical, not named.** Captions call the before site "a typical guesthouse homepage" or "a typical roofer's homepage", never "this guesthouse's website", so nobody reads it as calling out a real business. This is not a disclaimer: still no "concept", "fictional" or "not a client project" wording anywhere.
+- **One palette.** Everything from the week of 14 Dec on is `"design": 2`. Never mix yellow (design 1) and blue posts in one week.
+
+## What works on short-form (research, Dec 2026)
+
+From published retention studies and what designer accounts that grow do (sources in docs/IMPROVE.md). Patterns, not looks:
+
+- **The first frame is the hook.** Viewers decide in about 1.3 seconds (Meta, 2025). The design 2 opening already puts the banner, the owner's loss and a moving picture on frame one, with a hard cut instead of a fade. Never start on a slow build-up or a logo.
+- **One idea, one emotion per post.** The best design-account videos condense one change into one clear concept. Pick the single loss and the single fix that shows it; the other problems can be one montage beat.
+- **Show the result early, then explain.** "Payoff first" (the redesign in the first second) holds attention better than making viewers wait for the reveal.
+- **Length sweet spots are 7 to 15 s and 20 to 30 s.** Ours are 15 to 20 s; aim for the short end. Under 15 s, good retention is above 60%; over 30 s it falls to about 40%.
+- **Endings that loop.** End on the redesign, the same picture the video opened on, so a rewatch flows straight into the start. Don't add a separate end card.
+- **Pattern interrupts must connect to the story.** A cut or strike-through works because it shows the problem; random zooms or sound effects that don't mean anything lower completion.
+- **Test hooks, not looks.** Accounts that try several hook styles retain better. When the hook test in config/experiments.json is on, follow it.
+- **Proven formats are fine to repeat.** Before/after is a proven format; keep it, and vary the angle, the business type and the hook.
+
+## Weekly review and hook test
+
+- If there's an open GitHub issue labelled `weekly-review`, read it first. In the PR body, say what you're repeating from the best posts and what you're dropping from the worst, then close the issue.
+- If `config/experiments.json` has `hookTest.enabled: true`, follow its `how` line and tag each redesign spec with `experiment`. If it's false, don't add `experiment` to any spec.
 
 ## Story videos
 
 The video for each redesign is a `story-video` (spec in `docs/FORMATS.md`), using the same before and after screens as its carousel. Example: `queue/examples/tidewhistle-story.json`.
 
-- Write it as a guest on their phone, in first person, at a real moment ("Two kids, one kelpie, and I NEED a cabin"). Not a presenter explaining a redesign.
-- 6 to 8 beats: hook, 3 or 4 before beats, 2 after beats, end. Aim for 18 to 25 seconds. Graham found anything slower made him want to scroll.
+- The speaker is us, Pryce, talking to the owner ("Cabin parks... dog owners are booking you on Booking.com"), not an acted customer. The customer's moment can be described or quoted, but the viewer must always know who is talking and who it's for.
+- The hook beat names the owner's loss and makes it plain this is about their website, in the first two seconds. The opening shows the redesign for 0.8 s, then cuts to the old site struck through (FORMATS.md, design 2), so set `data.closeup` with the old-site block and the redesign block that fixes it, and `data.strikeText` if "This version loses the booking." doesn't fit (for trades: "This version loses the job.").
+- 5 or 6 beats: hook, one montage beat for the old site's problems (`focus` as a list of 2 or 3 blocks, with `tags`: one short label per block saying what's wrong, 4 words or so, e.g. "Facilities: dogs not listed"), 2 after beats, end. The montage should start by about 2 s, so keep the hook's spoken line to 5 or 6 words ("Cabin parks... you're losing dog owners.") and put the money line (commission, missed call-outs) in the montage's line. 15 to 20 seconds, about 45 spoken words in total. The render warns past 20.5 s; cut words until it doesn't.
+- End beat: `text` is a short question to the owner ("Is yours losing these?"), `vo` ends with "Link in bio.", `data.cta` is `"bio"`. No separate end card.
+- Keep what matters above the bottom fifth of the frame: focus blocks the render doesn't warn about.
 - On-screen `text`: 6 words at most, must make sense with the sound off.
 - Spoken `vo`: short, quick, its own words, never the screen read out. Australian, casual ("Yeah... nah."). Direct it with audio tags as FORMATS.md describes, at the level of the example: expressive, not over the top.
-- `focus` the block the line is about on most before and after beats; `tap` where the guest would tap.
+- `focus` the block the line is about on most before and after beats; `tap` where a visitor would tap.
 - The voice is Emma on Eleven v4 (the code default). Don't set `data.voice` in weekly specs.
 - No "concept", "fictional" or "not a client project" wording anywhere, the same as the carousel.
 
-## Concept redesigns
+## Redesigns
+
+- Footers say "Website redesign" and the before side is "the usual homepage", never the invented business's name, so nothing reads as a real business being called out. `data.business` stays for alt text and captions only.
+- `data.share` on every redesign: one line that gets the post sent to an owner ("Send this to a guesthouse owner who gets the stairs question."). It becomes the last slide's headline, so write it as a headline: under about 60 characters, a specific owner and their specific problem. The alt text for slide 6 starts "Know one?" and repeats it.
+- Alt text says "the usual homepage" and "the redesign", never "old site", and slide 5's alt describes the side by side in its own words (never a copy of slide 2's).
+- Stat decks that end on "Save this": one slide must be something worth saving, such as a 3-step "check yours in 60 seconds" how-to, instead of a fourth way of saying the headline.
+- Cover `hook`: the owner's loss, 45 characters at most. `hookSub`: the kind of business plus the customer's moment, and it says website or homepage. Example: hook "You're losing step-free bookings.", hookSub "Guesthouses: guests ask one question. This homepage never answers it."
+- **At first glance it must be obvious the post is a website redesign** (Graham, 8 Dec 2026). Design 2 puts a "Website redesign · Before → After" banner on the cover and on the video's opening, and labels the phones "Old site" and "Redesign". Your words have to do the rest: `hookSub` names the kind of business and says website or homepage ("Guesthouses: guests ask one question. This homepage never answers it."), and the story video's hook line says it's a website within the first two seconds (see Story videos). Don't open with a line that could be about anything else.
+- Every new spec has `"design": 2` (see `docs/FORMATS.md`). A redesign carousel then has 6 slides and needs 6 alt texts, and needs `data.closeup` naming the before problem and after fix that make the most obvious picture when magnified.
 
 - The business is invented. Before using a name, web search it with "Australia" and the trade. If a real business uses it, pick another. Never use the name of any real hotel, restaurant, venue or trade business.
 - Use only industries the block kit supports (see `docs/BLOCKS.md`): cafes, bakeries, restaurants (the cafe kit), plumbers, electricians, other trades (the trades kit), motels, B&Bs, caravan parks, small hotels (the booking kit). For a new industry, write it in the PR body under "Needs a new kit" instead of forcing it.
@@ -63,16 +103,20 @@ The video for each redesign is a `story-video` (spec in `docs/FORMATS.md`), usin
 - Every number comes from `data/lighthouse-2026.json`. The render fails if a number is not in it. Put the source line in `sources`.
 - Respect the caveats in `data/README.md`: lab test wording, medians, groups of 80 plus.
 - Good angles: one industry against the median, platform comparisons, the lab vs real-visitor gap, how many sites take over 4 or 10 seconds, best and worst industries, a state comparison, page weight.
-- One idea per post. The first slide carries the hook number. Last slide is the call to action.
+- One idea per post. With `"design": 2` the cover is `data.hook` on a full blue slide, with `data.coverStat` as the big number. The cover needs tension or a surprise aimed at owners ("We tested 12,621 small-business websites. Not one industry averaged a pass on Google's speed test."), never a bare average ("70 out of 100") or a question any blog could ask. Add one alt text for the cover.
+- Every percentage says "of what" ("63.1% of sites fell short of Google's accessibility mark", not "63.1% fell short"). Lead with the failing side when that's the story, and don't lead with a number where most sites passed.
+- Rankings people can find themselves in ("Where does yours rank?") get saved and shared: list every industry with 80 or more sites across the bar slides, and don't highlight one without saying why.
+- Last slide is `{ "type": "cta", "cta": "save" }`.
 
 ## Words
 
 - Plain and direct. Short sentences. No jargon on slides (no "LCP", say "time to show the main content"). No hype, no "game-changer", no emojis on slides.
 - Australian spelling. No em dashes, use commas or full stops.
-- Hooks are questions or blunt statements a business owner would stop for: "Is this café open right now?", "11 seconds."
-- Captions: Instagram 2 to 4 short paragraphs, then 4 or 5 hashtags. TikTok one or two lines, 3 hashtags. LinkedIn plain text in Graham's voice, first person is fine, no hashtags needed. YouTube title under 70 characters.
+- Hooks are blunt statements of what a business owner is losing, in their words: "You're losing step-free bookings.", "Your website says you're closed when it rains."
+- Captions: the carousel and the video of the same business get different captions. Carousel (Instagram): open with the owner's loss, then 2 or 3 short paragraphs (the typical old site, what we changed), then the call to action, then hashtags. Video (Instagram Reel, TikTok): one or two lines, a question to the owner ("Would your website pass the Saturday-leak test?"), then hashtags. YouTube title under 70 characters, aimed at owners ("Cabin park owners: why dog owners book you on Booking.com"). LinkedIn plain text in Graham's voice when it returns.
+- Hashtags: owner-intent only, never the customer's interest (no #dogfriendly, #accessibletravel, #glutenfree, #travel). Instagram 5, TikTok 3. Pick from #smallbusinessowner #webdesign plus the industry: #guesthouseowner #bnbowner #accommodationmarketing #holidayparkowner #caravanparkowner #tourismbusiness #hospitalitymarketing #cafeowner #restaurantowner #tradiebusiness #roofingbusiness #plumbingbusiness #electricalcontractor #australianbusiness.
 - No "concept", "fictional business" or "not a client project" disclaimer in captions, slides or videos (Graham, 8 Dec 2026: nobody is confused by it). The businesses are still invented, and the never-real-businesses rules above still apply.
-- The call to action is the free review at prycedigital.com/book. Never promise prices or timelines in captions.
+- Call to action: Instagram and TikTok can't open a link in a post, so say "Free homepage review, link in bio." (slides use the `bio` preset, stat posts `save`). If docs/COMMENTS.md says the comment replies are on, use `"cta": "comment"` on about half the posts and say "Comment AUDIT" in the caption. The redesign decks' last slide already leads with the share line. prycedigital.com/book only in YouTube descriptions and LinkedIn. Never promise prices or timelines in captions.
 
 ## Never
 

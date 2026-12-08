@@ -988,3 +988,33 @@ class TestCleanup(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_comment_automation_plan():
+    from publish import comments
+    cfg = {"keyword": "AUDIT",
+           "instagram": {"name": "ig", "dmMessage": "hi", "commentReply": "dm sent", "buttons": [{"type": "url", "title": "Book", "url": "https://x"}]},
+           "tiktok": {"name": "tt", "commentReply": "bio"},
+           "youtube": {"name": "yt", "commentReply": "link"}}
+    accounts = [{"_id": "t1", "platform": "tiktok", "profileId": {"_id": "p1"}},
+                {"_id": "y1", "platform": "youtube", "profileId": "p1"}]
+    todo, notes = comments.plan(cfg, accounts, [{"platform": "youtube", "name": "yt"}])
+    assert [b["accountId"] for b in todo] == ["t1"]
+    t = todo[0]
+    assert t["profileId"] == "p1" and t["keywords"] == ["AUDIT"] and t["matchMode"] == "word"
+    assert "dmMessage" not in t and t["commentReply"] == "bio"
+    assert any(n.startswith("instagram: skipped") for n in notes)
+    assert any("already set up" in n for n in notes)
+    ig = comments.body_for("instagram", cfg, {"_id": "i1", "profileId": "p1"})
+    assert ig["dmMessage"] == "hi" and ig["buttons"][0]["url"] == "https://x"
+
+
+def test_weekly_review_report():
+    from publish import review
+    rows = [{"id": "a", "platform": "tiktok", "format": "story-video", "variant": "A", "hook": "h",
+             "m": {"views": 1000, "likes": 5, "shares": 2, "saves": 1}},
+            {"id": "b", "platform": "tiktok", "format": "story-video", "variant": "B", "hook": "h",
+             "m": {"views": 100}}]
+    text = review.report(rows, 7)
+    assert "Best: a on tiktok" in text and "variant A" in text and "variant B" in text
+    assert review.report([], 7).startswith("No posts")
