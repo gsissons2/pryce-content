@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-12-pennycress-house-story",
+ "format": "story-video",
+ "schedule": {
+  "instagram": "2026-12-12T12:30:00+11:00",
+  "tiktok": "2026-12-12T12:45:00+11:00",
+  "youtube": "2026-12-12T18:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "Guesthouses: does your homepage say if a room is step-free? If the first photo is the staircase and access means “please contact us”, those guests book somewhere that just says it. Free homepage review, link in bio.\n\n#guesthouseowner #bnbowner #accommodationmarketing #smallbusinessowner #webdesign",
+  "tiktok": "Guesthouses: this is why step-free guests book somewhere else. #guesthouseowner #bnbowner #webdesign",
+  "youtube": {
+   "title": "Guesthouses: why step-free guests book elsewhere",
+   "description": "A typical guesthouse homepage, redesigned so guests who can't do stairs can see a step-free room and book it. Free homepage review: prycedigital.com/book"
+  }
+ },
+ "alt": [],
+ "data": {
+  "business": "Pennycress House",
+  "before": {
+   "screen": "screens/pennycress-before.json"
+  },
+  "after": {
+   "screen": "screens/pennycress-after.json"
+  },
+  "cta": "bio",
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Guesthouses: step-free guests go elsewhere.",
+    "vo": "[serious] Guesthouses... step-free guests are booking somewhere else."
+   },
+   {
+    "show": "before",
+    "focus": [
+     "hero",
+     "rooms-copy",
+     "contact"
+    ],
+    "tags": [
+     "First photo: the staircase",
+     "Rooms: no floor, no access",
+     "“Please contact us”"
+    ],
+    "text": "Can Mum get in?",
+    "vo": "[frustrated] Stairs on the first photo... nothing about access... and please contact us."
+   },
+   {
+    "show": "after",
+    "focus": "stepfree",
+    "text": "Step-free. First photo.",
+    "vo": "[upbeat] So we put the step-free room on the FIRST photo..."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "tap": "booking",
+    "text": "Book that exact room.",
+    "vo": "and let them book it straight away."
+   },
+   {
+    "show": "end",
+    "text": "Is yours losing these?",
+    "vo": "[warm] Want this for yours? Link in bio."
+   }
+  ],
+  "closeup": {
+   "before": "rooms-copy",
+   "after": "stepfree"
+  },
+  "strikeText": "This version loses the booking.",
+  "cover": {
+   "bg": "paper"
+  }
+ },
+ "published": {},
+ "design": 2
+}

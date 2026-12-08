@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-11-corrabelle-pizza-reel",
+ "format": "story-video",
+ "schedule": {
+  "instagram": "2026-12-11T12:30:00+11:00",
+  "tiktok": "2026-12-11T12:45:00+11:00",
+  "youtube": "2026-12-11T18:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "Pizza shops: can a gluten-free diner check your menu in five seconds? If it’s a photo of the board, they can’t, and they order from the place that says it. Free homepage review, link in bio.\n\n#restaurantowner #hospitalitymarketing #smallbusinessowner #webdesign #australianbusiness",
+  "tiktok": "Pizza shops: this is why gluten-free tables order somewhere else. #restaurantowner #webdesign #smallbusinessowner",
+  "youtube": {
+   "title": "Pizza shops: why gluten-free diners order elsewhere",
+   "description": "A typical pizza shop homepage, redesigned so gluten-free diners can check the menu and order. Free homepage review: prycedigital.com/book"
+  }
+ },
+ "alt": [],
+ "data": {
+  "business": "Corrabelle Pizza",
+  "before": {
+   "screen": "screens/corrabelle-before.json"
+  },
+  "after": {
+   "screen": "screens/corrabelle-after.json"
+  },
+  "cta": "bio",
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Pizza shops: GF diners order elsewhere.",
+    "vo": "[serious] Pizza shops... gluten-free tables are ordering somewhere else."
+   },
+   {
+    "show": "before",
+    "focus": [
+     "menu-photo",
+     "order-note"
+    ],
+    "tags": [
+     "Menu: a photo, no GF marks",
+     "Number: on another page"
+    ],
+    "text": "Is it gluten free?",
+    "vo": "[frustrated] The menu's a photo with no GF marks... and the number's on another page."
+   },
+   {
+    "show": "after",
+    "focus": "answer",
+    "text": "Gluten free? Yes. Up top.",
+    "vo": "[upbeat] So we put the answer in the headline..."
+   },
+   {
+    "show": "after",
+    "focus": "call",
+    "tap": "call",
+    "text": "Call to order.",
+    "vo": "and one tap to order."
+   },
+   {
+    "show": "end",
+    "text": "Is yours losing these?",
+    "vo": "[warm] Want this for yours? Link in bio."
+   }
+  ],
+  "closeup": {
+   "before": "menu-photo",
+   "after": "answer"
+  },
+  "strikeText": "This version loses the order.",
+  "cover": {
+   "bg": "amber"
+  }
+ },
+ "published": {},
+ "design": 2,
+ "instagramGrid": false
+}

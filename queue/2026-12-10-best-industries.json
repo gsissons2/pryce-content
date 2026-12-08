@@ -1,0 +1,142 @@
+{
+ "id": "2026-12-10-best-industries",
+ "format": "stat-carousel",
+ "schedule": {
+  "instagram": "2026-12-10T19:00:00+11:00",
+  "tiktok": "2026-12-10T19:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Not one industry passed Google’s speed test.\n\nWe tested 12,621 Australian small-business websites. Psychologists came top with an average of 70 out of 100. Google calls 90 good. Electricians, restaurants, cafés and plumbers all sat in the mid 60s.\n\nSave this, then check yours tonight: slide 5 shows how in 60 seconds.\n\n#smallbusinessowner #webdesign #australianbusiness #tradiebusiness #restaurantowner",
+  "tiktok": "Not one industry passed Google’s speed test. Where does yours rank? #smallbusinessowner #webdesign #australianbusiness"
+ },
+ "alt": [
+  "Cover: 0 industries averaged a pass on Google’s speed test, across 12,621 Australian small-business sites.",
+  "The best industry, psychologists, averaged 70 out of 100. Google calls 90 good.",
+  "Where does yours rank, 1 to 4: psychologists 70, IT consultants 69, accountants 68.9, builders 67. All short of 90.",
+  "Where does yours rank, 5 to 8: electricians 65.5, restaurants 64.1, cafés 64, plumbers 63.7.",
+  "Check yours in 60 seconds: open pagespeed.web.dev, paste your homepage address, tap Mobile then Performance. Under 90 puts you with the pack; under 62 is below average.",
+  "Save this and check your site tonight. Free homepage review, link in bio."
+ ],
+ "sources": [
+  "Pryce Digital Lighthouse study 2026, 12,621 Australian small-business sites (prycedigital.com/research)",
+  "best_10_industries and by_industry_min_n80 mean_performance and n for Psychologist, IT Consultant, Accountant, Builder, Electrician, Restaurant, Cafe and Plumber; overall_scores.performance mean (62.0), data/lighthouse-2026.json"
+ ],
+ "data": {
+  "hook": "Not one industry passed Google’s speed test.",
+  "footer": "12,621 Australian small-business sites",
+  "slides": [
+   {
+    "type": "bignum",
+    "kicker": "The best industry",
+    "value": "70",
+    "unit": "out of 100.",
+    "body": "Psychologists’ sites came top. Google calls 90 good. Nobody got there."
+   },
+   {
+    "type": "bars",
+    "kicker": "Average speed score, Google’s lab test",
+    "title": "Where does yours rank? 1 to 4",
+    "unit": "",
+    "max": 100,
+    "bars": [
+     {
+      "label": "Psychologists",
+      "value": 70.0,
+      "display": "70.0"
+     },
+     {
+      "label": "IT consultants",
+      "value": 69.0,
+      "display": "69.0"
+     },
+     {
+      "label": "Accountants",
+      "value": 68.9
+     },
+     {
+      "label": "Builders",
+      "value": 67.0,
+      "display": "67.0"
+     }
+    ],
+    "marker": {
+     "value": 90,
+     "note": "Google’s good mark is 90. No industry got there."
+    },
+    "foot": "Industries with 80 or more sites"
+   },
+   {
+    "type": "bars",
+    "kicker": "Average speed score, Google’s lab test",
+    "title": "Where does yours rank? 5 to 8",
+    "unit": "",
+    "max": 100,
+    "bars": [
+     {
+      "label": "Electricians",
+      "value": 65.5
+     },
+     {
+      "label": "Restaurants",
+      "value": 64.1
+     },
+     {
+      "label": "Cafés",
+      "value": 64.0,
+      "display": "64.0"
+     },
+     {
+      "label": "Plumbers",
+      "value": 63.7
+     }
+    ],
+    "marker": {
+     "value": 90,
+     "note": "Google’s good mark is 90. All 12,621 sites averaged 62."
+    },
+    "foot": "Industries with 80 or more sites"
+   },
+   {
+    "type": "statement",
+    "kicker": "Check yours in 60 seconds",
+    "size": 80,
+    "title": "Under 90? You’re with the pack.",
+    "facts": [
+     {
+      "label": "1 · Open",
+      "value": "pagespeed.web.dev"
+     },
+     {
+      "label": "2 · Paste",
+      "value": "Your homepage address"
+     },
+     {
+      "label": "3 · Tap",
+      "value": "Mobile, then Performance"
+     },
+     {
+      "label": "4 · Compare",
+      "value": "Your score against 90 and 62"
+     }
+    ],
+    "foot": "Speed score = Google’s performance score",
+    "body": "Under 62? You’re below the average of all 12,621 sites."
+   },
+   {
+    "type": "cta",
+    "cta": "save"
+   }
+  ],
+  "coverStat": {
+   "value": "0",
+   "label": "industries averaged a pass, out of 12,621 small-business sites"
+  },
+  "coverKicker": "Our study",
+  "cover": {
+   "layout": "number",
+   "bg": "paper"
+  }
+ },
+ "published": {},
+ "design": 2
+}
