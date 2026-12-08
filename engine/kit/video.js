@@ -314,7 +314,9 @@
     const j = Math.min(n - 1, Math.max(0, Math.floor((t - a) / slot)));
     // round 3 audit: no still longer than 1.2 s, so a long slot gets hard punch-ins on the same block
     const s0 = a + j * slot, sub = Math.floor((t - s0) / 1.1), zb = TL.spec.data.beats[i].zoom || CUT_Z;
-    return { j, slot, s0, sub, cam: camOn(f.list[j], zb * (sub % 2 ? 1.3 : 1)), f: f.list[j] };
+    // audit 3b: a punch must never crop words or the tag, so a wide block gets a pull-back instead of a push-in
+    const fj = f.list[j], pk = fj.w * zb * 1.3 <= 960 ? 1.3 : 0.8;
+    return { j, slot, s0, sub, cam: camOn(fj, zb * (sub % 2 ? pk : 1)), f: fj };
   }
   function poseStory(t) {
     const { T, duration, spec } = TL; const d = spec.data; const q = s => document.querySelector(s);
@@ -388,7 +390,10 @@
       // something changes about every second: inside a long beat, hard punch-in cuts alternate the framing
       const punch = (b.show === "before" || b.show === "after" || (b.show === "hook" && cold)) && !b.tap && !(TL.focus[i] && TL.focus[i].many) && lt > 0.3
         ? (Math.floor((lt - 0.3) / 1.05) % 2 ? 1.12 : 1) : 1;
-      z *= punch; tx = 540 - (540 - tx) * punch; ty = CAM.focusY - (CAM.focusY - ty) * punch;
+      // audit 3b: never crop through words: a block that would overflow the frame gets a pull-back cut instead
+      const pfb = (cold && i === 0) ? TL.close.b : TL.focus[i] && !TL.focus[i].many ? TL.focus[i] : null;
+      const pk = punch > 1 && pfb && z * 1.12 * pfb.w > 960 ? 0.86 : punch;
+      z *= pk; tx = 540 - (540 - tx) * pk; ty = CAM.focusY - (CAM.focusY - ty) * pk;
       const tapCalm = b.tap ? 1 - 0.75 * prog(t, a, a + 0.3) : 1;
       let yaw, pitch;
       if (inAfterOpen) { yaw = -9 + 6 * ease(t / OPEN_AFTER); pitch = 6; }
@@ -406,7 +411,7 @@
       cam.style.transform = `translate(${ttx}px,${tty}px) scale(${zz}) translate(${px}px,${py}px) rotateX(${pitch}deg) rotateY(${turn + yaw}deg) translate(${-px}px,${-py}px)`;
       const dim = b.show === "end" ? 1 - 0.62 * prog(t, a, a + 0.4) : 1;
       q("#lb").style.opacity = dim; q("#la").style.opacity = dim; cam.style.opacity = 1;
-      if (TL.flip) { const front = Math.cos((turn + yaw) * Math.PI / 180) > 0; q("#lb").style.visibility = front ? "visible" : "hidden"; q("#la").style.visibility = front ? "hidden" : "visible"; }
+      if (TL.flip) { const front = Math.cos((turn + yaw) * Math.PI / 180) > 0; const edge = Math.abs(Math.cos((turn + yaw) * Math.PI / 180)) < 0.16; q("#lb").style.visibility = front && !edge ? "visible" : "hidden"; q("#la").style.visibility = front || edge ? "hidden" : "visible"; }
       q("#la").style.clipPath = "none"; q("#wipe").style.opacity = 0;
       // round 3: the old site acts up in the first second: the cookie bar slams up, the chat bubble pops
       const fb = d.beats.findIndex(x => x.show === "before"), ff = fb >= 0 && TL.focus[fb] && TL.focus[fb].many ? TL.focus[fb] : null;

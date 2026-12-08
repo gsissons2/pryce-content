@@ -22,7 +22,7 @@
       {
         "show": "hook",
         "text": "Burst pipes ring someone else.",
-        "vo": "Burst pipe... and they ring the next plumber on Google."
+        "vo": "Burst pipe... they ring the next plumber."
       },
       {
         "show": "before",
@@ -35,21 +35,21 @@
           "Form: reply in 2–3 days"
         ],
         "text": "No number. A form.",
-        "vo": "[sighs] A handshake photo... no number to tap... and a form that gets back to you in two to three DAYS.",
+        "vo": "[sighs] A handshake photo... no number... and a form that replies in DAYS.",
         "hunt": true
       },
       {
         "show": "after",
         "focus": "available",
         "text": "Can you come today? Answered.",
-        "vo": "[brightly] Ours says it first: available now, about an hour away."
+        "vo": "[brightly] Ours says it first: there in about an hour."
       },
       {
         "show": "after",
         "focus": "call",
         "tap": "call",
         "text": "One tap to call.",
-        "vo": "One tap, and they're talking to you."
+        "vo": "One tap, they're talking to you."
       },
       {
         "show": "end",
