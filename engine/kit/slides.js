@@ -43,7 +43,7 @@
   // to the sub: people who won't buy can still send it on, and the box keeps the booking route
   const SHARE_SUB = { review: "Want yours checked? Free homepage review at prycedigital.com/book.", comment: "Want yours checked? Comment AUDIT." };
   function ctaSlide(c, num, total, footL, share, ctaKey) {
-    const kicker = share ? "Know one?" : c.kicker, headline = share || c.headline;
+    const kicker = share ? (c.shareKicker || "Know one?") : c.kicker, headline = share || c.headline;
     const sub = share ? (c.shareSub || SHARE_SUB[ctaKey] || "Want yours checked? It’s free, in plain English, no obligation.") : c.sub;
     return `<div class="${cls("band")}">${head(num, total)}<div class="cta${share ? " shared" : ""}"><div class="t"><span class="kick mono">${esc(kicker)}</span><h2 class="is" data-max-lines="${share ? 4 : 3}" style="font-size:${share ? 84 : 104}px">${esc(headline)}</h2><p class="sub" data-max-lines="2" style="font-size:38px">${esc(sub)}</p></div>
       <div class="card"><span class="mono">${esc(c.label)}</span><span class="u bs">${esc(c.url)}</span></div></div>${foot(footL, "prycedigital.com")}</div>`;
@@ -94,7 +94,7 @@
       </div>${foot(d.footLabel || "Website redesign", "Swipe →")}</div>`;
     const c = typeof d.cta === "object" ? d.cta : CTA[d.cta || "review"];
     if (!d.share) (window.__checks || []).push({ level: "warn", msg: "No data.share: add a share line for the last slide (\"Send this to a roofer whose number you can't tap.\")" });
-    return ctaSlide(c, 6, total, LABEL, d.share, typeof d.cta === "string" ? d.cta : "review");
+    return ctaSlide(d.shareKicker ? { ...c, shareKicker: d.shareKicker } : c, 6, total, LABEL, d.share, typeof d.cta === "string" ? d.cta : "review");
   }
 
   // zoomed crop of one block of a phone screen, centred, clamped to the screen
@@ -300,7 +300,10 @@
   window.KIT = { COVER_LAYOUTS, COVER_BGS, phone, placeMarkers, placeCrops, isV2, runChecks, waitImages, checkFonts, esc, CTA, LABEL };
 
   // ---------- markers ----------
-  function placeMarkers(markMap, checks) {
+  // markStyle (spec): "numbers" (default), "rings" (a soft outline round each block, no numbers) or "none".
+  // Rotate it across the week so the numbered circles don't become the house template (outside audit, 8 Dec).
+  function placeMarkers(markMap, checks, style = "numbers") {
+    if (style === "none") return;
     for (const [phId, items] of Object.entries(markMap)) {
       const root = document.getElementById(phId); if (!root) continue;
       const scr = root.querySelector(".scr"), sr = scr.getBoundingClientRect(), s = parseFloat(scr.dataset.s);
@@ -320,6 +323,11 @@
         else if (a === "top-right") { cx = right - 40 * s; cy = top + 40 * s; }
         else { cx = right - 8 * s; cy = top + h / 2; }
         cx = Math.min(Math.max(cx, 28), sr.width - 28); cy = Math.min(Math.max(cy, 28), sr.height - 28);
+        if (style === "rings") {
+          const g = document.createElement("div"); g.className = "mring";
+          g.style.left = `${Math.round(left - 6)}px`; g.style.top = `${Math.round(top - 6)}px`; g.style.width = `${Math.round(w + 12)}px`; g.style.height = `${Math.round(h + 12)}px`;
+          scr.appendChild(g); return;
+        }
         const m = document.createElement("div");
         m.className = "mk"; m.textContent = String(idx + 1);
         m.style.left = `${Math.round(cx - 24)}px`; m.style.top = `${Math.round(cy - 24)}px`;
@@ -405,7 +413,7 @@
     await waitImages(checks);
     // second pass so layout settles with real fonts
     await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
-    placeMarkers(fmt.marks ? fmt.marks(spec.data, params.slide, spec) : {}, checks);
+    placeMarkers(fmt.marks ? fmt.marks(spec.data, params.slide, spec) : {}, checks, spec.markStyle);
     if (fmt.crops) placeCrops(fmt.crops(spec.data, params.slide, spec), spec.data, checks);
     runChecks(stage.querySelector(".slide"), fmt.needsLabel, checks);
     return checks;

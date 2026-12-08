@@ -10,7 +10,7 @@
   "tiktok": "Motel owners: guests type their dates twice, then book on Booking.com. If they can’t see a price, they leave. How to get more direct bookings from your motel website. #motelowner #accommodationbusiness #smallbusinessowner"
  },
  "alt": [
-  "Website redesign, before and after. Guests pick dates twice, then book on Booking.com. A large crop of the usual motel booking page: empty date fields, ringed in amber.",
+  "Website redesign, before and after. Dates asked twice. Booking.com wins. A large crop of the usual motel booking page: empty date fields, ringed in amber.",
   "Up close: the usual booking page asking for dates again, next to the redesign showing the nightly rate on the homepage.",
   "The usual homepage with numbered problems: dates asked for again, six steps to book, and no price until step 3.",
   "The redesign: dates on the homepage, the nightly rate shown up front, and a booking page that opens already filled in.",
@@ -20,7 +20,7 @@
  "data": {
   "business": "Wattle Creek Motel",
   "post": "22",
-  "hook": "Guests pick dates twice. Then book on Booking.com.",
+  "hook": "Dates asked twice. Booking.com wins.",
   "hookSub": "Motels: this booking page forgets the dates and hides the price.",
   "before": {
    "screen": "screens/wattlecreek-before.json",

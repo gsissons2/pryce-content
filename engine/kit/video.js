@@ -144,15 +144,15 @@
          <div class="wipe" id="wipe"></div>
        </div><div id="tap"><i></i></div></div>` +
       (v2 ? `<div id="vcover" class="bg-${esc(((d.cover || {}).bg) || "ink")}"><div class="vband"><span class="vpill is it">Website redesign</span><span class="vhook bs" data-max-lines="3">${esc((d.cover || {}).text || (d.beats[0] || {}).text || "")}</span></div><div class="vring"></div></div>` : "") +
-      (v2 ? `<div id="endpill"><span class="mono">${esc(c.label)}</span><span class="bs">${esc(c.url)}</span></div><div id="strike"><i></i><span>${esc(d.strikeText || "This version loses the booking.")}</span></div>` : "") +
+      (v2 ? `<div id="endpill"><span class="mono">${esc(c.label)}</span><span class="bs">${esc(c.url)}</span></div>${d.strikeText ? `<div id="strike"><i></i><span>${esc(d.strikeText)}</span></div>` : ""}` : "") +
       `<div class="end"${v2 ? ' style="display:none"' : ""}><div style="display:flex;flex-direction:column;gap:28px"><span class="kick mono" style="font-size:30px">${esc(c.kicker)}</span><h2 class="is" data-max-lines="3">${esc(c.headline)}</h2><p class="sub" data-max-lines="2">${esc(c.sub)}</p></div>
          <div class="card"><span class="mono">${esc(c.label)}</span><span class="u bs">${esc(c.url)}</span></div></div></div>` +
       `<style>
         #v .scap{position:absolute;left:72px;right:72px;top:210px;opacity:0}
         #v .scap span{display:block;font-size:112px;line-height:.98}
         #v .scap.shook span{font-size:132px;line-height:.94}
-        ${v2 ? `#v .scap{top:280px}
-        #v .scap.shook span{font-size:112px}
+        ${v2 ? `#v .scap{top:240px}
+        #v .scap.shook span{font-size:104px}
         #v #endpill{position:absolute;left:120px;right:120px;top:1130px;z-index:90;opacity:0;background:var(--acc);color:#0B0B0B;border:0;border-radius:26px;padding:30px 36px;display:flex;flex-direction:column;gap:14px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
         #v #endpill .mono{font-size:30px;color:#0B0B0B}
         #v #endpill .bs{font-size:84px;line-height:.92;color:#0B0B0B;white-space:nowrap}
@@ -306,14 +306,14 @@
     if (TL.v2) {
       // strike-through on the old site's block after the cut
       const st = q("#strike");
-      if (cold && !inAfterOpen && TL.close.b) {
+      if (st && cold && !inAfterOpen && TL.close.b) {
         const f = TL.close.b, sx = tx + z * (f.x - f.w / 2) , sy = CAM.winTop + ty + z * f.y;
         const p = ease((t - OPEN_AFTER - 0.1) / 0.35);
         st.style.opacity = 1; st.style.transform = `translate(${Math.max(60, sx)}px,${sy}px)`;
         st.querySelector("span").style.top = `${z * f.h / 2 + 22}px`;
         st.querySelector("i").style.width = `${Math.min(z * f.w, 1080 - 120) * p}px`;
         st.querySelector("span").style.opacity = prog(t, OPEN_AFTER + 0.35, OPEN_AFTER + 0.5);
-      } else st.style.opacity = 0;
+      } else if (st) st.style.opacity = 0;
       const ep = b.show === "end" ? prog(t, a + 0.2, a + 0.5) : 0, pill = q("#endpill");
       pill.style.opacity = ep; pill.style.transform = `translateY(${(1 - ep) * 30}px)`;
     }

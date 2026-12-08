@@ -60,7 +60,7 @@
    },
    {
     "show": "end",
-    "text": "Is yours losing these?",
+    "text": "Step-free, said up top.",
     "vo": "[warm] Want this for yours? Link in bio."
    }
   ],
@@ -68,7 +68,6 @@
    "before": "rooms-copy",
    "after": "stepfree"
   },
-  "strikeText": "This version loses the booking.",
   "cover": {
    "bg": "paper"
   }

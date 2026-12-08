@@ -60,7 +60,7 @@
    },
    {
     "show": "end",
-    "text": "Is yours losing these?",
+    "text": "Weekend leaks, answered.",
     "vo": "[warm] Want this for yours? Link in bio."
    }
   ],
@@ -68,7 +68,6 @@
    "before": "headline",
    "after": "headline"
   },
-  "strikeText": "This version loses the call.",
   "cover": {
    "bg": "ink"
   }

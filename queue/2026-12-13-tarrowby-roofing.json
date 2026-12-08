@@ -6,11 +6,11 @@
   "tiktok": "2026-12-13T19:30:00+11:00"
  },
  "captions": {
-  "instagram": "Your website says you’re closed when it rains.\n\nA typical roofer’s homepage leads with “quality roofing solutions”, the phone number is part of the logo so it can’t be tapped, and the only hours are Monday to Friday, 8 to 4. A leak on a Saturday goes to the next roofer.\n\nWe made leaks the headline, put weekend call-outs on the first screen, and kept a call button on screen the whole way down.\n\nFree homepage review, link in bio.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #webdesign #australianbusiness",
-  "tiktok": "Roofers: your website says you’re closed when it rains. #roofingbusiness #tradiebusiness #webdesign"
+  "instagram": "Storm hits Saturday. Your website’s shut.\n\nA typical roofer’s homepage leads with “quality roofing solutions”, the phone number is part of the logo so it can’t be tapped, and the only hours are Monday to Friday, 8 to 4. A leak on a Saturday goes to the next roofer.\n\nWe made leaks the headline, put weekend call-outs on the first screen, and kept a call button on screen the whole way down.\n\nFree homepage review, link in bio.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #webdesign #australianbusiness",
+  "tiktok": "Roofers: storm hits Saturday. Your website’s shut. #roofingbusiness #tradiebusiness #webdesign"
  },
  "alt": [
-  "Website redesign, before and after. Roofers: your website says you’re closed when it rains. A phone shows the usual homepage with the slogan ringed.",
+  "Website redesign, before and after. Roofers: storm hits Saturday, and your website’s shut. A phone shows the usual homepage with the slogan ringed.",
   "Up close: the usual slogan ‘Quality roofing solutions’ next to the new headline ‘Roof leaking? We’ll make it safe.’",
   "The usual homepage with numbered problems: a phone number that is part of the logo image, a slogan instead of services, and office hours of Monday to Friday, 8 to 4.",
   "The redesign with a ‘Storm leaks, weekend call-outs’ label, a ‘Roof leaking? We’ll make it safe.’ headline, real roof photos, a three-field call-back form and a call button that stays on screen.",
@@ -20,7 +20,7 @@
  "data": {
   "business": "Tarrowby Roofing",
   "post": "20",
-  "hook": "Your website says you’re closed when it rains.",
+  "hook": "Storm hits Saturday. Your website’s shut.",
   "hookSub": "Roofers: it’s Saturday, there’s a leak, and your homepage says weekdays, 8 to 4.",
   "before": {
    "screen": "screens/tarrowby-before.json",
@@ -100,8 +100,10 @@
   "cover": {
    "layout": "type",
    "bg": "blue"
-  }
+  },
+  "shareKicker": "Know a roofer?"
  },
  "published": {},
- "design": 2
+ "design": 2,
+ "markStyle": "rings"
 }

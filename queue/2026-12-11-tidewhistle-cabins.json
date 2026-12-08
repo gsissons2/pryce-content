@@ -108,8 +108,10 @@
    "layout": "tilt",
    "bg": "amber",
    "mark": "facilities"
-  }
+  },
+  "shareKicker": "Pass it on"
  },
  "published": {},
- "design": 2
+ "design": 2,
+ "markStyle": "rings"
 }
