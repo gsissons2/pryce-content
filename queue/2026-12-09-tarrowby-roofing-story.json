@@ -27,8 +27,8 @@
     "beats": [
       {
         "show": "hook",
-        "text": "Saturday leaks go elsewhere.",
-        "vo": "[serious] Roofers... Saturday leak calls are going elsewhere."
+        "text": "Roofers: your site’s shut Saturdays.",
+        "vo": "[serious] Roofers... your WEBSITE says you're shut on Saturdays."
       },
       {
         "show": "before",
@@ -66,7 +66,7 @@
       }
     ],
     "closeup": {
-      "before": "headline",
+      "before": "hours",
       "after": "headline"
     },
     "cover": {

@@ -123,7 +123,7 @@
       // design 2: the last line gets 0.45 s of room after it, so the loop never clips the last word
       const tail = v2 && i === d.beats.length - 1 ? 0.45 : 0.04;
       const voice = vd[i] != null ? vd[i] + tail : (b.vo ? 0.05 + words(b.vo) / 3.4 + tail : 0);
-      const min = b.show === "end" ? (v2 ? 1.2 : 2.4) : b.show === "hook" ? (v2 ? 1.9 : 1.4) : v2 && b.tap && d.payoff ? 2.4 : 1.0;
+      const min = b.show === "end" ? (v2 ? 1.2 : 2.4) : b.show === "hook" ? (v2 ? 1.9 : 1.4) : v2 && b.tap && d.payoff ? 2.8 : 1.0;
       const len = b.secs || Math.max(read, voice, min);
       const r = [t, t + len]; t += len; return r;
     });
@@ -189,7 +189,7 @@
       : `<div class="cks">${chunkText(b.text || "").map((w, j) => `<span class="${b.show === "hook" ? "bs" : "is"} ck" data-j="${j}" data-max-lines="2">${esc(w)}</span>`).join("")}</div>`;
     const caps = d.beats.map((b, i) => b.show === "end" && !v2 ? "" :
       `<div class="scap${b.show === "hook" ? " shook" : ""}" data-b="${i}">${tag(b)}${capText(b, i)}</div>`).join("");
-    const html = shell(v2 ? V.bar : LABEL) + caps +
+    const html = shell(v2 ? V.barText : LABEL) + caps +
       `<div id="win" style="position:absolute;left:0;right:0;top:${CAM.winTop}px;height:${CAM.winH}px;overflow:hidden${v2 ? ";perspective:2400px;perspective-origin:50% 42%" : ""}${v2 ? `;-webkit-mask-image:linear-gradient(to bottom,#000 ${CAM.safeMaxY + 60 - CAM.winTop}px,transparent ${CAM.safeMaxY + 200 - CAM.winTop}px)` : ""}">
        <div id="cam" style="position:absolute;left:0;top:0;width:${PW}px;height:${PH}px;transform-origin:0 0">
          <div id="lb" style="position:absolute;left:0;top:0;z-index:1">${window.KIT.phone("phb", d.before.screen, S)}</div>
@@ -312,7 +312,9 @@
   function cutAt(i, t) {
     const [a, bEnd] = TL.T[i], f = TL.focus[i], n = f.list.length, slot = (bEnd - a) / n;
     const j = Math.min(n - 1, Math.max(0, Math.floor((t - a) / slot)));
-    return { j, slot, s0: a + j * slot, cam: camOn(f.list[j], TL.spec.data.beats[i].zoom || CUT_Z), f: f.list[j] };
+    // round 3 audit: no still longer than 1.2 s, so a long slot gets hard punch-ins on the same block
+    const s0 = a + j * slot, sub = Math.floor((t - s0) / 1.1), zb = TL.spec.data.beats[i].zoom || CUT_Z;
+    return { j, slot, s0, sub, cam: camOn(f.list[j], zb * (sub % 2 ? 1.3 : 1)), f: f.list[j] };
   }
   function poseStory(t) {
     const { T, duration, spec } = TL; const d = spec.data; const q = s => document.querySelector(s);
@@ -343,7 +345,7 @@
     // design 2 cold open: 0 to 0.8 s the redesign, pushing in on the fix; hard cut to the old site with a strike
     const cold = TL.v2 && i === 0 && TL.close && TL.close.a && TL.close.b;
     const inAfterOpen = cold && t < OPEN_AFTER;
-    const HW = TL.v2 && !d.coldOpen ? 1.0 : 0;
+    const HW = 0; // round 3 audit: no wide shot, open full-bleed on the problem
     if (cold) {
       const zc = 1.45;
       if (inAfterOpen) { const p = ease(t / OPEN_AFTER); cur = prev = camOn(TL.close.a, zc + 0.25 * p); }
@@ -384,7 +386,7 @@
         q("#lb").style.transform = `translateX(${-sp * TL.PW * 1.08}px)`; q("#la").style.transform = `translateX(${(1 - sp) * TL.PW * 1.08}px)`; q("#la").style.visibility = sp > 0 ? "visible" : "hidden";
       }
       // something changes about every second: inside a long beat, hard punch-in cuts alternate the framing
-      const punch = (b.show === "before" || b.show === "after") && !b.tap && !(TL.focus[i] && TL.focus[i].many) && lt > 0.3
+      const punch = (b.show === "before" || b.show === "after" || (b.show === "hook" && cold)) && !b.tap && !(TL.focus[i] && TL.focus[i].many) && lt > 0.3
         ? (Math.floor((lt - 0.3) / 1.05) % 2 ? 1.12 : 1) : 1;
       z *= punch; tx = 540 - (540 - tx) * punch; ty = CAM.focusY - (CAM.focusY - ty) * punch;
       const tapCalm = b.tap ? 1 - 0.75 * prog(t, a, a + 0.3) : 1;
@@ -407,7 +409,9 @@
       if (TL.flip) { const front = Math.cos((turn + yaw) * Math.PI / 180) > 0; q("#lb").style.visibility = front ? "visible" : "hidden"; q("#la").style.visibility = front ? "hidden" : "visible"; }
       q("#la").style.clipPath = "none"; q("#wipe").style.opacity = 0;
       // round 3: the old site acts up in the first second: the cookie bar slams up, the chat bubble pops
-      const t0 = T[0][0], ck = q('#phb [data-block="cookie"]'), ch = q('#phb [data-block="chat"]');
+      const fb = d.beats.findIndex(x => x.show === "before"), ff = fb >= 0 && TL.focus[fb] && TL.focus[fb].many ? TL.focus[fb] : null;
+      const t0 = fb < 0 ? 0 : ff ? T[fb][0] + (T[fb][1] - T[fb][0]) * (ff.list.length - 1) / ff.list.length + 0.25 : T[fb][0] + 0.25;
+      const ck = q('#phb [data-block="cookie"]'), ch = q('#phb [data-block="chat"]');
       if (ck) { const u = clamp((t - t0 - 0.55) / 0.22), o = u < 1 ? 1 - Math.pow(1 - u, 3) * 1 + Math.sin(u * Math.PI) * 0.12 : 1; ck.style.transform = `translateY(${(1 - o) * 110}%)`; ck.style.opacity = t - t0 < 0.55 ? 0 : 1; }
       if (ch) { const u = clamp((t - t0 - (ck ? 0.9 : 0.6)) / 0.25); ch.style.transform = `scale(${u <= 0 ? 0 : u < 1 ? 1.25 * Math.sin(u * Math.PI / 2) - 0.25 * u * u : 1})`; }
       const po = q("#payoff");
@@ -467,7 +471,8 @@
       const pr = clamp((u - 0.42) / 0.14), rp = clamp((u - 0.5) / 0.35);
       tap.querySelector("i").style.transform = `scale(${1 - 0.18 * Math.sin(pr * Math.PI)})`;
       let ring = tap.querySelector("b"); if (!ring) { ring = document.createElement("b"); tap.appendChild(ring); }
-      ring.style.borderColor = "#fff"; ring.style.opacity = rp > 0 && rp < 1 ? 0.8 * (1 - rp) : 0; ring.style.transform = `scale(${1 + rp * 0.7})`;
+      ring.style.borderColor = "#fff"; ring.style.opacity = rp > 0 && rp < 1 ? 1 - rp : 0; ring.style.transform = `scale(${1 + rp * 1.4})`;
+      const sh = u > 0.62 && u < 0.85 ? Math.sin((u - 0.62) * 80) * 10 : 0; tap.style.transform = `translate(${sx + sh}px,${sy}px)`;
     } else tap.style.opacity = 0;
     { const rg = tap.querySelector("b"); if (rg && !(TL.v2 && b.hunt && cut)) rg.style.borderColor = ""; }
     if (TL.v2 && !TL.flip && firstAfter >= 0) {
