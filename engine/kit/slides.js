@@ -137,7 +137,7 @@
         }
         if (i === 4) return `<div class="slide">${head(4, total)}<div class="sbs">
           <div class="c"><div class="lbl"><span class="mono" style="color:var(--dim)">Before</span><span class="stat">${esc(d.before.stat)}</span></div>${phone("ph0", d.before.screen, 0.95)}</div>
-          <div class="c"><div class="lbl"><span class="mono" style="color:var(--acc)">Redesign</span><span class="stat">${esc(d.after.stat)}</span></div>${phone("ph1", d.after.screen, 0.95)}</div>
+          <div class="c"><div class="lbl"><span class="mono" style="color:var(--acc)">After</span><span class="stat">${esc(d.after.stat)}</span></div>${phone("ph1", d.after.screen, 0.95)}</div>
           </div>${foot(LABEL, "Swipe →")}</div>`;
         const c = typeof d.cta === "object" ? d.cta : CTA[d.cta || "review"];
         return `<div class="slide">${head(5, total)}<div class="cta"><div class="t"><span class="kick mono">${esc(c.kicker)}</span><h2 class="mart" data-max-lines="3">${esc(c.headline)}</h2><p class="sub" data-max-lines="2">${esc(c.sub)}</p></div>
