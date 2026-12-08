@@ -1,0 +1,120 @@
+{
+ "id": "zz-grid-6-accessibility",
+ "format": "stat-carousel",
+ "schedule": {
+  "instagram": "2026-12-19T12:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "We ran 12,621 Australian small-business websites through Google’s lab test. On the accessibility check, 63.1% scored under 90 out of 100. Most landed in the middle, between 50 and 89.\n\nThe check looks at simple things. Is the text dark enough to read? Are the buttons big enough to tap? Does each photo have a short description for people who can’t see it? Does every form box say what it’s for?\n\nThey are some of the cheapest fixes on any site, and they help everyone, including you, squinting at your phone in the sun.\n\nFree review at prycedigital.com/book\n\n#webdesign #smallbusiness #accessibility #ux #australia",
+  "tiktok": "63.1% of small-business sites scored under 90 on Google’s accessibility check. The fixes are simple. #webdesign #accessibility #smallbusiness",
+  "linkedin": "We ran 12,621 Australian small-business websites through Google’s lab test (Lighthouse). Speed gets most of the attention, so this time I looked at the accessibility score.\n\n63.1% scored under 90 out of 100. The median was 86. Very few were poor, 2.4%, but most sat in the middle.\n\nThe check is practical: text dark enough to read, buttons big enough to tap, a short description on each photo, a label on every form box. None of it is expensive, and it helps the person squinting at their phone in the sun as much as anyone.\n\nFull study: prycedigital.com/research\nIf you’d like a second pair of eyes on your homepage: prycedigital.com/book"
+ },
+ "alt": [
+  "63.1% of 12,621 sites scored under 90 out of 100 on Google’s accessibility check, in Google’s lab test.",
+  "Easy to read? Easy to tap? The check looks at text dark enough to read, buttons big enough to tap, a description on every photo, a label on every form box.",
+  "In the middle. Bar chart of accessibility scores: 36.9% good (90 to 100), 60.7% needs work (50 to 89), 2.4% poor (under 50). Median score 86.",
+  "Three quick wins: darker text, bigger buttons, describe your photos.",
+  "Call to action: book a free review at prycedigital.com/book."
+ ],
+ "sources": [
+  "Pryce Digital Lighthouse study 2026, 12,621 Australian small-business sites (prycedigital.com/research)",
+  "overall_scores.accessibility good_pct (36.9; 63.1 scored under 90), needs_improvement_pct, poor_pct, median and n, data/lighthouse-2026.json"
+ ],
+ "data": {
+  "hook": "Can everyone use your website?",
+  "footer": "12,621 Australian small-business sites",
+  "slides": [
+   {
+    "type": "bignum",
+    "kicker": "Google’s lab test · accessibility",
+    "value": "63.1%",
+    "unit": "fell short.",
+    "body": "Of 12,621 sites, 63.1% scored under 90 out of 100 on Google’s accessibility check."
+   },
+   {
+    "type": "statement",
+    "kicker": "What it checks",
+    "size": 80,
+    "title": "Easy to read? Easy to tap?",
+    "facts": [
+     {
+      "label": "Text",
+      "value": "Dark enough to read against its background."
+     },
+     {
+      "label": "Buttons",
+      "value": "Big enough to tap, with room between them."
+     },
+     {
+      "label": "Photos",
+      "value": "Described for people who can’t see them."
+     },
+     {
+      "label": "Forms",
+      "value": "Every box labelled, so it can be read out."
+     }
+    ],
+    "foot": "Some of what Google’s check looks for"
+   },
+   {
+    "type": "bars",
+    "kicker": "Accessibility score, Google’s lab test",
+    "title": "In the middle",
+    "unit": "%",
+    "max": 100,
+    "bars": [
+     {
+      "label": "Good, 90 to 100",
+      "value": 36.9
+     },
+     {
+      "label": "Needs work, 50 to 89",
+      "value": 60.7,
+      "highlight": true
+     },
+     {
+      "label": "Poor, under 50",
+      "value": 2.4
+     }
+    ],
+    "foot": "Share of 12,621 sites · median score 86"
+   },
+   {
+    "type": "list",
+    "kicker": "Quick wins",
+    "title": "Three fixes most sites can make",
+    "size": 84,
+    "items": [
+     {
+      "title": "Darker text",
+      "body": "Pale grey, or words over a photo, are hard to read in the sun."
+     },
+     {
+      "title": "Bigger buttons",
+      "body": "Phone numbers and menus easy to hit with a thumb."
+     },
+     {
+      "title": "Describe your photos",
+      "body": "One plain line each, like “Wood-fired margherita”."
+     }
+    ],
+    "foot": "prycedigital.com/research"
+   },
+   {
+    "type": "cta",
+    "cta": "review"
+   }
+  ],
+  "coverStat": {
+   "value": "63.1%",
+   "label": "of 12,621 small-business sites fell short"
+  },
+  "coverKicker": "Our study",
+  "cover": {
+   "layout": "type",
+   "bg": "paper"
+  }
+ },
+ "published": {},
+ "design": 2
+}

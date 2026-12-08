@@ -102,6 +102,29 @@ def summary_entry(spec: dict, code: int, assets: Assets | None, urls: dict) -> d
             "images": images, "video": video}
 
 
+def grid_preview(specs: list[dict], out: Path, media_root: Path | None, pr, summary: dict) -> str:
+    """The Instagram grid these posts make (newest top left) and any rotation problems (engine/grid.py)."""
+    ig = [s for s in specs if (s.get("schedule") or {}).get("instagram")]
+    if len(ig) < 3:
+        return ""
+    sys.path.insert(0, str(ROOT / "engine"))
+    import grid
+    problems = grid.rotation_problems(ig)
+    summary["gridNotes"] = problems
+    lines = ["### Instagram grid", ""]
+    try:
+        dest = grid.compose([grid.cover_file(s, out) for s in grid.grid_order(ig)], out / "grid.jpg")
+        if media_root is not None:
+            media.stage_files([dest], media_root)
+            url = media.url_for(f"previews/pr-{pr}/grid.jpg", dest.read_bytes(), media.RAW_BASE)
+            summary["grid"] = url
+            lines += [f'<img src="{url}" width="420">', ""]
+    except Exception as e:  # the grid is a nice-to-have, never block the preview
+        lines += [f"Grid not made: {e}", ""]
+    lines += [f"- {m}" for m in problems] or ["Cover rotation OK: no neighbours share a layout or background."]
+    return "\n".join(lines) + "\n\n"
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="python -m publish.preview")
     ap.add_argument("--pr", required=True)
@@ -116,7 +139,7 @@ def main(argv: list[str] | None = None) -> int:
     queue_dir = Path(args.queue).resolve()
     paths = specs_to_render(Path(args.changed).read_text(encoding="utf-8").splitlines(), queue_dir)
     sections, failed = [], False
-    summary_posts = []
+    summary_posts, rendered = [], []
     media_root = None
     if args.media_dir:
         media_root = Path(args.media_dir) / "previews" / f"pr-{args.pr}"
@@ -146,6 +169,7 @@ def main(argv: list[str] | None = None) -> int:
             note = f"Previews not staged: {e}"
         sections.append(build_section(spec, code, log, checks, assets, urls, note))
         summary_posts.append(summary_entry(spec, code, assets, urls))
+        rendered.append(spec)
 
     head = [MARKER, "## Render preview", ""]
     if not paths:
@@ -153,14 +177,16 @@ def main(argv: list[str] | None = None) -> int:
     else:
         head.append(f"{len(paths)} spec(s) rendered. {'Some checks FAILED, fix before merging.' if failed else 'All checks passed.'}")
         head.append("Merging this PR approves these posts for publishing on their schedule.")
-    summary_json = json.dumps({"posts": summary_posts}, indent=2)
+    summary = {"posts": summary_posts}
+    grid_md = grid_preview(rendered, Path(args.out), media_root, args.pr, summary)
+    summary_json = json.dumps(summary, indent=2)
     if args.summary:
         Path(args.summary).write_text(summary_json, encoding="utf-8")
     if media_root is not None and paths:
         # Kept on the media branch so the Telegram bot can resend the full batch on /pending.
         media_root.mkdir(parents=True, exist_ok=True)
         (media_root / "summary.json").write_text(summary_json, encoding="utf-8")
-    Path(args.comment).write_text("\n".join(head) + "\n\n" + "\n---\n\n".join(sections), encoding="utf-8")
+    Path(args.comment).write_text("\n".join(head) + "\n\n" + grid_md + "\n---\n\n".join(sections), encoding="utf-8")
     return 1 if failed else 0
 
 
