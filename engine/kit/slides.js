@@ -38,10 +38,14 @@
     const c = d.closeup || {};
     return { b: pick(d.before.items, c.before), a: pick(d.after.items, c.after), title: c.title };
   }
-  function ctaSlide(c, num, total, footL, share) {
-    return `<div class="${cls("band")}">${head(num, total)}<div class="cta"><div class="t"><span class="kick mono">${esc(c.kicker)}</span><h2 class="mart" data-max-lines="3" style="font-size:92px">${esc(c.headline)}</h2><p class="sub" data-max-lines="2" style="font-size:38px">${esc(c.sub)}</p></div>
-      <div class="card"><span class="mono">${esc(c.label)}</span><span class="u mart">${esc(c.url)}</span></div>
-      ${share ? `<div class="share"><span class="mono">Know one?</span><span data-max-lines="2">${esc(share)}</span></div>` : ""}</div>${foot(footL, "prycedigital.com")}</div>`;
+  // with a share line (design 2 redesign decks), the share ask is the headline and the booking line drops
+  // to the sub: people who won't buy can still send it on, and the box keeps the booking route
+  const SHARE_SUB = { review: "Want yours checked? Free homepage review at prycedigital.com/book.", comment: "Want yours checked? Comment AUDIT." };
+  function ctaSlide(c, num, total, footL, share, ctaKey) {
+    const kicker = share ? "Know one?" : c.kicker, headline = share || c.headline;
+    const sub = share ? (c.shareSub || SHARE_SUB[ctaKey] || "Want yours checked? Free homepage review, link in bio.") : c.sub;
+    return `<div class="${cls("band")}">${head(num, total)}<div class="cta${share ? " shared" : ""}"><div class="t"><span class="kick mono">${esc(kicker)}</span><h2 class="mart" data-max-lines="${share ? 4 : 3}" style="font-size:${share ? 72 : 92}px">${esc(headline)}</h2><p class="sub" data-max-lines="2" style="font-size:38px">${esc(sub)}</p></div>
+      <div class="card"><span class="mono">${esc(c.label)}</span><span class="u mart">${esc(c.url)}</span></div></div>${foot(footL, "prycedigital.com")}</div>`;
   }
   function redesignV2(d, i) {
     const total = 6;
@@ -57,7 +61,7 @@
       const c = closeup(d);
       if (!d.closeup) (window.__checks || []).push({ level: "warn", msg: "No data.closeup: pick the before problem and after fix for the Up close slide" });
       return `<div class="${cls()}">${head(2, total)}<div class="close"><div style="display:flex;flex-direction:column;gap:18px"><span class="kick mono">Up close</span><h2 class="mart" data-max-lines="2">${esc(c.title || "The change that matters most")}</h2></div>
-        <div class="panel" style="--tone:var(--warn)"><div class="crop" id="cb"></div><div class="cap"><span class="mono">Usual</span><span class="tt" data-max-lines="1">${esc(c.b.title)}</span></div></div>
+        <div class="panel" style="--tone:var(--warn)"><div class="crop" id="cb"></div><div class="cap"><span class="mono">Usual homepage</span><span class="tt" data-max-lines="1">${esc(c.b.title)}</span></div></div>
         <div class="panel" style="--tone:var(--acc)"><div class="crop" id="ca"></div><div class="cap"><span class="mono">Redesign</span><span class="tt" data-max-lines="1">${esc(c.a.title)}</span></div></div>
         </div>${foot(d.footLabel || "Website redesign", "Swipe →")}</div>`;
     }
@@ -67,7 +71,7 @@
       </div>${foot(d.footLabel || "Website redesign", "Swipe →")}</div>`;
     const c = typeof d.cta === "object" ? d.cta : CTA[d.cta || "review"];
     if (!d.share) (window.__checks || []).push({ level: "warn", msg: "No data.share: add a share line for the last slide (\"Send this to a roofer whose number you can't tap.\")" });
-    return ctaSlide(c, 6, total, LABEL, d.share);
+    return ctaSlide(c, 6, total, LABEL, d.share, typeof d.cta === "string" ? d.cta : "review");
   }
 
   // zoomed crop of one block of a phone screen, centred, clamped to the screen

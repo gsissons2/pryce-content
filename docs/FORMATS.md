@@ -10,7 +10,7 @@ Put `"design": 2` at the top level of every new carousel and story-video spec. S
 3. Old site: phone with amber numbered markers and the problems.
 4. Redesign: phone with blue numbered markers and the fixes.
 5. Side by side with the two stats.
-6. Call to action on a full blue slide, with `data.share` underneath: a one-line share prompt ("Send this to a roofer whose number you can't tap."). The render warns without it.
+6. Call to action on a full blue slide. With `data.share` (every redesign deck), the share line IS the headline under a "Know one?" kicker, the sub becomes "Want yours checked? Free homepage review, link in bio." (wording per CTA preset, or the preset's `shareSub`), and the booking box stays. The render warns without `data.share`. Up to 4 lines at 72px: keep it under about 60 characters.
 
 Call-to-action presets (`data.cta`, or a `{ "type": "cta", "cta": ... }` stat slide): `bio` ("Free homepage review", link in bio, the default for redesigns), `save` ("Save this. Check your site tonight.", the default for stat posts), `comment` ("Comment AUDIT.", only once the comment replies are switched on, see docs/COMMENTS.md), `review` (shows prycedigital.com/book, for LinkedIn only), or an object `{kicker, headline, sub, label, url}` for a one-off such as "Send this to a roofer whose number you can't tap." Instagram and TikTok can't open a link in a post, so never end those on a bare URL.
 
@@ -20,7 +20,9 @@ Call-to-action presets (`data.cta`, or a `{ "type": "cta", "cta": ... }` stat sl
 - Opens cold: 0 to 0.8 s the redesign, pushing in on the `closeup.after` block; then a hard cut (with a low hit on the sound) to the old site's `closeup.before` block, struck through in red with `data.strikeText` (default "This version loses the booking."). Story videos have no items, so give `closeup` as block ids: `{ "before": "facilities", "after": "dogs" }`. The hook beat lasts at least 2.4 s.
 - "Website redesign · Before → After" sits above the hook line from the first frame and "Website redesign" stays in the top bar. Beats are labelled "The usual homepage" and "Our redesign". Every beat pushes in slowly so no frame holds still. `tap` can name its own block (`"tap": "book"`) so the thumb lands on the button, not the middle of the card.
 - Captions sit lower (y 280) to clear the app's top bar, and the camera keeps focused blocks above y 1400, out of the bottom fifth where TikTok, Reels and Shorts put their buttons. The render warns if a focused block rests lower; zoom in or pick a higher block.
-- `focus` can be a list of block ids: a quick montage where each block lights up in turn. Use one montage beat for the old site's problems instead of three slow beats.
+- `focus` can be a list of block ids: in design 2 that beat becomes hard cuts, one block per cut (equal share of the beat, zoom 1.3, a small push-in per cut), each ringed in amber (7px) with a short amber tag from `tags` (a list, one per block, e.g. "Booking form: no pet option"). The render warns if a montage on the usual homepage has no tags. Single-focus beats can take `tags` as a string.
+- A tapped button (`tap` naming a block) is kept above y 1400 so the app's caption band never covers it; the end beat dims the phone under the CTA pill.
+- Design 2 leaves 0.45 s after the last spoken word so the loop never clips it.
 - No end card: the last beat stays on the redesign with a call-to-action pill (from `data.cta`, use `bio`) and the end beat's `text` as the line on top ("Is yours losing these?").
 - Aim for 15 to 20 seconds; the render warns past 20.5 s.
 

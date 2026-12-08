@@ -116,7 +116,9 @@
     let t = 0;
     return d.beats.map((b, i) => {
       const read = 0.3 + words(b.text) / 3.8;
-      const voice = vd[i] != null ? vd[i] + 0.04 : (b.vo ? 0.05 + words(b.vo) / 3.4 : 0);
+      // design 2: the last line gets 0.45 s of room after it, so the loop never clips the last word
+      const tail = v2 && i === d.beats.length - 1 ? 0.45 : 0.04;
+      const voice = vd[i] != null ? vd[i] + tail : (b.vo ? 0.05 + words(b.vo) / 3.4 + tail : 0);
       const min = b.show === "end" ? (v2 ? 1.8 : 2.4) : b.show === "hook" ? (v2 ? 2.4 : 1.4) : 1.0;
       const len = b.secs || Math.max(read, voice, min);
       const r = [t, t + len]; t += len; return r;
@@ -163,6 +165,9 @@
         #v #tap i{position:absolute;left:-46px;top:-46px;width:92px;height:92px;border-radius:46px;background:rgba(15,15,15,.38);border:4px solid #fff;box-shadow:0 6px 30px rgba(0,0,0,.45)}
         #v #tap b{position:absolute;left:-46px;top:-46px;width:92px;height:92px;border-radius:46px;border:4px solid var(--acc)}
         #v .fring{position:absolute;border:5px solid var(--acc);border-radius:14px;box-shadow:0 0 0 9999px rgba(11,11,11,.0);opacity:0;pointer-events:none;z-index:50}
+        ${v2 ? `#v .fring{border-width:7px;border-radius:16px}
+        #v .fring.before{border-color:var(--warn);box-shadow:0 0 0 9999px rgba(11,11,11,.32)}
+        #v .fring .ftag{position:absolute;left:-7px;top:calc(100% + 12px);white-space:nowrap;background:var(--warn);color:#0B0B0B;font-family:Geist,system-ui,sans-serif;font-weight:600;font-size:30px;letter-spacing:-.02em;padding:10px 16px;border-radius:10px}` : ""}
       </style>`;
     return { html, T, duration, coverAt: v2 ? 1.6 : 1.2, PW, PH, S };
   }
@@ -176,7 +181,9 @@
       if (!el) { checks.push({ level: "error", msg: `Beat ${i + 1}: no block "${mark}" in the ${side} screen` }); return null; }
       const r = el.getBoundingClientRect(), scr = ph.querySelector(".scr"), sr = scr.getBoundingClientRect();
       if (i != null) {
-        const ring = document.createElement("div"); ring.className = "fring"; ring.dataset.b = i; ring.dataset.k = k || 0;
+        const ring = document.createElement("div"); ring.className = `fring ${side}`; ring.dataset.b = i; ring.dataset.k = k || 0;
+        const b = d.beats[i], tg = Array.isArray(b.tags) ? b.tags[k || 0] : (k ? null : b.tags);
+        if (tg) ring.innerHTML = `<span class="ftag">${esc(tg)}</span>`;
         const pad = 8;
         ring.style.left = `${r.left - sr.left - pad}px`; ring.style.top = `${Math.max(0, r.top - sr.top - pad)}px`;
         ring.style.width = `${r.width + pad * 2}px`; ring.style.height = `${Math.min(r.height + pad * 2, sr.height)}px`;
@@ -201,7 +208,8 @@
         const rs = b.focus.map((m, k) => one(b.show, m, i, k)).filter(Boolean);
         if (!rs.length) return null;
         const y = rs.reduce((t, r) => t + r.y, 0) / rs.length;
-        return { x: rs[0].x, y, h: 0, many: rs.length };
+        if (TL && TL.v2 && b.show === "before" && (!Array.isArray(b.tags) || b.tags.length !== rs.length)) checks.push({ level: "warn", msg: `Beat ${i + 1}: give each montage block a short tag (beat.tags) so muted viewers see what's wrong` });
+        return { x: rs[0].x, y, h: 0, many: rs.length, list: rs };
       }
       return one(b.show, b.focus, i, 0);
     });
@@ -218,7 +226,18 @@
     if (TL.v2 && b.show === "end" && TL.close && TL.close.a) return camOn(TL.close.a, 1);
     if (b.show === "hook" || b.show === "end" || !focus[i]) return { z: 1, tx: CAM.x0 - PW / 2, ty: CAM.top };
     const f = focus[i];
-    return camOn(f, b.zoom || (f.many ? 1 : 1.12));
+    const c = camOn(f, b.zoom || (f.many ? 1 : 1.12));
+    // design 2: keep a tapped button above the app's caption band
+    const tp = TL.v2 && TL.tapAt && TL.tapAt[i];
+    if (tp) { const y = CAM.winTop + c.ty + c.z * tp.y + 60; if (y > CAM.safeMaxY) c.ty -= y - CAM.safeMaxY; }
+    return c;
+  }
+  // design 2 montage: hard cuts, one block per cut, each held for an equal share of the beat
+  const CUT_Z = 1.3;
+  function cutAt(i, t) {
+    const [a, bEnd] = TL.T[i], f = TL.focus[i], n = f.list.length, slot = (bEnd - a) / n;
+    const j = Math.min(n - 1, Math.max(0, Math.floor((t - a) / slot)));
+    return { j, slot, s0: a + j * slot, cam: camOn(f.list[j], TL.spec.data.beats[i].zoom || CUT_Z), f: f.list[j] };
   }
   function poseStory(t) {
     const { T, duration, spec } = TL; const d = spec.data; const q = s => document.querySelector(s);
@@ -244,17 +263,19 @@
       m = 1;
     }
     if (TL.v2 && i === 1 && cold) { prev = camOn(TL.close.b, 1.5 * 1.07); }
+    const cut = TL.v2 && TL.focus[i] && TL.focus[i].many ? cutAt(i, t) : null;
+    if (cut) { cur = prev = cut.cam; m = 1; }
     let z = prev.z + (cur.z - prev.z) * m, tx = prev.tx + (cur.tx - prev.tx) * m, ty = prev.ty + (cur.ty - prev.ty) * m;
     if (TL.v2 && !inAfterOpen) {
       // a slow push-in through every beat, centred on what the beat is about, so the picture never holds still
-      const k = 1 + 0.07 * Math.min(1, (t - a) / Math.max(1.5, bEnd - a));
-      const fz = (cold && i === 0) ? TL.close.b : (TL.focus[i] && !TL.focus[i].many ? TL.focus[i] : null);
+      const k = cut ? 1 + 0.06 * clamp((t - cut.s0) / cut.slot) : 1 + 0.07 * Math.min(1, (t - a) / Math.max(1.5, bEnd - a));
+      const fz = cut ? cut.f : (cold && i === 0) ? TL.close.b : (TL.tapAt && TL.tapAt[i]) || (TL.focus[i] && !TL.focus[i].many ? TL.focus[i] : null);
       const px = fz ? tx + z * fz.x : 540, py = fz ? ty + z * fz.y : CAM.winH / 3;
       tx = px - (px - tx) * k; ty = py - (py - ty) * k; z *= k;
     }
     const endP = b.show === "end" && !TL.v2 ? prog(t, a, a + 0.6) : 0;
     const cam = q("#cam"); cam.style.transform = `translate(${tx}px,${ty + endP * 300}px) scale(${z})`;
-    cam.style.opacity = 1 - endP;
+    cam.style.opacity = TL.v2 && b.show === "end" ? 1 - 0.62 * prog(t, a, a + 0.4) : 1 - endP;
     // before / after: the after phone wipes in at the first "after" beat
     const firstAfter = d.beats.findIndex(x => x.show === "after");
     let w = firstAfter < 0 ? 0 : prog(t, T[firstAfter][0], T[firstAfter][0] + 0.45);
@@ -265,7 +286,10 @@
     const nRing = Array.isArray(b.focus) ? b.focus.length : 1, slot = (bEnd - a - 0.25) / nRing;
     document.querySelectorAll("#v .fring").forEach(r => {
       const k = +r.dataset.b, j = +(r.dataset.k || 0);
-      r.style.opacity = k === i ? prog(t, a + 0.25 + j * slot, a + 0.4 + j * slot) : 0;
+      if (cut && k === i) {
+        const p = j === cut.j ? clamp((t - cut.s0 - 0.08) / 0.14) : 0;
+        r.style.opacity = p; r.style.transform = `scale(${1.08 - 0.08 * ease(p)})`;
+      } else r.style.opacity = k === i ? prog(t, a + 0.25 + j * slot, a + 0.4 + j * slot) : 0;
     });
     if (TL.v2) {
       // strike-through on the old site's block after the cut
@@ -355,6 +379,7 @@
           const f = TL.focus[i]; if (!f || f.many) return;
           const c = storyCamFor(i), y = CAM.winTop + c.ty + c.z * f.y;
           if (y > CAM.safeMaxY) checks.push({ level: "warn", msg: `Beat ${i + 1}: "${b.focus}" sits at y ${Math.round(y)}, under the app buttons; zoom in or pick a higher block` });
+          const tp = TL.tapAt[i]; if (tp) { const ty = CAM.winTop + c.ty + c.z * tp.y; if (ty > CAM.safeMaxY) checks.push({ level: "warn", msg: `Beat ${i + 1}: tap target "${b.tap}" sits at y ${Math.round(ty)}, under the app buttons` }); }
         });
       }
       spec.data.beats.forEach((b, i) => {

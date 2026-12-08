@@ -1,0 +1,71 @@
+{
+ "id": "zz-sample-tidewhistle-cabins-story",
+ "format": "story-video",
+ "schedule": {},
+ "captions": {
+  "instagram": "Would your website pass the dog test? Dog owners book on Booking.com when your homepage won’t say dogs are okay, and you pay the commission. Free homepage review, link in bio.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #smallbusinessowner #webdesign",
+  "tiktok": "Cabin park owners: this is why dog owners book you on Booking.com. #holidayparkowner #tourismbusiness #webdesign",
+  "youtube": {
+   "title": "Cabin park owners: why dog owners book you on Booking.com",
+   "description": "A typical cabin park homepage, redesigned so dog owners can book direct. Free homepage review: prycedigital.com/book"
+  }
+ },
+ "alt": [],
+ "data": {
+  "business": "Tidewhistle Cabins",
+  "before": {
+   "screen": "screens/tidewhistle-before.json"
+  },
+  "after": {
+   "screen": "screens/tidewhistle-after.json"
+  },
+  "cta": "bio",
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Dog owners book elsewhere.",
+    "vo": "[serious] Cabin park owners... dog owners are booking you on Booking.com."
+   },
+   {
+    "show": "before",
+    "focus": [
+     "facilities",
+     "engine-card",
+     "engine-note"
+    ],
+    "tags": [
+     "Facilities: dogs not listed",
+     "Booking form: no pet option",
+     "“Conditions apply. See Terms.”"
+    ],
+    "text": "Dogs? Never mentioned.",
+    "vo": "[frustrated] Your homepage never says dogs are okay... the form can't add one... and YOU pay the commission."
+   },
+   {
+    "show": "after",
+    "focus": "dogs",
+    "text": "Dogs welcome. First photo.",
+    "vo": "[upbeat] So we put it on the FIRST photo..."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "tap": "book",
+    "text": "Book the dog in.",
+    "vo": "and let them book the dog straight in."
+   },
+   {
+    "show": "end",
+    "text": "Is yours losing these?",
+    "vo": "[warm] Want this for your park? Link in bio."
+   }
+  ],
+  "closeup": {
+   "before": "facilities",
+   "after": "dogs"
+  },
+  "strikeText": "This version loses the booking."
+ },
+ "published": {},
+ "design": 2
+}
