@@ -1,117 +1,117 @@
 {
- "id": "2026-12-11-tidewhistle-cabins",
- "format": "redesign-carousel",
- "schedule": {
-  "instagram": "2026-12-11T19:00:00+11:00",
-  "tiktok": "2026-12-11T19:30:00+11:00"
- },
- "captions": {
-  "instagram": "Dog owners are booking you on Booking.com, and you’re paying the commission.\n\nA typical cabin park homepage has a lovely photo and a booking form for adults and children. Dogs? Not a word, just “conditions apply, see our Terms page”. So families with a dog book wherever says yes.\n\nWe put “Dogs welcome in six cabins” on the first photo, added the dog to the booking, wrote the rules in one line and showed the dog-friendly cabins.\n\nFree homepage review, link in bio.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #smallbusinessowner #webdesign",
-  "tiktok": "Cabin parks: dog owners book you on Booking.com because your homepage won’t say yes. #holidayparkowner #tourismbusiness #webdesign"
- },
- "alt": [
-  "Website redesign, before and after. Dog owners book you on Booking.com. The usual cabin park homepage, angled, with the facilities list ringed: no mention of dogs.",
-  "Up close: the usual facilities list with no mention of dogs, next to ‘Dogs welcome in six cabins’ on the first photo.",
-  "The usual homepage with numbered problems: dogs aren’t mentioned in the facilities, the booking form only takes adults and children, and the rules hide behind ‘conditions apply’.",
-  "The redesign: ‘Dogs welcome in six cabins’ on the first photo, the dog in the booking form, the rules in one line, and photos of the dog-friendly cabins.",
-  "The usual homepage and the redesign side by side: dogs not mentioned vs dogs welcome on the first screen.",
-  "Know one? Send this to a cabin park owner who gets the dog question. Want yours checked? Book a free review, link in bio."
- ],
- "data": {
-  "business": "Tidewhistle Cabins",
-  "post": "22",
-  "hook": "Dog owners book you on Booking.com.",
-  "hookSub": "Cabin parks: this homepage never says dogs are okay.",
-  "before": {
-   "screen": "screens/tidewhistle-before.json",
-   "title": "Dogs? No idea.",
-   "stat": "Dogs: not mentioned",
-   "items": [
-    {
-     "title": "Dogs? Not a word",
-     "body": "Facilities, a form, but nothing on pets.",
-     "mark": "facilities",
-     "anchor": {
-      "x": 0.97,
-      "y": 0.5
-     }
-    },
-    {
-     "title": "Adults and kids only",
-     "body": "The search has nowhere to add a dog.",
-     "mark": "engine-card",
-     "anchor": {
-      "x": 0.93,
-      "y": 0.43
-     }
-    },
-    {
-     "title": "“Conditions apply”",
-     "body": "The pet rules are somewhere in the Terms.",
-     "mark": "engine-note",
-     "anchor": {
-      "x": 0.95,
-      "y": 0.5
-     }
-    }
-   ]
+  "id": "2026-12-11-tidewhistle-cabins",
+  "format": "redesign-carousel",
+  "schedule": {
+    "instagram": "2026-12-09T19:30:00+11:00",
+    "tiktok": "2026-12-09T19:30:00+11:00"
   },
-  "after": {
-   "screen": "screens/tidewhistle-after.json",
-   "title": "Dogs welcome. Book it.",
-   "stat": "Dogs: on the first photo",
-   "items": [
-    {
-     "title": "Dogs welcome, up top",
-     "body": "On the first photo, with how many cabins.",
-     "mark": "dogs",
-     "anchor": {
-      "x": 1.12,
-      "y": 0.5
-     }
-    },
-    {
-     "title": "Add the dog to booking",
-     "body": "Guests: 2 adults, 1 dog. Done.",
-     "mark": "booking",
-     "anchor": {
-      "x": 0.75,
-      "y": 0.33
-     }
-    },
-    {
-     "title": "The rules in one line",
-     "body": "On a lead, never left alone. That’s it.",
-     "mark": "booking",
-     "anchor": {
-      "x": 0.95,
-      "y": 0.94
-     }
-    },
-    {
-     "title": "See the dog cabins",
-     "body": "Which ones, pictured, before you book.",
-     "mark": "cabins",
-     "anchor": "center"
-    }
-   ]
+  "captions": {
+    "instagram": "Dog owners are booking you on Booking.com, and you’re paying the commission.\n\nA typical cabin park homepage has a lovely photo and a booking form for adults and children. Dogs? Not a word, just “conditions apply, see our Terms page”. So families with a dog book wherever says yes.\n\nWe put “Dogs welcome in six cabins” on the first photo, added the dog to the booking, wrote the rules in one line and showed the dog-friendly cabins.\n\nFree homepage review, link in bio.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #smallbusinessowner #webdesign",
+    "tiktok": "Cabin parks: dog owners book you on Booking.com because your homepage won’t say yes. #holidayparkowner #tourismbusiness #webdesign"
   },
-  "cta": "bio",
-  "closeup": {
-   "before": 0,
-   "after": 0,
-   "title": "Dogs welcome, up top"
+  "alt": [
+    "Website redesign, before and after. Dog owners book you on Booking.com. The usual cabin park homepage, angled, with the facilities list ringed: no mention of dogs.",
+    "Up close: the usual facilities list with no mention of dogs, next to ‘Dogs welcome in six cabins’ on the first photo.",
+    "The usual homepage with numbered problems: dogs aren’t mentioned in the facilities, the booking form only takes adults and children, and the rules hide behind ‘conditions apply’.",
+    "The redesign: ‘Dogs welcome in six cabins’ on the first photo, the dog in the booking form, the rules in one line, and photos of the dog-friendly cabins.",
+    "The usual homepage and the redesign side by side: dogs not mentioned vs dogs welcome on the first screen.",
+    "Know one? Send this to a cabin park owner who gets the dog question. Want yours checked? Book a free review, link in bio."
+  ],
+  "data": {
+    "business": "Tidewhistle Cabins",
+    "post": "22",
+    "hook": "Dog owners book you on Booking.com.",
+    "hookSub": "Cabin parks: this homepage never says dogs are okay.",
+    "before": {
+      "screen": "screens/tidewhistle-before.json",
+      "title": "Dogs? No idea.",
+      "stat": "Dogs: not mentioned",
+      "items": [
+        {
+          "title": "Dogs? Not a word",
+          "body": "Facilities, a form, but nothing on pets.",
+          "mark": "facilities",
+          "anchor": {
+            "x": 0.97,
+            "y": 0.5
+          }
+        },
+        {
+          "title": "Adults and kids only",
+          "body": "The search has nowhere to add a dog.",
+          "mark": "engine-card",
+          "anchor": {
+            "x": 0.93,
+            "y": 0.43
+          }
+        },
+        {
+          "title": "“Conditions apply”",
+          "body": "The pet rules are somewhere in the Terms.",
+          "mark": "engine-note",
+          "anchor": {
+            "x": 0.95,
+            "y": 0.5
+          }
+        }
+      ]
+    },
+    "after": {
+      "screen": "screens/tidewhistle-after.json",
+      "title": "Dogs welcome. Book it.",
+      "stat": "Dogs: on the first photo",
+      "items": [
+        {
+          "title": "Dogs welcome, up top",
+          "body": "On the first photo, with how many cabins.",
+          "mark": "dogs",
+          "anchor": {
+            "x": 1.12,
+            "y": 0.5
+          }
+        },
+        {
+          "title": "Add the dog to booking",
+          "body": "Guests: 2 adults, 1 dog. Done.",
+          "mark": "booking",
+          "anchor": {
+            "x": 0.75,
+            "y": 0.33
+          }
+        },
+        {
+          "title": "The rules in one line",
+          "body": "On a lead, never left alone. That’s it.",
+          "mark": "booking",
+          "anchor": {
+            "x": 0.95,
+            "y": 0.94
+          }
+        },
+        {
+          "title": "See the dog cabins",
+          "body": "Which ones, pictured, before you book.",
+          "mark": "cabins",
+          "anchor": "center"
+        }
+      ]
+    },
+    "cta": "bio",
+    "closeup": {
+      "before": 0,
+      "after": 0,
+      "title": "Dogs welcome, up top"
+    },
+    "share": "Send this to a cabin park owner who gets the dog question.",
+    "footLabel": "Website redesign",
+    "cover": {
+      "layout": "pair",
+      "bg": "amber",
+      "mark": "facilities"
+    },
+    "shareKicker": "Pass it on"
   },
-  "share": "Send this to a cabin park owner who gets the dog question.",
-  "footLabel": "Website redesign",
-  "cover": {
-   "layout": "pair",
-   "bg": "amber",
-   "mark": "facilities"
-  },
-  "shareKicker": "Pass it on"
- },
- "published": {},
- "design": 2,
- "markStyle": "rings"
+  "published": {},
+  "design": 2,
+  "markStyle": "rings"
 }
