@@ -1,105 +1,106 @@
 {
- "id": "2026-12-09-wattle-creek-motel",
- "format": "redesign-carousel",
- "schedule": {
-  "instagram": "2026-12-09T19:00:00+11:00",
-  "tiktok": "2026-12-09T19:30:00+11:00"
- },
- "captions": {
-  "instagram": "Guests type their dates twice, still can’t see a price, and book you on Booking.com instead. You pay the commission.\n\nOn a typical motel homepage, Book Now opens the booking engine with empty dates. Six steps, and the rate only shows up at step 3, after picking a room. Most people check the same motel on Booking.com, where the price is right there.\n\nWe put the dates and the nightly rate on the homepage, and made the booking page open already filled in. Two taps to a room.\n\nFree homepage review, link in bio.\n\n#motelowner #accommodationbusiness #tourismbusiness #smallbusinessowner #australianbusiness",
-  "tiktok": "Motel owners: guests type their dates twice, then book on Booking.com. If they can’t see a price, they leave. How to get more direct bookings from your motel website. #motelowner #accommodationbusiness #smallbusinessowner"
- },
- "alt": [
-  "Website redesign, before and after. Dates asked twice. Booking.com wins. A large crop of the usual motel booking page: empty date fields, ringed in amber.",
-  "Up close: the usual booking page asking for dates again, next to the redesign showing the nightly rate on the homepage.",
-  "The usual homepage with numbered problems: dates asked for again, six steps to book, and no price until step 3.",
-  "The redesign: dates on the homepage, the nightly rate shown up front, and a booking page that opens already filled in.",
-  "The usual homepage and the redesign side by side: six taps to see a price vs two taps to book.",
-  "Know one? Send this to a motel owner whose booking page starts from scratch. Want yours checked? Free homepage review, link in bio."
- ],
- "data": {
-  "business": "Wattle Creek Motel",
-  "post": "22",
-  "hook": "Dates asked twice. Booking.com wins.",
-  "hookSub": "Motels: this booking page forgets the dates and hides the price.",
-  "before": {
-   "screen": "screens/wattlecreek-before.json",
-   "title": "Start again, please.",
-   "stat": "6 taps to see a price",
-   "items": [
-    {
-     "title": "Dates, again",
-     "body": "Picked on the homepage. Forgotten here.",
-     "mark": "engine-card",
-     "anchor": {
-      "x": 0.8,
-      "y": 0.15
-     }
+  "id": "2026-12-09-wattle-creek-motel",
+  "format": "redesign-carousel",
+  "schedule": {
+    "instagram": "2026-12-09T19:00:00+11:00",
+    "tiktok": "2026-12-09T19:30:00+11:00"
+  },
+  "captions": {
+    "instagram": "Guests type their dates twice, still can’t see a price, and book you on Booking.com instead. You pay the commission.\n\nOn a typical motel homepage, Book Now opens the booking engine with empty dates. Six steps, and the rate only shows up at step 3, after picking a room. Most people check the same motel on Booking.com, where the price is right there.\n\nWe put the dates and the nightly rate on the homepage, and made the booking page open already filled in. Two taps to a room.\n\nFree homepage review, link in bio.\n\n#motelowner #accommodationbusiness #tourismbusiness #smallbusinessowner #australianbusiness",
+    "tiktok": "Motel owners: guests type their dates twice, then book on Booking.com. If they can’t see a price, they leave. How to get more direct bookings from your motel website. #motelowner #accommodationbusiness #smallbusinessowner"
+  },
+  "alt": [
+    "Website redesign, before and after. Dates asked twice. Booking.com wins. A large crop of the usual motel booking page: empty date fields, ringed in amber.",
+    "Up close: the usual booking page asking for dates again, next to the redesign showing the nightly rate on the homepage.",
+    "The usual homepage with numbered problems: dates asked for again, six steps to book, and no price until step 3.",
+    "The redesign: dates on the homepage, the nightly rate shown up front, and a booking page that opens already filled in.",
+    "The usual homepage and the redesign side by side: six taps to see a price vs two taps to book.",
+    "Know one? Send this to a motel owner whose booking page starts from scratch. Want yours checked? Free homepage review, link in bio."
+  ],
+  "data": {
+    "business": "Wattle Creek Motel",
+    "post": "22",
+    "hook": "Dates asked twice. Booking.com wins.",
+    "hookSub": "Motels: this booking page forgets the dates and hides the price.",
+    "before": {
+      "screen": "screens/wattlecreek-before.json",
+      "title": "Start again, please.",
+      "stat": "6 taps to see a price",
+      "items": [
+        {
+          "title": "Dates, again",
+          "body": "Picked on the homepage. Forgotten here.",
+          "mark": "engine-card",
+          "anchor": {
+            "x": 0.8,
+            "y": 0.15
+          }
+        },
+        {
+          "title": "Six steps to book",
+          "body": "Dates, room, rate, extras, details, pay.",
+          "mark": "steps",
+          "anchor": {
+            "x": 0.94,
+            "y": 1.1
+          }
+        },
+        {
+          "title": "No price until step 3",
+          "body": "The rate hides until a room is picked.",
+          "mark": "engine-button",
+          "anchor": {
+            "x": 0.93,
+            "y": 0.5
+          }
+        }
+      ]
     },
-    {
-     "title": "Six steps to book",
-     "body": "Dates, room, rate, extras, details, pay.",
-     "mark": "steps",
-     "anchor": {
-      "x": 0.94,
-      "y": 1.1
-     }
+    "after": {
+      "screen": "screens/wattlecreek-after.json",
+      "title": "Dates in. Price shown.",
+      "stat": "2 taps to book",
+      "items": [
+        {
+          "title": "Dates on the homepage",
+          "body": "Pick them once. They carry straight through.",
+          "mark": "dates"
+        },
+        {
+          "title": "Price up front",
+          "body": "$139 a night, before anyone taps Book.",
+          "mark": "rate",
+          "anchor": {
+            "x": 0.64,
+            "y": 0.55
+          }
+        },
+        {
+          "title": "Booking opens filled in",
+          "body": "Two taps to a confirmed room.",
+          "mark": "book",
+          "anchor": {
+            "x": 0.96,
+            "y": 0.5
+          }
+        }
+      ]
     },
-    {
-     "title": "No price until step 3",
-     "body": "The rate hides until a room is picked.",
-     "mark": "engine-button",
-     "anchor": {
-      "x": 0.93,
-      "y": 0.5
-     }
+    "cta": "bio",
+    "closeup": {
+      "before": 0,
+      "after": 1,
+      "title": "The price, before the booking page",
+      "beforeClip": 150
+    },
+    "share": "Send this to a motel owner whose booking page starts from scratch.",
+    "footLabel": "Website redesign",
+    "cover": {
+      "layout": "tilt",
+      "bg": "blue",
+      "mark": "engine-card"
     }
-   ]
   },
-  "after": {
-   "screen": "screens/wattlecreek-after.json",
-   "title": "Dates in. Price shown.",
-   "stat": "2 taps to book",
-   "items": [
-    {
-     "title": "Dates on the homepage",
-     "body": "Pick them once. They carry straight through.",
-     "mark": "dates"
-    },
-    {
-     "title": "Price up front",
-     "body": "$139 a night, before anyone taps Book.",
-     "mark": "rate",
-     "anchor": {
-      "x": 0.64,
-      "y": 0.55
-     }
-    },
-    {
-     "title": "Booking opens filled in",
-     "body": "Two taps to a confirmed room.",
-     "mark": "book",
-     "anchor": {
-      "x": 0.96,
-      "y": 0.5
-     }
-    }
-   ]
-  },
-  "cta": "bio",
-  "closeup": {
-   "before": 0,
-   "after": 1,
-   "title": "The price, before the booking page"
-  },
-  "share": "Send this to a motel owner whose booking page starts from scratch.",
-  "footLabel": "Website redesign",
-  "cover": {
-   "layout": "tilt",
-   "bg": "blue",
-   "mark": "engine-card"
-  }
- },
- "published": {},
- "design": 2
+  "published": {},
+  "design": 2
 }

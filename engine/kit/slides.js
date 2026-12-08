@@ -25,8 +25,14 @@
       </div></div>`;
   }
 
+  // the site's headline motif (prycedigital, Dec 2026): a Gloock headline ends on a full stop in the brand blue
+  function dotted(t) {
+    const e = esc(t || "");
+    if (/\.$/.test(e)) return e.slice(0, -1) + '<span class="dot">.</span>';
+    return /[A-Za-z0-9’']$/.test(e) ? e + '<span class="dot">.</span>' : e;
+  }
   function callouts(kicker, title, items) {
-    return `<div class="col"><div class="col-h"><span class="kick mono">${esc(kicker)}</span><h2 class="is" data-max-lines="3">${esc(title)}</h2></div>
+    return `<div class="col"><div class="col-h"><span class="kick mono">${esc(kicker)}</span><h2 class="is" data-max-lines="3">${dotted(title)}</h2></div>
       <div class="list">${items.map((it, i) => `<div class="item"><span class="n bs">${String(i + 1).padStart(2, "0")}</span><div class="t"><span class="tt" data-max-lines="2">${esc(it.title)}</span><span class="tb" data-max-lines="3">${esc(it.body)}</span></div></div>`).join("")}</div></div>`;
   }
 
@@ -45,7 +51,7 @@
   function ctaSlide(c, num, total, footL, share, ctaKey) {
     const kicker = share ? (c.shareKicker || "Know one?") : c.kicker, headline = share || c.headline;
     const sub = share ? (c.shareSub || SHARE_SUB[ctaKey] || "Want yours checked? It’s free, in plain English, no obligation.") : c.sub;
-    return `<div class="${cls("band")}">${head(num, total)}<div class="cta${share ? " shared" : ""}"><div class="t"><span class="kick mono">${esc(kicker)}</span><h2 class="is" data-max-lines="${share ? 4 : 3}" style="font-size:${share ? 84 : 104}px">${esc(headline)}</h2><p class="sub" data-max-lines="2" style="font-size:38px">${esc(sub)}</p></div>
+    return `<div class="${cls("band")}">${head(num, total)}<div class="cta${share ? " shared" : ""}"><div class="t"><span class="kick mono">${esc(kicker)}</span><h2 class="is" data-max-lines="${share ? 4 : 3}" style="font-size:${share ? 84 : 104}px">${dotted(headline)}</h2><p class="sub" data-max-lines="2" style="font-size:38px">${esc(sub)}</p></div>
       <div class="card"><span class="mono">${esc(c.label)}</span><span class="u bs">${esc(c.url)}</span></div></div>${foot(footL, "prycedigital.com")}</div>`;
   }
   // covers vary so the grid never repeats itself: data.cover = {layout, bg, mark}
@@ -78,19 +84,23 @@
     if (i === 1) return coverV2(d, total);
     if (i === 3 || i === 4) {
       const side = i === 3 ? d.before : d.after;
-      return `<div class="${cls(i === 3 ? "warn" : "")}">${head(i, total)}<div class="mid">${phone("ph", side.screen, 1.1)}${callouts(i === 3 ? "The usual homepage · what’s wrong" : "Redesign · what changed", side.title, side.items)}</div>${foot(d.footLabel || "Website redesign", "Swipe →")}</div>`;
+      // the site's product panel: the redesign phone sits on the grainy 2905 sweep; the old site stays on plain ink
+      const ph = i === 4 ? `<div class="ppanel">${phone("ph", side.screen, 1.1)}</div>` : phone("ph", side.screen, 1.1);
+      return `<div class="${cls(i === 3 ? "warn" : "sv")}">${head(i, total)}<div class="mid">${ph}${callouts(i === 3 ? "The usual homepage · what’s wrong" : "Redesign · what changed", side.title, side.items)}</div>${foot(d.footLabel || "Website redesign", "Swipe →")}</div>`;
     }
     if (i === 2) {
       const c = closeup(d);
       if (!d.closeup) (window.__checks || []).push({ level: "warn", msg: "No data.closeup: pick the before problem and after fix for the Up close slide" });
-      return `<div class="${cls()}">${head(2, total)}<div class="close"><div style="display:flex;flex-direction:column;gap:18px"><span class="kick mono">Up close</span><h2 class="is" data-max-lines="2">${esc(c.title || "The change that matters most")}</h2></div>
-        <div class="panel" style="--tone:var(--warn)"><div class="crop" id="cb"></div><div class="cap"><span class="mono">Usual homepage</span><span class="tt" data-max-lines="1">${esc(c.b.title)}</span></div></div>
-        <div class="panel" style="--tone:var(--acc)"><div class="crop" id="ca"></div><div class="cap"><span class="mono">Redesign</span><span class="tt" data-max-lines="1">${esc(c.a.title)}</span></div></div>
+      // Graham 8 Dec ("still weak"): rebuilt to the site's card system: the old block on a dull ink card, the fix on
+      // the site's grainy 2905 product panel, each with a big serif label, filling the slide
+      return `<div class="${cls("uc")}">${head(2, total)}<div class="close"><div class="col-h"><span class="kick mono">Up close</span><h2 class="is" data-max-lines="2">${dotted(c.title || "The change that matters most")}</h2></div>
+        <div class="ucard old"><div class="uh"><span class="pill b">The usual homepage</span><span class="is ut" data-max-lines="1">${dotted(c.b.title)}</span></div><div class="crop" id="cb"></div></div>
+        <div class="ucard new"><div class="uh"><span class="pill a">Redesign</span><span class="is ut" data-max-lines="1">${dotted(c.a.title)}</span></div><div class="crop" id="ca"></div></div>
         </div>${foot(d.footLabel || "Website redesign", "Swipe →")}</div>`;
     }
     if (i === 5) return `<div class="${cls()}">${head(5, total)}<div class="sbs">
       <div class="c"><div class="lbl"><span class="mono" style="color:var(--warn)">The usual homepage</span><span class="stat" data-max-lines="2">${esc(d.before.stat)}</span></div>${phone("ph0", d.before.screen, 0.98)}</div>
-      <div class="c"><div class="lbl"><span class="mono" style="color:var(--acc)">Redesign</span><span class="stat" data-max-lines="2">${esc(d.after.stat)}</span></div>${phone("ph1", d.after.screen, 0.98)}</div>
+      <div class="c a ppanel"><div class="lbl"><span class="mono">Redesign</span><span class="stat" data-max-lines="2">${esc(d.after.stat)}</span></div>${phone("ph1", d.after.screen, 0.98)}</div>
       </div>${foot(d.footLabel || "Website redesign", "Swipe →")}</div>`;
     const c = typeof d.cta === "object" ? d.cta : CTA[d.cta || "review"];
     if (!d.share) (window.__checks || []).push({ level: "warn", msg: "No data.share: add a share line for the last slide (\"Send this to a roofer whose number you can't tap.\")" });
@@ -122,7 +132,7 @@
     ring.style.width = `${r.width + 24}px`; ring.style.height = `${Math.min(h * s + 24, 1350 - sr.top - (top - dy) * s - 20)}px`;
     scr.appendChild(ring);
   }
-  function placeCrops(cropMap, d, checks, budget = 600) {
+  function placeCrops(cropMap, d, checks, budget = 560) {
     if (cropMap.__cover) {
       const cv = cropMap.__cover;
       if (cv.layout === "crop") { placeCrops({ cvc: { screen: "before", mark: cv.mark } }, d, checks, 430); return; }
@@ -149,11 +159,30 @@
       // the block plus a little of the screen around it, kept inside the screen
       const x0 = Math.max(0, r.left - sr.left - 18), x1 = Math.min(390, r.right - sr.left + 18);
       const y0 = Math.max(0, r.top - sr.top - 8), y1 = Math.min(844, r.bottom - sr.top + 8);
-      jobs.push({ box, inner, bw, x: x0, y: y0, w: x1 - x0, h: y1 - y0 });
+      jobs.push({ box, inner, bw, clip: c.clip, x: x0, y: y0, w: x1 - x0, h: c.clip ? Math.min(y1 - y0, c.clip) : y1 - y0 });
     }
     // every window is the full panel width (Graham 8 Dec: narrow crops looked odd). Each shows its block as large as
     // the height budget allows; when that means zooming out, the window takes in more of the screen around the block
     // instead of shrinking, and if the screen runs out of width the window crops top and bottom around the block.
+    // Up close cards: the crops take all the height left between the headline and the footer (no empty bottom third).
+    // Each block shows as large as the card width allows; leftover height shows more of the page above and below it.
+    const uc = jobs[0] && jobs[0].box.closest(".uc");
+    if (uc) {
+      jobs.forEach(j => { j.box.style.height = "0px"; });
+      const cl = uc.querySelector(".close"), ft = uc.querySelector(".s-foot"), hd = uc.querySelector(".s-head");
+      const room = ft.getBoundingClientRect().top - hd.getBoundingClientRect().bottom - cl.getBoundingClientRect().height - 110;
+      // each card gets an even share of the room, so one tall block can't shrink the other card's crop
+      const share = room / jobs.length;
+      for (const j of jobs) { j.k = Math.min(j.bw / j.w, 2.4, share / j.h); j.extra = Math.max(0, share - j.h * j.k); }
+      for (const j of jobs) {
+        const k = j.k, extra = j.extra, W = Math.round(Math.min(j.bw, 390 * k));
+        const want = j.h + extra / k, y = Math.max(0, Math.min(844 - want, j.y - (want - j.h) * (j.clip ? 0 : 0.45))), hh = Math.min(want, 844);
+        const vw = W / k, cx = j.x + j.w / 2, x = Math.min(Math.max(0, cx - vw / 2), 390 - vw);
+        j.box.style.width = `${W}px`; j.box.style.height = `${Math.round(hh * k)}px`;
+        j.inner.style.transform = `translate(${-x * k}px,${-y * k}px) scale(${k})`;
+      }
+      return;
+    }
     for (const j of jobs) j.k = Math.min(j.bw / j.w, 2.6);
     const sum = jobs.reduce((t, j) => t + j.h * j.k, 0), f = Math.min(1, budget / Math.max(sum, 1));
     for (const j of jobs) {
@@ -197,7 +226,8 @@
         if (isV2(spec) && i === 1) return { __cover: coverOf(d) };
         if (!isV2(spec) || i !== 2) return {};
         const c = closeup(d);
-        return { cb: { screen: "before", mark: c.b.mark }, ca: { screen: "after", mark: c.a.mark } };
+        const cc = d.closeup || {};
+        return { cb: { screen: "before", mark: c.b.mark, clip: cc.beforeClip }, ca: { screen: "after", mark: c.a.mark, clip: cc.afterClip } };
       },
       needsLabel: false
     }

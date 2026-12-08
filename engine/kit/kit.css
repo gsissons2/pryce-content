@@ -211,3 +211,28 @@ p,h1,h2,span,div{font-kerning:normal}
    the crop cover keeps its picture clear of the hook */
 .v2 .close{margin:auto 0}
 .v2.amber .chip.a{background:#F4F1EA;color:#0B0B0B}
+
+/* Up close, site card system (Graham 8 Dec: "still weak"; benchmark = the site's 2905 product panels) */
+.v2 .dot{color:var(--acc)}
+.v2.band .dot,.v2.blue .dot{color:#0B0B0B}
+.v2.uc .close{gap:26px;margin:auto 0}
+.v2.uc .close .col-h h2{font-size:76px;line-height:.98}
+.v2 .ucard{position:relative;border-radius:36px;padding:30px 34px 34px;display:flex;flex-direction:column;gap:22px}
+.v2 .ucard.old{background:radial-gradient(120% 100% at 15% 0%,rgba(255,255,255,.07),rgba(255,255,255,0) 60%),#171717;box-shadow:inset 0 0 0 1.5px rgba(244,241,234,.09),0 30px 70px rgba(0,0,0,.35)}
+.v2 .ucard.new{color:#0B0B0B;background:url(img/grain-soft.png) 0 0/512px 512px,radial-gradient(120% 90% at 85% 0%,rgba(244,241,234,.38),rgba(244,241,234,0) 55%),linear-gradient(165deg,#8DC8E8 0%,#6FB4DB 48%,#2B6A94 115%);background-blend-mode:soft-light,normal,normal;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.v2 .ucard .uh{display:flex;align-items:center;gap:22px}
+.v2 .ucard .pill{flex:none;font:600 26px/1 Geist,system-ui,sans-serif;padding:13px 20px;border-radius:999px;letter-spacing:-.005em}
+.v2 .ucard .pill.b{background:var(--warn);color:#0B0B0B}.v2 .ucard .pill.a{background:#0B0B0B;color:#8DC8E8}
+.v2 .ucard .ut{font-size:54px;line-height:1.02;white-space:nowrap}
+.v2 .ucard.new .ut .dot{color:#0B0B0B}
+.v2 .ucard .crop{width:836px;height:300px;border-radius:20px;box-shadow:0 18px 44px rgba(0,0,0,.4)}
+.v2 .ucard.old .crop{filter:saturate(.85) brightness(.97)}
+.v2 .ucard.new .crop{box-shadow:0 26px 60px rgba(11,30,44,.5),0 0 0 1px rgba(11,11,11,.06)}
+.v2 .ucard .crop{align-self:center}
+
+/* product panel (site .panel-2905): grainy blue sweep behind the redesign phone */
+.v2 .ppanel{position:relative;border-radius:40px;background:url(img/grain-soft.png) 0 0/512px 512px,radial-gradient(120% 90% at 85% 0%,rgba(244,241,234,.38),rgba(244,241,234,0) 55%),linear-gradient(165deg,#8DC8E8 0%,#6FB4DB 48%,#2B6A94 115%);background-blend-mode:soft-light,normal,normal;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.v2.sv .mid{gap:40px;margin-left:-40px}
+.v2.sv .mid .ppanel{padding:44px 40px;flex:none}
+.v2 .sbs .c.ppanel{padding:26px 24px 30px;margin:-26px -24px -30px;color:#0B0B0B}
+.v2 .sbs .c.ppanel .mono{color:#0B0B0B}
