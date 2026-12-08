@@ -6,6 +6,7 @@
   const CTA = {
     review: { kicker: "Is yours doing this?", headline: "We’ll show you what to fix first.", sub: "A free review of your homepage on a phone. Plain English, no obligation.", label: "Book a free review", url: "prycedigital.com/book" },
     bio: { kicker: "Is yours doing this?", headline: "Free homepage review.", sub: "Plain English, no obligation. Book it from the link in our bio.", label: "Book a free review", url: "Link in bio" },
+    comment: { kicker: "Want this for yours?", headline: "Comment AUDIT.", sub: "We’ll send you a link for a free homepage review. Plain English, no obligation.", label: "Or book it", url: "Link in bio" },
     save: { kicker: "Worth keeping", headline: "Save this. Check your site tonight.", sub: "Want a second pair of eyes? Free homepage review, link in bio.", label: "Free homepage review", url: "Link in bio" },
     redesign: { kicker: "Want one of these?", headline: "We redesign one homepage a week. Free.", sub: "Send us your link. You see it first, before anything gets posted.", label: "Send your link", url: "studio@prycedigital.com" }
   };
@@ -37,34 +38,36 @@
     const c = d.closeup || {};
     return { b: pick(d.before.items, c.before), a: pick(d.after.items, c.after), title: c.title };
   }
-  function ctaSlide(c, num, total, footL) {
+  function ctaSlide(c, num, total, footL, share) {
     return `<div class="${cls("band")}">${head(num, total)}<div class="cta"><div class="t"><span class="kick mono">${esc(c.kicker)}</span><h2 class="mart" data-max-lines="3" style="font-size:92px">${esc(c.headline)}</h2><p class="sub" data-max-lines="2" style="font-size:38px">${esc(c.sub)}</p></div>
-      <div class="card"><span class="mono">${esc(c.label)}</span><span class="u mart">${esc(c.url)}</span></div></div>${foot(footL, "prycedigital.com")}</div>`;
+      <div class="card"><span class="mono">${esc(c.label)}</span><span class="u mart">${esc(c.url)}</span></div>
+      ${share ? `<div class="share"><span class="mono">Know one?</span><span data-max-lines="2">${esc(share)}</span></div>` : ""}</div>${foot(footL, "prycedigital.com")}</div>`;
   }
   function redesignV2(d, i) {
     const total = 6;
     // order: 1 cover, 2 up close, 3 old site, 4 redesign, 5 side by side, 6 call to action
     if (i === 1) return `<div class="${cls("start")}">${head(1, total)}
       <div class="hook2"><div class="rbanner"><span class="mart">Website redesign</span><span class="mono">Before → After</span></div><h1 class="mart" data-max-lines="3">${keep(d.hook)}</h1><p class="sub" data-max-lines="2">${esc(d.hookSub)}</p></div>
-      <div class="covph"><span class="chip b">Old site</span>${phone("ph0", d.before.screen, 2)}</div></div>`;
+      <div class="covph"><span class="chip b">The usual homepage</span>${phone("ph0", d.before.screen, 2)}</div></div>`;
     if (i === 3 || i === 4) {
       const side = i === 3 ? d.before : d.after;
-      return `<div class="${cls(i === 3 ? "warn" : "")}">${head(i, total)}<div class="mid">${phone("ph", side.screen, 1.1)}${callouts(i === 3 ? "Old site · what’s wrong" : "Redesign · what changed", side.title, side.items)}</div>${foot(d.business || LABEL, "Swipe →")}</div>`;
+      return `<div class="${cls(i === 3 ? "warn" : "")}">${head(i, total)}<div class="mid">${phone("ph", side.screen, 1.1)}${callouts(i === 3 ? "The usual homepage · what’s wrong" : "Redesign · what changed", side.title, side.items)}</div>${foot(d.footLabel || "Website redesign", "Swipe →")}</div>`;
     }
     if (i === 2) {
       const c = closeup(d);
       if (!d.closeup) (window.__checks || []).push({ level: "warn", msg: "No data.closeup: pick the before problem and after fix for the Up close slide" });
       return `<div class="${cls()}">${head(2, total)}<div class="close"><div style="display:flex;flex-direction:column;gap:18px"><span class="kick mono">Up close</span><h2 class="mart" data-max-lines="2">${esc(c.title || "The change that matters most")}</h2></div>
-        <div class="panel" style="--tone:var(--warn)"><div class="crop" id="cb"></div><div class="cap"><span class="mono">Old site</span><span class="tt" data-max-lines="1">${esc(c.b.title)}</span></div></div>
+        <div class="panel" style="--tone:var(--warn)"><div class="crop" id="cb"></div><div class="cap"><span class="mono">Usual</span><span class="tt" data-max-lines="1">${esc(c.b.title)}</span></div></div>
         <div class="panel" style="--tone:var(--acc)"><div class="crop" id="ca"></div><div class="cap"><span class="mono">Redesign</span><span class="tt" data-max-lines="1">${esc(c.a.title)}</span></div></div>
-        </div>${foot(d.business || LABEL, "Swipe →")}</div>`;
+        </div>${foot(d.footLabel || "Website redesign", "Swipe →")}</div>`;
     }
     if (i === 5) return `<div class="${cls()}">${head(5, total)}<div class="sbs">
-      <div class="c"><div class="lbl"><span class="mono" style="color:var(--warn)">Old site</span><span class="stat" data-max-lines="2">${esc(d.before.stat)}</span></div>${phone("ph0", d.before.screen, 0.98)}</div>
+      <div class="c"><div class="lbl"><span class="mono" style="color:var(--warn)">The usual homepage</span><span class="stat" data-max-lines="2">${esc(d.before.stat)}</span></div>${phone("ph0", d.before.screen, 0.98)}</div>
       <div class="c"><div class="lbl"><span class="mono" style="color:var(--acc)">Redesign</span><span class="stat" data-max-lines="2">${esc(d.after.stat)}</span></div>${phone("ph1", d.after.screen, 0.98)}</div>
-      </div>${foot(d.business || LABEL, "Swipe →")}</div>`;
+      </div>${foot(d.footLabel || "Website redesign", "Swipe →")}</div>`;
     const c = typeof d.cta === "object" ? d.cta : CTA[d.cta || "review"];
-    return ctaSlide(c, 6, total, LABEL);
+    if (!d.share) (window.__checks || []).push({ level: "warn", msg: "No data.share: add a share line for the last slide (\"Send this to a roofer whose number you can't tap.\")" });
+    return ctaSlide(c, 6, total, LABEL, d.share);
   }
 
   // zoomed crop of one block of a phone screen, centred, clamped to the screen

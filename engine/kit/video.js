@@ -129,7 +129,7 @@
     const PW = Math.round(390 * S) + 20, PH = Math.round(844 * S) + 20;
     const c = typeof d.cta === "object" ? d.cta : window.KIT.CTA[d.cta || "review"];
     const tag = b => b.show === "hook" ? (v2 ? `<em class="mono rd">Website redesign · Before → After</em>` : "")
-      : b.show === "before" || b.show === "after" ? `<em class="mono ${b.show}">${b.show === "before" ? (v2 ? "Their website now" : "Before") : (v2 ? "Our redesign" : "After")}</em>` : "";
+      : b.show === "before" || b.show === "after" ? `<em class="mono ${b.show}">${b.show === "before" ? (v2 ? "The usual homepage" : "Before") : (v2 ? "Our redesign" : "After")}</em>` : "";
     const caps = d.beats.map((b, i) => b.show === "end" && !v2 ? "" :
       `<div class="scap${b.show === "hook" ? " shook" : ""}" data-b="${i}">${tag(b)}<span class="mart" data-max-lines="3">${esc(b.text || "")}</span></div>`).join("");
     const html = shell(v2 ? "Website redesign" : LABEL) + caps +
@@ -192,6 +192,8 @@
       if (!d.closeup) checks.push({ level: "warn", msg: "No data.closeup: the opening uses the first before and after items" });
       TL.close = { b: bm ? one("before", bm, null) : null, a: am ? one("after", am, null) : null };
     }
+    // a tap can land on its own block ("tap": "book"), e.g. the button inside the focused card
+    TL.tapAt = d.beats.map((b, i) => typeof b.tap === "string" && (b.show === "before" || b.show === "after") ? one(b.show, b.tap, null) : null);
     return d.beats.map((b, i) => {
       if (!b.focus || (b.show !== "before" && b.show !== "after")) return null;
       if (Array.isArray(b.focus)) {
@@ -238,11 +240,18 @@
     if (cold) {
       const zc = 1.45;
       if (inAfterOpen) { const p = ease(t / OPEN_AFTER); cur = prev = camOn(TL.close.a, zc + 0.25 * p); }
-      else { const p = ease((t - OPEN_AFTER) / (bEnd - OPEN_AFTER)); cur = prev = camOn(TL.close.b, zc + 0.12 * p); }
+      else { const p = ease((t - OPEN_AFTER) / (bEnd - OPEN_AFTER)); cur = prev = camOn(TL.close.b, zc + 0.05 * p); }
       m = 1;
     }
-    if (TL.v2 && i === 1 && cold) { prev = camOn(TL.close.b, 1.57); }
-    const z = prev.z + (cur.z - prev.z) * m, tx = prev.tx + (cur.tx - prev.tx) * m, ty = prev.ty + (cur.ty - prev.ty) * m;
+    if (TL.v2 && i === 1 && cold) { prev = camOn(TL.close.b, 1.5 * 1.07); }
+    let z = prev.z + (cur.z - prev.z) * m, tx = prev.tx + (cur.tx - prev.tx) * m, ty = prev.ty + (cur.ty - prev.ty) * m;
+    if (TL.v2 && !inAfterOpen) {
+      // a slow push-in through every beat, centred on what the beat is about, so the picture never holds still
+      const k = 1 + 0.07 * Math.min(1, (t - a) / Math.max(1.5, bEnd - a));
+      const fz = (cold && i === 0) ? TL.close.b : (TL.focus[i] && !TL.focus[i].many ? TL.focus[i] : null);
+      const px = fz ? tx + z * fz.x : 540, py = fz ? ty + z * fz.y : CAM.winH / 3;
+      tx = px - (px - tx) * k; ty = py - (py - ty) * k; z *= k;
+    }
     const endP = b.show === "end" && !TL.v2 ? prog(t, a, a + 0.6) : 0;
     const cam = q("#cam"); cam.style.transform = `translate(${tx}px,${ty + endP * 300}px) scale(${z})`;
     cam.style.opacity = 1 - endP;
@@ -273,7 +282,7 @@
       pill.style.opacity = ep; pill.style.transform = `translateY(${(1 - ep) * 30}px)`;
     }
     // thumb: moves in, presses, ripples
-    const tap = q("#tap"); const f = TL.focus[i];
+    const tap = q("#tap"); const f = (TL.tapAt && TL.tapAt[i]) || TL.focus[i];
     if (b.tap && f) {
       const sx = tx + z * f.x, sy = ty + z * f.y;
       const inP = prog(t, a + 0.2, a + 0.5), press = clamp((lt - 0.55) / 0.2), rip = clamp((lt - 0.6) / 0.5);

@@ -33,7 +33,7 @@
      "engine-card",
      "engine-note"
     ],
-    "text": "No dogs. Anywhere.",
+    "text": "Dogs? Never mentioned.",
     "vo": "[frustrated] Your homepage never says dogs are okay... and the form can't add one."
    },
    {
@@ -45,7 +45,7 @@
    {
     "show": "after",
     "focus": "booking",
-    "tap": true,
+    "tap": "book",
     "text": "Book the dog in.",
     "vo": "and let them book the dog straight in."
    },

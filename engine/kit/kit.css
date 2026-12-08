@@ -93,6 +93,9 @@ p,h1,h2,span,div{font-kerning:normal}
 .v2.band .s-rule:before,.v2.band .s-rule:after{background:#0B0B0B}
 .v2.band .card{background:#0B0B0B;color:#8DC8E8}
 .v2.band .card .mono{color:#F4F1EA}
+.v2 .share{display:flex;flex-direction:column;gap:12px;padding-top:28px;border-top:2px solid var(--rule)}
+.v2 .share .mono{font-size:22px;letter-spacing:.16em}
+.v2 .share span:last-child{font-size:40px;line-height:1.2;font-weight:600}
 .v2.warn .kick,.v2.warn .item .n{color:var(--warn)}
 .v2.warn .mk{background:var(--warn)}
 
