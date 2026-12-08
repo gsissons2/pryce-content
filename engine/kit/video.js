@@ -316,7 +316,7 @@
     const s0 = a + j * slot, sub = Math.floor((t - s0) / 1.1), zb = TL.spec.data.beats[i].zoom || CUT_Z;
     // audit 3b: a punch must never crop words or the tag, so a wide block gets a pull-back instead of a push-in
     const fj = f.list[j], pk = fj.w * zb * 1.3 <= 960 ? 1.3 : 0.8;
-    return { j, slot, s0, sub, cam: camOn(fj, zb * (sub % 2 ? pk : 1)), f: fj };
+    return { j, slot, s0, sub, cam: camOn(fj, zb), f: fj };
   }
   function poseStory(t) {
     const { T, duration, spec } = TL; const d = spec.data; const q = s => document.querySelector(s);
@@ -345,7 +345,7 @@
     let cur = storyCamFor(i), prev = i > 0 ? storyCamFor(i - 1) : cur, m = prog(t, a, a + 0.35);
     if (TL.v2 && i > 0 && d.payoff && d.beats[i - 1].tap) prev = { z: 1, tx: CAM.x0 - TL.PW / 2, ty: CAM.top };
     // design 2 cold open: 0 to 0.8 s the redesign, pushing in on the fix; hard cut to the old site with a strike
-    const cold = TL.v2 && i === 0 && TL.close && TL.close.a && TL.close.b;
+    const cold = TL.v2 && i === 0 && d.coldOpen && TL.close && TL.close.a && TL.close.b;
     const inAfterOpen = cold && t < OPEN_AFTER;
     const HW = 0; // round 3 audit: no wide shot, open full-bleed on the problem
     if (cold) {
@@ -362,7 +362,7 @@
     let z = prev.z + (cur.z - prev.z) * m, tx = prev.tx + (cur.tx - prev.tx) * m, ty = prev.ty + (cur.ty - prev.ty) * m;
     if (TL.v2 && !inAfterOpen) {
       // a slow push-in through every beat, centred on what the beat is about, so the picture never holds still
-      const k = cut ? 1 + 0.06 * clamp((t - cut.s0) / cut.slot) : 1 + 0.07 * Math.min(1, (t - a) / Math.max(1.5, bEnd - a));
+      const k = cut ? 1 + 0.16 * Math.sin(Math.PI / 2 * clamp((t - cut.s0) / cut.slot)) : 1 + 0.12 * Math.sin(Math.PI / 2 * Math.min(1, (t - a) / Math.max(1.5, bEnd - a)));
       const fz = cut ? cut.f : (cold && i === 0) ? TL.close.b : (TL.tapAt && TL.tapAt[i]) || (TL.focus[i] && !TL.focus[i].many ? TL.focus[i] : null);
       const px = fz ? tx + z * fz.x : 540, py = fz ? ty + z * fz.y : CAM.winH / 3;
       tx = px - (px - tx) * k; ty = py - (py - ty) * k; z *= k;
@@ -388,7 +388,7 @@
         q("#lb").style.transform = `translateX(${-sp * TL.PW * 1.08}px)`; q("#la").style.transform = `translateX(${(1 - sp) * TL.PW * 1.08}px)`; q("#la").style.visibility = sp > 0 ? "visible" : "hidden";
       }
       // something changes about every second: inside a long beat, hard punch-in cuts alternate the framing
-      const punch = (b.show === "before" || b.show === "after" || (b.show === "hook" && cold)) && !b.tap && !(TL.focus[i] && TL.focus[i].many) && lt > 0.3
+      const punch = false && (b.show === "before" || b.show === "after") && !b.tap && !(TL.focus[i] && TL.focus[i].many) && lt > 0.3
         ? (Math.floor((lt - 0.3) / 1.05) % 2 ? 1.12 : 1) : 1;
       // audit 3b: never crop through words: a block that would overflow the frame gets a pull-back cut instead
       const pfb = (cold && i === 0) ? TL.close.b : TL.focus[i] && !TL.focus[i].many ? TL.focus[i] : null;
@@ -399,9 +399,9 @@
       if (inAfterOpen) { yaw = -9 + 6 * ease(t / OPEN_AFTER); pitch = 6; }
       else if (b.show === "hook") {
         // round 3: the phone whips in from a hard angle in the first half second, then settles
-        const w = i === 0 ? ease(clamp(lt / 0.5)) : 1;
-        yaw = -16 - 34 * (1 - w) + 9 * ease(clamp(lt / Math.max(0.6, bEnd - a))); pitch = 9 + 10 * (1 - w) - 3 * ease(clamp(lt / 1.2));
-        z *= 1 + 0.25 * (1 - w); tx = 540 - (540 - tx) * (1 + 0.25 * (1 - w)); ty = CAM.focusY - (CAM.focusY - ty) * (1 + 0.25 * (1 - w));
+        const w = i === 0 ? ease(clamp(lt / 0.9)) : 1;
+        yaw = -16 - 12 * (1 - w) + 9 * ease(clamp(lt / Math.max(0.6, bEnd - a))); pitch = 9 + 4 * (1 - w) - 3 * ease(clamp(lt / 1.2));
+        z *= 1 + 0.06 * (1 - w); tx = 540 - (540 - tx) * (1 + 0.06 * (1 - w)); ty = CAM.focusY - (CAM.focusY - ty) * (1 + 0.06 * (1 - w));
       }
       else if (b.show === "end") { yaw = 12 * ease(prog(t, a, a + 0.8)) + 10 * clamp((lt - 0.8) / 2.5); pitch = 7 * ease(prog(t, a, a + 0.8)); }
       else { const dir = b.show === "after" ? 1 : -1; yaw = dir * (7 - 4 * clamp(lt / 2)) * tapCalm + 1.5 * Math.sin(t * 1.3); pitch = (4 + 1.2 * Math.sin(t * 0.9)) * tapCalm; }
