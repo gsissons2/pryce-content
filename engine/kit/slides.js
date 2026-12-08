@@ -43,7 +43,7 @@
   const SHARE_SUB = { review: "Want yours checked? Free homepage review at prycedigital.com/book.", comment: "Want yours checked? Comment AUDIT." };
   function ctaSlide(c, num, total, footL, share, ctaKey) {
     const kicker = share ? "Know one?" : c.kicker, headline = share || c.headline;
-    const sub = share ? (c.shareSub || SHARE_SUB[ctaKey] || "Want yours checked? Free homepage review, link in bio.") : c.sub;
+    const sub = share ? (c.shareSub || SHARE_SUB[ctaKey] || "Want yours checked? It’s free, in plain English, no obligation.") : c.sub;
     return `<div class="${cls("band")}">${head(num, total)}<div class="cta${share ? " shared" : ""}"><div class="t"><span class="kick mono">${esc(kicker)}</span><h2 class="mart" data-max-lines="${share ? 4 : 3}" style="font-size:${share ? 72 : 92}px">${esc(headline)}</h2><p class="sub" data-max-lines="2" style="font-size:38px">${esc(sub)}</p></div>
       <div class="card"><span class="mono">${esc(c.label)}</span><span class="u mart">${esc(c.url)}</span></div></div>${foot(footL, "prycedigital.com")}</div>`;
   }

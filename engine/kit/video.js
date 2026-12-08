@@ -119,7 +119,7 @@
       // design 2: the last line gets 0.45 s of room after it, so the loop never clips the last word
       const tail = v2 && i === d.beats.length - 1 ? 0.45 : 0.04;
       const voice = vd[i] != null ? vd[i] + tail : (b.vo ? 0.05 + words(b.vo) / 3.4 + tail : 0);
-      const min = b.show === "end" ? (v2 ? 1.8 : 2.4) : b.show === "hook" ? (v2 ? 2.4 : 1.4) : 1.0;
+      const min = b.show === "end" ? (v2 ? 1.8 : 2.4) : b.show === "hook" ? (v2 ? 1.9 : 1.4) : 1.0;
       const len = b.secs || Math.max(read, voice, min);
       const r = [t, t + len]; t += len; return r;
     });
@@ -135,7 +135,7 @@
     const caps = d.beats.map((b, i) => b.show === "end" && !v2 ? "" :
       `<div class="scap${b.show === "hook" ? " shook" : ""}" data-b="${i}">${tag(b)}<span class="mart" data-max-lines="3">${esc(b.text || "")}</span></div>`).join("");
     const html = shell(v2 ? "Website redesign" : LABEL) + caps +
-      `<div id="win" style="position:absolute;left:0;right:0;top:${CAM.winTop}px;height:${CAM.winH}px;overflow:hidden">
+      `<div id="win" style="position:absolute;left:0;right:0;top:${CAM.winTop}px;height:${CAM.winH}px;overflow:hidden${v2 ? `;-webkit-mask-image:linear-gradient(to bottom,#000 ${CAM.safeMaxY + 60 - CAM.winTop}px,transparent ${CAM.safeMaxY + 200 - CAM.winTop}px)` : ""}">
        <div id="cam" style="position:absolute;left:0;top:0;width:${PW}px;height:${PH}px;transform-origin:0 0">
          <div id="lb" style="position:absolute;left:0;top:0">${window.KIT.phone("phb", d.before.screen, S)}</div>
          <div id="la" style="position:absolute;left:0;top:0">${window.KIT.phone("pha", d.after.screen, S)}</div>
