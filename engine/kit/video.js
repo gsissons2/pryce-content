@@ -19,18 +19,18 @@
   #v .layer{position:absolute;left:0;right:0;opacity:0}
   #v .cap{position:absolute;left:72px;right:72px;top:236px;display:flex;flex-direction:column;gap:18px;opacity:0}
   #v .cap .k{font-size:30px;letter-spacing:.18em;color:var(--acc)}
-  #v .cap .h{font-size:76px;line-height:1;letter-spacing:-.04em}
+  #v .cap .h{font-size:88px;line-height:1}
   #v .cap .row{display:flex;gap:28px;align-items:flex-start}
-  #v .cap .n{font-size:64px;line-height:1;color:var(--acc);flex:none}
+  #v .cap .n{font-size:84px;line-height:.9;color:var(--acc);flex:none}
   #v .cap .tt{font-size:56px;font-weight:600;line-height:1.1}
   #v .cap .tb{font-size:38px;line-height:1.3;color:#D9D5CA;margin-top:12px}
   #v .hook{position:absolute;left:72px;right:72px;top:236px}
-  #v .hook h1{font-size:96px;line-height:1.04;letter-spacing:-.045em}
+  #v .hook h1{font-size:126px;line-height:.94}
   #v .hook h1 span{display:inline-block;opacity:0}
   #v .ph{position:absolute;left:50%;top:600px}
   #v .wipe{position:absolute;top:0;bottom:0;width:6px;background:var(--acc);box-shadow:0 0 24px var(--acc);z-index:60;opacity:0}
   #v .end{position:absolute;left:72px;right:72px;top:420px;display:flex;flex-direction:column;gap:56px;opacity:0}
-  #v .end h2{font-size:96px;line-height:1.04;letter-spacing:-.045em}
+  #v .end h2{font-size:108px;line-height:1}
   #v .end .sub{font-size:40px;line-height:1.3;color:#D9D5CA}
   #v .stage-slide{position:absolute;left:0;top:285px;opacity:0}
   #v .stage-slide .s-head{visibility:hidden}
@@ -56,19 +56,19 @@
     T.after = d.after.items.map(() => [t, t += 1.6]);
     T.end = [t, t += 3.2];
     const words = d.hook.split(/\s+/).map(w => `<span>${esc(w)}</span>`).join(" ");
-    const cap = (k, n, it) => `<div class="cap" data-cap="${k}"><div class="row"><span class="n mart">${String(n).padStart(2, "0")}</span><div><div class="tt" data-max-lines="2">${esc(it.title)}</div><div class="tb" data-max-lines="2">${esc(it.body)}</div></div></div></div>`;
-    const ttl = (k, kicker, title) => `<div class="cap" data-cap="${k}"><span class="k mono">${esc(kicker)}</span><span class="h mart" data-max-lines="2">${esc(title)}</span></div>`;
+    const cap = (k, n, it) => `<div class="cap" data-cap="${k}"><div class="row"><span class="n bs">${String(n).padStart(2, "0")}</span><div><div class="tt" data-max-lines="2">${esc(it.title)}</div><div class="tb" data-max-lines="2">${esc(it.body)}</div></div></div></div>`;
+    const ttl = (k, kicker, title) => `<div class="cap" data-cap="${k}"><span class="k mono">${esc(kicker)}</span><span class="h is" data-max-lines="2">${esc(title)}</span></div>`;
     const c = typeof d.cta === "object" ? d.cta : window.KIT.CTA[d.cta || "review"];
     const html = shell(LABEL) +
-      `<div class="hook"><h1 class="mart" data-max-lines="3">${words}</h1></div>` +
+      `<div class="hook"><h1 class="bs" data-max-lines="3">${words}</h1></div>` +
       ttl("bt", "Before", d.before.title) + d.before.items.map((it, i) => cap(`b${i}`, i + 1, it)).join("") +
       ttl("at", "After", d.after.title) + d.after.items.map((it, i) => cap(`a${i}`, i + 1, it)).join("") +
       `<div class="ph" id="phwrap" style="margin-left:${-BW / 2}px;width:${BW}px"><div style="position:relative">
          <div id="lb" style="position:relative;z-index:1">${window.KIT.phone("phb", d.before.screen, S)}</div>
          <div id="la" style="position:absolute;left:0;top:0;z-index:2">${window.KIT.phone("pha", d.after.screen, S)}</div>
          <div class="wipe" id="wipe"></div></div></div>` +
-      `<div class="end"><div style="display:flex;flex-direction:column;gap:28px"><span class="kick mono" style="font-size:30px">${esc(c.kicker)}</span><h2 class="mart" data-max-lines="3">${esc(c.headline)}</h2><p class="sub" data-max-lines="2">${esc(c.sub)}</p></div>
-         <div class="card"><span class="mono">${esc(c.label)}</span><span class="u mart">${esc(c.url)}</span></div></div></div>`;
+      `<div class="end"><div style="display:flex;flex-direction:column;gap:28px"><span class="kick mono" style="font-size:30px">${esc(c.kicker)}</span><h2 class="is" data-max-lines="3">${esc(c.headline)}</h2><p class="sub" data-max-lines="2">${esc(c.sub)}</p></div>
+         <div class="card"><span class="mono">${esc(c.label)}</span><span class="u bs">${esc(c.url)}</span></div></div></div>`;
     return { html, T, duration: t, coverAt: 2.4, BW };
   }
 
@@ -135,7 +135,7 @@
     const tag = b => b.show === "hook" ? (v2 ? `<em class="mono rd">Website redesign · Before → After</em>` : "")
       : b.show === "before" || b.show === "after" ? `<em class="mono ${b.show}">${b.show === "before" ? (v2 ? "The usual homepage" : "Before") : (v2 ? "Our redesign" : "After")}</em>` : "";
     const caps = d.beats.map((b, i) => b.show === "end" && !v2 ? "" :
-      `<div class="scap${b.show === "hook" ? " shook" : ""}" data-b="${i}">${tag(b)}<span class="mart" data-max-lines="3">${esc(b.text || "")}</span></div>`).join("");
+      `<div class="scap${b.show === "hook" ? " shook" : ""}" data-b="${i}">${tag(b)}<span class="${b.show === "hook" ? "bs" : "is"}" data-max-lines="3">${esc(b.text || "")}</span></div>`).join("");
     const html = shell(v2 ? "Website redesign" : LABEL) + caps +
       `<div id="win" style="position:absolute;left:0;right:0;top:${CAM.winTop}px;height:${CAM.winH}px;overflow:hidden${v2 ? `;-webkit-mask-image:linear-gradient(to bottom,#000 ${CAM.safeMaxY + 60 - CAM.winTop}px,transparent ${CAM.safeMaxY + 200 - CAM.winTop}px)` : ""}">
        <div id="cam" style="position:absolute;left:0;top:0;width:${PW}px;height:${PH}px;transform-origin:0 0">
@@ -143,30 +143,30 @@
          <div id="la" style="position:absolute;left:0;top:0">${window.KIT.phone("pha", d.after.screen, S)}</div>
          <div class="wipe" id="wipe"></div>
        </div><div id="tap"><i></i></div></div>` +
-      (v2 ? `<div id="vcover" class="bg-${esc(((d.cover || {}).bg) || "ink")}"><div class="vband"><span class="vpill mart">Website redesign</span><span class="vhook mart" data-max-lines="3">${esc((d.cover || {}).text || (d.beats[0] || {}).text || "")}</span></div><div class="vring"></div></div>` : "") +
-      (v2 ? `<div id="endpill"><span class="mono">${esc(c.label)}</span><span class="mart">${esc(c.url)}</span></div><div id="strike"><i></i><span class="mart">${esc(d.strikeText || "This version loses the booking.")}</span></div>` : "") +
-      `<div class="end"${v2 ? ' style="display:none"' : ""}><div style="display:flex;flex-direction:column;gap:28px"><span class="kick mono" style="font-size:30px">${esc(c.kicker)}</span><h2 class="mart" data-max-lines="3">${esc(c.headline)}</h2><p class="sub" data-max-lines="2">${esc(c.sub)}</p></div>
-         <div class="card"><span class="mono">${esc(c.label)}</span><span class="u mart">${esc(c.url)}</span></div></div></div>` +
+      (v2 ? `<div id="vcover" class="bg-${esc(((d.cover || {}).bg) || "ink")}"><div class="vband"><span class="vpill is it">Website redesign</span><span class="vhook bs" data-max-lines="3">${esc((d.cover || {}).text || (d.beats[0] || {}).text || "")}</span></div><div class="vring"></div></div>` : "") +
+      (v2 ? `<div id="endpill"><span class="mono">${esc(c.label)}</span><span class="bs">${esc(c.url)}</span></div><div id="strike"><i></i><span>${esc(d.strikeText || "This version loses the booking.")}</span></div>` : "") +
+      `<div class="end"${v2 ? ' style="display:none"' : ""}><div style="display:flex;flex-direction:column;gap:28px"><span class="kick mono" style="font-size:30px">${esc(c.kicker)}</span><h2 class="is" data-max-lines="3">${esc(c.headline)}</h2><p class="sub" data-max-lines="2">${esc(c.sub)}</p></div>
+         <div class="card"><span class="mono">${esc(c.label)}</span><span class="u bs">${esc(c.url)}</span></div></div></div>` +
       `<style>
         #v .scap{position:absolute;left:72px;right:72px;top:210px;opacity:0}
-        #v .scap span{display:block;font-size:84px;line-height:1.02;letter-spacing:-.04em}
-        #v .scap.shook span{font-size:104px;line-height:1.02}
+        #v .scap span{display:block;font-size:96px;line-height:1}
+        #v .scap.shook span{font-size:132px;line-height:.94}
         ${v2 ? `#v .scap{top:280px}
-        #v .scap.shook span{font-size:84px}
+        #v .scap.shook span{font-size:112px}
         #v #endpill{position:absolute;left:120px;right:120px;top:1130px;z-index:90;opacity:0;background:#0B0B0B;border:3px solid var(--acc);border-radius:26px;padding:30px 36px;display:flex;flex-direction:column;gap:14px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
         #v #endpill .mono{font-size:24px;letter-spacing:.16em;color:#F4F1EA;font-weight:600}
-        #v #endpill .mart{font-size:50px;letter-spacing:-.04em;color:var(--acc);white-space:nowrap}
+        #v #endpill .bs{font-size:66px;line-height:.95;color:var(--acc);white-space:nowrap}
         #v #strike{position:absolute;left:0;top:0;width:0;height:0;z-index:85;opacity:0}
         #v #vcover{position:absolute;inset:0;z-index:95;display:none;pointer-events:none}
         #v #vcover .vband{position:absolute;left:0;right:0;top:0;height:1000px;z-index:2;background:#0B0B0B;display:flex;flex-direction:column;justify-content:flex-end;gap:40px;padding:0 72px 64px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
-        #v #vcover .vpill{align-self:flex-start;background:var(--acc);color:#0B0B0B;font-size:64px;letter-spacing:-.04em;line-height:1;padding:26px 36px;border-radius:20px;white-space:nowrap}
-        #v #vcover .vhook{font-size:92px;line-height:1.04;letter-spacing:-.045em;color:#F4F1EA}
+        #v #vcover .vpill{align-self:flex-start;background:var(--acc);color:#0B0B0B;font-size:72px;line-height:1;padding:22px 36px 26px;border-radius:20px;white-space:nowrap}
+        #v #vcover .vhook{font-size:124px;line-height:.94;color:#F4F1EA}
         #v #vcover.bg-blue .vband{background:#8DC8E8}#v #vcover.bg-blue .vhook{color:#0B0B0B}#v #vcover.bg-blue .vpill{background:#0B0B0B;color:#8DC8E8}
         #v #vcover.bg-paper .vband{background:#F4F1EA}#v #vcover.bg-paper .vhook{color:#0B0B0B}
         #v #vcover.bg-amber .vband{background:#F5B841}#v #vcover.bg-amber .vhook{color:#0B0B0B}#v #vcover.bg-amber .vpill{background:#0B0B0B;color:#F5B841}
         #v #vcover .vring{position:absolute;z-index:1;border:8px solid var(--warn);border-radius:20px;box-shadow:0 0 0 9999px rgba(11,11,11,.5)}
         #v #strike i{position:absolute;left:0;top:-5px;height:10px;width:0;background:#FF5C5C;border-radius:5px;box-shadow:0 4px 18px rgba(0,0,0,.4)}
-        #v #strike span{position:absolute;left:0;top:34px;white-space:nowrap;font-size:40px;letter-spacing:-.03em;color:#fff;background:#FF5C5C;padding:12px 20px;border-radius:12px}` : ""}
+        #v #strike span{position:absolute;left:0;top:34px;white-space:nowrap;font-size:40px;font-weight:600;letter-spacing:-.02em;color:#fff;background:#FF5C5C;padding:12px 20px;border-radius:12px}` : ""}
         #v .scap em{display:block;font-style:normal;font-size:28px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:22px;color:#8A867D}
         #v .scap em.after{color:var(--acc)}
         #v .scap em.before{color:${v2 ? "var(--warn)" : "#8A867D"}}

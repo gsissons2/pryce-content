@@ -95,3 +95,11 @@ Graham, 8 Dec: the posts looked AI-made. What the kit does about it now:
 - **No flat fills.** Every design 2 surface has light falling off from a key light (the light's position changes per post), film grain blended into the background itself, never over the phone screens or the text (stills only: in video it bloated files and blocked up the text), and paper fibre on paper slides. The old ruled grid is gone: it read as a template.
 - **Lived-in phone screens.** The status bar clock is seeded per post (never Apple's 9:41) and the battery is part used.
 - Real phones catch light: a faint glass sheen crosses every screen.
+
+## Type (design 2, Dec 2026)
+
+Classes in engine/kit/kit.css: `.bs` = Big Shoulders 800 upper case (cover hooks, stat and list numbers, the link card);
+`.is` = Instrument Serif 400 (slide headlines, closing line, share line; `.is.it` italic for the "Website redesign" label);
+Geist for everything else. Videos follow the same split: hook beat and cover hook in `.bs`, later captions and titles in `.is`.
+Big Shoulders is condensed, so cover hook sizes are `hookPx() * 1.32` (bsPx). Both have letter-spacing fixed by the class,
+so don't set letter-spacing inline. Fonts and OFL licences are in assets/fonts. Martian Mono is no longer used in design 2.

@@ -131,6 +131,16 @@ The video for each redesign is a `story-video` (spec in `docs/FORMATS.md`), usin
 - Rankings people can find themselves in ("Where does yours rank?") get saved and shared: list every industry with 80 or more sites across the bar slides, and don't highlight one without saying why.
 - Last slide is `{ "type": "cta", "cta": "save" }`.
 
+## Type (Graham, 8 Dec 2026: "punch, then editorial")
+
+The kit sets the fonts; the writer's job is to write words that suit them.
+
+- **Big Shoulders Display 800, upper case:** what is read in the feed. Cover hooks, stat numbers, list numbers, the link. It is condensed and loud, so a cover hook can run to about 50 characters and still sit in three or four lines. Write it as a spoken sentence; the caps are styling, never type it in caps in the spec.
+- **Instrument Serif 400:** what is read after the swipe. Slide headlines, the closing line, the share line, and the "Website redesign" label in italic. It reads as an editor talking, so these lines should sound calm and specific ("Start again, please."), not shouty.
+- **Geist:** everything else (kickers, item titles, body, captions on slides).
+- Never mix the two display faces in one line, never set body copy in either, and never add a fourth font.
+- The website uses the same pairing (brand.md in the site repo).
+
 ## Words
 
 - Plain and direct. Short sentences. No jargon on slides (no "LCP", say "time to show the main content"). No hype, no "game-changer", no emojis on slides.
