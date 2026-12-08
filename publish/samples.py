@@ -8,7 +8,7 @@ Approve on non-week PRs anyway. Reuses the bot and post layout from publish.tele
 import argparse, json, os, sys
 from pathlib import Path
 
-from publish.telegram import Bot, TelegramError, send_post
+from publish.telegram import Bot, TelegramError, send_grid, send_post
 
 
 def main(argv=None) -> int:
@@ -22,7 +22,8 @@ def main(argv=None) -> int:
         print("Telegram not set up, skipping samples.")
         return 0
     p = Path(args.summary)
-    posts = json.loads(p.read_text()).get("posts", []) if p.is_file() else []
+    summary = json.loads(p.read_text()) if p.is_file() else {}
+    posts = summary.get("posts", [])
     if not posts:
         print("No samples to send.")
         return 0
@@ -31,8 +32,16 @@ def main(argv=None) -> int:
         bot.call("sendMessage", {"chat_id": chat_id, "text": (
             f"Sample from PR #{args.pr}, for you to look at. Not a batch, nothing posts from this. "
             "Reply here with what to change.")})
-        for post in posts:
-            send_post(bot, chat_id, post)
+        send_grid(bot, chat_id, summary)
+        if summary.get("grid") and len(posts) > 4:
+            # a grid test: the covers are the point, the full posts are in the PR preview
+            covers = [p["images"][0] for p in posts if p.get("images")][:10]
+            if len(covers) >= 2:
+                bot.call("sendMediaGroup", {"chat_id": chat_id, "media": [{"type": "photo", "media": u} for u in covers]}, timeout=90)
+            bot.call("sendMessage", {"chat_id": chat_id, "text": f"Full slides and videos: https://github.com/gsissons2/pryce-content/pull/{args.pr}"})
+        else:
+            for post in posts:
+                send_post(bot, chat_id, post)
     except TelegramError as e:
         print(f"::warning::{e}")
     return 0

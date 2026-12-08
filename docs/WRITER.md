@@ -10,8 +10,9 @@ This is the instruction file for the weekly writing run (a scheduled Claude task
 4. Write the specs for the week (mix below) into `queue/`.
 5. If you need new photos, get them first (see Photos below). Then run `python engine/render.py queue/<new files> --out out/`. Fix every error and every warning by editing the spec, never the templates. Re-render until clean.
 6. Look at every rendered slide and the video cover frames yourself. If anything looks wrong (marker on top of text, awkward line break, photo that does not fit the business), fix it.
-7. Commit the specs (not `out/`), push the branch, open a PR titled `Posts for week of <date>` (or mark the draft ready). The PR body is a table: date, time, platforms, format, hook. The render-preview workflow adds the images.
-8. Stop. Do not merge.
+7. Check the grid: `python engine/grid.py <last week's final 3 Instagram specs> queue/<new files> --render --out out/grid.jpg`. Look at `out/grid.jpg` and fix every rotation warning by changing `data.cover` (or swapping two posts' days), then re-render those posts. See "Grid variety" below.
+8. Commit the specs (not `out/`), push the branch, open a PR titled `Posts for week of <date>` (or mark the draft ready). The PR body is a table: date, time, platforms, format, hook. The render-preview workflow adds the images.
+9. Stop. Do not merge.
 
 ## Weekly mix (start here, adjust with data)
 
@@ -20,7 +21,7 @@ This is the instruction file for the weekly writing run (a scheduled Claude task
 | 4 | Redesigns (invented business) | 4 `redesign-carousel` + 4 `story-video` |
 | 3 | Data posts from the study | 3 `stat-carousel` (no video) |
 
-That is 7 carousels and 4 videos a week. Videos are `story-video` only (Graham, 7 Dec 2026): do not write `redesign-video` or `stat-video` any more, they are too fast to read and have no voice. Put the 4 videos on Mon, Tue, Thu, Sat. Daily slots (Melbourne time):
+That is 7 carousels and 4 videos a week. Videos are `story-video` only (Graham, 7 Dec 2026): do not write `redesign-video` or `stat-video` any more, they are too fast to read and have no voice. Put the 4 videos on Mon, Wed, Fri, Sat. Daily slots (Melbourne time):
 
 | Platform | Carousels | Videos |
 |---|---|---|
@@ -29,9 +30,30 @@ That is 7 carousels and 4 videos a week. Videos are `story-video` only (Graham, 
 | YouTube | none | 18:00 on video days (Short) |
 | LinkedIn | paused, schedule nothing | paused, schedule nothing |
 
-Never post the carousel and the video of the same business on the same day (it reads as auto-posted). Keep them at least 2 days apart. With redesigns A, B, C, D and videos Mon A, Tue B, Thu C, Sat D, a pattern that works: carousels Mon C, Tue D, Wed A, Thu data, Fri B, Sat data, Sun data.
+Never post the carousel and the video of the same business on the same day (it reads as auto-posted). Keep them at least 2 days apart, and on the Instagram grid at least 6 posts apart. At most 1 video in any 3 grid posts. Four videos in a week of 11 can't meet that across the week boundary, so the Friday video's Instagram Reel stays off the profile grid (`"instagramGrid": false`; it still goes to the Reels tab, TikTok and YouTube). The pattern that meets every rule, with redesigns A, B, C, D and stats S:
+
+| Day | 12:30 video | 19:00 carousel |
+|---|---|---|
+| Mon | A | D |
+| Tue | | S |
+| Wed | B | C |
+| Thu | | S |
+| Fri | C (`"instagramGrid": false`) | A |
+| Sat | D | S |
+| Sun | | B |
 
 LinkedIn is paused (Graham, 7 Dec 2026) until posting moves to the Pryce Digital company page: no `linkedin` key in any schedule or captions. When it returns, it caps at 5 posts a week (more cuts reach). Raise video volume only when a new video format is added (see "Formats wanted" below), not by repeating the same video.
+
+## Grid variety (Graham, 8 Dec 2026)
+
+People scroll past what they think they've already seen, and the profile grid is a shop window. So no two posts in a row should look like the same template, while everything still reads as Pryce.
+- Plan the week's covers before writing: give every carousel `data.cover` (`layout`, `bg`, and for redesigns `mark`), following FORMATS.md "Covers". Use at least 4 different redesign layouts and all four backgrounds in a week, and both stat layouts when there are 2 or more stat posts.
+- Rotation: neighbours never share a layout or background, no layout twice within three posts, posts 3 or 4 apart never share a background, the same business never twice within 6 posts, and at most 1 video in any 3 posts. `engine/grid.py` checks all of this and draws the grid; the PR preview and Telegram batch show it too. It judges only design 2 posts not yet on Instagram; older posts count as neighbours.
+- Video covers: design 2 Reels get a designed cover (a solid band with a big "Website redesign" pill and the hook, over a dimmed screenshot of the problem block, never the logo or header). Set its band colour with `data.cover.bg` (ink, blue, paper, amber) and, if the hook beat's line doesn't work as a cover, `data.cover.text`. The grid check measures the rendered cover's colour, so pick the band to fit the rotation.
+- A good bg plan for the week above (posting order): pair/amber, stat/paper, video/ink, crop/blue, stat type/ink, tilt/amber, video/paper, stat/amber, type/blue. Then shift it each week.
+- Vary the phone crop on the cover: header, mid-page, booking card. Don't show the hero image on two covers in a row.
+- Match the layout to the story: `crop` when one line of the old site is the whole problem (a slogan, a photo menu), `pair` when the after is the selling point, `tilt` for booking flows, `type` when the hook is strong on its own, `phone` when the problem needs the page around it.
+- The banner, the type, the amber-for-problems and blue-for-fixes rule never change. That's what keeps it recognisably ours.
 
 ## Who we're talking to (outside audit, 8 Dec 2026)
 
@@ -40,7 +62,7 @@ An outside organic-social audit (Claude Doc "Pryce Digital: outside audit of sho
 - **Speak to the owner, not their customer.** The person we want to stop is the guesthouse, cabin park, café or trade owner. Lead every hook with what the owner is losing ("You're losing step-free bookings.", "Your website says you're closed when it rains.", "Dog owners book you on Booking.com, and you pay the commission."). The customer's moment (the stairs, the dog, the Saturday leak) is the second line, `hookSub` on a carousel and the rest of the first spoken line in a video.
 - **Money lines first.** Commission paid to Booking.com, calls going to the next result, emails that never turn into bookings: put the owner's loss in the first two seconds, not twelve seconds in.
 - **Typical, not named.** Captions call the before site "a typical guesthouse homepage" or "a typical roofer's homepage", never "this guesthouse's website", so nobody reads it as calling out a real business. This is not a disclaimer: still no "concept", "fictional" or "not a client project" wording anywhere.
-- **One palette.** Everything from the week of 14 Dec on is `"design": 2`. Never mix yellow (design 1) and blue posts in one week.
+- **One palette.** Everything from the week of 14 Dec on is `"design": 2`. Never mix yellow (design 1) and blue posts in one week. The four cover backgrounds (ink, blue, paper, amber) are all part of the one brand palette; vary them, see Grid variety.
 
 ## What works on short-form (research, Dec 2026)
 
@@ -82,7 +104,7 @@ The video for each redesign is a `story-video` (spec in `docs/FORMATS.md`), usin
 - Alt text says "the usual homepage" and "the redesign", never "old site", and slide 5's alt describes the side by side in its own words (never a copy of slide 2's).
 - Stat decks that end on "Save this": one slide must be something worth saving, such as a 3-step "check yours in 60 seconds" how-to, instead of a fourth way of saying the headline.
 - Cover `hook`: the owner's loss, 45 characters at most. `hookSub`: the kind of business plus the customer's moment, and it says website or homepage. Example: hook "You're losing step-free bookings.", hookSub "Guesthouses: guests ask one question. This homepage never answers it."
-- **At first glance it must be obvious the post is a website redesign** (Graham, 8 Dec 2026). Design 2 puts a "Website redesign · Before → After" banner on the cover and on the video's opening, and labels the phones "Old site" and "Redesign". Your words have to do the rest: `hookSub` names the kind of business and says website or homepage ("Guesthouses: guests ask one question. This homepage never answers it."), and the story video's hook line says it's a website within the first two seconds (see Story videos). Don't open with a line that could be about anything else.
+- **At first glance it must be obvious the post is a website redesign** (Graham, 8 Dec 2026). Design 2 puts a "Website redesign · Before → After" banner on the cover and on the video's opening, and labels the phones "The usual homepage" and "Redesign". Your words have to do the rest: `hookSub` names the kind of business and says website or homepage ("Guesthouses: guests ask one question. This homepage never answers it."), and the story video's hook line says it's a website within the first two seconds (see Story videos). Don't open with a line that could be about anything else.
 - Every new spec has `"design": 2` (see `docs/FORMATS.md`). A redesign carousel then has 6 slides and needs 6 alt texts, and needs `data.closeup` naming the before problem and after fix that make the most obvious picture when magnified.
 
 - The business is invented. Before using a name, web search it with "Australia" and the trade. If a real business uses it, pick another. Never use the name of any real hotel, restaurant, venue or trade business.
@@ -103,7 +125,8 @@ The video for each redesign is a `story-video` (spec in `docs/FORMATS.md`), usin
 - Every number comes from `data/lighthouse-2026.json`. The render fails if a number is not in it. Put the source line in `sources`.
 - Respect the caveats in `data/README.md`: lab test wording, medians, groups of 80 plus.
 - Good angles: one industry against the median, platform comparisons, the lab vs real-visitor gap, how many sites take over 4 or 10 seconds, best and worst industries, a state comparison, page weight.
-- One idea per post. With `"design": 2` the cover is `data.hook` on a full blue slide, with `data.coverStat` as the big number. The cover needs tension or a surprise aimed at owners ("We tested 12,621 small-business websites. Not one industry averaged a pass on Google's speed test."), never a bare average ("70 out of 100") or a question any blog could ask. Add one alt text for the cover.
+- One idea per post. With `"design": 2` the cover is `data.hook` with `data.coverStat` as the big number (`data.cover`: layout `number` or `type`, bg per the rotation). The cover needs tension or a surprise aimed at owners ("We tested 12,621 small-business websites. Not one industry averaged a pass on Google's speed test."), never a bare average ("70 out of 100") or a question any blog could ask. Add one alt text for the cover.
+- The cover's big number (`data.coverStat.value`) is the RESULT, never the sample size: "0" industries passed, "2 in 3" sites fell short, not "12,621" sites tested. Keep it short and whole so it reads as a thumbnail: no decimals ("63.1%" becomes "2 in 3", with the exact figure in the label). Only round to a fraction when it's honest, and say "nearly" or "over" in the label when it isn't exact. The render warns on decimals or long numbers.
 - Every percentage says "of what" ("63.1% of sites fell short of Google's accessibility mark", not "63.1% fell short"). Lead with the failing side when that's the story, and don't lead with a number where most sites passed.
 - Rankings people can find themselves in ("Where does yours rank?") get saved and shared: list every industry with 80 or more sites across the bar slides, and don't highlight one without saying why.
 - Last slide is `{ "type": "cta", "cta": "save" }`.

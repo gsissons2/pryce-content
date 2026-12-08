@@ -184,11 +184,25 @@ def send_post(bot: Bot, chat_id: str, post: dict) -> None:
         bot.call("sendMessage", {"chat_id": chat_id, "text": text})
 
 
+def send_grid(bot: Bot, chat_id: str, summary: dict) -> None:
+    """The Instagram grid these posts make, newest top left, with any cover-rotation problems."""
+    if not summary.get("grid"):
+        return
+    notes = summary.get("gridNotes") or []
+    cap = "How these posts sit on the Instagram grid (newest top left)."
+    cap += ("\n\nRepeats to fix:\n- " + "\n- ".join(notes)) if notes else " No two neighbours share a cover style."
+    try:
+        bot.call("sendPhoto", {"chat_id": chat_id, "photo": summary["grid"], "caption": cap[:1000]}, timeout=60)
+    except TelegramError as e:
+        print(f"::warning::grid not sent: {e}")
+
+
 def notify(bot: Bot, chat_id: str, pr: int, summary: dict, pr_url: str = "") -> int:
     posts = summary.get("posts", [])
     if not posts:
         return 0
     bot.call("sendMessage", {"chat_id": chat_id, "text": f"Batch to approve: {len(posts)} posts (PR #{pr})."})
+    send_grid(bot, chat_id, summary)
     for post in posts:
         send_post(bot, chat_id, post)
     failed = any(p.get("status") != "PASS" for p in posts)

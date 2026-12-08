@@ -47,12 +47,34 @@
     return `<div class="${cls("band")}">${head(num, total)}<div class="cta${share ? " shared" : ""}"><div class="t"><span class="kick mono">${esc(kicker)}</span><h2 class="mart" data-max-lines="${share ? 4 : 3}" style="font-size:${share ? 72 : 92}px">${esc(headline)}</h2><p class="sub" data-max-lines="2" style="font-size:38px">${esc(sub)}</p></div>
       <div class="card"><span class="mono">${esc(c.label)}</span><span class="u mart">${esc(c.url)}</span></div></div>${foot(footL, "prycedigital.com")}</div>`;
   }
+  // covers vary so the grid never repeats itself: data.cover = {layout, bg, mark}
+  //   layout: phone (straight phone, ringed problem) | tilt (big angled phone) | pair (usual and redesign phones, angled)
+  //           | crop (one huge crop of the problem, hook at the bottom) | type (big type, small phone peeking in)
+  //   bg: ink | blue | paper | amber. mark: which block of the usual homepage the cover shows (default: the Up close problem)
+  const COVER_LAYOUTS = ["phone", "tilt", "pair", "crop", "type"], COVER_BGS = ["ink", "blue", "paper", "amber"];
+  function coverOf(d) {
+    const c = d.cover || {}, layout = COVER_LAYOUTS.includes(c.layout) ? c.layout : "phone";
+    const bg = COVER_BGS.includes(c.bg) ? c.bg : (layout === "type" ? "blue" : "ink");
+    if (c.layout && !COVER_LAYOUTS.includes(c.layout)) (window.__checks || []).push({ level: "error", msg: `Unknown cover layout "${c.layout}" (use ${COVER_LAYOUTS.join(", ")})` });
+    if (c.bg && !COVER_BGS.includes(c.bg)) (window.__checks || []).push({ level: "error", msg: `Unknown cover bg "${c.bg}" (use ${COVER_BGS.join(", ")})` });
+    return { layout, bg, mark: c.mark || closeup(d).b.mark, amark: c.afterMark || closeup(d).a.mark };
+  }
+  function coverV2(d, total) {
+    const cv = coverOf(d), bgc = cv.bg === "blue" ? "band" : cv.bg === "ink" ? "" : cv.bg;
+    const hook = (extra, sub = true) => `<div class="hook2 ${extra}"><div class="rbanner"><span class="mart">Website redesign</span><span class="mono">Before → After</span></div><h1 class="mart" data-max-lines="${extra === "big" ? 4 : 3}">${keep(d.hook)}</h1>${sub && d.hookSub ? `<p class="sub" data-max-lines="2">${esc(d.hookSub)}</p>` : ""}</div>`;
+    const open = `<div class="${cls(`start cover-${cv.layout} ${bgc}`.trim())}">${head(1, total)}`;
+    if (cv.layout === "pair") return open + hook("", false) +
+      `<div class="pair"><div class="p b"><span class="chip b">The usual homepage</span>${phone("ph0", d.before.screen, 1.12)}</div><div class="p a"><span class="chip a">Redesign</span>${phone("ph1", d.after.screen, 1.12)}</div></div></div>`;
+    if (cv.layout === "crop") return open +
+      `<div class="covcrop"><span class="chip b">The usual homepage</span><div class="crop" id="cvc" style="--tone:var(--warn)"></div></div>` + hook("low") + `</div>`;
+    if (cv.layout === "type") return open + hook("big", false) +
+      `<div class="covph peek"><span class="chip b">The usual homepage</span>${phone("ph0", d.before.screen, 1.3)}</div></div>`;
+    return open + hook("") + `<div class="covph${cv.layout === "tilt" ? " tilt" : ""}"><span class="chip b">The usual homepage</span>${phone("ph0", d.before.screen, cv.layout === "tilt" ? 2.05 : 2)}</div></div>`;
+  }
   function redesignV2(d, i) {
     const total = 6;
     // order: 1 cover, 2 up close, 3 old site, 4 redesign, 5 side by side, 6 call to action
-    if (i === 1) return `<div class="${cls("start")}">${head(1, total)}
-      <div class="hook2"><div class="rbanner"><span class="mart">Website redesign</span><span class="mono">Before → After</span></div><h1 class="mart" data-max-lines="3">${keep(d.hook)}</h1><p class="sub" data-max-lines="2">${esc(d.hookSub)}</p></div>
-      <div class="covph"><span class="chip b">The usual homepage</span>${phone("ph0", d.before.screen, 2)}</div></div>`;
+    if (i === 1) return coverV2(d, total);
     if (i === 3 || i === 4) {
       const side = i === 3 ? d.before : d.after;
       return `<div class="${cls(i === 3 ? "warn" : "")}">${head(i, total)}<div class="mid">${phone("ph", side.screen, 1.1)}${callouts(i === 3 ? "The usual homepage · what’s wrong" : "Redesign · what changed", side.title, side.items)}</div>${foot(d.footLabel || "Website redesign", "Swipe →")}</div>`;
@@ -76,8 +98,8 @@
 
   // zoomed crop of one block of a phone screen, centred, clamped to the screen
   // cover: one big straight phone of the old site, scrolled so the problem block shows, ringed in amber
-  function placeCover(mark, checks) {
-    const ph = document.getElementById("ph0"); if (!ph) return;
+  function placeCover(mark, checks, id = "ph0", tone = "warn") {
+    const ph = document.getElementById(id); if (!ph) return;
     const scr = ph.querySelector(".scr"), inner = scr.firstElementChild, s = parseFloat(scr.dataset.s);
     const el = scr.querySelector(`[data-block="${CSS.escape(mark || "")}"]`);
     if (!el) { checks.push({ level: "error", msg: `Cover: no block "${mark}" in the before screen` }); return; }
@@ -94,13 +116,21 @@
       bar.innerHTML = `<span style="font:600 ${17 * s}px/1 Inter,sans-serif;position:absolute;left:${42 * s}px;top:${18 * s}px;color:${getComputedStyle(inner.firstElementChild).color}">9:41</span>`;
       scr.appendChild(bar);
     }
-    const ring = document.createElement("div"); ring.className = "covring";
+    const ring = document.createElement("div"); ring.className = `covring ${tone}`;
     ring.style.left = `${r.left - sr.left - 12}px`; ring.style.top = `${(top - dy) * s - 12}px`;
     ring.style.width = `${r.width + 24}px`; ring.style.height = `${Math.min(h * s + 24, 1350 - sr.top - (top - dy) * s - 20)}px`;
     scr.appendChild(ring);
   }
-  function placeCrops(cropMap, d, checks) {
-    if (cropMap.__cover) { placeCover(cropMap.__cover.mark, checks); return; }
+  function placeCrops(cropMap, d, checks, budget = 680) {
+    if (cropMap.__cover) {
+      const cv = cropMap.__cover;
+      if (cv.layout === "crop") { placeCrops({ cvc: { screen: "before", mark: cv.mark } }, d, checks, 560); return; }
+      placeCover(cv.mark, checks);
+      if (cv.layout === "pair") placeCover(cv.amark, checks, "ph1", "acc");
+      // angles go on after measuring, so the scroll and ring maths stay in flat screen space
+      document.querySelectorAll(".cover-tilt .covph, .cover-type .covph, .cover-pair .p").forEach(el => el.classList.add("angled"));
+      return;
+    }
     const jobs = [];
     for (const [id, c] of Object.entries(cropMap)) {
       const box = document.getElementById(id); if (!box) continue;
@@ -116,7 +146,6 @@
       jobs.push({ box, inner, bw, x: x0, y: y0, w: x1 - x0, h: y1 - y0 });
     }
     // each window shows exactly its block, as wide as the panel; if both won't fit, shrink both evenly
-    const budget = 680;
     for (const j of jobs) j.k = Math.min(j.bw / j.w, 2.6);
     const sum = jobs.reduce((t, j) => t + j.h * j.k, 0), f = Math.min(1, budget / Math.max(sum, 1));
     for (const j of jobs) {
@@ -154,7 +183,7 @@
         return {};
       },
       crops(d, i, spec) {
-        if (isV2(spec) && i === 1) return { __cover: { mark: closeup(d).b.mark } };
+        if (isV2(spec) && i === 1) return { __cover: coverOf(d) };
         if (!isV2(spec) || i !== 2) return {};
         const c = closeup(d);
         return { cb: { screen: "before", mark: c.b.mark }, ca: { screen: "after", mark: c.a.mark } };
@@ -219,7 +248,18 @@
   const hookPx = t => { const n = String(t).length; return n <= 22 ? 128 : n <= 34 ? 112 : n <= 48 ? 96 : 84; };
   function statV2(d, i) {
     const off = statCover(d) ? 1 : 0, total = d.slides.length + off;
-    if (off && i === 1) return `<div class="${cls("band")}">${head(1, total)}
+    const cbg = (d.cover || {}).bg || "blue";
+    const clayout = (d.cover || {}).layout || "number";
+    if (off && i === 1 && d.coverStat && (/\d\.\d/.test(String(d.coverStat.value)) || String(d.coverStat.value).length > 6))
+      (window.__checks || []).push({ level: "warn", msg: `Cover number "${d.coverStat.value}" is hard to read as a grid thumbnail: use the result as a short whole number or "2 in 3" (never the sample size or a decimal)` });
+    if (!["number", "type"].includes(clayout)) (window.__checks || []).push({ level: "error", msg: `Unknown stat cover layout "${clayout}" (use number or type)` });
+    // type: the question huge, the study's number as a strip at the foot of the slide
+    if (off && i === 1 && clayout === "type") return `<div class="${cls(`${cbg === "blue" ? "band" : cbg === "ink" ? "" : cbg} stype`)}">${head(1, total)}
+      <div style="display:flex;flex-direction:column;gap:40px;margin-top:110px"><span class="kick mono" style="font-size:26px">${esc(d.coverKicker || "From our study")}</span>
+      <h1 class="mart" data-max-lines="5" style="font-size:${Math.min(hookPx(d.hook) + 16, 132)}px;line-height:.92;letter-spacing:-.05em">${keep(d.hook)}</h1></div>
+      ${d.coverStat ? `<div class="sstrip"><span class="mart" data-max-lines="1">${esc(d.coverStat.value)}</span><span class="mono" data-max-lines="2">${esc(d.coverStat.label || "")}</span></div>` : ""}
+      ${foot(d.footer || "", "Swipe →")}</div>`;
+    if (off && i === 1) return `<div class="${cls(cbg === "blue" ? "band" : cbg === "ink" ? "" : cbg)}">${head(1, total)}
       <div style="display:flex;flex-direction:column;gap:44px"><span class="kick mono" style="font-size:26px">${esc(d.coverKicker || "From our study")}</span>
       ${d.coverStat ? `<div style="display:flex;flex-direction:column;gap:40px"><span class="mart" data-max-lines="1" style="font-size:${big(d.coverStat.value, 230)}px;line-height:.85;letter-spacing:-.05em;white-space:nowrap">${esc(d.coverStat.value)}</span><span class="mono" data-max-lines="2" style="font-size:26px;letter-spacing:.12em;line-height:1.3;color:var(--soft)">${esc(d.coverStat.label || "")}</span></div>` : ""}
       <h1 class="mart" data-max-lines="5" style="font-size:${d.coverStat ? Math.min(hookPx(d.hook), 84) : hookPx(d.hook)}px;line-height:.94;letter-spacing:-.05em">${keep(d.hook)}</h1>
@@ -249,7 +289,7 @@
   }
 
   window.FORMATS = FORMATS;
-  window.KIT = { phone, placeMarkers, placeCrops, isV2, runChecks, waitImages, checkFonts, esc, CTA, LABEL };
+  window.KIT = { COVER_LAYOUTS, COVER_BGS, phone, placeMarkers, placeCrops, isV2, runChecks, waitImages, checkFonts, esc, CTA, LABEL };
 
   // ---------- markers ----------
   function placeMarkers(markMap, checks) {
@@ -323,7 +363,7 @@
     const hb = slide.querySelector(".hook");
     if (hb && hb.getBoundingClientRect().bottom > 760) checks.push({ level: "error", msg: "Hook text is too tall, phone would be hidden" });
     const h2b = slide.querySelector(".hook2");
-    if (h2b && h2b.getBoundingClientRect().bottom > 660) checks.push({ level: "error", msg: "Hook text is too tall, it would cover the phones" });
+    if (h2b && !h2b.classList.contains("low") && !h2b.classList.contains("big") && h2b.getBoundingClientRect().bottom > 660) checks.push({ level: "error", msg: "Hook text is too tall, it would cover the phones" });
     // No "concept / not a client project" label any more (Graham, 8 Dec 2026).
   }
 

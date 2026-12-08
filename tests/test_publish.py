@@ -1018,3 +1018,41 @@ def test_weekly_review_report():
     text = review.report(rows, 7)
     assert "Best: a on tiktok" in text and "variant A" in text and "variant B" in text
     assert review.report([], 7).startswith("No posts")
+
+
+def test_grid_rotation_rules():
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "engine"))
+    import grid
+
+    def spec(i, fmt="redesign-carousel", layout=None, bg=None):
+        d = {"id": f"p{i}", "format": fmt, "design": 2, "schedule": {"instagram": f"2026-12-{10 + i}T12:00:00+11:00"}, "data": {}}
+        if layout or bg:
+            d["data"]["cover"] = {k: v for k, v in {"layout": layout, "bg": bg}.items() if v}
+        return d
+
+    good = [spec(1, layout="type", bg="blue"), spec(2, "stat-carousel", bg="paper"), spec(3, "story-video"),
+            spec(4, layout="pair", bg="amber"), spec(5, layout="crop", bg="ink")]
+    assert grid.rotation_problems(good) == []
+    assert grid.cover_style(spec(9, "story-video")) == ("video", "ink")
+    assert grid.cover_style(spec(9, layout="type")) == ("type", "blue")
+    bad = [spec(1, layout="phone", bg="ink"), spec(2, layout="phone", bg="ink")]
+    msgs = grid.rotation_problems(bad)
+    assert any("same cover layout" in m for m in msgs) and any("same background" in m for m in msgs)
+    stacked = [spec(1, layout="type", bg="blue"), spec(2, layout="crop", bg="paper"), spec(3, layout="pair", bg="amber"),
+               spec(4, layout="tilt", bg="blue")]
+    assert any("on top of each other" in m for m in grid.rotation_problems(stacked))
+    assert [s["id"] for s in grid.grid_order(good)][0] == "p5"  # newest first, like the app
+    four = [spec(1, layout="type", bg="blue"), spec(2, layout="crop", bg="paper"), spec(3, layout="pair", bg="amber"),
+            spec(4, layout="tilt", bg="ink"), spec(5, layout="phone", bg="blue")]
+    assert any("4 posts apart" in m for m in grid.rotation_problems(four))
+    two_videos = [spec(1, "story-video"), spec(2, layout="crop", bg="paper"), spec(3, "story-video")]
+    assert any("two videos" in m for m in grid.rotation_problems(two_videos))
+    off = dict(spec(3, "story-video"), instagramGrid=False)
+    assert not any("two videos" in m for m in grid.rotation_problems([spec(1, "story-video"), spec(2, layout="crop", bg="paper"), off]))
+    a, b = spec(1, layout="type", bg="blue"), spec(4, "story-video")
+    a["data"]["business"] = b["data"]["business"] = "Tidewhistle Cabins"
+    msgs = grid.rotation_problems([a, spec(2, layout="crop", bg="paper"), spec(3, layout="pair", bg="amber"), b])
+    assert any("same business within 6" in m for m in msgs)
+    old = dict(spec(1, layout="phone", bg="ink"), design=1)
+    assert grid.rotation_problems([old, dict(spec(2, layout="phone", bg="ink"), design=1)]) == []  # older posts aren't judged

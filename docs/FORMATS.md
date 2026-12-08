@@ -4,8 +4,38 @@
 
 Put `"design": 2` at the top level of every new carousel and story-video spec. Specs without it render in the old yellow look, so posts already approved don't change. Design 2 uses the brand blue (Pantone 2905 C, `#8DC8E8`), amber for problems, and full blue slides for the moments that matter. Never mix design 1 and design 2 posts in the same week.
 
+### Covers: vary them (Graham, 8 Dec 2026)
+
+Every post shouldn't look like the same template, or people think they've seen it and nothing catches the eye on the profile grid. The cover (slide 1, the grid tile) has a layout and a background, set per spec in `data.cover`:
+
+| `layout` (redesign) | What it is |
+|---|---|
+| `phone` (default) | Hook on top, one big straight phone of the usual homepage, problem ringed |
+| `tilt` | Hook on top, a bigger phone angled about 8°, bleeding off the bottom |
+| `pair` | Hook on top, the usual homepage and the redesign side by side, both angled, problem and fix ringed |
+| `crop` | One huge crop of the problem block up top, hook at the bottom (the grid's text sits low for once) |
+| `type` | The hook very big, a small phone peeking in from the bottom right (blue by default) |
+
+Stat covers take `layout` `number` (default: the big number, then the hook) or `type` (the hook very big, the number in a strip at the foot).
+
+`bg`: `ink` (black, the default), `blue` (Pantone 2905 C), `paper` (warm off-white `#F4F1EA`), `amber` (`#F5B841`, the brand's warning colour; ink text, ink rings). All four are brand colours, so a week still reads as Pryce. Stat covers default to `blue`.
+
+`mark`: which block of the usual homepage the cover shows (header, mid-page, booking card...), default the Up close problem. Vary it too.
+
+Rotation rules (checked by `python engine/grid.py <specs> --render`, and shown in every PR preview and Telegram batch as a mock Instagram grid):
+- Neighbouring Instagram posts never share a cover layout or a background.
+- No layout repeats within any three posts in a row.
+- Posts three apart sit on top of each other in the 3-column grid, so they never share a background either.
+- Posts 4 apart never share a background; the same business never twice within 6 posts; at most 1 video in any 3 posts; a business's carousel and video at least 2 days apart.
+- Video covers count as layout `video`; their background is measured from the rendered cover (each pixel votes for the nearest brand colour, anything dark is ink).
+- `"instagramGrid": false` on a story-video keeps its Reel off the profile grid (Reels tab only); the grid check then ignores it.
+
+Design 2 story videos get a designed Reel cover (`cover.jpg`, used as the Instagram cover): a solid band (`data.cover.bg`, default ink) with a big "Website redesign" pill and the hook beat's line (or `data.cover.text`), over a dimmed screenshot of the `closeup.before` block, ringed in amber. The logo and header stay hidden under the band.
+
+Stat covers: `data.coverStat.value` is the result, short and whole ("0", "2 in 3"), never the sample size or a decimal; the render warns otherwise.
+
 `redesign-carousel` with design 2 has **6 slides**, so it needs 6 `alt` texts:
-1. Cover: a full-width "Website redesign · Before → After" banner, the owner-facing `hook` (45 characters at most, 3 lines at 78 px), `hookSub` (the customer moment, 2 lines), and one big straight phone of the old site at 2x, scrolled to the problem block from `closeup.before` and ringed in amber so it can be read in the feed.
+1. Cover: a full-width "Website redesign · Before → After" banner, the owner-facing `hook` (45 characters at most, 3 lines at 78 px), `hookSub` (the customer moment, 2 lines; the `pair` and `type` layouts leave it out, so the hook must work alone), and the layout and background from `data.cover` (above).
 2. Up close: the before and after blocks from `data.closeup`, magnified, as a pull quote. `data.closeup: { "before": <index of a before item>, "after": <index of the after item that fixes it>, "title": "headline" }` (indexes count from 0, the item must have a `mark`). Pick the pair where the difference is obvious at a glance. Required: without it the render warns.
 3. Old site: phone with amber numbered markers and the problems.
 4. Redesign: phone with blue numbered markers and the fixes.
@@ -14,7 +44,7 @@ Put `"design": 2` at the top level of every new carousel and story-video spec. S
 
 Call-to-action presets (`data.cta`, or a `{ "type": "cta", "cta": ... }` stat slide): `bio` ("Free homepage review", link in bio, the default for redesigns), `save` ("Save this. Check your site tonight.", the default for stat posts), `comment` ("Comment AUDIT.", only once the comment replies are switched on, see docs/COMMENTS.md), `review` (shows prycedigital.com/book, for LinkedIn only), or an object `{kicker, headline, sub, label, url}` for a one-off such as "Send this to a roofer whose number you can't tap." Instagram and TikTok can't open a link in a post, so never end those on a bare URL.
 
-`stat-carousel` with design 2 gets a **cover slide** from `data.hook` on a full blue slide, so it has one more slide (and alt text) than `data.slides`. Optional `data.coverStat: {value, label}` puts a big number above the hook (use it), `data.coverKicker` (default "From our study"), `data.hookSub`. The cover must carry tension or a surprise, never an average on its own ("Not one industry averaged a pass on Google's speed test", not "Whose websites score best?"). A `percent` slide becomes a grid of 100 squares. The first `statement` without `facts` goes on a full blue slide. The call to action is blue unless the slide before it is.
+`stat-carousel` with design 2 gets a **cover slide** from `data.hook` (blue unless `data.cover.bg` says otherwise), so it has one more slide (and alt text) than `data.slides`. Optional `data.coverStat: {value, label}` puts a big number above the hook (use it), `data.coverKicker` (default "From our study"), `data.hookSub`. The cover must carry tension or a surprise, never an average on its own ("Not one industry averaged a pass on Google's speed test", not "Whose websites score best?"). A `percent` slide becomes a grid of 100 squares. The first `statement` without `facts` goes on a full blue slide. The call to action is blue unless the slide before it is.
 
 `story-video` with design 2:
 - Opens cold: 0 to 0.8 s the redesign, pushing in on the `closeup.after` block; then a hard cut (with a low hit on the sound) to the old site's `closeup.before` block, struck through in red with `data.strikeText` (default "This version loses the booking."). Story videos have no items, so give `closeup` as block ids: `{ "before": "facilities", "after": "dogs" }`. The hook beat lasts at least 2.4 s.
