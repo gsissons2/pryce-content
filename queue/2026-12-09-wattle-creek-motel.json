@@ -95,7 +95,7 @@
   "share": "Send this to a motel owner whose booking page starts from scratch.",
   "footLabel": "Website redesign",
   "cover": {
-   "layout": "crop",
+   "layout": "tilt",
    "bg": "blue",
    "mark": "engine-card"
   }

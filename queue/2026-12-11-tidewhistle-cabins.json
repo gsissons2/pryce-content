@@ -105,7 +105,7 @@
   "share": "Send this to a cabin park owner who gets the dog question.",
   "footLabel": "Website redesign",
   "cover": {
-   "layout": "tilt",
+   "layout": "pair",
    "bg": "amber",
    "mark": "facilities"
   },

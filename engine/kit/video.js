@@ -65,7 +65,7 @@
       ttl("at", "After", d.after.title) + d.after.items.map((it, i) => cap(`a${i}`, i + 1, it)).join("") +
       `<div class="ph" id="phwrap" style="margin-left:${-BW / 2}px;width:${BW}px"><div style="position:relative">
          <div id="lb" style="position:relative;z-index:1">${window.KIT.phone("phb", d.before.screen, S)}</div>
-         <div id="la" style="position:absolute;left:0;top:0;z-index:2">${window.KIT.phone("pha", d.after.screen, S)}</div>
+         <div id="la" style="position:absolute;left:0;top:0;z-index:2${v2 ? ";backface-visibility:hidden;-webkit-backface-visibility:hidden;transform:rotateY(180deg)" : ""}">${window.KIT.phone("pha", d.after.screen, S)}</div>
          <div class="wipe" id="wipe"></div></div></div>` +
       `<div class="end"><div style="display:flex;flex-direction:column;gap:28px"><span class="kick mono" style="font-size:30px">${esc(c.kicker)}</span><h2 class="is" data-max-lines="3">${esc(c.headline)}</h2><p class="sub" data-max-lines="2">${esc(c.sub)}</p></div>
          <div class="card"><span class="mono">${esc(c.label)}</span><span class="u bs">${esc(c.url)}</span></div></div></div>`;
@@ -137,10 +137,10 @@
     const caps = d.beats.map((b, i) => b.show === "end" && !v2 ? "" :
       `<div class="scap${b.show === "hook" ? " shook" : ""}" data-b="${i}">${tag(b)}<span class="${b.show === "hook" ? "bs" : "is"}" data-max-lines="3">${esc(b.text || "")}</span></div>`).join("");
     const html = shell(v2 ? "Website redesign" : LABEL) + caps +
-      `<div id="win" style="position:absolute;left:0;right:0;top:${CAM.winTop}px;height:${CAM.winH}px;overflow:hidden${v2 ? `;-webkit-mask-image:linear-gradient(to bottom,#000 ${CAM.safeMaxY + 60 - CAM.winTop}px,transparent ${CAM.safeMaxY + 200 - CAM.winTop}px)` : ""}">
-       <div id="cam" style="position:absolute;left:0;top:0;width:${PW}px;height:${PH}px;transform-origin:0 0">
-         <div id="lb" style="position:absolute;left:0;top:0;z-index:1">${window.KIT.phone("phb", d.before.screen, S)}</div>
-         <div id="la" style="position:absolute;left:0;top:0;z-index:2">${window.KIT.phone("pha", d.after.screen, S)}</div>
+      `<div id="win" style="position:absolute;left:0;right:0;top:${CAM.winTop}px;height:${CAM.winH}px;overflow:hidden${v2 ? ";perspective:2400px;perspective-origin:50% 42%" : ""}${v2 ? `;-webkit-mask-image:linear-gradient(to bottom,#000 ${CAM.safeMaxY + 60 - CAM.winTop}px,transparent ${CAM.safeMaxY + 200 - CAM.winTop}px)` : ""}">
+       <div id="cam" style="position:absolute;left:0;top:0;width:${PW}px;height:${PH}px;transform-origin:0 0${v2 ? ";transform-style:preserve-3d" : ""}">
+         <div id="lb" style="position:absolute;left:0;top:0;z-index:1${v2 ? ";backface-visibility:hidden;-webkit-backface-visibility:hidden" : ""}">${window.KIT.phone("phb", d.before.screen, S)}</div>
+         <div id="la" style="position:absolute;left:0;top:0;z-index:2${v2 ? ";backface-visibility:hidden;-webkit-backface-visibility:hidden;transform:rotateY(180deg)" : ""}">${window.KIT.phone("pha", d.after.screen, S)}</div>
          <div class="wipe" id="wipe"></div>
        </div><div id="tap"><i></i></div></div>` +
       (v2 ? `<div id="vcover" class="bg-${esc(((d.cover || {}).bg) || "ink")}"><div class="vband"><span class="vpill is it">Website redesign</span><span class="vhook bs" data-max-lines="3">${esc((d.cover || {}).text || (d.beats[0] || {}).text || "")}</span></div><div class="vring"></div></div>` : "") +
@@ -186,6 +186,8 @@
   function storyMeasure(d, checks) {
     // focus rectangles in phone-local px (camera at identity), one per beat
     const cam = document.getElementById("cam"); cam.style.transform = "none";
+    // measure the after phone face-on (design 2 keeps it turned over until the flip)
+    const laEl = document.getElementById("la"), laT = laEl.style.transform; laEl.style.transform = "none";
     const cr = cam.getBoundingClientRect();
     const one = (side, mark, i, k) => {
       const ph = document.getElementById(side === "before" ? "phb" : "pha");
@@ -213,7 +215,7 @@
     }
     // a tap can land on its own block ("tap": "book"), e.g. the button inside the focused card
     TL.tapAt = d.beats.map((b, i) => typeof b.tap === "string" && (b.show === "before" || b.show === "after") ? one(b.show, b.tap, null) : null);
-    return d.beats.map((b, i) => {
+    const out = d.beats.map((b, i) => {
       if (!b.focus || (b.show !== "before" && b.show !== "after")) return null;
       if (Array.isArray(b.focus)) {
         // a quick montage: several blocks flash in turn, camera frames them all
@@ -225,6 +227,8 @@
       }
       return one(b.show, b.focus, i, 0);
     });
+    laEl.style.transform = laT;
+    return out;
   }
   function camOn(f, z) {
     const { PW, PH } = TL;
@@ -286,14 +290,36 @@
       tx = px - (px - tx) * k; ty = py - (py - ty) * k; z *= k;
     }
     const endP = b.show === "end" && !TL.v2 ? prog(t, a, a + 0.6) : 0;
-    const cam = q("#cam"); cam.style.transform = `translate(${tx}px,${ty + endP * 300}px) scale(${z})`;
-    cam.style.opacity = TL.v2 && b.show === "end" ? 1 - 0.62 * prog(t, a, a + 0.4) : 1 - endP;
-    // before / after: the after phone wipes in at the first "after" beat
     const firstAfter = d.beats.findIndex(x => x.show === "after");
-    let w = firstAfter < 0 ? 0 : prog(t, T[firstAfter][0], T[firstAfter][0] + 0.45);
-    if (inAfterOpen) w = 1;
-    q("#la").style.clipPath = `inset(0 ${(100 - w * 100).toFixed(2)}% 0 0)`;
-    const wipe = q("#wipe"); wipe.style.opacity = w > 0 && w < 1 && !inAfterOpen ? 1 : 0; wipe.style.left = `${w * TL.PW - 3}px`;
+    const cam = q("#cam");
+    if (TL.v2) {
+      // design 2 moves the phone in 3D (Graham 8 Dec: videos were a zoom on a flat screen). The phone holds a slight,
+      // drifting angle like a hand-held product shot, and turns over to show the redesign: the old site is on the
+      // front, the new one on the back (#la is pre-turned 180 degrees), so the before/after change is one physical move.
+      const fa = firstAfter < 0 ? Infinity : T[firstAfter][0];
+      const fp = inAfterOpen ? 1 : ease(clamp((t - fa + 0.05) / 0.7));
+      const tapCalm = b.tap ? 1 - 0.75 * prog(t, a, a + 0.3) : 1;
+      let yaw, pitch;
+      if (inAfterOpen) { yaw = -9 + 6 * ease(t / OPEN_AFTER); pitch = 6; }
+      else if (b.show === "hook") { yaw = -16 + 9 * ease(clamp(lt / Math.max(0.6, bEnd - a))); pitch = 9 - 3 * ease(clamp(lt / 1.2)); }
+      else if (b.show === "end") { yaw = 12 * ease(prog(t, a, a + 0.8)); pitch = 7 * ease(prog(t, a, a + 0.8)); }
+      else { const dir = b.show === "after" ? 1 : -1; yaw = dir * (7 - 4 * clamp(lt / 2)) * tapCalm + 1.5 * Math.sin(t * 1.3); pitch = (4 + 1.2 * Math.sin(t * 0.9)) * tapCalm; }
+      const turn = 180 * fp, mid = Math.sin(Math.PI * fp);
+      const zz = z * (1 - 0.42 * mid), px = TL.PW / 2, py = (CAM.winH * 0.42 - ty) / z;
+      const ttx = tx + (z - zz) * (540 - tx) / z, tty = ty + (z - zz) * (CAM.winH * 0.42 - ty) / z;
+      cam.style.transform = `translate(${ttx}px,${tty}px) scale(${zz}) translate(${px}px,${py}px) rotateX(${pitch}deg) rotateY(${turn + yaw}deg) translate(${-px}px,${-py}px)`;
+      const dim = b.show === "end" ? 1 - 0.62 * prog(t, a, a + 0.4) : 1;
+      q("#lb").style.opacity = dim; q("#la").style.opacity = dim; cam.style.opacity = 1;
+      q("#la").style.clipPath = "none"; q("#wipe").style.opacity = 0;
+    } else {
+      cam.style.transform = `translate(${tx}px,${ty + endP * 300}px) scale(${z})`;
+      cam.style.opacity = 1 - endP;
+      // before / after: the after phone wipes in at the first "after" beat
+      let w = firstAfter < 0 ? 0 : prog(t, T[firstAfter][0], T[firstAfter][0] + 0.45);
+      if (inAfterOpen) w = 1;
+      q("#la").style.clipPath = `inset(0 ${(100 - w * 100).toFixed(2)}% 0 0)`;
+      const wipe = q("#wipe"); wipe.style.opacity = w > 0 && w < 1 && !inAfterOpen ? 1 : 0; wipe.style.left = `${w * TL.PW - 3}px`;
+    }
     // focus ring on this beat's block
     const nRing = Array.isArray(b.focus) ? b.focus.length : 1, slot = (bEnd - a - 0.25) / nRing;
     document.querySelectorAll("#v .fring").forEach(r => {

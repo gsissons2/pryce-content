@@ -122,10 +122,10 @@
     ring.style.width = `${r.width + 24}px`; ring.style.height = `${Math.min(h * s + 24, 1350 - sr.top - (top - dy) * s - 20)}px`;
     scr.appendChild(ring);
   }
-  function placeCrops(cropMap, d, checks, budget = 680) {
+  function placeCrops(cropMap, d, checks, budget = 600) {
     if (cropMap.__cover) {
       const cv = cropMap.__cover;
-      if (cv.layout === "crop") { placeCrops({ cvc: { screen: "before", mark: cv.mark } }, d, checks, 560); return; }
+      if (cv.layout === "crop") { placeCrops({ cvc: { screen: "before", mark: cv.mark } }, d, checks, 430); return; }
       placeCover(cv.mark, checks);
       if (cv.layout === "pair") placeCover(cv.amark, checks, "ph1", "acc");
       // Cover phones are posed in 3D: render.py photographs the flat screen, renders a real phone at this pose
@@ -151,13 +151,18 @@
       const y0 = Math.max(0, r.top - sr.top - 8), y1 = Math.min(844, r.bottom - sr.top + 8);
       jobs.push({ box, inner, bw, x: x0, y: y0, w: x1 - x0, h: y1 - y0 });
     }
-    // each window shows exactly its block, as wide as the panel; if both won't fit, shrink both evenly
+    // every window is the full panel width (Graham 8 Dec: narrow crops looked odd). Each shows its block as large as
+    // the height budget allows; when that means zooming out, the window takes in more of the screen around the block
+    // instead of shrinking, and if the screen runs out of width the window crops top and bottom around the block.
     for (const j of jobs) j.k = Math.min(j.bw / j.w, 2.6);
     const sum = jobs.reduce((t, j) => t + j.h * j.k, 0), f = Math.min(1, budget / Math.max(sum, 1));
     for (const j of jobs) {
-      const k = j.k * f, W = Math.round(j.w * k), H = Math.round(j.h * k);
+      // the whole block always shows (the problem must be readable); the window widens to as much of the screen
+      // as the panel width allows, so a zoomed-out crop is wide rather than a narrow sliver
+      const k = j.k * f, W = Math.round(Math.min(j.bw, 390 * k)), H = Math.round(j.h * k);
+      const vw = W / k, cx = j.x + j.w / 2, x = Math.min(Math.max(0, cx - vw / 2), 390 - vw);
       j.box.style.width = `${W}px`; j.box.style.height = `${H}px`;
-      j.inner.style.transform = `translate(${-j.x * k}px,${-j.y * k}px) scale(${k})`;
+      j.inner.style.transform = `translate(${-x * k}px,${-j.y * k}px) scale(${k})`;
     }
   }
 

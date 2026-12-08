@@ -79,5 +79,13 @@
     ]
    ]
   }
+ ],
+ "browser": {
+  "url": "southgateplumbing.com.au",
+  "tone": "light"
+ },
+ "clutter": [
+  "cookie",
+  "chat"
  ]
 }

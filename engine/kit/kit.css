@@ -207,3 +207,7 @@ p,h1,h2,span,div{font-kerning:normal}
 .v2.stype .sstrip .mono{font-size:26px;line-height:1.25}
 .mring{position:absolute;z-index:30;border:5px solid var(--acc);border-radius:14px;pointer-events:none;box-shadow:0 0 0 2px rgba(11,11,11,.25)}
 .v2.warn .mring{border-color:var(--warn)}
+/* layout pass (Graham 8 Dec: some layouts odd): Up close sits in the middle of the slide, not hard under the header;
+   the crop cover keeps its picture clear of the hook */
+.v2 .close{margin:auto 0}
+.v2.amber .chip.a{background:#F4F1EA;color:#0B0B0B}
