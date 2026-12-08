@@ -39,7 +39,7 @@ p,h1,h2,span,div{font-kerning:normal}
 .mid{display:flex;align-items:center;gap:48px}
 .col{flex:1;min-width:0;display:flex;flex-direction:column;gap:36px}
 .col-h{display:flex;flex-direction:column;gap:18px}
-.col-h h2{font-size:68px;line-height:.98}
+.col-h h2{font-size:76px;line-height:.96}
 .list{display:flex;flex-direction:column}
 .item{display:flex;gap:20px;align-items:flex-start;padding:24px 0;border-top:1px solid var(--rule)}
 .item:last-child{border-bottom:1px solid var(--rule)}
@@ -193,3 +193,15 @@ p,h1,h2,span,div{font-kerning:normal}
    chunky mono headlines is the house style of AI-made posts). Mono stays only for small UI-like labels. */
 .v2 .kick.mono{font-family:Geist,system-ui,sans-serif;text-transform:none;letter-spacing:-.01em;font-weight:600;font-size:30px;line-height:1.15}
 .v2 .hook .kick.mono,.v2 .cta .kick.mono{font-size:32px}
+/* three type styles only (outside audit, 8 Dec, on Pairing 1): no tracked mono caps anywhere in design 2. Small labels
+   are plain Geist in sentence case; page numbers and the "Swipe" footer are gone (the most templated thing left). */
+.v2 .mono,.v2 .chip{font-family:Geist,system-ui,sans-serif!important;text-transform:none!important;letter-spacing:-.005em!important;font-weight:600!important}
+.v2 .s-head span:last-child{visibility:hidden}
+.v2 .s-head{font-size:26px}
+.v2 .s-rule,.v2 .s-foot-row span:last-child{visibility:hidden}
+/* the footer keeps only its left note (on stat posts that is the source), small and plain */
+.v2 .s-foot-row{font-size:24px}
+.v2 .chip{font-size:24px!important}
+.v2 .rbanner .mono{font-size:26px}
+.v2 .card .mono{font-size:26px}
+.v2.stype .sstrip .mono{font-size:26px;line-height:1.25}

@@ -149,13 +149,13 @@
          <div class="card"><span class="mono">${esc(c.label)}</span><span class="u bs">${esc(c.url)}</span></div></div></div>` +
       `<style>
         #v .scap{position:absolute;left:72px;right:72px;top:210px;opacity:0}
-        #v .scap span{display:block;font-size:96px;line-height:1}
+        #v .scap span{display:block;font-size:112px;line-height:.98}
         #v .scap.shook span{font-size:132px;line-height:.94}
         ${v2 ? `#v .scap{top:280px}
         #v .scap.shook span{font-size:112px}
-        #v #endpill{position:absolute;left:120px;right:120px;top:1130px;z-index:90;opacity:0;background:#0B0B0B;border:3px solid var(--acc);border-radius:26px;padding:30px 36px;display:flex;flex-direction:column;gap:14px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
-        #v #endpill .mono{font-size:24px;letter-spacing:.16em;color:#F4F1EA;font-weight:600}
-        #v #endpill .bs{font-size:66px;line-height:.95;color:var(--acc);white-space:nowrap}
+        #v #endpill{position:absolute;left:120px;right:120px;top:1130px;z-index:90;opacity:0;background:var(--acc);color:#0B0B0B;border:0;border-radius:26px;padding:30px 36px;display:flex;flex-direction:column;gap:14px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+        #v #endpill .mono{font-size:30px;color:#0B0B0B}
+        #v #endpill .bs{font-size:84px;line-height:.92;color:#0B0B0B;white-space:nowrap}
         #v #strike{position:absolute;left:0;top:0;width:0;height:0;z-index:85;opacity:0}
         #v #vcover{position:absolute;inset:0;z-index:95;display:none;pointer-events:none}
         #v #vcover .vband{position:absolute;left:0;right:0;top:0;height:1000px;z-index:2;background:#0B0B0B;display:flex;flex-direction:column;justify-content:flex-end;gap:40px;padding:0 72px 64px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
@@ -168,6 +168,7 @@
         #v #strike i{position:absolute;left:0;top:-5px;height:10px;width:0;background:#FF5C5C;border-radius:5px;box-shadow:0 4px 18px rgba(0,0,0,.4)}
         #v #strike span{position:absolute;left:0;top:34px;white-space:nowrap;font-size:40px;font-weight:600;letter-spacing:-.02em;color:#fff;background:#FF5C5C;padding:12px 20px;border-radius:12px}` : ""}
         #v .scap em{display:block;font-style:normal;font-size:28px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:22px;color:#8A867D}
+        ${v2 ? `#v .scap em{font-size:34px;margin-bottom:18px}#v .scap em.rd{font-size:34px}#v .vh{font-size:30px}` : ""}
         #v .scap em.after{color:var(--acc)}
         #v .scap em.before{color:${v2 ? "var(--warn)" : "#8A867D"}}
         #v .scap em.rd{display:inline-block;background:var(--acc);color:#0B0B0B;font-weight:600;font-size:32px;letter-spacing:.12em;padding:18px 26px;border-radius:14px;margin-bottom:30px}
