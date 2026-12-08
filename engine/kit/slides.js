@@ -128,8 +128,13 @@
       if (cv.layout === "crop") { placeCrops({ cvc: { screen: "before", mark: cv.mark } }, d, checks, 560); return; }
       placeCover(cv.mark, checks);
       if (cv.layout === "pair") placeCover(cv.amark, checks, "ph1", "acc");
-      // angles go on after measuring, so the scroll and ring maths stay in flat screen space
-      document.querySelectorAll(".cover-tilt .covph, .cover-type .covph, .cover-pair .p").forEach(el => el.classList.add("angled"));
+      // Cover phones are posed in 3D: render.py photographs the flat screen, renders a real phone at this pose
+      // (engine/phone3d/phone.html) and lays it over. If that fails it falls back to the flat 2D angles (.angled).
+      // rx tips the top away, ry turns it, rz rolls it (degrees).
+      const POSES = { phone: { rx: 10, ry: -12, rz: -3 }, tilt: { rx: 24, ry: -24, rz: -10 }, type: { rx: 16, ry: -22, rz: 10 } };
+      const pose = (id, p) => { const b = document.getElementById(id); if (b) b.dataset.pose = JSON.stringify(p); };
+      if (cv.layout === "pair") { pose("ph0", { rx: 12, ry: 20, rz: -5, dim: 1 }); pose("ph1", { rx: 12, ry: -20, rz: 4 }); }
+      else pose("ph0", POSES[cv.layout] || POSES.phone);
       return;
     }
     const jobs = [];

@@ -27,7 +27,8 @@ def load_spec(path: Path) -> dict:
 
 def chrome_kwargs():
     exe = os.environ.get("CHROME_PATH") or ("/usr/bin/google-chrome" if Path("/usr/bin/google-chrome").exists() else None)
-    kw = {"args": ["--no-sandbox", "--font-render-hinting=none"]}
+    # SwiftShader gives headless Chrome WebGL for the 3D phones
+    kw = {"args": ["--no-sandbox", "--font-render-hinting=none", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"]}
     if exe:
         kw["executable_path"] = exe
     return kw
@@ -43,6 +44,66 @@ def slide_count(spec):
     raise ValueError(f"not a carousel: {f}")
 
 
+_P3D = {}
+
+
+def phone3d_page(browser):
+    """A page with engine/phone3d/phone.html, served over local http (ES modules don't load from file://)."""
+    if "page" not in _P3D:
+        import http.server, threading, functools
+        class Quiet(http.server.SimpleHTTPRequestHandler):
+            def log_message(self, *a):
+                pass
+        h = functools.partial(Quiet, directory=str(ROOT / "engine"))
+        srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), h)
+        threading.Thread(target=srv.serve_forever, daemon=True).start()
+        pg = browser.new_page(viewport={"width": 800, "height": 800})
+        pg.goto(f"http://127.0.0.1:{srv.server_address[1]}/phone3d/phone.html")
+        pg.wait_for_function("window.__ready === true", timeout=60000)
+        _P3D.update(page=pg, srv=srv)
+    return _P3D["page"]
+
+
+def pose_phones(page, checks):
+    """Swap every phone marked data-pose for a 3D render of the same screen at that pose."""
+    import base64
+    jobs = page.evaluate("""() => [...document.querySelectorAll('.bezel[data-pose]')].map(b => b.id)""")
+    for bid in jobs:
+        try:
+            rect = page.evaluate("""(id) => { const b = document.getElementById(id); b.classList.add('cap');
+                document.querySelectorAll('.slide,#stage').forEach(e => e.style.overflow = 'visible');
+                const r = b.querySelector('.scr').getBoundingClientRect();
+                return {x: r.left + scrollX, y: r.top + scrollY, w: r.width, h: r.height,
+                        s: parseFloat(b.querySelector('.scr').dataset.s), pose: JSON.parse(b.dataset.pose),
+                        paper: !!b.closest('.paper')}; }""", bid)
+            # element screenshots capture beyond the viewport, so a phone bleeding off the slide still comes out whole
+            png = page.locator(f"#{bid} .scr").screenshot(type="png", animations="disabled")
+            p3 = phone3d_page(page.context.browser)
+            pose = rect["pose"]
+            out = p3.evaluate("(o) => window.renderPhone(o)", {
+                "screen": "data:image/png;base64," + base64.b64encode(png).decode(), "s": rect["s"],
+                "rx": pose.get("rx", 0), "ry": pose.get("ry", 0), "rz": pose.get("rz", 0),
+                "finish": "silver" if rect["paper"] else "black", "shadow": 0.38, "lift": 70})
+            page.evaluate("""([id, o, dim]) => { const b = document.getElementById(id); b.classList.remove('cap'); b.classList.add('is3d');
+                document.querySelectorAll('.slide,#stage').forEach(e => e.style.overflow = '');
+                const im = new Image(); im.className = 'p3d'; im.src = o.png; im.width = o.w; im.height = o.h;
+                im.style.left = `${b.offsetWidth / 2 - o.w / 2}px`; im.style.top = `${b.offsetHeight / 2 - o.h / 2}px`;
+                if (dim) im.style.filter = 'saturate(.8) brightness(.92)';
+                b.appendChild(im);
+                // the label chip follows the phone's real top edge
+                const chip = b.parentElement.querySelector(':scope > .chip');
+                if (chip) { const ox = b.offsetLeft + b.offsetWidth / 2 - o.w / 2, oy = b.offsetTop + b.offsetHeight / 2 - o.h / 2;
+                  const [x1, y1] = o.tl, [x2, y2] = o.tr, ang = Math.atan2(y2 - y1, x2 - x1) * 180 / Math.PI;
+                  chip.style.left = `${ox + x1}px`; chip.style.top = `${oy + y1 - chip.offsetHeight - 14}px`;
+                  chip.style.transform = `rotate(${ang}deg)`; chip.style.transformOrigin = '0 100%'; }
+                return im.decode(); }""", [bid, out, bool(pose.get("dim"))])
+        except Exception as e:  # keep the post: fall back to the flat 2D angle
+            checks.append({"level": "warn", "msg": f"3D phone failed ({str(e)[:120]}); used the flat frame"})
+            page.evaluate("""(id) => { const b = document.getElementById(id); b.classList.remove('cap');
+                document.querySelectorAll('.slide,#stage').forEach(e => e.style.overflow = '');
+                document.querySelectorAll('.cover-tilt .covph, .cover-type .covph, .cover-pair .p').forEach(el => el.classList.add('angled')); }""", bid)
+
+
 def render_carousel(spec, outdir: Path, page):
     checks, files = [], []
     for i in range(1, slide_count(spec) + 1):
@@ -50,6 +111,7 @@ def render_carousel(spec, outdir: Path, page):
         for c in res:
             c["slide"] = i
         checks += res
+        pose_phones(page, checks)
         el = page.query_selector(".slide")
         fn = outdir / f"slide-{i:02d}.jpg"
         el.screenshot(path=str(fn), type="jpeg", quality=92)

@@ -67,6 +67,10 @@ p,h1,h2,span,div{font-kerning:normal}
 .bezel::before{content:"";position:absolute;z-index:0;left:calc(10px - 18px * var(--s));top:calc(10px - 18px * var(--s));
   width:calc(426px * var(--s));height:calc(880px * var(--s));border-radius:calc(73px * var(--s));box-shadow:var(--sh)}
 .v2.paper .bezel::after{background-image:url(img/frame-silver.png)}
+/* 3D: while render.py photographs the screen, hide the flat frame; then the posed render replaces the phone */
+.bezel.cap::after,.bezel.cap::before,.bezel.cap .scr::after{display:none}
+.bezel.is3d::after,.bezel.is3d::before{display:none}.bezel.is3d .scr{visibility:hidden}
+.bezel.is3d>img.p3d{position:absolute;z-index:26;pointer-events:none;max-width:none}
 /* glass: a faint sheen across the screen, as a real phone catches light */
 .scr::after{content:"";position:absolute;inset:0;z-index:19;pointer-events:none;
   background:linear-gradient(118deg,rgba(255,255,255,.10) 0%,rgba(255,255,255,.03) 34%,rgba(255,255,255,0) 35%,rgba(255,255,255,0) 100%)}
@@ -133,9 +137,9 @@ p,h1,h2,span,div{font-kerning:normal}
 .v2.amber .covring{border-color:#0B0B0B}
 .v2.amber .kick{color:#0B0B0B}
 
-.v2.paper .bezel,.v2.band .bezel,
+.v2.paper .bezel,.v2.band .bezel,.v2.amber .bezel{--sh:0 50px 80px -20px rgba(11,11,11,.45),0 14px 24px -8px rgba(11,11,11,.35)}
 /* cover layouts */
-.v2 .covph.tilt{left:250px;top:700px}
+.v2 .covph.tilt{left:190px;top:700px}
 .v2 .covph.tilt.angled{transform:rotate(-8deg);transform-origin:30% 0}
 .v2.cover-pair .pair{top:640px}
 .v2.cover-pair .pair .p.b,.v2.cover-pair .pair .p.a{transform:none}
