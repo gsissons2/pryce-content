@@ -25,12 +25,12 @@
   #v .cap .tt{font-size:56px;font-weight:600;line-height:1.1}
   #v .cap .tb{font-size:38px;line-height:1.3;color:#D9D5CA;margin-top:12px}
   #v .hook{position:absolute;left:72px;right:72px;top:236px}
-  #v .hook h1{font-size:96px;line-height:.98;letter-spacing:-.045em}
+  #v .hook h1{font-size:96px;line-height:1.04;letter-spacing:-.045em}
   #v .hook h1 span{display:inline-block;opacity:0}
   #v .ph{position:absolute;left:50%;top:600px}
   #v .wipe{position:absolute;top:0;bottom:0;width:6px;background:var(--acc);box-shadow:0 0 24px var(--acc);z-index:60;opacity:0}
   #v .end{position:absolute;left:72px;right:72px;top:420px;display:flex;flex-direction:column;gap:56px;opacity:0}
-  #v .end h2{font-size:96px;line-height:.98;letter-spacing:-.045em}
+  #v .end h2{font-size:96px;line-height:1.04;letter-spacing:-.045em}
   #v .end .sub{font-size:40px;line-height:1.3;color:#D9D5CA}
   #v .stage-slide{position:absolute;left:0;top:285px;opacity:0}
   #v .stage-slide .s-head{visibility:hidden}
@@ -150,7 +150,7 @@
       `<style>
         #v .scap{position:absolute;left:72px;right:72px;top:210px;opacity:0}
         #v .scap span{display:block;font-size:84px;line-height:1.02;letter-spacing:-.04em}
-        #v .scap.shook span{font-size:104px;line-height:.98}
+        #v .scap.shook span{font-size:104px;line-height:1.02}
         ${v2 ? `#v .scap{top:280px}
         #v .scap.shook span{font-size:84px}
         #v #endpill{position:absolute;left:120px;right:120px;top:1130px;z-index:90;opacity:0;background:#0B0B0B;border:3px solid var(--acc);border-radius:26px;padding:30px 36px;display:flex;flex-direction:column;gap:14px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
@@ -160,7 +160,7 @@
         #v #vcover{position:absolute;inset:0;z-index:95;display:none;pointer-events:none}
         #v #vcover .vband{position:absolute;left:0;right:0;top:0;height:1000px;z-index:2;background:#0B0B0B;display:flex;flex-direction:column;justify-content:flex-end;gap:40px;padding:0 72px 64px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
         #v #vcover .vpill{align-self:flex-start;background:var(--acc);color:#0B0B0B;font-size:64px;letter-spacing:-.04em;line-height:1;padding:26px 36px;border-radius:20px;white-space:nowrap}
-        #v #vcover .vhook{font-size:92px;line-height:.98;letter-spacing:-.045em;color:#F4F1EA}
+        #v #vcover .vhook{font-size:92px;line-height:1.04;letter-spacing:-.045em;color:#F4F1EA}
         #v #vcover.bg-blue .vband{background:#8DC8E8}#v #vcover.bg-blue .vhook{color:#0B0B0B}#v #vcover.bg-blue .vpill{background:#0B0B0B;color:#8DC8E8}
         #v #vcover.bg-paper .vband{background:#F4F1EA}#v #vcover.bg-paper .vhook{color:#0B0B0B}
         #v #vcover.bg-amber .vband{background:#F5B841}#v #vcover.bg-amber .vhook{color:#0B0B0B}#v #vcover.bg-amber .vpill{background:#0B0B0B;color:#F5B841}
