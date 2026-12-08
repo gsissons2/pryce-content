@@ -1,0 +1,12 @@
+{
+  "_about": "Weekly hook A/B test. Off until Graham turns it on (set enabled to true). The Friday writer reads this; the Monday review groups results by variant. See docs/IMPROVE.md.",
+  "hookTest": {
+    "enabled": false,
+    "name": "hook-style",
+    "variants": {
+      "A": "Owner's loss as a blunt statement: \"You're losing step-free bookings.\"",
+      "B": "A question to the owner that names the loss: \"Is your website losing you the step-free booking?\""
+    },
+    "how": "Each week, of the 4 redesigns, 2 use A and 2 use B, on both the carousel and the video of that business. Put \"experiment\": {\"name\": \"hook-style\", \"variant\": \"A\"} at the top level of each spec. Swap which businesses get A from week to week. Change the variants only after the Monday review shows a winner over at least 3 weeks."
+  }
+}

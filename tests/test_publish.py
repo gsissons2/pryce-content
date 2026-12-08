@@ -1007,3 +1007,14 @@ def test_comment_automation_plan():
     assert any("already set up" in n for n in notes)
     ig = comments.body_for("instagram", cfg, {"_id": "i1", "profileId": "p1"})
     assert ig["dmMessage"] == "hi" and ig["buttons"][0]["url"] == "https://x"
+
+
+def test_weekly_review_report():
+    from publish import review
+    rows = [{"id": "a", "platform": "tiktok", "format": "story-video", "variant": "A", "hook": "h",
+             "m": {"views": 1000, "likes": 5, "shares": 2, "saves": 1}},
+            {"id": "b", "platform": "tiktok", "format": "story-video", "variant": "B", "hook": "h",
+             "m": {"views": 100}}]
+    text = review.report(rows, 7)
+    assert "Best: a on tiktok" in text and "variant A" in text and "variant B" in text
+    assert review.report([], 7).startswith("No posts")

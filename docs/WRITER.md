@@ -42,6 +42,24 @@ An outside organic-social audit (Claude Doc "Pryce Digital: outside audit of sho
 - **Typical, not named.** Captions call the before site "a typical guesthouse homepage" or "a typical roofer's homepage", never "this guesthouse's website", so nobody reads it as calling out a real business. This is not a disclaimer: still no "concept", "fictional" or "not a client project" wording anywhere.
 - **One palette.** Everything from the week of 14 Dec on is `"design": 2`. Never mix yellow (design 1) and blue posts in one week.
 
+## What works on short-form (research, Dec 2026)
+
+From published retention studies and what designer accounts that grow do (sources in docs/IMPROVE.md). Patterns, not looks:
+
+- **The first frame is the hook.** Viewers decide in about 1.3 seconds (Meta, 2025). The design 2 opening already puts the banner, the owner's loss and a moving picture on frame one, with a hard cut instead of a fade. Never start on a slow build-up or a logo.
+- **One idea, one emotion per post.** The best design-account videos condense one change into one clear concept. Pick the single loss and the single fix that shows it; the other problems can be one montage beat.
+- **Show the result early, then explain.** "Payoff first" (the redesign in the first second) holds attention better than making viewers wait for the reveal.
+- **Length sweet spots are 7 to 15 s and 20 to 30 s.** Ours are 15 to 20 s; aim for the short end. Under 15 s, good retention is above 60%; over 30 s it falls to about 40%.
+- **Endings that loop.** End on the redesign, the same picture the video opened on, so a rewatch flows straight into the start. Don't add a separate end card.
+- **Pattern interrupts must connect to the story.** A cut or strike-through works because it shows the problem; random zooms or sound effects that don't mean anything lower completion.
+- **Test hooks, not looks.** Accounts that try several hook styles retain better. When the hook test in config/experiments.json is on, follow it.
+- **Proven formats are fine to repeat.** Before/after is a proven format; keep it, and vary the angle, the business type and the hook.
+
+## Weekly review and hook test
+
+- If there's an open GitHub issue labelled `weekly-review`, read it first. In the PR body, say what you're repeating from the best posts and what you're dropping from the worst, then close the issue.
+- If `config/experiments.json` has `hookTest.enabled: true`, follow its `how` line and tag each redesign spec with `experiment`. If it's false, don't add `experiment` to any spec.
+
 ## Story videos
 
 The video for each redesign is a `story-video` (spec in `docs/FORMATS.md`), using the same before and after screens as its carousel. Example: `queue/examples/tidewhistle-story.json`.
