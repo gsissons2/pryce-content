@@ -183,3 +183,7 @@ p,h1,h2,span,div{font-kerning:normal}
 .v2.stype .sstrip .mart{font-size:72px;letter-spacing:-.05em;line-height:1;color:#8DC8E8;white-space:nowrap}
 .v2.stype .sstrip .mono{font-size:22px;letter-spacing:.12em;line-height:1.35}
 .v2.band.stype .sstrip .mart{color:#8DC8E8}.v2.amber.stype .sstrip .mart{color:#F5B841}
+/* design 2: kickers in plain sentence case, not tracked mono caps (outside audit 8 Dec: tracked mono caps over
+   chunky mono headlines is the house style of AI-made posts). Mono stays only for small UI-like labels. */
+.v2 .kick.mono{font-family:Geist,system-ui,sans-serif;text-transform:none;letter-spacing:-.01em;font-weight:600;font-size:30px;line-height:1.15}
+.v2 .hook .kick.mono,.v2 .cta .kick.mono{font-size:32px}
