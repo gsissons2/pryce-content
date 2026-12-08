@@ -92,6 +92,6 @@ Timing comes from the voice: each beat lasts as long as its spoken line (plus a 
 Graham, 8 Dec: the posts looked AI-made. What the kit does about it now:
 
 - **Phones are 3D renders, not drawn boxes.** `engine/phone3d/frame.html` builds a generic modern phone in three.js (metal frame, glass, island, side buttons, studio light) and `engine/phone3d/shot.py black|silver` renders it to `engine/kit/img/frame-*.png` with a see-through screen. `phone()` lays that image over the live screen. Silver on paper slides, black elsewhere. It is our own model, not an Apple or Meta device asset, so there is no licence question.
-- **No flat fills.** Every design 2 surface has light falling off from a key light (the light's position changes per post), film grain over the top (moving frame to frame in video), and paper fibre on paper slides. The old ruled grid is gone: it read as a template.
+- **No flat fills.** Every design 2 surface has light falling off from a key light (the light's position changes per post), film grain over the top (stills only: video platforms re-encode grain into blocky mush), and paper fibre on paper slides. The old ruled grid is gone: it read as a template.
 - **Lived-in phone screens.** The status bar clock is seeded per post (never Apple's 9:41) and the battery is part used.
 - Real phones catch light: a faint glass sheen crosses every screen.

@@ -169,7 +169,7 @@ def render_video(spec, outdir: Path, page, silent=False):
             mix = "".join(f"[a{k}]" for k in range(len(clips)))
             parts.append(f"[1:a]{mix}amix=inputs={len(clips) + 1}:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[aout]")
             cmd += ["-filter_complex", ";".join(parts), "-map", "0:v", "-map", "[aout]"]
-        cmd += ["-shortest", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p",
+        cmd += ["-shortest", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-maxrate", "7M", "-bufsize", "14M", "-pix_fmt", "yuv420p",
                 "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(outdir / "video.mp4")]
         subprocess.run(cmd, check=True)
     finally:
