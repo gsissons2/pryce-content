@@ -98,13 +98,12 @@ p,h1,h2,span,div{font-kerning:normal}
 
 /* ---------- design 2 (Dec 2026): Pantone 2905 C blue, amber for problems, blue bands ---------- */
 .v2{--acc:#8DC8E8;--warn:#F5B841}
-/* design 2 surfaces: no ruled grid (it read as a template). Light falls off from a soft key light (--lx/--ly, set per post),
+/* grain and paper live in the background itself (soft-light), never over the phones or the text.
+   design 2 surfaces: no ruled grid (it read as a template). Light falls off from a soft key light (--lx/--ly, set per post),
    with film grain over everything and paper fibre on paper, so no colour is ever a flat fill */
-.slide.v2{--lx:22%;--ly:12%;background-size:100% 100%;background-image:radial-gradient(130% 95% at var(--lx) var(--ly),rgba(255,255,255,.075),rgba(255,255,255,0) 55%,rgba(0,0,0,.28) 100%)}
-.slide.v2::after{content:"";position:absolute;inset:0;z-index:60;pointer-events:none;background:url(img/grain.png) 0 0/512px 512px;mix-blend-mode:overlay;opacity:.34}
-.slide.v2.paper::after{background:url(img/grain.png) 0 0/512px 512px,url(img/paper.png) 0 0/768px 768px;mix-blend-mode:soft-light;opacity:.85}
-.slide.v2.band{--fg:#0B0B0B;--soft:#1E3442;--dim:#2E4A5C;--rule:rgba(11,11,11,0.22);background-color:#8DC8E8;color:#0B0B0B;
-  background-image:radial-gradient(120% 90% at var(--lx) var(--ly),rgba(255,255,255,.22),rgba(255,255,255,0) 50%,rgba(60,40,0,.16) 100%)}
+.slide.v2{--lx:22%;--ly:12%;--tex:url(img/grain-soft.png) 0 0/512px 512px;background:radial-gradient(130% 95% at var(--lx) var(--ly),rgba(255,255,255,.075),rgba(255,255,255,0) 55%,rgba(0,0,0,.28) 100%) 0 0/100% 100%,var(--tex);background-color:var(--bg);background-blend-mode:normal,soft-light}
+.slide.v2.band{--fg:#0B0B0B;--soft:#1E3442;--dim:#2E4A5C;--rule:rgba(11,11,11,0.22);color:#0B0B0B;
+  background:radial-gradient(120% 90% at var(--lx) var(--ly),rgba(255,255,255,.22),rgba(255,255,255,0) 50%,rgba(60,40,0,.16) 100%) 0 0/100% 100%,var(--tex);background-blend-mode:normal,soft-light;background-color:#8DC8E8}
 .v2.band .kick{color:#0B0B0B}
 .v2.band .s-rule:before,.v2.band .s-rule:after{background:#0B0B0B}
 .v2.band .card{background:#0B0B0B;color:#8DC8E8}
@@ -125,12 +124,12 @@ p,h1,h2,span,div{font-kerning:normal}
 .v2 .covring{position:absolute;z-index:25;border:6px solid var(--warn);border-radius:18px;box-shadow:0 0 0 9999px rgba(11,11,11,.28)}
 .v2 .covring.acc{border-color:var(--acc);box-shadow:none}
 /* cover backgrounds: paper (warm off-white) joins ink and blue */
-.slide.v2.paper{--fg:#0B0B0B;--soft:#3B3934;--dim:#6E6A60;--rule:rgba(11,11,11,0.18);background-color:#F4F1EA;color:#0B0B0B;
-  background-image:radial-gradient(120% 90% at var(--lx) var(--ly),rgba(255,255,255,.22),rgba(255,255,255,0) 50%,rgba(60,40,0,.16) 100%)}
+.slide.v2.paper{--tex:url(img/grain-soft.png) 0 0/512px 512px,url(img/paper.png) 0 0/768px 768px;--fg:#0B0B0B;--soft:#3B3934;--dim:#6E6A60;--rule:rgba(11,11,11,0.18);color:#0B0B0B;
+  background:radial-gradient(120% 90% at var(--lx) var(--ly),rgba(255,255,255,.22),rgba(255,255,255,0) 50%,rgba(60,40,0,.16) 100%) 0 0/100% 100%,var(--tex);background-blend-mode:normal,soft-light,soft-light;background-color:#F4F1EA}
 .v2.paper .s-rule:before,.v2.paper .s-rule:after{background:#0B0B0B}
 .v2.band .rbanner{background:#0B0B0B;color:#8DC8E8}
-.slide.v2.amber{--fg:#0B0B0B;--soft:#3A2A06;--dim:#5A4512;--rule:rgba(11,11,11,0.22);--acc:#0B0B0B;background-color:#F5B841;color:#0B0B0B;
-  background-image:radial-gradient(120% 90% at var(--lx) var(--ly),rgba(255,255,255,.22),rgba(255,255,255,0) 50%,rgba(60,40,0,.16) 100%)}
+.slide.v2.amber{--fg:#0B0B0B;--soft:#3A2A06;--dim:#5A4512;--rule:rgba(11,11,11,0.22);--acc:#0B0B0B;color:#0B0B0B;
+  background:radial-gradient(120% 90% at var(--lx) var(--ly),rgba(255,255,255,.22),rgba(255,255,255,0) 50%,rgba(60,40,0,.16) 100%) 0 0/100% 100%,var(--tex);background-blend-mode:normal,soft-light;background-color:#F5B841}
 .v2.amber .s-rule:before,.v2.amber .s-rule:after{background:#0B0B0B}
 .v2.amber .rbanner{background:#0B0B0B;color:#F5B841}
 .v2.amber .chip.b{background:#0B0B0B;color:#F5B841}
