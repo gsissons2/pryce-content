@@ -106,40 +106,54 @@
   // needs to be read (0.3 s + 3.8 words a second).
   const words = s => (s || "").trim().split(/\s+/).filter(Boolean).length;
   const STORY_CAM = { x0: 540, winTop: 560, winH: 1360, top: 40, focusY: 620, bottomPad: 40 };
-  function storyTiming(d) {
+  // design 2: captions sit lower (clear of the For You / Following bar), focused blocks land around
+  // y 1050 and never below about y 1400, so nothing that matters sits in the bottom fifth (app UI).
+  const STORY_CAM2 = { x0: 540, winTop: 610, winH: 1310, top: 40, focusY: 400, minBottom: 770, safeMaxY: 1400 };
+  let CAM = STORY_CAM;
+  const OPEN_AFTER = 0.8; // design 2 cold open: the payoff first, then a hard cut to the old site
+  function storyTiming(d, v2) {
     const vd = d.voDurations || [];
     let t = 0;
     return d.beats.map((b, i) => {
       const read = 0.3 + words(b.text) / 3.8;
       const voice = vd[i] != null ? vd[i] + 0.04 : (b.vo ? 0.05 + words(b.vo) / 3.4 : 0);
-      const min = b.show === "end" ? 2.4 : b.show === "hook" ? 1.4 : 1.0;
+      const min = b.show === "end" ? (v2 ? 1.8 : 2.4) : b.show === "hook" ? (v2 ? 2.4 : 1.4) : 1.0;
       const len = b.secs || Math.max(read, voice, min);
       const r = [t, t + len]; t += len; return r;
     });
   }
   function buildStory(spec) {
-    const d = spec.data, S = 1.9;
-    const T = storyTiming(d), duration = T[T.length - 1][1];
+    const d = spec.data, S = 1.9, v2 = (spec.design || 1) >= 2;
+    CAM = v2 ? STORY_CAM2 : STORY_CAM;
+    const T = storyTiming(d, v2), duration = T[T.length - 1][1];
     const PW = Math.round(390 * S) + 20, PH = Math.round(844 * S) + 20;
     const c = typeof d.cta === "object" ? d.cta : window.KIT.CTA[d.cta || "review"];
-    const v2 = (spec.design || 1) >= 2;
     const tag = b => b.show === "hook" ? (v2 ? `<em class="mono rd">Website redesign · Before → After</em>` : "")
       : b.show === "before" || b.show === "after" ? `<em class="mono ${b.show}">${b.show === "before" ? (v2 ? "Their website now" : "Before") : (v2 ? "Our redesign" : "After")}</em>` : "";
-    const caps = d.beats.map((b, i) => b.show === "end" ? "" :
+    const caps = d.beats.map((b, i) => b.show === "end" && !v2 ? "" :
       `<div class="scap${b.show === "hook" ? " shook" : ""}" data-b="${i}">${tag(b)}<span class="mart" data-max-lines="3">${esc(b.text || "")}</span></div>`).join("");
     const html = shell(v2 ? "Website redesign" : LABEL) + caps +
-      `<div id="win" style="position:absolute;left:0;right:0;top:${STORY_CAM.winTop}px;height:${STORY_CAM.winH}px;overflow:hidden">
+      `<div id="win" style="position:absolute;left:0;right:0;top:${CAM.winTop}px;height:${CAM.winH}px;overflow:hidden">
        <div id="cam" style="position:absolute;left:0;top:0;width:${PW}px;height:${PH}px;transform-origin:0 0">
          <div id="lb" style="position:absolute;left:0;top:0">${window.KIT.phone("phb", d.before.screen, S)}</div>
          <div id="la" style="position:absolute;left:0;top:0">${window.KIT.phone("pha", d.after.screen, S)}</div>
          <div class="wipe" id="wipe"></div>
        </div><div id="tap"><i></i></div></div>` +
-      `<div class="end"><div style="display:flex;flex-direction:column;gap:28px"><span class="kick mono" style="font-size:30px">${esc(c.kicker)}</span><h2 class="mart" data-max-lines="3">${esc(c.headline)}</h2><p class="sub" data-max-lines="2">${esc(c.sub)}</p></div>
+      (v2 ? `<div id="endpill"><span class="mono">${esc(c.label)}</span><span class="mart">${esc(c.url)}</span></div><div id="strike"><i></i><span class="mart">${esc(d.strikeText || "This version loses the booking.")}</span></div>` : "") +
+      `<div class="end"${v2 ? ' style="display:none"' : ""}><div style="display:flex;flex-direction:column;gap:28px"><span class="kick mono" style="font-size:30px">${esc(c.kicker)}</span><h2 class="mart" data-max-lines="3">${esc(c.headline)}</h2><p class="sub" data-max-lines="2">${esc(c.sub)}</p></div>
          <div class="card"><span class="mono">${esc(c.label)}</span><span class="u mart">${esc(c.url)}</span></div></div></div>` +
       `<style>
         #v .scap{position:absolute;left:72px;right:72px;top:210px;opacity:0}
         #v .scap span{display:block;font-size:84px;line-height:1.02;letter-spacing:-.04em}
         #v .scap.shook span{font-size:104px;line-height:.98}
+        ${v2 ? `#v .scap{top:280px}
+        #v .scap.shook span{font-size:84px}
+        #v #endpill{position:absolute;left:120px;right:120px;top:1130px;z-index:90;opacity:0;background:#0B0B0B;border:3px solid var(--acc);border-radius:26px;padding:30px 36px;display:flex;flex-direction:column;gap:14px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+        #v #endpill .mono{font-size:24px;letter-spacing:.16em;color:#F4F1EA;font-weight:600}
+        #v #endpill .mart{font-size:50px;letter-spacing:-.04em;color:var(--acc);white-space:nowrap}
+        #v #strike{position:absolute;left:0;top:0;width:0;height:0;z-index:85;opacity:0}
+        #v #strike i{position:absolute;left:0;top:-5px;height:10px;width:0;background:#FF5C5C;border-radius:5px;box-shadow:0 4px 18px rgba(0,0,0,.4)}
+        #v #strike span{position:absolute;left:0;top:34px;white-space:nowrap;font-size:40px;letter-spacing:-.03em;color:#fff;background:#FF5C5C;padding:12px 20px;border-radius:12px}` : ""}
         #v .scap em{display:block;font-style:normal;font-size:28px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:22px;color:#8A867D}
         #v .scap em.after{color:var(--acc)}
         #v .scap em.before{color:${v2 ? "var(--warn)" : "#8A867D"}}
@@ -150,34 +164,59 @@
         #v #tap b{position:absolute;left:-46px;top:-46px;width:92px;height:92px;border-radius:46px;border:4px solid var(--acc)}
         #v .fring{position:absolute;border:5px solid var(--acc);border-radius:14px;box-shadow:0 0 0 9999px rgba(11,11,11,.0);opacity:0;pointer-events:none;z-index:50}
       </style>`;
-    return { html, T, duration, coverAt: 1.2, PW, PH, S };
+    return { html, T, duration, coverAt: v2 ? 1.6 : 1.2, PW, PH, S };
   }
   function storyMeasure(d, checks) {
     // focus rectangles in phone-local px (camera at identity), one per beat
     const cam = document.getElementById("cam"); cam.style.transform = "none";
     const cr = cam.getBoundingClientRect();
+    const one = (side, mark, i, k) => {
+      const ph = document.getElementById(side === "before" ? "phb" : "pha");
+      const el = ph.querySelector(`[data-block="${CSS.escape(mark)}"]`);
+      if (!el) { checks.push({ level: "error", msg: `Beat ${i + 1}: no block "${mark}" in the ${side} screen` }); return null; }
+      const r = el.getBoundingClientRect(), scr = ph.querySelector(".scr"), sr = scr.getBoundingClientRect();
+      if (i != null) {
+        const ring = document.createElement("div"); ring.className = "fring"; ring.dataset.b = i; ring.dataset.k = k || 0;
+        const pad = 8;
+        ring.style.left = `${r.left - sr.left - pad}px`; ring.style.top = `${Math.max(0, r.top - sr.top - pad)}px`;
+        ring.style.width = `${r.width + pad * 2}px`; ring.style.height = `${Math.min(r.height + pad * 2, sr.height)}px`;
+        scr.appendChild(ring);
+      }
+      return { x: r.left - cr.left + r.width / 2, y: r.top - cr.top + r.height / 2, h: r.height, w: r.width, sx: r.left - sr.left, sy: r.top - sr.top };
+    };
+    // design 2 cold open uses the Up close pair (data.closeup) from the carousel
+    if (TL && TL.v2) {
+      const c = d.closeup || {};
+      const pick = (side, k) => typeof k === "string" ? k : ((side.items || [])[Math.min(Math.max(k || 0, 0), (side.items || [1]).length - 1)] || {}).mark;
+      const bm = pick(d.before, c.before), am = pick(d.after, c.after);
+      if (!d.closeup) checks.push({ level: "warn", msg: "No data.closeup: the opening uses the first before and after items" });
+      TL.close = { b: bm ? one("before", bm, null) : null, a: am ? one("after", am, null) : null };
+    }
     return d.beats.map((b, i) => {
       if (!b.focus || (b.show !== "before" && b.show !== "after")) return null;
-      const ph = document.getElementById(b.show === "before" ? "phb" : "pha");
-      const el = ph.querySelector(`[data-block="${CSS.escape(b.focus)}"]`);
-      if (!el) { checks.push({ level: "error", msg: `Beat ${i + 1}: no block "${b.focus}" in the ${b.show} screen` }); return null; }
-      const r = el.getBoundingClientRect(), scr = ph.querySelector(".scr"), sr = scr.getBoundingClientRect();
-      const ring = document.createElement("div"); ring.className = "fring"; ring.dataset.b = i;
-      const pad = 8;
-      ring.style.left = `${r.left - sr.left - pad}px`; ring.style.top = `${Math.max(0, r.top - sr.top - pad)}px`;
-      ring.style.width = `${r.width + pad * 2}px`; ring.style.height = `${Math.min(r.height + pad * 2, sr.height)}px`;
-      scr.appendChild(ring);
-      return { x: r.left - cr.left + r.width / 2, y: r.top - cr.top + r.height / 2, h: r.height };
+      if (Array.isArray(b.focus)) {
+        // a quick montage: several blocks flash in turn, camera frames them all
+        const rs = b.focus.map((m, k) => one(b.show, m, i, k)).filter(Boolean);
+        if (!rs.length) return null;
+        const y = rs.reduce((t, r) => t + r.y, 0) / rs.length;
+        return { x: rs[0].x, y, h: 0, many: rs.length };
+      }
+      return one(b.show, b.focus, i, 0);
     });
   }
+  function camOn(f, z) {
+    const { PW, PH } = TL;
+    const tx = CAM.x0 - z * (f ? f.x : PW / 2);
+    let ty = CAM.focusY - z * f.y;
+    ty = Math.min(ty, CAM.top); ty = Math.max(ty, (CAM.minBottom ?? CAM.winH - CAM.bottomPad) - z * PH);
+    return { z, tx: f && z > 1.3 ? tx : CAM.x0 - z * PW / 2, ty };
+  }
   function storyCamFor(i) {
-    const { spec, focus, PW, PH } = TL; const b = spec.data.beats[i];
-    if (b.show === "hook" || b.show === "end" || !focus[i]) return { z: 1, tx: STORY_CAM.x0 - PW / 2, ty: STORY_CAM.top };
-    const f = focus[i], z = b.zoom || 1.12;
-    const tx = STORY_CAM.x0 - z * PW / 2;
-    let ty = STORY_CAM.focusY - z * f.y;
-    ty = Math.min(ty, STORY_CAM.top); ty = Math.max(ty, STORY_CAM.winH - STORY_CAM.bottomPad - z * PH);
-    return { z, tx, ty };
+    const { spec, focus, PW } = TL; const b = spec.data.beats[i];
+    if (TL.v2 && b.show === "end" && TL.close && TL.close.a) return camOn(TL.close.a, 1);
+    if (b.show === "hook" || b.show === "end" || !focus[i]) return { z: 1, tx: CAM.x0 - PW / 2, ty: CAM.top };
+    const f = focus[i];
+    return camOn(f, b.zoom || (f.many ? 1 : 1.12));
   }
   function poseStory(t) {
     const { T, duration, spec } = TL; const d = spec.data; const q = s => document.querySelector(s);
@@ -192,18 +231,47 @@
       el.style.transform = `translateY(${(1 - pin) * 28}px)`;
     });
     // camera eases from the previous beat's framing to this one's over 0.7 s
-    const cur = storyCamFor(i), prev = i > 0 ? storyCamFor(i - 1) : cur, m = prog(t, a, a + 0.35);
+    let cur = storyCamFor(i), prev = i > 0 ? storyCamFor(i - 1) : cur, m = prog(t, a, a + 0.35);
+    // design 2 cold open: 0 to 0.8 s the redesign, pushing in on the fix; hard cut to the old site with a strike
+    const cold = TL.v2 && i === 0 && TL.close && TL.close.a && TL.close.b;
+    const inAfterOpen = cold && t < OPEN_AFTER;
+    if (cold) {
+      const zc = 1.45;
+      if (inAfterOpen) { const p = ease(t / OPEN_AFTER); cur = prev = camOn(TL.close.a, zc + 0.25 * p); }
+      else { const p = ease((t - OPEN_AFTER) / (bEnd - OPEN_AFTER)); cur = prev = camOn(TL.close.b, zc + 0.12 * p); }
+      m = 1;
+    }
+    if (TL.v2 && i === 1 && cold) { prev = camOn(TL.close.b, 1.57); }
     const z = prev.z + (cur.z - prev.z) * m, tx = prev.tx + (cur.tx - prev.tx) * m, ty = prev.ty + (cur.ty - prev.ty) * m;
-    const endP = b.show === "end" ? prog(t, a, a + 0.6) : 0;
+    const endP = b.show === "end" && !TL.v2 ? prog(t, a, a + 0.6) : 0;
     const cam = q("#cam"); cam.style.transform = `translate(${tx}px,${ty + endP * 300}px) scale(${z})`;
     cam.style.opacity = 1 - endP;
     // before / after: the after phone wipes in at the first "after" beat
     const firstAfter = d.beats.findIndex(x => x.show === "after");
-    const w = firstAfter < 0 ? 0 : prog(t, T[firstAfter][0], T[firstAfter][0] + 0.45);
+    let w = firstAfter < 0 ? 0 : prog(t, T[firstAfter][0], T[firstAfter][0] + 0.45);
+    if (inAfterOpen) w = 1;
     q("#la").style.clipPath = `inset(0 ${(100 - w * 100).toFixed(2)}% 0 0)`;
-    const wipe = q("#wipe"); wipe.style.opacity = w > 0 && w < 1 ? 1 : 0; wipe.style.left = `${w * TL.PW - 3}px`;
+    const wipe = q("#wipe"); wipe.style.opacity = w > 0 && w < 1 && !inAfterOpen ? 1 : 0; wipe.style.left = `${w * TL.PW - 3}px`;
     // focus ring on this beat's block
-    document.querySelectorAll("#v .fring").forEach(r => { const k = +r.dataset.b; r.style.opacity = k === i ? prog(t, a + 0.25, a + 0.45) : 0; });
+    const nRing = Array.isArray(b.focus) ? b.focus.length : 1, slot = (bEnd - a - 0.25) / nRing;
+    document.querySelectorAll("#v .fring").forEach(r => {
+      const k = +r.dataset.b, j = +(r.dataset.k || 0);
+      r.style.opacity = k === i ? prog(t, a + 0.25 + j * slot, a + 0.4 + j * slot) : 0;
+    });
+    if (TL.v2) {
+      // strike-through on the old site's block after the cut
+      const st = q("#strike");
+      if (cold && !inAfterOpen && TL.close.b) {
+        const f = TL.close.b, sx = tx + z * (f.x - f.w / 2) , sy = CAM.winTop + ty + z * f.y;
+        const p = ease((t - OPEN_AFTER - 0.1) / 0.35);
+        st.style.opacity = 1; st.style.transform = `translate(${Math.max(60, sx)}px,${sy}px)`;
+        st.querySelector("span").style.top = `${z * f.h / 2 + 22}px`;
+        st.querySelector("i").style.width = `${Math.min(z * f.w, 1080 - 120) * p}px`;
+        st.querySelector("span").style.opacity = prog(t, OPEN_AFTER + 0.35, OPEN_AFTER + 0.5);
+      } else st.style.opacity = 0;
+      const ep = b.show === "end" ? prog(t, a + 0.2, a + 0.5) : 0, pill = q("#endpill");
+      pill.style.opacity = ep; pill.style.transform = `translateY(${(1 - ep) * 30}px)`;
+    }
     // thumb: moves in, presses, ripples
     const tap = q("#tap"); const f = TL.focus[i];
     if (b.tap && f) {
@@ -263,7 +331,7 @@
     await window.KIT.checkFonts(checks);
     await window.KIT.waitImages(checks);
     await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
-    TL = { ...built, spec, markIdx: { before: [], after: [] } };
+    TL = { ...built, spec, markIdx: { before: [], after: [] }, v2: (spec.design || 1) >= 2 };
     if (spec.format === "redesign-video") {
       window.KIT.placeMarkers({ phb: spec.data.before.items, pha: spec.data.after.items }, checks);
       TL.markIdx.before = built.T.before; TL.markIdx.after = built.T.after;
@@ -271,6 +339,15 @@
     }
     if (spec.format === "story-video") {
       TL.focus = storyMeasure(spec.data, checks);
+      if (TL.v2) {
+        if (built.duration > 20.5) checks.push({ level: "warn", msg: `Video is ${built.duration.toFixed(1)} s, aim for 15 to 20 s: cut words or merge before beats into one montage beat` });
+        // nothing that matters in the bottom fifth: check each focused block's resting position
+        spec.data.beats.forEach((b, i) => {
+          const f = TL.focus[i]; if (!f || f.many) return;
+          const c = storyCamFor(i), y = CAM.winTop + c.ty + c.z * f.y;
+          if (y > CAM.safeMaxY) checks.push({ level: "warn", msg: `Beat ${i + 1}: "${b.focus}" sits at y ${Math.round(y)}, under the app buttons; zoom in or pick a higher block` });
+        });
+      }
       spec.data.beats.forEach((b, i) => {
         if (b.show !== "end" && words(b.text) > 6) checks.push({ level: "warn", msg: `Beat ${i + 1}: on-screen line has ${words(b.text)} words, keep it to 6 or fewer` });
         if (!b.vo) checks.push({ level: "error", msg: `Beat ${i + 1}: no spoken line (vo)` });
@@ -285,7 +362,8 @@
     });
     window.frame(0);
     const starts = spec.format === "story-video" ? built.T.map(r => r[0]) : null;
-    return { fps: 30, duration: Math.round(built.duration * 30) / 30, coverAt: built.coverAt, checks, starts };
+    const sfx = spec.format === "story-video" && TL.v2 && TL.close && TL.close.a && TL.close.b ? [OPEN_AFTER] : [];
+    return { fps: 30, duration: Math.round(built.duration * 30) / 30, coverAt: built.coverAt, checks, starts, sfx };
   };
 
   window.frame = function (t) {

@@ -3,23 +3,22 @@
  "format": "redesign-carousel",
  "schedule": {},
  "captions": {
-  "instagram": "You need a room without steps. The guesthouse homepage shows a timber staircase, talks about period features and linen, and says “special requirements, please contact us”. So you email, and wait.\n\nWe put “Step-free room available” on the first photo, listed the Garden Room’s entry, doorways, shower and parking as plain text, showed the bathroom, and let you book that exact room.\n\nDoes your site answer the access question? Free review at prycedigital.com/book\n\n#accessibletravel #webdesign #smallbusiness #guesthouse #melbourne",
-  "tiktok": "Need a room without steps? This guesthouse site won’t say. #webdesign #accessibletravel #smallbusiness",
-  "linkedin": "Plenty of guests need to know one thing before they book: is there a room without steps? The old homepage leads with a timber staircase, describes period features and linen, and ends with “special requirements, please contact us”. That turns a simple question into an email and a wait.\n\nThe new version says “Step-free room available” on the first photo. The Garden Room’s entry, doorway width, shower and parking are written out as text. There are photos of the bathroom, and the booking card books that room, not whichever room is free.\n\nIf you run accommodation, this is one of the easiest bookings to win. Happy to look at yours: prycedigital.com/book"
+  "instagram": "Your guesthouse is losing step-free bookings, and your website is why.\n\nGuests who can’t do stairs ask one question before they book. A typical guesthouse homepage talks about period features and linen, then says “special requirements, please contact us”. So they email, wait, and book somewhere that answered.\n\nWe redesigned it: “Step-free room available” on the first photo, the Garden Room’s entry, doorways, shower and parking written out, photos of the bathroom, and a booking card for that exact room.\n\nIs yours answering it? Free homepage review, link in bio.\n\n#guesthouseowner #bnbowner #accommodationmarketing #smallbusinessowner #webdesign",
+  "tiktok": "Guesthouse owners: your website is losing the step-free booking. Here’s the fix. #guesthouseowner #accommodationmarketing #webdesign"
  },
  "alt": [
-  "Title slide: Need a room without steps? A phone shows a guesthouse homepage with timber steps in the hero photo.",
-  "Before: the homepage with numbered problems: room copy with no access details, a ‘please contact us’ line, and a booking form with no step-free option.",
-  "After: the redesign with a ‘Step-free room available’ label on the photo, the Garden Room’s entry, doorways, shower and parking listed as text, bathroom photos and a booking card for that room.",
-  "Up close: the old room text with no access details next to the new list of entry, doorways, shower and parking.",
-  "Before and after phones side by side.",
-  "Call to action: book a free review at prycedigital.com/book."
+  "Website redesign, before and after. Your guesthouse is losing step-free bookings. A phone shows the old homepage, with the room text ringed: no access details.",
+  "Up close: the old room text with no access details, next to the new list of entry, doorways, shower and parking.",
+  "The old site with numbered problems: room copy with no access details, a ‘please contact us’ line, a booking form with no step-free option.",
+  "The redesign: ‘Step-free room available’ on the photo, access details as text, bathroom photos and a booking card for that room.",
+  "Old site and redesign side by side.",
+  "Free homepage review, link in bio."
  ],
  "data": {
   "business": "Pennycress House",
   "post": "19",
-  "hook": "Need a room without steps?",
-  "hookSub": "This guesthouse’s website never says. Here’s our redesign.",
+  "hook": "You’re losing step-free bookings.",
+  "hookSub": "Guesthouses: guests ask one question. This homepage never answers it.",
   "before": {
    "screen": "screens/pennycress-before.json",
    "title": "Lovely rooms. No details.",
@@ -94,7 +93,7 @@
     }
    ]
   },
-  "cta": "review",
+  "cta": "bio",
   "closeup": {
    "before": 0,
    "after": 1,

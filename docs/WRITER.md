@@ -29,24 +29,38 @@ That is 7 carousels and 4 videos a week. Videos are `story-video` only (Graham, 
 | YouTube | none | 18:00 on video days (Short) |
 | LinkedIn | paused, schedule nothing | paused, schedule nothing |
 
+Never post the carousel and the video of the same business on the same day (it reads as auto-posted). Keep them at least 2 days apart. With redesigns A, B, C, D and videos Mon A, Tue B, Thu C, Sat D, a pattern that works: carousels Mon C, Tue D, Wed A, Thu data, Fri B, Sat data, Sun data.
+
 LinkedIn is paused (Graham, 7 Dec 2026) until posting moves to the Pryce Digital company page: no `linkedin` key in any schedule or captions. When it returns, it caps at 5 posts a week (more cuts reach). Raise video volume only when a new video format is added (see "Formats wanted" below), not by repeating the same video.
+
+## Who we're talking to (outside audit, 8 Dec 2026)
+
+An outside organic-social audit (Claude Doc "Pryce Digital: outside audit of short-form social posts") found the posts spoke to the wrong person. These rules come from it and Graham asked for them:
+
+- **Speak to the owner, not their customer.** The person we want to stop is the guesthouse, cabin park, café or trade owner. Lead every hook with what the owner is losing ("You're losing step-free bookings.", "Your website says you're closed when it rains.", "Dog owners book you on Booking.com, and you pay the commission."). The customer's moment (the stairs, the dog, the Saturday leak) is the second line, `hookSub` on a carousel and the rest of the first spoken line in a video.
+- **Money lines first.** Commission paid to Booking.com, calls going to the next result, emails that never turn into bookings: put the owner's loss in the first two seconds, not twelve seconds in.
+- **Typical, not named.** Captions call the before site "a typical guesthouse homepage" or "a typical roofer's homepage", never "this guesthouse's website", so nobody reads it as calling out a real business. This is not a disclaimer: still no "concept", "fictional" or "not a client project" wording anywhere.
+- **One palette.** Everything from the week of 14 Dec on is `"design": 2`. Never mix yellow (design 1) and blue posts in one week.
 
 ## Story videos
 
 The video for each redesign is a `story-video` (spec in `docs/FORMATS.md`), using the same before and after screens as its carousel. Example: `queue/examples/tidewhistle-story.json`.
 
-- Write it as a guest on their phone, in first person, at a real moment ("Two kids, one kelpie, and I NEED a cabin"). Not a presenter explaining a redesign.
-- The hook beat must make it plain we're looking at a website, in the guest's own voice: "Two kids, one kelpie... and this cabin's website won't say if dogs are okay." The banner says "Website redesign" from the first frame; the voice backs it up in the first two seconds.
-- 6 to 8 beats: hook, 3 or 4 before beats, 2 after beats, end. Aim for 18 to 25 seconds. Graham found anything slower made him want to scroll.
+- The speaker is us, Pryce, talking to the owner ("Cabin parks... dog owners are booking you on Booking.com"), not an acted customer. The customer's moment can be described or quoted, but the viewer must always know who is talking and who it's for.
+- The hook beat names the owner's loss and makes it plain this is about their website, in the first two seconds. The opening shows the redesign for 0.8 s, then cuts to the old site struck through (FORMATS.md, design 2), so set `data.closeup` with the old-site block and the redesign block that fixes it, and `data.strikeText` if "This version loses the booking." doesn't fit (for trades: "This version loses the job.").
+- 5 or 6 beats: hook, one montage beat for the old site's problems (`focus` as a list of 2 or 3 blocks), 2 after beats, end. 15 to 20 seconds, about 45 spoken words in total. The render warns past 20.5 s; cut words until it doesn't.
+- End beat: `text` is a short question to the owner ("Is yours losing these?"), `vo` ends with "Link in bio.", `data.cta` is `"bio"`. No separate end card.
+- Keep what matters above the bottom fifth of the frame: focus blocks the render doesn't warn about.
 - On-screen `text`: 6 words at most, must make sense with the sound off.
 - Spoken `vo`: short, quick, its own words, never the screen read out. Australian, casual ("Yeah... nah."). Direct it with audio tags as FORMATS.md describes, at the level of the example: expressive, not over the top.
-- `focus` the block the line is about on most before and after beats; `tap` where the guest would tap.
+- `focus` the block the line is about on most before and after beats; `tap` where a visitor would tap.
 - The voice is Emma on Eleven v4 (the code default). Don't set `data.voice` in weekly specs.
 - No "concept", "fictional" or "not a client project" wording anywhere, the same as the carousel.
 
 ## Redesigns
 
-- **At first glance it must be obvious the post is a website redesign** (Graham, 8 Dec 2026). Design 2 puts a "Website redesign · Before → After" banner on the cover and on the video's opening, and labels the phones "Old site" and "Redesign". Your words have to do the rest: `hookSub` names the kind of business and says website or homepage ("This guesthouse's website never says. Here's our redesign."), and the story video's hook line says it's a website within the first two seconds (see Story videos). Don't open with a line that could be about anything else.
+- Cover `hook`: the owner's loss, 45 characters at most. `hookSub`: the kind of business plus the customer's moment, and it says website or homepage. Example: hook "You're losing step-free bookings.", hookSub "Guesthouses: guests ask one question. This homepage never answers it."
+- **At first glance it must be obvious the post is a website redesign** (Graham, 8 Dec 2026). Design 2 puts a "Website redesign · Before → After" banner on the cover and on the video's opening, and labels the phones "Old site" and "Redesign". Your words have to do the rest: `hookSub` names the kind of business and says website or homepage ("Guesthouses: guests ask one question. This homepage never answers it."), and the story video's hook line says it's a website within the first two seconds (see Story videos). Don't open with a line that could be about anything else.
 - Every new spec has `"design": 2` (see `docs/FORMATS.md`). A redesign carousel then has 6 slides and needs 6 alt texts, and needs `data.closeup` naming the before problem and after fix that make the most obvious picture when magnified.
 
 - The business is invented. Before using a name, web search it with "Australia" and the trade. If a real business uses it, pick another. Never use the name of any real hotel, restaurant, venue or trade business.
@@ -67,16 +81,20 @@ The video for each redesign is a `story-video` (spec in `docs/FORMATS.md`), usin
 - Every number comes from `data/lighthouse-2026.json`. The render fails if a number is not in it. Put the source line in `sources`.
 - Respect the caveats in `data/README.md`: lab test wording, medians, groups of 80 plus.
 - Good angles: one industry against the median, platform comparisons, the lab vs real-visitor gap, how many sites take over 4 or 10 seconds, best and worst industries, a state comparison, page weight.
-- One idea per post. With `"design": 2` the cover is `data.hook` on a full blue slide, so write the hook as a question or tension the number answers, and add one alt text for the cover. The first slide in `data.slides` carries the hook number. Last slide is the call to action.
+- One idea per post. With `"design": 2` the cover is `data.hook` on a full blue slide, with `data.coverStat` as the big number. The cover needs tension or a surprise aimed at owners ("We tested 12,621 small-business websites. Not one industry averaged a pass on Google's speed test."), never a bare average ("70 out of 100") or a question any blog could ask. Add one alt text for the cover.
+- Every percentage says "of what" ("63.1% of sites fell short of Google's accessibility mark", not "63.1% fell short"). Lead with the failing side when that's the story, and don't lead with a number where most sites passed.
+- Rankings people can find themselves in ("Where does yours rank?") get saved and shared: list every industry with 80 or more sites across the bar slides, and don't highlight one without saying why.
+- Last slide is `{ "type": "cta", "cta": "save" }`.
 
 ## Words
 
 - Plain and direct. Short sentences. No jargon on slides (no "LCP", say "time to show the main content"). No hype, no "game-changer", no emojis on slides.
 - Australian spelling. No em dashes, use commas or full stops.
-- Hooks are questions or blunt statements a business owner would stop for: "Is this café open right now?", "11 seconds."
-- Captions: Instagram 2 to 4 short paragraphs, then 4 or 5 hashtags. TikTok one or two lines, 3 hashtags. LinkedIn plain text in Graham's voice, first person is fine, no hashtags needed. YouTube title under 70 characters.
+- Hooks are blunt statements of what a business owner is losing, in their words: "You're losing step-free bookings.", "Your website says you're closed when it rains."
+- Captions: the carousel and the video of the same business get different captions. Carousel (Instagram): open with the owner's loss, then 2 or 3 short paragraphs (the typical old site, what we changed), then the call to action, then hashtags. Video (Instagram Reel, TikTok): one or two lines, a question to the owner ("Would your website pass the Saturday-leak test?"), then hashtags. YouTube title under 70 characters, aimed at owners ("Cabin park owners: why dog owners book you on Booking.com"). LinkedIn plain text in Graham's voice when it returns.
+- Hashtags: owner-intent only, never the customer's interest (no #dogfriendly, #accessibletravel, #glutenfree, #travel). Instagram 5, TikTok 3. Pick from #smallbusinessowner #webdesign plus the industry: #guesthouseowner #bnbowner #accommodationmarketing #holidaypark #caravanpark #hospitalitymarketing #cafeowner #restaurantowner #tradiebusiness #roofingbusiness #plumbingbusiness #electricalcontractor #australianbusiness.
 - No "concept", "fictional business" or "not a client project" disclaimer in captions, slides or videos (Graham, 8 Dec 2026: nobody is confused by it). The businesses are still invented, and the never-real-businesses rules above still apply.
-- The call to action is the free review at prycedigital.com/book. Never promise prices or timelines in captions.
+- Call to action: Instagram and TikTok can't open a link in a post, so say "Free homepage review, link in bio." (slides use the `bio` preset, stat posts `save`). Vary the ask now and then with a share line ("Send this to a roofer whose number you can't tap."). prycedigital.com/book only in YouTube descriptions and LinkedIn. Never promise prices or timelines in captions.
 
 ## Never
 

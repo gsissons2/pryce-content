@@ -5,6 +5,8 @@
   const LABEL = "Pryce Digital";
   const CTA = {
     review: { kicker: "Is yours doing this?", headline: "We’ll show you what to fix first.", sub: "A free review of your homepage on a phone. Plain English, no obligation.", label: "Book a free review", url: "prycedigital.com/book" },
+    bio: { kicker: "Is yours doing this?", headline: "Free homepage review.", sub: "Plain English, no obligation. Book it from the link in our bio.", label: "Book a free review", url: "Link in bio" },
+    save: { kicker: "Worth keeping", headline: "Save this. Check your site tonight.", sub: "Want a second pair of eyes? Free homepage review, link in bio.", label: "Free homepage review", url: "Link in bio" },
     redesign: { kicker: "Want one of these?", headline: "We redesign one homepage a week. Free.", sub: "Send us your link. You see it first, before anything gets posted.", label: "Send your link", url: "studio@prycedigital.com" }
   };
 
@@ -41,17 +43,18 @@
   }
   function redesignV2(d, i) {
     const total = 6;
+    // order: 1 cover, 2 up close, 3 old site, 4 redesign, 5 side by side, 6 call to action
     if (i === 1) return `<div class="${cls("start")}">${head(1, total)}
-      <div class="hook2"><div class="rbanner"><span class="mart">Website redesign</span><span class="mono">Before → After</span></div><h1 class="mart" data-max-lines="2">${keep(d.hook)}</h1><p class="sub" data-max-lines="2">${esc(d.hookSub)}</p></div>
-      <div class="pair"><div class="p b"><span class="chip b">Old site</span>${phone("ph0", d.before.screen, 0.92)}</div><div class="p a"><span class="chip a">Redesign</span>${phone("ph1", d.after.screen, 0.92)}</div></div></div>`;
-    if (i === 2 || i === 3) {
-      const side = i === 2 ? d.before : d.after;
-      return `<div class="${cls(i === 2 ? "warn" : "")}">${head(i, total)}<div class="mid">${phone("ph", side.screen, 1.1)}${callouts(i === 2 ? "Old site · what’s wrong" : "Redesign · what changed", side.title, side.items)}</div>${foot(d.business || LABEL, "Swipe →")}</div>`;
+      <div class="hook2"><div class="rbanner"><span class="mart">Website redesign</span><span class="mono">Before → After</span></div><h1 class="mart" data-max-lines="3">${keep(d.hook)}</h1><p class="sub" data-max-lines="2">${esc(d.hookSub)}</p></div>
+      <div class="covph"><span class="chip b">Old site</span>${phone("ph0", d.before.screen, 2)}</div></div>`;
+    if (i === 3 || i === 4) {
+      const side = i === 3 ? d.before : d.after;
+      return `<div class="${cls(i === 3 ? "warn" : "")}">${head(i, total)}<div class="mid">${phone("ph", side.screen, 1.1)}${callouts(i === 3 ? "Old site · what’s wrong" : "Redesign · what changed", side.title, side.items)}</div>${foot(d.business || LABEL, "Swipe →")}</div>`;
     }
-    if (i === 4) {
+    if (i === 2) {
       const c = closeup(d);
       if (!d.closeup) (window.__checks || []).push({ level: "warn", msg: "No data.closeup: pick the before problem and after fix for the Up close slide" });
-      return `<div class="${cls()}">${head(4, total)}<div class="close"><div style="display:flex;flex-direction:column;gap:18px"><span class="kick mono">Up close</span><h2 class="mart" data-max-lines="2">${esc(c.title || "The change that matters most")}</h2></div>
+      return `<div class="${cls()}">${head(2, total)}<div class="close"><div style="display:flex;flex-direction:column;gap:18px"><span class="kick mono">Up close</span><h2 class="mart" data-max-lines="2">${esc(c.title || "The change that matters most")}</h2></div>
         <div class="panel" style="--tone:var(--warn)"><div class="crop" id="cb"></div><div class="cap"><span class="mono">Old site</span><span class="tt" data-max-lines="1">${esc(c.b.title)}</span></div></div>
         <div class="panel" style="--tone:var(--acc)"><div class="crop" id="ca"></div><div class="cap"><span class="mono">Redesign</span><span class="tt" data-max-lines="1">${esc(c.a.title)}</span></div></div>
         </div>${foot(d.business || LABEL, "Swipe →")}</div>`;
@@ -65,7 +68,32 @@
   }
 
   // zoomed crop of one block of a phone screen, centred, clamped to the screen
+  // cover: one big straight phone of the old site, scrolled so the problem block shows, ringed in amber
+  function placeCover(mark, checks) {
+    const ph = document.getElementById("ph0"); if (!ph) return;
+    const scr = ph.querySelector(".scr"), inner = scr.firstElementChild, s = parseFloat(scr.dataset.s);
+    const el = scr.querySelector(`[data-block="${CSS.escape(mark || "")}"]`);
+    if (!el) { checks.push({ level: "error", msg: `Cover: no block "${mark}" in the before screen` }); return; }
+    const sr = scr.getBoundingClientRect(), r = el.getBoundingClientRect();
+    const visible = (1350 - sr.top) / s; // screen px that show above the slide's bottom edge
+    const top = (r.top - sr.top) / s, h = r.height / s;
+    let dy = Math.max(0, top - Math.max(60, (visible - h) / 2));
+    dy = Math.min(dy, 844 - visible);
+    inner.style.transform = `translateY(${-dy * s}px) scale(${s})`;
+    if (dy > 0) {
+      // scrolled: keep a status bar strip in the page colour so content slides under it, like a real phone
+      const bar = document.createElement("div"); bar.className = "covbar";
+      bar.style.height = `${50 * s}px`; bar.style.background = getComputedStyle(inner.firstElementChild).backgroundColor;
+      bar.innerHTML = `<span style="font:600 ${17 * s}px/1 Inter,sans-serif;position:absolute;left:${42 * s}px;top:${18 * s}px;color:${getComputedStyle(inner.firstElementChild).color}">9:41</span>`;
+      scr.appendChild(bar);
+    }
+    const ring = document.createElement("div"); ring.className = "covring";
+    ring.style.left = `${r.left - sr.left - 12}px`; ring.style.top = `${(top - dy) * s - 12}px`;
+    ring.style.width = `${r.width + 24}px`; ring.style.height = `${Math.min(h * s + 24, 1350 - sr.top - (top - dy) * s - 20)}px`;
+    scr.appendChild(ring);
+  }
   function placeCrops(cropMap, d, checks) {
+    if (cropMap.__cover) { placeCover(cropMap.__cover.mark, checks); return; }
     const jobs = [];
     for (const [id, c] of Object.entries(cropMap)) {
       const box = document.getElementById(id); if (!box) continue;
@@ -112,13 +140,15 @@
         return `<div class="slide">${head(5, total)}<div class="cta"><div class="t"><span class="kick mono">${esc(c.kicker)}</span><h2 class="mart" data-max-lines="3">${esc(c.headline)}</h2><p class="sub" data-max-lines="2">${esc(c.sub)}</p></div>
           <div class="card"><span class="mono">${esc(c.label)}</span><span class="u mart">${esc(c.url)}</span></div></div>${foot(LABEL, "prycedigital.com")}</div>`;
       },
-      marks(d, i) {
-        if (i === 2) return { ph: d.before.items };
-        if (i === 3) return { ph: d.after.items };
+      marks(d, i, spec) {
+        const o = isV2(spec) ? 1 : 0;
+        if (i === 2 + o) return { ph: d.before.items };
+        if (i === 3 + o) return { ph: d.after.items };
         return {};
       },
       crops(d, i, spec) {
-        if (!isV2(spec) || i !== 4) return {};
+        if (isV2(spec) && i === 1) return { __cover: { mark: closeup(d).b.mark } };
+        if (!isV2(spec) || i !== 2) return {};
         const c = closeup(d);
         return { cb: { screen: "before", mark: c.b.mark }, ca: { screen: "after", mark: c.a.mark } };
       },
@@ -184,7 +214,8 @@
     const off = statCover(d) ? 1 : 0, total = d.slides.length + off;
     if (off && i === 1) return `<div class="${cls("band")}">${head(1, total)}
       <div style="display:flex;flex-direction:column;gap:44px"><span class="kick mono" style="font-size:26px">${esc(d.coverKicker || "From our study")}</span>
-      <h1 class="mart" data-max-lines="5" style="font-size:${hookPx(d.hook)}px;line-height:.94;letter-spacing:-.05em">${keep(d.hook)}</h1>
+      ${d.coverStat ? `<div style="display:flex;flex-direction:column;gap:40px"><span class="mart" data-max-lines="1" style="font-size:${big(d.coverStat.value, 230)}px;line-height:.85;letter-spacing:-.05em;white-space:nowrap">${esc(d.coverStat.value)}</span><span class="mono" data-max-lines="2" style="font-size:26px;letter-spacing:.12em;line-height:1.3;color:var(--soft)">${esc(d.coverStat.label || "")}</span></div>` : ""}
+      <h1 class="mart" data-max-lines="5" style="font-size:${d.coverStat ? Math.min(hookPx(d.hook), 84) : hookPx(d.hook)}px;line-height:.94;letter-spacing:-.05em">${keep(d.hook)}</h1>
       ${d.hookSub ? `<p data-max-lines="3" style="font-size:40px;line-height:1.28;color:var(--soft);max-width:880px;text-wrap:pretty">${esc(d.hookSub)}</p>` : ""}</div>
       ${foot(d.footer || "", "Swipe →")}</div>`;
     const n = i - off, sl = d.slides[n - 1], last = i === total;
@@ -317,7 +348,7 @@
     await waitImages(checks);
     // second pass so layout settles with real fonts
     await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
-    placeMarkers(fmt.marks ? fmt.marks(spec.data, params.slide) : {}, checks);
+    placeMarkers(fmt.marks ? fmt.marks(spec.data, params.slide, spec) : {}, checks);
     if (fmt.crops) placeCrops(fmt.crops(spec.data, params.slide, spec), spec.data, checks);
     runChecks(stage.querySelector(".slide"), fmt.needsLabel, checks);
     return checks;

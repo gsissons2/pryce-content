@@ -3,44 +3,43 @@
  "format": "stat-carousel",
  "schedule": {},
  "captions": {
-  "instagram": "Which small businesses have the best website speed scores? In our study of 12,621 Australian small-business sites, psychologists came out on top, averaging 70 out of 100 in Google’s lab test. IT consultants and accountants were close behind.\n\nHospitality and trades sat in the middle: electricians 65.5, restaurants 64.1, cafés 64.0, plumbers 63.7. The average across every site was 62.\n\nNo industry averaged 90, Google’s mark for good. Every one has room to get quicker.\n\nFree review at prycedigital.com/book\n\n#webdesign #smallbusiness #pagespeed #australia",
-  "tiktok": "The best-scoring industry averaged 70 out of 100 for speed. Google calls 90 good. #webdesign #smallbusiness #pagespeed"
+  "instagram": "We tested 12,621 Australian small-business websites in Google’s speed test. Not one industry averaged a pass.\n\nPsychologists came top at 70 out of 100. IT consultants, accountants and builders were close behind. Electricians 65.5, restaurants 64.1, cafés 64.0, plumbers 63.7. Google calls 90 good.\n\nFind your industry, then save this and check your own site tonight. Free homepage review, link in bio.\n\n#smallbusinessowner #tradiebusiness #hospitalitymarketing #australianbusiness #webdesign",
+  "tiktok": "We tested 12,621 small-business websites. Not one industry passed Google’s speed test. Where does yours rank? #smallbusinessowner #tradiebusiness #webdesign"
  },
  "alt": [
-  "Cover: Whose websites score best for speed?",
-  "70 out of 100: the best average speed score of any industry, 81 psychologists’ sites, in Google’s lab test. Google calls 90 good.",
-  "Bar chart, top four industries by average speed score: psychologists 70.0, IT consultants 69.0, accountants 68.9, builders 67.0. A dashed line at 90, Google’s good mark. No industry got there.",
-  "Bar chart, food and trades: electricians 65.5, restaurants 64.1, cafés 64.0, plumbers 63.7. All 12,621 sites averaged 62.",
-  "Even the top industry is well short of good. Every industry has room to get quicker.",
-  "Call to action: book a free review at prycedigital.com/book."
+  "Cover: 12,621 Australian small-business websites tested. Not one industry averaged a pass on Google’s speed test.",
+  "The best industry, psychologists, averaged 70 out of 100. Google calls 90 good.",
+  "Where does yours rank, 1 to 4: psychologists 70, IT consultants 69, accountants 68.9, builders 67. All short of 90.",
+  "Where does yours rank, 5 to 8: electricians 65.5, restaurants 64.1, cafés 64, plumbers 63.7.",
+  "Even the top industry is well short of good.",
+  "Save this and check your site tonight. Free homepage review, link in bio."
  ],
  "sources": [
   "Pryce Digital Lighthouse study 2026, 12,621 Australian small-business sites (prycedigital.com/research)",
   "best_10_industries and by_industry_min_n80 mean_performance and n for Psychologist, IT Consultant, Accountant, Builder, Electrician, Restaurant, Cafe and Plumber; overall_scores.performance mean (62.0), data/lighthouse-2026.json"
  ],
  "data": {
-  "hook": "Whose websites score best for speed?",
+  "hook": "Not one industry averaged a pass on Google’s speed test.",
   "footer": "12,621 Australian small-business sites",
   "slides": [
    {
     "type": "bignum",
-    "kicker": "Google’s lab test · by industry",
+    "kicker": "The best industry",
     "value": "70",
     "unit": "out of 100.",
-    "body": "The best average speed score of any industry: 81 psychologists’ sites. Google calls 90 good."
+    "body": "Psychologists’ sites came top. Google calls 90 good. Nobody got there."
    },
    {
     "type": "bars",
     "kicker": "Average speed score, Google’s lab test",
-    "title": "Top four industries",
+    "title": "Where does yours rank? 1 to 4",
     "unit": "",
     "max": 100,
     "bars": [
      {
       "label": "Psychologists",
       "value": 70.0,
-      "display": "70.0",
-      "highlight": true
+      "display": "70.0"
      },
      {
       "label": "IT consultants",
@@ -66,14 +65,13 @@
    {
     "type": "bars",
     "kicker": "Average speed score, Google’s lab test",
-    "title": "Food and trades",
+    "title": "Where does yours rank? 5 to 8",
     "unit": "",
     "max": 100,
     "bars": [
      {
       "label": "Electricians",
-      "value": 65.5,
-      "highlight": true
+      "value": 65.5
      },
      {
       "label": "Restaurants",
@@ -105,9 +103,14 @@
    },
    {
     "type": "cta",
-    "cta": "review"
+    "cta": "save"
    }
-  ]
+  ],
+  "coverStat": {
+   "value": "12,621",
+   "label": "Australian small-business websites tested"
+  },
+  "coverKicker": "Our study"
  },
  "published": {},
  "design": 2

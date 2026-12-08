@@ -3,11 +3,11 @@
  "format": "story-video",
  "schedule": {},
  "captions": {
-  "instagram": "Summer holidays, and the dog is part of the family. This cabin park’s homepage has a nice photo and a booking form for adults and children. Dogs? Not a word, just “conditions apply, see our Terms page”.\n\nWe put “Dogs welcome in six cabins” on the first photo, added the dog to the booking, wrote the rules in one line and pictured the dog-friendly cabins.\n\nDoes your site answer the question people actually have? Free review at prycedigital.com/book\n\n#dogfriendly #holidaypark #webdesign #smallbusiness #victoria",
-  "tiktok": "Bringing the dog? This cabin park’s site won’t tell you. #dogfriendly #webdesign #travel",
+  "instagram": "Would your website pass the dog test? Dog owners book on Booking.com when your homepage won’t say dogs are okay, and you pay the commission. Free homepage review, link in bio.\n\n#caravanpark #holidaypark #accommodationmarketing #smallbusinessowner #webdesign",
+  "tiktok": "Cabin park owners: this is why dog owners book you on Booking.com. #holidaypark #accommodationmarketing #webdesign",
   "youtube": {
-   "title": "Cabin park website redesign: can the dog come?",
-   "description": "A cabin park’s homepage, redesigned so dog owners can see where the dog can stay and book it. Free review: prycedigital.com/book"
+   "title": "Cabin park owners: why dog owners book you on Booking.com",
+   "description": "A typical cabin park homepage, redesigned so dog owners can book direct. Free homepage review: prycedigital.com/book"
   }
  },
  "alt": [],
@@ -19,56 +19,47 @@
   "after": {
    "screen": "screens/tidewhistle-after.json"
   },
-  "cta": "review",
+  "cta": "bio",
   "beats": [
    {
     "show": "hook",
-    "text": "Bringing the kelpie?",
-    "vo": "[excited] Two kids, one kelpie... and I'm on this cabin park's WEBSITE."
+    "text": "Dog owners book elsewhere.",
+    "vo": "[serious] Cabin parks... dog owners are booking you on Booking.com. And YOU pay the commission."
    },
    {
     "show": "before",
-    "focus": "facilities",
-    "text": "Dogs? Not a word.",
-    "vo": "[curious] Do they take dogs? Barbecue... kayaks... [annoyed] nothing."
-   },
-   {
-    "show": "before",
-    "focus": "engine-card",
-    "tap": true,
-    "text": "Adults. Children. No dog.",
-    "vo": "Booking form? [sigh] Nowhere to put him!"
-   },
-   {
-    "show": "before",
-    "focus": "engine-note",
-    "text": "“Conditions apply.”",
-    "vo": "Read the Terms? [dry amusement] Yeah... nah."
-   },
-   {
-    "show": "before",
-    "text": "Booked on the app.",
-    "vo": "[resigned] So I book on Booking.com. And the park pays the commission."
+    "focus": [
+     "facilities",
+     "engine-card",
+     "engine-note"
+    ],
+    "text": "No dogs. Anywhere.",
+    "vo": "[frustrated] Your homepage never says dogs are okay... and the form can't add one."
    },
    {
     "show": "after",
     "focus": "dogs",
-    "text": "Dogs welcome. Up top.",
-    "vo": "[upbeat] The fix? Dogs welcome. FIRST photo."
+    "text": "Dogs welcome. First photo.",
+    "vo": "[upbeat] So we put it on the FIRST photo..."
    },
    {
     "show": "after",
     "focus": "booking",
     "tap": true,
-    "text": "Two adults, one dog.",
-    "vo": "[pleased] Dog in the booking... done!"
+    "text": "Book the dog in.",
+    "vo": "and let them book the dog straight in."
    },
    {
     "show": "end",
-    "text": "",
-    "vo": "[warm] We redesign websites like this. Free review at pryce digital dot com."
+    "text": "Is yours losing these?",
+    "vo": "[warm] Want this for your park? Link in bio."
    }
-  ]
+  ],
+  "closeup": {
+   "before": "facilities",
+   "after": "dogs"
+  },
+  "strikeText": "This version loses the booking."
  },
  "published": {},
  "design": 2

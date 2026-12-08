@@ -3,23 +3,22 @@
  "format": "redesign-carousel",
  "schedule": {},
  "captions": {
-  "instagram": "A storm comes through on a Saturday and water is getting in. You find a local roofer. The homepage says “quality roofing solutions”, the phone number is part of the logo so you can’t tap it, and the only hours listed are Monday to Friday, 8 to 4.\n\nWe made leaks the headline, put weekend call-outs on the first screen, added real roof photos and a short call-back form, and kept a real call button on screen the whole way down.\n\nDoes your site say when you actually answer? Free review at prycedigital.com/book\n\n#roofing #tradies #webdesign #smallbusiness #melbourne",
-  "tiktok": "Leaking roof on a Saturday, and the site says weekdays 8 to 4. #roofing #tradies #webdesign",
-  "linkedin": "Storm season is when roofers get found online, often on a weekend. The old homepage leads with “quality roofing solutions” over a stock photo of a roof. The phone number is part of the logo image, so it can’t be tapped, and the only hours are Monday to Friday, 8 to 4. Nothing about leaks, storms or weekends.\n\nThe new version makes the job the headline: “Roof leaking? We’ll make it safe.” Weekend call-outs sit above it, real roof photos below, then a three-field call-back form and a call button that stays on screen.\n\nIf your trade site only talks about office hours, I’m happy to take a look: prycedigital.com/book"
+  "instagram": "Roofers: your website says you’re closed when it rains.\n\nIt’s Saturday and the ceiling’s dripping. A typical roofer’s homepage says “Quality roofing solutions”, hides the phone number in the logo, and lists weekday hours. The homeowner calls the next result.\n\nWe redesigned it: “Roof leaking? We’ll make it safe.” up top, storm and weekend call-outs on the first screen, and a call button that stays on screen.\n\nWould yours win the Saturday leak? Free homepage review, link in bio.\n\n#roofingbusiness #tradiebusiness #roofer #smallbusinessowner #webdesign",
+  "tiktok": "Roofers: does your website say you’re closed when it rains? #roofingbusiness #tradiebusiness #webdesign"
  },
  "alt": [
-  "Title slide: Leaking roof. It’s Saturday. A phone shows a roofing homepage with a stock roof photo and the slogan Quality roofing solutions.",
+  "Website redesign, before and after. Roofers: your website says you’re closed when it rains. A phone shows the old homepage with the slogan ringed.",
+  "Up close: the old slogan ‘Quality roofing solutions’ next to the new headline ‘Roof leaking? We’ll make it safe.’",
   "Before: the homepage with numbered problems: a phone number that is part of the logo image, a slogan instead of services, and office hours of Monday to Friday, 8 to 4.",
   "After: the redesign with a ‘Storm leaks, weekend call-outs’ label, a ‘Roof leaking? We’ll make it safe.’ headline, real roof photos, a three-field call-back form and a call button that stays on screen.",
   "Up close: the old slogan ‘Quality roofing solutions’ next to the new headline ‘Roof leaking? We’ll make it safe.’",
-  "Before and after phones side by side.",
-  "Call to action: book a free review at prycedigital.com/book."
+  "Free homepage review, link in bio."
  ],
  "data": {
   "business": "Tarrowby Roofing",
   "post": "20",
-  "hook": "Leaking roof. It’s Saturday.",
-  "hookSub": "This roofer’s website says weekdays, 8 to 4. Here’s our redesign.",
+  "hook": "Your website says you’re closed when it rains.",
+  "hookSub": "Roofers: it’s Saturday, there’s a leak, and your homepage says weekdays, 8 to 4.",
   "before": {
    "screen": "screens/tarrowby-before.json",
    "title": "Office hours. No leaks.",
@@ -88,7 +87,7 @@
     }
    ]
   },
-  "cta": "review",
+  "cta": "bio",
   "closeup": {
    "before": 1,
    "after": 0,

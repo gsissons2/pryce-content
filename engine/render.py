@@ -86,6 +86,15 @@ def render_video(spec, outdir: Path, page, silent=False):
                "-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=48000"]
         starts = meta.get("starts") or []
         clips = [(v["path"], starts[i]) for i, v in enumerate(voice) if v and i < len(starts)]
+        for k, at in enumerate(meta.get("sfx") or []):
+            # a short low hit on the cold-open cut (design 2), made here so there is no audio asset to keep
+            hit = tmp / f"hit{k}.wav"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
+                            "sine=frequency=70:duration=0.32:sample_rate=48000", "-f", "lavfi", "-i",
+                            "anoisesrc=color=pink:duration=0.08:sample_rate=48000:amplitude=0.5", "-filter_complex",
+                            "[0]volume=1.4,afade=t=out:st=0.02:d=0.3[a];[1]highpass=f=1500,afade=t=out:st=0:d=0.08[b];"
+                            "[a][b]amix=inputs=2:normalize=0,volume=0.55", "-ac", "2", str(hit)], check=True)
+            clips.append((hit, at - 0.02))
         if clips:
             # each spoken line starts a moment after its beat, mixed over silence to the video's length
             parts = []
