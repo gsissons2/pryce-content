@@ -1,0 +1,89 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:transparent}</style></head>
+<body><script type="module">
+// A photoreal phone with a live screen, posed in 3D. render.py screenshots the phone's screen from a slide,
+// then calls window.renderPhone({...}) here and lays the returned PNG over the slide in the phone's place.
+// Units are iOS points (screen 390x844). Same body as frame.html, which makes the flat front-on frames.
+import * as THREE from './vendor/three.module.js';
+import { RoomEnvironment } from './vendor/RoomEnvironment.js';
+
+const SW = 390, SH = 844, SR = 55, BZ = 11, FR = 7;
+const GW = SW + 2 * BZ, GH = SH + 2 * BZ, GR = SR + BZ;
+const BW = GW + 2 * FR, BH = GH + 2 * FR, BR = GR + FR;
+
+function rr(w, h, r) {
+  const s = new THREE.Shape(), x = -w / 2, y = -h / 2;
+  s.moveTo(x + r, y); s.lineTo(x + w - r, y); s.absarc(x + w - r, y + r, r, -Math.PI / 2, 0);
+  s.lineTo(x + w, y + h - r); s.absarc(x + w - r, y + h - r, r, 0, Math.PI / 2);
+  s.lineTo(x + r, y + h); s.absarc(x + r, y + h - r, r, Math.PI / 2, Math.PI);
+  s.lineTo(x, y + r); s.absarc(x + r, y + r, r, Math.PI, 1.5 * Math.PI); return s;
+}
+
+let renderer, pmremTex;
+function setup(w, h) {
+  if (!renderer) {
+    renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+    renderer.setPixelRatio(1); renderer.setClearColor(0x000000, 0);
+    renderer.outputColorSpace = THREE.SRGBColorSpace; renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.VSMShadowMap;
+    document.body.appendChild(renderer.domElement);
+    pmremTex = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
+  }
+  renderer.setSize(w, h);
+}
+
+function phone(tex, finish) {
+  const g = new THREE.Group();
+  const metal = new THREE.MeshPhysicalMaterial({ color: finish === "silver" ? 0xC9C7C2 : 0x2B2B2E, metalness: 1, roughness: finish === "silver" ? 0.28 : 0.34, clearcoat: 0.4, clearcoatRoughness: 0.2 });
+  const body = new THREE.Mesh(new THREE.ExtrudeGeometry(rr(BW - 11, BH - 11, BR - 5.5), { depth: 6, bevelEnabled: true, bevelThickness: 5, bevelSize: 5.5, bevelSegments: 16, curveSegments: 64 }), metal);
+  body.position.z = -10; body.castShadow = true; g.add(body);
+  const back = new THREE.Mesh(new THREE.ShapeGeometry(rr(BW - 12, BH - 12, BR - 6), 48), new THREE.MeshPhysicalMaterial({ color: 0x1b1b1d, roughness: 0.5 }));
+  back.position.z = -15.2; back.rotation.y = Math.PI; g.add(back);
+  const glass = new THREE.Mesh(new THREE.ExtrudeGeometry(rr(GW - 1.6, GH - 1.6, GR - 0.8), { depth: 0.6, bevelEnabled: true, bevelThickness: 0.6, bevelSize: 0.8, bevelSegments: 4, curveSegments: 64 }),
+    new THREE.MeshPhysicalMaterial({ color: 0x050506, roughness: 0.06, clearcoat: 1, clearcoatRoughness: 0.03 }));
+  glass.position.z = 0.2; g.add(glass);
+  const sg = new THREE.ShapeGeometry(rr(SW, SH, SR), 64), pos = sg.attributes.position, uv = sg.attributes.uv;
+  for (let i = 0; i < pos.count; i++) uv.setXY(i, (pos.getX(i) + SW / 2) / SW, (pos.getY(i) + SH / 2) / SH);
+  const scr = new THREE.Mesh(sg, new THREE.MeshBasicMaterial({ map: tex, toneMapped: false }));
+  scr.position.z = 1.6; g.add(scr);
+  // glass on top of the screen: adds only reflections of the room, as real glass does
+  const refl = new THREE.Mesh(new THREE.ShapeGeometry(rr(SW, SH, SR), 64), new THREE.MeshStandardMaterial({ color: 0x000000, metalness: 1, roughness: 0.12, envMapIntensity: 0.22, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false }));
+  refl.position.z = 1.7; g.add(refl);
+  const isl = new THREE.Mesh(new THREE.ExtrudeGeometry(rr(124, 36, 18), { depth: 0.3, bevelEnabled: true, bevelThickness: 0.3, bevelSize: 0.3, bevelSegments: 3, curveSegments: 24 }), new THREE.MeshPhysicalMaterial({ color: 0x000000, roughness: 0.15, clearcoat: 1 }));
+  isl.position.set(0, SH / 2 - 11 - 18, 1.9); g.add(isl);
+  const btn = (x, y, h) => { const m = new THREE.Mesh(new THREE.ExtrudeGeometry(rr(5, h, 2.4), { depth: 5, bevelEnabled: true, bevelThickness: 1, bevelSize: 0.8, bevelSegments: 3 }), metal); m.position.set(x, y, -8.5); m.castShadow = true; g.add(m); };
+  btn(-BW / 2 - 1.2, BH / 2 - 160, 30); btn(-BW / 2 - 1.2, BH / 2 - 235, 60); btn(-BW / 2 - 1.2, BH / 2 - 310, 60); btn(BW / 2 + 1.2, BH / 2 - 270, 96);
+  return g;
+}
+
+// opts: screen (data URL of the screen at any size), s (slide px per point at the phone's centre),
+// rx/ry/rz (degrees; rx>0 tips the top away), finish, pad (points of room around the phone), shadow (0..1)
+window.renderPhone = async function (o) {
+  const s = o.s, pad = o.pad ?? 140;
+  const wPt = BW + 2 * pad, hPt = BH + 2 * pad, w = Math.round(wPt * s), h = Math.round(hPt * s);
+  setup(w, h);
+  const tex = await new THREE.TextureLoader().loadAsync(o.screen);
+  tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
+  const scene = new THREE.Scene(); scene.environment = pmremTex;
+  const fov = o.fov ?? 22, D = (hPt / 2) / Math.tan(THREE.MathUtils.degToRad(fov / 2));
+  const cam = new THREE.PerspectiveCamera(fov, w / h, 10, D * 3); cam.position.set(0, 0, D); cam.lookAt(0, 0, 0);
+  const ph = phone(tex, o.finish || "black");
+  const d2r = THREE.MathUtils.degToRad;
+  ph.rotation.set(-d2r(o.rx || 0), d2r(o.ry || 0), d2r(o.rz || 0), "ZXY");
+  scene.add(ph);
+  const key = new THREE.DirectionalLight(0xffffff, 2.0); key.position.set(-500, 700, 900); key.castShadow = true;
+  key.shadow.mapSize.set(2048, 2048); key.shadow.radius = 28; key.shadow.blurSamples = 25; key.shadow.bias = -0.0005;
+  Object.assign(key.shadow.camera, { left: -700, right: 700, top: 900, bottom: -900, near: 10, far: 3000 });
+  scene.add(key); scene.add(new THREE.AmbientLight(0xffffff, 0.15));
+  if (o.shadow) {
+    // the surface the phone rests over: only its shadow is drawn
+    const ground = new THREE.Mesh(new THREE.PlaneGeometry(4000, 4000), new THREE.ShadowMaterial({ opacity: o.shadow }));
+    ground.position.z = -(o.lift ?? 60); ground.receiveShadow = true; scene.add(ground);
+  }
+  renderer.render(scene, cam);
+  // where the body's top corners land in the image, so labels can sit on the phone's real top edge
+  ph.updateMatrixWorld(true);
+  const proj = (x, y) => { const v = new THREE.Vector3(x, y, 0).applyMatrix4(ph.matrixWorld).project(cam); return [(v.x + 1) / 2 * w, (1 - v.y) / 2 * h]; };
+  return { png: renderer.domElement.toDataURL("image/png"), w, h, tl: proj(-BW / 2 + BR * 0.6, BH / 2), tr: proj(BW / 2 - BR * 0.6, BH / 2) };
+};
+window.__ready = true;
+</script></body></html>

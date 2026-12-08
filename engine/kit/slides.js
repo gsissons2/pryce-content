@@ -14,13 +14,14 @@
   const head = (num, total) => `<div class="s-head mono"><span>Pryce Digital</span><span>${String(num).padStart(2, "0")} / ${String(total).padStart(2, "0")}</span></div>`;
   const foot = (l, r) => `<div class="s-foot"><div class="s-rule"></div><div class="s-foot-row mono"><span>${esc(l)}</span><span>${esc(r)}</span></div></div>`;
 
-  // phone in a bezel, screen scaled by s
+  // phone: a photoreal frame rendered in three.js (engine/phone3d, img/frame-*.png) laid over the live screen.
+  // The .bezel box keeps its old size (screen + 10px) so every layout stays put; the frame image is larger
+  // and hangs over it. The frame has the island, so no HTML island.
   function phone(id, screen, s) {
-    const W = Math.round(390 * s), H = Math.round(844 * s), r = Math.round(48 * s);
-    return `<div class="bezel" id="${id}" style="width:${W + 20}px;height:${H + 20}px;border-radius:${r + 10}px">
+    const W = Math.round(390 * s), H = Math.round(844 * s), r = Math.round(55 * s);
+    return `<div class="bezel" id="${id}" style="--s:${s};width:${W + 20}px;height:${H + 20}px;border-radius:${r + 10}px">
       <div class="scr" style="width:${W}px;height:${H}px;border-radius:${r}px" data-s="${s}">
         <div style="position:absolute;left:0;top:0;transform:scale(${s});transform-origin:0 0">${renderScreen(screen)}</div>
-        <div class="island" style="top:${Math.round(11 * s)}px;left:${Math.round((W - 120 * s) / 2)}px;width:${Math.round(120 * s)}px;height:${Math.round(34 * s)}px"></div>
       </div></div>`;
   }
 
@@ -113,7 +114,7 @@
       // scrolled: keep a status bar strip in the page colour so content slides under it, like a real phone
       const bar = document.createElement("div"); bar.className = "covbar";
       bar.style.height = `${50 * s}px`; bar.style.background = getComputedStyle(inner.firstElementChild).backgroundColor;
-      bar.innerHTML = `<span style="font:600 ${17 * s}px/1 Inter,sans-serif;position:absolute;left:${42 * s}px;top:${18 * s}px;color:${getComputedStyle(inner.firstElementChild).color}">9:41</span>`;
+      bar.innerHTML = `<span style="font:600 ${17 * s}px/1 Inter,sans-serif;position:absolute;left:${42 * s}px;top:${18 * s}px;color:${getComputedStyle(inner.firstElementChild).color}">${(window.__feel || {}).clock || "10:12"}</span>`;
       scr.appendChild(bar);
     }
     const ring = document.createElement("div"); ring.className = `covring ${tone}`;
@@ -127,8 +128,13 @@
       if (cv.layout === "crop") { placeCrops({ cvc: { screen: "before", mark: cv.mark } }, d, checks, 560); return; }
       placeCover(cv.mark, checks);
       if (cv.layout === "pair") placeCover(cv.amark, checks, "ph1", "acc");
-      // angles go on after measuring, so the scroll and ring maths stay in flat screen space
-      document.querySelectorAll(".cover-tilt .covph, .cover-type .covph, .cover-pair .p").forEach(el => el.classList.add("angled"));
+      // Cover phones are posed in 3D: render.py photographs the flat screen, renders a real phone at this pose
+      // (engine/phone3d/phone.html) and lays it over. If that fails it falls back to the flat 2D angles (.angled).
+      // rx tips the top away, ry turns it, rz rolls it (degrees).
+      const POSES = { phone: { rx: 10, ry: -12, rz: -3 }, tilt: { rx: 24, ry: -24, rz: -10 }, type: { rx: 16, ry: -22, rz: 10 } };
+      const pose = (id, p) => { const b = document.getElementById(id); if (b) b.dataset.pose = JSON.stringify(p); };
+      if (cv.layout === "pair") { pose("ph0", { rx: 12, ry: 20, rz: -5, dim: 1 }); pose("ph1", { rx: 12, ry: -20, rz: 4 }); }
+      else pose("ph0", POSES[cv.layout] || POSES.phone);
       return;
     }
     const jobs = [];
@@ -390,7 +396,9 @@
     const fmt = FORMATS[spec.format];
     if (!fmt) return [{ level: "error", msg: `Unknown format ${spec.format}` }];
     const stage = document.getElementById("stage");
+    const feel = window.seedFeel(spec.id);
     stage.innerHTML = fmt.slide(spec.data, params.slide, spec);
+    stage.querySelectorAll(".slide").forEach(el => { el.style.setProperty("--lx", feel.lx); el.style.setProperty("--ly", feel.ly); });
     await checkFonts(checks);
     await waitImages(checks);
     // second pass so layout settles with real fonts

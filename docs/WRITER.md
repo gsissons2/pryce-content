@@ -147,6 +147,9 @@ The video for each redesign is a `story-video` (spec in `docs/FORMATS.md`), usin
 - No testimonials, ratings, review counts or client results.
 - No numbers that are not in the data bank.
 - Never merge the PR, never edit the publish workflow, never touch `published` fields.
+- No one on camera: no face, no talking head, no "some bloke" selfie video (Graham, 8 Dec: Pryce is a premium brand, and premium brands only show people when it's very high quality). The realism comes from the craft: rendered phones, real photos, texture, believable copy.
+- No placeholder details on screens: no "Lic. 12345", no lorem, no Nov dates in December. Every licence, date, price and number on a phone screen must read as real at a glance.
+- Accommodation and trades only. No cafés, pizza shops or office industries (Graham, 8 Dec).
 
 ## Formats wanted (build these next, in a Claude Code session)
 
