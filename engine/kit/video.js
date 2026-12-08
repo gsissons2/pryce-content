@@ -139,8 +139,8 @@
     const html = shell(v2 ? "Website redesign" : LABEL) + caps +
       `<div id="win" style="position:absolute;left:0;right:0;top:${CAM.winTop}px;height:${CAM.winH}px;overflow:hidden${v2 ? `;-webkit-mask-image:linear-gradient(to bottom,#000 ${CAM.safeMaxY + 60 - CAM.winTop}px,transparent ${CAM.safeMaxY + 200 - CAM.winTop}px)` : ""}">
        <div id="cam" style="position:absolute;left:0;top:0;width:${PW}px;height:${PH}px;transform-origin:0 0">
-         <div id="lb" style="position:absolute;left:0;top:0">${window.KIT.phone("phb", d.before.screen, S)}</div>
-         <div id="la" style="position:absolute;left:0;top:0">${window.KIT.phone("pha", d.after.screen, S)}</div>
+         <div id="lb" style="position:absolute;left:0;top:0;z-index:1">${window.KIT.phone("phb", d.before.screen, S)}</div>
+         <div id="la" style="position:absolute;left:0;top:0;z-index:2">${window.KIT.phone("pha", d.after.screen, S)}</div>
          <div class="wipe" id="wipe"></div>
        </div><div id="tap"><i></i></div></div>` +
       (v2 ? `<div id="vcover" class="bg-${esc(((d.cover || {}).bg) || "ink")}"><div class="vband"><span class="vpill is it">Website redesign</span><span class="vhook bs" data-max-lines="3">${esc((d.cover || {}).text || (d.beats[0] || {}).text || "")}</span></div><div class="vring"></div></div>` : "") +
