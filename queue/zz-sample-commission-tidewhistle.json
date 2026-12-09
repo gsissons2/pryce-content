@@ -1,0 +1,91 @@
+{
+ "id": "zz-sample-commission-tidewhistle",
+ "format": "story-video",
+ "schedule": {
+  "instagram": "2027-01-20T12:30:00+11:00",
+  "tiktok": "2027-01-20T12:45:00+11:00",
+  "youtube": "2027-01-20T18:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "Cabin parks: what does one dog-owner booking through Booking.com cost you?\n\n#motelowner #accommodationmarketing #smallbusinessowner #webdesign #australianbusiness",
+  "tiktok": "Cabin parks: what does one dog-owner booking through Booking.com cost you? #accommodationmarketing #webdesign",
+  "youtube": {
+   "title": "Cabin parks: what does one dog-owner booking through Booking.com cos",
+   "description": "Free homepage review: prycedigital.com/book"
+  }
+ },
+ "alt": [],
+ "data": {
+  "business": "Tidewhistle Cabins",
+  "before": {
+   "screen": "screens/tidewhistle-before.json"
+  },
+  "after": {
+   "screen": "screens/tidewhistle-after.json"
+  },
+  "cta": "bio",
+  "beats": [
+   {
+    "show": "hook",
+    "text": "$60 to Booking.com. Why?",
+    "vo": "[dry] Sixty bucks. That's what your website just cost you."
+   },
+   {
+    "show": "before",
+    "focus": [
+     "facilities",
+     "engine-card"
+    ],
+    "tags": [
+     "Facilities: dogs not listed",
+     "Booking form: no dog"
+    ],
+    "text": "Your site never says dogs.",
+    "vo": "[curious] It never says dogs are fine. So they book on the app... and the app takes fifteen percent."
+   },
+   {
+    "show": "after",
+    "focus": "dogs",
+    "text": "Dogs welcome. First thing.",
+    "vo": "[upbeat] Say it first thing..."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "tap": "book",
+    "text": "Booked direct. You keep $60.",
+    "vo": "[pleased] let them book the dog in... and the sixty's yours."
+   },
+   {
+    "show": "end",
+    "text": "How many $60s this summer?",
+    "vo": "[warm] Now times that by summer. Link in bio."
+   }
+  ],
+  "closeup": {
+   "before": "facilities",
+   "after": "dogs"
+  },
+  "cover": {
+   "bg": "amber"
+  },
+  "transition": "swipe",
+  "payoff": {
+   "kind": "booked",
+   "title": "Booking confirmed",
+   "sub": "Dog-friendly cabin · Sat 9 to Mon 11 Jan · 2 adults, 1 dog"
+  },
+  "look": {
+   "before": "The usual homepage",
+   "after": "Our redesign",
+   "bar": "none",
+   "barText": "Before / after",
+   "pill": "line"
+  },
+  "voice": {
+   "oneTake": true
+  }
+ },
+ "published": {},
+ "design": 2
+}

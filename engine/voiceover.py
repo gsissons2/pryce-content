@@ -52,6 +52,13 @@ def synthesize(spec: dict, cache: Path, silent: bool = False):
     cache.mkdir(parents=True, exist_ok=True)
     lines = [(b.get("vo") or "").strip() for b in beats]
     out, checks = [], []
+    # "oneTake": read the whole script in one go and cut it at the beat boundaries, so the voice
+    # carries through like a person talking instead of resetting on every line (Dec 2026 trial).
+    if over.get("oneTake") and sum(1 for l in lines if l) > 1:
+        try:
+            return _one_take(lines, voice, model, settings, tempo, key, cache), checks
+        except Exception as e:  # fall back to line-by-line rather than fail the render
+            checks.append({"level": "warn", "msg": f"One-take voiceover failed ({str(e)[:120]}), read line by line instead"})
     for i, text in enumerate(lines):
         if not text:
             out.append(None)
@@ -78,3 +85,56 @@ def synthesize(spec: dict, cache: Path, silent: bool = False):
             raw.unlink()
         out.append({"path": path, "secs": round(_secs(path), 3)})
     return out, checks
+
+
+_TRIM = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.03"
+
+
+def _one_take(lines, voice, model, settings, tempo, key, cache: Path):
+    """Whole script in one request (with timestamps), split into one clip per beat."""
+    import base64, re, requests
+    text, spans = "", []
+    for l in lines:
+        if not l:
+            spans.append(None)
+            continue
+        if text:
+            text += " "
+        # start on the first spoken character, after any leading [audio tags]
+        lead = re.match(r"(\s*\[[^\]]*\]\s*)*", l).end()
+        spans.append((len(text) + lead, len(text) + len(l)))
+        text += l
+    body = {"text": text, "model_id": model, "voice_settings": settings}
+    h = hashlib.sha256(json.dumps([voice, body, tempo, "onetake"], sort_keys=True).encode()).hexdigest()[:20]
+    raw, meta = cache / f"{h}.take.mp3", cache / f"{h}.take.json"
+    if not (raw.exists() and meta.exists()):
+        r = requests.post(API.format(voice=voice) + "/with-timestamps", params={"output_format": "mp3_44100_128"},
+                          headers={"xi-api-key": key}, json=body, timeout=180)
+        if r.status_code != 200:
+            raise RuntimeError(f"ElevenLabs HTTP {r.status_code} {r.text[:120]}")
+        j = r.json()
+        al = j.get("alignment") or {}
+        if len(al.get("characters") or []) != len(text):
+            al = j.get("normalized_alignment") or al
+        if len(al.get("characters") or []) != len(text):
+            raise RuntimeError("timestamps don't line up with the script")
+        raw.write_bytes(base64.b64decode(j["audio_base64"]))
+        meta.write_text(json.dumps({"s": al["character_start_times_seconds"], "e": al["character_end_times_seconds"]}))
+    al = json.loads(meta.read_text())
+    total = _secs(raw)
+    real = [sp for sp in spans if sp]
+    out = []
+    for i, sp in enumerate(spans):
+        if not sp:
+            out.append(None)
+            continue
+        k = real.index(sp)
+        start = 0.0 if k == 0 else max(0.0, al["s"][sp[0]] - 0.04)
+        end = total if k == len(real) - 1 else max(start + 0.1, al["s"][real[k + 1][0]] - 0.04)
+        path = cache / f"{h}.b{i}.mp3"
+        if not path.exists():
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-ss", f"{start:.3f}", "-to", f"{end:.3f}",
+                            "-af", f"{_TRIM},areverse,{_TRIM},areverse" + (f",atempo={tempo}" if tempo != 1.0 else ""),
+                            "-c:a", "libmp3lame", "-b:a", "128k", str(path)], check=True)
+        out.append({"path": path, "secs": round(_secs(path), 3)})
+    return out

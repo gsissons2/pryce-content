@@ -1,0 +1,96 @@
+{
+ "id": "zz-sample-readaloud-pennycress",
+ "format": "story-video",
+ "schedule": {
+  "instagram": "2027-01-20T12:30:00+11:00",
+  "tiktok": "2027-01-20T12:45:00+11:00",
+  "youtube": "2027-01-20T18:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "Guesthouses: read your homepage like a guest who can't do stairs. Does it answer them?\n\n#motelowner #accommodationmarketing #smallbusinessowner #webdesign #australianbusiness",
+  "tiktok": "Guesthouses: read your homepage like a guest who can't do stairs. Does it answer them? #accommodationmarketing #webdesign",
+  "youtube": {
+   "title": "Guesthouses: read your homepage like a guest who can't do stairs. Do",
+   "description": "Free homepage review: prycedigital.com/book"
+  }
+ },
+ "alt": [],
+ "data": {
+  "business": "Pennycress House",
+  "before": {
+   "screen": "screens/pennycress-before.json"
+  },
+  "after": {
+   "screen": "screens/pennycress-after.json"
+  },
+  "cta": "bio",
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Your homepage, read by a guest.",
+    "vo": "[playful] Let's read your guesthouse website... like a guest who can't do stairs."
+   },
+   {
+    "show": "before",
+    "focus": "hero",
+    "text": "First photo: stairs.",
+    "vo": "[deadpan] 'A country escape.' Lovely... that's a staircase."
+   },
+   {
+    "show": "before",
+    "focus": "rooms-copy",
+    "text": "“Period features.”",
+    "vo": "[dry amusement] 'Period features.' So... more stairs?"
+   },
+   {
+    "show": "before",
+    "focus": "contact",
+    "text": "“Please contact us.”",
+    "vo": "[sigh] 'Please contact us.' At eleven at night? They'll book somewhere else."
+   },
+   {
+    "show": "after",
+    "focus": "access",
+    "text": "Level entry. Said up top.",
+    "vo": "[upbeat] Ours just answers it. Level entry, walk-in shower..."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "tap": "book",
+    "text": "Booked. No email.",
+    "vo": "[pleased] two taps, booked."
+   },
+   {
+    "show": "end",
+    "text": "Would yours pass a read-aloud?",
+    "vo": "[warm] Want yours read out? Link in bio."
+   }
+  ],
+  "closeup": {
+   "before": "rooms-copy",
+   "after": "access"
+  },
+  "cover": {
+   "bg": "paper"
+  },
+  "transition": "swipe",
+  "payoff": {
+   "kind": "booked",
+   "title": "Booking confirmed",
+   "sub": "The Garden Room · Fri 18 to Sun 20 Dec · level entry, no steps"
+  },
+  "look": {
+   "before": "Read aloud",
+   "after": "Our redesign",
+   "bar": "none",
+   "barText": "Before / after",
+   "pill": "line"
+  },
+  "voice": {
+   "oneTake": true
+  }
+ },
+ "published": {},
+ "design": 2
+}
