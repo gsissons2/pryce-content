@@ -46,7 +46,7 @@
           "above"
         ],
         "text": "Can Mum get in? Your site won’t say.",
-        "vo": "[serious] Guesthouses: first photo’s a staircase, the rooms don’t say which floor, and access is... please contact us.",
+        "vo": "[serious] Guesthouses: can Mum get in? First photo’s a staircase, no floor listed, and access is... please contact us.",
         "hunt": true
       },
       {
@@ -59,8 +59,8 @@
         "show": "after",
         "focus": "booking",
         "tap": "book",
-        "text": "Book that exact room.",
-        "vo": "and they book it direct... and the sixty-three dollars Booking.com would take stays with you."
+        "text": "$63 stays with you.",
+        "vo": "they book direct... and the sixty-three dollars stays with you."
       },
       {
         "show": "end",

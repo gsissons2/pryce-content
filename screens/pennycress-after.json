@@ -15,10 +15,10 @@
     {
       "type": "photoOverlay",
       "id": "photo-header",
-      "height": 210,
-      "photo": "cand-au/access-floor.jpg",
-      "pos": "center 60%",
-      "shade": "linear-gradient(180deg, rgba(24,22,18,0.72) 0%, rgba(24,22,18,0.15) 50%, rgba(24,22,18,0.72) 100%)",
+      "height": 250,
+      "photo": "cand-au/access-shower-a.jpg",
+      "pos": "center 80%",
+      "shade": "linear-gradient(180deg, rgba(24,22,18,0.6) 0%, rgba(24,22,18,0) 35%, rgba(24,22,18,0) 60%, rgba(24,22,18,0.6) 100%)",
       "blocks": [
         {
           "type": "status",

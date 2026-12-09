@@ -425,7 +425,9 @@
       const po = q("#payoff");
       if (po) {
         const ti = d.beats.findIndex(x => x.tap && x.show === "after"), pa = ti >= 0 ? T[ti][0] + 0.8 : Infinity, pp = ease(clamp((t - pa) / 0.32));
-        po.style.opacity = t >= pa ? (po.classList.contains("po-call") ? pp : 1) : 0;
+        // strict audit round 6: the booking sheet fades out under the end card (its "$63" showed through the URL pill)
+        const ei = d.beats.findIndex(x => x.show === "end"), gone = ei >= 0 ? ease(clamp((t - T[ei][0]) / 0.3)) : 0;
+        po.style.opacity = (t >= pa ? (po.classList.contains("po-call") ? pp : 1) : 0) * (1 - gone);
         if (po.classList.contains("po-sheet")) { po.querySelector(".po-dim").style.opacity = pp; po.querySelector(".po-card").style.transform = `translateY(${(1 - pp) * 60}px) scale(${0.9 + 0.1 * pp})`; po.querySelector(".po-card").style.opacity = pp; }
         else { const sub = po.querySelector(".po-sub"); sub.style.opacity = 0.55 + 0.45 * Math.abs(Math.cos((t - pa) * 2.4)); }
       }
