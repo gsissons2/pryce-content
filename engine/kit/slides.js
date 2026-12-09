@@ -51,8 +51,8 @@
   function ctaSlide(c, num, total, footL, share, ctaKey) {
     const kicker = share ? (c.shareKicker || "Know one?") : c.kicker, headline = share || c.headline;
     const sub = share ? (c.shareSub || SHARE_SUB[ctaKey] || "Want yours checked? It’s free, in plain English, no obligation.") : c.sub;
-    return `<div class="${cls("band")}">${head(num, total)}<div class="cta${share ? " shared" : ""}"><div class="t"><span class="kick mono">${esc(kicker)}</span><h2 class="is" data-max-lines="${share ? 4 : 3}" style="font-size:${share ? 84 : 104}px">${dotted(headline)}</h2><p class="sub" data-max-lines="2" style="font-size:38px">${esc(sub)}</p></div>
-      <div class="card"><span class="mono">${esc(c.label)}</span><span class="u bs">${esc(c.url)}</span></div></div>${foot(footL, "prycedigital.com")}</div>`;
+    return `<div class="${cls("band")}">${head(num, total)}<div class="cta${share ? " shared" : ""}"><div class="t"><span class="kick mono">${esc(kicker)}</span><h2 class="is" data-max-lines="${share ? 4 : 3}" style="font-size:${share ? 84 : 104}px">${dotted(headline)}</h2><p class="sub" data-max-lines="${c.url ? 2 : 4}" style="font-size:${c.url ? 38 : 44}px">${esc(sub)}</p></div>
+      ${c.url ? `<div class="card"><span class="mono">${esc(c.label)}</span><span class="u bs">${esc(c.url)}</span></div>` : ""}</div>${foot(footL, "prycedigital.com")}</div>`;
   }
   // covers vary so the grid never repeats itself: data.cover = {layout, bg, mark}
   //   layout: phone (straight phone, ringed problem) | tilt (big angled phone) | pair (usual and redesign phones, angled)
