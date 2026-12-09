@@ -16,7 +16,7 @@
       "type": "photoOverlay",
       "id": "photo-header",
       "height": 230,
-      "photo": "motel/park-cabin.jpg",
+      "photo": "cand-au/lake-cloud.jpg",
       "pos": "center",
       "shade": "linear-gradient(180deg, rgba(16,24,22,0.70) 0%, rgba(16,24,22,0.10) 50%, rgba(16,24,22,0.68) 100%)",
       "blocks": [
@@ -91,12 +91,12 @@
             {
               "name": "Yard Cottage",
               "price": "",
-              "photo": "cand-au/dog-grass-kelpie.jpg"
+              "photo": "cand-au/cottage-stone-tin.jpg"
             },
             {
               "name": "Paddock Cabin",
               "price": "",
-              "photo": "cand-au/dog-hay-kelpie.jpg"
+              "photo": "cand-au/cottage-green.jpg"
             }
           ]
         },
@@ -106,7 +106,7 @@
           "blocks": [
             {
               "type": "para",
-              "text": "Both cabins have a fenced yard. Off-lead beach a short walk away.",
+              "text": "Yard Cottage has a fenced yard. Off-lead beach a short walk away.",
               "size": 14
             }
           ]
