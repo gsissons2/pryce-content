@@ -68,7 +68,8 @@
   }
   function coverV2(d, total) {
     const cv = coverOf(d), bgc = cv.bg === "blue" ? "band" : cv.bg === "ink" ? "" : cv.bg;
-    const hook = (extra, sub = true) => `<div class="hook2 ${extra}"><div class="rbanner"><span class="is it">Website redesign</span><span class="mono">${esc(d.bannerSub || "How we’d fix it")}</span></div><h1 class="bs" data-max-lines="${extra === "big" ? 4 : 3}">${keep(d.hook)}</h1>${sub && d.hookSub ? `<p class="sub" data-max-lines="2">${esc(d.hookSub)}</p>` : ""}</div>`;
+    // strict audit round 7: data.banner false drops the "Website redesign" pill so the reader (in the hook) leads the cover
+    const hook = (extra, sub = true) => `<div class="hook2 ${extra}">${d.banner === false ? "" : `<div class="rbanner"><span class="is it">Website redesign</span><span class="mono">${esc(d.bannerSub || "How we’d fix it")}</span></div>`}<h1 class="bs" data-max-lines="${extra === "big" || d.banner === false ? 4 : 3}">${keep(d.hook)}</h1>${sub && d.hookSub ? `<p class="sub" data-max-lines="2">${esc(d.hookSub)}</p>` : ""}</div>`;
     const open = `<div class="${cls(`start cover-${cv.layout} ${bgc}`.trim())}">${head(1, total)}`;
     if (cv.layout === "pair") return open + hook(cv.sub ? "withsub" : "", !!cv.sub) +
       `<div class="pair"><div class="p b"><span class="chip b">${esc(d.beforeLabel || "The usual homepage")}</span>${phone("ph0", d.before.screen, 1.12)}</div><div class="p a"><span class="chip a">Redesign</span>${phone("ph1", d.after.screen, 1.12)}</div></div></div>`;
