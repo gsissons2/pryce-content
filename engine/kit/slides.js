@@ -102,12 +102,16 @@
         </div>${foot(d.footLabel || "Website redesign", "Swipe →")}</div>`;
     }
     if (i === 5 && d.money) {
-      const m = d.money;
-      return `<div class="${cls()}">${head(5, total)}<div class="mid" style="display:flex;flex-direction:column;gap:44px;justify-content:center;align-items:stretch;width:100%">
-        <div style="display:flex;flex-direction:column;gap:22px"><span class="kick mono" style="font-size:32px">${esc(m.kicker || "")}</span><h2 class="is" data-max-lines="2" style="font-size:88px;line-height:1">${dotted(m.title)}</h2></div>
-        <div style="display:flex;flex-direction:column;gap:22px">${m.rows.map(r => `<div style="display:flex;justify-content:space-between;align-items:center;gap:30px;padding:34px 40px;border-radius:28px;${r.good ? "background:var(--acc);color:#0B0B0B" : "background:rgba(255,255,255,.06);color:var(--fg)"}">
+      const m = d.money, sv = m.survey;
+      // real proof (engine/scan.py): a counted survey of real local homepages, numbers from assets/proof/scan-*/result.json
+      const survey = sv ? `<div style="display:flex;flex-direction:column;gap:18px;padding:36px 40px;border-radius:28px;background:#F5B841;color:#0B0B0B">
+          <span class="bs" style="font-size:150px;line-height:.85;white-space:nowrap">${esc(sv.value)}</span>
+          <div style="display:flex;flex-direction:column;gap:8px;min-width:0"><span data-max-lines="3" style="font:600 36px/1.2 Geist,system-ui,sans-serif">${esc(sv.body)}</span><span data-max-lines="1" style="font:400 22px/1.3 Geist,system-ui,sans-serif;opacity:.7">${esc(sv.foot || "")}</span></div></div>` : "";
+      return `<div class="${cls()}">${head(5, total)}<div class="mid" style="display:flex;flex-direction:column;gap:${sv ? 30 : 44}px;justify-content:center;align-items:stretch;width:100%">
+        ${survey}<div style="display:flex;flex-direction:column;gap:22px"><span class="kick mono" style="font-size:32px">${esc(m.kicker || "")}</span>${m.title ? `<h2 class="is" data-max-lines="2" style="font-size:${sv ? 68 : 88}px;line-height:1">${dotted(m.title)}</h2>` : ""}</div>
+        <div style="display:flex;flex-direction:column;gap:22px">${m.rows.map(r => `<div style="display:flex;justify-content:space-between;align-items:center;gap:30px;padding:${sv ? "22px 36px" : "34px 40px"};border-radius:28px;${r.good ? "background:var(--acc);color:#0B0B0B" : "background:rgba(255,255,255,.06);color:var(--fg)"}">
           <div style="display:flex;flex-direction:column;gap:10px"><span style="font:600 38px/1.1 Geist,system-ui,sans-serif">${esc(r.label)}</span><span style="font:400 28px/1.3 Geist,system-ui,sans-serif;opacity:.75">${esc(r.note || "")}</span></div>
-          <span class="bs" style="font-size:120px;line-height:.9;white-space:nowrap">${esc(r.value)}</span></div>`).join("")}</div>
+          <span class="bs" style="font-size:${sv ? 96 : 120}px;line-height:.9;white-space:nowrap">${esc(r.value)}</span></div>`).join("")}</div>
         ${m.foot ? `<p style="font:400 32px/1.35 Geist,system-ui,sans-serif;color:var(--soft);margin:0">${esc(m.foot)}</p>` : ""}</div>${foot(d.footLabel || "Website redesign", "Swipe →")}</div>`;
     }
     if (i === 5) return `<div class="${cls()}">${head(5, total)}<div class="sbs">

@@ -6,7 +6,7 @@
     "tiktok": "2026-12-11T13:30:00+11:00"
   },
   "captions": {
-    "instagram": "Cabin park owners: your site won’t say ‘dogs OK’. Booking.com will.\n\nOn a 2-night, $380 stay, that’s about $57 in commission. A typical cabin park homepage has a lovely photo and a booking form for adults and children. Bring the dog? You have to guess, from “conditions apply, see our Terms page”. So families with a dog book wherever says yes, and when they search Google for dog-friendly cabins, the booking sites come up because your homepage never says “dog”.\n\nThe redesign puts “Dogs welcome in six cabins” on the first photo, adds the dog to the booking, writes the rules in one line and shows the dog-friendly cabins. Our Direct Booking Kit is a new site, a shorter path to your booking engine, your Google profile and a monthly rate check. $0 upfront, $399 a month. Seven dog stays a month booked direct covers it. After that, you keep $57 each.\n\nWant to see yours? Comment DOGS and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free.\n\n#caravanparkowner #holidayparkowner #caravanparkaustralia #holidaypark #tourismbusiness",
+    "instagram": "Cabin park owners: your site won’t say ‘dogs OK’. Booking.com will.\n\nOn a 2-night, $380 stay, that’s about $57 in commission. Today I checked 33 independent Gippsland cabin and caravan park homepages: 16 never mention dogs or pets. A typical one has a lovely photo and a booking form for adults and children. Bring the dog? You have to guess, from “conditions apply, see our Terms page”. So families with a dog book wherever says yes, and when they search Google for dog-friendly cabins, the booking sites come up because your homepage never says “dog”.\n\nThe redesign puts “Dogs welcome in six cabins” on the first photo, adds the dog to the booking, writes the rules in one line and shows the dog-friendly cabins. Our Direct Booking Kit is a new site, a shorter path to your booking engine, your Google profile and a monthly rate check. $0 upfront, $399 a month. Seven dog stays a month booked direct covers it. After that, you keep $57 each.\n\nWant to see yours? Comment DOGS and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free.\n\n#caravanparkowner #holidayparkowner #caravanparkaustralia #holidaypark #tourismbusiness",
     "tiktok": "Cabin parks: your site won’t say ‘dogs OK’. Booking.com will, and keeps about $57 of a $380 stay. Comment DOGS for a free 2-min screen recording of your homepage. #holidayparkowner #caravanparkowner #caravanparkaustralia"
   },
   "alt": [
@@ -14,7 +14,7 @@
     "Up close: the usual homepage’s only pet rule, ‘Park rules and conditions apply. See our Terms page.’, next to ‘Dogs welcome in six cabins’ on the same lake photo.",
     "The usual homepage with numbered problems, top to bottom: the booking form only takes adults and children, the pet rules hide behind ‘conditions apply’, and the facilities list never mentions dogs.",
     "The redesign: ‘Dogs welcome in six cabins’ on the same lake photo, the dog in the booking form (Fri 22 to Sun 24 Jan, 2 adults, 1 dog, $380), the rules in one line (on a lead in the park, off-lead in the fenced paddock, never left alone), and the dog-friendly cabins: Yard Cottage, a cottage with a fenced yard, and the off-lead paddock.",
-    "A dog owner searches Google for ‘dog friendly cabins Gippsland’. Booking.com: yes, a pets allowed filter and the pet policy on every listing. Your site now: no, ‘dog’ isn’t on the homepage. Your site redesigned: yes, dogs welcome in the first line. If ‘dog’ isn’t on your page, Google sends that search to the booking sites. Seven dog stays a month covers the Kit; after that, you keep $57 each. $0 upfront.",
+    "16 of 33 independent Gippsland cabin and caravan park homepages checked on 9 Dec 2026 never mention dogs or pets. Then a dog owner searches Google for ‘dog friendly cabins Gippsland’. Booking.com: yes, a pets allowed filter on every search. Your site now: no, ‘dog’ isn’t on the homepage. Your site redesigned: yes, dogs welcome in the first line. 7 dog stays a month × $57 = $399, the Kit’s monthly fee. After that, you keep it all.",
     "Want to see yours? Comment DOGS and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free."
   ],
   "data": {
@@ -124,12 +124,12 @@
       "sub": true
     },
     "money": {
-      "kicker": "A dog owner searches Google for",
-      "title": "‘Dog friendly cabins Gippsland’",
+      "kicker": "Then a dog owner searches ‘dog friendly cabins Gippsland’",
+      "title": null,
       "rows": [
         {
           "label": "Booking.com",
-          "note": "A ‘Pets allowed’ filter, and the pet policy on every listing",
+          "note": "A ‘Pets allowed’ filter on every search",
           "value": "Yes"
         },
         {
@@ -144,7 +144,12 @@
           "good": true
         }
       ],
-      "foot": "If “dog” isn’t on your page, Google sends that search to the booking sites. Seven dog stays a month covers the Kit. After that, you keep $57 each. $0 upfront."
+      "foot": "7 dog stays a month × $57 = $399, the Kit’s monthly fee. After that, you keep it all.",
+      "survey": {
+        "value": "16 of 33",
+        "body": "independent Gippsland cabin and caravan park homepages I checked never mention dogs or pets.",
+        "foot": "Counted 9 Dec 2026 · names kept private"
+      }
     },
     "bannerSub": "For cabin park owners",
     "banner": false
