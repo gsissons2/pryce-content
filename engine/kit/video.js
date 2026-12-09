@@ -238,7 +238,7 @@
         ${v2 ? `#v .fring{border-width:7px;border-radius:16px}
         #v .fring.before{border-color:var(--warn);box-shadow:0 0 0 9999px rgba(11,11,11,.32)}
         #v .fring .ftag{position:absolute;left:-7px;top:calc(100% + 12px);white-space:nowrap;background:var(--warn);color:#0B0B0B;font-family:Geist,system-ui,sans-serif;font-weight:600;font-size:30px;letter-spacing:-.02em;padding:10px 16px;border-radius:10px}
-        #v .fring .ftag.in{left:14px;top:34%}` : ""}
+        #v .fring .ftag.in{left:14px;top:34%}#v .fring .ftag.up{top:auto;bottom:calc(100% + 12px)}` : ""}
       </style>`;
     return { html, T, duration, coverAt: v2 ? 1.6 : 1.2, PW, PH, S, flip, look: V };
   }
@@ -257,7 +257,8 @@
         const ring = document.createElement("div"); ring.className = `fring ${side}`; ring.dataset.b = i; ring.dataset.k = k || 0;
         const b = d.beats[i], tg = Array.isArray(b.tags) ? b.tags[k || 0] : (k ? null : b.tags);
         // strict audit 9 Dec: a tall block's tag sat in the bottom UI zone, so tall blocks carry it inside, top-left
-        if (tg) ring.innerHTML = `<span class="ftag${r.height > 0.3 * sr.height ? " in" : ""}">${esc(tg)}</span>`;
+        const tp = Array.isArray(b.tagPos) ? b.tagPos[k || 0] : b.tagPos; // "above": keep the evidence under the block readable
+        if (tg) ring.innerHTML = `<span class="ftag${r.height > 0.3 * sr.height ? " in" : tp === "above" ? " up" : ""}">${esc(tg)}</span>`;
         const pad = 8;
         ring.style.left = `${r.left - sr.left - pad}px`; ring.style.top = `${Math.max(0, r.top - sr.top - pad)}px`;
         ring.style.width = `${r.width + pad * 2}px`; ring.style.height = `${Math.min(r.height + pad * 2, sr.height)}px`;
@@ -387,7 +388,7 @@
       // swipe: a thumb drags the old site off to the left and the redesign comes in behind it, like changing tabs
       const sp = TL.flip ? 0 : inAfterOpen ? 1 : ease(clamp((t - fa + 0.15) / 0.5));
       if (!TL.flip) {
-        q("#lb").style.transform = `translateX(${-sp * TL.PW * 1.08}px)`; q("#la").style.transform = `translateX(${(1 - sp) * TL.PW * 1.08}px)`; q("#la").style.visibility = sp > 0 ? "visible" : "hidden";
+        q("#lb").style.transform = `translateX(${-sp * TL.PW * 1.08}px)`; q("#la").style.transform = `translateX(${(1 - sp) * TL.PW * 1.08}px)`; q("#la").style.visibility = sp > 0 ? "visible" : "hidden"; q("#lb").style.visibility = sp >= 1 ? "hidden" : "visible";
       }
       // something changes about every second: inside a long beat, hard punch-in cuts alternate the framing
       const punch = false && (b.show === "before" || b.show === "after") && !b.tap && !(TL.focus[i] && TL.focus[i].many) && lt > 0.3
