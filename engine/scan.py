@@ -30,7 +30,7 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
 PARK = re.compile(r"caravan|holiday-park|tourist-park|cabin|cottage")
 MOTEL = re.compile(r"motel|motor-inn")
 CHAIN = re.compile(r"big4|big-4|nrma|ingenia|discovery|tasman|gday|g-day|top-tourist|reflections")
-WEB = re.compile(r'href="(https?://[^"]+)"[^>]*>\s*View website', re.I)
+WEB = re.compile(r'<a\b[^>]*?href=["\'](https?://[^"\']+)["\'][^>]*>(?:(?!</a>).){0,300}?View website', re.I | re.S)
 DOG = re.compile(r"\b(dogs?|pets?|pet[- ]friendly)\b", re.I)
 PRICE = re.compile(r"\$\s?\d{2,3}(?:\.\d{2})?\b")
 MAX_SITES = 120
@@ -72,12 +72,19 @@ def main() -> int:
             picked.append((kind, u))
     print(f"scan-gippsland: {len(products)} products, {len(picked)} independent parks/motels")
     seen, rows = set(), []
+    stats = {"product_ok": 0, "link": 0, "home_ok": 0, "js_shell": 0}
     for kind, u in picked[:MAX_SITES]:
         page = get(u)
         time.sleep(0.5)
+        if page:
+            stats["product_ok"] += 1
+            if stats["product_ok"] == 1:
+                i = page.find("View website")
+                print("scan-gippsland: first product page, around 'View website':", re.sub(r"https?://[^\s\"']+", "<url>", page[max(0, i - 400):i + 40]) if i >= 0 else "not found")
         m = WEB.search(page or "")
         if not m:
             continue
+        stats["link"] += 1
         site = m.group(1)
         host = re.sub(r"^https?://(www\.)?", "", site).split("/")[0].lower()
         if host in seen or "visitgippsland" in host or "facebook" in host or "booking.com" in host:
@@ -87,8 +94,10 @@ def main() -> int:
         time.sleep(0.5)
         if not home:
             continue
+        stats["home_ok"] += 1
         t = text_of(home)
         if len(t.split()) < 40:  # a JS-only shell: we can't tell what a guest sees, so leave it out
+            stats["js_shell"] += 1
             continue
         rows.append({"kind": kind, "dog": bool(DOG.search(t)), "price": bool(PRICE.search(t))})
     parks = [r for r in rows if r["kind"] == "park"]
@@ -108,6 +117,10 @@ def main() -> int:
         "motels_no_price": sum(not r["price"] for r in motels),
         "motels_no_price_pct": pct(sum(not r["price"] for r in motels), len(motels)),
     }
+    print("scan-gippsland:", stats)
+    if len(rows) < 15:
+        print("scan-gippsland: too few homepages read to say anything, not saving")
+        return 1
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(res, indent=2) + "\n")
     print(json.dumps(res, indent=2))
