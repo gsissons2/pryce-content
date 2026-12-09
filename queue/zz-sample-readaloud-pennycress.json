@@ -41,13 +41,13 @@
      "“Period features”"
     ],
     "text": "“A country escape.”",
-    "vo": "[deadpan] 'A country escape.' Lovely... a staircase. 'Period features.' So... more stairs?"
+    "vo": "[deadpan] 'A country escape.' ...That's a staircase. 'Period features.' So, more stairs?"
    },
    {
     "show": "before",
     "focus": "contact",
     "text": "“Contact us.” At 11 pm?",
-    "vo": "[sigh] 'Please contact us.' At eleven pm? They're booking elsewhere."
+    "vo": "[sigh] 'Contact us'? At eleven pm? They'll book elsewhere."
    },
    {
     "show": "after",
@@ -87,9 +87,6 @@
    "bar": "none",
    "barText": "Before / after",
    "pill": "line"
-  },
-  "voice": {
-   "oneTake": true
   }
  },
  "published": {},
