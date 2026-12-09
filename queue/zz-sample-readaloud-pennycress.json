@@ -32,15 +32,16 @@
    },
    {
     "show": "before",
-    "focus": "hero",
-    "text": "First photo: stairs.",
-    "vo": "[deadpan] 'A country escape.' Lovely... that's a staircase."
-   },
-   {
-    "show": "before",
-    "focus": "rooms-copy",
-    "text": "“Period features.”",
-    "vo": "[dry amusement] 'Period features.' So... more stairs?"
+    "focus": [
+     "hero",
+     "rooms-copy"
+    ],
+    "tags": [
+     "First photo: a staircase",
+     "“Period features”"
+    ],
+    "text": "“A country escape.”",
+    "vo": "[deadpan] 'A country escape.' Lovely... a staircase. 'Period features.' So... more stairs?"
    },
    {
     "show": "before",

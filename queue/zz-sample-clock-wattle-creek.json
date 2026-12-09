@@ -32,15 +32,16 @@
    },
    {
     "show": "before",
-    "focus": "engine-card",
+    "focus": [
+     "engine-card",
+     "steps"
+    ],
+    "tags": [
+     "Dates: asked again",
+     "Six steps, still no price"
+    ],
     "text": "11:05. Dates again?",
-    "vo": "[light] They pick dates, hit book... and it asks for them AGAIN."
-   },
-   {
-    "show": "before",
-    "focus": "steps",
-    "text": "11:06. Six steps. No price.",
-    "vo": "[sigh] Step one of six. No price yet."
+    "vo": "[light] They hit book... it wants the dates AGAIN. Six steps, no price."
    },
    {
     "show": "before",
@@ -51,14 +52,14 @@
     "show": "after",
     "focus": "rate",
     "text": "Same guest. Price up front.",
-    "vo": "[upbeat] Same guest, our version. Price right there..."
+    "vo": "[upbeat] Same guest, our version..."
    },
    {
     "show": "after",
     "focus": "booking",
     "tap": "book",
     "text": "11:05. Booked direct.",
-    "vo": "[pleased] booked by eleven-oh-five."
+    "vo": "[pleased] price right there, booked by eleven-oh-five."
    },
    {
     "show": "end",
