@@ -64,13 +64,13 @@
     const bg = COVER_BGS.includes(c.bg) ? c.bg : (layout === "type" ? "blue" : "ink");
     if (c.layout && !COVER_LAYOUTS.includes(c.layout)) (window.__checks || []).push({ level: "error", msg: `Unknown cover layout "${c.layout}" (use ${COVER_LAYOUTS.join(", ")})` });
     if (c.bg && !COVER_BGS.includes(c.bg)) (window.__checks || []).push({ level: "error", msg: `Unknown cover bg "${c.bg}" (use ${COVER_BGS.join(", ")})` });
-    return { layout, bg, mark: c.mark || closeup(d).b.mark, amark: c.afterMark || closeup(d).a.mark };
+    return { layout, bg, mark: c.mark || closeup(d).b.mark, amark: c.afterMark || closeup(d).a.mark, sub: !!c.sub };
   }
   function coverV2(d, total) {
     const cv = coverOf(d), bgc = cv.bg === "blue" ? "band" : cv.bg === "ink" ? "" : cv.bg;
-    const hook = (extra, sub = true) => `<div class="hook2 ${extra}"><div class="rbanner"><span class="is it">Website redesign</span><span class="mono">Before → After</span></div><h1 class="bs" data-max-lines="${extra === "big" ? 4 : 3}">${keep(d.hook)}</h1>${sub && d.hookSub ? `<p class="sub" data-max-lines="2">${esc(d.hookSub)}</p>` : ""}</div>`;
+    const hook = (extra, sub = true) => `<div class="hook2 ${extra}"><div class="rbanner"><span class="is it">Website redesign</span><span class="mono">${esc(d.bannerSub || "How we’d fix it")}</span></div><h1 class="bs" data-max-lines="${extra === "big" ? 4 : 3}">${keep(d.hook)}</h1>${sub && d.hookSub ? `<p class="sub" data-max-lines="2">${esc(d.hookSub)}</p>` : ""}</div>`;
     const open = `<div class="${cls(`start cover-${cv.layout} ${bgc}`.trim())}">${head(1, total)}`;
-    if (cv.layout === "pair") return open + hook("", false) +
+    if (cv.layout === "pair") return open + hook(cv.sub ? "withsub" : "", !!cv.sub) +
       `<div class="pair"><div class="p b"><span class="chip b">${esc(d.beforeLabel || "The usual homepage")}</span>${phone("ph0", d.before.screen, 1.12)}</div><div class="p a"><span class="chip a">Redesign</span>${phone("ph1", d.after.screen, 1.12)}</div></div></div>`;
     if (cv.layout === "crop") return open +
       `<div class="covcrop"><span class="chip b">${esc(d.beforeLabel || "The usual homepage")}</span><div class="crop" id="cvc" style="--tone:var(--warn)"></div></div>` + hook("low") + `</div>`;
