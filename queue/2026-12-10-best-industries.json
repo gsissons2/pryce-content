@@ -13,7 +13,7 @@
     "Plumbers: your site scores 64. Good is 90. A speed dial with red, amber and green bands, the needle at 64, the average of 147 plumbing homepages on Google’s phone test.",
     "Share of sites rated poor (under 50), on a 0 to 100% scale, 8 trades: plumbers 27% (last, highlighted), landscapers 24%, removalists 21%, fencing 20%, air conditioning 20%, pest control 19%, builders 18%, electricians 17%.",
     "Burst pipe, 7am. Your site’s still loading. A phone still loading at 6.5 seconds. Half of the 147 plumbing homepages took over 6 seconds to show on a phone.",
-    "A real Melbourne plumber’s homepage, tested 9 Dec 2026, name hidden, shown as a grey mosaic. Score 54 out of 100 on Google’s phone test. First thing on screen at 2.2 seconds, main content at 4.2 seconds, frozen for 2.4 seconds while loading.",
+    "A real Melbourne plumber’s homepage, tested 9 Dec 2026, name hidden, shown as a grey mosaic. Score 48 out of 100 on Google’s phone test. First thing on screen at 2.2 seconds, main content at 4.2 seconds, frozen for 2.4 seconds while loading.",
     "What’s yours? DM us SPEED with your web address. I’ll send your score, a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free."
   ],
   "sources": [
@@ -95,7 +95,7 @@
         "proof": "plumber-a",
         "kicker": "Real test, 9 Dec 2026 · name hidden",
         "title": "One Melbourne plumber’s homepage, tested this week.",
-        "score": 54,
+        "score": 48,
         "rows": [
           {
             "label": "First thing on screen",
