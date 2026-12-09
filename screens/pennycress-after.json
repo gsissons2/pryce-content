@@ -16,8 +16,8 @@
    "type": "photoOverlay",
    "id": "photo-header",
    "height": 210,
-   "photo": "motel/bathroom-walk-in.jpg",
-   "pos": "center 55%",
+   "photo": "motel/room-green.jpg",
+   "pos": "center 45%",
    "shade": "linear-gradient(180deg, rgba(24,22,18,0.72) 0%, rgba(24,22,18,0.15) 50%, rgba(24,22,18,0.72) 100%)",
    "blocks": [
     {
