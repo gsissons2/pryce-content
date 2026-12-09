@@ -54,14 +54,21 @@ def synthesize(spec: dict, cache: Path, silent: bool = False):
     out, checks = [], []
     # "oneTake": read the whole script in one go and cut it at the beat boundaries, so the voice
     # carries through like a person talking instead of resetting on every line (Dec 2026 trial).
+    took = [None] * len(lines)
     if over.get("oneTake") and sum(1 for l in lines if l) > 1:
         try:
-            return _one_take(lines, voice, model, settings, tempo, key, cache), checks
+            took = _one_take(lines, voice, model, settings, tempo, key, cache)
         except Exception as e:  # fall back to line-by-line rather than fail the render
             checks.append({"level": "warn", "msg": f"One-take voiceover failed ({str(e)[:120]}), read line by line instead"})
+        miss = [i + 1 for i, l in enumerate(lines) if l and not took[i]]
+        if miss and any(took):
+            checks.append({"level": "warn", "msg": f"One-take: beat(s) {miss} read on their own"})
     for i, text in enumerate(lines):
         if not text:
             out.append(None)
+            continue
+        if took[i]:
+            out.append(took[i])
             continue
         body = {"text": text, "model_id": model, "voice_settings": settings,
                 "previous_text": None if tagged else " ".join(l for l in lines[:i] if l)[-600:] or None,
@@ -132,7 +139,8 @@ def _one_take(lines, voice, model, settings, tempo, key, cache: Path):
         start = 0.0 if k == 0 else max(0.0, al["s"][sp[0]] - 0.04)
         end = total if k == len(real) - 1 else max(start + 0.1, al["s"][real[k + 1][0]] - 0.04)
         if not (0 <= start < end <= total + 0.05):
-            raise RuntimeError(f"beat {i + 1} cut {start:.2f}-{end:.2f} of {total:.2f} s")
+            out.append(None)  # cut out of range: read this beat on its own
+            continue
         path = cache / f"{h}.b{i}.mp3"
         if not path.exists():
             # trim the silence at each end; a very short or quiet cut can trim to nothing, so then keep it whole
@@ -143,6 +151,8 @@ def _one_take(lines, voice, model, settings, tempo, key, cache: Path):
                 if path.exists() and path.stat().st_size > 2000:
                     break
             else:
-                raise RuntimeError(f"beat {i + 1} cut {start:.2f}-{end:.2f} s came out empty")
+                path.unlink(missing_ok=True)
+                out.append(None)  # this beat is read on its own instead
+                continue
         out.append({"path": path, "secs": round(_secs(path), 3)})
     return out
