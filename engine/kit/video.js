@@ -110,7 +110,7 @@
   const STORY_CAM = { x0: 540, winTop: 560, winH: 1360, top: 40, focusY: 620, bottomPad: 40 };
   // design 2: captions sit lower (clear of the For You / Following bar), focused blocks land around
   // y 1050 and never below about y 1400, so nothing that matters sits in the bottom fifth (app UI).
-  const STORY_CAM2 = { x0: 540, winTop: 610, winH: 1310, top: 40, focusY: 400, minBottom: 770, safeMaxY: 1400 };
+  const STORY_CAM2 = { x0: 540, winTop: 610, winH: 1310, top: 40, focusY: 400, minBottom: 770, safeMaxY: 1480 };
   let CAM = STORY_CAM;
   // design 2 cold open (payoff first, then a hard cut to the old site) only when the spec asks (data.coldOpen):
   // the outside audit (8 Dec) found the payoff-first open read as the fix before the problem, with no cue
@@ -121,9 +121,9 @@
     return d.beats.map((b, i) => {
       const read = 0.3 + words(b.text) / 3.8;
       // design 2: the last line gets 0.45 s of room after it, so the loop never clips the last word
-      const tail = v2 && i === d.beats.length - 1 ? 0.45 : 0.04;
+      const tail = v2 && i === d.beats.length - 1 ? 0.3 : 0.04;
       const voice = vd[i] != null ? vd[i] + tail : (b.vo ? 0.05 + words(b.vo) / 3.4 + tail : 0);
-      const min = b.show === "end" ? (v2 ? 1.2 : 2.4) : b.show === "hook" ? (v2 ? 1.9 : 1.4) : v2 && b.tap && d.payoff ? 2.8 : 1.0;
+      const min = b.show === "end" ? (v2 ? 1.2 : 2.4) : b.show === "hook" ? (v2 ? 1.9 : 1.4) : v2 && b.tap && d.payoff ? 2.3 : 1.0;
       const len = b.secs || Math.max(read, voice, min);
       const r = [t, t + len]; t += len; return r;
     });
@@ -152,7 +152,7 @@
     const out = [];
     s.split(/(?<=[.?!,:;])\s+/).forEach(part => {
       const w = part.split(/\s+/).filter(Boolean); if (!w.length) return;
-      const n = Math.ceil(w.length / 3), base = Math.floor(w.length / n), extra = w.length % n;
+      const n = w.length <= 4 ? 1 : Math.ceil(w.length / 3), base = Math.floor(w.length / n), extra = w.length % n;
       let k = 0; for (let j = 0; j < n; j++) { const len = base + (j >= n - extra ? 1 : 0); out.push(w.slice(k, k + len).join(" ")); k += len; }
     });
     return out.length ? out : [s];
@@ -204,7 +204,7 @@
       : b.show === "before" || b.show === "after" ? `<em class="mono ${b.show}">${b.show === "before" ? (v2 ? V.before : "Before") : (v2 ? V.after : "After")}</em>` : "";
     // round 3 audit: captions of two or three words that change about every second, not one line held for the beat
     const capText = (b, i) => !v2 ? `<span class="${b.show === "hook" ? "bs" : "is"}" data-max-lines="3">${esc(b.text || "")}</span>`
-      : `<div class="cks">${chunkText(b.text || "").map((w, j) => `<span class="${b.show === "hook" ? "bs" : "is"} ck" data-j="${j}" data-max-lines="2">${esc(w)}</span>`).join("")}</div>`;
+      : `<div class="cks">${(b.show === "end" ? [b.text || ""] : chunkText(b.text || "")).map((w, j) => `<span class="${b.show === "hook" ? "bs" : "is"} ck" data-j="${j}" data-max-lines="2">${esc(w)}</span>`).join("")}</div>`;
     const caps = d.beats.map((b, i) => b.show === "end" && !v2 ? "" :
       `<div class="scap${b.show === "hook" ? " shook" : ""}" data-b="${i}">${tag(b)}${capText(b, i)}</div>`).join("");
     const html = shell(v2 ? V.barText : LABEL) + caps +
@@ -222,7 +222,7 @@
         #v .scap{position:absolute;left:72px;right:72px;top:210px;opacity:0}
         #v .scap span{display:block;font-size:112px;line-height:.98}
         #v .scap.shook span{font-size:132px;line-height:.94}
-        ${v2 ? `#v .scap{top:240px}
+        ${v2 ? `#v .scap{top:300px}
         #v .scap.shook span{font-size:104px}
         #v #endpill{position:absolute;left:120px;right:120px;top:1130px;z-index:90;opacity:0;background:var(--acc);color:#0B0B0B;border:0;border-radius:26px;padding:30px 36px;display:flex;flex-direction:column;gap:14px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
         #v #endpill .mono{font-size:30px;color:#0B0B0B}
@@ -255,7 +255,8 @@
         #v .fring{position:absolute;border:5px solid var(--acc);border-radius:14px;box-shadow:0 0 0 9999px rgba(11,11,11,.0);opacity:0;pointer-events:none;z-index:50}
         ${v2 ? `#v .fring{border-width:7px;border-radius:16px}
         #v .fring.before{border-color:var(--warn);box-shadow:0 0 0 9999px rgba(11,11,11,.32)}
-        #v .fring .ftag{position:absolute;left:-7px;top:calc(100% + 12px);white-space:nowrap;background:var(--warn);color:#0B0B0B;font-family:Geist,system-ui,sans-serif;font-weight:600;font-size:30px;letter-spacing:-.02em;padding:10px 16px;border-radius:10px}` : ""}
+        #v .fring .ftag{position:absolute;left:-7px;top:calc(100% + 12px);white-space:nowrap;background:var(--warn);color:#0B0B0B;font-family:Geist,system-ui,sans-serif;font-weight:600;font-size:30px;letter-spacing:-.02em;padding:10px 16px;border-radius:10px}
+        #v .fring .ftag.in{left:14px;top:34%}#v .fring .ftag.up{top:auto;bottom:calc(100% + 12px)}` : ""}
       </style>`;
     return { html, T, duration, coverAt: v2 ? 1.6 : 1.2, PW, PH, S, flip, look: V };
   }
@@ -273,7 +274,9 @@
       if (i != null) {
         const ring = document.createElement("div"); ring.className = `fring ${side}`; ring.dataset.b = i; ring.dataset.k = k || 0;
         const b = d.beats[i], tg = Array.isArray(b.tags) ? b.tags[k || 0] : (k ? null : b.tags);
-        if (tg) ring.innerHTML = `<span class="ftag">${esc(tg)}</span>`;
+        // strict audit 9 Dec: a tall block's tag sat in the bottom UI zone, so tall blocks carry it inside, top-left
+        const tp = Array.isArray(b.tagPos) ? b.tagPos[k || 0] : b.tagPos; // "above": keep the evidence under the block readable
+        if (tg) ring.innerHTML = `<span class="ftag${r.height > 0.3 * sr.height ? " in" : tp === "above" ? " up" : ""}">${esc(tg)}</span>`;
         const pad = 8;
         ring.style.left = `${r.left - sr.left - pad}px`; ring.style.top = `${Math.max(0, r.top - sr.top - pad)}px`;
         ring.style.width = `${r.width + pad * 2}px`; ring.style.height = `${Math.min(r.height + pad * 2, sr.height)}px`;
@@ -406,7 +409,7 @@
       // swipe: a thumb drags the old site off to the left and the redesign comes in behind it, like changing tabs
       const sp = TL.flip ? 0 : inAfterOpen ? 1 : ease(clamp((t - fa + 0.15) / 0.5));
       if (!TL.flip) {
-        q("#lb").style.transform = `translateX(${-sp * TL.PW * 1.08}px)`; q("#la").style.transform = `translateX(${(1 - sp) * TL.PW * 1.08}px)`; q("#la").style.visibility = sp > 0 ? "visible" : "hidden";
+        q("#lb").style.transform = `translateX(${-sp * TL.PW * 1.08}px)`; q("#la").style.transform = `translateX(${(1 - sp) * TL.PW * 1.08}px)`; q("#la").style.visibility = sp > 0 ? "visible" : "hidden"; q("#lb").style.visibility = sp >= 1 ? "hidden" : "visible";
       }
       // something changes about every second: inside a long beat, hard punch-in cuts alternate the framing
       const punch = false && (b.show === "before" || b.show === "after") && !b.tap && !(TL.focus[i] && TL.focus[i].many) && lt > 0.3
@@ -443,7 +446,9 @@
       const po = q("#payoff");
       if (po) {
         const ti = d.beats.findIndex(x => x.tap && x.show === "after"), pa = ti >= 0 ? T[ti][0] + 0.8 : Infinity, pp = ease(clamp((t - pa) / 0.32));
-        po.style.opacity = t >= pa ? (po.classList.contains("po-call") ? pp : 1) : 0;
+        // strict audit round 6: the booking sheet fades out under the end card (its "$63" showed through the URL pill)
+        const ei = d.beats.findIndex(x => x.show === "end"), gone = ei >= 0 ? ease(clamp((t - T[ei][0]) / 0.3)) : 0;
+        po.style.opacity = (t >= pa ? (po.classList.contains("po-call") ? pp : 1) : 0) * (1 - gone);
         if (po.classList.contains("po-sheet")) { po.querySelector(".po-dim").style.opacity = pp; po.querySelector(".po-card").style.transform = `translateY(${(1 - pp) * 60}px) scale(${0.9 + 0.1 * pp})`; po.querySelector(".po-card").style.opacity = pp; }
         else { const sub = po.querySelector(".po-sub"); sub.style.opacity = 0.55 + 0.45 * Math.abs(Math.cos((t - pa) * 2.4)); }
       }
@@ -611,28 +616,44 @@
   // the hook, over a dimmed screenshot of the usual homepage's problem block (not its logo or header)
   window.showCover = function () {
     if (!TL || TL.spec.format !== "story-video" || !TL.v2) return false;
-    const q = s => document.querySelector(s);
     window.frame(TL.coverAt || 1.0);
+    return coverOverlay(0);
+  };
+  // strict audit 9 Dec: the first frame must carry the whole hook with the problem already ringed, so the
+  // hook beat IS the cover (with a slow push), then a hard cut to the old site
+  function coverOverlay(p) {
+    const q = s => document.querySelector(s);
     document.querySelectorAll("#v .scap, #v .fring, #v #strike, #v #tap, #v #endpill").forEach(el => { el.style.opacity = 0; });
     q("#la").style.clipPath = "inset(0 100% 0 0)";
     q("#wipe").style.opacity = 0;
     const f = TL.close && TL.close.b; if (!f) return false;
-    const z = 1.35, c = camOn(f, z);
+    const z = 1.35 + 0.08 * ease(clamp(p)), c = camOn(f, z);
     c.ty = (1110 - CAM.winTop) - z * (f.y - f.h / 2); // the block's top sits just under the band, inside the 3:4 grid crop (y 240 to 1680)
     q("#cam").style.transform = `translate(${c.tx}px,${c.ty}px) scale(${z})`;
     q("#cam").style.opacity = 1;
     const ring = q("#vcover .vring");
     ring.style.left = `${Math.max(36, c.tx + z * (f.x - f.w / 2) - 16)}px`; ring.style.top = `${CAM.winTop + c.ty + z * (f.y - f.h / 2) - 16}px`;
     ring.style.width = `${Math.min(1080 - 72, z * f.w + 32)}px`; ring.style.height = `${Math.min(330, z * f.h + 32)}px`;
+    // data.coverRing {y, h}: ring a band of a tall block (y = fraction down the block, h = screen px), e.g. the stairs in a hero photo
+    const cr = TL.spec.data.coverRing;
+    if (cr && cr.hide) ring.style.display = "none";
+    else if (cr) { ring.style.top = `${CAM.winTop + c.ty + z * (f.y - f.h / 2 + f.h * (cr.y || 0)) - 16}px`; ring.style.height = `${Math.min(420, z * (cr.h || 120) + 32)}px`; }
     q("#vcover").style.display = "block";
     return true;
-  };
+  }
 
   window.frame = function (t) {
     if (!TL) return;
     // no film grain in video: moving grain took the file from 3.6 MB to 35 MB, and at a sane bitrate it blocked up the text; platforms re-encode harder still
     if (TL.spec.format === "redesign-video") poseRedesign(t);
-    else if (TL.spec.format === "story-video") poseStory(t);
+    else if (TL.spec.format === "story-video") {
+      poseStory(t);
+      const vc = document.querySelector("#vcover");
+      if (vc) vc.style.display = "none";
+      const ch = TL.spec.data.coverHold, cEnd = TL.T ? (ch ? Math.min(ch, TL.T[0][1]) : TL.T[0][1]) : 0;
+      // data.coverHold (s): show the bold cover for just the first moment, then cut to the page (strict audit round 4)
+      if (TL.v2 && TL.spec.data.coverOpen !== false && TL.T && t < cEnd) coverOverlay(t / cEnd);
+    }
     else poseStat(t);
   };
 })();

@@ -90,7 +90,7 @@
            <div data-block="${esc((p.id || "engineForm") + "-button")}" style="height:46px;background:${p.buttonBg};border-radius:3px;display:flex;align-items:center;justify-content:center"><span style="${f(700, 14, 1, "Roboto", "letter-spacing:.05em;color:#fff")}">${esc(p.button)}</span></div>
          </div>
          <span data-block="${esc((p.id || "engineForm") + "-note")}" style="${f(400, 12.5, 1.45, "Roboto", "font-style:italic;color:#777")}">${esc(p.note)}</span>
-         <div class="row" style="justify-content:center;gap:6px;padding-top:6px">${SVG.lock("#9A9A9A")}<span style="${f(400, 11.5, 1, "Roboto", "color:#9A9A9A")}">${esc(p.secure)}</span></div>`);
+         ${p.secure ? `<div class="row" style="justify-content:center;gap:6px;padding-top:6px">${SVG.lock("#9A9A9A")}<span style="${f(400, 11.5, 1, "Roboto", "color:#9A9A9A")}">${esc(p.secure)}</span></div>` : ""}`);
     },
 
     openRow: (p, t) => wrap(p, "openRow", "display:flex;align-items:center;gap:10px;width:100%",
@@ -142,7 +142,7 @@
 
     roomCards: (p, t) => wrap(p, "roomCards", "display:flex;flex-direction:column;gap:12px;width:100%",
       `<div class="row" style="justify-content:space-between;align-items:flex-end;padding:0 4px"><span style="${f(400, 24, 1, t.display, `color:${t.ink}`)}">${esc(p.title)}</span><span style="${f(500, 14, 1, "'DM Sans'", `color:${t.accent};text-decoration:underline`)}">${esc(p.link)}</span></div>
-       <div class="row" style="gap:10px;align-items:flex-start">${p.rooms.map(r => `<div style="flex:1;display:flex;flex-direction:column;gap:8px"><div style="height:120px;border-radius:12px;background:${PHOTO(r.photo)} center/cover"></div><div class="row" style="justify-content:space-between;padding:0 2px"><span style="${f(600, 15, 1, "'DM Sans'", `color:${t.ink}`)}">${esc(r.name)}</span><span style="${f(400, 14, 1, "'DM Sans'", `color:${t.muted}`)}">${esc(r.price)}</span></div></div>`).join("")}</div>`),
+       <div class="row" style="gap:10px;align-items:flex-start">${p.rooms.map(r => `<div style="flex:1;display:flex;flex-direction:column;gap:8px"><div style="height:120px;border-radius:12px;background:${PHOTO(r.photo)} ${r.pos || "center"}/cover"></div><div class="row" style="justify-content:space-between;padding:0 2px"><span style="${f(600, 15, 1, "'DM Sans'", `color:${t.ink}`)}">${esc(r.name)}</span><span style="${f(400, 14, 1, "'DM Sans'", `color:${t.muted}`)}">${esc(r.price)}</span></div></div>`).join("")}</div>`),
 
 
     // Big full-bleed photo with the headline set over it, the way real small-business sites lead now

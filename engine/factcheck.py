@@ -7,7 +7,7 @@ import json, re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-FIXED = {0, 2.5, 4, 10, 50, 90, 100, 2026, 15, 1, 2, 3}  # Google thresholds, score bands, year, CTA "15 minutes", small counts ("0 industries")
+FIXED = {0, 2.5, 4, 10, 50, 90, 100, 2026, 15, 1, 2, 3, 990}  # 990 = our Fix Sprint price; Google thresholds, score bands, year, CTA "15 minutes", small counts ("0 industries")
 
 
 def allowed_numbers():
@@ -23,6 +23,8 @@ def allowed_numbers():
                 vals.add(round(x, 1)); vals.add(round(x)); vals.add(round(x, 2))
             vals.add(round(100 - v, 1))  # "x% did not pass" is the complement of a pass rate
     walk(json.loads((ROOT / "data" / "lighthouse-2026.json").read_text()))
+    for r in sorted((ROOT / "assets" / "proof").glob("*/result.json")):  # real Lighthouse runs (engine/proof.py)
+        walk(json.loads(r.read_text()))
     return vals
 
 
@@ -48,7 +50,7 @@ def check(spec):
     def walk(o, key=""):
         if isinstance(o, dict):
             for k, v in o.items():
-                if k in ("type", "secs", "size", "max", "dots"): continue
+                if k in ("type", "secs", "size", "max", "dots", "proof", "ms", "zoom", "mark"): continue
                 walk(v, k)
         elif isinstance(o, list):
             for v in o: walk(v, key)

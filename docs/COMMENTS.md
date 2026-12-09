@@ -18,9 +18,13 @@ Text, keyword and button live in `config/comment-automations.json`.
 2. Actions, **Comment replies**, Run workflow with `apply` unticked: the log says what it would create for each connected platform.
 3. Run it again with `apply` ticked. It creates only what's missing and never edits or deletes. To change one later, delete it in the Zernio dashboard (Automations) and run again.
 
+## Post keywords (9 Dec 2026)
+
+Graham chose (9 Dec) to end every post on "Comment WORD" instead of "DM us WORD": a comment is a smaller step than a DM with a web address, and it is the one ask that works on Instagram, TikTok and YouTube Shorts. The words are a second keyword set in `config/comment-automations.json` (DATES, SPEED, DOGS, ROOF, STEPS, PIPE). Add a new post's word to that list, then delete and recreate the "Post keywords" automations in Zernio (run the workflow with `apply`).
+
 ## Status
 
 - TikTok and YouTube: **on** since 8 Dec 2026 (public replies created in Zernio).
 - Instagram: **off** until Instagram is connected in Zernio (step 1), then run step 3 again.
 
-Until Instagram is on, don't write `"cta": "comment"` in any spec: Instagram commenters would get no answer. When it's on, update this status.
+- Post keywords (DATES, SPEED, DOGS, ROOF, STEPS, PIPE): TikTok and YouTube created 9 Dec. Instagram gets its DM automation when Instagram is connected in Zernio (Instagram slots skip until then, so no Instagram post asks for a comment before it can be answered).

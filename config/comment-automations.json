@@ -1,19 +1,62 @@
 {
-  "_about": "Comment keyword replies, set up in Zernio by the 'Comment replies' workflow. See docs/COMMENTS.md. One account-wide automation per platform. Changing text here does not edit an automation that already exists: delete it in the Zernio dashboard, then run the workflow again.",
-  "keyword": "AUDIT",
-  "instagram": {
-    "name": "AUDIT keyword: free review DM",
-    "dmMessage": "Thanks for commenting! Here's the link to book your free homepage review. We look at your homepage on a phone and send back what to fix first, in plain English. No obligation.",
-    "buttons": [{ "type": "url", "title": "Book a free review", "url": "https://prycedigital.com/book" }],
-    "commentReply": "Sent you a DM 👋",
-    "dmDelaySeconds": 20
-  },
-  "tiktok": {
-    "name": "AUDIT keyword: reply",
-    "commentReply": "Thanks! Book your free homepage review from the link in our bio."
-  },
-  "youtube": {
-    "name": "AUDIT keyword: reply",
-    "commentReply": "Thanks! Book your free homepage review here: prycedigital.com/book"
-  }
+  "_about": "Comment keyword replies, set up in Zernio by the 'Comment replies' workflow. See docs/COMMENTS.md. One automation per platform per set. Changing text here does not edit an automation that already exists: delete it in the Zernio dashboard, then run the workflow again.",
+  "sets": [
+    {
+      "keywords": [
+        "AUDIT"
+      ],
+      "instagram": {
+        "name": "AUDIT keyword: free review DM",
+        "dmMessage": "Thanks for commenting! Here's the link to book your free homepage review. We look at your homepage on a phone and send back what to fix first, in plain English. No obligation.",
+        "buttons": [
+          {
+            "type": "url",
+            "title": "Book a free review",
+            "url": "https://prycedigital.com/book"
+          }
+        ],
+        "commentReply": "Sent you a DM 👋",
+        "dmDelaySeconds": 20
+      },
+      "tiktok": {
+        "name": "AUDIT keyword: reply",
+        "commentReply": "Thanks! Book your free homepage review from the link in our bio."
+      },
+      "youtube": {
+        "name": "AUDIT keyword: reply",
+        "commentReply": "Thanks! Book your free homepage review here: prycedigital.com/book"
+      }
+    },
+    {
+      "keywords": [
+        "DATES",
+        "SPEED",
+        "DOGS",
+        "ROOF",
+        "STEPS",
+        "PIPE"
+      ],
+      "instagram": {
+        "name": "Post keywords: screen recording DM",
+        "dmMessage": "Thanks for commenting! Send me your web address and I'll record your homepage on a phone (about 2 minutes) and tell you the first thing I'd fix. Free, no obligation. Or drop it in here:",
+        "buttons": [
+          {
+            "type": "url",
+            "title": "Get my free recording",
+            "url": "https://prycedigital.com/audit"
+          }
+        ],
+        "commentReply": "Sent you a DM 👋",
+        "dmDelaySeconds": 20
+      },
+      "tiktok": {
+        "name": "Post keywords: reply",
+        "commentReply": "Thanks! Pop your web address in via the link in our bio and I'll send your free 2-minute recording."
+      },
+      "youtube": {
+        "name": "Post keywords: reply",
+        "commentReply": "Thanks! Pop your web address in at prycedigital.com/audit and I'll send your free 2-minute recording."
+      }
+    }
+  ]
 }

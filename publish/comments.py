@@ -27,13 +27,20 @@ PLATFORMS = ("instagram", "tiktok", "youtube")
 REPLY_ONLY = {"tiktok", "youtube"}
 
 
+def sets(cfg: dict) -> list[dict]:
+    """Keyword sets: the old one-keyword config, or {"sets": [{"keywords": [...], <platform>: {...}}]}."""
+    if "sets" in cfg:
+        return cfg["sets"]
+    return [{**cfg, "keywords": list(cfg.get("keywords") or [cfg["keyword"]])}]
+
+
 def body_for(platform: str, cfg: dict, account: dict) -> dict:
     p = cfg[platform]
     prof = account.get("profileId")
     if isinstance(prof, dict):
         prof = prof.get("_id") or prof.get("id")
     body = {"profileId": prof, "accountId": str(account.get("_id") or account.get("id")), "name": p["name"],
-            "trigger": "comment", "keywords": [cfg["keyword"]], "matchMode": "word",
+            "trigger": "comment", "keywords": list(cfg.get("keywords") or [cfg["keyword"]]), "matchMode": "word",
             "commentReply": p["commentReply"], "repeatPolicy": {"mode": "once"}, "isActive": True}
     # TikTok and YouTube only take the public reply; Zernio rejects commentReplyDelaySeconds there
     if platform not in REPLY_ONLY:
@@ -46,24 +53,26 @@ def body_for(platform: str, cfg: dict, account: dict) -> dict:
 
 
 def plan(cfg: dict, accounts: list[dict], existing: list[dict]) -> tuple[list[dict], list[str]]:
-    """The automations to create, and a line per platform saying what happens."""
+    """The automations to create, and a line per platform and keyword set saying what happens."""
     todo, notes = [], []
     names = {(a.get("platform"), a.get("name")) for a in existing}
-    for platform in PLATFORMS:
-        if platform not in cfg:
-            continue
-        try:
-            acc_id = zernio.pick_account(accounts, platform)
-        except SkipForNow as e:
-            notes.append(f"{platform}: skipped, {e}")
-            continue
-        account = next(a for a in accounts if str(a.get("_id") or a.get("id")) == acc_id)
-        if (platform, cfg[platform]["name"]) in names:
-            notes.append(f"{platform}: already set up ({cfg[platform]['name']})")
-            continue
-        todo.append(body_for(platform, cfg, account))
-        kind = "public reply" if platform in REPLY_ONLY else "DM with a booking button, plus a public reply"
-        notes.append(f"{platform}: will create '{cfg[platform]['name']}' ({kind}) for comments with the word {cfg['keyword']}")
+    for st in sets(cfg):
+        words = "/".join(st["keywords"])
+        for platform in PLATFORMS:
+            if platform not in st:
+                continue
+            try:
+                acc_id = zernio.pick_account(accounts, platform)
+            except SkipForNow as e:
+                notes.append(f"{platform}: skipped for {words}, {e}")
+                continue
+            account = next(a for a in accounts if str(a.get("_id") or a.get("id")) == acc_id)
+            if (platform, st[platform]["name"]) in names:
+                notes.append(f"{platform}: already set up ({st[platform]['name']})")
+                continue
+            todo.append(body_for(platform, st, account))
+            kind = "public reply" if platform in REPLY_ONLY else "DM with a button, plus a public reply"
+            notes.append(f"{platform}: will create '{st[platform]['name']}' ({kind}) for comments with {words}")
     return todo, notes
 
 
