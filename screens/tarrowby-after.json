@@ -1,118 +1,111 @@
 {
- "business": "Tarrowby Roofing",
- "state": "after",
- "theme": {
-  "bg": "#F4F2EE",
-  "ink": "#1E2228",
-  "muted": "#5E6570",
-  "accent": "#C2410C",
-  "line": "#DDD8CF",
-  "display": "Archivo",
-  "box": "#FFFFFF"
- },
- "blocks": [
-  {
-   "type": "heroPhoto",
-   "id": "hero",
-   "height": 540,
-   "photo": "cand/roof-man.jpg",
-   "pos": "62% 40%",
-   "shade": "linear-gradient(180deg,rgba(10,14,20,.55) 0%,rgba(10,14,20,.10) 26%,rgba(10,14,20,.35) 46%,rgba(10,14,20,.86) 72%,rgba(10,14,20,.92) 100%)",
-   "blocks": [
-    {
-     "type": "status",
-     "color": "#FFFFFF"
-    },
-    {
-     "type": "header",
-     "id": "header",
-     "height": 58,
-     "logo": "Tarrowby Roofing",
-     "logoFont": "Archivo",
-     "logoWeight": 800,
-     "logoSize": 19,
-     "logoLs": -0.01,
-     "color": "#FFFFFF",
-     "sub": "Licensed and insured · Ringwood and Croydon",
-     "subColor": "rgba(255,255,255,.78)"
-    },
-    {
-     "type": "spacer"
-    },
-    {
-     "type": "group",
-     "padding": "0 20px 22px",
-     "gap": 12,
-     "blocks": [
-      {
-       "type": "chip",
-       "id": "storm",
-       "text": "Storm leaks · weekend call-outs",
-       "bg": "rgba(255,255,255,.18)",
-       "dot": "#F59E0B"
-      },
-      {
-       "type": "h1",
-       "id": "headline",
-       "text": "Roof leaking? We’ll make it safe.",
-       "size": 38,
-       "weight": 800,
-       "lh": 1.0,
-       "color": "#FFFFFF"
-      },
-      {
-       "type": "para",
-       "text": "Open Sat & Sun, 7am to 7pm.",
-       "size": 17,
-       "color": "rgba(255,255,255,.88)",
-       "id": "weekend"
-      },
-      {
-       "type": "reviewBadge",
-       "score": "4.8",
-       "text": "63 Google reviews",
-       "color": "#FFFFFF",
-       "muted": "rgba(255,255,255,.8)"
-      }
-     ]
-    }
-   ]
+  "business": "Tarrowby Roofing",
+  "state": "after",
+  "theme": {
+    "bg": "#F4F2EE",
+    "ink": "#1E2228",
+    "muted": "#5E6570",
+    "accent": "#C2410C",
+    "line": "#DDD8CF",
+    "display": "Archivo",
+    "box": "#FFFFFF"
   },
-  {
-   "type": "group",
-   "padding": "18px 20px 0",
-   "gap": 14,
-   "blocks": [
+  "blocks": [
     {
-     "type": "trustRow",
-     "items": [
-      "10-year workmanship warranty",
-      "Fixed quotes",
-      "Photos of every job"
-     ]
+      "type": "heroPhoto",
+      "id": "hero",
+      "height": 540,
+      "photo": "cand-au/roof-clay-house.jpg",
+      "pos": "62% 40%",
+      "shade": "linear-gradient(180deg,rgba(10,14,20,.55) 0%,rgba(10,14,20,.10) 26%,rgba(10,14,20,.35) 46%,rgba(10,14,20,.86) 72%,rgba(10,14,20,.92) 100%)",
+      "blocks": [
+        {
+          "type": "status",
+          "color": "#FFFFFF"
+        },
+        {
+          "type": "header",
+          "id": "header",
+          "height": 58,
+          "logo": "Tarrowby Roofing",
+          "logoFont": "Archivo",
+          "logoWeight": 800,
+          "logoSize": 19,
+          "logoLs": -0.01,
+          "color": "#FFFFFF",
+          "sub": "Licensed and insured · Ringwood and Croydon",
+          "subColor": "rgba(255,255,255,.78)"
+        },
+        {
+          "type": "spacer"
+        },
+        {
+          "type": "group",
+          "padding": "0 20px 22px",
+          "gap": 12,
+          "blocks": [
+            {
+              "type": "chip",
+              "id": "storm",
+              "text": "Storm leaks · weekend call-outs",
+              "bg": "rgba(255,255,255,.18)",
+              "dot": "#F59E0B"
+            },
+            {
+              "type": "h1",
+              "id": "headline",
+              "text": "Roof leaking? We’ll make it safe.",
+              "size": 38,
+              "weight": 800,
+              "lh": 1.0,
+              "color": "#FFFFFF"
+            },
+            {
+              "type": "para",
+              "text": "Weekend leak call-outs, Sat & Sun.",
+              "size": 17,
+              "color": "rgba(255,255,255,.88)",
+              "id": "weekend"
+            }
+          ]
+        }
+      ]
     },
     {
-     "type": "jobPhotos",
-     "id": "job-photos",
-     "height": 112,
-     "photos": [
-      "cand/roof-two.jpg",
-      "cand/roof-hands-metal.jpg",
-      "trades/roof-tiles-close.jpg"
-     ]
+      "type": "group",
+      "padding": "18px 20px 0",
+      "gap": 14,
+      "blocks": [
+        {
+          "type": "trustRow",
+          "items": [
+            "10-year workmanship warranty",
+            "Fixed quotes",
+            "Photos of every job"
+          ]
+        },
+        {
+          "type": "jobPhotos",
+          "id": "job-photos",
+          "height": 112,
+          "photos": [
+            "cand-au/roof-clay-damaged.jpg",
+            "trades/roof-tiles-close.jpg",
+            "trades/roof-gutter.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "stickyCall",
+      "id": "call",
+      "floating": true,
+      "text": "Call 0491 570 158",
+      "bg": "#C2410C"
     }
-   ]
-  },
-  {
-   "type": "stickyCall",
-   "id": "call",
-   "floating": true,
-   "text": "Call 0491 570 158",
-   "bg": "#C2410C"
+  ],
+  "browser": {
+    "url": "tarrowbyroofing.com.au",
+    "tone": "light"
   }
- ],
- "browser": {
-  "url": "tarrowbyroofing.com.au",
-  "tone": "light"
- }
 }
