@@ -65,11 +65,11 @@
      "dates": [
       [
        "CHECK IN",
-       "Sat 9 Jan"
+       "Fri 22 Jan"
       ],
       [
        "CHECK OUT",
-       "Mon 11 Jan"
+       "Sun 24 Jan"
       ]
      ],
      "guests": [
@@ -89,14 +89,14 @@
      "link": "See all 6",
      "rooms": [
       {
-       "name": "Jetty Cabin",
-       "price": "Sleeps 4",
-       "photo": "motel/dog-dock.jpg"
+       "name": "Yard Cottage",
+       "price": "",
+       "photo": "cand/house-white-wooden.jpg"
       },
       {
-       "name": "Hearth Cabin",
-       "price": "Sleeps 2",
-       "photo": "motel/dog-door.jpg"
+       "name": "Deck Cabin",
+       "price": "",
+       "photo": "motel/park-cabin.jpg"
       }
      ]
     },
