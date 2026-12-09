@@ -16,7 +16,7 @@
       "type": "photoOverlay",
       "id": "photo-header",
       "height": 250,
-      "photo": "motel/room-garden.jpg",
+      "photo": "motel/room-queen-wide.jpg",
       "shade": "linear-gradient(180deg, rgba(20,22,18,0.55) 0%, rgba(20,22,18,0.05) 45%, rgba(20,22,18,0.65) 100%)",
       "blocks": [
         {
@@ -76,7 +76,7 @@
           "link": "See all 3",
           "rooms": [
             {
-              "photo": "motel/room-garden.jpg",
+              "photo": "motel/room-lamp.jpg",
               "name": "Queen",
               "price": "from $139"
             },
