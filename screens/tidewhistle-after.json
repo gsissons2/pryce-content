@@ -1,117 +1,117 @@
 {
- "business": "Tidewhistle Cabins",
- "state": "after",
- "theme": {
-  "bg": "#EEF1EC",
-  "ink": "#1F2A26",
-  "muted": "#5E6B64",
-  "accent": "#2F6E5E",
-  "accent2": "#B65A2C",
-  "box": "#F5F7F3",
-  "line": "#DCE3DB",
-  "display": "'DM Serif Display'"
- },
- "blocks": [
-  {
-   "type": "photoOverlay",
-   "id": "photo-header",
-   "height": 230,
-   "photo": "motel/dog-dock-r.jpg",
-   "pos": "100% 50%",
-   "shade": "linear-gradient(180deg, rgba(16,24,22,0.70) 0%, rgba(16,24,22,0.10) 50%, rgba(16,24,22,0.68) 100%)",
-   "blocks": [
-    {
-     "type": "status",
-     "color": "#FFFFFF"
-    },
-    {
-     "type": "header",
-     "height": 52,
-     "logo": "Tidewhistle Cabins",
-     "logoFont": "'DM Serif Display'",
-     "logoSize": 23,
-     "color": "#FFFFFF"
-    },
-    {
-     "type": "spacer"
-    },
-    {
-     "type": "group",
-     "padding": "0 20px 8px",
-     "blocks": [
-      {
-       "type": "chip",
-       "id": "dogs",
-       "text": "Dogs welcome in six cabins",
-       "bg": "#2F6E5E",
-       "dot": "#FFD27A"
-      }
-     ]
-    },
-    {
-     "type": "caption",
-     "text": "Cabins on the water · six take dogs"
-    }
-   ]
+  "business": "Tidewhistle Cabins",
+  "state": "after",
+  "theme": {
+    "bg": "#EEF1EC",
+    "ink": "#1F2A26",
+    "muted": "#5E6B64",
+    "accent": "#2F6E5E",
+    "accent2": "#B65A2C",
+    "box": "#F5F7F3",
+    "line": "#DCE3DB",
+    "display": "'DM Serif Display'"
   },
-  {
-   "type": "group",
-   "padding": "16px 16px 0",
-   "gap": 14,
-   "blocks": [
+  "blocks": [
     {
-     "type": "bookingCard",
-     "id": "booking",
-     "dates": [
-      [
-       "CHECK IN",
-       "Fri 22 Jan"
-      ],
-      [
-       "CHECK OUT",
-       "Sun 24 Jan"
+      "type": "photoOverlay",
+      "id": "photo-header",
+      "height": 230,
+      "photo": "motel/park-cabin.jpg",
+      "pos": "center",
+      "shade": "linear-gradient(180deg, rgba(16,24,22,0.70) 0%, rgba(16,24,22,0.10) 50%, rgba(16,24,22,0.68) 100%)",
+      "blocks": [
+        {
+          "type": "status",
+          "color": "#FFFFFF"
+        },
+        {
+          "type": "header",
+          "height": 52,
+          "logo": "Tidewhistle Cabins",
+          "logoFont": "'DM Serif Display'",
+          "logoSize": 23,
+          "color": "#FFFFFF"
+        },
+        {
+          "type": "spacer"
+        },
+        {
+          "type": "group",
+          "padding": "0 20px 8px",
+          "blocks": [
+            {
+              "type": "chip",
+              "id": "dogs",
+              "text": "Dogs welcome in six cabins",
+              "bg": "#2F6E5E",
+              "dot": "#FFD27A"
+            }
+          ]
+        },
+        {
+          "type": "caption",
+          "text": "Cabins on the water · six take dogs"
+        }
       ]
-     ],
-     "guests": [
-      "GUESTS",
-      "2 adults, 1 dog"
-     ],
-     "room": "Dog-friendly cabin, 2 nights",
-     "roomSub": "$190 a night · fenced yard · dog bed",
-     "price": "$380",
-     "button": "Book with the dog",
-     "note": "On a lead in the park. Never left alone."
     },
     {
-     "type": "roomCards",
-     "id": "cabins",
-     "title": "Dog-friendly cabins",
-     "link": "See all 6",
-     "rooms": [
-      {
-       "name": "Yard Cottage",
-       "price": "",
-       "photo": "cand/house-white-wooden.jpg"
-      },
-      {
-       "name": "Hearth Cabin",
-       "price": "",
-       "photo": "motel/dog-door.jpg"
-      }
-     ]
-    },
-    {
-     "type": "group",
-     "padding": "0 4px",
-     "blocks": [
-      {
-       "type": "para",
-       "text": "Off-lead beach a short walk from both cabins.",
-       "size": 14
-      }
-     ]
+      "type": "group",
+      "padding": "16px 16px 0",
+      "gap": 14,
+      "blocks": [
+        {
+          "type": "bookingCard",
+          "id": "booking",
+          "dates": [
+            [
+              "CHECK IN",
+              "Fri 22 Jan"
+            ],
+            [
+              "CHECK OUT",
+              "Sun 24 Jan"
+            ]
+          ],
+          "guests": [
+            "GUESTS",
+            "2 adults, 1 dog"
+          ],
+          "room": "Dog-friendly cabin, 2 nights",
+          "roomSub": "$190 a night · fenced yard · dog bed",
+          "price": "$380",
+          "button": "Book with the dog",
+          "note": "On a lead in the park. Never left alone."
+        },
+        {
+          "type": "roomCards",
+          "id": "cabins",
+          "title": "Dog-friendly cabins",
+          "link": "See all 6",
+          "rooms": [
+            {
+              "name": "Yard Cottage",
+              "price": "",
+              "photo": "cand-au/dog-grass-kelpie.jpg"
+            },
+            {
+              "name": "Paddock Cabin",
+              "price": "",
+              "photo": "cand-au/dog-hay-kelpie.jpg"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "padding": "0 4px",
+          "blocks": [
+            {
+              "type": "para",
+              "text": "Both cabins have a fenced yard. Off-lead beach a short walk away.",
+              "size": 14
+            }
+          ]
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }
