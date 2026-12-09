@@ -204,7 +204,7 @@
         #v .scap{position:absolute;left:72px;right:72px;top:210px;opacity:0}
         #v .scap span{display:block;font-size:112px;line-height:.98}
         #v .scap.shook span{font-size:132px;line-height:.94}
-        ${v2 ? `#v .scap{top:240px}
+        ${v2 ? `#v .scap{top:300px}
         #v .scap.shook span{font-size:104px}
         #v #endpill{position:absolute;left:120px;right:120px;top:1130px;z-index:90;opacity:0;background:var(--acc);color:#0B0B0B;border:0;border-radius:26px;padding:30px 36px;display:flex;flex-direction:column;gap:14px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
         #v #endpill .mono{font-size:30px;color:#0B0B0B}
@@ -605,6 +605,10 @@
     const ring = q("#vcover .vring");
     ring.style.left = `${Math.max(36, c.tx + z * (f.x - f.w / 2) - 16)}px`; ring.style.top = `${CAM.winTop + c.ty + z * (f.y - f.h / 2) - 16}px`;
     ring.style.width = `${Math.min(1080 - 72, z * f.w + 32)}px`; ring.style.height = `${Math.min(330, z * f.h + 32)}px`;
+    // data.coverRing {y, h}: ring a band of a tall block (y = fraction down the block, h = screen px), e.g. the stairs in a hero photo
+    const cr = TL.spec.data.coverRing;
+    if (cr && cr.hide) ring.style.display = "none";
+    else if (cr) { ring.style.top = `${CAM.winTop + c.ty + z * (f.y - f.h / 2 + f.h * (cr.y || 0)) - 16}px`; ring.style.height = `${Math.min(420, z * (cr.h || 120) + 32)}px`; }
     q("#vcover").style.display = "block";
     return true;
   }

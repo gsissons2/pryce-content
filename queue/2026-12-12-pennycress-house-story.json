@@ -2,9 +2,9 @@
   "id": "2026-12-12-pennycress-house-story",
   "format": "story-video",
   "schedule": {
-    "instagram": "2026-12-13T07:30:00+11:00",
-    "tiktok": "2026-12-13T07:30:00+11:00",
-    "youtube": "2026-12-13T08:00:00+11:00"
+    "instagram": "2026-12-13T19:30:00+11:00",
+    "tiktok": "2026-12-13T19:30:00+11:00",
+    "youtube": "2026-12-13T19:45:00+11:00"
   },
   "captions": {
     "instagram": "If your first photo is a staircase, guests who can’t do stairs won’t scroll further. They book a place that says ‘step-free’, often on Booking.com, and you pay about 15% for it.\n\nThe redesign puts the step-free room on the first photo, lists the access in plain words (level entry, 90 cm doorways, walk-in shower with a seat), and books that exact room. On a 2-night, $420 stay, that’s about $63 you keep instead of Booking.com. That’s what our Direct Booking Kit does: a new site, a shorter path to your booking engine, your Google profile and a monthly rate check. $0 upfront, $399 a month.\n\nWant to see yours? DM us STEPS with your web address. I’ll send a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free.\n\n#guesthouseowner #bnbowner #accommodationaustralia #bedandbreakfast #tourismbusiness",
@@ -46,7 +46,7 @@
           "above"
         ],
         "text": "Can Mum get in? Your site won’t say.",
-        "vo": "[serious] Guesthouses: if your first photo is a staircase, guests who can’t do stairs scroll right past.",
+        "vo": "[serious] Guesthouses: first photo’s a staircase, the rooms don’t say which floor, and access is... please contact us.",
         "hunt": true
       },
       {
@@ -60,12 +60,12 @@
         "focus": "booking",
         "tap": "book",
         "text": "Book that exact room.",
-        "vo": "and they book it, straight away."
+        "vo": "and they book it direct... and the sixty-three dollars Booking.com would take stays with you."
       },
       {
         "show": "end",
         "text": "Step-free? Say it up top.",
-        "vo": "[warm] Free screen recording of yours... prycedigital dot com slash audit."
+        "vo": "[warm] prycedigital dot com slash audit."
       }
     ],
     "closeup": {
@@ -74,13 +74,13 @@
     },
     "cover": {
       "bg": "paper",
-      "text": "Can Mum get in? Your site won’t say."
+      "text": "Guesthouse owners: can Mum get in? Your site won’t say."
     },
     "transition": "swipe",
     "payoff": {
       "kind": "booked",
       "title": "Booking confirmed",
-      "sub": "The Garden Room · Fri 18 to Sun 20 Dec · $420, all yours. Via Booking.com: about $357."
+      "sub": "The Garden Room · Fri 18 to Sun 20 Dec · $420, all yours. Booking.com would’ve kept $63."
     },
     "look": {
       "before": "Before",
@@ -90,7 +90,10 @@
       "barText": "Before / after",
       "pill": "line"
     },
-    "coverHold": 0.7
+    "coverHold": 0.7,
+    "coverRing": {
+      "hide": true
+    }
   },
   "published": {},
   "design": 2
