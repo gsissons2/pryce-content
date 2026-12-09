@@ -243,7 +243,7 @@
         if (!isV2(spec) || i !== 2) return {};
         const c = closeup(d);
         const cc = d.closeup || {};
-        return { cb: { screen: "before", mark: c.b.mark, clip: cc.beforeClip }, ca: { screen: "after", mark: c.a.mark, clip: cc.afterClip } };
+        return { cb: { screen: "before", mark: cc.beforeMark || c.b.mark, clip: cc.beforeClip }, ca: { screen: "after", mark: cc.afterMark || c.a.mark, clip: cc.afterClip } };
       },
       needsLabel: false
     }

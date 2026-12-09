@@ -91,12 +91,14 @@
             {
               "name": "Yard Cottage",
               "price": "",
-              "photo": "cand-au/cottage-stone-tin.jpg"
+              "photo": "cand-au/cottage-stone-tin.jpg",
+              "pos": "center 88%"
             },
             {
-              "name": "Paddock Cabin",
+              "name": "Off-lead paddock",
               "price": "",
-              "photo": "cand-au/cottage-green.jpg"
+              "photo": "cand-au/dog-hay-kelpie.jpg",
+              "pos": "center 60%"
             }
           ]
         },
@@ -106,7 +108,7 @@
           "blocks": [
             {
               "type": "para",
-              "text": "Yard Cottage has a fenced yard. Off-lead beach a short walk away.",
+              "text": "Yard Cottage has a fenced yard. Off-lead paddock behind the cabins.",
               "size": 14
             }
           ]
