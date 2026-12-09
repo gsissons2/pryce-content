@@ -320,11 +320,15 @@
   function gaugeSvg(g) {
     const R = 250, cx = 300, cy = 290, pt = (v, r = R) => { const a = Math.PI * (1 - v / 100); return [cx + r * Math.cos(a), cy - r * Math.sin(a)]; };
     const arc = (a, b, col) => { const [x1, y1] = pt(a), [x2, y2] = pt(b); return `<path d="M${x1.toFixed(1)} ${y1.toFixed(1)} A${R} ${R} 0 0 1 ${x2.toFixed(1)} ${y2.toFixed(1)}" stroke="${col}" stroke-width="48" fill="none"/>`; };
-    const [nx, ny] = pt(g.needle != null ? g.needle : g.value, R - 70), [mx, my] = pt(g.mark || 90, R + 80);
-    return `<div style="position:relative;width:600px;height:320px;flex:none;zoom:${g.zoom || 1}"><svg width="600" height="320" viewBox="0 0 600 320" style="position:absolute;inset:0">${arc(0, 49.4, "#D6453D")}${arc(50.6, 89.4, "#F5B841")}${arc(90.6, 100, "#3DAA6A")}
+    const [nx, ny] = pt(g.needle != null ? g.needle : g.value, R - 70), [mx, my] = pt(g.mark || 90, R + 70);
+    // strict audit round 7: the number sits under the pivot in its band's colour (64 printed over the red arc read as "failing")
+    const v = parseFloat(g.value), col = isNaN(v) ? "currentColor" : v < 50 ? "#C2382F" : v < 90 ? "#B7790A" : "#2E8B57";
+    const under = g.under !== false;
+    return `<div style="position:relative;width:600px;height:${under ? 440 : 320}px;flex:none;zoom:${g.zoom || 1}"><svg width="600" height="320" viewBox="0 0 600 320" style="position:absolute;inset:0;overflow:visible">${arc(0, 49.4, "#D6453D")}${arc(50.6, 89.4, "#F5B841")}${arc(90.6, 100, "#3DAA6A")}
       <line x1="${cx}" y1="${cy}" x2="${nx.toFixed(1)}" y2="${ny.toFixed(1)}" stroke="currentColor" stroke-width="9" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="15" fill="currentColor"/></svg>
-      <span style="position:absolute;left:${(mx - 60).toFixed(0)}px;top:${(my - 22).toFixed(0)}px;width:150px;font:600 24px/1 Geist,sans-serif">${esc(g.markLabel || "Good: 90+")}</span>
-      <span class="bs" style="position:absolute;left:${cx - 185}px;top:${cy - 128}px;font-size:120px;line-height:1">${esc(g.value)}</span></div>`;
+      <span style="position:absolute;left:${cx + R - 125}px;top:${cy + 22}px;width:150px;text-align:right;font:600 24px/1 Geist,sans-serif">${esc(g.markLabel || "Good: 90+")}</span>
+      ${under ? `<span class="bs" style="position:absolute;left:0;right:0;top:${cy + 26}px;text-align:center;font-size:120px;line-height:1;color:${col}">${esc(g.value)}</span>`
+        : `<span class="bs" style="position:absolute;left:${cx - 185}px;top:${cy - 128}px;font-size:120px;line-height:1;color:${col}">${esc(g.value)}</span>`}</div>`;
   }
   function statV2(d, i) {
     const off = statCover(d) ? 1 : 0, total = d.slides.length + off;
@@ -353,7 +357,7 @@
     if (sl.type === "cta") {
       const c = typeof sl.cta === "object" ? sl.cta : CTA[sl.cta || "review"];
       // strict audit round 6: the stat CTA shows the free thing (a phone recording with your score), not an empty field
-      const rec = c.dm && c.gauge ? `<div class="recx" style="display:flex;gap:36px;align-items:center">${gaugeSvg({ zoom: 0.62, markLabel: "\u00a0", ...c.gauge })}
+      const rec = c.dm && c.gauge ? `<div class="recx" style="display:flex;gap:36px;align-items:center">${gaugeSvg({ zoom: 0.62, markLabel: "\u00a0", under: false, ...c.gauge })}
         <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:20px;font:500 32px/1.25 Geist,system-ui,sans-serif"><li><span style="display:inline-block;background:#E5484D;color:#fff;font:600 26px/1 Geist,system-ui,sans-serif;padding:12px 18px;border-radius:12px">● REC 1:52</span></li>${(c.gets || []).map(g => `<li style="display:flex;gap:14px"><span style="opacity:.55">→</span><span>${esc(g)}</span></li>`).join("")}</ul></div>` : "";
       const html = ctaSlide(c, i, total, sl.foot || d.footer || "", null, "dm", rec);
       return isBand(i - 2) ? html.replace('slide v2 band', 'slide v2') : html;
