@@ -27,7 +27,7 @@
   "beats": [
    {
     "show": "hook",
-    "text": "$60 to Booking.com. Why?",
+    "text": "$60. Your website cost you.",
     "vo": "[dry] Sixty bucks. That's what your website just cost you."
    },
    {
@@ -40,25 +40,25 @@
      "Facilities: dogs not listed",
      "Booking form: no dog"
     ],
-    "text": "Your site never says dogs.",
+    "text": "Never says dogs. App takes 15%.",
     "vo": "[curious] It never says dogs are fine. So they book on the app... and the app takes fifteen percent."
    },
    {
     "show": "after",
     "focus": "dogs",
-    "text": "Dogs welcome. First thing.",
+    "text": "Say it first thing.",
     "vo": "[upbeat] Say it first thing..."
    },
    {
     "show": "after",
     "focus": "booking",
     "tap": "book",
-    "text": "Booked direct. You keep $60.",
+    "text": "Book the dog in. Sixty's yours.",
     "vo": "[pleased] let them book the dog in... and the sixty's yours."
    },
    {
     "show": "end",
-    "text": "How many $60s this summer?",
+    "text": "Now times that by summer.",
     "vo": "[warm] Now times that by summer. Link in bio."
    }
   ],

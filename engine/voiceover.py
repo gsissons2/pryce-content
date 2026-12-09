@@ -73,25 +73,73 @@ def synthesize(spec: dict, cache: Path, silent: bool = False):
         body = {"text": text, "model_id": model, "voice_settings": settings,
                 "previous_text": None if tagged else " ".join(l for l in lines[:i] if l)[-600:] or None,
                 "next_text": None if tagged else " ".join(l for l in lines[i + 1:] if l)[:600] or None}
-        h = hashlib.sha256(json.dumps([voice, body, tempo], sort_keys=True).encode()).hexdigest()[:20]
-        path = cache / f"{h}.mp3"
+        h = hashlib.sha256(json.dumps([voice, body, tempo, "ts"], sort_keys=True).encode()).hexdigest()[:20]
+        path, wpath = cache / f"{h}.mp3", cache / f"{h}.words.json"
         if not path.exists():
-            r = requests.post(API.format(voice=voice), params={"output_format": "mp3_44100_128"},
-                              headers={"xi-api-key": key, "accept": "audio/mpeg"},
+            # with timestamps, so the on-screen words can appear as they're said
+            r = requests.post(API.format(voice=voice) + "/with-timestamps", params={"output_format": "mp3_44100_128"},
+                              headers={"xi-api-key": key},
                               json={k: v for k, v in body.items() if v is not None}, timeout=120)
             if r.status_code != 200:
                 checks.append({"level": "error", "msg": f"Voiceover beat {i + 1}: ElevenLabs HTTP {r.status_code} {r.text[:160]}"})
                 out.append(None)
                 continue
+            import base64
+            j = r.json()
             raw = path.with_suffix(".raw.mp3")
-            raw.write_bytes(r.content)
+            raw.write_bytes(base64.b64decode(j["audio_base64"]))
+            al = _alignment(j, text)
+            ws = _words(al, 0, len(text), text) if al else []
+            wpath.write_text(json.dumps(_rebase(ws, tempo)))
             # cut the silence ElevenLabs leaves at each end, so lines run into each other
             trim = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.03"
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af",
                             f"{trim},areverse,{trim},areverse" + (f",atempo={tempo}" if tempo != 1.0 else ""), "-c:a", "libmp3lame", "-b:a", "128k", str(path)], check=True)
             raw.unlink()
+        words = json.loads(wpath.read_text()) if wpath.exists() else []
+        out.append({"path": path, "secs": round(_secs(path), 3), "words": words})
         out.append({"path": path, "secs": round(_secs(path), 3)})
     return out, checks
+
+
+def _alignment(j, text):
+    """Per-character start times that line up with the text sent, or None."""
+    for k in ("alignment", "normalized_alignment"):
+        al = j.get(k) or {}
+        if len(al.get("characters") or []) == len(text):
+            return al["character_start_times_seconds"]
+    return None
+
+
+def _words(starts, lo, hi, text):
+    """[[word, start s], ...] for text[lo:hi], skipping [audio tags]."""
+    out, cur, t0, tag = [], "", None, False
+    for k in range(lo, hi):
+        ch = text[k]
+        if ch == "[":
+            tag = True
+        if tag:
+            tag = ch != "]"
+            continue
+        if ch.isspace():
+            if cur:
+                out.append([cur, t0])
+            cur, t0 = "", None
+        else:
+            if not cur:
+                t0 = starts[k]
+            cur += ch
+    if cur:
+        out.append([cur, t0])
+    return out
+
+
+def _rebase(ws, tempo):
+    """Times from the first spoken word (the trim cuts the lead-in), at the sped-up tempo."""
+    if not ws:
+        return []
+    t0 = ws[0][1]
+    return [[w, round(max(0.0, (t - t0) / tempo), 3)] for w, t in ws]
 
 
 _TRIM = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.03"
@@ -154,5 +202,5 @@ def _one_take(lines, voice, model, settings, tempo, key, cache: Path):
                 path.unlink(missing_ok=True)
                 out.append(None)  # this beat is read on its own instead
                 continue
-        out.append({"path": path, "secs": round(_secs(path), 3)})
+        out.append({"path": path, "secs": round(_secs(path), 3), "words": _rebase(_words(al["s"], sp[0], sp[1], text), tempo)})
     return out
