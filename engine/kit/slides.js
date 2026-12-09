@@ -260,11 +260,11 @@
       ${d.facts ? `<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px">${d.facts.map(f => `<div style="display:flex;flex-direction:column;gap:12px;padding-top:24px;border-top:1px solid var(--rule)"><span class="mono" style="font-size:22px;letter-spacing:.16em;color:var(--dim)">${esc(f.label)}</span><span data-max-lines="3" style="font-size:38px;line-height:1.25;color:var(--soft)">${esc(f.value)}</span></div>`).join("")}</div>` : ""}
       ${d.body ? `<p data-max-lines="4" style="font-size:40px;line-height:1.3;color:var(--soft);text-wrap:pretty">${esc(d.body)}</p>` : ""}</div>`,
     bars: d => {
-      const max = d.max || Math.max(...d.bars.map(b => b.value)) * 1.08;
+      const max = d.max || Math.max(...d.bars.map(b => b.value)) * 1.08, tight = d.bars.length > 5, bh = tight ? 34 : 56;
       const mk = d.marker ? `<span style="position:absolute;left:${(d.marker.value / max * 100).toFixed(1)}%;top:-10px;bottom:-10px;border-left:3px dashed var(--fg);z-index:1"></span>` : "";
-      return `<div style="display:flex;flex-direction:column;gap:64px"><div style="display:flex;flex-direction:column;gap:24px"><span class="kick mono" style="font-size:26px">${esc(d.kicker)}</span><h2 class="is" data-max-lines="3" style="font-size:84px;line-height:1;letter-spacing:-.035em">${esc(d.title)}</h2></div>
-      <div style="position:relative;display:flex;flex-direction:column;gap:44px">${d.bars.map(b => `<div style="display:flex;flex-direction:column;gap:14px"><div class="mono" style="display:flex;justify-content:space-between;font-size:28px;font-weight:600;letter-spacing:.06em;text-transform:none"><span>${esc(b.label)}</span><span style="color:${b.highlight ? "var(--acc)" : "var(--fg)"}">${esc(b.display ?? b.value + (d.unit || ""))}</span></div>
-        <div style="position:relative;height:56px;width:100%;background:rgba(244,241,234,.06)">${mk}<div data-anim="grow" style="height:56px;width:${Math.min(100, b.value / max * 100).toFixed(1)}%;background:${b.highlight ? "var(--acc)" : "var(--soft)"}"></div></div></div>`).join("")}
+      return `<div style="display:flex;flex-direction:column;gap:${tight ? 44 : 64}px"><div style="display:flex;flex-direction:column;gap:24px"><span class="kick mono" style="font-size:26px">${esc(d.kicker)}</span><h2 class="is" data-max-lines="3" style="font-size:${tight ? 72 : 84}px;line-height:1;letter-spacing:-.035em">${esc(d.title)}</h2></div>
+      <div style="position:relative;display:flex;flex-direction:column;gap:${tight ? 22 : 44}px">${d.bars.map(b => `<div style="display:flex;flex-direction:column;gap:${tight ? 8 : 14}px"><div class="mono" style="display:flex;justify-content:space-between;font-size:28px;font-weight:600;letter-spacing:.06em;text-transform:none"><span>${esc(b.label)}</span><span style="color:${b.highlight ? "var(--acc)" : "var(--fg)"}">${esc(b.display ?? b.value + (d.unit || ""))}</span></div>
+        <div style="position:relative;height:${bh}px;width:100%;background:rgba(244,241,234,.06)">${mk}<div data-anim="grow" style="height:${bh}px;width:${Math.min(100, b.value / max * 100).toFixed(1)}%;background:${b.highlight ? "var(--acc)" : "var(--soft)"}"></div></div></div>`).join("")}
       ${d.marker ? `<div style="display:flex;align-items:center;gap:20px;padding-top:8px"><span style="width:56px;flex:none;border-top:3px dashed var(--fg)"></span><span data-max-lines="2" style="font-size:32px;line-height:1.3;color:var(--soft)">${esc(d.marker.note)}</span></div>` : ""}</div></div>`;
     },
     percent: d => {
@@ -305,6 +305,16 @@
   // Big Shoulders is condensed: the same hook needs about a third more size to carry the same weight as before
   const bsPx = px => Math.round(px * 1.32);
   const hookPx = t => { const n = String(t).length; return n <= 22 ? 128 : n <= 34 ? 112 : n <= 48 ? 96 : 84; };
+  // Google's own PageSpeed bands as a dial: 0-49 poor (red), 50-89 needs improvement (amber), 90-100 good (green), needle at the value
+  function gaugeSvg(g) {
+    const R = 250, cx = 300, cy = 290, pt = (v, r = R) => { const a = Math.PI * (1 - v / 100); return [cx + r * Math.cos(a), cy - r * Math.sin(a)]; };
+    const arc = (a, b, col) => { const [x1, y1] = pt(a), [x2, y2] = pt(b); return `<path d="M${x1.toFixed(1)} ${y1.toFixed(1)} A${R} ${R} 0 0 1 ${x2.toFixed(1)} ${y2.toFixed(1)}" stroke="${col}" stroke-width="48" fill="none"/>`; };
+    const [nx, ny] = pt(g.value, R - 70), [mx, my] = pt(g.mark || 90, R + 80);
+    return `<div style="position:relative;width:600px;height:320px;flex:none"><svg width="600" height="320" viewBox="0 0 600 320" style="position:absolute;inset:0">${arc(0, 49.4, "#D6453D")}${arc(50.6, 89.4, "#F5B841")}${arc(90.6, 100, "#3DAA6A")}
+      <line x1="${cx}" y1="${cy}" x2="${nx.toFixed(1)}" y2="${ny.toFixed(1)}" stroke="currentColor" stroke-width="9" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="15" fill="currentColor"/></svg>
+      <span style="position:absolute;left:${(mx - 60).toFixed(0)}px;top:${(my - 22).toFixed(0)}px;width:150px;font:600 24px/1 Geist,sans-serif">${esc(g.markLabel || "Good: 90+")}</span>
+      <span class="bs" style="position:absolute;left:${cx - 185}px;top:${cy - 128}px;font-size:120px;line-height:1">${esc(g.value)}</span></div>`;
+  }
   function statV2(d, i) {
     const off = statCover(d) ? 1 : 0, total = d.slides.length + off;
     const cbg = (d.cover || {}).bg || "blue";
@@ -320,8 +330,9 @@
       ${foot(d.footer || "", "Swipe →")}</div>`;
     if (off && i === 1) return `<div class="${cls(cbg === "blue" ? "band" : cbg === "ink" ? "" : cbg)}">${head(1, total)}
       <div style="display:flex;flex-direction:column;gap:44px"><span class="kick mono" style="font-size:26px">${esc(d.coverKicker || "From our study")}</span>
+      ${d.coverGauge ? gaugeSvg(d.coverGauge) : ""}
       ${d.coverStat ? `<div style="display:flex;flex-direction:column;gap:40px"><span class="bs" data-max-lines="1" style="font-size:${big(d.coverStat.value, 230)}px;line-height:.85;letter-spacing:-.05em;white-space:nowrap">${esc(d.coverStat.value)}</span><span class="mono" data-max-lines="2" style="font-size:26px;letter-spacing:.12em;line-height:1.3;color:var(--soft)">${esc(d.coverStat.label || "")}</span></div>` : ""}
-      <h1 class="bs" data-max-lines="5" style="font-size:${bsPx(d.coverStat ? Math.min(hookPx(d.hook), 84) : hookPx(d.hook))}px;line-height:.92;letter-spacing:-.05em">${keep(d.hook)}</h1>
+      <h1 class="bs" data-max-lines="5" style="font-size:${bsPx(d.coverStat || d.coverGauge ? Math.min(hookPx(d.hook), 84) : hookPx(d.hook))}px;line-height:.92;letter-spacing:-.05em">${keep(d.hook)}</h1>
       ${d.hookSub ? `<p data-max-lines="3" style="font-size:40px;line-height:1.28;color:var(--soft);max-width:880px;text-wrap:pretty">${esc(d.hookSub)}</p>` : ""}</div>
       ${foot(d.footer || "", "Swipe →")}</div>`;
     const n = i - off, sl = d.slides[n - 1], last = i === total;
