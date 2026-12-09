@@ -48,11 +48,11 @@
   // with a share line (design 2 redesign decks), the share ask is the headline and the booking line drops
   // to the sub: people who won't buy can still send it on, and the box keeps the booking route
   const SHARE_SUB = { review: "Want yours checked? Free homepage review at prycedigital.com/book.", comment: "Want yours checked? Comment AUDIT." };
-  function ctaSlide(c, num, total, footL, share, ctaKey) {
+  function ctaSlide(c, num, total, footL, share, ctaKey, extra) {
     const kicker = share ? (c.shareKicker || "Know one?") : c.kicker, headline = share || c.headline;
     const sub = share ? (c.shareSub || SHARE_SUB[ctaKey] || "Want yours checked? It’s free, in plain English, no obligation.") : c.sub;
     return `<div class="${cls("band")}">${head(num, total)}<div class="cta${share ? " shared" : ""}"><div class="t"><span class="kick mono">${esc(kicker)}</span><h2 class="is" data-max-lines="${share ? 4 : 3}" style="font-size:${share ? 84 : 104}px">${dotted(headline)}</h2><p class="sub" data-max-lines="${c.url ? 2 : 4}" style="font-size:${c.url ? 38 : 44}px">${esc(sub)}</p></div>
-      ${c.url ? `<div class="card"><span class="mono">${esc(c.label)}</span><span class="u bs">${esc(c.url)}</span></div>` : ""}</div>${foot(footL, "prycedigital.com")}</div>`;
+      ${extra || ""}${c.url ? `<div class="card"><span class="mono">${esc(c.label)}</span><span class="u bs">${esc(c.url)}</span></div>` : ""}</div>${foot(footL, "prycedigital.com")}</div>`;
   }
   // covers vary so the grid never repeats itself: data.cover = {layout, bg, mark}
   //   layout: phone (straight phone, ringed problem) | tilt (big angled phone) | pair (usual and redesign phones, angled)
@@ -98,12 +98,27 @@
         <div class="ucard new"><div class="uh"><span class="pill a">Redesign</span><span class="is ut" data-max-lines="1">${dotted(c.a.title)}</span></div><div class="crop" id="ca"></div></div>
         </div>${foot(d.footLabel || "Website redesign", "Swipe →")}</div>`;
     }
+    if (i === 5 && d.money) {
+      const m = d.money;
+      return `<div class="${cls()}">${head(5, total)}<div class="mid" style="display:flex;flex-direction:column;gap:44px;justify-content:center;align-items:stretch;width:100%">
+        <div style="display:flex;flex-direction:column;gap:22px"><span class="kick mono" style="font-size:32px">${esc(m.kicker || "")}</span><h2 class="is" data-max-lines="2" style="font-size:88px;line-height:1">${dotted(m.title)}</h2></div>
+        <div style="display:flex;flex-direction:column;gap:22px">${m.rows.map(r => `<div style="display:flex;justify-content:space-between;align-items:center;gap:30px;padding:34px 40px;border-radius:28px;${r.good ? "background:var(--acc);color:#0B0B0B" : "background:rgba(255,255,255,.06);color:var(--fg)"}">
+          <div style="display:flex;flex-direction:column;gap:10px"><span style="font:600 38px/1.1 Geist,system-ui,sans-serif">${esc(r.label)}</span><span style="font:400 28px/1.3 Geist,system-ui,sans-serif;opacity:.75">${esc(r.note || "")}</span></div>
+          <span class="bs" style="font-size:120px;line-height:.9;white-space:nowrap">${esc(r.value)}</span></div>`).join("")}</div>
+        ${m.foot ? `<p style="font:400 32px/1.35 Geist,system-ui,sans-serif;color:var(--soft);margin:0">${esc(m.foot)}</p>` : ""}</div>${foot(d.footLabel || "Website redesign", "Swipe →")}</div>`;
+    }
     if (i === 5) return `<div class="${cls()}">${head(5, total)}<div class="sbs">
       <div class="c"><div class="lbl"><span class="mono" style="color:var(--warn)">${esc(d.beforeLabel || "The usual homepage")}</span><span class="stat" data-max-lines="2">${esc(d.before.stat)}</span></div>${phone("ph0", d.before.screen, 0.98)}</div>
       <div class="c a ppanel"><div class="lbl"><span class="mono">Redesign</span><span class="stat" data-max-lines="2">${esc(d.after.stat)}</span></div>${phone("ph1", d.after.screen, 0.98)}</div>
       </div>${foot(d.footLabel || "Website redesign", "Swipe →")}</div>`;
     const c = typeof d.cta === "object" ? d.cta : CTA[d.cta || "review"];
-    if (c.dm) return ctaSlide(c, 6, total, LABEL, null, "dm");
+    // strict audit round 3: show what the free screen recording looks like (their site, on a phone, recording)
+    if (c.dm) {
+      const rec = c.rec === false ? "" : `<div class="recx" style="display:flex;gap:44px;align-items:center">
+        <div style="position:relative;flex:none">${phone("phr", d.before.screen, 0.5)}</div>
+        <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:22px;font:500 34px/1.25 Geist,system-ui,sans-serif"><li><span style="display:inline-block;background:#E5484D;color:#fff;font:600 26px/1 Geist,system-ui,sans-serif;padding:12px 18px;border-radius:12px">● REC 1:52</span></li>${(c.gets || ["Your site, recorded on a phone", "Where people get stuck", "The first thing I’d fix"]).map(g => `<li style="display:flex;gap:14px"><span style="opacity:.55">→</span><span>${esc(g)}</span></li>`).join("")}</ul></div>`;
+      return ctaSlide(c, 6, total, LABEL, null, "dm", rec);
+    }
     if (!d.share) (window.__checks || []).push({ level: "warn", msg: "No data.share: add a share line for the last slide (\"Send this to a roofer whose number you can't tap.\")" });
     return ctaSlide(d.shareKicker ? { ...c, shareKicker: d.shareKicker } : c, 6, total, LABEL, d.share, typeof d.cta === "string" ? d.cta : "review");
   }
