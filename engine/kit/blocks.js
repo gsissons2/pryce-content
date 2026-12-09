@@ -90,7 +90,7 @@
            <div data-block="${esc((p.id || "engineForm") + "-button")}" style="height:46px;background:${p.buttonBg};border-radius:3px;display:flex;align-items:center;justify-content:center"><span style="${f(700, 14, 1, "Roboto", "letter-spacing:.05em;color:#fff")}">${esc(p.button)}</span></div>
          </div>
          <span data-block="${esc((p.id || "engineForm") + "-note")}" style="${f(400, 12.5, 1.45, "Roboto", "font-style:italic;color:#777")}">${esc(p.note)}</span>
-         <div class="row" style="justify-content:center;gap:6px;padding-top:6px">${SVG.lock("#9A9A9A")}<span style="${f(400, 11.5, 1, "Roboto", "color:#9A9A9A")}">${esc(p.secure)}</span></div>`);
+         ${p.secure ? `<div class="row" style="justify-content:center;gap:6px;padding-top:6px">${SVG.lock("#9A9A9A")}<span style="${f(400, 11.5, 1, "Roboto", "color:#9A9A9A")}">${esc(p.secure)}</span></div>` : ""}`);
     },
 
     openRow: (p, t) => wrap(p, "openRow", "display:flex;align-items:center;gap:10px;width:100%",
