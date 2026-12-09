@@ -1,9 +1,9 @@
 {
-  "id": "2026-12-13-tarrowby-roofing",
+  "id": "2026-12-12-tarrowby-roofing",
   "format": "redesign-carousel",
   "schedule": {
-    "instagram": "2026-12-12T06:30:00+11:00",
-    "tiktok": "2026-12-12T06:30:00+11:00"
+    "instagram": "2026-12-12T17:30:00+11:00",
+    "tiktok": "2026-12-12T17:30:00+11:00"
   },
   "captions": {
     "instagram": "Roofers: Saturday leak. Your site says Mon to Fri.\n\nA typical roofer’s homepage leads with a slogan, puts the phone number inside the logo, and only lists Monday to Friday, 8 to 4. In storm season, someone with water through the ceiling on a Saturday rings the next roofer. And Saturday’s make-safe is Monday’s repair quote.\n\nThe redesign makes leaks the headline, keeps a call button on screen the whole way down, and, if you do weekend call-outs, says so right under the headline. If you don’t, it says when you’ll call back.\n\nOpen your homepage on your phone. No ‘leaks’? DM us ROOF with your web address. I’ll send a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free. (If you want it fixed after that, our Fix Sprint starts at $990.)\n\n#roofingbusiness #roofingcontractors #roofingaustralia #tradiesofaustralia #tradiebusiness",
@@ -108,7 +108,7 @@
       "afterClip": 96
     },
     "cover": {
-      "layout": "crop",
+      "layout": "phone",
       "bg": "ink",
       "mark": "hours"
     },
@@ -123,7 +123,7 @@
         },
         {
           "label": "Your site says weekend call-outs",
-          "note": "One tap, first screen",
+          "note": "They ring you. You quote Monday.",
           "value": "You",
           "good": true
         }

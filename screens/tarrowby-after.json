@@ -47,7 +47,7 @@
             {
               "type": "chip",
               "id": "storm",
-              "text": "Storm leaks · weekend call-outs",
+              "text": "Leaks · make-safe · repairs",
               "bg": "rgba(255,255,255,.18)",
               "dot": "#F59E0B"
             },
@@ -62,7 +62,7 @@
             },
             {
               "type": "para",
-              "text": "Weekend leak call-outs, Sat & Sun.",
+              "text": "Sat 9am leak? We pick up, Sat & Sun.",
               "size": 17,
               "color": "rgba(255,255,255,.88)",
               "id": "weekend"
@@ -89,9 +89,9 @@
           "id": "job-photos",
           "height": 112,
           "photos": [
-            "cand/roof-hands-metal.jpg",
-            "trades/roof-tiles-close.jpg",
-            "trades/roof-dark-tiles.jpg"
+            "cand-au/roof-clay-damaged.jpg",
+            "cand/roof-man.jpg",
+            "cand/roof-two.jpg"
           ]
         }
       ]
