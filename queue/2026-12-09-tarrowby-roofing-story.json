@@ -1,92 +1,99 @@
 {
-  "id": "2026-12-09-tarrowby-roofing-story",
-  "format": "story-video",
-  "schedule": {
-    "instagram": "2026-12-09T12:30:00+11:00",
-    "tiktok": "2026-12-09T12:30:00+11:00",
-    "youtube": "2026-12-09T12:45:00+11:00"
+ "id": "2026-12-09-tarrowby-roofing-story",
+ "format": "story-video",
+ "schedule": {
+  "instagram": "2026-12-09T12:30:00+11:00",
+  "tiktok": "2026-12-09T12:30:00+11:00",
+  "youtube": "2026-12-09T12:45:00+11:00"
+ },
+ "captions": {
+  "instagram": "Roofers: would your website pass the Saturday-leak test? A slogan, a phone number inside the logo and weekday hours, so the storm calls go to the next roofer. Free homepage review, link in bio.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #webdesign #australianbusiness",
+  "tiktok": "Roofers: this is why Saturday leak calls go to someone else. #roofingbusiness #tradiebusiness #webdesign",
+  "youtube": {
+   "title": "Roofers: why Saturday leak calls go to someone else",
+   "description": "A typical roofer's homepage, redesigned so storm calls come to you. Free homepage review: prycedigital.com/book"
+  }
+ },
+ "alt": [],
+ "data": {
+  "business": "Tarrowby Roofing",
+  "before": {
+   "screen": "screens/tarrowby-before.json"
   },
-  "captions": {
-    "instagram": "Roofers: would your website pass the Saturday-leak test? A slogan, a phone number inside the logo and weekday hours, so the storm calls go to the next roofer. Free homepage review, link in bio.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #webdesign #australianbusiness",
-    "tiktok": "Roofers: this is why Saturday leak calls go to someone else. #roofingbusiness #tradiebusiness #webdesign",
-    "youtube": {
-      "title": "Roofers: why Saturday leak calls go to someone else",
-      "description": "A typical roofer's homepage, redesigned so storm calls come to you. Free homepage review: prycedigital.com/book"
-    }
+  "after": {
+   "screen": "screens/tarrowby-after.json"
   },
-  "alt": [],
-  "data": {
-    "business": "Tarrowby Roofing",
-    "before": {
-      "screen": "screens/tarrowby-before.json"
-    },
-    "after": {
-      "screen": "screens/tarrowby-after.json"
-    },
-    "cta": "bio",
-    "beats": [
-      {
-        "show": "hook",
-        "text": "Roofers: your site’s shut Saturdays.",
-        "vo": "[serious] Roofers... your WEBSITE says you're shut on Saturdays."
-      },
-      {
-        "show": "before",
-        "focus": [
-          "headline",
-          "header",
-          "hours"
-        ],
-        "tags": [
-          "Slogan, not a service",
-          "Number inside the logo",
-          "Weekdays, 8 to 4"
-        ],
-        "text": "Closed when it rains.",
-        "vo": "[frustrated] A slogan... a number you can't tap... and weekday hours. So they ring the next roofer.",
-        "hunt": true
-      },
-      {
-        "show": "after",
-        "focus": "headline",
-        "text": "Leaks. Up top.",
-        "vo": "[upbeat] So we put leaks right up top..."
-      },
-      {
-        "show": "after",
-        "focus": "call",
-        "tap": "call",
-        "text": "One tap to call.",
-        "vo": "and the call button never leaves the screen."
-      },
-      {
-        "show": "end",
-        "text": "Weekend leaks, answered.",
-        "vo": "[warm] Link in bio."
-      }
+  "cta": "bio",
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Roofers: your site’s shut Saturdays.",
+    "vo": "[serious] Roofers... your WEBSITE says you're shut on Saturdays."
+   },
+   {
+    "show": "before",
+    "focus": [
+     "headline",
+     "header",
+     "hours"
     ],
-    "closeup": {
-      "before": "hours",
-      "after": "headline"
-    },
-    "cover": {
-      "bg": "ink"
-    },
-    "transition": "flip",
-    "payoff": {
-      "kind": "call",
-      "title": "Tarrowby Roofing",
-      "sub": "calling…"
-    },
-    "look": {
-      "before": "Old site",
-      "after": "Rebuilt",
-      "hookTag": "Website redesign",
-      "bar": "thick",
-      "barText": "Homepage rebuild",
-      "pill": "paper"
-    }
+    "tags": [
+     "Slogan, not a service",
+     "Number inside the logo",
+     "Weekdays, 8 to 4"
+    ],
+    "text": "Closed when it rains.",
+    "vo": "[frustrated] A slogan... a number you can't tap... and weekday hours. So they ring the next roofer.",
+    "hunt": true
+   },
+   {
+    "show": "after",
+    "focus": "headline",
+    "text": "Leaks. Up top.",
+    "vo": "[upbeat] So we put leaks right up top..."
+   },
+   {
+    "show": "after",
+    "focus": "call",
+    "tap": "call",
+    "text": "One tap to call.",
+    "vo": "and the call button never leaves the screen."
+   },
+   {
+    "show": "end",
+    "text": "Weekend leaks, answered.",
+    "vo": "[warm] Link in bio."
+   }
+  ],
+  "closeup": {
+   "before": "hours",
+   "after": "headline"
   },
-  "published": {},
-  "design": 2
+  "cover": {
+   "bg": "ink"
+  },
+  "transition": "flip",
+  "payoff": {
+   "kind": "call",
+   "title": "Tarrowby Roofing",
+   "sub": "calling…"
+  },
+  "look": {
+   "before": "Old site",
+   "after": "Rebuilt",
+   "hookTag": "Website redesign",
+   "bar": "thick",
+   "barText": "Homepage rebuild",
+   "pill": "paper"
+  }
+ },
+ "published": {
+  "tiktok": {
+   "id": "6b18b29150db9f9188324719",
+   "url": null,
+   "at": "2026-12-09T01:45:09Z",
+   "platform_id": "v_inbox_url~v2.7717113891125299208"
+  }
+ },
+ "design": 2
 }
