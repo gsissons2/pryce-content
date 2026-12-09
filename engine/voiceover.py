@@ -131,10 +131,18 @@ def _one_take(lines, voice, model, settings, tempo, key, cache: Path):
         k = real.index(sp)
         start = 0.0 if k == 0 else max(0.0, al["s"][sp[0]] - 0.04)
         end = total if k == len(real) - 1 else max(start + 0.1, al["s"][real[k + 1][0]] - 0.04)
+        if not (0 <= start < end <= total + 0.05):
+            raise RuntimeError(f"beat {i + 1} cut {start:.2f}-{end:.2f} of {total:.2f} s")
         path = cache / f"{h}.b{i}.mp3"
         if not path.exists():
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-ss", f"{start:.3f}", "-to", f"{end:.3f}",
-                            "-af", f"{_TRIM},areverse,{_TRIM},areverse" + (f",atempo={tempo}" if tempo != 1.0 else ""),
-                            "-c:a", "libmp3lame", "-b:a", "128k", str(path)], check=True)
+            # trim the silence at each end; a very short or quiet cut can trim to nothing, so then keep it whole
+            for af in (f"{_TRIM},areverse,{_TRIM},areverse", "anull"):
+                af += f",atempo={tempo}" if tempo != 1.0 else ""
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-ss", f"{start:.3f}", "-to", f"{end:.3f}",
+                                "-af", af, "-c:a", "libmp3lame", "-b:a", "128k", str(path)], check=True)
+                if path.exists() and path.stat().st_size > 2000:
+                    break
+            else:
+                raise RuntimeError(f"beat {i + 1} cut {start:.2f}-{end:.2f} s came out empty")
         out.append({"path": path, "secs": round(_secs(path), 3)})
     return out
