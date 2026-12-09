@@ -7,11 +7,11 @@
     "youtube": "2026-12-11T08:00:00+11:00"
   },
   "captions": {
-    "instagram": "Guesthouses: does your homepage say if a room is step-free? If the first photo is the staircase and access means “please contact us”, those guests book somewhere that just says it. Free homepage review, link in bio.\n\n#guesthouseowner #bnbowner #accommodationmarketing #smallbusinessowner #webdesign",
-    "tiktok": "Guesthouses: this is why step-free guests book somewhere else. #guesthouseowner #bnbowner #webdesign",
+    "instagram": "Guesthouses: does your homepage say if a room is step-free? If the first photo is the staircase and access means “please contact us”, those guests book on Booking.com, and you pay about 15% for it.\n\nThe redesign puts the step-free room on the first photo, lists the access in plain words, and books that exact room. That’s what our Direct Booking Kit does, for $399 a month.\n\nWant to see yours? DM us STEPS with your web address. We’ll send a 2-minute phone recording of your homepage. Free.\n\n#guesthouseowner #bnbowner #accommodationaustralia #accessibletravel #tourismbusiness",
+    "tiktok": "Guesthouses: step-free guests book elsewhere when your first photo is the staircase. DM us STEPS for a free 2-min recording of your homepage. #guesthouseowner #bnbowner #accessibletravel",
     "youtube": {
       "title": "Guesthouses: why step-free guests book elsewhere",
-      "description": "A typical guesthouse homepage, redesigned so guests who can't do stairs can see a step-free room and book it. Free homepage review: prycedigital.com/book"
+      "description": "A typical guesthouse homepage, redesigned so guests who can't do stairs see a step-free room and book it. Free homepage check: prycedigital.com/audit"
     }
   },
   "alt": [],
@@ -23,12 +23,15 @@
     "after": {
       "screen": "screens/pennycress-after.json"
     },
-    "cta": "bio",
+    "cta": {
+      "label": "Free homepage check",
+      "url": "prycedigital.com/audit"
+    },
     "beats": [
       {
         "show": "hook",
-        "text": "Guesthouses: step-free guests go elsewhere.",
-        "vo": "[serious] Guesthouses... step-free guests are booking somewhere else."
+        "text": "Guesthouses: step-free guests book elsewhere.",
+        "vo": "[serious] Guesthouses... guests who can't do stairs are booking somewhere else."
       },
       {
         "show": "before",
@@ -43,26 +46,26 @@
           "“Please contact us”"
         ],
         "text": "Can Mum get in?",
-        "vo": "[frustrated] Stairs on the first photo... nothing about access... and please contact us.",
+        "vo": "[frustrated] Stairs on the first photo... nothing about access... just please contact us.",
         "hunt": true
       },
       {
         "show": "after",
         "focus": "stepfree",
         "text": "Step-free. First photo.",
-        "vo": "[upbeat] So we put the step-free room on the FIRST photo..."
+        "vo": "[upbeat] So the step-free room goes on the FIRST photo..."
       },
       {
         "show": "after",
         "focus": "booking",
         "tap": "book",
         "text": "Book that exact room.",
-        "vo": "and let them book it straight away."
+        "vo": "and they book it... straight away."
       },
       {
         "show": "end",
-        "text": "Step-free, said up top.",
-        "vo": "[warm] Link's in the bio."
+        "text": "Step-free? Say it up top.",
+        "vo": "[warm] Free check... prycedigital dot com slash audit."
       }
     ],
     "closeup": {
