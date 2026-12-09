@@ -2,41 +2,35 @@
   "id": "2026-12-10-best-industries",
   "format": "stat-carousel",
   "schedule": {
-    "instagram": "2026-12-10T07:30:00+11:00",
-    "tiktok": "2026-12-10T07:30:00+11:00"
+    "instagram": "2026-12-10T18:30:00+11:00",
+    "tiktok": "2026-12-10T18:30:00+11:00"
   },
   "captions": {
-    "instagram": "Plumbing sites score 64 on Google’s phone test. ‘Good’ starts at 90.\n\nWe ran Google’s PageSpeed Insights (mobile) on 12,621 Australian small-business websites, 147 of them plumbers. Plumbing came last of the 8 trades with 80+ sites: 27% scored under 50, which Google rates ‘poor’. Half of plumbing homepages took longer than 6 seconds to show their main content on a phone.\n\nIs yours under 50? DM us SPEED with your web address. I’ll record your site loading on a phone, show where a customer gives up, and the first thing I’d fix. Free. If you want it fixed, our Fix Sprint starts at $990.\n\n#plumbingbusiness #plumber #plumbingaustralia #tradiebusiness #tradie",
-    "tiktok": "Plumbing sites score 64 on Google’s phone test. ‘Good’ starts at 90. 27% scored ‘poor’, last of 8 trades. DM us SPEED for a free recording of your site loading on a phone. #plumbingbusiness #plumbingaustralia #tradie"
+    "instagram": "Plumbers: your site scores 64. Good is 90.\n\nWe ran Google’s PageSpeed Insights (mobile) on 12,621 Australian small-business websites, 147 of them plumbers. The average plumbing homepage scored 64 out of 100, and Google only calls 90+ ‘good’. Plumbing came last of the 8 trades with 80+ sites: 27% scored under 50, rated ‘poor’. Half of plumbing homepages took longer than 6 seconds to show their main content on a phone.\n\nWhat’s yours? DM us SPEED with your web address. I’ll send your score, a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free. If you want it fixed, our Fix Sprint starts at $990.\n\n#plumbingbusiness #plumbingcontractor #plumbingaustralia #tradiesofaustralia #tradiebusiness",
+    "tiktok": "Plumbers: your site scores 64 on Google’s phone test. Good is 90. Half took over 6 seconds to show on a phone. What’s yours? DM us SPEED. #plumbingcontractor #plumbingaustralia #tradiesofaustralia"
   },
   "alt": [
-    "Plumbing sites score 64 on Google’s phone test. Good starts at 90. A speed dial with red, amber and green bands, the needle at 64.",
-    "27% of plumbing homepages scored under 50, which Google rates poor. More than 1 in 4.",
-    "Share of sites rated poor (under 50), 8 trades: plumbers 27% (last, highlighted), landscapers 24%, removalists 21%, fencing 20%, air conditioning 20%, pest control 19%, builders 18%, electricians 17%.",
-    "A phone still loading at 6.5 seconds. Half of plumbing homepages took over 6 seconds to show on a phone; the median for the 147 plumbing sites was 6.5 seconds.",
-    "Is yours under 50? DM us SPEED with your web address. I’ll record your site loading on a phone and send the first thing I’d fix. Free."
+    "Plumbers: your site scores 64. Good is 90. A speed dial with red, amber and green bands, the needle at 64, the average of 147 plumbing homepages on Google’s phone test.",
+    "Share of sites rated poor (under 50), on a 0 to 100% scale, 8 trades: plumbers 27% (last, highlighted), landscapers 24%, removalists 21%, fencing 20%, air conditioning 20%, pest control 19%, builders 18%, electricians 17%.",
+    "Burst pipe, 7am. Your site’s still loading. A phone still loading at 6.5 seconds. Half of the 147 plumbing homepages took over 6 seconds to show on a phone.",
+    "A real Melbourne plumber’s homepage, tested 9 Dec 2026, name hidden, shown as a grey mosaic. Score 48 out of 100 on Google’s phone test. First thing on screen at 2.2 seconds, main content at 4.2 seconds, frozen for 2.4 seconds while loading.",
+    "What’s yours? DM us SPEED with your web address. I’ll send your score, a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free."
   ],
   "sources": [
     "Pryce Digital Lighthouse study 2026, 12,621 Australian small-business sites (prycedigital.com/research)",
-    "by_industry_min_n80 mean_performance and n for Builder, Electrician, Pest Control, Carpenter, Landscaper, Fencing, Plumber, Air Conditioning; overall_scores.performance mean (62.0), data/lighthouse-2026.json"
+    "by_industry_min_n80 mean_performance and n for Builder, Electrician, Pest Control, Carpenter, Landscaper, Fencing, Plumber, Air Conditioning; overall_scores.performance mean (62.0), data/lighthouse-2026.json",
+    "Real Lighthouse 12.8 mobile run, 9 Dec 2026, assets/proof/plumber-a/result.json (site anonymised)"
   ],
   "data": {
-    "hook": "Plumbing sites score 64 on Google’s phone test. ‘Good’ starts at 90.",
+    "hook": "Plumbers: your site scores 64. Good is 90+.",
     "footer": "PageSpeed Insights, mobile · 12,621 AU sites · May–Sep 2026",
     "slides": [
       {
-        "type": "percent",
-        "kicker": "Plumbers: rated ‘poor’ by Google",
-        "value": "27%",
-        "body": "of plumbing homepages scored under 50. More than 1 in 4.",
-        "dots": 20
-      },
-      {
         "type": "bars",
-        "kicker": "Share of sites rated ‘poor’ (under 50)",
+        "kicker": "Share of sites rated ‘poor’ (under 50), out of 100%",
         "title": "Plumbers came last.",
         "unit": "%",
-        "max": 40,
+        "max": 100,
         "bars": [
           {
             "label": "Plumbers",
@@ -91,19 +85,41 @@
       },
       {
         "type": "loading",
-        "title": "Half of plumbing homepages took over 6 seconds to show on a phone.",
-        "body": "Median for the 147 plumbing sites we tested: 6.5 seconds to show the main content.",
+        "title": "Burst pipe, 7am. Your site’s still loading.",
+        "body": "Half of the 147 plumbing homepages we tested took over 6 seconds to show on a phone. That’s when people hit back and ring the next plumber.",
         "button": "Call now",
         "status": "Still loading · 6.5 s"
+      },
+      {
+        "type": "proofcard",
+        "proof": "plumber-a",
+        "kicker": "Real test, 9 Dec 2026 · name hidden",
+        "title": "One Melbourne plumber’s homepage, tested this week.",
+        "score": 48,
+        "rows": [
+          {
+            "label": "First thing on screen",
+            "value": "2.2 s"
+          },
+          {
+            "label": "Main content",
+            "value": "4.2 s"
+          },
+          {
+            "label": "Frozen while loading",
+            "value": "2.4 s"
+          }
+        ],
+        "body": "Google Lighthouse 12.8, mobile, the same test as PageSpeed Insights. The page is shown as a mosaic so it can’t be identified."
       },
       {
         "type": "cta",
         "foot": "PageSpeed Insights, mobile · 12,621 AU sites · May–Sep 2026",
         "cta": {
           "dm": true,
-          "kicker": "Is yours under 50?",
+          "kicker": "What’s yours?",
           "headline": "DM us SPEED.",
-          "sub": "With your web address. I’ll record your site loading on a phone and send the first thing I’d fix. Free.",
+          "sub": "With your web address. I’ll send your score, a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free.",
           "gets": [
             "Your site, loading on a phone",
             "Where a customer gives up",
@@ -112,7 +128,7 @@
         }
       }
     ],
-    "coverKicker": "147 plumbing homepages, tested on a phone",
+    "coverKicker": "Average of 147 plumbing homepages, Google’s phone test",
     "cover": {
       "layout": "number",
       "bg": "paper"
@@ -120,7 +136,8 @@
     "coverGauge": {
       "value": 64,
       "mark": 90,
-      "markLabel": "Good: 90+"
+      "markLabel": "Good: 90+",
+      "zoom": 1.25
     }
   },
   "published": {},

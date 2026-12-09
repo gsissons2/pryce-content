@@ -8,6 +8,7 @@ on:
       - 'engine/**'
       - 'screens/**'
       - 'assets/photos/**'
+      - 'proof/**'
 
 concurrency:
   group: preview-${{ github.event.pull_request.number }}
@@ -43,12 +44,15 @@ jobs:
           pip install -q pillow
           python engine/fetch_photos.py --previews
 
+      - name: Real proof (Lighthouse on anonymised real homepages)
+        run: python engine/proof.py || true
+
       - name: Commit them to the PR branch
         run: |
-          git add assets/photos
+          git add assets/photos assets/proof 2>/dev/null || git add assets/photos
           if git diff --cached --quiet; then echo "No new photos."; exit 0; fi
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-            commit -q -m "Photo previews for new manifest entries [skip ci]"
+            commit -q -m "Photo previews and proof results [skip ci]"
           git push origin "HEAD:refs/heads/$HEAD_REF"
 
   preview:
