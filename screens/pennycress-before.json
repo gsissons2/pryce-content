@@ -15,6 +15,7 @@
       "id": "hero",
       "height": 380,
       "photo": "motel/stairs-wooden.jpg",
+      "pos": "0% 100%",
       "shade": "rgba(20,16,12,0.34)",
       "blocks": [
         {

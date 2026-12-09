@@ -6,11 +6,11 @@
     "tiktok": "2026-12-10T07:30:00+11:00"
   },
   "captions": {
-    "instagram": "Google’s good mark is 90. The average plumbing website scores 64.\n\nWe ran Google’s phone speed test (PageSpeed Insights) on 12,621 Australian small-business websites. 87% scored under 90. More than 1 in 4 plumbing sites scored under 50, which Google rates ‘poor’, and half of plumbing homepages took over 6 seconds to show their main content.\n\nWant your score? DM us SPEED with your web address. I’ll send your score, a 2-minute screen recording of your site on a phone, and the first thing I’d fix. Free.\n\n#plumbingbusiness #plumber #tradiebusiness #landscapingbusiness #tradie",
+    "instagram": "Plumbing sites average 64. Google wants 90.\n\nWe ran Google’s phone speed test (PageSpeed Insights) on 12,621 Australian small-business websites. 87% scored under 90. More than 1 in 4 plumbing sites scored under 50, which Google rates ‘poor’, and half of plumbing homepages took over 6 seconds to show their main content.\n\nWant your score? DM us SPEED with your web address. I’ll send your score, a 2-minute screen recording of your site on a phone, and the first thing I’d fix. Free.\n\n#plumbingbusiness #plumber #tradiebusiness #landscapingbusiness #tradie",
     "tiktok": "Google’s good mark is 90. The average plumbing website scores 64. Half took over 6 seconds to show on a phone. DM us SPEED for your score. #plumbingbusiness #tradiebusiness #tradie"
   },
   "alt": [
-    "64: the average plumbing website’s score on Google’s phone speed test, out of 100. Google’s good mark is 90.",
+    "Plumbing sites average 64. Google wants 90. Google’s phone speed test, out of 100.",
     "87% of the 12,621 small-business sites we tested scored under 90 on a phone. A grid of 100 squares, 87 lit.",
     "Slowest trades, 1 to 4, share of sites Google rates poor (under 50): plumbers 27%, landscapers 24%, removalists 21%, fencing 20%. Bars drawn on a 0 to 100% scale.",
     "Slowest trades, 5 to 8: air conditioning 20%, pest control 19%, builders 18%, electricians 17%.",
@@ -22,7 +22,7 @@
     "by_industry_min_n80 mean_performance and n for Builder, Electrician, Pest Control, Carpenter, Landscaper, Fencing, Plumber, Air Conditioning; overall_scores.performance mean (62.0), data/lighthouse-2026.json"
   ],
   "data": {
-    "hook": "Google’s good mark is 90.",
+    "hook": "Plumbing sites average 64. Google wants 90.",
     "footer": "PageSpeed Insights, mobile · 12,621 AU sites · May–Sep 2026",
     "slides": [
       {
@@ -107,11 +107,7 @@
         }
       }
     ],
-    "coverStat": {
-      "value": "64",
-      "label": "the average plumbing website’s score on Google’s phone speed test, out of 100"
-    },
-    "coverKicker": "Our study",
+    "coverKicker": "Google’s phone speed test, out of 100",
     "cover": {
       "layout": "number",
       "bg": "paper"
