@@ -6,16 +6,16 @@
     "tiktok": "2026-12-10T19:30:00+11:00"
   },
   "captions": {
-    "instagram": "Dog owners are booking you on Booking.com, and you’re paying the commission.\n\nA typical cabin park homepage has a lovely photo and a booking form for adults and children. Dogs? Not a word, just “conditions apply, see our Terms page”. So families with a dog book wherever says yes.\n\nWe put “Dogs welcome in six cabins” on the first photo, added the dog to the booking, wrote the rules in one line and showed the dog-friendly cabins.\n\nFree homepage review, link in bio.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #smallbusinessowner #webdesign",
-    "tiktok": "Cabin parks: dog owners book you on Booking.com because your homepage won’t say yes. #holidayparkowner #tourismbusiness #webdesign"
+    "instagram": "Dog owners are booking you on Booking.com. On a 2-night, $380 stay, that’s about $57 in commission.\n\nA typical cabin park homepage has a lovely photo and a booking form for adults and children. Dogs? Not a word, just “conditions apply, see our Terms page”. So families with a dog book wherever says yes.\n\nThe redesign puts “Dogs welcome in six cabins” on the first photo, adds the dog to the booking, writes the rules in one line and shows the dog-friendly cabins. That’s what our Direct Booking Kit does, for $399 a month.\n\nWant to see yours? DM us DOGS with your web address. We’ll send a 2-minute phone recording of your homepage. Free.\n\n#caravanparkowner #holidayparkowner #accommodationaustralia #dogfriendlyaccommodation #tourismbusiness",
+    "tiktok": "Cabin parks: dog owners book you on Booking.com because your homepage won’t say yes. That’s about $57 commission on a $380 stay. DM us DOGS for a free 2-min recording. #holidayparkowner #caravanparkowner #tourismbusiness"
   },
   "alt": [
     "Website redesign, before and after. Dog owners book you on Booking.com. The usual cabin park homepage, angled, with the facilities list ringed: no mention of dogs.",
-    "Up close: the usual facilities list with no mention of dogs, next to ‘Dogs welcome in six cabins’ on the first photo.",
+    "Up close: the usual facilities list with no mention of dogs, next to ‘Dogs welcome in six cabins’ on the first photo of a dog leaping off a jetty.",
     "The usual homepage with numbered problems: dogs aren’t mentioned in the facilities, the booking form only takes adults and children, and the rules hide behind ‘conditions apply’.",
-    "The redesign: ‘Dogs welcome in six cabins’ on the first photo, the dog in the booking form, the rules in one line, and photos of the dog-friendly cabins.",
+    "The redesign: ‘Dogs welcome in six cabins’ on the first photo, the dog in the booking form (2 adults, 1 dog, 2 nights, $380), the rules in one line, and the dog-friendly cabins: Jetty Cabin and Hearth Cabin.",
     "The usual homepage and the redesign side by side: dogs not mentioned vs dogs welcome on the first screen.",
-    "Know one? Send this to a cabin park owner who gets the dog question. Want yours checked? Book a free review, link in bio."
+    "Booking.com keeps about $57 of a $380 stay. DM us DOGS with your web address and we’ll send a 2-minute phone recording of your homepage. Free. Or get your score now at prycedigital.com/audit."
   ],
   "data": {
     "business": "Tidewhistle Cabins",
@@ -58,20 +58,20 @@
     },
     "after": {
       "screen": "screens/tidewhistle-after.json",
-      "title": "Dogs welcome. Book it.",
+      "title": "Dogs: yes.",
       "stat": "Dogs: on the first photo",
       "items": [
         {
-          "title": "Dogs welcome, up top",
-          "body": "On the first photo, with how many cabins.",
-          "mark": "dogs",
+          "title": "On the first photo",
+          "body": "“Dogs welcome in six cabins.”",
+          "mark": "photo-header",
           "anchor": {
-            "x": 1.12,
-            "y": 0.5
+            "x": 0.93,
+            "y": 0.72
           }
         },
         {
-          "title": "Add the dog to booking",
+          "title": "Dog in the booking",
           "body": "Guests: 2 adults, 1 dog. Done.",
           "mark": "booking",
           "anchor": {
@@ -96,22 +96,27 @@
         }
       ]
     },
-    "cta": "bio",
+    "cta": {
+      "dm": true,
+      "kicker": "Booking.com keeps about $57 of a $380 stay.",
+      "headline": "DM us DOGS.",
+      "sub": "With your web address. We’ll send a 2-minute phone recording of your homepage. Free.",
+      "label": "Or get your score now",
+      "url": "prycedigital.com/audit"
+    },
     "closeup": {
       "before": 0,
       "after": 0,
-      "title": "Dogs welcome, up top"
+      "title": "The first thing a dog owner looks for."
     },
-    "share": "Send this to a cabin park owner who gets the dog question.",
     "footLabel": "Website redesign",
     "cover": {
       "layout": "pair",
       "bg": "amber",
       "mark": "facilities"
-    },
-    "shareKicker": "Pass it on"
+    }
   },
   "published": {},
   "design": 2,
-  "markStyle": "rings"
+  "markStyle": "numbers"
 }
