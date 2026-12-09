@@ -6,22 +6,22 @@
     "tiktok": "2026-12-09T19:30:00+11:00"
   },
   "captions": {
-    "instagram": "Guests picked dates. Your booking page forgot them.\n\nOn a typical motel site, guests pick dates on the homepage, tap Book Now, and the booking engine asks for them again with empty fields. The rate only shows at step 3 of 6. The same motel on Booking.com shows the price straight away, so that’s where they book. On a 2-night, $278 stay, Booking.com keeps about $42.\n\nThe redesign puts the dates and the nightly rate on the homepage, with one “Book these dates” button that carries them through.\n\nThe Direct Booking Kit is a new site, a shorter path to your booking engine, your Google profile and a monthly rate check. $0 upfront, $399 a month. Move 10 bookings a month off Booking.com and it’s paid for. Each one after that is $42 back.\n\nWant to see yours? DM us DATES with your web address. I’ll send a 2-minute screen recording of your booking page on a phone, and the first thing I’d fix. Free.\n\n#motelowner #motelaustralia #accommodationaustralia #accommodationbusiness #tourismbusiness",
+    "instagram": "Motel owners: guests picked dates. Your booking page forgot them.\n\nOn a typical motel site, guests pick dates on the homepage, tap Book Now, and the booking engine asks for them again with empty fields. The rate only shows at step 3 of 6. The same motel on Booking.com shows the price straight away, so that’s where they book. On a 2-night, $278 stay, Booking.com keeps about $42.\n\nThe redesign puts the dates and the nightly rate on the homepage, with one “Book these dates” button that carries them through.\n\nThe Direct Booking Kit is a new site, a shorter path to your booking engine, your Google profile and a monthly rate check. $0 upfront, $399 a month. Move 12 bookings a month off Booking.com and you’re about $105 ahead after the Kit.\n\nWant to see yours? DM us DATES with your web address. I’ll send a 2-minute screen recording of your booking page on a phone, and the first thing I’d fix. Free.\n\n#motelowner #motelaustralia #accommodationaustralia #accommodationbusiness #tourismbusiness",
     "tiktok": "Motels: guests picked dates, your booking page forgot them. Booking.com shows the price first, and keeps about $42 on a $278 stay. DM us DATES for a free 2-min screen recording of your booking page. #motelowner #motelaustralia #accommodationbusiness"
   },
   "alt": [
-    "Website redesign, how we’d fix it. Guests picked dates. Your booking page forgot them. Booking.com shows the price first: $42 gone on a $278 stay. The usual booking page with empty date fields beside the redesign with dates and price filled in.",
+    "Website redesign, for motel owners. Guests picked dates. Your booking page forgot them. Booking.com shows the price first, and keeps $42 of a $278 stay. The usual booking page with empty date fields beside the redesign with dates and price filled in.",
     "Up close: same dates, typed once. The usual booking page asks for arrival and departure dates again, empty. The redesign has Sat 9 Jan and Mon 11 Jan already picked on the homepage.",
     "The usual booking page with numbered problems: dates asked for again, six steps to book, and no price until step 3.",
     "The redesign: dates and price on the first screen (Queen room, 2 nights, $278, $139 a night), and one Book these dates button.",
-    "Same 2-night stay, $278. Booked on Booking.com, you get about $236 after 15% commission. Booked on your site, you get $278. The Kit is $399 a month: move 10 bookings a month off Booking.com and it’s paid for; each one after that is $42 back.",
+    "Same 2-night stay, $278. Booked on Booking.com, you get about $236 after 15% commission. Booked on your site, you get $278. Move 12 a month direct: about $504 back, the Kit is $399, you’re about $105 ahead. $0 upfront.",
     "Want to see yours? DM us DATES with your web address and I’ll send a 2-minute screen recording of your booking page on a phone, and the first thing I’d fix. Free."
   ],
   "data": {
     "business": "Wattle Creek Motel",
     "post": "22",
     "hook": "Guests picked dates. Your booking page forgot them.",
-    "hookSub": "Booking.com didn’t. $42 gone on a $278 stay.",
+    "hookSub": "Booking.com shows the price first. It keeps $42.",
     "before": {
       "screen": "screens/wattlecreek-before.json",
       "title": "Start again, please.",
@@ -48,9 +48,9 @@
         {
           "title": "No price until step 3",
           "body": "The rate hides until a room is picked.",
-          "mark": "engine-button",
+          "mark": "engine-note",
           "anchor": {
-            "x": 0.93,
+            "x": 1.12,
             "y": 0.5
           }
         }
@@ -132,8 +132,9 @@
           "good": true
         }
       ],
-      "foot": "The Kit is $399 a month. Move 10 bookings a month off Booking.com and it’s paid for. Each one after that is $42 back."
-    }
+      "foot": "Booking.com keeps $42 a booking. Move 12 a month direct: about $504 back, the Kit is $399, you’re about $105 ahead. $0 upfront. New site, booking path, Google profile, monthly rate check."
+    },
+    "bannerSub": "For motel owners"
   },
   "published": {},
   "design": 2
