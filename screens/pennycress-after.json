@@ -16,8 +16,8 @@
       "type": "photoOverlay",
       "id": "photo-header",
       "height": 250,
-      "photo": "cand-au/access-shower-a.jpg",
-      "pos": "center 80%",
+      "photo": "motel/room-green.jpg",
+      "pos": "center 65%",
       "shade": "linear-gradient(180deg, rgba(24,22,18,0.6) 0%, rgba(24,22,18,0) 35%, rgba(24,22,18,0) 60%, rgba(24,22,18,0.6) 100%)",
       "blocks": [
         {
@@ -88,7 +88,7 @@
           "id": "access-photos",
           "height": 88,
           "photos": [
-            "motel/room-queen-wide.jpg",
+            "cand-au/access-shower-a.jpg",
             "motel/bathroom-walk-in.jpg"
           ]
         }
