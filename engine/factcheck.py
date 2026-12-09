@@ -7,7 +7,7 @@ import json, re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-FIXED = {0, 2.5, 4, 10, 50, 90, 100, 2026, 15, 1, 2, 3}  # Google thresholds, score bands, year, CTA "15 minutes", small counts ("0 industries")
+FIXED = {0, 2.5, 4, 10, 50, 90, 100, 2026, 15, 1, 2, 3, 990}  # 990 = our Fix Sprint price; Google thresholds, score bands, year, CTA "15 minutes", small counts ("0 industries")
 
 
 def allowed_numbers():
