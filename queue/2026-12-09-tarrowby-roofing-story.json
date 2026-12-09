@@ -93,6 +93,12 @@
    "url": null,
    "at": "2026-12-09T01:45:09Z",
    "platform_id": "v_inbox_url~v2.7717113891125299208"
+  },
+  "youtube": {
+   "id": "6b18b43755a0c2eda5a8d03d",
+   "url": "https://www.youtube.com/watch?v=UnPDfnu_chw",
+   "at": "2026-12-09T01:51:55Z",
+   "platform_id": "UnPDfnu_chw"
   }
  },
  "design": 2
