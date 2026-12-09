@@ -52,20 +52,20 @@
      "dates": [
       [
        "CHECK IN",
-       "Fri 9 Jan"
+       "Sat 9 Jan"
       ],
       [
        "CHECK OUT",
-       "Sun 11 Jan"
+       "Mon 11 Jan"
       ]
      ],
      "guests": [
       "GUESTS",
       "2 adults"
      ],
-     "room": "Queen room, 1 night",
-     "roomSub": "Incl. GST · free cancellation",
-     "price": "$139",
+     "room": "Queen room, 2 nights",
+     "roomSub": "$139 a night · incl. GST · free cancel",
+     "price": "$278",
      "button": "Book these dates",
      "note": "Your dates carry straight through. No re-typing."
     },

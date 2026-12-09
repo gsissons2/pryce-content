@@ -6,16 +6,16 @@
     "tiktok": "2026-12-09T19:30:00+11:00"
   },
   "captions": {
-    "instagram": "Guests type their dates twice, still can’t see a price, and book you on Booking.com instead. You pay the commission.\n\nOn a typical motel homepage, Book Now opens the booking engine with empty dates. Six steps, and the rate only shows up at step 3, after picking a room. Most people check the same motel on Booking.com, where the price is right there.\n\nWe put the dates and the nightly rate on the homepage, and made the booking page open already filled in. Two taps to a room.\n\nFree homepage review, link in bio.\n\n#motelowner #accommodationbusiness #tourismbusiness #smallbusinessowner #australianbusiness",
-    "tiktok": "Motel owners: guests type their dates twice, then book on Booking.com. If they can’t see a price, they leave. How to get more direct bookings from your motel website. #motelowner #accommodationbusiness #smallbusinessowner"
+    "instagram": "Guests type their dates twice, still can’t see a price, and book you on Booking.com instead. On a 2-night, $278 stay, that’s about $42 in commission.\n\nOn a typical motel booking page, Book Now opens the engine with the dates empty. The rate only shows at step 3 of 6, after picking a room. Most people check the same motel on Booking.com, where the price is right there.\n\nThe redesign puts the dates and the nightly rate on the homepage, and the booking page opens already filled in. That’s what our Direct Booking Kit does, for $399 a month.\n\nWant to see yours? DM us DATES with your web address. We’ll send a 2-minute phone recording of your booking page. Free.\n\n#motelowner #motelaustralia #accommodationaustralia #accommodationbusiness #tourismbusiness",
+    "tiktok": "Motel owners: guests type their dates twice, then book on Booking.com. On a $278 stay that’s about $42 commission. DM us DATES for a free 2-min recording of your booking page. #motelowner #motelaustralia #accommodationbusiness"
   },
   "alt": [
     "Website redesign, before and after. Dates asked twice. Booking.com wins. A large crop of the usual motel booking page: empty date fields, ringed in amber.",
     "Up close: the usual booking page asking for dates again, next to the redesign showing the nightly rate on the homepage.",
-    "The usual homepage with numbered problems: dates asked for again, six steps to book, and no price until step 3.",
-    "The redesign: dates on the homepage, the nightly rate shown up front, and a booking page that opens already filled in.",
-    "The usual homepage and the redesign side by side: six taps to see a price vs two taps to book.",
-    "Know one? Send this to a motel owner whose booking page starts from scratch. Want yours checked? Free homepage review, link in bio."
+    "The usual booking page with numbered problems: dates asked for again, six steps to book, and no price until step 3.",
+    "The redesign: dates on the homepage, the nightly rate shown up front, and a booking page that opens filled in: Sat 9 Jan to Mon 11 Jan, Queen room, 2 nights, $278.",
+    "The usual booking page and the redesign side by side: price at step 3 of 6 vs dates once, price first.",
+    "Booking.com keeps about $42 of a $278 stay. DM us DATES with your web address and we’ll send a 2-minute phone recording of your booking page. Free. Or get your score now at prycedigital.com/audit."
   ],
   "data": {
     "business": "Wattle Creek Motel",
@@ -25,7 +25,7 @@
     "before": {
       "screen": "screens/wattlecreek-before.json",
       "title": "Start again, please.",
-      "stat": "6 taps to see a price",
+      "stat": "Price at step 3 of 6",
       "items": [
         {
           "title": "Dates, again",
@@ -58,11 +58,11 @@
     },
     "after": {
       "screen": "screens/wattlecreek-after.json",
-      "title": "Dates in. Price shown.",
-      "stat": "2 taps to book",
+      "title": "Price first.",
+      "stat": "Dates once. Price first.",
       "items": [
         {
-          "title": "Dates on the homepage",
+          "title": "Dates up top",
           "body": "Pick them once. They carry straight through.",
           "mark": "dates"
         },
@@ -76,8 +76,8 @@
           }
         },
         {
-          "title": "Booking opens filled in",
-          "body": "Two taps to a confirmed room.",
+          "title": "Opens filled in",
+          "body": "Two taps to the payment page, dates already in.",
           "mark": "book",
           "anchor": {
             "x": 0.96,
@@ -86,20 +86,28 @@
         }
       ]
     },
-    "cta": "bio",
+    "cta": {
+      "dm": true,
+      "kicker": "Booking.com keeps about $42 of a $278 stay.",
+      "headline": "DM us DATES.",
+      "sub": "With your web address. We’ll send a 2-minute phone recording of your booking page. Free.",
+      "label": "Or get your score now",
+      "url": "prycedigital.com/audit"
+    },
     "closeup": {
       "before": 0,
       "after": 1,
       "title": "The price, before the booking page",
-      "beforeClip": 150
+      "beforeClip": 150,
+      "afterClip": 150
     },
-    "share": "Send this to a motel owner whose booking page starts from scratch.",
     "footLabel": "Website redesign",
     "cover": {
       "layout": "tilt",
       "bg": "blue",
       "mark": "engine-card"
-    }
+    },
+    "beforeLabel": "The usual booking page"
   },
   "published": {},
   "design": 2

@@ -16,8 +16,8 @@
    "type": "photoOverlay",
    "id": "photo-header",
    "height": 230,
-   "photo": "motel/dog-dock.jpg",
-   "pos": "center 55%",
+   "photo": "motel/dog-dock-r.jpg",
+   "pos": "100% 50%",
    "shade": "linear-gradient(180deg, rgba(16,24,22,0.70) 0%, rgba(16,24,22,0.10) 50%, rgba(16,24,22,0.68) 100%)",
    "blocks": [
     {
@@ -77,8 +77,8 @@
       "2 adults, 1 dog"
      ],
      "room": "Dog-friendly cabin, 2 nights",
-     "roomSub": "Fenced yard · dog bed supplied",
-     "price": "",
+     "roomSub": "$190 a night · fenced yard · dog bed",
+     "price": "$380",
      "button": "Book with the dog",
      "note": "On a lead in the park. Never left alone."
     },
@@ -86,15 +86,15 @@
      "type": "roomCards",
      "id": "cabins",
      "title": "Dog-friendly cabins",
-     "link": "All cabins",
+     "link": "See all 6",
      "rooms": [
       {
        "name": "Jetty Cabin",
        "price": "Sleeps 4",
-       "photo": "motel/park-cabin.jpg"
+       "photo": "motel/dog-dock.jpg"
       },
       {
-       "name": "Yard Cabin",
+       "name": "Hearth Cabin",
        "price": "Sleeps 2",
        "photo": "motel/dog-door.jpg"
       }
