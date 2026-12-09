@@ -6,15 +6,15 @@
     "tiktok": "2026-12-11T19:30:00+11:00"
   },
   "captions": {
-    "instagram": "Your site won’t say ‘dogs OK’. Booking.com will. On a 2-night, $380 stay, that’s about $57 in commission.\n\nA typical cabin park homepage has a lovely photo and a booking form for adults and children. Bring the dog? You have to guess, from “conditions apply, see our Terms page”. So families with a dog book wherever says yes.\n\nThe redesign puts “Dogs welcome in six cabins” on the first photo, adds the dog to the booking, writes the rules in one line and shows the dog-friendly cabins. Our Direct Booking Kit is a new site, a shorter path to your booking engine, your Google profile and a monthly rate check. $0 upfront, $399 a month. Move 7 dog stays a month off Booking.com and it’s paid for. Each one after that is $57 back.\n\nWant to see yours? DM us DOGS with your web address. I’ll send a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free.\n\n#caravanparkowner #holidayparkowner #caravanparkaustralia #holidaypark #tourismbusiness",
+    "instagram": "Cabin park owners: your site won’t say ‘dogs OK’. Booking.com will. On a 2-night, $380 stay, that’s about $57 in commission.\n\nA typical cabin park homepage has a lovely photo and a booking form for adults and children. Bring the dog? You have to guess, from “conditions apply, see our Terms page”. So families with a dog book wherever says yes, and when they search Google for dog-friendly cabins, the booking sites come up because your page never says “dog”.\n\nThe redesign puts “Dogs welcome in six cabins” on the first photo, adds the dog to the booking, writes the rules in one line and shows the dog-friendly cabins. Our Direct Booking Kit is a new site, a shorter path to your booking engine, your Google profile and a monthly rate check. $0 upfront, $399 a month. Move 10 dog stays a month off Booking.com and you’re about $171 ahead after the Kit.\n\nWant to see yours? DM us DOGS with your web address. I’ll send a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free.\n\n#caravanparkowner #holidayparkowner #caravanparkaustralia #holidaypark #tourismbusiness",
     "tiktok": "Cabin parks: your site won’t say ‘dogs OK’. Booking.com will, and keeps about $57 of a $380 stay. DM us DOGS for a free 2-min screen recording of your homepage. #holidayparkowner #caravanparkowner #caravanparkaustralia"
   },
   "alt": [
-    "Website redesign, how we’d fix it. Your site won’t say ‘dogs OK’. Booking.com will. Cabin parks: $57 gone on a $380 stay. The usual cabin park homepage and the redesign, angled.",
-    "Up close: the usual homepage’s only pet rule, ‘Park rules and conditions apply. See our Terms page.’, next to ‘Dogs welcome in six cabins’ on the same cabin photo.",
+    "Website redesign, for cabin park owners. Your site won’t say ‘dogs OK’. Booking.com will. Cabin parks: $57 gone on a $380 stay. The usual cabin park homepage and the redesign, angled.",
+    "Up close: the usual homepage’s only pet rule, ‘Park rules and conditions apply. See our Terms page.’, next to ‘Dogs welcome in six cabins’ on the same lake photo.",
     "The usual homepage with numbered problems, top to bottom: the booking form only takes adults and children, the pet rules hide behind ‘conditions apply’, and the facilities list never mentions dogs.",
-    "The redesign: ‘Dogs welcome in six cabins’ on the same cabin photo, the dog in the booking form (Fri 22 to Sun 24 Jan, 2 adults, 1 dog, $380), the rules in one line, and the dog-friendly cabins: Yard Cottage and Paddock Cabin, both with a fenced yard.",
-    "Same 2-night dog stay, $380. Who keeps the $57? Booked on Booking.com, you get about $323 after 15% commission. Booked on your site, you get $380. The Kit is $399 a month: move 7 dog stays a month off Booking.com and it’s paid for; each one after that is $57 back.",
+    "The redesign: ‘Dogs welcome in six cabins’ on the same cabin photo, the dog in the booking form (Fri 22 to Sun 24 Jan, 2 adults, 1 dog, $380), the rules in one line, and the dog-friendly cabins: Yard Cottage, a stone cottage with a fenced yard, and Paddock Cabin among the trees.",
+    "A dog owner searches Google for ‘dog friendly cabins Gippsland’. Booking.com: yes, a pets allowed filter on every listing. Your site now: no, dogs aren’t mentioned anywhere. Your site redesigned: yes, dogs welcome in the first line. Google can only match words that are on the page.",
     "Want to see yours? DM us DOGS with your web address and I’ll send a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free."
   ],
   "data": {
@@ -41,8 +41,8 @@
           "body": "The pet rules are somewhere in the Terms.",
           "mark": "engine-note",
           "anchor": {
-            "x": 0.95,
-            "y": 0.5
+            "x": 1.03,
+            "y": 0.3
           }
         },
         {
@@ -50,8 +50,8 @@
           "body": "Facilities, a form, but nothing on pets.",
           "mark": "facilities",
           "anchor": {
-            "x": 0.97,
-            "y": 0.5
+            "x": 1.03,
+            "y": 0.85
           }
         }
       ]
@@ -119,27 +119,33 @@
     "cover": {
       "layout": "pair",
       "bg": "amber",
-      "mark": "facilities",
+      "mark": "engine-note",
       "sub": true
     },
     "money": {
-      "kicker": "Same 2-night dog stay, $380",
-      "title": "Who keeps the $57?",
+      "kicker": "A dog owner searches Google for",
+      "title": "‘Dog friendly cabins Gippsland’",
       "rows": [
         {
-          "label": "Booked on Booking.com",
-          "note": "About 15% commission",
-          "value": "$323"
+          "label": "Booking.com",
+          "note": "A ‘pets allowed’ filter on every listing",
+          "value": "Yes"
         },
         {
-          "label": "Booked on your site",
-          "note": "‘Dogs welcome’, first photo",
-          "value": "$380",
+          "label": "Your site, now",
+          "note": "Dogs aren’t mentioned anywhere",
+          "value": "No"
+        },
+        {
+          "label": "Your site, redesigned",
+          "note": "‘Dogs welcome’ in the first line",
+          "value": "Yes",
           "good": true
         }
       ],
-      "foot": "The Kit is $399 a month. Move 7 dog stays a month off Booking.com and it’s paid for. Each one after that is $57 back."
-    }
+      "foot": "Google can only match words that are on the page. If “dog” isn’t there, the booking sites get that search."
+    },
+    "bannerSub": "For cabin park owners"
   },
   "published": {},
   "design": 2,
