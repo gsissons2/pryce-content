@@ -89,5 +89,9 @@
    "note": "Room rates are displayed once you have selected your room type and any extras.",
    "secure": "Secure online reservations"
   }
- ]
+ ],
+ "browser": {
+  "url": "wattlecreekmotel.com.au",
+  "tone": "light"
+ }
 }

@@ -11,58 +11,91 @@
  },
  "blocks": [
   {
-   "type": "status",
-   "color": "#0E1B2C"
-  },
-  {
-   "type": "header",
-   "id": "header",
-   "height": 58,
-   "logo": "Southgate Plumbing",
-   "logoFont": "Archivo",
-   "logoWeight": 800,
-   "logoSize": 19,
-   "logoLs": -0.01,
-   "color": "#0E1B2C",
-   "sub": "VBA Lic. 12345 · Fully insured",
-   "subColor": "#5B6472"
-  },
-  {
-   "type": "group",
-   "padding": "6px 20px 0",
-   "gap": 16,
+   "type": "heroPhoto",
+   "id": "hero",
+   "height": 540,
+   "photo": "cand/plumb-bathroom.jpg",
+   "pos": "55% 30%",
+   "shade": "linear-gradient(180deg,rgba(6,14,26,.6) 0%,rgba(6,14,26,.1) 26%,rgba(6,14,26,.12) 44%,rgba(6,14,26,.86) 100%)",
    "blocks": [
     {
-     "type": "chip",
-     "id": "available",
-     "text": "Available now · on site in about 60 min",
-     "bg": "#0E1B2C",
-     "dot": "#FF5A1F"
+     "type": "status",
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "header",
+     "id": "header",
+     "height": 58,
+     "logo": "Southgate Plumbing",
+     "logoFont": "Archivo",
+     "logoWeight": 800,
+     "logoSize": 19,
+     "logoLs": -0.01,
+     "color": "#FFFFFF",
+     "sub": "Licensed plumber · Fully insured",
+     "subColor": "rgba(255,255,255,.78)"
+    },
+    {
+     "type": "spacer"
     },
     {
      "type": "group",
-     "gap": 10,
+     "padding": "0 20px 22px",
+     "gap": 12,
      "blocks": [
+      {
+       "type": "chip",
+       "id": "available",
+       "text": "Available now · on site in about 60 min",
+       "bg": "#FF5A1F",
+       "dot": "#FFFFFF"
+      },
       {
        "type": "h1",
        "text": "Blocked drain? No hot water?",
-       "size": 32,
+       "size": 38,
        "weight": 800,
-       "lh": 1.04
+       "lh": 1.0,
+       "color": "#FFFFFF"
       },
       {
        "type": "para",
-       "text": "Licensed plumbers across South Melbourne, Port Melbourne and Albert Park."
+       "text": "Licensed plumbers across South Melbourne, Port Melbourne and Albert Park.",
+       "size": 15,
+       "color": "rgba(255,255,255,.88)"
+      },
+      {
+       "type": "reviewBadge",
+       "score": "4.8",
+       "text": "167 Google reviews",
+       "color": "#FFFFFF",
+       "muted": "rgba(255,255,255,.8)"
       }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "padding": "18px 20px 0",
+   "gap": 14,
+   "blocks": [
+    {
+     "type": "trustRow",
+     "items": [
+      "Fixed price before we start",
+      "Same-day hot water",
+      "No call-out fee after 5pm"
      ]
     },
     {
      "type": "jobPhotos",
      "id": "job-photos",
+     "height": 112,
      "photos": [
+      "cand/plumb-wall-pipes.jpg",
       "trades/copper-bath-tap.jpg",
-      "trades/hot-tap.jpg",
-      "trades/hands-basin-tap.jpg"
+      "cand/heater-exterior.jpg"
      ]
     },
     {
@@ -81,10 +114,6 @@
       {
        "label": "Suburb",
        "value": "e.g. Port Melbourne"
-      },
-      {
-       "label": "Mobile",
-       "value": "04__ ___ ___"
       }
      ]
     }
@@ -93,9 +122,13 @@
   {
    "type": "stickyCall",
    "id": "call",
+   "floating": true,
    "text": "Call 0491 570 156",
-   "bg": "#FF5A1F",
-   "glass": "rgba(243,242,238,0.92)"
+   "bg": "#FF5A1F"
   }
- ]
+ ],
+ "browser": {
+  "url": "southgateplumbing.com.au",
+  "tone": "light"
+ }
 }

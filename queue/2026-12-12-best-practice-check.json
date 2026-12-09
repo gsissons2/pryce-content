@@ -1,0 +1,98 @@
+{
+  "id": "2026-12-12-best-practice-check",
+  "format": "stat-carousel",
+  "schedule": {
+    "instagram": "2026-12-11T19:30:00+11:00",
+    "tiktok": "2026-12-11T19:30:00+11:00"
+  },
+  "captions": {
+    "instagram": "Nearly half of small-business websites score under 90 on Google’s best-practice check.\n\nWe ran 12,612 Australian small-business sites through it: 48.4% scored under 90 out of 100. It flags what customers notice without knowing why. Photos stretched to fit. Pop-ups asking for your location the moment the page opens. Pages without the padlock.\n\nMost are small jobs. Save this for your next website tidy-up.\n\n#smallbusinessowner #webdesign #australianbusiness #hospitalitymarketing #tradiebusiness",
+    "tiktok": "Nearly half of small-business sites score under 90 on Google’s best-practice check. #smallbusinessowner #webdesign #australianbusiness"
+  },
+  "alt": [
+    "Cover: 48% of 12,612 small-business sites scored under 90 on Google’s best-practice check. Stretched photos. Surprise pop-ups.",
+    "48.4% of 12,612 sites scored under 90 on Google’s best-practice check, in Google’s lab test. A row of 20 squares, 10 lit.",
+    "What the check flags: stretched or blurry photos, pop-ups asking for your location or notifications on arrival, pages with no padlock.",
+    "Small things make a business look careless. 51.6% scored 90 or more.",
+    "The fix: save photos at the size they show, only ask for location when someone taps for directions, put the whole site on a secure connection.",
+    "Call to action: book a free review at prycedigital.com/book."
+  ],
+  "sources": [
+    "Pryce Digital Lighthouse study 2026, 12,621 Australian small-business sites (prycedigital.com/research)",
+    "overall_scores.best_practices good_pct (51.6; 48.4 scored under 90) and n (12,612), data/lighthouse-2026.json"
+  ],
+  "data": {
+    "hook": "Stretched photos. Surprise pop-ups.",
+    "footer": "12,612 Australian small-business sites",
+    "slides": [
+      {
+        "type": "percent",
+        "kicker": "Google’s lab test · best practices",
+        "value": "48.4%",
+        "body": "of 12,612 sites scored under 90 on Google’s best-practice check."
+      },
+      {
+        "type": "list",
+        "kicker": "What it flags",
+        "title": "Things visitors notice",
+        "size": 84,
+        "items": [
+          {
+            "title": "Stretched or blurry photos",
+            "body": "Squashed to fit, or too small for a sharp phone screen."
+          },
+          {
+            "title": "Pop-ups on arrival",
+            "body": "Asking for your location, or to send you notifications."
+          },
+          {
+            "title": "No padlock",
+            "body": "Pages that aren’t on a secure connection."
+          }
+        ],
+        "foot": "Some of what Google’s check looks for"
+      },
+      {
+        "type": "statement",
+        "kicker": "Why it matters",
+        "size": 80,
+        "title": "Small things make a business look careless.",
+        "body": "A squashed photo, or a page that asks where you are before you’ve read a word. People notice, even if they can’t say why.",
+        "foot": "Google’s lab test · 51.6% scored 90 or more"
+      },
+      {
+        "type": "statement",
+        "kicker": "The fix",
+        "size": 72,
+        "title": "Mostly small jobs.",
+        "facts": [
+          {
+            "label": "Photos",
+            "value": "Save them at the size they show, in their real shape."
+          },
+          {
+            "label": "Location",
+            "value": "Only ask when someone taps for directions."
+          }
+        ],
+        "body": "And put the whole site on a secure connection, not just the contact page.",
+        "foot": "prycedigital.com/research"
+      },
+      {
+        "type": "cta",
+        "cta": "review"
+      }
+    ],
+    "coverStat": {
+      "value": "48%",
+      "label": "of 12,612 small-business sites scored under 90 on Google’s best-practice check"
+    },
+    "coverKicker": "Our study",
+    "cover": {
+      "layout": "type",
+      "bg": "amber"
+    }
+  },
+  "published": {},
+  "design": 2
+}

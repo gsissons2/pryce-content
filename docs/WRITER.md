@@ -131,6 +131,19 @@ The video for each redesign is a `story-video` (spec in `docs/FORMATS.md`), usin
 - Rankings people can find themselves in ("Where does yours rank?") get saved and shared: list every industry with 80 or more sites across the bar slides, and don't highlight one without saying why.
 - Last slide is `{ "type": "cta", "cta": "save" }`.
 
+## Type (Graham, 8 Dec 2026: "punch, then editorial")
+
+The kit sets the fonts; the writer's job is to write words that suit them.
+
+- **Big Shoulders Display 800, upper case:** what is read in the feed. Cover hooks, stat numbers, list numbers, the link. It is condensed and loud, so a cover hook can run to about 50 characters and still sit in three or four lines. Write it as a spoken sentence; the caps are styling, never type it in caps in the spec.
+- **Gloock 400 (serif):** what is read after the swipe. Slide headlines, the closing line, the share line, and the "Website redesign" label. It reads as an editor talking, so these lines should sound calm and specific ("Start again, please."), not shouty.
+- **Geist:** everything else (kickers, item titles, body, captions on slides).
+- Caps hooks: about 6 words, never more than 9. Upper case gets hard to read past that (outside audit, 8 Dec).
+- The serif never goes below 72px, and never on small labels: it is thin, and on black it breaks up.
+- No tracked mono caps anywhere (no "PRYCE DIGITAL", "01 / 06", "SWIPE →"). Three type styles only.
+- Never mix the two display faces in one line, never set body copy in either, and never add a fourth font.
+- The website uses the same pairing (brand.md in the site repo).
+
 ## Words
 
 - Plain and direct. Short sentences. No jargon on slides (no "LCP", say "time to show the main content"). No hype, no "game-changer", no emojis on slides.
@@ -147,6 +160,9 @@ The video for each redesign is a `story-video` (spec in `docs/FORMATS.md`), usin
 - No testimonials, ratings, review counts or client results.
 - No numbers that are not in the data bank.
 - Never merge the PR, never edit the publish workflow, never touch `published` fields.
+- No one on camera: no face, no talking head, no "some bloke" selfie video (Graham, 8 Dec: Pryce is a premium brand, and premium brands only show people when it's very high quality). The realism comes from the craft: rendered phones, real photos, texture, believable copy.
+- No placeholder details on screens: no "Lic. 12345", no lorem, no Nov dates in December. Every licence, date, price and number on a phone screen must read as real at a glance.
+- Accommodation and trades only. No cafés, pizza shops or office industries (Graham, 8 Dec).
 
 ## Formats wanted (build these next, in a Claude Code session)
 

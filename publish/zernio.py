@@ -27,6 +27,10 @@ BASE = "https://zernio.com/api/v1"
 # Accounts connected through the TikTok for Business app post videos as public only.
 TIKTOK_PRIVACY = os.environ.get("ZERNIO_TIKTOK_PRIVACY") or "PUBLIC_TO_EVERYONE"
 TIKTOK_AUTO_MUSIC = (os.environ.get("ZERNIO_TIKTOK_AUTO_MUSIC") or "true").lower() == "true"
+# Graham 9 Dec: TikTok gets drafts in the creator inbox, not direct posts. Every view on the API-posted videos came
+# from his own profile (no For You traffic), so he adds a TikTok sound and posts each one from the app.
+# TikTok allows 5 pending drafts per account per 24 h. Set ZERNIO_TIKTOK_DRAFT=false to go back to direct posting.
+TIKTOK_DRAFT = (os.environ.get("ZERNIO_TIKTOK_DRAFT") or "true").lower() == "true"
 MAX_TIKTOK_PHOTOS = 35
 POLL_INTERVAL = 15
 SETTLE_WAIT = 180          # how long to wait for the post URL before recording it as accepted
@@ -212,6 +216,8 @@ def tiktok_body(spec: dict, assets, account_id: str) -> tuple[dict, list[str]]:
         "contentPreviewConfirmed": True,
         "expressConsentGiven": True,
     }
+    if TIKTOK_DRAFT:
+        settings["draft"] = True
     if assets.kind == "carousel":
         if len(assets.slides) > MAX_TIKTOK_PHOTOS:
             raise PermanentError(f"{len(assets.slides)} slides, TikTok photo posts take at most {MAX_TIKTOK_PHOTOS}")

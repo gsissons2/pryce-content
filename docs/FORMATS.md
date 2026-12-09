@@ -86,3 +86,20 @@ A 9:16 video led by a spoken script. Uses the same `before` and `after` phone sc
 | `secs` | Optional fixed length. Normally left out. |
 
 Timing comes from the voice: each beat lasts as long as its spoken line (plus a short pause) and never less than the on-screen line takes to read (0.6 s + 3 words a second). The voiceover is made by ElevenLabs at render time (`engine/voiceover.py`, secret `ELEVENLABS_API_KEY`, optional variable `ELEVENLABS_VOICE_ID`): Emma on Eleven v4, sped up 1.15x. A spec can override with `data.voice` (`id`, `model`, `stability`, `tempo`). Without the key the render fails; `--silent` renders a local preview with estimated timing. Example: `queue/examples/tidewhistle-story.json`.
+
+## Realism (design 2, Dec 2026)
+
+Graham, 8 Dec: the posts looked AI-made. What the kit does about it now:
+
+- **Phones are 3D renders, not drawn boxes.** `engine/phone3d/frame.html` builds a generic modern phone in three.js (metal frame, glass, island, side buttons, studio light) and `engine/phone3d/shot.py black|silver` renders it to `engine/kit/img/frame-*.png` with a see-through screen. `phone()` lays that image over the live screen. Silver on paper slides, black elsewhere. It is our own model, not an Apple or Meta device asset, so there is no licence question.
+- **No flat fills.** Every design 2 surface has light falling off from a key light (the light's position changes per post), film grain blended into the background itself, never over the phone screens or the text (stills only: in video it bloated files and blocked up the text), and paper fibre on paper slides. The old ruled grid is gone: it read as a template.
+- **Lived-in phone screens.** The status bar clock is seeded per post (never Apple's 9:41) and the battery is part used.
+- Real phones catch light: a faint glass sheen crosses every screen.
+
+## Type (design 2, Dec 2026)
+
+Classes in engine/kit/kit.css: `.bs` = Big Shoulders 800 upper case (cover hooks, stat and list numbers, the link card);
+`.is` = Gloock 400 serif (slide headlines, closing line, share line);
+Geist for everything else. Videos follow the same split: hook beat and cover hook in `.bs`, later captions and titles in `.is`.
+Big Shoulders is condensed, so cover hook sizes are `hookPx() * 1.32` (bsPx). Both have letter-spacing fixed by the class,
+so don't set letter-spacing inline. Fonts and OFL licences are in assets/fonts. Martian Mono is no longer used in design 2.

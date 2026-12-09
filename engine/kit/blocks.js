@@ -8,7 +8,7 @@
   const PHOTO = p => `url('${window.ASSET_ROOT || "../../assets/photos/"}${p}')`;
 
   const SVG = {
-    status: c => `<svg width="74" height="13" viewBox="0 0 74 13" fill="none"><g fill="${c}"><rect x="0" y="8" width="3" height="4" rx=".8"/><rect x="4.6" y="6" width="3" height="6" rx=".8"/><rect x="9.2" y="3.5" width="3" height="8.5" rx=".8"/><rect x="13.8" y="1" width="3" height="11" rx=".8"/></g><g transform="translate(22 .5)" fill="${c}"><path d="M8 2.2c2.4 0 4.6.9 6.2 2.5l1.1-1.1C13.4 1.7 10.8.6 8 .6S2.6 1.7.7 3.6l1.1 1.1C3.4 3.1 5.6 2.2 8 2.2z"/><path d="M8 5.4c1.5 0 2.9.6 3.9 1.6l1.1-1.1C11.7 4.6 9.9 3.8 8 3.8s-3.7.8-5 2.1l1.1 1.1c1-1 2.4-1.6 3.9-1.6z"/><path d="M8 8.6c.6 0 1.2.2 1.6.7L8 11 6.4 9.3c.4-.5 1-.7 1.6-.7z"/></g><rect x="44.5" y=".5" width="25" height="12" rx="3.8" stroke="${c}" stroke-opacity=".4"/><rect x="46.5" y="2.5" width="21" height="8" rx="2.2" fill="${c}"/><path d="M71 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2z" fill="${c}" fill-opacity=".45"/></svg>`,
+    status: c => `<svg width="74" height="13" viewBox="0 0 74 13" fill="none"><g fill="${c}"><rect x="0" y="8" width="3" height="4" rx=".8"/><rect x="4.6" y="6" width="3" height="6" rx=".8"/><rect x="9.2" y="3.5" width="3" height="8.5" rx=".8"/><rect x="13.8" y="1" width="3" height="11" rx=".8"/></g><g transform="translate(22 .5)" fill="${c}"><path d="M8 2.2c2.4 0 4.6.9 6.2 2.5l1.1-1.1C13.4 1.7 10.8.6 8 .6S2.6 1.7.7 3.6l1.1 1.1C3.4 3.1 5.6 2.2 8 2.2z"/><path d="M8 5.4c1.5 0 2.9.6 3.9 1.6l1.1-1.1C11.7 4.6 9.9 3.8 8 3.8s-3.7.8-5 2.1l1.1 1.1c1-1 2.4-1.6 3.9-1.6z"/><path d="M8 8.6c.6 0 1.2.2 1.6.7L8 11 6.4 9.3c.4-.5 1-.7 1.6-.7z"/></g><rect x="44.5" y=".5" width="25" height="12" rx="3.8" stroke="${c}" stroke-opacity=".4"/><rect x="46.5" y="2.5" width="${window.__feel ? window.__feel.batt : 21}" height="8" rx="2.2" fill="${c}"/><path d="M71 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2z" fill="${c}" fill-opacity=".45"/></svg>`,
     burger: c => `<svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 6.5h18M3 12h18M3 17.5h18" stroke="${c}" stroke-width="2" stroke-linecap="round"/></svg>`,
     chev: (c, d) => `<svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="${d}" stroke="${c}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
     down: c => `<svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3.5 5.5L7 9l3.5-3.5" stroke="${c}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
@@ -25,7 +25,7 @@
   const wrap = (p, type, style, inner, cls = "") => `<div class="b b-${type} ${cls}" data-block="${esc(p.id || type)}" style="${style}">${inner}</div>`;
 
   const B = {
-    status: (p) => wrap(p, "status", "", `<div class="sb"><span class="tm" style="color:${p.color}">9:41</span>${SVG.status(p.color)}</div>`),
+    status: (p) => wrap(p, "status", "", `<div class="sb"><span class="tm" style="color:${p.color}">${window.__feel ? window.__feel.clock : "9:41"}</span>${SVG.status(p.color)}</div>`),
 
     header: (p) => {
       const logo = p.logoParts
@@ -124,7 +124,10 @@
          <div style="height:50px;border-radius:10px;background:${t.ink};display:flex;align-items:center;justify-content:center"><span style="${f(600, 15, 1, "Inter", "color:#fff")}">${esc(p.button)}</span></div>`);
     },
 
-    stickyCall: (p, t) => wrap(p, "stickyCall", `position:absolute;left:0;bottom:0;width:100%;height:92px;z-index:5;background:${p.glass};backdrop-filter:blur(12px);padding:10px 20px 28px;border-top:1px solid ${t.line}`,
+    stickyCall: (p, t) => p.floating
+      ? wrap(p, "stickyCall", `position:absolute;left:16px;right:16px;bottom:${p.bottom ?? 88}px;height:54px;z-index:12;border-radius:14px;background:${p.bg};box-shadow:0 10px 24px rgba(0,0,0,.28)`,
+        `<div class="btn" style="height:54px;border-radius:14px;background:${p.bg}">${SVG.phone("#fff")}<span style="${f(700, 17, 1, p.font || "Inter", "color:#fff;font-variant-numeric:tabular-nums")}">${esc(p.text)}</span></div>`)
+      : wrap(p, "stickyCall", `position:absolute;left:0;bottom:0;width:100%;height:92px;z-index:5;background:${p.glass};backdrop-filter:blur(12px);padding:10px 20px 28px;border-top:1px solid ${t.line}`,
       `<div class="btn" style="height:54px;border-radius:12px;background:${p.bg}">${SVG.phone("#fff")}<span style="${f(700, 17, 1, "Inter", "color:#fff;font-variant-numeric:tabular-nums")}">${esc(p.text)}</span></div>`),
 
     bookingCard: (p, t) => {
@@ -141,6 +144,32 @@
       `<div class="row" style="justify-content:space-between;align-items:flex-end;padding:0 4px"><span style="${f(400, 24, 1, t.display, `color:${t.ink}`)}">${esc(p.title)}</span><span style="${f(500, 14, 1, "'DM Sans'", `color:${t.accent};text-decoration:underline`)}">${esc(p.link)}</span></div>
        <div class="row" style="gap:10px;align-items:flex-start">${p.rooms.map(r => `<div style="flex:1;display:flex;flex-direction:column;gap:8px"><div style="height:120px;border-radius:12px;background:${PHOTO(r.photo)} center/cover"></div><div class="row" style="justify-content:space-between;padding:0 2px"><span style="${f(600, 15, 1, "'DM Sans'", `color:${t.ink}`)}">${esc(r.name)}</span><span style="${f(400, 14, 1, "'DM Sans'", `color:${t.muted}`)}">${esc(r.price)}</span></div></div>`).join("")}</div>`),
 
+
+    // Big full-bleed photo with the headline set over it, the way real small-business sites lead now
+    heroPhoto: (p, t) => {
+      const inner = (p.blocks || []).map(b => render(b, t)).join("");
+      return wrap(p, "heroPhoto", `position:relative;height:${p.height || 520}px;width:100%;background:${PHOTO(p.photo)} ${p.pos || "center"}/cover;display:flex;flex-direction:column`,
+        `<div class="shade" style="background:${p.shade || "linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,.05) 50%,rgba(0,0,0,.72) 100%)"}"></div>${inner}`, "ovl");
+    },
+    // headline + sub + buttons, for use inside heroPhoto
+    heroText: (p, t) => wrap(p, "heroText", `position:relative;display:flex;flex-direction:column;gap:${p.gap || 12}px;padding:${p.padding || "0 20px 22px"}`,
+      `${p.eyebrow ? `<span style="${f(600, 12, 1, p.eyebrowFont || "'DM Sans'", `letter-spacing:.04em;color:${p.eyebrowColor || "rgba(255,255,255,.85)"}`)}">${esc(p.eyebrow)}</span>` : ""}
+       <span style="${f(p.weight || 400, p.size || 40, p.lh || 1.02, p.font || t.display, `letter-spacing:${p.ls ?? -0.01}em;color:${p.color || "#fff"};text-wrap:balance`)}">${esc(p.text)}</span>
+       ${p.sub ? `<span style="${f(400, p.subSize || 15, 1.4, p.subFont || "'DM Sans'", `color:${p.subColor || "rgba(255,255,255,.88)"}`)}">${esc(p.sub)}</span>` : ""}
+       ${p.buttons ? `<div class="row" style="gap:10px;margin-top:6px">${p.buttons.map((b, i) => `<span style="flex:${i ? "0 0 auto" : 1};height:50px;border-radius:${p.radius ?? 12}px;display:flex;align-items:center;justify-content:center;gap:8px;padding:0 18px;${i ? `background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.35);` : `background:${b.bg || t.accent2 || t.accent};color:${b.color || "#fff"};`}${f(600, 15, 1, p.btnFont || "'DM Sans'")}">${b.icon ? SVG[b.icon](i ? "#fff" : (b.color || "#fff")) : ""}${esc(b.text)}</span>`).join("")}</div>` : ""}`),
+    // Google rating line: the thing every good local site shows near the top
+    reviewBadge: (p, t) => wrap(p, "reviewBadge", `display:flex;align-items:center;gap:10px;width:100%;padding:${p.padding || "0"}`,
+      `<span style="${f(700, 15, 1, "'DM Sans'", `color:${p.color || t.ink}`)}">${esc(p.score)}</span>
+       <span style="color:#F4B400;font-size:15px;letter-spacing:1px">★★★★★</span>
+       <span style="${f(400, 13, 1.2, "'DM Sans'", `color:${p.muted || t.muted}`)}">${esc(p.text)}</span>`),
+    // short real review quote card
+    reviewQuote: (p, t) => wrap(p, "reviewQuote", `width:100%;border-radius:14px;background:${p.bg || t.box || "#fff"};padding:16px 16px 14px;display:flex;flex-direction:column;gap:8px;border:1px solid ${t.line || "#e5e5e5"}`,
+      `<span style="color:#F4B400;font-size:13px;letter-spacing:1px">★★★★★</span>
+       <span style="${f(400, 15, 1.4, p.font || "'DM Sans'", `color:${t.ink}`)}">“${esc(p.quote)}”</span>
+       <span style="${f(500, 12, 1, "'DM Sans'", `color:${t.muted}`)}">${esc(p.who)} · Google review</span>`),
+    // row of small trust facts with ticks
+    trustRow: (p, t) => wrap(p, "trustRow", `display:flex;flex-wrap:wrap;gap:8px 14px;width:100%;padding:${p.padding || "0"}`,
+      p.items.map(x => `<span class="row" style="gap:6px;${f(500, 13, 1, "'DM Sans'", `color:${p.color || t.ink}`)}"><span style="width:16px;height:16px;border-radius:8px;background:${t.accent};display:inline-flex;align-items:center;justify-content:center;color:#fff;font:700 10px/1 sans-serif">✓</span>${esc(x)}</span>`).join("")),
     caption: (p) => wrap(p, "caption", `width:100%;padding:${p.padding || "0 20px 18px"}`, `<span style="${f(500, 14, 1.2, "'DM Sans'", `color:${p.color || "rgba(255,255,255,.92)"}`)}">${esc(p.text)}</span>`)
   };
 
@@ -150,10 +179,39 @@
     return fn(b, t);
   }
 
+  // small real-world details, seeded from the post id so each post differs but re-renders match:
+  // a lived-in clock (never Apple's 9:41), a part-used battery, and where the key light falls on the background
+  window.seedFeel = function (id) {
+    let h = 2166136261; for (const ch of String(id || "")) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619) >>> 0; }
+    const r = k => ((h = Math.imul(h ^ (h >>> 15), 2246822507) >>> 0) % k);
+    const hr = [7, 8, 10, 11, 12, 1, 2, 3, 4, 6, 8, 9][r(12)], mn = r(60);
+    let clock = `${hr}:${String(mn).padStart(2, "0")}`; if (clock === "9:41") clock = "9:47";
+    window.__feel = { clock, batt: 8 + r(12), lx: `${12 + r(70)}%`, ly: `${4 + r(18)}%` };
+    return window.__feel;
+  };
+
+
+  // Browser chrome and dated-site clutter, so the screen reads as a real phone on a real site, not a mock-up.
+  // screen.browser: { url, tone: "light"|"dark" } adds Safari's floating address pill at the bottom.
+  // screen.clutter: ["cookie", "chat"] adds the cookie bar and chat bubble most old small-business sites carry.
+  const chromeFor = screen => {
+    let out = "";
+    const c = screen.clutter || [];
+    if (c.includes("chat")) out += `<div data-block="chat" style="position:absolute;right:16px;bottom:${screen.browser ? 132 : 84}px;width:56px;height:56px;border-radius:28px;background:${screen.chatColor || "#1E88E5"};box-shadow:0 6px 18px rgba(0,0,0,.28);display:flex;align-items:center;justify-content:center;z-index:12"><svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg><span style="position:absolute;top:-2px;right:-2px;width:18px;height:18px;border-radius:9px;background:#E53935;color:#fff;font:700 11px/18px Roboto,sans-serif;text-align:center">1</span></div>`;
+    if (c.includes("cookie")) out += `<div data-block="cookie" style="position:absolute;left:0;right:0;bottom:${screen.browser ? 76 : 0}px;z-index:11;background:#2B2B2B;color:#eee;padding:14px 16px;display:flex;align-items:center;gap:12px;${f(400, 12, 1.35, "'Open Sans'")}"><span style="flex:1">This website uses cookies to improve your experience. By continuing you accept our use of cookies.</span><span style="background:#F2C230;color:#222;padding:9px 14px;border-radius:3px;${f(600, 12, 1, "'Open Sans'")}">Accept</span></div>`;
+    if (screen.browser) {
+      const dark = screen.browser.tone === "dark", fg = dark ? "#fff" : "#111", bg = dark ? "rgba(40,40,40,.78)" : "rgba(250,250,250,.86)";
+      out += `<div data-block="safari" style="position:absolute;left:0;right:0;bottom:0;height:84px;z-index:13;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,${dark ? ".25" : ".06"}));display:flex;align-items:flex-start;justify-content:center;gap:10px;padding-top:14px">
+        <span style="width:46px;height:46px;border-radius:23px;background:${bg};backdrop-filter:blur(18px);box-shadow:0 4px 18px rgba(0,0,0,.18);display:flex;align-items:center;justify-content:center"><svg width="12" height="20" viewBox="0 0 12 20" fill="none"><path d="M10 2 2 10l8 8" stroke="${fg}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span style="width:236px;height:46px;border-radius:23px;background:${bg};backdrop-filter:blur(18px);box-shadow:0 4px 18px rgba(0,0,0,.18);display:flex;align-items:center;justify-content:center;gap:6px;${f(500, 15, 1, "-apple-system,'Inter',sans-serif", `color:${fg};letter-spacing:-.01em`)}">${esc(screen.browser.url)}</span>
+        <span style="width:46px;height:46px;border-radius:23px;background:${bg};backdrop-filter:blur(18px);box-shadow:0 4px 18px rgba(0,0,0,.18);display:flex;align-items:center;justify-content:center;gap:3px">${('<i style="width:4px;height:4px;border-radius:2px;background:' + fg + '"></i>').repeat(3)}</span></div>`;
+    }
+    return out;
+  };
   window.renderScreen = function (screen) {
     const t = screen.theme;
     const vars = `--sbg:${t.bg};--ink:${t.ink}`;
-    return `<div class="screen" style="${vars}">${screen.blocks.map(b => render(b, t)).join("")}</div>`;
+    return `<div class="screen" style="${vars}">${screen.blocks.map(b => render(b, t)).join("")}${chromeFor(screen)}</div>`;
   };
   window.BLOCK_TYPES = Object.keys(B);
 })();
