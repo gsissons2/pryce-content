@@ -3,7 +3,7 @@
     {
       "id": "2026-12-10-best-industries",
       "format": "stat-carousel",
-      "status": "PASS",
+      "status": "FAIL",
       "schedule": {
         "instagram": "2026-12-10T18:30:00+11:00",
         "tiktok": "2026-12-10T18:30:00+11:00"
@@ -17,7 +17,8 @@
         "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-44/2026-12-10-best-industries/slide-01.jpg?v=23f396fc09",
         "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-44/2026-12-10-best-industries/slide-02.jpg?v=47b0f81cf4",
         "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-44/2026-12-10-best-industries/slide-03.jpg?v=6291d207b3",
-        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-44/2026-12-10-best-industries/slide-04.jpg?v=340d1c8b1d"
+        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-44/2026-12-10-best-industries/slide-04.jpg?v=6ffd9aa3a9",
+        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-44/2026-12-10-best-industries/slide-05.jpg?v=340d1c8b1d"
       ],
       "video": ""
     }
