@@ -15,8 +15,8 @@
       "type": "heroPhoto",
       "id": "hero",
       "height": 540,
-      "photo": "cand-au/roof-clay-house.jpg",
-      "pos": "62% 40%",
+      "photo": "cand/roof-man.jpg",
+      "pos": "60% 35%",
       "shade": "linear-gradient(180deg,rgba(10,14,20,.55) 0%,rgba(10,14,20,.10) 26%,rgba(10,14,20,.35) 46%,rgba(10,14,20,.86) 72%,rgba(10,14,20,.92) 100%)",
       "blocks": [
         {
@@ -41,6 +41,7 @@
         },
         {
           "type": "group",
+          "id": "hero-copy",
           "padding": "0 20px 22px",
           "gap": 12,
           "blocks": [
@@ -62,7 +63,7 @@
             },
             {
               "type": "para",
-              "text": "Sat 9am leak? We pick up, Sat & Sun.",
+              "text": "Leaking now? Weekend call-outs, Sat & Sun.",
               "size": 17,
               "color": "rgba(255,255,255,.88)",
               "id": "weekend"
@@ -90,8 +91,8 @@
           "height": 112,
           "photos": [
             "cand-au/roof-clay-damaged.jpg",
-            "cand/roof-man.jpg",
-            "cand/roof-two.jpg"
+            "cand/roof-two.jpg",
+            "cand/roof-yellow.jpg"
           ]
         }
       ]
