@@ -41,11 +41,14 @@ jobs:
 
       - name: Save previews for new photos
         run: |
-          pip install -q pillow
+          pip install -q pillow requests
           python engine/fetch_photos.py --previews
 
       - name: Real proof (Lighthouse on anonymised real homepages)
         run: python engine/proof.py || true
+
+      - name: Real proof (survey of independent Gippsland accommodation homepages, counts only)
+        run: python engine/scan.py || true
 
       - name: Commit them to the PR branch
         run: |
