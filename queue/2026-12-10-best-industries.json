@@ -6,14 +6,14 @@
     "tiktok": "2026-12-10T18:30:00+11:00"
   },
   "captions": {
-    "instagram": "Plumbers: your site scores 64. Good is 90.\n\nWe ran Google’s PageSpeed Insights (mobile) on 12,621 Australian small-business websites, 147 of them plumbers. The average plumbing homepage scored 64 out of 100, and Google only calls 90+ ‘good’. Plumbing came last of the 8 trades with 80+ sites: 27% scored under 50, rated ‘poor’. Half of plumbing homepages took longer than 6 seconds to show their main content on a phone.\n\nWhat’s yours? DM us SPEED with your web address. I’ll send your score, a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free. If you want it fixed, our Fix Sprint starts at $990.\n\n#plumbingbusiness #plumbingcontractor #plumbingaustralia #tradiesofaustralia #tradiebusiness",
-    "tiktok": "Plumbers: your site scores 64 on Google’s phone test. Good is 90. Half took over 6 seconds to show on a phone. What’s yours? DM us SPEED. #plumbingcontractor #plumbingaustralia #tradiesofaustralia"
+    "instagram": "Plumbers: the average site scores 64. Good is 90+.\n\nWe ran Google’s PageSpeed Insights (mobile) on 12,621 Australian small-business websites, 147 of them plumbers. The average plumbing homepage scored 64 out of 100, and Google only calls 90+ ‘good’. Plumbing came last of the 8 trades with 80+ sites: 27% scored under 50, rated ‘poor’. Half of plumbing homepages took longer than 6 seconds to show their main content on a phone.\n\nWhat’s yours? DM us SPEED with your web address. I’ll send your score, a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free. If you want it fixed, our Fix Sprint starts at $990.\n\n#plumbingbusiness #plumbingcontractor #plumbingaustralia #tradiesofaustralia #tradiebusiness",
+    "tiktok": "Plumbers: the average site scores 64 on Google’s phone test. Good is 90+. Half took over 6 seconds to show on a phone. What’s yours? DM us SPEED. Fix Sprint from $990 if you want it fixed. #plumbingcontractor #plumbingaustralia #tradiesofaustralia"
   },
   "alt": [
-    "Plumbers: your site scores 64. Good is 90. A speed dial with red, amber and green bands, the needle at 64, the average of 147 plumbing homepages on Google’s phone test.",
+    "Plumbers: the average site scores 64. Good is 90+. A speed dial with red, amber and green bands, the needle at 64, the average of 147 plumbing homepages on Google’s phone test.",
     "Share of sites rated poor (under 50), on a 0 to 100% scale, 8 trades: plumbers 27% (last, highlighted), landscapers 24%, removalists 21%, fencing 20%, air conditioning 20%, pest control 19%, builders 18%, electricians 17%.",
     "Burst pipe, 7am. Your site’s still loading. A phone still loading at 6.5 seconds. Half of the 147 plumbing homepages took over 6 seconds to show on a phone.",
-    "A real Melbourne plumber’s homepage, tested 9 Dec 2026, name hidden, shown as a grey mosaic. Score 48 out of 100 on Google’s phone test. First thing on screen at 2.2 seconds, main content at 4.2 seconds, frozen for 2.4 seconds while loading.",
+    "A real Melbourne plumber’s homepage, tested 9 Dec 2026, name hidden, shown as a grey mosaic. Quicker than half the plumbers tested and still scores 48 out of 100 on Google’s phone test: first thing on screen at 2.2 seconds, main content at 4.2 seconds, can’t tap Call for 2.4 seconds.",
     "What’s yours? DM us SPEED with your web address. I’ll send your score, a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free."
   ],
   "sources": [
@@ -22,12 +22,12 @@
     "Real Lighthouse 12.8 mobile run, 9 Dec 2026, assets/proof/plumber-a/result.json (site anonymised)"
   ],
   "data": {
-    "hook": "Plumbers: your site scores 64. Good is 90+.",
+    "hook": "Plumbers: the average site scores 64. Good is 90+.",
     "footer": "PageSpeed Insights, mobile · 12,621 AU sites · May–Sep 2026",
     "slides": [
       {
         "type": "bars",
-        "kicker": "Share of sites rated ‘poor’ (under 50), out of 100%",
+        "kicker": "Share of sites rated ‘poor’ (under 50) · lower is better",
         "title": "Plumbers came last.",
         "unit": "%",
         "max": 100,
@@ -86,7 +86,7 @@
       {
         "type": "loading",
         "title": "Burst pipe, 7am. Your site’s still loading.",
-        "body": "Half of the 147 plumbing homepages we tested took over 6 seconds to show on a phone. That’s when people hit back and ring the next plumber.",
+        "body": "Half of the 147 plumbing homepages we tested took over 6 seconds to show on a phone. Someone with water on the floor won’t wait.",
         "button": "Call now",
         "status": "Still loading · 6.5 s"
       },
@@ -94,7 +94,7 @@
         "type": "proofcard",
         "proof": "plumber-a",
         "kicker": "Real test, 9 Dec 2026 · name hidden",
-        "title": "One Melbourne plumber’s homepage, tested this week.",
+        "title": "Faster than most. Still scores 48.",
         "score": 48,
         "rows": [
           {
@@ -106,15 +106,16 @@
             "value": "4.2 s"
           },
           {
-            "label": "Frozen while loading",
+            "label": "Can’t tap Call for",
             "value": "2.4 s"
           }
         ],
-        "body": "Google Lighthouse 12.8, mobile, the same test as PageSpeed Insights. The page is shown as a mosaic so it can’t be identified."
+        "body": "One Melbourne plumber’s homepage, quicker than half the plumbers we tested, and Google still rates it poor. Shown as a mosaic so it can’t be identified.",
+        "foot": "Google Lighthouse 12.8, mobile · 9 Dec 2026"
       },
       {
         "type": "cta",
-        "foot": "PageSpeed Insights, mobile · 12,621 AU sites · May–Sep 2026",
+        "foot": "Free · no obligation",
         "cta": {
           "dm": true,
           "kicker": "What’s yours?",
@@ -124,7 +125,11 @@
             "Your site, loading on a phone",
             "Where a customer gives up",
             "The first thing I’d fix"
-          ]
+          ],
+          "gauge": {
+            "value": "?",
+            "needle": 50
+          }
         }
       }
     ],
