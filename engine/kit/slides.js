@@ -267,6 +267,17 @@
         <div style="position:relative;height:${bh}px;width:100%;background:rgba(244,241,234,.06)">${mk}<div data-anim="grow" style="height:${bh}px;width:${Math.min(100, b.value / max * 100).toFixed(1)}%;background:${b.highlight ? "var(--acc)" : "var(--soft)"}"></div></div></div>`).join("")}
       ${d.marker ? `<div style="display:flex;align-items:center;gap:20px;padding-top:8px"><span style="width:56px;flex:none;border-top:3px dashed var(--fg)"></span><span data-max-lines="2" style="font-size:32px;line-height:1.3;color:var(--soft)">${esc(d.marker.note)}</span></div>` : ""}</div></div>`;
     },
+    // real proof: one real Lighthouse run on a real homepage (engine/proof.py). The page shows only as a grey
+    // mosaic and is never named; the numbers come straight from assets/proof/<slug>/result.json
+    proofcard: d => {
+      const src = (window.ASSET_ROOT || "../../assets/photos/") + "../proof/" + d.proof + "/final.jpg";
+      const col = d.score < 50 ? "#D6453D" : d.score < 90 ? "#F5B841" : "#3DAA6A";
+      return `<div style="display:flex;flex-direction:column;gap:48px"><div style="display:flex;flex-direction:column;gap:22px"><span class="kick mono" style="font-size:26px">${esc(d.kicker)}</span><h2 class="is" data-max-lines="3" style="font-size:${Math.round((d.size || 72) * 1.12)}px;line-height:1.02;letter-spacing:-.035em">${esc(d.title)}</h2></div>
+      <div style="display:flex;gap:56px;align-items:center"><div style="flex:none;width:300px;aspect-ratio:9/17;border-radius:40px;border:10px solid #1d1d1d;box-shadow:0 0 0 2px rgba(244,241,234,.25);background:#ddd url('${src}') top/cover"></div>
+      <div style="display:flex;flex-direction:column;gap:30px;min-width:0"><div style="display:flex;align-items:center;gap:24px"><span class="bs" style="font-size:190px;line-height:.85;color:${col}">${esc(d.score)}</span><span class="mono" style="font-size:26px;line-height:1.3;text-transform:none;color:var(--soft)">out of 100<br>Google’s phone test</span></div>
+      ${d.rows.map(r => `<div style="display:flex;justify-content:space-between;gap:20px;padding-top:18px;border-top:1px solid var(--rule)"><span style="font-size:32px;color:var(--soft)">${esc(r.label)}</span><span style="font-size:32px;font-weight:600">${esc(r.value)}</span></div>`).join("")}</div></div>
+      ${d.body ? `<p data-max-lines="3" style="font-size:28px;line-height:1.35;color:var(--dim)">${esc(d.body)}</p>` : ""}</div>`;
+    },
     percent: d => {
       const total = d.dots || 20, on = Math.round((parseFloat(d.value) / 100) * total);
       return `<div style="display:flex;flex-direction:column;gap:48px"><span class="kick mono" style="font-size:26px">${esc(d.kicker)}</span>

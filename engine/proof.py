@@ -7,8 +7,7 @@ homepages in CI and keep only anonymised results.
 proof/targets.json maps a slug to a base64-encoded URL, so the site's address is not sitting in plain
 text in the repo; the script never prints it. For each target it saves, under assets/proof/<slug>/:
   result.json   score, FCP, LCP, speed index and the filmstrip timings (no URL, no page title)
-  f-<ms>.jpg    filmstrip frames, blurred so no business name, phone number or logo can be read
-  final.jpg     the loaded page, blurred the same way
+  final.jpg     the loaded page as a grey mosaic, so no business name, logo, face or phone number can be read
 Posts may show these as "a real <trade> homepage, name hidden". Never unblur them, and never name the site.
 
 The Claude workspace can't reach outside sites, so this runs in the Render preview workflow."""
@@ -18,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 TARGETS = ROOT / "proof" / "targets.json"
 OUT = ROOT / "assets" / "proof"
-BLUR = 6  # px at 400 px wide: shapes and colours survive, text does not
+MOSAIC = 24  # blocks across: the layout survives, no name, logo, face or phone number can be read
 
 
 def anonymise(data_uri: str):
@@ -27,13 +26,14 @@ def anonymise(data_uri: str):
     im = Image.open(io.BytesIO(raw)).convert("RGB")
     if im.width != 400:
         im = im.resize((400, round(im.height * 400 / im.width)), Image.LANCZOS)
-    im = im.filter(ImageFilter.GaussianBlur(BLUR))
+    small = im.convert("L").resize((MOSAIC, max(1, round(im.height * MOSAIC / im.width))), Image.BILINEAR)
+    im = small.resize(im.size, Image.NEAREST).convert("RGB")
     buf = io.BytesIO(); im.save(buf, "JPEG", quality=82); return buf.getvalue()
 
 
 def run(slug: str, url: str) -> bool:
     dest = OUT / slug
-    if (dest / "result.json").exists():
+    if (dest / "result.json").exists() and (dest / "final.jpg").exists() and not any(dest.glob("f-*.jpg")):
         return True
     with tempfile.TemporaryDirectory() as tmp:
         out = Path(tmp) / "lh.json"
@@ -45,23 +45,20 @@ def run(slug: str, url: str) -> bool:
             return False
         lh = json.loads(out.read_text())
     a = lh["audits"]
-    frames = (a.get("screenshot-thumbnails", {}).get("details") or {}).get("items", [])
     final = (a.get("final-screenshot", {}).get("details") or {}).get("data")
     dest.mkdir(parents=True, exist_ok=True)
-    kept = []
-    for f in frames:
-        ms = int(round(f["timing"]))
-        (dest / f"f-{ms:05d}.jpg").write_bytes(anonymise(f["data"])); kept.append(ms)
+    # no filmstrip frames: Lighthouse's thumbnails come from the unthrottled load, so their timings would
+    # contradict the throttled FCP/LCP it scores. Only the loaded page is kept, as a grey mosaic.
     if final:
         (dest / "final.jpg").write_bytes(anonymise(final))
     num = lambda k: a.get(k, {}).get("numericValue")
     res = {"score": round((lh["categories"]["performance"]["score"] or 0) * 100),
            "fcp_ms": num("first-contentful-paint"), "lcp_ms": num("largest-contentful-paint"),
            "si_ms": num("speed-index"), "tbt_ms": num("total-blocking-time"),
-           "frames_ms": kept, "lighthouse": lh.get("lighthouseVersion"), "fetched": lh.get("fetchTime"),
+           "lighthouse": lh.get("lighthouseVersion"), "fetched": lh.get("fetchTime"),
            "form_factor": "mobile"}
     (dest / "result.json").write_text(json.dumps(res, indent=2) + "\n")
-    print(f"proof {slug}: score {res['score']}, LCP {round((res['lcp_ms'] or 0) / 100) / 10} s, {len(kept)} frames")
+    print(f"proof {slug}: score {res['score']}, LCP {round((res['lcp_ms'] or 0) / 100) / 10} s")
     return True
 
 
