@@ -16,8 +16,8 @@
    "type": "photoOverlay",
    "id": "photo-header",
    "height": 210,
-   "photo": "motel/room-green.jpg",
-   "pos": "center 45%",
+   "photo": "motel/shower-bench.jpg",
+   "pos": "center 60%",
    "shade": "linear-gradient(180deg, rgba(24,22,18,0.72) 0%, rgba(24,22,18,0.15) 50%, rgba(24,22,18,0.72) 100%)",
    "blocks": [
     {
@@ -42,7 +42,7 @@
       {
        "type": "chip",
        "id": "stepfree",
-       "text": "Step-free room · level entry",
+       "text": "Step-free room · walk-in shower",
        "bg": "#55684A",
        "dot": "#CDE8B5"
       }
@@ -88,8 +88,8 @@
      "id": "access-photos",
      "height": 88,
      "photos": [
-      "motel/shower-bench.jpg",
-      "motel/room-queen-wide.jpg"
+      "motel/room-queen-wide.jpg",
+      "motel/bathroom-walk-in.jpg"
      ]
     }
    ]

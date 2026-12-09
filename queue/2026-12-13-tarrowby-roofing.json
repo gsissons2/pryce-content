@@ -2,8 +2,8 @@
   "id": "2026-12-13-tarrowby-roofing",
   "format": "redesign-carousel",
   "schedule": {
-    "instagram": "2026-12-12T07:00:00+11:00",
-    "tiktok": "2026-12-12T07:00:00+11:00"
+    "instagram": "2026-12-14T06:30:00+11:00",
+    "tiktok": "2026-12-14T06:30:00+11:00"
   },
   "captions": {
     "instagram": "‘Quality roofing solutions’ isn’t a job anyone searches.\n\nA typical roofer’s homepage leads with a slogan, puts the phone number inside the logo, and only lists Monday to Friday, 8 to 4. Someone with a leak on a Saturday goes to the next roofer.\n\nThe redesign makes leaks the headline, says ‘Open Sat & Sun, 7am to 7pm’ right under it, and keeps a call button on screen the whole way down.\n\nOpen your homepage on your phone. Does it say leaks or weekends? No? DM us ROOF with your web address. I’ll send a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free.\n\n#roofingbusiness #roofingcontractor #tradiebusiness #tradie #roofrepairs",
@@ -15,7 +15,7 @@
     "The usual homepage with numbered problems: a phone number inside the logo, a slogan instead of services, and office hours of Monday to Friday, 8 to 4.",
     "The redesign: ‘Roof leaking? We’ll make it safe.’ as the headline, ‘Open Sat & Sun, 7am to 7pm’ under it, roof job photos, and a call button that stays on screen.",
     "The usual homepage and the redesign side by side: weekends not mentioned vs weekend hours on the first screen.",
-    "Check yours tonight. No leaks, no weekends? DM us ROOF with your web address and I’ll send a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free."
+    "Open your homepage on your phone. No ‘leaks’? DM us ROOF with your web address and I’ll send a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free."
   ],
   "data": {
     "business": "Tarrowby Roofing",
@@ -92,9 +92,14 @@
     },
     "cta": {
       "dm": true,
-      "kicker": "Check yours tonight.",
-      "headline": "No leaks, no weekends? DM us ROOF.",
-      "sub": "With your web address. I’ll send a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free."
+      "kicker": "Open your homepage on your phone.",
+      "headline": "No ‘leaks’? DM us ROOF.",
+      "sub": "With your web address. I’ll send a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free.",
+      "gets": [
+        "Your homepage, recorded on a phone",
+        "Where a Saturday caller gives up",
+        "The first thing I’d fix"
+      ]
     },
     "closeup": {
       "before": 1,
