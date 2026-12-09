@@ -320,7 +320,7 @@
   function gaugeSvg(g) {
     const R = 250, cx = 300, cy = 290, pt = (v, r = R) => { const a = Math.PI * (1 - v / 100); return [cx + r * Math.cos(a), cy - r * Math.sin(a)]; };
     const arc = (a, b, col) => { const [x1, y1] = pt(a), [x2, y2] = pt(b); return `<path d="M${x1.toFixed(1)} ${y1.toFixed(1)} A${R} ${R} 0 0 1 ${x2.toFixed(1)} ${y2.toFixed(1)}" stroke="${col}" stroke-width="48" fill="none"/>`; };
-    const [nx, ny] = pt(g.value, R - 70), [mx, my] = pt(g.mark || 90, R + 80);
+    const [nx, ny] = pt(g.needle != null ? g.needle : g.value, R - 70), [mx, my] = pt(g.mark || 90, R + 80);
     return `<div style="position:relative;width:600px;height:320px;flex:none;zoom:${g.zoom || 1}"><svg width="600" height="320" viewBox="0 0 600 320" style="position:absolute;inset:0">${arc(0, 49.4, "#D6453D")}${arc(50.6, 89.4, "#F5B841")}${arc(90.6, 100, "#3DAA6A")}
       <line x1="${cx}" y1="${cy}" x2="${nx.toFixed(1)}" y2="${ny.toFixed(1)}" stroke="currentColor" stroke-width="9" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="15" fill="currentColor"/></svg>
       <span style="position:absolute;left:${(mx - 60).toFixed(0)}px;top:${(my - 22).toFixed(0)}px;width:150px;font:600 24px/1 Geist,sans-serif">${esc(g.markLabel || "Good: 90+")}</span>
@@ -352,7 +352,10 @@
     const isBand = k => (off && k === 0) || (k + 1 - off === firstStmt && firstStmt > 0);
     if (sl.type === "cta") {
       const c = typeof sl.cta === "object" ? sl.cta : CTA[sl.cta || "review"];
-      const html = ctaSlide(c, i, total, sl.foot || d.footer || "");
+      // strict audit round 6: the stat CTA shows the free thing (a phone recording with your score), not an empty field
+      const rec = c.dm && c.gauge ? `<div class="recx" style="display:flex;gap:36px;align-items:center">${gaugeSvg({ zoom: 0.62, markLabel: "\u00a0", ...c.gauge })}
+        <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:20px;font:500 32px/1.25 Geist,system-ui,sans-serif"><li><span style="display:inline-block;background:#E5484D;color:#fff;font:600 26px/1 Geist,system-ui,sans-serif;padding:12px 18px;border-radius:12px">● REC 1:52</span></li>${(c.gets || []).map(g => `<li style="display:flex;gap:14px"><span style="opacity:.55">→</span><span>${esc(g)}</span></li>`).join("")}</ul></div>` : "";
+      const html = ctaSlide(c, i, total, sl.foot || d.footer || "", null, "dm", rec);
       return isBand(i - 2) ? html.replace('slide v2 band', 'slide v2') : html;
     }
     let body;
