@@ -71,12 +71,12 @@
     const hook = (extra, sub = true) => `<div class="hook2 ${extra}"><div class="rbanner"><span class="is it">Website redesign</span><span class="mono">Before → After</span></div><h1 class="bs" data-max-lines="${extra === "big" ? 4 : 3}">${keep(d.hook)}</h1>${sub && d.hookSub ? `<p class="sub" data-max-lines="2">${esc(d.hookSub)}</p>` : ""}</div>`;
     const open = `<div class="${cls(`start cover-${cv.layout} ${bgc}`.trim())}">${head(1, total)}`;
     if (cv.layout === "pair") return open + hook("", false) +
-      `<div class="pair"><div class="p b"><span class="chip b">The usual homepage</span>${phone("ph0", d.before.screen, 1.12)}</div><div class="p a"><span class="chip a">Redesign</span>${phone("ph1", d.after.screen, 1.12)}</div></div></div>`;
+      `<div class="pair"><div class="p b"><span class="chip b">${esc(d.beforeLabel || "The usual homepage")}</span>${phone("ph0", d.before.screen, 1.12)}</div><div class="p a"><span class="chip a">Redesign</span>${phone("ph1", d.after.screen, 1.12)}</div></div></div>`;
     if (cv.layout === "crop") return open +
-      `<div class="covcrop"><span class="chip b">The usual homepage</span><div class="crop" id="cvc" style="--tone:var(--warn)"></div></div>` + hook("low") + `</div>`;
+      `<div class="covcrop"><span class="chip b">${esc(d.beforeLabel || "The usual homepage")}</span><div class="crop" id="cvc" style="--tone:var(--warn)"></div></div>` + hook("low") + `</div>`;
     if (cv.layout === "type") return open + hook("big", false) +
-      `<div class="covph peek"><span class="chip b">The usual homepage</span>${phone("ph0", d.before.screen, 1.3)}</div></div>`;
-    return open + hook("") + `<div class="covph${cv.layout === "tilt" ? " tilt" : ""}"><span class="chip b">The usual homepage</span>${phone("ph0", d.before.screen, cv.layout === "tilt" ? 2.05 : 2)}</div></div>`;
+      `<div class="covph peek"><span class="chip b">${esc(d.beforeLabel || "The usual homepage")}</span>${phone("ph0", d.before.screen, 1.3)}</div></div>`;
+    return open + hook("") + `<div class="covph${cv.layout === "tilt" ? " tilt" : ""}"><span class="chip b">${esc(d.beforeLabel || "The usual homepage")}</span>${phone("ph0", d.before.screen, cv.layout === "tilt" ? 2.05 : 2)}</div></div>`;
   }
   function redesignV2(d, i) {
     const total = 6;
@@ -86,7 +86,7 @@
       const side = i === 3 ? d.before : d.after;
       // the site's product panel: the redesign phone sits on the grainy 2905 sweep; the old site stays on plain ink
       const ph = i === 4 ? `<div class="ppanel">${phone("ph", side.screen, 1.1)}</div>` : phone("ph", side.screen, 1.1);
-      return `<div class="${cls(i === 3 ? "warn" : "sv")}">${head(i, total)}<div class="mid">${ph}${callouts(i === 3 ? "The usual homepage · what’s wrong" : "Redesign · what changed", side.title, side.items)}</div>${foot(d.footLabel || "Website redesign", "Swipe →")}</div>`;
+      return `<div class="${cls(i === 3 ? "warn" : "sv")}">${head(i, total)}<div class="mid">${ph}${callouts(i === 3 ? (d.beforeLabel || "The usual homepage") + " · what’s wrong" : "Redesign · what changed", side.title, side.items)}</div>${foot(d.footLabel || "Website redesign", "Swipe →")}</div>`;
     }
     if (i === 2) {
       const c = closeup(d);
@@ -94,15 +94,16 @@
       // Graham 8 Dec ("still weak"): rebuilt to the site's card system: the old block on a dull ink card, the fix on
       // the site's grainy 2905 product panel, each with a big serif label, filling the slide
       return `<div class="${cls("uc")}">${head(2, total)}<div class="close"><div class="col-h"><span class="kick mono">Up close</span><h2 class="is" data-max-lines="2">${dotted(c.title || "The change that matters most")}</h2></div>
-        <div class="ucard old"><div class="uh"><span class="pill b">The usual homepage</span><span class="is ut" data-max-lines="1">${dotted(c.b.title)}</span></div><div class="crop" id="cb"></div></div>
+        <div class="ucard old"><div class="uh"><span class="pill b">${esc(d.beforeLabel || "The usual homepage")}</span><span class="is ut" data-max-lines="1">${dotted(c.b.title)}</span></div><div class="crop" id="cb"></div></div>
         <div class="ucard new"><div class="uh"><span class="pill a">Redesign</span><span class="is ut" data-max-lines="1">${dotted(c.a.title)}</span></div><div class="crop" id="ca"></div></div>
         </div>${foot(d.footLabel || "Website redesign", "Swipe →")}</div>`;
     }
     if (i === 5) return `<div class="${cls()}">${head(5, total)}<div class="sbs">
-      <div class="c"><div class="lbl"><span class="mono" style="color:var(--warn)">The usual homepage</span><span class="stat" data-max-lines="2">${esc(d.before.stat)}</span></div>${phone("ph0", d.before.screen, 0.98)}</div>
+      <div class="c"><div class="lbl"><span class="mono" style="color:var(--warn)">${esc(d.beforeLabel || "The usual homepage")}</span><span class="stat" data-max-lines="2">${esc(d.before.stat)}</span></div>${phone("ph0", d.before.screen, 0.98)}</div>
       <div class="c a ppanel"><div class="lbl"><span class="mono">Redesign</span><span class="stat" data-max-lines="2">${esc(d.after.stat)}</span></div>${phone("ph1", d.after.screen, 0.98)}</div>
       </div>${foot(d.footLabel || "Website redesign", "Swipe →")}</div>`;
     const c = typeof d.cta === "object" ? d.cta : CTA[d.cta || "review"];
+    if (c.dm) return ctaSlide(c, 6, total, LABEL, null, "dm");
     if (!d.share) (window.__checks || []).push({ level: "warn", msg: "No data.share: add a share line for the last slide (\"Send this to a roofer whose number you can't tap.\")" });
     return ctaSlide(d.shareKicker ? { ...c, shareKicker: d.shareKicker } : c, 6, total, LABEL, d.share, typeof d.cta === "string" ? d.cta : "review");
   }
