@@ -110,7 +110,7 @@
   const STORY_CAM = { x0: 540, winTop: 560, winH: 1360, top: 40, focusY: 620, bottomPad: 40 };
   // design 2: captions sit lower (clear of the For You / Following bar), focused blocks land around
   // y 1050 and never below about y 1400, so nothing that matters sits in the bottom fifth (app UI).
-  const STORY_CAM2 = { x0: 540, winTop: 610, winH: 1310, top: 40, focusY: 400, minBottom: 770, safeMaxY: 1400 };
+  const STORY_CAM2 = { x0: 540, winTop: 610, winH: 1310, top: 40, focusY: 400, minBottom: 770, safeMaxY: 1480 };
   let CAM = STORY_CAM;
   // design 2 cold open (payoff first, then a hard cut to the old site) only when the spec asks (data.coldOpen):
   // the outside audit (8 Dec) found the payoff-first open read as the fix before the problem, with no cue
