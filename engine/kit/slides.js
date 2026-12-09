@@ -177,7 +177,7 @@
       for (const j of jobs) { j.k = Math.min(j.bw / j.w, 2.4, share / j.h); j.extra = Math.max(0, share - j.h * j.k); }
       for (const j of jobs) {
         const k = j.k, extra = j.extra, W = Math.round(Math.min(j.bw, 390 * k));
-        const want = j.h + extra / k, y = Math.max(0, Math.min(844 - want, j.y - (want - j.h) * (j.clip ? 0 : 0.45))), hh = Math.min(want, 844);
+        const want = j.h + extra / k, y = Math.max(0, Math.min(844 - want, j.y - (want - j.h) * (j.clip ? 1 : 0.45))), hh = Math.min(want, 844);
         const vw = W / k, cx = j.x + j.w / 2, x = Math.min(Math.max(0, cx - vw / 2), 390 - vw);
         j.box.style.width = `${W}px`; j.box.style.height = `${Math.round(hh * k)}px`;
         j.inner.style.transform = `translate(${-x * k}px,${-y * k}px) scale(${k})`;

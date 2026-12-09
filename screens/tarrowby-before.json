@@ -24,7 +24,7 @@
     {
      "type": "header",
      "id": "header",
-     "height": 64,
+     "height": 74,
      "padX": 16,
      "burgerColor": "#FFFFFF",
      "logoParts": [
@@ -43,11 +43,16 @@
        "fam": "Montserrat",
        "ls": 0.24,
        "color": "rgba(255,255,255,0.7)"
+      },
+      {
+       "text": "PH 0491 570 158",
+       "w": 700,
+       "size": 10,
+       "fam": "Montserrat",
+       "ls": 0.18,
+       "color": "rgba(255,255,255,0.85)"
       }
-     ],
-     "right": "PH 0491 570 158",
-     "rightFont": "Montserrat",
-     "rightColor": "rgba(255,255,255,0.9)"
+     ]
     },
     {
      "type": "group",

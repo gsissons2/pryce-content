@@ -99,25 +99,6 @@
       "cand/roof-hands-metal.jpg",
       "trades/roof-tiles-close.jpg"
      ]
-    },
-    {
-     "type": "quoteForm",
-     "id": "quote",
-     "title": "Tell us what’s leaking",
-     "sub": "We call back to book a time.",
-     "button": "Request a call-back",
-     "fields": [
-      {
-       "label": "Where is it leaking?",
-       "value": "Ceiling, back bedroom",
-       "filled": true
-      },
-      {
-       "label": "Suburb",
-       "value": "Croydon",
-       "filled": true
-      }
-     ]
     }
    ]
   },
