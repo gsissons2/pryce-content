@@ -24,7 +24,7 @@
     "hookSub": "Booking.com keeps $42 of a $278 stay.",
     "before": {
       "screen": "screens/wattlecreek-before.json",
-      "title": "Picked Sat 9 Jan. Asked\u00a0again.",
+      "title": "Picked 9 Jan. Asked again.",
       "stat": "Price at step 3 of 6",
       "items": [
         {
