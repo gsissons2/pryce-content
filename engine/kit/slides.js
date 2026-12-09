@@ -310,7 +310,7 @@
     const R = 250, cx = 300, cy = 290, pt = (v, r = R) => { const a = Math.PI * (1 - v / 100); return [cx + r * Math.cos(a), cy - r * Math.sin(a)]; };
     const arc = (a, b, col) => { const [x1, y1] = pt(a), [x2, y2] = pt(b); return `<path d="M${x1.toFixed(1)} ${y1.toFixed(1)} A${R} ${R} 0 0 1 ${x2.toFixed(1)} ${y2.toFixed(1)}" stroke="${col}" stroke-width="48" fill="none"/>`; };
     const [nx, ny] = pt(g.value, R - 70), [mx, my] = pt(g.mark || 90, R + 80);
-    return `<div style="position:relative;width:600px;height:320px;flex:none"><svg width="600" height="320" viewBox="0 0 600 320" style="position:absolute;inset:0">${arc(0, 49.4, "#D6453D")}${arc(50.6, 89.4, "#F5B841")}${arc(90.6, 100, "#3DAA6A")}
+    return `<div style="position:relative;width:600px;height:320px;flex:none;zoom:${g.zoom || 1}"><svg width="600" height="320" viewBox="0 0 600 320" style="position:absolute;inset:0">${arc(0, 49.4, "#D6453D")}${arc(50.6, 89.4, "#F5B841")}${arc(90.6, 100, "#3DAA6A")}
       <line x1="${cx}" y1="${cy}" x2="${nx.toFixed(1)}" y2="${ny.toFixed(1)}" stroke="currentColor" stroke-width="9" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="15" fill="currentColor"/></svg>
       <span style="position:absolute;left:${(mx - 60).toFixed(0)}px;top:${(my - 22).toFixed(0)}px;width:150px;font:600 24px/1 Geist,sans-serif">${esc(g.markLabel || "Good: 90+")}</span>
       <span class="bs" style="position:absolute;left:${cx - 185}px;top:${cy - 128}px;font-size:120px;line-height:1">${esc(g.value)}</span></div>`;
