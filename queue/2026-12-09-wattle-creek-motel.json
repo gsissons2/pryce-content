@@ -1,147 +1,154 @@
 {
-  "id": "2026-12-09-wattle-creek-motel",
-  "format": "redesign-carousel",
-  "schedule": {
-    "instagram": "2026-12-09T21:00:00+11:00",
-    "tiktok": "2026-12-09T21:00:00+11:00"
+ "id": "2026-12-09-wattle-creek-motel",
+ "format": "redesign-carousel",
+ "schedule": {
+  "instagram": "2026-12-09T21:00:00+11:00",
+  "tiktok": "2026-12-09T21:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "Motel owners: guests picked dates. Your booking page forgot them.\n\nOn 9 Dec I checked 15 independent Gippsland motel homepages: 13 show no price at all. On a typical motel site, guests pick dates on the homepage, tap Book Now, and the booking engine asks for them again with empty fields. The rate only shows at step 3 of 6. The same motel on Booking.com shows the price straight away, so that’s where they book. On a 2-night, $278 stay, Booking.com keeps about $42.\n\nThe redesign puts the dates and the nightly rate on the homepage, with one “Book these dates” button that carries them through.\n\nThe Direct Booking Kit is a new site, a shorter path to your booking engine, your Google profile and a monthly rate check. $0 upfront, $399 a month. Move 10 bookings a month off Booking.com (10 × $42 = $420) and it’s paid for. Every one after that, you keep the $42.\n\nWant to see yours? Comment DATES and I’ll send you a 2-minute screen recording of your booking page on a phone, and the first thing I’d fix. Free.\n\n#motelowner #motelaustralia #accommodationaustralia #accommodationbusiness #tourismbusiness",
+  "tiktok": "Motels: guests picked dates, your booking page forgot them. Booking.com shows the price first, and keeps about $42 on a $278 stay. Comment DATES for a free 2-min screen recording of your booking page. #motelowner #motelaustralia #accommodationbusiness"
+ },
+ "alt": [
+  "Website redesign, for motel owners. Guests picked dates. Your booking page forgot them. Booking.com shows the price first, and keeps $42 of a $278 stay. The usual booking page with empty date fields beside the redesign with dates and price filled in.",
+  "Up close: same dates, typed once. The usual booking page asks for arrival and departure dates again, empty. The redesign has Sat 9 Jan and Mon 11 Jan already picked on the homepage.",
+  "The usual booking page with numbered problems: dates asked for again, six steps to book, and no price until step 3.",
+  "The redesign: dates and price on the first screen (Queen room, 2 nights, $278, $139 a night), and one Book these dates button.",
+  "13 of 15 independent Gippsland motel homepages checked on 9 Dec 2026 show no price at all. Same 2-night stay, $278. Who keeps the $42? Booked on Booking.com, you get about $236 after 15% commission. Booked on your site, price first and dates once, you get $278. Move 10 bookings a month off Booking.com: 10 × $42 = $420. The Kit is $399 a month, $0 upfront. Every booking after that, you keep the $42.",
+  "Want to see yours? Comment DATES and I’ll send you a 2-minute screen recording of your booking page on a phone, and the first thing I’d fix. Free."
+ ],
+ "data": {
+  "business": "Wattle Creek Motel",
+  "post": "22",
+  "hook": "Motel owners: guests picked dates. Your booking page forgot them.",
+  "hookSub": "13 of 15 motel sites I checked hide the price.",
+  "before": {
+   "screen": "screens/wattlecreek-before.json",
+   "title": "Dates, asked twice.",
+   "stat": "Price at step 3 of 6",
+   "items": [
+    {
+     "title": "Dates, again",
+     "body": "Even if they picked them a second ago.",
+     "mark": "engine-card",
+     "anchor": {
+      "x": 0.8,
+      "y": 0.15
+     }
+    },
+    {
+     "title": "Six steps to book",
+     "body": "Dates, room, rate, extras, details, pay.",
+     "mark": "steps",
+     "anchor": {
+      "x": 0.94,
+      "y": 1.1
+     }
+    },
+    {
+     "title": "No price until step 3",
+     "body": "The rate hides until a room is picked.",
+     "mark": "engine-note",
+     "anchor": {
+      "x": 1.12,
+      "y": 0.5
+     }
+    }
+   ]
   },
-  "captions": {
-    "instagram": "Motel owners: guests picked dates. Your booking page forgot them.\n\nOn 9 Dec I checked 15 independent Gippsland motel homepages: 13 show no price at all. On a typical motel site, guests pick dates on the homepage, tap Book Now, and the booking engine asks for them again with empty fields. The rate only shows at step 3 of 6. The same motel on Booking.com shows the price straight away, so that’s where they book. On a 2-night, $278 stay, Booking.com keeps about $42.\n\nThe redesign puts the dates and the nightly rate on the homepage, with one “Book these dates” button that carries them through.\n\nThe Direct Booking Kit is a new site, a shorter path to your booking engine, your Google profile and a monthly rate check. $0 upfront, $399 a month. Move 10 bookings a month off Booking.com (10 × $42 = $420) and it’s paid for. Every one after that, you keep the $42.\n\nWant to see yours? Comment DATES and I’ll send you a 2-minute screen recording of your booking page on a phone, and the first thing I’d fix. Free.\n\n#motelowner #motelaustralia #accommodationaustralia #accommodationbusiness #tourismbusiness",
-    "tiktok": "Motels: guests picked dates, your booking page forgot them. Booking.com shows the price first, and keeps about $42 on a $278 stay. Comment DATES for a free 2-min screen recording of your booking page. #motelowner #motelaustralia #accommodationbusiness"
+  "after": {
+   "screen": "screens/wattlecreek-after.json",
+   "title": "Dates and price first.",
+   "stat": "Dates once. Price first.",
+   "items": [
+    {
+     "title": "Dates up top",
+     "body": "Pick them once, on the homepage.",
+     "mark": "dates",
+     "anchor": {
+      "x": 1.09,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "Price up front",
+     "body": "$139 a night, before anyone taps Book.",
+     "mark": "rate",
+     "anchor": {
+      "x": 0.67,
+      "y": 0.4
+     }
+    },
+    {
+     "title": "One button",
+     "body": "Book these dates. No second form.",
+     "mark": "book",
+     "anchor": {
+      "x": 1.09,
+      "y": 0.5
+     }
+    }
+   ]
   },
-  "alt": [
-    "Website redesign, for motel owners. Guests picked dates. Your booking page forgot them. Booking.com shows the price first, and keeps $42 of a $278 stay. The usual booking page with empty date fields beside the redesign with dates and price filled in.",
-    "Up close: same dates, typed once. The usual booking page asks for arrival and departure dates again, empty. The redesign has Sat 9 Jan and Mon 11 Jan already picked on the homepage.",
-    "The usual booking page with numbered problems: dates asked for again, six steps to book, and no price until step 3.",
-    "The redesign: dates and price on the first screen (Queen room, 2 nights, $278, $139 a night), and one Book these dates button.",
-    "13 of 15 independent Gippsland motel homepages checked on 9 Dec 2026 show no price at all. Same 2-night stay, $278. Who keeps the $42? Booked on Booking.com, you get about $236 after 15% commission. Booked on your site, price first and dates once, you get $278. Move 10 bookings a month off Booking.com: 10 × $42 = $420. The Kit is $399 a month, $0 upfront. Every booking after that, you keep the $42.",
-    "Want to see yours? Comment DATES and I’ll send you a 2-minute screen recording of your booking page on a phone, and the first thing I’d fix. Free."
-  ],
-  "data": {
-    "business": "Wattle Creek Motel",
-    "post": "22",
-    "hook": "Motel owners: guests picked dates. Your booking page forgot them.",
-    "hookSub": "13 of 15 motel sites I checked hide the price.",
-    "before": {
-      "screen": "screens/wattlecreek-before.json",
-      "title": "Dates, asked twice.",
-      "stat": "Price at step 3 of 6",
-      "items": [
-        {
-          "title": "Dates, again",
-          "body": "Even if they picked them a second ago.",
-          "mark": "engine-card",
-          "anchor": {
-            "x": 0.8,
-            "y": 0.15
-          }
-        },
-        {
-          "title": "Six steps to book",
-          "body": "Dates, room, rate, extras, details, pay.",
-          "mark": "steps",
-          "anchor": {
-            "x": 0.94,
-            "y": 1.1
-          }
-        },
-        {
-          "title": "No price until step 3",
-          "body": "The rate hides until a room is picked.",
-          "mark": "engine-note",
-          "anchor": {
-            "x": 1.12,
-            "y": 0.5
-          }
-        }
-      ]
-    },
-    "after": {
-      "screen": "screens/wattlecreek-after.json",
-      "title": "Dates and price first.",
-      "stat": "Dates once. Price first.",
-      "items": [
-        {
-          "title": "Dates up top",
-          "body": "Pick them once, on the homepage.",
-          "mark": "dates",
-          "anchor": {
-            "x": 1.09,
-            "y": 0.5
-          }
-        },
-        {
-          "title": "Price up front",
-          "body": "$139 a night, before anyone taps Book.",
-          "mark": "rate",
-          "anchor": {
-            "x": 0.67,
-            "y": 0.4
-          }
-        },
-        {
-          "title": "One button",
-          "body": "Book these dates. No second form.",
-          "mark": "book",
-          "anchor": {
-            "x": 1.09,
-            "y": 0.5
-          }
-        }
-      ]
-    },
-    "cta": {
-      "dm": true,
-      "kicker": "Want to see yours?",
-      "headline": "Comment DATES.",
-      "sub": "I’ll send you a 2-minute screen recording of your booking page on a phone, and the first thing I’d fix. Free.",
-      "gets": [
-        "Your booking page, recorded on a phone",
-        "Where guests give up",
-        "The first thing I’d fix"
-      ]
-    },
-    "closeup": {
-      "before": 0,
-      "after": 0,
-      "title": "Same dates. Typed once.",
-      "beforeClip": 150,
-      "afterClip": 78
-    },
-    "footLabel": "Website redesign",
-    "cover": {
-      "layout": "pair",
-      "bg": "blue",
-      "mark": "engine-card",
-      "sub": true
-    },
-    "beforeLabel": "The usual booking page",
-    "money": {
-      "kicker": "Same 2-night stay, $278. Who keeps the $42?",
-      "title": null,
-      "rows": [
-        {
-          "label": "Booked on Booking.com",
-          "note": "About 15% commission",
-          "value": "$236"
-        },
-        {
-          "label": "Booked on your site",
-          "note": "Price first, dates once",
-          "value": "$278",
-          "good": true
-        }
-      ],
-      "foot": "Move 10 bookings a month off Booking.com: 10 × $42 = $420. The Kit is $399 a month, $0 upfront. Past 10, every move keeps you $42.",
-      "survey": {
-        "value": "13 of 15",
-        "body": "independent Gippsland motel homepages I checked show no price at all.",
-        "foot": "Counted 9 Dec 2026 · names kept private"
-      }
-    },
-    "bannerSub": "For motel owners",
-    "banner": false
+  "cta": {
+   "dm": true,
+   "kicker": "Want to see yours?",
+   "headline": "Comment DATES.",
+   "sub": "I’ll send you a 2-minute screen recording of your booking page on a phone, and the first thing I’d fix. Free.",
+   "gets": [
+    "Your booking page, recorded on a phone",
+    "Where guests give up",
+    "The first thing I’d fix"
+   ]
   },
-  "published": {},
-  "design": 2
+  "closeup": {
+   "before": 0,
+   "after": 0,
+   "title": "Same dates. Typed once.",
+   "beforeClip": 150,
+   "afterClip": 78
+  },
+  "footLabel": "Website redesign",
+  "cover": {
+   "layout": "pair",
+   "bg": "blue",
+   "mark": "engine-card",
+   "sub": true
+  },
+  "beforeLabel": "The usual booking page",
+  "money": {
+   "kicker": "Same 2-night stay, $278. Who keeps the $42?",
+   "title": null,
+   "rows": [
+    {
+     "label": "Booked on Booking.com",
+     "note": "About 15% commission",
+     "value": "$236"
+    },
+    {
+     "label": "Booked on your site",
+     "note": "Price first, dates once",
+     "value": "$278",
+     "good": true
+    }
+   ],
+   "foot": "Move 10 bookings a month off Booking.com: 10 × $42 = $420. The Kit is $399 a month, $0 upfront. Past 10, every move keeps you $42.",
+   "survey": {
+    "value": "13 of 15",
+    "body": "independent Gippsland motel homepages I checked show no price at all.",
+    "foot": "Counted 9 Dec 2026 · names kept private"
+   }
+  },
+  "bannerSub": "For motel owners",
+  "banner": false
+ },
+ "published": {
+  "tiktok": {
+   "id": "6b19274a79b39f21573d09dc",
+   "url": null,
+   "at": "2026-12-09T10:03:42Z",
+   "platform_id": "p_inbox_url~v2.7717242547147425813"
+  }
+ },
+ "design": 2
 }
