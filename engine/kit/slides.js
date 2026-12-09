@@ -43,7 +43,9 @@
   const pick = (items, k) => items[Math.min(Math.max(k || 0, 0), items.length - 1)];
   function closeup(d) {
     const c = d.closeup || {};
-    return { b: pick(d.before.items, c.before), a: pick(d.after.items, c.after), title: c.title };
+    const b = pick(d.before.items, c.before), a = pick(d.after.items, c.after);
+    // closeup.beforeTitle/afterTitle relabel the cards when beforeMark/afterMark crop a different block
+    return { b: c.beforeTitle ? { ...b, title: c.beforeTitle } : b, a: c.afterTitle ? { ...a, title: c.afterTitle } : a, title: c.title };
   }
   // with a share line (design 2 redesign decks), the share ask is the headline and the booking line drops
   // to the sub: people who won't buy can still send it on, and the box keeps the booking route
