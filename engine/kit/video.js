@@ -121,7 +121,7 @@
     return d.beats.map((b, i) => {
       const read = 0.3 + words(b.text) / 3.8;
       // design 2: the last line gets 0.45 s of room after it, so the loop never clips the last word
-      const tail = v2 && i === d.beats.length - 1 ? 0.45 : 0.04;
+      const tail = v2 && i === d.beats.length - 1 ? 0.3 : 0.04;
       const voice = vd[i] != null ? vd[i] + tail : (b.vo ? 0.05 + words(b.vo) / 3.4 + tail : 0);
       const min = b.show === "end" ? (v2 ? 1.2 : 2.4) : b.show === "hook" ? (v2 ? 1.9 : 1.4) : v2 && b.tap && d.payoff ? 2.3 : 1.0;
       const len = b.secs || Math.max(read, voice, min);
@@ -617,7 +617,9 @@
       poseStory(t);
       const vc = document.querySelector("#vcover");
       if (vc) vc.style.display = "none";
-      if (TL.v2 && TL.spec.data.coverOpen !== false && TL.T && t < TL.T[0][1]) coverOverlay(t / TL.T[0][1]);
+      const ch = TL.spec.data.coverHold, cEnd = TL.T ? (ch ? Math.min(ch, TL.T[0][1]) : TL.T[0][1]) : 0;
+      // data.coverHold (s): show the bold cover for just the first moment, then cut to the page (strict audit round 4)
+      if (TL.v2 && TL.spec.data.coverOpen !== false && TL.T && t < cEnd) coverOverlay(t / cEnd);
     }
     else poseStat(t);
   };
