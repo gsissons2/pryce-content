@@ -27,8 +27,8 @@
   "beats": [
    {
     "show": "hook",
-    "text": "Read like a guest. Can't do stairs.",
-    "vo": "[playful] Let's read your guesthouse website... like a guest who can't do stairs."
+    "text": "A guest who can't do stairs.",
+    "vo": "[playful] Let's read your website... like a guest who can't do stairs."
    },
    {
     "show": "before",
@@ -41,19 +41,19 @@
      "“Period features”"
     ],
     "text": "Country escape? Staircase. More stairs?",
-    "vo": "[deadpan] 'A country escape.' ...That's a staircase. 'Period features.' So, more stairs?"
+    "vo": "[deadpan] 'A country escape.' ...That's a staircase. So, more stairs?"
    },
    {
     "show": "before",
     "focus": "contact",
     "text": "Contact us? They'll book elsewhere.",
-    "vo": "[sigh] 'Contact us'? At eleven pm? They'll book elsewhere."
+    "vo": "[sigh] 'Contact us'? They'll book elsewhere."
    },
    {
     "show": "after",
     "focus": "access",
     "text": "Ours just answers it. Level entry.",
-    "vo": "[upbeat] Ours just answers it. Level entry, walk-in shower..."
+    "vo": "[upbeat] Ours just answers it. Level entry..."
    },
    {
     "show": "after",
