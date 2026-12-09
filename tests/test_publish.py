@@ -1009,6 +1009,15 @@ def test_comment_automation_plan():
     assert ig["dmMessage"] == "hi" and ig["buttons"][0]["url"] == "https://x"
 
 
+def test_comment_automation_keyword_sets():
+    from publish import comments
+    cfg = {"sets": [{"keywords": ["AUDIT"], "youtube": {"name": "old", "commentReply": "a"}},
+                    {"keywords": ["DATES", "STEPS"], "youtube": {"name": "new", "commentReply": "b"}}]}
+    accounts = [{"_id": "y1", "platform": "youtube", "profileId": "p1"}]
+    todo, notes = comments.plan(cfg, accounts, [{"platform": "youtube", "name": "old"}])
+    assert [b["name"] for b in todo] == ["new"] and todo[0]["keywords"] == ["DATES", "STEPS"]
+
+
 def test_weekly_review_report():
     from publish import review
     rows = [{"id": "a", "platform": "tiktok", "format": "story-video", "variant": "A", "hook": "h",

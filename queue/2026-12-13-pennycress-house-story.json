@@ -7,11 +7,11 @@
     "youtube": "2026-12-13T19:45:00+11:00"
   },
   "captions": {
-    "instagram": "If your first photo is a staircase, guests who can’t do stairs won’t scroll further. They book a place that says ‘step-free’, often on Booking.com, and you pay about 15% for it.\n\nThe redesign puts the step-free room on the first photo, lists the access in plain words (level entry, 90 cm doorways, walk-in shower with a seat), and books that exact room. On a 2-night, $420 stay, that’s about $63 you keep instead of Booking.com. That’s what our Direct Booking Kit does: a new site, a shorter path to your booking engine, your Google profile and a monthly rate check. $0 upfront, $399 a month.\n\nWant to see yours? DM us STEPS with your web address. I’ll send a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free.\n\n#guesthouseowner #bnbowner #accommodationaustralia #bedandbreakfast #tourismbusiness",
-    "tiktok": "Guesthouses: if your first photo is a staircase, guests who can’t do stairs book elsewhere. DM us STEPS for a free 2-min screen recording of your homepage. #guesthouseowner #bnbowner #accommodationaustralia",
+    "instagram": "If your first photo is a staircase, guests who can’t do stairs book elsewhere.\n\nOften on Booking.com, which keeps about $63 of a $420 stay.\n\nThe redesign puts the step-free room on the first photo, lists the access in plain words (level entry, 90 cm doorways, walk-in shower with a seat), and books that exact room. On a 2-night, $420 stay, that’s about $63 you keep instead of Booking.com. That’s what our Direct Booking Kit does: a new site, a shorter path to your booking engine, your Google profile and a monthly rate check. $0 upfront, $399 a month.\n\nWant to see yours? Comment STEPS and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free.\n\n#guesthouseowner #bnbowner #accommodationaustralia #bedandbreakfast #tourismbusiness",
+    "tiktok": "Guesthouses: if your first photo is a staircase, guests who can’t do stairs book elsewhere. Comment STEPS for a free 2-min screen recording of your homepage. #guesthouseowner #bnbowner #accommodationaustralia",
     "youtube": {
       "title": "Guesthouses: guests who can’t do stairs are booking elsewhere",
-      "description": "A typical guesthouse homepage, redesigned so guests who can’t do stairs see a step-free room on the first photo and book it direct. Free 2-minute screen recording of your homepage, and the first thing I’d fix: prycedigital.com/audit"
+      "description": "Comment STEPS and I’ll send you a free 2-minute screen recording of your homepage, and the first thing I’d fix.\n\nA typical guesthouse homepage, redesigned so guests who can’t do stairs see a step-free room on the first photo and book it direct."
     }
   },
   "alt": [],
@@ -24,8 +24,8 @@
       "screen": "screens/pennycress-after.json"
     },
     "cta": {
-      "label": "Free 2-minute screen recording",
-      "url": "prycedigital.com/audit"
+      "label": "Free 2-minute recording of your homepage",
+      "url": "Comment STEPS"
     },
     "beats": [
       {
@@ -65,7 +65,7 @@
       {
         "show": "end",
         "text": "Step-free? Say it up top.",
-        "vo": "[warm] prycedigital dot com slash audit."
+        "vo": "[warm] Comment STEPS, and I’ll record yours."
       }
     ],
     "closeup": {
