@@ -17,7 +17,7 @@
    "height": 540,
    "photo": "cand/roof-man.jpg",
    "pos": "62% 40%",
-   "shade": "linear-gradient(180deg,rgba(10,14,20,.55) 0%,rgba(10,14,20,.08) 26%,rgba(10,14,20,.10) 46%,rgba(10,14,20,.82) 100%)",
+   "shade": "linear-gradient(180deg,rgba(10,14,20,.55) 0%,rgba(10,14,20,.10) 26%,rgba(10,14,20,.35) 46%,rgba(10,14,20,.86) 72%,rgba(10,14,20,.92) 100%)",
    "blocks": [
     {
      "type": "status",
@@ -62,14 +62,15 @@
       },
       {
        "type": "para",
-       "text": "Leaks, storm damage, gutters and re-roofing in Ringwood, Croydon and Mooroolbark.",
-       "size": 15,
-       "color": "rgba(255,255,255,.88)"
+       "text": "Open Sat & Sun, 7am to 7pm.",
+       "size": 17,
+       "color": "rgba(255,255,255,.88)",
+       "id": "weekend"
       },
       {
        "type": "reviewBadge",
-       "score": "4.9",
-       "text": "212 Google reviews",
+       "score": "4.8",
+       "text": "63 Google reviews",
        "color": "#FFFFFF",
        "muted": "rgba(255,255,255,.8)"
       }

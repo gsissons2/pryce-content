@@ -2,26 +2,26 @@
   "id": "2026-12-13-tarrowby-roofing",
   "format": "redesign-carousel",
   "schedule": {
-    "instagram": "2026-12-12T19:30:00+11:00",
-    "tiktok": "2026-12-12T19:30:00+11:00"
+    "instagram": "2026-12-12T07:00:00+11:00",
+    "tiktok": "2026-12-12T07:00:00+11:00"
   },
   "captions": {
-    "instagram": "Storm hits Saturday. Your website’s shut.\n\nA typical roofer’s homepage leads with “quality roofing solutions”, the phone number is part of the logo so it can’t be tapped, and the only hours are Monday to Friday, 8 to 4. A leak on a Saturday goes to the next roofer.\n\nThe redesign makes leaks the headline, puts weekend call-outs on the first screen, and keeps a call button on screen the whole way down.\n\nTap your own number on your phone right now. Nothing? DM us ROOF with your web address. We’ll send a 2-minute phone recording of your homepage. Free.\n\n#roofingbusiness #roofingcontractor #tradiebusiness #tradie #roofrepairs",
-    "tiktok": "Roofers: storm hits Saturday and your website says weekdays 8 to 4. Tap your own number now. Nothing? DM us ROOF. #roofingbusiness #roofingcontractor #tradiebusiness"
+    "instagram": "‘Quality roofing solutions’ isn’t a job anyone searches.\n\nA typical roofer’s homepage leads with a slogan, puts the phone number inside the logo, and only lists Monday to Friday, 8 to 4. Someone with a leak on a Saturday goes to the next roofer.\n\nThe redesign makes leaks the headline, says ‘Open Sat & Sun, 7am to 7pm’ right under it, and keeps a call button on screen the whole way down.\n\nOpen your homepage on your phone. Does it say leaks or weekends? No? DM us ROOF with your web address. I’ll send a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free.\n\n#roofingbusiness #roofingcontractor #tradiebusiness #tradie #roofrepairs",
+    "tiktok": "Roofers: ‘quality roofing solutions’ isn’t a job anyone searches. Does your homepage say leaks and weekends? No? DM us ROOF. #roofingbusiness #roofingcontractor #tradiebusiness"
   },
   "alt": [
-    "Website redesign, before and after. Storm hits Saturday. Your website’s shut. A large crop of the usual roofer homepage: office hours, Monday to Friday, 8am to 4pm.",
+    "Website redesign, before and after. ‘Quality roofing solutions’ isn’t a job anyone searches. The top of the usual roofer homepage, with the slogan headline ringed.",
     "Up close: the usual slogan ‘Quality roofing solutions’ next to the new headline ‘Roof leaking? We’ll make it safe.’",
-    "The usual homepage with numbered problems: a phone number that is part of the logo image, a slogan instead of services, and office hours of Monday to Friday, 8 to 4.",
-    "The redesign with a ‘Storm leaks, weekend call-outs’ label, a ‘Roof leaking? We’ll make it safe.’ headline, real roof photos, a three-field call-back form and a call button that stays on screen.",
-    "The usual homepage and the redesign side by side: weekends not mentioned vs storm leaks and weekend call-outs on the first screen.",
-    "Tap your own number right now. Nothing? DM us ROOF with your web address and we’ll send a 2-minute phone recording of your homepage. Free. Or get your score now at prycedigital.com/audit."
+    "The usual homepage with numbered problems: a phone number inside the logo, a slogan instead of services, and office hours of Monday to Friday, 8 to 4.",
+    "The redesign: ‘Roof leaking? We’ll make it safe.’ as the headline, ‘Open Sat & Sun, 7am to 7pm’ under it, roof job photos, and a call button that stays on screen.",
+    "The usual homepage and the redesign side by side: weekends not mentioned vs weekend hours on the first screen.",
+    "Check yours tonight. No leaks, no weekends? DM us ROOF with your web address and I’ll send a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free."
   ],
   "data": {
     "business": "Tarrowby Roofing",
     "post": "20",
-    "hook": "Storm hits Saturday. Your website’s shut.",
-    "hookSub": "Roofers: it’s Saturday, there’s a leak, and your homepage says weekdays, 8 to 4.",
+    "hook": "‘Quality roofing solutions’? Nobody searches that.",
+    "hookSub": "Roofers: it’s Saturday, there’s a leak, and your homepage leads with a slogan.",
     "before": {
       "screen": "screens/tarrowby-before.json",
       "title": "Weekdays only.",
@@ -71,9 +71,9 @@
           }
         },
         {
-          "title": "Weekend call-outs",
-          "body": "Storm-season hours on the first screen.",
-          "mark": "storm",
+          "title": "Weekends, up top",
+          "body": "Sat & Sun, 7am to 7pm, under the headline.",
+          "mark": "weekend",
           "anchor": {
             "x": 1.12,
             "y": 0.5
@@ -92,11 +92,9 @@
     },
     "cta": {
       "dm": true,
-      "kicker": "Tap your own number right now.",
-      "headline": "Nothing? DM us ROOF.",
-      "sub": "With your web address. We’ll send a 2-minute phone recording of your homepage. Free.",
-      "label": "Or get your score now",
-      "url": "prycedigital.com/audit"
+      "kicker": "Check yours tonight.",
+      "headline": "No leaks, no weekends? DM us ROOF.",
+      "sub": "With your web address. I’ll send a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free."
     },
     "closeup": {
       "before": 1,
@@ -105,9 +103,9 @@
       "afterClip": 96
     },
     "cover": {
-      "layout": "phone",
+      "layout": "crop",
       "bg": "blue",
-      "mark": "hours"
+      "mark": "headline"
     }
   },
   "published": {},
