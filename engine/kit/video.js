@@ -354,12 +354,13 @@
       const cks = el.querySelectorAll(".ck"); if (!cks.length) return;
       const wc = [...cks].map(c => c.textContent.split(/\s+/).length), tot = wc.reduce((x, y) => x + y, 0);
       // spoken captions: a word group shows when the voice says it (data.voWords), else spread by word count
+      // if any group can't be found in the speech, or the times would hide a group, spread them all
+      const prop = wc.map((_, j) => ka + (kb - ka) * wc.slice(0, j).reduce((x, y) => x + y, 0) / tot);
       const sayAt = TL.sayAt && TL.sayAt[k];
-      let cum = 0;
+      let st = sayAt ? sayAt.map((v, j) => j === 0 ? ka : v == null ? null : ka + v) : null;
+      if (!st || st.length !== cks.length || st.some((v, j) => v == null || (j > 0 && v < st[j - 1] + 0.25)) || st[st.length - 1] > kb - 0.25) st = prop;
       cks.forEach((c, j) => {
-        const p0 = ka + (kb - ka) * cum / tot; cum += wc[j];
-        const s0 = j === 0 ? ka : sayAt && sayAt[j] != null ? ka + sayAt[j] : p0;
-        const s1 = j === cks.length - 1 ? kb : sayAt && sayAt[j + 1] != null ? ka + sayAt[j + 1] : ka + (kb - ka) * cum / tot;
+        const s0 = st[j], s1 = j === cks.length - 1 ? kb : st[j + 1];
         const on = t >= s0 && t < s1, p = clamp((t - s0) / 0.16);
         c.style.opacity = on ? 1 : 0;
         c.style.transform = `scale(${j === 0 && k === 0 && t < 0.05 ? 1 : 1.08 - 0.08 * ease(p)})`;
