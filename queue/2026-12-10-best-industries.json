@@ -1,147 +1,154 @@
 {
-  "id": "2026-12-10-best-industries",
-  "format": "stat-carousel",
-  "schedule": {
-    "instagram": "2026-12-10T18:30:00+11:00",
-    "tiktok": "2026-12-10T18:30:00+11:00"
-  },
-  "captions": {
-    "instagram": "Plumbers: the average site scores 64. Good is 90+.\n\nI ran Google’s PageSpeed Insights (mobile) on 12,621 Australian small-business websites, 147 of them plumbers. The average plumbing homepage scored 64 out of 100, and Google only calls 90+ ‘good’. Plumbing came last of the 8 trades with 80+ sites: 27% scored under 50, rated ‘poor’. Half of plumbing homepages took longer than 6 seconds to show their main content on a phone.\n\nWhat’s yours? Comment SPEED and I’ll send you your score, a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free. If you want it fixed, our Fix Sprint starts at $990.\n\n#plumbingbusiness #plumbingcontractor #plumbingaustralia #tradiesofaustralia #tradiebusiness",
-    "tiktok": "Plumbers: the average site scores 64 on Google’s phone test. Good is 90+. Half took over 6 seconds to show on a phone. What’s yours? Comment SPEED. Fix Sprint from $990 if you want it fixed. #plumbingcontractor #plumbingaustralia #tradiesofaustralia"
-  },
-  "alt": [
-    "Plumbers: the average site scores 64. Good is 90+. A speed dial with red, amber and green bands, the needle at 64, the average of 147 plumbing homepages on Google’s phone test.",
-    "Share of sites rated poor (under 50), on a 0 to 100% scale, 8 trades: plumbers 27% (last, highlighted), landscapers 24%, removalists 21%, fencing 20%, air conditioning 20%, pest control 19%, builders 18%, electricians 17%.",
-    "Burst pipe, 7am. Your site’s still loading. A phone still loading at 6.5 seconds. Half of the 147 plumbing homepages took over 6 seconds to show on a phone.",
-    "A real Victorian plumber’s homepage, tested 9 Dec 2026, name hidden, shown as a grey mosaic. Faster than half the plumbers tested and still scores 48 out of 100 on Google’s phone test: first thing on screen at 2.2 seconds, main content at 4.2 seconds.",
-    "What’s yours? Comment SPEED and I’ll send you your score, a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free."
-  ],
-  "sources": [
-    "Pryce Digital Lighthouse study 2026, 12,621 Australian small-business sites (prycedigital.com/research)",
-    "by_industry_min_n80 mean_performance and n for Builder, Electrician, Pest Control, Carpenter, Landscaper, Fencing, Plumber, Air Conditioning; overall_scores.performance mean (62.0), data/lighthouse-2026.json",
-    "Real Lighthouse 12.8 mobile run, 9 Dec 2026, assets/proof/plumber-a/result.json (site anonymised)"
-  ],
-  "data": {
-    "hook": "Plumbers: the average site scores 64. Good is 90+.",
-    "footer": "PageSpeed Insights, mobile · 12,621 AU sites · May–Sep 2026",
-    "slides": [
-      {
-        "type": "bars",
-        "kicker": "Share of sites rated ‘poor’ (under 50) · lower is better",
-        "title": "Plumbers came last.",
-        "unit": "%",
-        "max": 100,
-        "bars": [
-          {
-            "label": "Plumbers",
-            "value": 27.2,
-            "display": "27%",
-            "highlight": true
-          },
-          {
-            "label": "Landscapers",
-            "value": 23.6,
-            "display": "24%",
-            "highlight": false
-          },
-          {
-            "label": "Removalists",
-            "value": 21.3,
-            "display": "21%",
-            "highlight": false
-          },
-          {
-            "label": "Fencing",
-            "value": 20.3,
-            "display": "20%",
-            "highlight": false
-          },
-          {
-            "label": "Air conditioning",
-            "value": 20.1,
-            "display": "20%",
-            "highlight": false
-          },
-          {
-            "label": "Pest control",
-            "value": 18.9,
-            "display": "19%",
-            "highlight": false
-          },
-          {
-            "label": "Builders",
-            "value": 17.5,
-            "display": "18%",
-            "highlight": false
-          },
-          {
-            "label": "Electricians",
-            "value": 16.8,
-            "display": "17%",
-            "highlight": false
-          }
-        ],
-        "foot": "Trades with 80+ sites · PageSpeed Insights, mobile, May–Sep 2026"
-      },
-      {
-        "type": "loading",
-        "title": "Burst pipe, 7am. Your site’s still loading.",
-        "body": "Half of the 147 plumbing homepages we tested took over 6 seconds to show on a phone. Someone with water on the floor won’t wait.",
-        "button": "Call now",
-        "status": "Still loading · 6.5 s"
-      },
-      {
-        "type": "proofcard",
-        "proof": "plumber-a",
-        "kicker": "Real test, 9 Dec 2026 · name hidden",
-        "title": "Faster than half. Still scores 48.",
-        "score": 48,
-        "rows": [
-          {
-            "label": "First thing on screen",
-            "value": "2.2 s"
-          },
-          {
-            "label": "Main content on screen",
-            "value": "4.2 s"
-          }
-        ],
-        "body": "One Victorian plumber’s homepage, quicker than half the plumbers I tested, and Google still rates it poor. Shown as a mosaic so it can’t be identified.",
-        "foot": "PageSpeed Insights engine (Lighthouse 12.8), mobile · 9 Dec 2026"
-      },
-      {
-        "type": "cta",
-        "foot": "Free · no obligation",
-        "cta": {
-          "dm": true,
-          "kicker": "What’s yours?",
-          "headline": "Comment SPEED.",
-          "sub": "I’ll send you your score, a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free.",
-          "gets": [
-            "Your site, loading on a phone",
-            "Where a customer gives up",
-            "The first thing I’d fix",
-            "Want it fixed? Fix Sprint from $990."
-          ],
-          "gauge": {
-            "value": "?",
-            "needle": 50
-          }
-        }
-      }
+ "id": "2026-12-10-best-industries",
+ "format": "stat-carousel",
+ "schedule": {
+  "instagram": "2026-12-10T18:30:00+11:00",
+  "tiktok": "2026-12-10T18:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Plumbers: the average site scores 64. Good is 90+.\n\nI ran Google’s PageSpeed Insights (mobile) on 12,621 Australian small-business websites, 147 of them plumbers. The average plumbing homepage scored 64 out of 100, and Google only calls 90+ ‘good’. Plumbing came last of the 8 trades with 80+ sites: 27% scored under 50, rated ‘poor’. Half of plumbing homepages took longer than 6 seconds to show their main content on a phone.\n\nWhat’s yours? Comment SPEED and I’ll send you your score, a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free. If you want it fixed, our Fix Sprint starts at $990.\n\n#plumbingbusiness #plumbingcontractor #plumbingaustralia #tradiesofaustralia #tradiebusiness",
+  "tiktok": "Plumbers: the average site scores 64 on Google’s phone test. Good is 90+. Half took over 6 seconds to show on a phone. What’s yours? Comment SPEED. Fix Sprint from $990 if you want it fixed. #plumbingcontractor #plumbingaustralia #tradiesofaustralia"
+ },
+ "alt": [
+  "Plumbers: the average site scores 64. Good is 90+. A speed dial with red, amber and green bands, the needle at 64, the average of 147 plumbing homepages on Google’s phone test.",
+  "Share of sites rated poor (under 50), on a 0 to 100% scale, 8 trades: plumbers 27% (last, highlighted), landscapers 24%, removalists 21%, fencing 20%, air conditioning 20%, pest control 19%, builders 18%, electricians 17%.",
+  "Burst pipe, 7am. Your site’s still loading. A phone still loading at 6.5 seconds. Half of the 147 plumbing homepages took over 6 seconds to show on a phone.",
+  "A real Victorian plumber’s homepage, tested 9 Dec 2026, name hidden, shown as a grey mosaic. Faster than half the plumbers tested and still scores 48 out of 100 on Google’s phone test: first thing on screen at 2.2 seconds, main content at 4.2 seconds.",
+  "What’s yours? Comment SPEED and I’ll send you your score, a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free."
+ ],
+ "sources": [
+  "Pryce Digital Lighthouse study 2026, 12,621 Australian small-business sites (prycedigital.com/research)",
+  "by_industry_min_n80 mean_performance and n for Builder, Electrician, Pest Control, Carpenter, Landscaper, Fencing, Plumber, Air Conditioning; overall_scores.performance mean (62.0), data/lighthouse-2026.json",
+  "Real Lighthouse 12.8 mobile run, 9 Dec 2026, assets/proof/plumber-a/result.json (site anonymised)"
+ ],
+ "data": {
+  "hook": "Plumbers: the average site scores 64. Good is 90+.",
+  "footer": "PageSpeed Insights, mobile · 12,621 AU sites · May–Sep 2026",
+  "slides": [
+   {
+    "type": "bars",
+    "kicker": "Share of sites rated ‘poor’ (under 50) · lower is better",
+    "title": "Plumbers came last.",
+    "unit": "%",
+    "max": 100,
+    "bars": [
+     {
+      "label": "Plumbers",
+      "value": 27.2,
+      "display": "27%",
+      "highlight": true
+     },
+     {
+      "label": "Landscapers",
+      "value": 23.6,
+      "display": "24%",
+      "highlight": false
+     },
+     {
+      "label": "Removalists",
+      "value": 21.3,
+      "display": "21%",
+      "highlight": false
+     },
+     {
+      "label": "Fencing",
+      "value": 20.3,
+      "display": "20%",
+      "highlight": false
+     },
+     {
+      "label": "Air conditioning",
+      "value": 20.1,
+      "display": "20%",
+      "highlight": false
+     },
+     {
+      "label": "Pest control",
+      "value": 18.9,
+      "display": "19%",
+      "highlight": false
+     },
+     {
+      "label": "Builders",
+      "value": 17.5,
+      "display": "18%",
+      "highlight": false
+     },
+     {
+      "label": "Electricians",
+      "value": 16.8,
+      "display": "17%",
+      "highlight": false
+     }
     ],
-    "coverKicker": "Average of 147 plumbing homepages, Google’s phone test",
-    "cover": {
-      "layout": "number",
-      "bg": "paper"
-    },
-    "coverGauge": {
-      "value": 64,
-      "mark": 90,
-      "markLabel": "Good: 90+",
-      "zoom": 1.25
+    "foot": "Trades with 80+ sites · PageSpeed Insights, mobile, May–Sep 2026"
+   },
+   {
+    "type": "loading",
+    "title": "Burst pipe, 7am. Your site’s still loading.",
+    "body": "Half of the 147 plumbing homepages we tested took over 6 seconds to show on a phone. Someone with water on the floor won’t wait.",
+    "button": "Call now",
+    "status": "Still loading · 6.5 s"
+   },
+   {
+    "type": "proofcard",
+    "proof": "plumber-a",
+    "kicker": "Real test, 9 Dec 2026 · name hidden",
+    "title": "Faster than half. Still scores 48.",
+    "score": 48,
+    "rows": [
+     {
+      "label": "First thing on screen",
+      "value": "2.2 s"
+     },
+     {
+      "label": "Main content on screen",
+      "value": "4.2 s"
+     }
+    ],
+    "body": "One Victorian plumber’s homepage, quicker than half the plumbers I tested, and Google still rates it poor. Shown as a mosaic so it can’t be identified.",
+    "foot": "PageSpeed Insights engine (Lighthouse 12.8), mobile · 9 Dec 2026"
+   },
+   {
+    "type": "cta",
+    "foot": "Free · no obligation",
+    "cta": {
+     "dm": true,
+     "kicker": "What’s yours?",
+     "headline": "Comment SPEED.",
+     "sub": "I’ll send you your score, a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free.",
+     "gets": [
+      "Your site, loading on a phone",
+      "Where a customer gives up",
+      "The first thing I’d fix",
+      "Want it fixed? Fix Sprint from $990."
+     ],
+     "gauge": {
+      "value": "?",
+      "needle": 50
+     }
     }
+   }
+  ],
+  "coverKicker": "Average of 147 plumbing homepages, Google’s phone test",
+  "cover": {
+   "layout": "number",
+   "bg": "paper"
   },
-  "published": {},
-  "design": 2
+  "coverGauge": {
+   "value": 64,
+   "mark": 90,
+   "markLabel": "Good: 90+",
+   "zoom": 1.25
+  }
+ },
+ "published": {
+  "tiktok": {
+   "id": "6b1a55a97213ef3867a1410c",
+   "url": null,
+   "at": "2026-12-10T07:33:17Z",
+   "platform_id": "p_inbox_url~v2.7717574723491825671"
+  }
+ },
+ "design": 2
 }
