@@ -127,6 +127,6 @@ At 9am, 1pm and 5pm Melbourne time the bot sends a report on the studio@prycedig
 2. **[Graham]** In GitHub, Settings, Secrets and variables, Actions, add two repository secrets: `GMAIL_USER` = `studio@prycedigital.com` and `GMAIL_APP_PASSWORD` = the 16 letters.
 3. **[Graham]** Actions, Inbox report, Run workflow, tick **force**. A report should arrive in Telegram within a minute.
 
-The folders and which senders go where are in `config/inbox-rules.json`. With `"autofile": false` the report only reads the mailbox. Set it to `true` and each run also files new mail that matches a rule: it adds the folder's label and takes the email out of the inbox. It never deletes anything, and it leaves alone anything labelled **Action needed** and anything from a sender it does not know.
+The folders and which senders go where are in `config/inbox-rules.json`. `"autofile"` is `true`, so each run also files new mail that matches a rule: it adds the folder's label and takes the email out of the inbox. Set it to `false` and the report only reads the mailbox. It never deletes anything, and it leaves alone anything labelled **Action needed** and anything from a sender it does not know.
 
 This repo is public, so the report script never prints senders, subjects or counts to the Actions log.
