@@ -94,6 +94,8 @@ Taps are picked up every 10 minutes, so an approval can take up to 10 minutes (s
 | `IG_REELS_UPLOAD` | variable, optional | `url` to always send Reels by link instead of direct upload |
 | `TELEGRAM_BOT_TOKEN` | secret | Telegram bot token from @BotFather |
 | `TELEGRAM_CHAT_ID` | secret | your Telegram chat id (the bot tells you) |
+| `GMAIL_USER` | secret | mailbox for the inbox report, `studio@prycedigital.com` |
+| `GMAIL_APP_PASSWORD` | secret | Google app password for that mailbox (section I) |
 
 The workflows use GitHub's built-in token for everything inside the repo, so there is no GitHub token to create.
 
@@ -115,3 +117,16 @@ Put a reminder in your calendar for 11 months' time to renew the token and paste
 ## H. Feedback from Telegram
 
 Any plain message Graham sends the bot (not a /command) is saved as a comment on the open GitHub issue labelled `content-feedback`, titled "Content feedback (from Telegram)". If he replies to a post's preview, the comment names that post. Whoever makes the next batch reads that issue first, applies the notes, and closes it.
+
+
+## I. Inbox report on Telegram (about 5 minutes)
+
+At 9am, 1pm and 5pm Melbourne time the bot sends a report on the studio@prycedigital.com inbox: the emails that need a reply, anything marked **Action needed**, and what arrived since the last report and which folder it went to. It reads the mailbox with a Google app password, which only works for mail and can be removed at any time.
+
+1. **[Graham]** Signed in as studio@prycedigital.com, open https://myaccount.google.com/apppasswords (2-Step Verification must be on). Create one called `Inbox report`. Google shows a 16-letter password once.
+2. **[Graham]** In GitHub, Settings, Secrets and variables, Actions, add two repository secrets: `GMAIL_USER` = `studio@prycedigital.com` and `GMAIL_APP_PASSWORD` = the 16 letters.
+3. **[Graham]** Actions, Inbox report, Run workflow, tick **force**. A report should arrive in Telegram within a minute.
+
+The folders and which senders go where are in `config/inbox-rules.json`. With `"autofile": false` the report only reads the mailbox. Set it to `true` and each run also files new mail that matches a rule: it adds the folder's label and takes the email out of the inbox. It never deletes anything, and it leaves alone anything labelled **Action needed** and anything from a sender it does not know.
+
+This repo is public, so the report script never prints senders, subjects or counts to the Actions log.
