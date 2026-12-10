@@ -1,0 +1,78 @@
+name: Inbox report
+
+# Sends the Pryce inbox report to Telegram at 9am, 1pm and 5pm Melbourne time.
+# Started by Tick every 10 minutes (GitHub's own schedule is hours late), so the first
+# step works out whether a report is due and a cache entry makes sure each one is sent once.
+# Setup: docs/SETUP.md section I. Does nothing until GMAIL_APP_PASSWORD is set.
+# The repo is public: the script never prints anything about an email to this log.
+
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Send a report now, whatever the time
+        type: boolean
+        default: false
+
+concurrency:
+  group: inbox-report
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Is a report due?
+        id: due
+        env:
+          FORCE: ${{ inputs.force }}
+        run: |
+          hour=$(TZ=Australia/Melbourne date +%-H)
+          day=$(TZ=Australia/Melbourne date +%F)
+          slot=""
+          # Each slot stays open for two hours in case ticks are late.
+          for h in 9 13 17; do
+            if [ "$hour" -ge "$h" ] && [ "$hour" -lt "$((h + 2))" ]; then slot="$day-$h"; fi
+          done
+          if [ "$FORCE" = "true" ]; then slot="manual-$(date +%s)"; fi
+          echo "slot=$slot" >> "$GITHUB_OUTPUT"
+
+      - name: Already sent?
+        if: steps.due.outputs.slot != ''
+        id: sent
+        uses: actions/cache/restore@v4
+        with:
+          path: .inbox-report-sent
+          key: inbox-report-${{ steps.due.outputs.slot }}
+          lookup-only: true
+
+      - uses: actions/checkout@v4
+        if: steps.due.outputs.slot != '' && steps.sent.outputs.cache-hit != 'true'
+
+      - uses: actions/setup-python@v5
+        if: steps.due.outputs.slot != '' && steps.sent.outputs.cache-hit != 'true'
+        with:
+          python-version: '3.11'
+
+      - name: Send the report
+        if: steps.due.outputs.slot != '' && steps.sent.outputs.cache-hit != 'true'
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          pip install -q requests
+          python -m publish.inbox_report --hours 4
+          date > .inbox-report-sent
+
+      - name: Remember it was sent
+        if: steps.due.outputs.slot != '' && steps.sent.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: .inbox-report-sent
+          key: inbox-report-${{ steps.due.outputs.slot }}

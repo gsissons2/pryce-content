@@ -2,7 +2,7 @@ name: Tick
 
 # Started every 10 minutes by an outside timer (cron-job.org, docs/SETUP.md section G),
 # because GitHub's own schedule runs these jobs only every few hours. Each tick starts
-# the Telegram poll and a real (not dry-run) Publish check. The schedules in those two
+# the Telegram poll, a real (not dry-run) Publish check and the inbox report check. The schedules in those two
 # workflows stay on as a backup in case the outside timer stops.
 
 on:
@@ -27,3 +27,4 @@ jobs:
         run: |
           gh workflow run telegram-poll.yml --ref main
           gh workflow run publish.yml --ref main -f dry_run=false
+          gh workflow run inbox-report.yml --ref main
