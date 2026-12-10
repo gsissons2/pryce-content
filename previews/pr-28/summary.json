@@ -15,55 +15,9 @@
         "tiktok": "Motels: how long does your website take to lose a guest? Ours timed it. #accommodationmarketing #webdesign"
       },
       "images": [
-        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-28/zz-sample-clock-wattle-creek/cover.jpg?v=51f8e38558"
+        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-28/zz-sample-clock-wattle-creek/cover.jpg?v=e3f2d1d70e"
       ],
-      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-28/zz-sample-clock-wattle-creek/video.mp4?v=65ec52323f"
-    },
-    {
-      "id": "zz-sample-commission-tidewhistle",
-      "format": "story-video",
-      "status": "PASS",
-      "schedule": {
-        "instagram": "2027-01-20T12:30:00+11:00",
-        "tiktok": "2027-01-20T12:45:00+11:00",
-        "youtube": "2027-01-20T18:00:00+11:00"
-      },
-      "caption": "Cabin parks: what does one dog-owner booking through Booking.com cost you?\n\n#motelowner #accommodationmarketing #smallbusinessowner #webdesign #australianbusiness",
-      "captions": {
-        "instagram": "Cabin parks: what does one dog-owner booking through Booking.com cost you?\n\n#motelowner #accommodationmarketing #smallbusinessowner #webdesign #australianbusiness",
-        "tiktok": "Cabin parks: what does one dog-owner booking through Booking.com cost you? #accommodationmarketing #webdesign"
-      },
-      "images": [
-        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-28/zz-sample-commission-tidewhistle/cover.jpg?v=2cda8824b3"
-      ],
-      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-28/zz-sample-commission-tidewhistle/video.mp4?v=60e4206396"
-    },
-    {
-      "id": "zz-sample-readaloud-pennycress",
-      "format": "story-video",
-      "status": "PASS",
-      "schedule": {
-        "instagram": "2027-01-20T12:30:00+11:00",
-        "tiktok": "2027-01-20T12:45:00+11:00",
-        "youtube": "2027-01-20T18:00:00+11:00"
-      },
-      "caption": "Guesthouses: read your homepage like a guest who can't do stairs. Does it answer them?\n\n#motelowner #accommodationmarketing #smallbusinessowner #webdesign #australianbusiness",
-      "captions": {
-        "instagram": "Guesthouses: read your homepage like a guest who can't do stairs. Does it answer them?\n\n#motelowner #accommodationmarketing #smallbusinessowner #webdesign #australianbusiness",
-        "tiktok": "Guesthouses: read your homepage like a guest who can't do stairs. Does it answer them? #accommodationmarketing #webdesign"
-      },
-      "images": [
-        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-28/zz-sample-readaloud-pennycress/cover.jpg?v=767d27c44b"
-      ],
-      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-28/zz-sample-readaloud-pennycress/video.mp4?v=dc2f099f29"
+      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-28/zz-sample-clock-wattle-creek/video.mp4?v=816049fb51"
     }
-  ],
-  "gridNotes": [
-    "zz-sample-readaloud-pennycress and zz-sample-commission-tidewhistle are next to each other with the same cover layout (video)",
-    "zz-sample-commission-tidewhistle and zz-sample-clock-wattle-creek are next to each other with the same cover layout (video)",
-    "zz-sample-readaloud-pennycress and zz-sample-commission-tidewhistle are two videos within 3 posts",
-    "zz-sample-readaloud-pennycress and zz-sample-clock-wattle-creek are two videos within 3 posts",
-    "zz-sample-commission-tidewhistle and zz-sample-clock-wattle-creek are two videos within 3 posts"
-  ],
-  "grid": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-28/grid.jpg?v=6b490a78ac"
+  ]
 }
