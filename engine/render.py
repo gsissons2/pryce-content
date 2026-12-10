@@ -131,6 +131,7 @@ def render_video(spec, outdir: Path, page, silent=False):
         voice, vchecks = synthesize(spec, ROOT / "out" / ".vo-cache", silent=silent)
         if voice:
             spec["data"]["voDurations"] = [v["secs"] if v else None for v in voice]
+            spec["data"]["voWords"] = [v.get("words") if v else None for v in voice]
     meta = page.evaluate("(s) => window.prepareVideo(s)", spec)
     checks = vchecks + meta.get("checks", [])
     fps, dur = meta["fps"], meta["duration"]

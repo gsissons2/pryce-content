@@ -1,0 +1,94 @@
+{
+ "id": "concept-readaloud-pennycress",
+ "format": "story-video",
+ "schedule": {
+  "instagram": "2027-01-20T12:30:00+11:00",
+  "tiktok": "2027-01-20T12:45:00+11:00",
+  "youtube": "2027-01-20T18:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "Guesthouses: read your homepage like a guest who can't do stairs. Does it answer them?\n\n#motelowner #accommodationmarketing #smallbusinessowner #webdesign #australianbusiness",
+  "tiktok": "Guesthouses: read your homepage like a guest who can't do stairs. Does it answer them? #accommodationmarketing #webdesign",
+  "youtube": {
+   "title": "Guesthouses: read your homepage like a guest who can't do stairs. Do",
+   "description": "Free homepage review: prycedigital.com/book"
+  }
+ },
+ "alt": [],
+ "data": {
+  "business": "Pennycress House",
+  "before": {
+   "screen": "screens/pennycress-before.json"
+  },
+  "after": {
+   "screen": "screens/pennycress-after.json"
+  },
+  "cta": "bio",
+  "beats": [
+   {
+    "show": "hook",
+    "text": "A guest who can't do stairs.",
+    "vo": "[playful] Let's read your website... like a guest who can't do stairs."
+   },
+   {
+    "show": "before",
+    "focus": [
+     "hero",
+     "rooms-copy"
+    ],
+    "tags": [
+     "First photo: a staircase",
+     "“Period features”"
+    ],
+    "text": "Country escape? Staircase. More stairs?",
+    "vo": "[deadpan] 'A country escape.' ...That's a staircase. So, more stairs?"
+   },
+   {
+    "show": "before",
+    "focus": "contact",
+    "text": "Contact us? They'll book elsewhere.",
+    "vo": "[sigh] 'Contact us'? They'll book elsewhere."
+   },
+   {
+    "show": "after",
+    "focus": "access",
+    "text": "Ours just answers it. Level entry.",
+    "vo": "[upbeat] Ours just answers it. Level entry..."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "tap": "book",
+    "text": "Two taps. Booked.",
+    "vo": "[pleased] two taps, booked."
+   },
+   {
+    "show": "end",
+    "text": "Want yours read out?",
+    "vo": "[warm] Want yours read out? Link in bio."
+   }
+  ],
+  "closeup": {
+   "before": "rooms-copy",
+   "after": "access"
+  },
+  "cover": {
+   "bg": "paper"
+  },
+  "transition": "swipe",
+  "payoff": {
+   "kind": "booked",
+   "title": "Booking confirmed",
+   "sub": "The Garden Room · Fri 18 to Sun 20 Dec · level entry, no steps"
+  },
+  "look": {
+   "before": "Read aloud",
+   "after": "Our redesign",
+   "bar": "none",
+   "barText": "Before / after",
+   "pill": "line"
+  }
+ },
+ "published": {},
+ "design": 2
+}

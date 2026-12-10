@@ -130,6 +130,24 @@
   }
   // ---- round 3 helpers (outside audit 8 Dec: captions, page that acts, variety) ----
   // split a caption into 2 to 3 word groups, breaking at punctuation first; shorter groups go first
+  const normWords = s => (s || "").toLowerCase().replace(/[‘’“”"'.,!?:;…()]/g, " ").split(/\s+/).filter(Boolean);
+  // when each caption word group is said, in seconds from the beat's start: the group's first word
+  // that the voice says, found in order in data.voWords[beat]; null where it can't be found
+  function sayTimes(d) {
+    const W = d.voWords || [];
+    return d.beats.map((b, i) => {
+      const ws = (W[i] || []).map(([w, t]) => [normWords(w).join(" "), t]);
+      if (!ws.length || !b.text) return null;
+      let from = 0;
+      return chunkText(b.text).map(ch => {
+        for (const cw of normWords(ch)) {
+          const k = ws.findIndex(([w], x) => x >= from && w === cw);
+          if (k >= 0) { from = k + 1; return ws[k][1]; }
+        }
+        return null;
+      });
+    });
+  }
   function chunkText(s) {
     const out = [];
     s.split(/(?<=[.?!,:;])\s+/).forEach(part => {
@@ -335,10 +353,14 @@
       // word groups: each one cuts in with a small pop, spread over the beat by word count
       const cks = el.querySelectorAll(".ck"); if (!cks.length) return;
       const wc = [...cks].map(c => c.textContent.split(/\s+/).length), tot = wc.reduce((x, y) => x + y, 0);
-      let cum = 0;
+      // spoken captions: a word group shows when the voice says it (data.voWords), else spread by word count
+      // if any group can't be found in the speech, or the times would hide a group, spread them all
+      const prop = wc.map((_, j) => ka + (kb - ka) * wc.slice(0, j).reduce((x, y) => x + y, 0) / tot);
+      const sayAt = TL.sayAt && TL.sayAt[k];
+      let st = sayAt ? sayAt.map((v, j) => j === 0 ? ka : v == null ? null : ka + v) : null;
+      if (!st || st.length !== cks.length || st.some((v, j) => v == null || (j > 0 && v < st[j - 1] + 0.25)) || st[st.length - 1] > kb - 0.25) st = prop;
       cks.forEach((c, j) => {
-        const s0 = j === 0 ? ka : ka + (kb - ka) * cum / tot; cum += wc[j];
-        const s1 = j === cks.length - 1 ? kb : ka + (kb - ka) * cum / tot;
+        const s0 = st[j], s1 = j === cks.length - 1 ? kb : st[j + 1];
         const on = t >= s0 && t < s1, p = clamp((t - s0) / 0.16);
         c.style.opacity = on ? 1 : 0;
         c.style.transform = `scale(${j === 0 && k === 0 && t < 0.05 ? 1 : 1.08 - 0.08 * ease(p)})`;
@@ -556,6 +578,7 @@
     }
     if (spec.format === "story-video") {
       TL.focus = storyMeasure(spec.data, checks);
+      TL.sayAt = sayTimes(spec.data);
       if (TL.v2) {
         if (built.duration > 20.5) checks.push({ level: "warn", msg: `Video is ${built.duration.toFixed(1)} s, aim for 15 to 20 s: cut words or merge before beats into one montage beat` });
         // nothing that matters in the bottom fifth: check each focused block's resting position
@@ -569,7 +592,12 @@
       spec.data.beats.forEach((b, i) => {
         if (b.show !== "end" && words(b.text) > 6) checks.push({ level: "warn", msg: `Beat ${i + 1}: on-screen line has ${words(b.text)} words, keep it to 6 or fewer` });
         if (!b.vo) checks.push({ level: "error", msg: `Beat ${i + 1}: no spoken line (vo)` });
-        if (b.vo && b.text && b.vo.toLowerCase().includes(b.text.toLowerCase())) checks.push({ level: "warn", msg: `Beat ${i + 1}: the voiceover reads the screen out, say it differently` });
+        // on-screen words come from the spoken line (Graham, 10 Dec: the screen must match what's said)
+        if (TL.v2 && b.vo && b.text) {
+          const said = new Set(normWords(b.vo.replace(/\[[^\]]*\]/g, " ")));
+          const off = normWords(b.text).filter(w => !said.has(w) && !/[\d$%]/.test(w)); // numbers may be written as digits
+          if (off.length) checks.push({ level: "warn", msg: `Beat ${i + 1}: on-screen words not in the spoken line (${off.join(", ")}): lift the words from the script` });
+        }
       });
     }
     // layout checks on every caption (they exist in the DOM even while hidden)
