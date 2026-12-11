@@ -35,25 +35,18 @@
     "show": "before",
     "focus": [
      "stock-hero",
-     "pride"
+     "ig"
     ],
     "tags": [
      "Photo: stock, not your job",
-     "Says: ‘quality workmanship’"
+     "Real jobs: still loading"
     ],
     "tagPos": [
      "above",
      null
     ],
-    "text": "Stock photo. Whose tap?",
-    "vo": "[deadpan] ‘Quality workmanship’... over a stock photo. Whose tap is that?"
-   },
-   {
-    "show": "before",
-    "focus": "ig",
-    "tags": "Real jobs: still loading",
-    "text": "Real jobs? Still loading.",
-    "vo": "[sigh] Your real jobs? On Instagram, still loading."
+    "text": "Stock photo. Real jobs? Still loading.",
+    "vo": "[deadpan] ‘Quality workmanship’, over a stock photo. Real jobs? Still loading."
    },
    {
     "show": "after",
@@ -66,7 +59,7 @@
     "focus": "quote",
     "tap": "quote",
     "text": "Two photos. Quote’s started.",
-    "vo": "[pleased] Two photos, and the quote’s started."
+    "vo": "[pleased] Two photos, quote’s started."
    },
    {
     "show": "end",

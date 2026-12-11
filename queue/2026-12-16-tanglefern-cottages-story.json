@@ -42,7 +42,7 @@
      "Then: ‘Nestled in the heart of’"
     ],
     "text": "Five seconds. Saying hello.",
-    "vo": "[sigh] You get five seconds... and spend them saying hello."
+    "vo": "[sigh] Five seconds, spent saying hello."
    },
    {
     "show": "before",
@@ -64,8 +64,8 @@
    },
    {
     "show": "end",
-    "text": "What does your first line say?",
-    "vo": "[warm] What does your first line say? Link in bio."
+    "text": "What’s your first line?",
+    "vo": "[warm] What’s your first line? Link in bio."
    }
   ],
   "closeup": {
