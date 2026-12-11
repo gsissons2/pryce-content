@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-19-brindlow-bathrooms-story",
+ "format": "story-video",
+ "design": 2,
+ "schedule": {
+  "instagram": "2026-12-19T12:30:00+11:00",
+  "tiktok": "2026-12-19T12:45:00+11:00",
+  "youtube": "2026-12-19T18:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "Bathroom renovators: read your homepage the way a customer does. Is there a single bathroom you built on it?\n\n#tradiebusiness #smallbusinessowner #webdesign #australianbusiness #plumbingbusiness",
+  "tiktok": "Bathroom renovators: read your homepage like a customer. Is there one bathroom you built on it? #tradiebusiness #smallbusinessowner #webdesign",
+  "youtube": {
+   "title": "Bathroom renovators: whose tap is on your homepage?",
+   "description": "A typical bathroom renovator’s homepage with a stock photo and ‘quality workmanship’, rebuilt to open on a finished job with the suburb on it. Free homepage review: prycedigital.com/book"
+  }
+ },
+ "alt": [],
+ "data": {
+  "business": "Brindlow Bathrooms",
+  "before": {
+   "screen": "screens/brindlow-before.json"
+  },
+  "after": {
+   "screen": "screens/brindlow-after.json"
+  },
+  "cta": "bio",
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Read your website like a customer.",
+    "vo": "[playful] Renovators: let’s read your website like a customer would."
+   },
+   {
+    "show": "before",
+    "focus": [
+     "stock-hero",
+     "pride"
+    ],
+    "tags": [
+     "Photo: stock, not your job",
+     "Says: ‘quality workmanship’"
+    ],
+    "tagPos": [
+     "above",
+     null
+    ],
+    "text": "Stock photo. Whose tap?",
+    "vo": "[deadpan] ‘Quality workmanship.’ ...Over a stock photo of a tap. Whose tap is that?"
+   },
+   {
+    "show": "before",
+    "focus": "ig",
+    "tags": "Real jobs: still loading",
+    "text": "Real jobs? Still loading.",
+    "vo": "[sigh] Your real jobs? On Instagram... still loading."
+   },
+   {
+    "show": "after",
+    "focus": "headline",
+    "text": "A bathroom you finished.",
+    "vo": "[upbeat] Ours opens on a bathroom you finished, with the suburb on it."
+   },
+   {
+    "show": "after",
+    "focus": "quote",
+    "tap": "quote",
+    "text": "Two photos. Quote’s started.",
+    "vo": "[pleased] Two photos from their phone, and the quote’s started."
+   },
+   {
+    "show": "end",
+    "text": "Want yours read out?",
+    "vo": "[warm] Want yours read out? Link in bio."
+   }
+  ],
+  "closeup": {
+   "before": "stock-hero",
+   "after": "hero-copy"
+  },
+  "strikeText": "This version loses the job.",
+  "cover": {
+   "bg": "ink",
+   "text": "Renovators: whose tap is on your homepage?"
+  },
+  "transition": "swipe",
+  "payoff": {
+   "kind": "sent",
+   "title": "Photos sent",
+   "sub": "Brindlow Bathrooms will reply with a price range."
+  },
+  "look": {
+   "before": "Read aloud",
+   "after": "Our redesign",
+   "bar": "none",
+   "barText": "Before / after",
+   "pill": "line"
+  }
+ },
+ "published": {}
+}

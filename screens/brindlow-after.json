@@ -1,0 +1,116 @@
+{
+ "business": "Brindlow Bathrooms",
+ "state": "after",
+ "theme": {
+  "bg": "#F3F1EC",
+  "ink": "#1C2326",
+  "muted": "#5F686C",
+  "accent": "#0F766E",
+  "line": "#DAD7CF",
+  "display": "Archivo",
+  "box": "#FFFFFF"
+ },
+ "blocks": [
+  {
+   "type": "heroPhoto",
+   "id": "hero",
+   "height": 384,
+   "photo": "motel/shower-bench.jpg",
+   "pos": "50% 45%",
+   "shade": "linear-gradient(180deg,rgba(8,16,18,.60) 0%,rgba(8,16,18,.08) 26%,rgba(8,16,18,.22) 46%,rgba(8,16,18,.90) 100%)",
+   "blocks": [
+    {
+     "type": "status",
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "header",
+     "id": "header",
+     "height": 58,
+     "logo": "Brindlow Bathrooms",
+     "logoFont": "Archivo",
+     "logoWeight": 800,
+     "logoSize": 19,
+     "logoLs": -0.01,
+     "color": "#FFFFFF",
+     "sub": "Registered builder · Preston and Reservoir",
+     "subColor": "rgba(255,255,255,.78)"
+    },
+    {
+     "type": "spacer"
+    },
+    {
+     "type": "group",
+     "id": "hero-copy",
+     "padding": "0 20px 20px",
+     "gap": 12,
+     "blocks": [
+      {
+       "type": "chip",
+       "id": "job",
+       "text": "Our work · Thornbury",
+       "bg": "#0F766E",
+       "dot": "#FFFFFF"
+      },
+      {
+       "type": "h1",
+       "id": "headline",
+       "text": "Bath out. Shower in.",
+       "size": 38,
+       "weight": 800,
+       "lh": 1.0,
+       "color": "#FFFFFF"
+      },
+      {
+       "type": "para",
+       "id": "what",
+       "text": "A 1960s bathroom in Thornbury, rebuilt with a level-entry shower and a bench.",
+       "size": 15,
+       "color": "rgba(255,255,255,.88)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "padding": "16px 20px 0",
+   "gap": 14,
+   "blocks": [
+    {
+     "type": "jobPhotos",
+     "id": "jobs",
+     "height": 100,
+     "photos": [
+      "cand/bathroom-modern.jpg",
+      "cand-au/access-floor.jpg",
+      "trades/hands-basin-tap.jpg"
+     ]
+    },
+    {
+     "type": "quoteForm",
+     "id": "quote",
+     "title": "What would yours cost?",
+     "sub": "Send two photos. We reply with a price range.",
+     "button": "Send for a price range",
+     "fields": [
+      {
+       "label": "Your suburb",
+       "value": "Reservoir",
+       "filled": true,
+       "chevron": true
+      },
+      {
+       "label": "Your bathroom",
+       "value": "Add 2 photos"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "browser": {
+  "url": "brindlowbathrooms.com.au",
+  "tone": "light"
+ }
+}

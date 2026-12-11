@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-16-tanglefern-cottages-story",
+ "format": "story-video",
+ "design": 2,
+ "schedule": {
+  "instagram": "2026-12-16T12:30:00+11:00",
+  "tiktok": "2026-12-16T12:45:00+11:00",
+  "youtube": "2026-12-16T18:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "Cottage owners: what’s the first line on your homepage? If it’s “Welcome to”, this one’s for you.\n\n#accommodationmarketing #tourismbusiness #bnbowner #smallbusinessowner #webdesign",
+  "tiktok": "Cottage owners: what’s the first line on your homepage? If it’s “Welcome to”, watch this. #accommodationmarketing #tourismbusiness #webdesign",
+  "youtube": {
+   "title": "Holiday cottage owners: stop opening your website with ‘Welcome to’",
+   "description": "A typical holiday cottage homepage that opens with ‘Welcome to’, rebuilt so the first line says what it is, where it is and how much. Free homepage review: prycedigital.com/book"
+  }
+ },
+ "alt": [],
+ "data": {
+  "business": "Tanglefern Cottages",
+  "before": {
+   "screen": "screens/tanglefern-before.json"
+  },
+  "after": {
+   "screen": "screens/tanglefern-after.json"
+  },
+  "cta": "bio",
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Stop opening with ‘Welcome to’.",
+    "vo": "[dry] Cottage owners: stop opening your website with ‘Welcome to’."
+   },
+   {
+    "show": "before",
+    "focus": [
+     "welcome",
+     "nestled"
+    ],
+    "tags": [
+     "First line: ‘Welcome to’",
+     "Then: ‘Nestled in the heart of’"
+    ],
+    "text": "Five seconds. Saying hello.",
+    "vo": "[sigh] A guest gives you five seconds. You spend them saying hello."
+   },
+   {
+    "show": "before",
+    "text": "No price. No dates. Booking.com.",
+    "vo": "[dry] No price, no dates... so it’s back to Booking.com."
+   },
+   {
+    "show": "after",
+    "focus": "answer",
+    "text": "Opens with the answer.",
+    "vo": "[upbeat] Ours opens with the answer: three cottages, each for two, from two-sixty a night."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "tap": "book",
+    "text": "Pick dates. Book direct.",
+    "vo": "[pleased] They pick dates and book. Direct."
+   },
+   {
+    "show": "end",
+    "text": "What does your first line say?",
+    "vo": "[warm] What does your first line say? Link in bio."
+   }
+  ],
+  "closeup": {
+   "before": "welcome",
+   "after": "answer"
+  },
+  "cover": {
+   "bg": "amber",
+   "text": "Cottage owners: stop opening your homepage with ‘Welcome to’."
+  },
+  "transition": "flip",
+  "payoff": {
+   "kind": "booked",
+   "title": "Booking confirmed",
+   "sub": "Fern Cottage · Fri 5 to Sun 7 Feb · $520, booked direct"
+  },
+  "look": {
+   "before": "The usual homepage",
+   "after": "Our redesign",
+   "hookTag": "Website redesign · Before → After",
+   "bar": "thin",
+   "barText": "Website redesign",
+   "pill": "acc"
+  }
+ },
+ "published": {}
+}

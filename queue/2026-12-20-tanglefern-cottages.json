@@ -1,0 +1,142 @@
+{
+ "id": "2026-12-20-tanglefern-cottages",
+ "format": "redesign-carousel",
+ "design": 2,
+ "markStyle": "rings",
+ "schedule": {
+  "instagram": "2026-12-20T19:00:00+11:00",
+  "tiktok": "2026-12-20T19:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Cottage owners: stop opening your website with “Welcome to”.\n\nA guest gives a homepage a few seconds to answer three things: what is it, where is it, how much. A typical holiday cottage homepage spends them on “Welcome to”, a photo slider and a paragraph that starts “Nestled in the heart of”. No price, no dates. So they go back to Booking.com, where all three are in the first line of the listing. On a 2-night, $520 stay, about 15% commission is $78.\n\nThe redesign opens with the answer: three rainforest cottages, each for two, in Beech Forest, from $260 a night. Then dates and a button to book.\n\nWhat does your first line say? Comment AUDIT and I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English.\n\n#accommodationmarketing #tourismbusiness #bnbowner #smallbusinessowner #webdesign",
+  "tiktok": "Cottage owners: stop opening your website with “Welcome to”. Guests want what, where and how much. Comment AUDIT for a free homepage review. #accommodationmarketing #tourismbusiness #webdesign"
+ },
+ "alt": [
+  "Website redesign, for holiday cottage owners. Drop the ‘Welcome to’. In big type, with a phone showing the usual cottage homepage peeking in.",
+  "Up close: the usual homepage’s first words, ‘Welcome to Tanglefern, luxury cottage accommodation’, next to the redesign’s first words, ‘Three rainforest cottages, each for two. From $260 a night.’",
+  "The usual homepage with its problems ringed: ‘Welcome to’ as the first line, a five-photo slider, and an About Us paragraph that begins ‘Nestled in the heart of’.",
+  "The redesign: what it is, where and how much in the first screen (three rainforest cottages for two, Beech Forest, from $260 a night), then the dates and price (Fern Cottage, Fri 5 to Sun 7 Feb, $520) and one button to book.",
+  "First screen, a few seconds. What do guests learn? Your site now, ‘Welcome to’ and a photo slider: nothing. Booking.com, what, where and the price in the listing: all three. Your site redesigned, cottages for two, Beech Forest, from $260: all three. About 15% commission on a 2-night, $520 stay is $78.",
+  "What does your first line say? Comment AUDIT and I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English."
+ ],
+ "data": {
+  "business": "Tanglefern Cottages",
+  "post": "26",
+  "banner": false,
+  "bannerSub": "For holiday cottage owners",
+  "footLabel": "Website redesign",
+  "hook": "Cottage owners: drop the ‘Welcome to’.",
+  "hookSub": "Guests want what, where and how much. This homepage says hello.",
+  "before": {
+   "screen": "screens/tanglefern-before.json",
+   "title": "Hello. And?",
+   "stat": "First line: “Welcome to”",
+   "items": [
+    {
+     "title": "“Welcome to”",
+     "body": "The first line, and it answers nothing.",
+     "mark": "welcome",
+     "anchor": {
+      "x": 0.9,
+      "y": 0.2
+     }
+    },
+    {
+     "title": "Five photos to swipe",
+     "body": "A slider where the answer should be.",
+     "mark": "controls",
+     "anchor": {
+      "x": 0.9,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "“Nestled in the heart”",
+     "body": "A paragraph. Still no price or dates.",
+     "mark": "nestled",
+     "anchor": {
+      "x": 1.0,
+      "y": 0.3
+     }
+    }
+   ]
+  },
+  "after": {
+   "screen": "screens/tanglefern-after.json",
+   "title": "The answer first.",
+   "stat": "First line: what, where, price",
+   "items": [
+    {
+     "title": "What, where, price",
+     "body": "Cottages for two, Beech Forest, from $260.",
+     "mark": "answer",
+     "anchor": {
+      "x": 0.95,
+      "y": 0.45
+     }
+    },
+    {
+     "title": "Dates and price",
+     "body": "Fri to Sun, $520, shown before they tap.",
+     "mark": "rate",
+     "anchor": {
+      "x": 0.66,
+      "y": 0.4
+     }
+    },
+    {
+     "title": "One button",
+     "body": "Book the cottage. No enquiry first.",
+     "mark": "book",
+     "anchor": {
+      "x": 1.09,
+      "y": 0.5
+     }
+    }
+   ]
+  },
+  "closeup": {
+   "before": 0,
+   "after": 0,
+   "title": "Hello, or an answer?",
+   "beforeTitle": "Says hello.",
+   "afterTitle": "Says what, where, price."
+  },
+  "cover": {
+   "layout": "type",
+   "bg": "ink",
+   "mark": "welcome"
+  },
+  "money": {
+   "kicker": "First screen, a few seconds",
+   "title": "What do guests learn?",
+   "rows": [
+    {
+     "label": "Your site, now",
+     "note": "“Welcome to” and a photo slider",
+     "value": "Nothing"
+    },
+    {
+     "label": "Booking.com",
+     "note": "What, where and the price in the listing",
+     "value": "All 3"
+    },
+    {
+     "label": "Your site, redesigned",
+     "note": "Cottages for two, Beech Forest, from $260",
+     "value": "All 3",
+     "good": true
+    }
+   ],
+   "foot": "About 15% commission on a 2-night, $520 stay is $78."
+  },
+  "cta": {
+   "dm": true,
+   "rec": false,
+   "kicker": "What does your first line say?",
+   "headline": "Comment AUDIT.",
+   "sub": "I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English."
+  }
+ },
+ "published": {}
+}
