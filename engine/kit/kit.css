@@ -147,6 +147,8 @@ p,h1,h2,span,div{font-kerning:normal}
 .v2 .covph.tilt{left:190px;top:700px}
 .v2 .covph.tilt.angled{transform:rotate(-8deg);transform-origin:30% 0}
 .v2.cover-pair .pair{top:640px}
+.v2.cover-pair .hook2.withsub ~ .pair{top:720px}
+.v2.cover-pair .hook2.withsub .sub{color:var(--ink);font-weight:500}
 .v2.cover-pair .pair .p.b,.v2.cover-pair .pair .p.a{transform:none}
 .v2.cover-pair .pair .p.b{left:70px;top:40px}.v2.cover-pair .pair .p.a{left:560px;top:0}
 .v2.cover-pair .pair .p.b.angled{transform:rotate(-6deg);transform-origin:50% 0;filter:saturate(.8) brightness(.92)}

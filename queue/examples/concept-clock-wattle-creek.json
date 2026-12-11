@@ -1,0 +1,96 @@
+{
+ "id": "concept-clock-wattle-creek",
+ "format": "story-video",
+ "schedule": {
+  "instagram": "2027-01-20T12:30:00+11:00",
+  "tiktok": "2027-01-20T12:45:00+11:00",
+  "youtube": "2027-01-20T18:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "Motels: how long does your website take to lose a guest? Ours timed it.\n\n#motelowner #accommodationmarketing #smallbusinessowner #webdesign #australianbusiness",
+  "tiktok": "Motels: how long does your website take to lose a guest? Ours timed it. #accommodationmarketing #webdesign",
+  "youtube": {
+   "title": "Motels: how long does your website take to lose a guest? Ours timed ",
+   "description": "Free homepage review: prycedigital.com/book"
+  }
+ },
+ "alt": [],
+ "data": {
+  "business": "Wattle Creek Motel",
+  "before": {
+   "screen": "screens/wattlecreek-before.json"
+  },
+  "after": {
+   "screen": "screens/wattlecreek-after.json"
+  },
+  "cta": "bio",
+  "beats": [
+   {
+    "show": "hook",
+    "text": "11:04. Your motel's website.",
+    "vo": "[curious] Eleven-oh-four, Thursday night. Someone's on your motel's website..."
+   },
+   {
+    "show": "before",
+    "focus": [
+     "engine-card",
+     "steps"
+    ],
+    "tags": [
+     "Dates: asked again",
+     "Six steps, still no price"
+    ],
+    "text": "The dates again. No price.",
+    "vo": "[light] They hit book... it wants the dates AGAIN. Six steps, no price."
+   },
+   {
+    "show": "before",
+    "text": "Booking.com. You pay the commission.",
+    "vo": "[dry] So... Booking.com. And you pay the commission."
+   },
+   {
+    "show": "after",
+    "focus": "rate",
+    "text": "Same guest. Our version.",
+    "vo": "[upbeat] Same guest, our version..."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "tap": "book",
+    "text": "Price right there. Booked by 11:05.",
+    "vo": "[pleased] price right there, booked by eleven-oh-five."
+   },
+   {
+    "show": "end",
+    "text": "Want me to time yours?",
+    "vo": "[warm] Want me to time yours? Link in bio."
+   }
+  ],
+  "closeup": {
+   "before": "engine-card",
+   "after": "rate"
+  },
+  "cover": {
+   "bg": "ink"
+  },
+  "transition": "swipe",
+  "payoff": {
+   "kind": "booked",
+   "title": "Booking confirmed",
+   "sub": "Queen room · Fri 9 to Sun 11 Jan · $139 a night"
+  },
+  "look": {
+   "before": "Before",
+   "after": "Our version",
+   "bar": "none",
+   "barText": "Before / after",
+   "pill": "line"
+  },
+  "voice": {
+   "oneTake": true
+  }
+ },
+ "published": {},
+ "design": 2
+}

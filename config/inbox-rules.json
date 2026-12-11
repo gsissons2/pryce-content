@@ -1,0 +1,13 @@
+{
+  "_comment": "Used by publish/inbox_report.py. Each rule files mail whose sender or subject contains one of the strings (lower case). Nothing is ever deleted. Filing only happens when autofile is true; with false the report just says where each new email would go.",
+  "autofile": true,
+  "keep_label": "Action needed",
+  "rules": [
+    {"label": "Warm-up", "subject": ["jd5vf75"], "from": ["madebypryce.com", "codedbypryce.com"]},
+    {"label": "Leads - Bark", "from": ["bark.com"]},
+    {"label": "Notifications", "from": ["theroyce.prycedigital.com"]},
+    {"label": "Government and tax", "from": [".gov.au"]},
+    {"label": "Newsletters", "from": ["beehiiv.com", "designrush.co", "victorianchamber.com.au", "trustpilotinfo.com", "fontsinuse.com", "thefontnews.com", "cylex.com.au"]},
+    {"label": "Accounts and services", "from": ["vercel.com", "google.com", "neon.tech", "framer.com", "instantly.ai", "resend.com", "resend.dev", "cloudflare.com", "microsoft.com", "microsoftadvertising.com", "millionverifier.com", "calendly.com", "apple.com", "zernio.com", "mobilemessage.com.au", "wise.com", "link.com", "stripe.com", "salesforge.ai", "zoom.us", "runwayml.com", "higgsfield.ai", "hp.com", "tiktok.com", "clutch.co", "trustpilot.com", "elevenlabs.io", "twilio.com", "sendgrid.com", "webflow.com", "cron-job.org", "github.com"]}
+  ]
+}

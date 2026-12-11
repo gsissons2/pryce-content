@@ -86,13 +86,36 @@ From published retention studies and what designer accounts that grow do (source
 
 The video for each redesign is a `story-video` (spec in `docs/FORMATS.md`), using the same before and after screens as its carousel. Example: `queue/examples/tidewhistle-story.json`.
 
-- The speaker is us, Pryce, talking to the owner ("Cabin parks... dog owners are booking you on Booking.com"), not an acted customer. The customer's moment can be described or quoted, but the viewer must always know who is talking and who it's for.
-- The hook beat names the owner's loss and makes it plain this is about their website, in the first two seconds. The opening shows the redesign for 0.8 s, then cuts to the old site struck through (FORMATS.md, design 2), so set `data.closeup` with the old-site block and the redesign block that fixes it, and `data.strikeText` if "This version loses the booking." doesn't fit (for trades: "This version loses the job.").
-- 5 or 6 beats: hook, one montage beat for the old site's problems (`focus` as a list of 2 or 3 blocks, with `tags`: one short label per block saying what's wrong, 4 words or so, e.g. "Facilities: dogs not listed"), 2 after beats, end. The montage should start by about 2 s, so keep the hook's spoken line to 5 or 6 words ("Cabin parks... you're losing dog owners.") and put the money line (commission, missed call-outs) in the montage's line. 15 to 20 seconds, about 45 spoken words in total. The render warns past 20.5 s; cut words until it doesn't.
-- End beat: `text` is a short question to the owner ("Is yours losing these?"), `vo` ends with "Link in bio.", `data.cta` is `"bio"`. No separate end card.
+Write the script first, then the on-screen text from it (Graham, 10 Dec 2026). Every video uses one of these concepts; no two videos in a row share one, and use each at most twice a week:
+
+| Concept | Opening line, for example | How it goes |
+|---|---|---|
+| The 11 pm clock | "Eleven-oh-four, Thursday night. Someone's on your motel's website..." | A guest's booking attempt minute by minute until they give up and book on Booking.com; then the same guest on our version, booked in a minute. |
+| The commission receipt | "Sixty bucks. That's what your website just cost you." | Open on a dollar figure (from the fact bank, worked out on screen in words), then where it went, then the money staying with them. |
+| Read it like a guest | "Let's read your guesthouse website... like a guest who can't do stairs." | A deadpan read of the old site's own words with the guest's thought after each ("'Period features.' So, more stairs?"), then ours just answers it. |
+| The email you keep answering | "Every guesthouse gets this email. Every week." | One question that keeps landing in the owner's inbox, then the homepage that answers it before anyone asks. |
+| Hot take | "Stop opening your website with 'Welcome to'." | One opinion stated flat, proved on a before and after. |
+| One fix, ten seconds | "One change. More direct bookings." | Before, after, tap, done in 8 to 10 seconds. No problem list. |
+| This week | "Someone's searching cabins for New Year's right now." | Tied to the calendar (New Year's, school holidays, Australia Day, Easter). |
+
+Queue examples: `queue/examples/concept-*.json`.
+
+Script (`vo`):
+- The speaker is us, Pryce, talking to the owner. The guest's moment can be told or quoted, never acted. The viewer always knows who's talking and who it's for.
+- The hook opens a question (a time, a number, a quote, an opinion) and says "your website" (or the screen does) within 2 seconds. Name the kind of business in the line or the caption.
+- Talk, don't list. No line is a string of nouns ("A slogan... a number... and weekday hours."). Every line has a person and a verb in it: they tap, they give up, you pay.
+- One turn: a "so", "but" or "same guest, our version" where the story flips.
+- 5 or 6 beats, about 45 spoken words, 15 to 20 seconds. The render warns past 20.5 s; cut words until it doesn't. The before beats can be one montage (`focus` as a list of 2 or 3 blocks with `tags`, one short label each) or separate beats, whichever the concept needs.
+- End on a question the owner can answer, an offer ("Want me to time yours?") or a line that loops to the opening, then "Link in bio." `data.cta` is `"bio"`. No separate end card.
+- Australian, casual ("Yeah... nah."). Direct it with audio tags as FORMATS.md describes: expressive, not over the top.
+- Dollar figures come from the fact bank with a source, and match what's on screen.
+
+On-screen `text`, written after the script is final:
+- Lift it from that beat's spoken line: the key words she says, in the order she says them, with filler dropped ("They hit book... it wants the dates AGAIN. Six steps, no price." becomes "The dates again. No price."). Not full subtitles, never different words. Numbers can be digits ("11:05", "$60"). The render warns about any on-screen word that isn't spoken.
+- Each 2 to 3 word group appears as she says it, so write it in the order of the speech, broken at full stops.
+- 6 words at most per beat, and it must still make sense with the sound off.
+
 - Keep what matters above the bottom fifth of the frame: focus blocks the render doesn't warn about.
-- On-screen `text`: 6 words at most, must make sense with the sound off.
-- Spoken `vo`: short, quick, its own words, never the screen read out. Australian, casual ("Yeah... nah."). Direct it with audio tags as FORMATS.md describes, at the level of the example: expressive, not over the top.
 - `focus` the block the line is about on most before and after beats; `tap` where a visitor would tap.
 - The voice is Emma on Eleven v4 (the code default). Don't set `data.voice` in weekly specs.
 - No "concept", "fictional" or "not a client project" wording anywhere, the same as the carousel.

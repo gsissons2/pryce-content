@@ -110,7 +110,7 @@
   const STORY_CAM = { x0: 540, winTop: 560, winH: 1360, top: 40, focusY: 620, bottomPad: 40 };
   // design 2: captions sit lower (clear of the For You / Following bar), focused blocks land around
   // y 1050 and never below about y 1400, so nothing that matters sits in the bottom fifth (app UI).
-  const STORY_CAM2 = { x0: 540, winTop: 610, winH: 1310, top: 40, focusY: 400, minBottom: 770, safeMaxY: 1400 };
+  const STORY_CAM2 = { x0: 540, winTop: 610, winH: 1310, top: 40, focusY: 400, minBottom: 770, safeMaxY: 1480 };
   let CAM = STORY_CAM;
   // design 2 cold open (payoff first, then a hard cut to the old site) only when the spec asks (data.coldOpen):
   // the outside audit (8 Dec) found the payoff-first open read as the fix before the problem, with no cue
@@ -121,7 +121,7 @@
     return d.beats.map((b, i) => {
       const read = 0.3 + words(b.text) / 3.8;
       // design 2: the last line gets 0.45 s of room after it, so the loop never clips the last word
-      const tail = v2 && i === d.beats.length - 1 ? 0.45 : 0.04;
+      const tail = v2 && i === d.beats.length - 1 ? 0.3 : 0.04;
       const voice = vd[i] != null ? vd[i] + tail : (b.vo ? 0.05 + words(b.vo) / 3.4 + tail : 0);
       const min = b.show === "end" ? (v2 ? 1.2 : 2.4) : b.show === "hook" ? (v2 ? 1.9 : 1.4) : v2 && b.tap && d.payoff ? 2.3 : 1.0;
       const len = b.secs || Math.max(read, voice, min);
@@ -130,6 +130,24 @@
   }
   // ---- round 3 helpers (outside audit 8 Dec: captions, page that acts, variety) ----
   // split a caption into 2 to 3 word groups, breaking at punctuation first; shorter groups go first
+  const normWords = s => (s || "").toLowerCase().replace(/[‘’“”"'.,!?:;…()]/g, " ").split(/\s+/).filter(Boolean);
+  // when each caption word group is said, in seconds from the beat's start: the group's first word
+  // that the voice says, found in order in data.voWords[beat]; null where it can't be found
+  function sayTimes(d) {
+    const W = d.voWords || [];
+    return d.beats.map((b, i) => {
+      const ws = (W[i] || []).map(([w, t]) => [normWords(w).join(" "), t]);
+      if (!ws.length || !b.text) return null;
+      let from = 0;
+      return chunkText(b.text).map(ch => {
+        for (const cw of normWords(ch)) {
+          const k = ws.findIndex(([w], x) => x >= from && w === cw);
+          if (k >= 0) { from = k + 1; return ws[k][1]; }
+        }
+        return null;
+      });
+    });
+  }
   function chunkText(s) {
     const out = [];
     s.split(/(?<=[.?!,:;])\s+/).forEach(part => {
@@ -204,7 +222,7 @@
         #v .scap{position:absolute;left:72px;right:72px;top:210px;opacity:0}
         #v .scap span{display:block;font-size:112px;line-height:.98}
         #v .scap.shook span{font-size:132px;line-height:.94}
-        ${v2 ? `#v .scap{top:240px}
+        ${v2 ? `#v .scap{top:300px}
         #v .scap.shook span{font-size:104px}
         #v #endpill{position:absolute;left:120px;right:120px;top:1130px;z-index:90;opacity:0;background:var(--acc);color:#0B0B0B;border:0;border-radius:26px;padding:30px 36px;display:flex;flex-direction:column;gap:14px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
         #v #endpill .mono{font-size:30px;color:#0B0B0B}
@@ -335,10 +353,14 @@
       // word groups: each one cuts in with a small pop, spread over the beat by word count
       const cks = el.querySelectorAll(".ck"); if (!cks.length) return;
       const wc = [...cks].map(c => c.textContent.split(/\s+/).length), tot = wc.reduce((x, y) => x + y, 0);
-      let cum = 0;
+      // spoken captions: a word group shows when the voice says it (data.voWords), else spread by word count
+      // if any group can't be found in the speech, or the times would hide a group, spread them all
+      const prop = wc.map((_, j) => ka + (kb - ka) * wc.slice(0, j).reduce((x, y) => x + y, 0) / tot);
+      const sayAt = TL.sayAt && TL.sayAt[k];
+      let st = sayAt ? sayAt.map((v, j) => j === 0 ? ka : v == null ? null : ka + v) : null;
+      if (!st || st.length !== cks.length || st.some((v, j) => v == null || (j > 0 && v < st[j - 1] + 0.25)) || st[st.length - 1] > kb - 0.25) st = prop;
       cks.forEach((c, j) => {
-        const s0 = j === 0 ? ka : ka + (kb - ka) * cum / tot; cum += wc[j];
-        const s1 = j === cks.length - 1 ? kb : ka + (kb - ka) * cum / tot;
+        const s0 = st[j], s1 = j === cks.length - 1 ? kb : st[j + 1];
         const on = t >= s0 && t < s1, p = clamp((t - s0) / 0.16);
         c.style.opacity = on ? 1 : 0;
         c.style.transform = `scale(${j === 0 && k === 0 && t < 0.05 ? 1 : 1.08 - 0.08 * ease(p)})`;
@@ -425,7 +447,9 @@
       const po = q("#payoff");
       if (po) {
         const ti = d.beats.findIndex(x => x.tap && x.show === "after"), pa = ti >= 0 ? T[ti][0] + 0.8 : Infinity, pp = ease(clamp((t - pa) / 0.32));
-        po.style.opacity = t >= pa ? (po.classList.contains("po-call") ? pp : 1) : 0;
+        // strict audit round 6: the booking sheet fades out under the end card (its "$63" showed through the URL pill)
+        const ei = d.beats.findIndex(x => x.show === "end"), gone = ei >= 0 ? ease(clamp((t - T[ei][0]) / 0.3)) : 0;
+        po.style.opacity = (t >= pa ? (po.classList.contains("po-call") ? pp : 1) : 0) * (1 - gone);
         if (po.classList.contains("po-sheet")) { po.querySelector(".po-dim").style.opacity = pp; po.querySelector(".po-card").style.transform = `translateY(${(1 - pp) * 60}px) scale(${0.9 + 0.1 * pp})`; po.querySelector(".po-card").style.opacity = pp; }
         else { const sub = po.querySelector(".po-sub"); sub.style.opacity = 0.55 + 0.45 * Math.abs(Math.cos((t - pa) * 2.4)); }
       }
@@ -554,6 +578,7 @@
     }
     if (spec.format === "story-video") {
       TL.focus = storyMeasure(spec.data, checks);
+      TL.sayAt = sayTimes(spec.data);
       if (TL.v2) {
         if (built.duration > 20.5) checks.push({ level: "warn", msg: `Video is ${built.duration.toFixed(1)} s, aim for 15 to 20 s: cut words or merge before beats into one montage beat` });
         // nothing that matters in the bottom fifth: check each focused block's resting position
@@ -567,7 +592,12 @@
       spec.data.beats.forEach((b, i) => {
         if (b.show !== "end" && words(b.text) > 6) checks.push({ level: "warn", msg: `Beat ${i + 1}: on-screen line has ${words(b.text)} words, keep it to 6 or fewer` });
         if (!b.vo) checks.push({ level: "error", msg: `Beat ${i + 1}: no spoken line (vo)` });
-        if (b.vo && b.text && b.vo.toLowerCase().includes(b.text.toLowerCase())) checks.push({ level: "warn", msg: `Beat ${i + 1}: the voiceover reads the screen out, say it differently` });
+        // on-screen words come from the spoken line (Graham, 10 Dec: the screen must match what's said)
+        if (TL.v2 && b.vo && b.text) {
+          const said = new Set(normWords(b.vo.replace(/\[[^\]]*\]/g, " ")));
+          const off = normWords(b.text).filter(w => !said.has(w) && !/[\d$%]/.test(w)); // numbers may be written as digits
+          if (off.length) checks.push({ level: "warn", msg: `Beat ${i + 1}: on-screen words not in the spoken line (${off.join(", ")}): lift the words from the script` });
+        }
       });
     }
     // layout checks on every caption (they exist in the DOM even while hidden)
@@ -605,6 +635,10 @@
     const ring = q("#vcover .vring");
     ring.style.left = `${Math.max(36, c.tx + z * (f.x - f.w / 2) - 16)}px`; ring.style.top = `${CAM.winTop + c.ty + z * (f.y - f.h / 2) - 16}px`;
     ring.style.width = `${Math.min(1080 - 72, z * f.w + 32)}px`; ring.style.height = `${Math.min(330, z * f.h + 32)}px`;
+    // data.coverRing {y, h}: ring a band of a tall block (y = fraction down the block, h = screen px), e.g. the stairs in a hero photo
+    const cr = TL.spec.data.coverRing;
+    if (cr && cr.hide) ring.style.display = "none";
+    else if (cr) { ring.style.top = `${CAM.winTop + c.ty + z * (f.y - f.h / 2 + f.h * (cr.y || 0)) - 16}px`; ring.style.height = `${Math.min(420, z * (cr.h || 120) + 32)}px`; }
     q("#vcover").style.display = "block";
     return true;
   }
@@ -617,7 +651,9 @@
       poseStory(t);
       const vc = document.querySelector("#vcover");
       if (vc) vc.style.display = "none";
-      if (TL.v2 && TL.spec.data.coverOpen !== false && TL.T && t < TL.T[0][1]) coverOverlay(t / TL.T[0][1]);
+      const ch = TL.spec.data.coverHold, cEnd = TL.T ? (ch ? Math.min(ch, TL.T[0][1]) : TL.T[0][1]) : 0;
+      // data.coverHold (s): show the bold cover for just the first moment, then cut to the page (strict audit round 4)
+      if (TL.v2 && TL.spec.data.coverOpen !== false && TL.T && t < cEnd) coverOverlay(t / cEnd);
     }
     else poseStat(t);
   };

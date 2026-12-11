@@ -142,7 +142,7 @@
 
     roomCards: (p, t) => wrap(p, "roomCards", "display:flex;flex-direction:column;gap:12px;width:100%",
       `<div class="row" style="justify-content:space-between;align-items:flex-end;padding:0 4px"><span style="${f(400, 24, 1, t.display, `color:${t.ink}`)}">${esc(p.title)}</span><span style="${f(500, 14, 1, "'DM Sans'", `color:${t.accent};text-decoration:underline`)}">${esc(p.link)}</span></div>
-       <div class="row" style="gap:10px;align-items:flex-start">${p.rooms.map(r => `<div style="flex:1;display:flex;flex-direction:column;gap:8px"><div style="height:120px;border-radius:12px;background:${PHOTO(r.photo)} center/cover"></div><div class="row" style="justify-content:space-between;padding:0 2px"><span style="${f(600, 15, 1, "'DM Sans'", `color:${t.ink}`)}">${esc(r.name)}</span><span style="${f(400, 14, 1, "'DM Sans'", `color:${t.muted}`)}">${esc(r.price)}</span></div></div>`).join("")}</div>`),
+       <div class="row" style="gap:10px;align-items:flex-start">${p.rooms.map(r => `<div style="flex:1;display:flex;flex-direction:column;gap:8px"><div style="height:120px;border-radius:12px;background:${PHOTO(r.photo)} ${r.pos || "center"}/cover"></div><div class="row" style="justify-content:space-between;padding:0 2px"><span style="${f(600, 15, 1, "'DM Sans'", `color:${t.ink}`)}">${esc(r.name)}</span><span style="${f(400, 14, 1, "'DM Sans'", `color:${t.muted}`)}">${esc(r.price)}</span></div></div>`).join("")}</div>`),
 
 
     // Big full-bleed photo with the headline set over it, the way real small-business sites lead now

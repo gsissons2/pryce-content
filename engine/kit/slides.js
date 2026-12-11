@@ -43,7 +43,9 @@
   const pick = (items, k) => items[Math.min(Math.max(k || 0, 0), items.length - 1)];
   function closeup(d) {
     const c = d.closeup || {};
-    return { b: pick(d.before.items, c.before), a: pick(d.after.items, c.after), title: c.title };
+    const b = pick(d.before.items, c.before), a = pick(d.after.items, c.after);
+    // closeup.beforeTitle/afterTitle relabel the cards when beforeMark/afterMark crop a different block
+    return { b: c.beforeTitle ? { ...b, title: c.beforeTitle } : b, a: c.afterTitle ? { ...a, title: c.afterTitle } : a, title: c.title };
   }
   // with a share line (design 2 redesign decks), the share ask is the headline and the booking line drops
   // to the sub: people who won't buy can still send it on, and the box keeps the booking route
@@ -64,13 +66,14 @@
     const bg = COVER_BGS.includes(c.bg) ? c.bg : (layout === "type" ? "blue" : "ink");
     if (c.layout && !COVER_LAYOUTS.includes(c.layout)) (window.__checks || []).push({ level: "error", msg: `Unknown cover layout "${c.layout}" (use ${COVER_LAYOUTS.join(", ")})` });
     if (c.bg && !COVER_BGS.includes(c.bg)) (window.__checks || []).push({ level: "error", msg: `Unknown cover bg "${c.bg}" (use ${COVER_BGS.join(", ")})` });
-    return { layout, bg, mark: c.mark || closeup(d).b.mark, amark: c.afterMark || closeup(d).a.mark };
+    return { layout, bg, mark: c.mark || closeup(d).b.mark, amark: c.afterMark || closeup(d).a.mark, sub: !!c.sub };
   }
   function coverV2(d, total) {
     const cv = coverOf(d), bgc = cv.bg === "blue" ? "band" : cv.bg === "ink" ? "" : cv.bg;
-    const hook = (extra, sub = true) => `<div class="hook2 ${extra}"><div class="rbanner"><span class="is it">Website redesign</span><span class="mono">Before → After</span></div><h1 class="bs" data-max-lines="${extra === "big" ? 4 : 3}">${keep(d.hook)}</h1>${sub && d.hookSub ? `<p class="sub" data-max-lines="2">${esc(d.hookSub)}</p>` : ""}</div>`;
+    // strict audit round 7: data.banner false drops the "Website redesign" pill so the reader (in the hook) leads the cover
+    const hook = (extra, sub = true) => `<div class="hook2 ${extra}">${d.banner === false ? "" : `<div class="rbanner"><span class="is it">Website redesign</span><span class="mono">${esc(d.bannerSub || "How we’d fix it")}</span></div>`}<h1 class="bs" data-max-lines="${extra === "big" || d.banner === false ? 4 : 3}">${keep(d.hook)}</h1>${sub && d.hookSub ? `<p class="sub" data-max-lines="2">${esc(d.hookSub)}</p>` : ""}</div>`;
     const open = `<div class="${cls(`start cover-${cv.layout} ${bgc}`.trim())}">${head(1, total)}`;
-    if (cv.layout === "pair") return open + hook("", false) +
+    if (cv.layout === "pair") return open + hook(cv.sub ? "withsub" : "", !!cv.sub) +
       `<div class="pair"><div class="p b"><span class="chip b">${esc(d.beforeLabel || "The usual homepage")}</span>${phone("ph0", d.before.screen, 1.12)}</div><div class="p a"><span class="chip a">Redesign</span>${phone("ph1", d.after.screen, 1.12)}</div></div></div>`;
     if (cv.layout === "crop") return open +
       `<div class="covcrop"><span class="chip b">${esc(d.beforeLabel || "The usual homepage")}</span><div class="crop" id="cvc" style="--tone:var(--warn)"></div></div>` + hook("low") + `</div>`;
@@ -99,12 +102,16 @@
         </div>${foot(d.footLabel || "Website redesign", "Swipe →")}</div>`;
     }
     if (i === 5 && d.money) {
-      const m = d.money;
-      return `<div class="${cls()}">${head(5, total)}<div class="mid" style="display:flex;flex-direction:column;gap:44px;justify-content:center;align-items:stretch;width:100%">
-        <div style="display:flex;flex-direction:column;gap:22px"><span class="kick mono" style="font-size:32px">${esc(m.kicker || "")}</span><h2 class="is" data-max-lines="2" style="font-size:88px;line-height:1">${dotted(m.title)}</h2></div>
-        <div style="display:flex;flex-direction:column;gap:22px">${m.rows.map(r => `<div style="display:flex;justify-content:space-between;align-items:center;gap:30px;padding:34px 40px;border-radius:28px;${r.good ? "background:var(--acc);color:#0B0B0B" : "background:rgba(255,255,255,.06);color:var(--fg)"}">
+      const m = d.money, sv = m.survey;
+      // real proof (engine/scan.py): a counted survey of real local homepages, numbers from assets/proof/scan-*/result.json
+      const survey = sv ? `<div style="display:flex;flex-direction:column;gap:18px;padding:36px 40px;border-radius:28px;background:#F5B841;color:#0B0B0B">
+          <span class="bs" style="font-size:150px;line-height:.85;white-space:nowrap">${esc(sv.value)}</span>
+          <div style="display:flex;flex-direction:column;gap:8px;min-width:0"><span data-max-lines="3" style="font:600 36px/1.2 Geist,system-ui,sans-serif">${esc(sv.body)}</span><span data-max-lines="1" style="font:400 22px/1.3 Geist,system-ui,sans-serif;opacity:.7">${esc(sv.foot || "")}</span></div></div>` : "";
+      return `<div class="${cls()}">${head(5, total)}<div class="mid" style="display:flex;flex-direction:column;gap:${sv ? 30 : 44}px;justify-content:center;align-items:stretch;width:100%">
+        ${survey}<div style="display:flex;flex-direction:column;gap:22px"><span class="kick mono" style="font-size:32px">${esc(m.kicker || "")}</span>${m.title ? `<h2 class="is" data-max-lines="2" style="font-size:${sv ? 68 : 88}px;line-height:1">${dotted(m.title)}</h2>` : ""}</div>
+        <div style="display:flex;flex-direction:column;gap:22px">${m.rows.map(r => `<div style="display:flex;justify-content:space-between;align-items:center;gap:30px;padding:${sv ? "22px 36px" : "34px 40px"};border-radius:28px;${r.good ? "background:var(--acc);color:#0B0B0B" : "background:rgba(255,255,255,.06);color:var(--fg)"}">
           <div style="display:flex;flex-direction:column;gap:10px"><span style="font:600 38px/1.1 Geist,system-ui,sans-serif">${esc(r.label)}</span><span style="font:400 28px/1.3 Geist,system-ui,sans-serif;opacity:.75">${esc(r.note || "")}</span></div>
-          <span class="bs" style="font-size:120px;line-height:.9;white-space:nowrap">${esc(r.value)}</span></div>`).join("")}</div>
+          <span class="bs" style="font-size:${sv ? 96 : 120}px;line-height:.9;white-space:nowrap">${esc(r.value)}</span></div>`).join("")}</div>
         ${m.foot ? `<p style="font:400 32px/1.35 Geist,system-ui,sans-serif;color:var(--soft);margin:0">${esc(m.foot)}</p>` : ""}</div>${foot(d.footLabel || "Website redesign", "Swipe →")}</div>`;
     }
     if (i === 5) return `<div class="${cls()}">${head(5, total)}<div class="sbs">
@@ -243,7 +250,7 @@
         if (!isV2(spec) || i !== 2) return {};
         const c = closeup(d);
         const cc = d.closeup || {};
-        return { cb: { screen: "before", mark: c.b.mark, clip: cc.beforeClip }, ca: { screen: "after", mark: c.a.mark, clip: cc.afterClip } };
+        return { cb: { screen: "before", mark: cc.beforeMark || c.b.mark, clip: cc.beforeClip }, ca: { screen: "after", mark: cc.afterMark || c.a.mark, clip: cc.afterClip } };
       },
       needsLabel: false
     }
@@ -260,12 +267,23 @@
       ${d.facts ? `<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px">${d.facts.map(f => `<div style="display:flex;flex-direction:column;gap:12px;padding-top:24px;border-top:1px solid var(--rule)"><span class="mono" style="font-size:22px;letter-spacing:.16em;color:var(--dim)">${esc(f.label)}</span><span data-max-lines="3" style="font-size:38px;line-height:1.25;color:var(--soft)">${esc(f.value)}</span></div>`).join("")}</div>` : ""}
       ${d.body ? `<p data-max-lines="4" style="font-size:40px;line-height:1.3;color:var(--soft);text-wrap:pretty">${esc(d.body)}</p>` : ""}</div>`,
     bars: d => {
-      const max = d.max || Math.max(...d.bars.map(b => b.value)) * 1.08;
+      const max = d.max || Math.max(...d.bars.map(b => b.value)) * 1.08, tight = d.bars.length > 5, bh = tight ? 34 : 56;
       const mk = d.marker ? `<span style="position:absolute;left:${(d.marker.value / max * 100).toFixed(1)}%;top:-10px;bottom:-10px;border-left:3px dashed var(--fg);z-index:1"></span>` : "";
-      return `<div style="display:flex;flex-direction:column;gap:64px"><div style="display:flex;flex-direction:column;gap:24px"><span class="kick mono" style="font-size:26px">${esc(d.kicker)}</span><h2 class="is" data-max-lines="3" style="font-size:84px;line-height:1;letter-spacing:-.035em">${esc(d.title)}</h2></div>
-      <div style="position:relative;display:flex;flex-direction:column;gap:44px">${d.bars.map(b => `<div style="display:flex;flex-direction:column;gap:14px"><div class="mono" style="display:flex;justify-content:space-between;font-size:28px;font-weight:600;letter-spacing:.06em;text-transform:none"><span>${esc(b.label)}</span><span style="color:${b.highlight ? "var(--acc)" : "var(--fg)"}">${esc(b.display ?? b.value + (d.unit || ""))}</span></div>
-        <div style="position:relative;height:56px;width:100%;background:rgba(244,241,234,.06)">${mk}<div data-anim="grow" style="height:56px;width:${Math.min(100, b.value / max * 100).toFixed(1)}%;background:${b.highlight ? "var(--acc)" : "var(--soft)"}"></div></div></div>`).join("")}
+      return `<div style="display:flex;flex-direction:column;gap:${tight ? 44 : 64}px"><div style="display:flex;flex-direction:column;gap:24px"><span class="kick mono" style="font-size:26px">${esc(d.kicker)}</span><h2 class="is" data-max-lines="3" style="font-size:${tight ? 72 : 84}px;line-height:1;letter-spacing:-.035em">${esc(d.title)}</h2></div>
+      <div style="position:relative;display:flex;flex-direction:column;gap:${tight ? 22 : 44}px">${d.bars.map(b => `<div style="display:flex;flex-direction:column;gap:${tight ? 8 : 14}px"><div class="mono" style="display:flex;justify-content:space-between;font-size:28px;font-weight:600;letter-spacing:.06em;text-transform:none"><span>${esc(b.label)}</span><span style="color:${b.highlight ? "var(--acc)" : "var(--fg)"}">${esc(b.display ?? b.value + (d.unit || ""))}</span></div>
+        <div style="position:relative;height:${bh}px;width:100%;background:rgba(244,241,234,.06)">${mk}<div data-anim="grow" style="height:${bh}px;width:${Math.min(100, b.value / max * 100).toFixed(1)}%;background:${b.highlight ? "var(--acc)" : "var(--soft)"}"></div></div></div>`).join("")}
       ${d.marker ? `<div style="display:flex;align-items:center;gap:20px;padding-top:8px"><span style="width:56px;flex:none;border-top:3px dashed var(--fg)"></span><span data-max-lines="2" style="font-size:32px;line-height:1.3;color:var(--soft)">${esc(d.marker.note)}</span></div>` : ""}</div></div>`;
+    },
+    // real proof: one real Lighthouse run on a real homepage (engine/proof.py). The page shows only as a grey
+    // mosaic and is never named; the numbers come straight from assets/proof/<slug>/result.json
+    proofcard: d => {
+      const src = (window.ASSET_ROOT || "../../assets/photos/") + "../proof/" + d.proof + "/final.jpg";
+      const col = d.score < 50 ? "#D6453D" : d.score < 90 ? "#F5B841" : "#3DAA6A";
+      return `<div style="display:flex;flex-direction:column;gap:48px"><div style="display:flex;flex-direction:column;gap:22px"><span class="kick mono" style="font-size:26px">${esc(d.kicker)}</span><h2 class="is" data-max-lines="3" style="font-size:${Math.round((d.size || 72) * 1.12)}px;line-height:1.02;letter-spacing:-.035em">${esc(d.title)}</h2></div>
+      <div style="display:flex;gap:56px;align-items:center"><div style="flex:none;width:300px;aspect-ratio:9/17;border-radius:40px;border:10px solid #1d1d1d;box-shadow:0 0 0 2px rgba(244,241,234,.25);background:#ddd url('${src}') top/cover"></div>
+      <div style="display:flex;flex-direction:column;gap:30px;min-width:0"><div style="display:flex;align-items:center;gap:24px"><span class="bs" style="font-size:190px;line-height:.85;color:${col}">${esc(d.score)}</span><span class="mono" style="font-size:26px;line-height:1.3;text-transform:none;color:var(--soft)">out of 100<br>Google’s phone test</span></div>
+      ${d.rows.map(r => `<div style="display:flex;justify-content:space-between;gap:20px;padding-top:18px;border-top:1px solid var(--rule)"><span style="font-size:32px;color:var(--soft)">${esc(r.label)}</span><span style="font-size:32px;font-weight:600">${esc(r.value)}</span></div>`).join("")}</div></div>
+      ${d.body ? `<p data-max-lines="3" style="font-size:28px;line-height:1.35;color:var(--dim)">${esc(d.body)}</p>` : ""}</div>`;
     },
     percent: d => {
       const total = d.dots || 20, on = Math.round((parseFloat(d.value) / 100) * total);
@@ -305,6 +323,20 @@
   // Big Shoulders is condensed: the same hook needs about a third more size to carry the same weight as before
   const bsPx = px => Math.round(px * 1.32);
   const hookPx = t => { const n = String(t).length; return n <= 22 ? 128 : n <= 34 ? 112 : n <= 48 ? 96 : 84; };
+  // Google's own PageSpeed bands as a dial: 0-49 poor (red), 50-89 needs improvement (amber), 90-100 good (green), needle at the value
+  function gaugeSvg(g) {
+    const R = 250, cx = 300, cy = 290, pt = (v, r = R) => { const a = Math.PI * (1 - v / 100); return [cx + r * Math.cos(a), cy - r * Math.sin(a)]; };
+    const arc = (a, b, col) => { const [x1, y1] = pt(a), [x2, y2] = pt(b); return `<path d="M${x1.toFixed(1)} ${y1.toFixed(1)} A${R} ${R} 0 0 1 ${x2.toFixed(1)} ${y2.toFixed(1)}" stroke="${col}" stroke-width="48" fill="none"/>`; };
+    const [nx, ny] = pt(g.needle != null ? g.needle : g.value, R - 70), [mx, my] = pt(g.mark || 90, R + 70);
+    // strict audit round 7: the number sits under the pivot in its band's colour (64 printed over the red arc read as "failing")
+    const v = parseFloat(g.value), col = isNaN(v) ? "currentColor" : v < 50 ? "#C2382F" : v < 90 ? "#B7790A" : "#2E8B57";
+    const under = g.under !== false;
+    return `<div style="position:relative;width:600px;height:${under ? 440 : 320}px;flex:none;zoom:${g.zoom || 1}"><svg width="600" height="320" viewBox="0 0 600 320" style="position:absolute;inset:0;overflow:visible">${arc(0, 49.4, "#D6453D")}${arc(50.6, 89.4, "#F5B841")}${arc(90.6, 100, "#3DAA6A")}
+      <line x1="${cx}" y1="${cy}" x2="${nx.toFixed(1)}" y2="${ny.toFixed(1)}" stroke="currentColor" stroke-width="9" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="15" fill="currentColor"/></svg>
+      <span style="position:absolute;left:${cx + R - 125}px;top:${cy + 22}px;width:150px;text-align:right;font:600 24px/1 Geist,sans-serif">${esc(g.markLabel || "Good: 90+")}</span>
+      ${under ? `<span class="bs" style="position:absolute;left:0;right:0;top:${cy + 26}px;text-align:center;font-size:120px;line-height:1;color:${col}">${esc(g.value)}</span>`
+        : `<span class="bs" style="position:absolute;left:${cx - 185}px;top:${cy - 128}px;font-size:120px;line-height:1;color:${col}">${esc(g.value)}</span>`}</div>`;
+  }
   function statV2(d, i) {
     const off = statCover(d) ? 1 : 0, total = d.slides.length + off;
     const cbg = (d.cover || {}).bg || "blue";
@@ -320,8 +352,9 @@
       ${foot(d.footer || "", "Swipe →")}</div>`;
     if (off && i === 1) return `<div class="${cls(cbg === "blue" ? "band" : cbg === "ink" ? "" : cbg)}">${head(1, total)}
       <div style="display:flex;flex-direction:column;gap:44px"><span class="kick mono" style="font-size:26px">${esc(d.coverKicker || "From our study")}</span>
+      ${d.coverGauge ? gaugeSvg(d.coverGauge) : ""}
       ${d.coverStat ? `<div style="display:flex;flex-direction:column;gap:40px"><span class="bs" data-max-lines="1" style="font-size:${big(d.coverStat.value, 230)}px;line-height:.85;letter-spacing:-.05em;white-space:nowrap">${esc(d.coverStat.value)}</span><span class="mono" data-max-lines="2" style="font-size:26px;letter-spacing:.12em;line-height:1.3;color:var(--soft)">${esc(d.coverStat.label || "")}</span></div>` : ""}
-      <h1 class="bs" data-max-lines="5" style="font-size:${bsPx(d.coverStat ? Math.min(hookPx(d.hook), 84) : hookPx(d.hook))}px;line-height:.92;letter-spacing:-.05em">${keep(d.hook)}</h1>
+      <h1 class="bs" data-max-lines="5" style="font-size:${bsPx(d.coverStat || d.coverGauge ? Math.min(hookPx(d.hook), 84) : hookPx(d.hook))}px;line-height:.92;letter-spacing:-.05em">${keep(d.hook)}</h1>
       ${d.hookSub ? `<p data-max-lines="3" style="font-size:40px;line-height:1.28;color:var(--soft);max-width:880px;text-wrap:pretty">${esc(d.hookSub)}</p>` : ""}</div>
       ${foot(d.footer || "", "Swipe →")}</div>`;
     const n = i - off, sl = d.slides[n - 1], last = i === total;
@@ -330,7 +363,10 @@
     const isBand = k => (off && k === 0) || (k + 1 - off === firstStmt && firstStmt > 0);
     if (sl.type === "cta") {
       const c = typeof sl.cta === "object" ? sl.cta : CTA[sl.cta || "review"];
-      const html = ctaSlide(c, i, total, sl.foot || d.footer || "");
+      // strict audit round 6: the stat CTA shows the free thing (a phone recording with your score), not an empty field
+      const rec = c.dm && c.gauge ? `<div class="recx" style="display:flex;gap:36px;align-items:center">${gaugeSvg({ zoom: 0.62, markLabel: "\u00a0", under: false, ...c.gauge })}
+        <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:20px;font:500 32px/1.25 Geist,system-ui,sans-serif"><li><span style="display:inline-block;background:#E5484D;color:#fff;font:600 26px/1 Geist,system-ui,sans-serif;padding:12px 18px;border-radius:12px">● REC 1:52</span></li>${(c.gets || []).map(g => `<li style="display:flex;gap:14px"><span style="opacity:.55">→</span><span>${esc(g)}</span></li>`).join("")}</ul></div>` : "";
+      const html = ctaSlide(c, i, total, sl.foot || d.footer || "", null, "dm", rec);
       return isBand(i - 2) ? html.replace('slide v2 band', 'slide v2') : html;
     }
     let body;
