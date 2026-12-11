@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-17-ten-seconds",
+ "format": "stat-carousel",
+ "design": 2,
+ "schedule": {
+  "instagram": "2026-12-17T19:00:00+11:00",
+  "tiktok": "2026-12-17T19:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Nearly 1 in 3 small-business websites took over 10 seconds to show up on a phone.\n\nI ran Google’s lab test (a simulated mid-range phone on a slow connection) on 12,621 Australian small-business websites. 32.2% took more than 10 seconds to show their main content. 74.3% took more than 4. Google’s own mark for ‘good’ is 2.5 seconds.\n\nBy sector, the typical hospitality site took 7.5 seconds and the typical trades site 6.6. That’s a guest waiting on your Book button, or someone with a leak waiting on your phone number.\n\nWhat’s yours? Comment SPEED and I’ll send you your score, a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free.\n\n#smallbusinessowner #hospitalitymarketing #tradiebusiness #accommodationmarketing #australianbusiness",
+  "tiktok": "Nearly 1 in 3 small-business websites took over 10 seconds to show up on a phone. That’s Google’s lab test. What’s yours? Comment SPEED. #smallbusinessowner #hospitalitymarketing #tradiebusiness"
+ },
+ "alt": [
+  "From our study. Nearly 1 in 3 sites: over 10 seconds to show on a phone. 32.2% of 12,621 Australian small-business sites, Google’s lab test.",
+  "Ten seconds in. Still loading. A phone screen still loading at 10 seconds. In Google’s lab test, 4,062 of 12,621 sites took over 10 seconds to show their main content on a phone.",
+  "Median time to show the main content, by sector, lower is better. Retail 8.9 seconds, real estate 7.7, hospitality 7.5 (highlighted), education 7.1, health 7.0, fitness and wellness 6.9, trades 6.6 (highlighted), professional services 6.4. Google’s ‘good’ mark is 2.5 seconds. Hospitality and trades are highlighted because they are who we build for.",
+  "74.3% of sites took over 4 seconds to show their main content. A grid of 100 squares with 74 filled.",
+  "What’s yours? Comment SPEED and I’ll send you your score, a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free."
+ ],
+ "sources": [
+  "Pryce Digital Lighthouse study 2026, 12,621 Australian small-business sites (prycedigital.com/research)",
+  "page_weight.lcp_gt_10s_pct 32.2 (n 4,062), lcp_gt_4s_pct 74.3; by_sector median_lcp_ms for retail/ecommerce, real estate, hospitality, education, health, fitness/wellness, trades, professional services, data/lighthouse-2026.json"
+ ],
+ "data": {
+  "hook": "Nearly 1 in 3 sites: over 10 seconds to show on a phone.",
+  "footer": "Google’s lab test · 12,621 AU sites · May–Sep 2026",
+  "coverKicker": "From our study of 12,621 Australian small-business websites",
+  "coverStat": {
+   "value": "10 s+",
+   "label": "32.2% took over 10 seconds to show their main content in Google’s lab test"
+  },
+  "cover": {
+   "layout": "type",
+   "bg": "amber"
+  },
+  "slides": [
+   {
+    "type": "loading",
+    "title": "Ten seconds in. Still loading.",
+    "body": "In Google’s lab test, 4,062 of 12,621 sites took over 10 seconds to show their main content on a phone.",
+    "button": "Book now",
+    "status": "Still loading · 10 s"
+   },
+   {
+    "type": "bars",
+    "kicker": "Median time to show the main content · lower is better",
+    "title": "Hospitality: 7.5 seconds.",
+    "unit": " s",
+    "max": 10,
+    "bars": [
+     {
+      "label": "Retail",
+      "value": 8.9
+     },
+     {
+      "label": "Real estate",
+      "value": 7.7
+     },
+     {
+      "label": "Hospitality",
+      "value": 7.5,
+      "highlight": true
+     },
+     {
+      "label": "Education",
+      "value": 7.1
+     },
+     {
+      "label": "Health",
+      "value": 7.0
+     },
+     {
+      "label": "Fitness and wellness",
+      "value": 6.9
+     },
+     {
+      "label": "Trades",
+      "value": 6.6,
+      "highlight": true
+     },
+     {
+      "label": "Professional services",
+      "value": 6.4
+     }
+    ],
+    "marker": {
+     "value": 2.5,
+     "note": "Google’s ‘good’ mark is 2.5 seconds. No sector’s typical site comes close."
+    },
+    "foot": "Highlighted: the two sectors we build for · Google’s lab test"
+   },
+   {
+    "type": "percent",
+    "kicker": "12,621 sites, Google’s lab test",
+    "value": "74.3%",
+    "body": "of sites took over 4 seconds to show their main content. Google calls that slow.",
+    "foot": "Simulated mid-range phone, slow connection"
+   },
+   {
+    "type": "cta",
+    "foot": "Free · no obligation",
+    "cta": {
+     "dm": true,
+     "kicker": "What’s yours?",
+     "headline": "Comment SPEED.",
+     "sub": "I’ll send you your score, a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free.",
+     "gets": [
+      "Your site, loading on a phone",
+      "Where a customer gives up",
+      "The first thing I’d fix"
+     ],
+     "gauge": {
+      "value": "?",
+      "needle": 50
+     }
+    }
+   }
+  ]
+ },
+ "published": {}
+}

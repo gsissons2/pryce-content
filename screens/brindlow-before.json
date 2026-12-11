@@ -1,0 +1,92 @@
+{
+ "business": "Brindlow Bathrooms",
+ "state": "before",
+ "theme": {
+  "bg": "#FFFFFF",
+  "ink": "#1B1B1B",
+  "muted": "#666666",
+  "accent": "#2A7F86",
+  "line": "#E3E3E3",
+  "display": "Montserrat"
+ },
+ "blocks": [
+  {
+   "type": "status",
+   "color": "#111111"
+  },
+  {
+   "type": "header",
+   "id": "header",
+   "height": 62,
+   "padX": 16,
+   "border": "#E3E3E3",
+   "burgerColor": "#333333",
+   "logoParts": [
+    {
+     "text": "BRINDLOW",
+     "w": 800,
+     "size": 18,
+     "fam": "Montserrat",
+     "ls": 0.08,
+     "color": "#1B1B1B"
+    },
+    {
+     "text": "BATHROOM RENOVATIONS",
+     "w": 400,
+     "size": 9,
+     "fam": "Montserrat",
+     "ls": 0.22,
+     "color": "#7A7A7A"
+    }
+   ]
+  },
+  {
+   "type": "stockHero",
+   "id": "stock-hero",
+   "height": 270,
+   "photo": "trades/hot-tap.jpg",
+   "overlay": "rgba(18,40,44,0.46)",
+   "title": "Quality bathroom renovations",
+   "sub": "Excellence in every detail",
+   "button": "OUR SERVICES",
+   "buttonBg": "#2A7F86"
+  },
+  {
+   "type": "group",
+   "id": "pride",
+   "padding": "20px 22px 18px",
+   "gap": 8,
+   "blocks": [
+    {
+     "type": "h1",
+     "text": "Why choose us?",
+     "size": 20,
+     "weight": 700,
+     "font": "Montserrat",
+     "ls": 0
+    },
+    {
+     "type": "para",
+     "text": "We pride ourselves on quality workmanship and attention to detail on every project, big or small.",
+     "size": 13.5,
+     "font": "'Open Sans'"
+    }
+   ]
+  },
+  {
+   "type": "igLoading",
+   "id": "ig",
+   "title": "Follow our latest projects",
+   "sub": "Loading Instagram feed…"
+  }
+ ],
+ "browser": {
+  "url": "brindlowbathrooms.com.au",
+  "tone": "light"
+ },
+ "clutter": [
+  "cookie",
+  "chat"
+ ],
+ "chatColor": "#2A7F86"
+}

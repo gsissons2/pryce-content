@@ -1,0 +1,92 @@
+{
+ "business": "Tanglefern Cottages",
+ "state": "before",
+ "theme": {
+  "bg": "#FFFFFF",
+  "ink": "#2B2B2B",
+  "muted": "#777777",
+  "accent": "#4E6B3A",
+  "line": "#E2E2E2",
+  "display": "'Playfair Display'"
+ },
+ "blocks": [
+  {
+   "type": "photoOverlay",
+   "id": "slider",
+   "height": 500,
+   "photo": "cand-au/cottage-green.jpg",
+   "pos": "center",
+   "shade": "rgba(10,20,12,0.40)",
+   "blocks": [
+    {
+     "type": "status",
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "header",
+     "height": 56,
+     "logo": "Tanglefern Cottages",
+     "logoFont": "'Playfair Display'",
+     "logoItalic": true,
+     "logoSize": 22,
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "spacer"
+    },
+    {
+     "type": "sliderCaption",
+     "id": "welcome",
+     "kicker": "WELCOME TO",
+     "title": "Tanglefern",
+     "tag": "Luxury cottage accommodation"
+    },
+    {
+     "type": "spacer"
+    },
+    {
+     "type": "sliderControls",
+     "id": "controls",
+     "dots": 5,
+     "active": 0
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "id": "about",
+   "padding": "24px 24px 0",
+   "gap": 10,
+   "blocks": [
+    {
+     "type": "h1",
+     "text": "About Us",
+     "size": 24,
+     "weight": 400,
+     "font": "'Playfair Display'",
+     "ls": 0
+    },
+    {
+     "type": "group",
+     "id": "nestled",
+     "padding": "0 20px 0 0",
+     "blocks": [
+      {
+       "type": "para",
+       "text": "Nestled in the heart of the Otway Ranges, Tanglefern offers a unique escape from the hustle and bustle of everyday life. Our cottages have been lovingly appointed to ensure your stay is one to remember.",
+       "size": 14,
+       "font": "'Open Sans'"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "browser": {
+  "url": "tanglefern.com.au",
+  "tone": "light"
+ },
+ "clutter": [
+  "cookie"
+ ]
+}

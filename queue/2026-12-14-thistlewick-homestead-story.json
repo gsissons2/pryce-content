@@ -1,0 +1,94 @@
+{
+ "id": "2026-12-14-thistlewick-homestead-story",
+ "format": "story-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-14T12:30:00+11:00",
+  "tiktok": "2026-12-14T12:45:00+11:00",
+  "youtube": "2026-12-14T18:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "B&B owners: how long does your website take to say yes to a guest? I timed a typical B&B homepage against a rebuilt one.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "tiktok": "B&B owners: how long does your website take to say yes to a guest? #bnbowner #guesthouseowner #accommodationmarketing",
+  "youtube": {
+   "title": "B&B owners: your enquiry form is losing tonight’s booking",
+   "description": "A typical B&B homepage with a booking enquiry form, rebuilt so a guest can see free dates and the price and book on the spot. Free homepage review: prycedigital.com/book"
+  }
+ },
+ "alt": [],
+ "data": {
+  "business": "Thistlewick Homestead",
+  "before": {
+   "screen": "screens/thistlewick-before.json"
+  },
+  "after": {
+   "screen": "screens/thistlewick-after.json"
+  },
+  "cta": "bio",
+  "beats": [
+   {
+    "show": "hook",
+    "text": "10:40. Your B&B’s website.",
+    "vo": "[curious] Ten-forty, Sunday night. Someone’s on your B&B’s website."
+   },
+   {
+    "show": "before",
+    "focus": [
+     "form",
+     "reply"
+    ],
+    "tags": [
+     "Booking: an enquiry form",
+     "Reply: 24 to 48 hours"
+    ],
+    "tagPos": [
+     "above",
+     null
+    ],
+    "text": "An enquiry form. Booking.com says yes.",
+    "vo": "[dry] You hand them an enquiry form. Booking.com says yes TONIGHT."
+   },
+   {
+    "show": "after",
+    "focus": "free",
+    "text": "Same guest. Our version.",
+    "vo": "[upbeat] Same guest, our version:"
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "tap": "book",
+    "text": "Dates free. Booked by 10:41.",
+    "vo": "[pleased] dates free, booked by ten forty-one."
+   },
+   {
+    "show": "end",
+    "text": "Want me to time yours?",
+    "vo": "[warm] Want me to time yours? Link in bio."
+   }
+  ],
+  "closeup": {
+   "before": "reply",
+   "after": "free"
+  },
+  "cover": {
+   "bg": "ink",
+   "text": "B&B owners: 10:40 pm. Your enquiry form can’t say yes."
+  },
+  "transition": "swipe",
+  "payoff": {
+   "kind": "booked",
+   "title": "Booking confirmed",
+   "sub": "Verandah Room · Fri 15 to Sun 17 Jan · $400, booked direct"
+  },
+  "look": {
+   "before": "Before",
+   "after": "Our version",
+   "bar": "none",
+   "barText": "Before / after",
+   "pill": "line"
+  }
+ },
+ "published": {}
+}

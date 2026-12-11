@@ -1,0 +1,148 @@
+{
+ "id": "2026-12-16-kelpwater-caravan-park",
+ "format": "redesign-carousel",
+ "design": 2,
+ "markStyle": "numbers",
+ "schedule": {
+  "instagram": "2026-12-16T19:00:00+11:00",
+  "tiktok": "2026-12-16T19:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Caravan parks: your January rates are a PDF.\n\nSchool holidays start this week, and parents are booking January on a phone, at night, once the kids are in bed. A typical caravan park homepage hands them a tariff PDF to pinch and zoom, a booking form to print, and office hours of 9 to 5. So they book the park down the road that takes a booking online.\n\nOn 9 Dec I checked 33 independent Gippsland cabin and caravan park homepages: 26 show no price.\n\nThe redesign puts January’s rates on the page, shows what’s still free for the dates, and books the site with one button. Nothing to download, nothing to print.\n\nIs your January still a PDF? Comment AUDIT and I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English.\n\n#caravanparkowner #holidayparkowner #tourismbusiness #accommodationmarketing #smallbusinessowner",
+  "tiktok": "Caravan parks: your January rates are a PDF. Parents are booking school holidays on a phone tonight. Comment AUDIT for a free homepage review. #caravanparkowner #holidayparkowner #tourismbusiness"
+ },
+ "alt": [
+  "Website redesign, for caravan park owners. Your January rates are a PDF download. 26 of 33 park homepages I checked show no price. The usual caravan park homepage and the redesign, angled side by side.",
+  "Up close: the usual homepage’s ‘2026/27 Tariff (PDF)’ download button, next to the redesign’s January rates written on the page: powered site $58 a night, unpowered site $44, cabin $165.",
+  "The usual homepage with numbered problems: the rates are a PDF download, booking is a form to print and send back, and the office is open 9am to 5pm.",
+  "The redesign: ‘School holidays, sites still free’ on the first photo, January rates on the page, and a powered site for Sat 9 to Sat 16 Jan, 7 nights, $406, booked with one button.",
+  "26 of 33 independent Gippsland cabin and caravan park homepages checked on 9 Dec 2026 show no price. 9 pm, kids in bed, a parent checks January. Who gets the booking? Your site now, a PDF and a form to print: not tonight. The park down the road, books online: them. Your site redesigned, rates on the page and a site booked online: you.",
+  "Is your January still a PDF? Comment AUDIT and I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English."
+ ],
+ "data": {
+  "business": "Kelpwater Caravan Park",
+  "post": "24",
+  "banner": false,
+  "bannerSub": "For caravan park owners",
+  "footLabel": "Website redesign",
+  "hook": "Caravan parks: your January rates are a PDF download.",
+  "hookSub": "26 of 33 park homepages I checked show no price.",
+  "before": {
+   "screen": "screens/kelpwater-before.json",
+   "title": "Download. Print. Wait.",
+   "stat": "Rates: a PDF download",
+   "items": [
+    {
+     "title": "Rates in a PDF",
+     "body": "Pinch and zoom a price list on a phone.",
+     "mark": "pdf",
+     "anchor": {
+      "x": 0.93,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "A form to print",
+     "body": "Fill it in, send it back, wait for a reply.",
+     "mark": "form-pdf",
+     "anchor": {
+      "x": 0.93,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "Office: 9 to 5",
+     "body": "Parents book at night, after bedtime.",
+     "mark": "office",
+     "anchor": {
+      "x": 0.8,
+      "y": 0.8
+     }
+    }
+   ]
+  },
+  "after": {
+   "screen": "screens/kelpwater-after.json",
+   "title": "Rates on the page.",
+   "stat": "Rates: on the page",
+   "items": [
+    {
+     "title": "What’s still free",
+     "body": "School holidays, said on the first photo.",
+     "mark": "holidays",
+     "anchor": {
+      "x": 1.1,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "January rates, in text",
+     "body": "Powered, unpowered, cabin. No download.",
+     "mark": "rates",
+     "anchor": {
+      "x": 1.0,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "Book the site",
+     "body": "Dates, price, one button. Nothing to print.",
+     "mark": "book",
+     "anchor": {
+      "x": 1.09,
+      "y": 0.5
+     }
+    }
+   ]
+  },
+  "closeup": {
+   "before": 0,
+   "after": 1,
+   "title": "Same rates. No download.",
+   "beforeTitle": "Rates: a PDF.",
+   "afterTitle": "Rates: on the page."
+  },
+  "cover": {
+   "layout": "pair",
+   "bg": "blue",
+   "mark": "pdf",
+   "sub": true
+  },
+  "money": {
+   "kicker": "9 pm, kids in bed. A parent checks January.",
+   "title": "Who gets the booking?",
+   "rows": [
+    {
+     "label": "Your site, now",
+     "note": "A PDF and a form to print",
+     "value": "Not tonight"
+    },
+    {
+     "label": "The park down the road",
+     "note": "Takes a booking online",
+     "value": "Them"
+    },
+    {
+     "label": "Your site, redesigned",
+     "note": "Rates on the page, site booked online",
+     "value": "You",
+     "good": true
+    }
+   ],
+   "foot": "School holidays get booked on phones, after hours.",
+   "survey": {
+    "value": "26 of 33",
+    "body": "independent Gippsland cabin and caravan park homepages I checked show no price.",
+    "foot": "Counted 9 Dec 2026 · names kept private"
+   }
+  },
+  "cta": {
+   "dm": true,
+   "rec": false,
+   "kicker": "Is your January still a PDF?",
+   "headline": "Comment AUDIT.",
+   "sub": "I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English."
+  }
+ },
+ "published": {}
+}

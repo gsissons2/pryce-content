@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-14-brindlow-bathrooms",
+ "format": "redesign-carousel",
+ "design": 2,
+ "markStyle": "numbers",
+ "schedule": {
+  "instagram": "2026-12-14T19:00:00+11:00",
+  "tiktok": "2026-12-14T19:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Bathroom renovators: your best work isn’t on your website.\n\nA typical renovator’s homepage opens on a stock photo of a tap, says “quality workmanship” like every other one, and leaves the real jobs to an Instagram feed that’s still loading. Someone choosing who to trust with their bathroom wants to see one you finished, in a house like theirs, in a suburb near theirs. If they can’t, yours is the tab they close.\n\nThe redesign opens on a finished job with the suburb on it, shows more of them underneath, and lets people send two photos of their own bathroom to start the quote.\n\nIs your best work on your homepage? Comment AUDIT and I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English.\n\n#tradiebusiness #smallbusinessowner #webdesign #australianbusiness #plumbingbusiness",
+  "tiktok": "Bathroom renovators: your best work is on Instagram and your website opens on a stock tap. Comment AUDIT for a free homepage review. #tradiebusiness #smallbusinessowner #webdesign"
+ },
+ "alt": [
+  "Website redesign, for bathroom renovators. Your best bathrooms aren’t on your site. A big crop of the usual renovator homepage: ‘Quality bathroom renovations’ over a stock photo of a tap.",
+  "Up close: the usual homepage’s stock tap photo with ‘Quality bathroom renovations, excellence in every detail’, next to the redesign’s finished job: ‘Our work, Thornbury. Bath out. Shower in.’",
+  "The usual homepage with numbered problems: a stock photo instead of their work, ‘quality workmanship’ that could be anyone, and the real projects in an Instagram feed that is still loading.",
+  "The redesign: a finished Thornbury bathroom as the first photo with what was done, more jobs underneath, and a form to send two photos for a price range.",
+  "Someone is choosing who rebuilds their bathroom. Who gets shortlisted? Your site now, a stock tap and ‘quality workmanship’: skipped. Your site redesigned, your own jobs, by suburb, first: shortlisted. People want to see a bathroom you finished in a home like theirs.",
+  "Is your best work on your homepage? Comment AUDIT and I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English."
+ ],
+ "data": {
+  "business": "Brindlow Bathrooms",
+  "post": "23",
+  "banner": false,
+  "bannerSub": "For bathroom renovators",
+  "footLabel": "Website redesign",
+  "hook": "Renovators: your best bathrooms aren’t on your site.",
+  "hookSub": "Bathroom renovators: the real jobs are on Instagram. This homepage opens on a stock tap.",
+  "before": {
+   "screen": "screens/brindlow-before.json",
+   "title": "Whose tap is that?",
+   "stat": "First photo: stock",
+   "items": [
+    {
+     "title": "A stock photo",
+     "body": "A tap from a photo library, not a job of theirs.",
+     "mark": "stock-hero",
+     "anchor": {
+      "x": 0.93,
+      "y": 0.25
+     }
+    },
+    {
+     "title": "“Quality workmanship”",
+     "body": "Every renovator says it. Nothing shows it.",
+     "mark": "pride",
+     "anchor": {
+      "x": 0.97,
+      "y": 0.6
+     }
+    },
+    {
+     "title": "Real jobs: still loading",
+     "body": "The work is on Instagram, not on the site.",
+     "mark": "ig",
+     "anchor": {
+      "x": 0.9,
+      "y": 0.22
+     }
+    }
+   ]
+  },
+  "after": {
+   "screen": "screens/brindlow-after.json",
+   "title": "Your work first.",
+   "stat": "First photo: your job",
+   "items": [
+    {
+     "title": "A job you finished",
+     "body": "With the suburb and what was done.",
+     "mark": "headline",
+     "anchor": {
+      "x": 0.97,
+      "y": 0.3
+     }
+    },
+    {
+     "title": "More of your work",
+     "body": "Real bathrooms, right under the first.",
+     "mark": "jobs",
+     "anchor": {
+      "x": 1.0,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "Photos for a price",
+     "body": "A quote starts from their phone.",
+     "mark": "quote",
+     "anchor": {
+      "x": 1.0,
+      "y": 0.2
+     }
+    }
+   ]
+  },
+  "closeup": {
+   "before": 0,
+   "after": 0,
+   "title": "Same spot. Stock tap, or your job.",
+   "beforeTitle": "A stock tap.",
+   "afterTitle": "A job you finished.",
+   "afterMark": "hero-copy"
+  },
+  "cover": {
+   "layout": "crop",
+   "bg": "ink",
+   "mark": "stock-hero"
+  },
+  "money": {
+   "kicker": "Someone is choosing who rebuilds their bathroom",
+   "title": "Who gets shortlisted?",
+   "rows": [
+    {
+     "label": "Your site, now",
+     "note": "A stock tap and “quality workmanship”",
+     "value": "Skipped"
+    },
+    {
+     "label": "Your site, redesigned",
+     "note": "Your own jobs, by suburb, first",
+     "value": "Shortlisted",
+     "good": true
+    }
+   ],
+   "foot": "People want to see a bathroom you finished, in a home like theirs."
+  },
+  "cta": {
+   "dm": true,
+   "rec": false,
+   "kicker": "Is your best work on your homepage?",
+   "headline": "Comment AUDIT.",
+   "sub": "I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English."
+  }
+ },
+ "published": {}
+}

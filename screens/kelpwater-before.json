@@ -1,0 +1,137 @@
+{
+ "business": "Kelpwater Caravan Park",
+ "state": "before",
+ "theme": {
+  "bg": "#FFFFFF",
+  "ink": "#23303A",
+  "muted": "#6B7780",
+  "accent": "#1F6FA8",
+  "line": "#E1E5E8",
+  "display": "Montserrat"
+ },
+ "blocks": [
+  {
+   "type": "status",
+   "color": "#111111"
+  },
+  {
+   "type": "header",
+   "id": "header",
+   "height": 62,
+   "padX": 16,
+   "border": "#E1E5E8",
+   "burgerColor": "#333333",
+   "logoParts": [
+    {
+     "text": "KELPWATER",
+     "w": 800,
+     "size": 18,
+     "fam": "Montserrat",
+     "ls": 0.06,
+     "color": "#1F6FA8"
+    },
+    {
+     "text": "CARAVAN PARK · INVERLOCH",
+     "w": 500,
+     "size": 9,
+     "fam": "Montserrat",
+     "ls": 0.2,
+     "color": "#6B7780"
+    }
+   ]
+  },
+  {
+   "type": "photoOverlay",
+   "id": "hero",
+   "height": 190,
+   "photo": "cand-au/lake-saltbush.jpg",
+   "pos": "center",
+   "shade": "rgba(10,30,50,0.34)",
+   "blocks": [
+    {
+     "type": "spacer"
+    },
+    {
+     "type": "group",
+     "padding": "0 22px 18px",
+     "gap": 4,
+     "blocks": [
+      {
+       "type": "h1",
+       "text": "Your family holiday starts here",
+       "size": 22,
+       "weight": 700,
+       "font": "Montserrat",
+       "color": "#FFFFFF",
+       "ls": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "id": "rates",
+   "padding": "22px 22px 16px",
+   "gap": 8,
+   "blocks": [
+    {
+     "type": "h1",
+     "text": "Rates & Bookings",
+     "size": 20,
+     "weight": 700,
+     "font": "Montserrat",
+     "ls": 0
+    },
+    {
+     "type": "para",
+     "text": "Please download our 2026/27 tariff schedule and booking form below.",
+     "size": 13.5,
+     "font": "'Open Sans'"
+    }
+   ]
+  },
+  {
+   "type": "pdfStrip",
+   "id": "pdf",
+   "text": "2026/27 TARIFF (PDF)",
+   "color": "#FFFFFF",
+   "bg": "#1F6FA8"
+  },
+  {
+   "type": "pdfStrip",
+   "id": "form-pdf",
+   "text": "BOOKING FORM (PDF)",
+   "color": "#1F6FA8",
+   "bg": "#EAF2F8"
+  },
+  {
+   "type": "group",
+   "id": "office",
+   "padding": "18px 22px 0",
+   "gap": 4,
+   "blocks": [
+    {
+     "type": "para",
+     "text": "Return your completed form by email or post to confirm your booking.",
+     "size": 13.5,
+     "font": "'Open Sans'"
+    },
+    {
+     "type": "para",
+     "text": "Office hours: 9am to 5pm daily",
+     "size": 13.5,
+     "font": "'Open Sans'",
+     "color": "#23303A"
+    }
+   ]
+  }
+ ],
+ "browser": {
+  "url": "kelpwatercaravanpark.com.au",
+  "tone": "light"
+ },
+ "clutter": [
+  "cookie"
+ ]
+}
