@@ -38,9 +38,9 @@
         "tiktok": "B&B owners: how long does your website take to say yes to a guest? #bnbowner #guesthouseowner #accommodationmarketing"
       },
       "images": [
-        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-64/2026-12-14-thistlewick-homestead-story/cover.jpg?v=32df6d3961"
+        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-64/2026-12-14-thistlewick-homestead-story/cover.jpg?v=0a586d429d"
       ],
-      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-64/2026-12-14-thistlewick-homestead-story/video.mp4?v=0c21be0209"
+      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-64/2026-12-14-thistlewick-homestead-story/video.mp4?v=62cf929832"
     },
     {
       "id": "2026-12-15-search-basics",
@@ -81,7 +81,7 @@
         "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-64/2026-12-16-kelpwater-caravan-park/slide-01.jpg?v=3362608386",
         "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-64/2026-12-16-kelpwater-caravan-park/slide-02.jpg?v=ac80a73ac5",
         "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-64/2026-12-16-kelpwater-caravan-park/slide-03.jpg?v=883d86dee5",
-        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-64/2026-12-16-kelpwater-caravan-park/slide-04.jpg?v=8da2fec4ed",
+        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-64/2026-12-16-kelpwater-caravan-park/slide-04.jpg?v=daddf72449",
         "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-64/2026-12-16-kelpwater-caravan-park/slide-05.jpg?v=60c455630d",
         "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-64/2026-12-16-kelpwater-caravan-park/slide-06.jpg?v=7882ad920f"
       ],
@@ -90,7 +90,7 @@
     {
       "id": "2026-12-16-tanglefern-cottages-story",
       "format": "story-video",
-      "status": "FAIL",
+      "status": "PASS",
       "schedule": {
         "instagram": "2026-12-16T12:30:00+11:00",
         "tiktok": "2026-12-16T12:45:00+11:00",
@@ -101,8 +101,10 @@
         "instagram": "Cottage owners: what\u2019s the first line on your homepage? If it\u2019s \u201cWelcome to\u201d, this one\u2019s for you.\n\n#accommodationmarketing #tourismbusiness #bnbowner #smallbusinessowner #webdesign",
         "tiktok": "Cottage owners: what\u2019s the first line on your homepage? If it\u2019s \u201cWelcome to\u201d, watch this. #accommodationmarketing #tourismbusiness #webdesign"
       },
-      "images": [],
-      "video": ""
+      "images": [
+        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-64/2026-12-16-tanglefern-cottages-story/cover.jpg?v=c398490c7b"
+      ],
+      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-64/2026-12-16-tanglefern-cottages-story/video.mp4?v=6bae4895f2"
     },
     {
       "id": "2026-12-17-ten-seconds",
@@ -141,9 +143,9 @@
         "tiktok": "Caravan park owners: could a parent book a January site from your homepage tonight, on a phone? #caravanparkowner #holidayparkowner #tourismbusiness"
       },
       "images": [
-        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-64/2026-12-18-kelpwater-caravan-park-story/cover.jpg?v=3686f6c2c1"
+        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-64/2026-12-18-kelpwater-caravan-park-story/cover.jpg?v=b7c8a5a731"
       ],
-      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-64/2026-12-18-kelpwater-caravan-park-story/video.mp4?v=de13133102"
+      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-64/2026-12-18-kelpwater-caravan-park-story/video.mp4?v=23a5d1a74d"
     },
     {
       "id": "2026-12-18-thistlewick-homestead",
@@ -183,9 +185,9 @@
         "tiktok": "Bathroom renovators: read your homepage like a customer. Is there one bathroom you built on it? #tradiebusiness #smallbusinessowner #webdesign"
       },
       "images": [
-        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-64/2026-12-19-brindlow-bathrooms-story/cover.jpg?v=7212af6350"
+        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-64/2026-12-19-brindlow-bathrooms-story/cover.jpg?v=3caa729b5f"
       ],
-      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-64/2026-12-19-brindlow-bathrooms-story/video.mp4?v=d08af61212"
+      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-64/2026-12-19-brindlow-bathrooms-story/video.mp4?v=64091e97a0"
     },
     {
       "id": "2026-12-19-victoria-poor",
@@ -233,6 +235,8 @@
       "video": ""
     }
   ],
-  "gridNotes": [],
-  "grid": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-64/grid.jpg?v=98cf43b89e"
+  "gridNotes": [
+    "2026-12-16-tanglefern-cottages-story and 2026-12-19-brindlow-bathrooms-story are 4 posts apart on the same background (ink)"
+  ],
+  "grid": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-64/grid.jpg?v=b2f1b46166"
 }
