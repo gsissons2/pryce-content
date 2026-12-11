@@ -30,7 +30,7 @@
    {
     "show": "hook",
     "text": "10:40. Your B&B’s website.",
-    "vo": "[curious] Ten-forty, Sunday night. Someone’s on your B&B’s website..."
+    "vo": "[curious] Ten-forty, Sunday night. Someone’s on your B&B’s website."
    },
    {
     "show": "before",
@@ -46,26 +46,21 @@
      "above",
      null
     ],
-    "text": "An enquiry form. Two days.",
-    "vo": "[light] They want next weekend. You hand them an enquiry form... and a reply in two DAYS."
-   },
-   {
-    "show": "before",
-    "text": "Booking.com says yes tonight.",
-    "vo": "[dry] So... Booking.com says yes tonight. And you pay the commission."
+    "text": "An enquiry form. Booking.com says yes.",
+    "vo": "[dry] You hand them an enquiry form. Booking.com says yes TONIGHT."
    },
    {
     "show": "after",
     "focus": "free",
     "text": "Same guest. Our version.",
-    "vo": "[upbeat] Same guest, our version..."
+    "vo": "[upbeat] Same guest, our version:"
    },
    {
     "show": "after",
     "focus": "booking",
     "tap": "book",
     "text": "Dates free. Booked by 10:41.",
-    "vo": "[pleased] dates free, price right there, booked by ten forty-one."
+    "vo": "[pleased] dates free, booked by ten forty-one."
    },
    {
     "show": "end",

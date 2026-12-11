@@ -30,7 +30,7 @@
    {
     "show": "hook",
     "text": "Right now. Your caravan park’s website.",
-    "vo": "[curious] Right now, a parent’s on your caravan park’s website, hunting a January site."
+    "vo": "[curious] Right now, a parent’s on your caravan park’s website."
    },
    {
     "show": "before",
@@ -50,20 +50,20 @@
     "focus": "office",
     "tags": "Office hours: 9 to 5",
     "text": "The park down the road.",
-    "vo": "[dry] At nine pm. So they book the park down the road."
+    "vo": "[dry] So they book the park down the road."
    },
    {
     "show": "after",
     "focus": "rates",
     "text": "January’s rates. On the page.",
-    "vo": "[upbeat] Ours has January’s rates on the page..."
+    "vo": "[upbeat] Ours has January’s rates on the page,"
    },
    {
     "show": "after",
     "focus": "booking",
     "tap": "book",
     "text": "Booked before the kettle boils.",
-    "vo": "[pleased] and the site’s booked before the kettle boils."
+    "vo": "[pleased] booked before the kettle boils."
    },
    {
     "show": "end",

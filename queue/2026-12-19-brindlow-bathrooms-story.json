@@ -29,7 +29,7 @@
    {
     "show": "hook",
     "text": "Read your website like a customer.",
-    "vo": "[playful] Renovators: let’s read your website like a customer would."
+    "vo": "[playful] Renovators: let’s read your website like a customer."
    },
    {
     "show": "before",
@@ -46,27 +46,27 @@
      null
     ],
     "text": "Stock photo. Whose tap?",
-    "vo": "[deadpan] ‘Quality workmanship.’ ...Over a stock photo of a tap. Whose tap is that?"
+    "vo": "[deadpan] ‘Quality workmanship’... over a stock photo. Whose tap is that?"
    },
    {
     "show": "before",
     "focus": "ig",
     "tags": "Real jobs: still loading",
     "text": "Real jobs? Still loading.",
-    "vo": "[sigh] Your real jobs? On Instagram... still loading."
+    "vo": "[sigh] Your real jobs? On Instagram, still loading."
    },
    {
     "show": "after",
     "focus": "headline",
     "text": "A bathroom you finished.",
-    "vo": "[upbeat] Ours opens on a bathroom you finished, with the suburb on it."
+    "vo": "[upbeat] Ours opens on a bathroom you finished."
    },
    {
     "show": "after",
     "focus": "quote",
     "tap": "quote",
     "text": "Two photos. Quote’s started.",
-    "vo": "[pleased] Two photos from their phone, and the quote’s started."
+    "vo": "[pleased] Two photos, and the quote’s started."
    },
    {
     "show": "end",
