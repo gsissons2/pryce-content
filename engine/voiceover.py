@@ -98,7 +98,8 @@ def synthesize(spec: dict, cache: Path, silent: bool = False):
             raw.unlink()
         words = json.loads(wpath.read_text()) if wpath.exists() else []
         out.append({"path": path, "secs": round(_secs(path), 3), "words": words})
-        out.append({"path": path, "secs": round(_secs(path), 3)})
+    if len(out) != len(lines):  # one clip (or None) per beat, always: a mismatch plays lines over the wrong beats
+        raise RuntimeError(f"voiceover: {len(out)} clips for {len(lines)} beats")
     return out, checks
 
 
