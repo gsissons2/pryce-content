@@ -123,6 +123,8 @@ def render_carousel(spec, outdir: Path, page):
     return checks
 
 
+VO_LEAD = 0.5  # seconds of picture before the first spoken word
+
 # Synthesised sound effects (ffmpeg lavfi), quiet enough to sit under the voice
 SFX = {
     # the cold-open cut (story-video design 2)
@@ -167,6 +169,10 @@ def render_video(spec, outdir: Path, page, silent=False):
         if voice:
             spec["data"]["voDurations"] = [v["secs"] if v else None for v in voice]
             spec["data"]["voWords"] = [v.get("words") if v else None for v in voice]
+            # Graham, 16 Dec: the first word was lost ("-ty at night"). Players and feeds often drop the first
+            # fraction of a second of sound as a video autoplays or loops, so the voice starts after a short
+            # lead-in while the hook is already on screen.
+            spec["data"]["voLead"] = VO_LEAD
     meta = page.evaluate("(s) => window.prepareVideo(s)", spec)
     checks = vchecks + meta.get("checks", [])
     fps, dur = meta["fps"], meta["duration"]
@@ -185,7 +191,8 @@ def render_video(spec, outdir: Path, page, silent=False):
         cmd = ["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(fps), "-i", str(tmp / "f%05d.jpg"),
                "-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=48000"]
         starts = meta.get("starts") or []
-        clips = [(v["path"], starts[i]) for i, v in enumerate(voice) if v and i < len(starts)]
+        lead = spec["data"].get("voLead", 0)
+        clips = [(v["path"], starts[i] + (lead if i == 0 else 0)) for i, v in enumerate(voice) if v and i < len(starts)]
         for k, at in enumerate(meta.get("sfx") or []):
             # sound effects are synthesised here, so there is no audio asset to keep or license
             kind = at.get("kind", "hit") if isinstance(at, dict) else "hit"

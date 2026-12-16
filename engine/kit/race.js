@@ -46,7 +46,8 @@
     return d.beats.map((b, i) => {
       const last = i === d.beats.length - 1;
       const read = 0.3 + words(b.text) / 3.8;
-      const voice = vd[i] != null ? vd[i] + (last ? 0.5 : 0.06) : (b.vo ? 0.05 + words(b.vo) / 3.2 : 0);
+      const lead = i === 0 ? (d.voLead || 0) : 0; // first line waits for the lead-in (see render.py VO_LEAD)
+      const voice = lead + (vd[i] != null ? vd[i] + (last ? 0.5 : 0.06) : (b.vo ? 0.05 + words(b.vo) / 3.2 : 0));
       const len = b.secs || Math.max(read, voice, last ? 1.6 : 1.0);
       const r = [t, t + len]; t += len; return r;
     });
@@ -69,7 +70,7 @@
       if (j === 0) return a;
       for (const cw of normWords(g)) {
         const k = ws.findIndex(([w], x) => x >= from && w === cw);
-        if (k >= 0) { from = k + 1; return a + ws[k][1]; }
+        if (k >= 0) { from = k + 1; return a + (i === 0 ? d.voLead || 0 : 0) + ws[k][1]; }
       }
       return null;
     });
