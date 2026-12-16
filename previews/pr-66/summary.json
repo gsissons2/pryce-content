@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "id": "zz-sample-chat-enquiry",
+      "format": "scene-video",
+      "status": "PASS",
+      "schedule": {},
+      "caption": "B&B owners: your enquiry form works Monday to Friday, 9 to 5. Your guests book at 10:41 on a Friday night.\n\nComment DATES and I\u2019ll send a 2-minute recording of your homepage.\n\n#bnbowner #accommodationmarketing #directbookings",
+      "captions": {
+        "instagram": "B&B owners: your enquiry form works Monday to Friday, 9 to 5. Your guests book at 10:41 on a Friday night.\n\nComment DATES and I\u2019ll send a 2-minute recording of your homepage.\n\n#bnbowner #accommodationmarketing #directbookings",
+        "tiktok": "B&B owners: your enquiry form works Monday to Friday, 9 to 5. Your guests book at 10:41 on a Friday night.\n\nComment DATES and I\u2019ll send a 2-"
+      },
+      "images": [
+        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-66/zz-sample-chat-enquiry/cover.jpg?v=d0af90bc8e"
+      ],
+      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-66/zz-sample-chat-enquiry/video.mp4?v=9ac90f0312"
+    },
+    {
       "id": "zz-sample-fixedvoice-tanglefern",
       "format": "story-video",
       "status": "PASS",
@@ -13,7 +28,37 @@
       "images": [
         "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-66/zz-sample-fixedvoice-tanglefern/cover.jpg?v=c398490c7b"
       ],
-      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-66/zz-sample-fixedvoice-tanglefern/video.mp4?v=c25492aeca"
+      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-66/zz-sample-fixedvoice-tanglefern/video.mp4?v=ac0c74ff23"
+    },
+    {
+      "id": "zz-sample-kinetic-welcome",
+      "format": "scene-video",
+      "status": "PASS",
+      "schedule": {},
+      "caption": "Accommodation owners: stop opening your homepage with \u2018Welcome to\u2019. Say what it is, where, and how much.\n\nComment AUDIT and I\u2019ll send a 2-minute recording of yours.\n\n#accommodationmarketing #bnbowner #webdesign",
+      "captions": {
+        "instagram": "Accommodation owners: stop opening your homepage with \u2018Welcome to\u2019. Say what it is, where, and how much.\n\nComment AUDIT and I\u2019ll send a 2-minute recording of yours.\n\n#accommodationmarketing #bnbowner #webdesign",
+        "tiktok": "Accommodation owners: stop opening your homepage with \u2018Welcome to\u2019. Say what it is, where, and how much.\n\nComment AUDIT and I\u2019ll send a 2-mi"
+      },
+      "images": [
+        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-66/zz-sample-kinetic-welcome/cover.jpg?v=339af06207"
+      ],
+      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-66/zz-sample-kinetic-welcome/video.mp4?v=7ba3050020"
+    },
+    {
+      "id": "zz-sample-lock-overnight",
+      "format": "scene-video",
+      "status": "PASS",
+      "schedule": {},
+      "caption": "What your phone looks like when guests can book direct at 11 pm.\n\nComment DATES and I\u2019ll send a 2-minute recording of your homepage.\n\n#accommodationmarketing #bnbowner #directbookings",
+      "captions": {
+        "instagram": "What your phone looks like when guests can book direct at 11 pm.\n\nComment DATES and I\u2019ll send a 2-minute recording of your homepage.\n\n#accommodationmarketing #bnbowner #directbookings",
+        "tiktok": "What your phone looks like when guests can book direct at 11 pm.\n\nComment DATES and I\u2019ll send a 2-minute recording of your homepage.\n\n#accom"
+      },
+      "images": [
+        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-66/zz-sample-lock-overnight/cover.jpg?v=3496cc707f"
+      ],
+      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-66/zz-sample-lock-overnight/video.mp4?v=aff64c73bc"
     },
     {
       "id": "zz-sample-race-thistlewick",
@@ -26,9 +71,24 @@
         "tiktok": "Same guest. 10:40 pm. Two B&B websites. Which one\u2019s yours? Comment DATES #bnbowner #directbookings #accommodationmarketing"
       },
       "images": [
-        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-66/zz-sample-race-thistlewick/cover.jpg?v=8b7e52dfbc"
+        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-66/zz-sample-race-thistlewick/cover.jpg?v=e2427c0804"
       ],
-      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-66/zz-sample-race-thistlewick/video.mp4?v=07b64b7a6e"
+      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-66/zz-sample-race-thistlewick/video.mp4?v=887fcf1814"
+    },
+    {
+      "id": "zz-sample-receipt-commission",
+      "format": "scene-video",
+      "status": "PASS",
+      "schedule": {},
+      "caption": "Your $400 weekend, itemised: $60 to Booking.com. Ten of those a month is $600.\n\nComment AUDIT and I\u2019ll send a 2-minute recording of your homepage.\n\n#accommodationmarketing #motelowner #directbookings",
+      "captions": {
+        "instagram": "Your $400 weekend, itemised: $60 to Booking.com. Ten of those a month is $600.\n\nComment AUDIT and I\u2019ll send a 2-minute recording of your homepage.\n\n#accommodationmarketing #motelowner #directbookings",
+        "tiktok": "Your $400 weekend, itemised: $60 to Booking.com. Ten of those a month is $600.\n\nComment AUDIT and I\u2019ll send a 2-minute recording of your hom"
+      },
+      "images": [
+        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-66/zz-sample-receipt-commission/cover.jpg?v=276c46f4e2"
+      ],
+      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-66/zz-sample-receipt-commission/video.mp4?v=ae8b549922"
     }
   ]
 }
