@@ -1,0 +1,34 @@
+{
+  "posts": [
+    {
+      "id": "zz-sample-fixedvoice-tanglefern",
+      "format": "story-video",
+      "status": "PASS",
+      "schedule": {},
+      "caption": "Cottage owners: what\u2019s the first line on your homepage? If it\u2019s \u201cWelcome to\u201d, this one\u2019s for you.\n\n#accommodationmarketing #tourismbusiness #bnbowner #smallbusinessowner #webdesign",
+      "captions": {
+        "instagram": "Cottage owners: what\u2019s the first line on your homepage? If it\u2019s \u201cWelcome to\u201d, this one\u2019s for you.\n\n#accommodationmarketing #tourismbusiness #bnbowner #smallbusinessowner #webdesign",
+        "tiktok": "Cottage owners: what\u2019s the first line on your homepage? If it\u2019s \u201cWelcome to\u201d, watch this. #accommodationmarketing #tourismbusiness #webdesign"
+      },
+      "images": [
+        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-66/zz-sample-fixedvoice-tanglefern/cover.jpg?v=c398490c7b"
+      ],
+      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-66/zz-sample-fixedvoice-tanglefern/video.mp4?v=6f9a33e06d"
+    },
+    {
+      "id": "zz-sample-race-thistlewick",
+      "format": "race-video",
+      "status": "PASS",
+      "schedule": {},
+      "caption": "B&B owners: same guest, 10:40 at night, two websites. One asks for a form. One takes the booking.\n\nWhich one is yours? Comment DATES and I\u2019ll send a 2-minute recording of your homepage on a phone.\n\n#bnbowner #accommodationmarketing #directbookings #tourismbusiness",
+      "captions": {
+        "instagram": "B&B owners: same guest, 10:40 at night, two websites. One asks for a form. One takes the booking.\n\nWhich one is yours? Comment DATES and I\u2019ll send a 2-minute recording of your homepage on a phone.\n\n#bnbowner #accommodationmarketing #directbookings #tourismbusiness",
+        "tiktok": "Same guest. 10:40 pm. Two B&B websites. Which one\u2019s yours? Comment DATES #bnbowner #directbookings #accommodationmarketing"
+      },
+      "images": [
+        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-66/zz-sample-race-thistlewick/cover.jpg?v=8b7e52dfbc"
+      ],
+      "video": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-66/zz-sample-race-thistlewick/video.mp4?v=45b935868d"
+    }
+  ]
+}
