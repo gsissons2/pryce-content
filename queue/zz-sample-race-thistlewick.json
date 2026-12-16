@@ -1,0 +1,51 @@
+{
+ "id": "zz-sample-race-thistlewick",
+ "format": "race-video",
+ "design": 2,
+ "schedule": {},
+ "captions": {
+  "instagram": "B&B owners: same guest, 10:40 at night, two websites. One asks for a form. One takes the booking.\n\nWhich one is yours? Comment DATES and I’ll send a 2-minute recording of your homepage on a phone.\n\n#bnbowner #accommodationmarketing #directbookings #tourismbusiness",
+  "tiktok": "Same guest. 10:40 pm. Two B&B websites. Which one’s yours? Comment DATES #bnbowner #directbookings #accommodationmarketing",
+  "youtube": {
+   "title": "Same guest, two B&B websites: the enquiry form vs book now",
+   "description": "10:40 at night, one guest tries two B&B websites. One asks for an enquiry form and replies in 24 to 48 hours. One takes the booking. Comment DATES for a free 2-minute recording of your homepage, or visit prycedigital.com/audit"
+  }
+ },
+ "alt": [],
+ "data": {
+  "business": "Thistlewick Homestead",
+  "before": {"screen": "screens/thistlewick-before.json"},
+  "after": {"screen": "screens/thistlewick-after.json"},
+  "clock": "22:40",
+  "clockSec": 3,
+  "labels": {"left": "Enquiry form", "right": "Book now"},
+  "done": {"left": "✕ Gone to Booking.com", "right": "✓ Booked direct"},
+  "voice": {"oneTake": true},
+  "beats": [
+   {"focus": "both", "text": "Same guest. Two websites.",
+    "vo": "[urgent] Ten forty at night. Same guest. Two websites.",
+    "left": [{"tap": "form", "at": 0.6}], "right": [{"tap": "dates", "at": 0.9}]},
+   {"focus": "left", "text": "Name. Email. Phone…",
+    "vo": "[brisk] This one wants a form. Name... email... phone...",
+    "left": [{"type": ["Sarah Mills", "sarah.mills@gmail.com", "0412 558 019"], "into": "form", "at": 0.1, "cps": 15}],
+    "right": [{"tap": "book", "at": 1.2}, {"sheet": true, "at": 1.45}]},
+   {"focus": "right-big", "text": "Already booked. Direct.",
+    "vo": "[upbeat] This one? She's already booked. Direct."},
+   {"focus": "left-big", "text": "“Reply in 24 to 48 hours.”",
+    "vo": "[dry] And the form says... we'll reply in 24 to 48 hours.",
+    "left": [{"tap": "form", "at": 0.15}, {"sheet": true, "at": 0.4}]},
+   {"focus": "left-big", "text": "$60 to Booking.com.",
+    "vo": "[sigh] So she books on Booking.com. Sixty dollars to them.",
+    "left": [{"lost": true, "at": 0.2}]},
+   {"focus": "end", "text": "Comment DATES.",
+    "vo": "[warm] Which one's yours? Comment DATES, and I'll record yours."}
+  ],
+  "sheets": {
+   "left": {"kind": "web", "title": "Thank you for your enquiry", "sub": "We will check availability and reply within 24–48 hours.", "button": "OK"},
+   "right": {"kind": "booked", "title": "Booking confirmed", "sub": "Verandah Room · Fri 15 to Sun 17 Jan · $400, booked direct"}
+  },
+  "lost": {"title": "Booked on Booking.com", "sub": "$400 stay · $60 commission"},
+  "cta": {"word": "DATES", "kicker": "Which one is yours?", "sub": "I’ll send a 2-minute recording of your homepage on a phone, and the first thing I’d fix."}
+ },
+ "published": {}
+}

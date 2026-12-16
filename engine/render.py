@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 KIT = ROOT / "engine" / "kit" / "render.html"
 CAROUSELS = {"redesign-carousel", "stat-carousel"}
-VIDEOS = {"redesign-video", "stat-video", "story-video"}
+VIDEOS = {"redesign-video", "stat-video", "story-video", "race-video"}
 
 
 def load_spec(path: Path) -> dict:
@@ -123,10 +123,45 @@ def render_carousel(spec, outdir: Path, page):
     return checks
 
 
+# Synthesised sound effects (ffmpeg lavfi), quiet enough to sit under the voice
+SFX = {
+    # the cold-open cut (story-video design 2)
+    "hit": ("sine=frequency=70:duration=0.32:sample_rate=48000", "anoisesrc=color=pink:duration=0.08:sample_rate=48000:amplitude=0.5",
+            "[0]volume=1.4,afade=t=out:st=0.02:d=0.3[a];[1]highpass=f=1500,afade=t=out:st=0:d=0.08[b];[a][b]amix=inputs=2:normalize=0,volume=0.55"),
+    # a finger on glass
+    "tap": ("anoisesrc=color=white:duration=0.05:sample_rate=48000:amplitude=0.6", "sine=frequency=1800:duration=0.03:sample_rate=48000",
+            "[0]highpass=f=2500,lowpass=f=9000,afade=t=out:st=0:d=0.045[a];[1]afade=t=out:st=0:d=0.03,volume=0.25[b];[a][b]amix=inputs=2:normalize=0,volume=0.35"),
+    # an iPhone keyboard click
+    "key": ("anoisesrc=color=white:duration=0.03:sample_rate=48000:amplitude=0.5", "sine=frequency=1200:duration=0.02:sample_rate=48000",
+            "[0]bandpass=f=4200:width_type=q:w=1.2,afade=t=out:st=0:d=0.028[a];[1]afade=t=out:st=0:d=0.02,volume=0.3[b];[a][b]amix=inputs=2:normalize=0,volume=0.28"),
+    # booking confirmed: two bright notes
+    "ding": ("sine=frequency=1318.5:duration=0.9:sample_rate=48000", "sine=frequency=1975.5:duration=0.8:sample_rate=48000",
+             "[0]afade=t=in:d=0.005,afade=t=out:st=0.05:d=0.8,volume=0.5[a];[1]adelay=110|110,afade=t=in:st=0.11:d=0.005,afade=t=out:st=0.15:d=0.7,volume=0.42[b];[a][b]amix=inputs=2:normalize=0,volume=0.6"),
+    # a website pop-up
+    "pop": ("sine=frequency=520:duration=0.12:sample_rate=48000", "anoisesrc=color=pink:duration=0.04:sample_rate=48000:amplitude=0.3",
+            "[0]afade=t=out:st=0.01:d=0.1,volume=0.5[a];[1]highpass=f=2000,afade=t=out:st=0:d=0.04[b];[a][b]amix=inputs=2:normalize=0,volume=0.5"),
+    # the guest gives up: a low thud
+    "thud": ("sine=frequency=55:duration=0.5:sample_rate=48000", "anoisesrc=color=brown:duration=0.2:sample_rate=48000:amplitude=0.7",
+             "[0]volume=1.6,afade=t=out:st=0.03:d=0.45[a];[1]lowpass=f=400,afade=t=out:st=0:d=0.18[b];[a][b]amix=inputs=2:normalize=0,volume=0.7"),
+    # a camera move
+    "whoosh": ("anoisesrc=color=pink:duration=0.45:sample_rate=48000:amplitude=0.6", "anullsrc=channel_layout=mono:sample_rate=48000",
+               "[0]bandpass=f=900:width_type=q:w=0.7,afade=t=in:d=0.25:curve=exp,afade=t=out:st=0.25:d=0.2,volume=0.55[a];[1]atrim=duration=0.45[b];[a][b]amix=inputs=2:normalize=0,volume=0.45"),
+    # the clock ticking under the race
+    "tick": ("anoisesrc=color=white:duration=0.025:sample_rate=48000:amplitude=0.5", "sine=frequency=3000:duration=0.015:sample_rate=48000",
+             "[0]bandpass=f=3200:width_type=q:w=2,afade=t=out:st=0:d=0.022[a];[1]afade=t=out:st=0:d=0.015,volume=0.3[b];[a][b]amix=inputs=2:normalize=0,volume=0.16"),
+}
+
+
+def make_sfx(kind, path):
+    a, b, fc = SFX.get(kind, SFX["hit"])
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", a, "-f", "lavfi", "-i", b,
+                    "-filter_complex", fc, "-ac", "2", str(path)], check=True)
+
+
 def render_video(spec, outdir: Path, page, silent=False):
     # Deterministic: window.renderVideo(spec) prepares, window.frame(t) draws time t.
     voice, vchecks = [], []
-    if spec["format"] == "story-video":
+    if spec["format"] in ("story-video", "race-video"):
         from voiceover import synthesize
         voice, vchecks = synthesize(spec, ROOT / "out" / ".vo-cache", silent=silent)
         if voice:
@@ -152,13 +187,11 @@ def render_video(spec, outdir: Path, page, silent=False):
         starts = meta.get("starts") or []
         clips = [(v["path"], starts[i]) for i, v in enumerate(voice) if v and i < len(starts)]
         for k, at in enumerate(meta.get("sfx") or []):
-            # a short low hit on the cold-open cut (design 2), made here so there is no audio asset to keep
-            hit = tmp / f"hit{k}.wav"
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
-                            "sine=frequency=70:duration=0.32:sample_rate=48000", "-f", "lavfi", "-i",
-                            "anoisesrc=color=pink:duration=0.08:sample_rate=48000:amplitude=0.5", "-filter_complex",
-                            "[0]volume=1.4,afade=t=out:st=0.02:d=0.3[a];[1]highpass=f=1500,afade=t=out:st=0:d=0.08[b];"
-                            "[a][b]amix=inputs=2:normalize=0,volume=0.55", "-ac", "2", str(hit)], check=True)
+            # sound effects are synthesised here, so there is no audio asset to keep or license
+            kind = at.get("kind", "hit") if isinstance(at, dict) else "hit"
+            at = at["at"] if isinstance(at, dict) else at
+            hit = tmp / f"sfx{k}.wav"
+            make_sfx(kind, hit)
             clips.append((hit, at - 0.02))
         if clips:
             # each spoken line starts a moment after its beat, mixed over silence to the video's length

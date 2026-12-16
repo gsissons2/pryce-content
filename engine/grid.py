@@ -26,7 +26,7 @@ from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 ROOT = Path(__file__).resolve().parent.parent
-VIDEOS = {"redesign-video", "stat-video", "story-video"}
+VIDEOS = {"redesign-video", "stat-video", "story-video", "race-video"}
 TILE_W, TILE_H, GAP = 360, 480, 6
 PALETTE = {"ink": (11, 11, 11), "blue": (141, 200, 232), "paper": (244, 241, 234), "amber": (245, 184, 65)}
 
