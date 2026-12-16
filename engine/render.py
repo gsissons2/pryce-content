@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 KIT = ROOT / "engine" / "kit" / "render.html"
 CAROUSELS = {"redesign-carousel", "stat-carousel"}
-VIDEOS = {"redesign-video", "stat-video", "story-video", "race-video"}
+VIDEOS = {"redesign-video", "stat-video", "story-video", "race-video", "scene-video"}
 
 
 def load_spec(path: Path) -> dict:
@@ -163,7 +163,7 @@ def make_sfx(kind, path):
 def render_video(spec, outdir: Path, page, silent=False):
     # Deterministic: window.renderVideo(spec) prepares, window.frame(t) draws time t.
     voice, vchecks = [], []
-    if spec["format"] in ("story-video", "race-video"):
+    if spec["format"] in ("story-video", "race-video", "scene-video"):
         from voiceover import synthesize
         voice, vchecks = synthesize(spec, ROOT / "out" / ".vo-cache", silent=silent)
         if voice:

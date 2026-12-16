@@ -1,0 +1,88 @@
+{
+ "id": "zz-sample-receipt-commission",
+ "format": "scene-video",
+ "design": 2,
+ "schedule": {},
+ "captions": {
+  "instagram": "Your $400 weekend, itemised: $60 to Booking.com. Ten of those a month is $600.\n\nComment AUDIT and I’ll send a 2-minute recording of your homepage.\n\n#accommodationmarketing #motelowner #directbookings",
+  "tiktok": "Your $400 weekend, itemised: $60 to Booking.com. Ten of those a month is $600.\n\nComment AUDIT and I’ll send a 2-minute recording of your hom",
+  "youtube": {
+   "title": "Your $400 weekend, itemised: $60 to Booking.com. Ten of those a month is $600.",
+   "description": "Your $400 weekend, itemised: $60 to Booking.com. Ten of those a month is $600.\n\nComment AUDIT and I’ll send a 2-minute recording of your homepage.\n\n#accommodationmarketing #motelowner #directbookings\n\nprycedigital.com/audit"
+  }
+ },
+ "alt": [],
+ "data": {
+  "scene": "receipt",
+  "business": "",
+  "voice": {
+   "oneTake": true
+  },
+  "receipt": {
+   "title": "Booking statement",
+   "sub": "Verandah Room · Fri 15 to Sun 17 Jan"
+  },
+  "beats": [
+   {
+    "text": "Your $400 weekend. Itemised.",
+    "vo": "[dry] Here's your four hundred dollar weekend. Itemised.",
+    "lines": [
+     {
+      "l": "2 nights x $200",
+      "r": "$400.00"
+     }
+    ]
+   },
+   {
+    "text": "15% to Booking.com.",
+    "vo": "[flat] Fifteen percent to Booking.com.",
+    "lines": [
+     {
+      "l": "Commission 15%",
+      "r": "-$60.00",
+      "red": true
+     }
+    ]
+   },
+   {
+    "text": "You keep $340.",
+    "vo": "[dry] You keep three forty.",
+    "lines": [
+     {
+      "rule": true
+     },
+     {
+      "l": "You keep",
+      "r": "$340.00",
+      "big": true
+     }
+    ]
+   },
+   {
+    "text": "Ten of those a month: $600.",
+    "vo": "[serious] Ten of those a month? Six hundred dollars, gone.",
+    "lines": [
+     {
+      "rule": true
+     },
+     {
+      "l": "10 stays a month",
+      "r": "-$600.00",
+      "red": true,
+      "big": true
+     }
+    ]
+   },
+   {
+    "text": "",
+    "vo": "[warm] Want to keep more of it? Comment AUDIT."
+   }
+  ],
+  "cta": {
+   "word": "AUDIT",
+   "kicker": "Want to keep more of it?",
+   "sub": "I’ll send a 2-minute recording of your homepage on a phone, and what I’d change so guests book you direct."
+  }
+ },
+ "published": {}
+}
