@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        engine: [kokoro, pocket, chatterbox]
+        engine: [kokoro, chatterbox]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -32,6 +32,6 @@ jobs:
       - name: Commit the clips to this branch
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add trial/out/*.mp3 || exit 0
+          git add trial/clips/*.mp3 || exit 0
           git commit -qm "trial clips: ${{ matrix.engine }} [skip ci]" || exit 0
           for i in 1 2 3 4 5; do git pull -q --rebase origin tts-trial && git push -q origin HEAD:tts-trial && break; sleep 5; done

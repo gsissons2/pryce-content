@@ -1,7 +1,7 @@
 """One-off: read the same script with free, commercially usable TTS models, for a side-by-side with ElevenLabs."""
 import subprocess, sys, traceback, time
 from pathlib import Path
-OUT = Path("trial/out"); OUT.mkdir(parents=True, exist_ok=True)
+OUT = Path("trial/clips"); OUT.mkdir(parents=True, exist_ok=True)
 TEXT = ("Ten forty at night. Same guest. Two websites. This one wants a form. Name, email, phone. "
         "This one? She's already booked. Direct. And the form says, we'll reply in 24 to 48 hours. "
         "So she books on Booking.com. Sixty dollars to them. Which one's yours? Comment DATES, and I'll record yours.")
