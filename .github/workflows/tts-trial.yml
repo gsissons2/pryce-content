@@ -2,7 +2,7 @@ name: TTS trial (one-off)
 on:
   push:
     branches: [tts-trial]
-    paths: ['trial/**', '.github/workflows/tts-trial.yml']
+    paths: ['trial/*.py', '.github/workflows/tts-trial.yml']
 permissions:
   contents: write
 jobs:
@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        engine: [kokoro, chatterbox]
+        engine: [transcribe]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,12 +26,13 @@ jobs:
             kokoro) pip install -q "kokoro>=0.9" soundfile ;;
             pocket) pip install -q pocket-tts scipy "tokenizers==0.21.1" ;;
             chatterbox) pip install -q chatterbox-tts ;;
+            transcribe) pip install -q faster-whisper ;;
           esac
       - name: Read the script
-        run: python trial/tts_trial.py ${{ matrix.engine }}
+        run: if [ "${{ matrix.engine }}" = transcribe ]; then python trial/transcribe.py; else python trial/tts_trial.py ${{ matrix.engine }}; fi
       - name: Commit the clips to this branch
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add trial/clips/*.mp3 || exit 0
+          git add trial/clips/ || exit 0
           git commit -qm "trial clips: ${{ matrix.engine }} [skip ci]" || exit 0
           for i in 1 2 3 4 5; do git pull -q --rebase origin tts-trial && git push -q origin HEAD:tts-trial && break; sleep 5; done
