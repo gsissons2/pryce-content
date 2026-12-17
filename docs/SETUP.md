@@ -67,7 +67,7 @@ Every 60 days: redo steps 5, 6 and 7. Self-serve LinkedIn tokens cannot be refre
 
 ## F. Telegram approvals (about 5 minutes)
 
-Each weekly batch arrives in Telegram as photo albums with **Approve all** and **Hold** buttons. Approve merges the PR, which is the same approval as merging on GitHub. Only your chat can approve.
+Each weekly batch arrives in Telegram as photo albums with **Approve all** and **Hold** buttons. If you do nothing, the batch is merged automatically 24 hours after its render checks pass, and its posts go out on schedule (Graham's choice, 18 Dec 2026). **Hold** labels the PR `on-hold`, and it then waits until you tap Approve (or remove the label). Approve merges straight away. A batch with failed checks is never merged. Only your chat can approve or hold. To change the wait, set the repository variable `AUTO_APPROVE_HOURS` (for example `12`); `off` switches auto-approve off.
 
 1. **[Graham]** In Telegram, open **@BotFather**, send `/newbot`, give it a name (for example `Pryce Posts`) and a username ending in `bot`. BotFather replies with a token.
 2. **[Graham]** In GitHub, Settings, Secrets and variables, Actions, New repository secret: name `TELEGRAM_BOT_TOKEN`, value the token.
