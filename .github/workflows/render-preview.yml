@@ -71,6 +71,13 @@ jobs:
         with:
           fetch-depth: 0
 
+      # keep ElevenLabs clips between runs (keyed by text + voice + settings in engine/voiceover.py),
+      # so a re-render of an unchanged line costs no credits (Graham, 17 Dec: stay on ElevenLabs, cut waste)
+      - uses: actions/cache@v4
+        with:
+          path: out/.vo-cache
+          key: vo-cache-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: vo-cache-
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
