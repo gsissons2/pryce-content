@@ -142,3 +142,19 @@ class TestReplies(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestTrialReel(unittest.TestCase):
+    def test_strategy(self):
+        from publish import instagram
+        self.assertEqual(instagram.trial_strategy({"data": {"trialReel": True}}), "SS_PERFORMANCE")
+        self.assertEqual(instagram.trial_strategy({"data": {"trialReel": "manual"}}), "MANUAL")
+        self.assertIsNone(instagram.trial_strategy({"data": {}}))
+
+    def test_container_body(self):
+        from publish import instagram
+        out = io.StringIO()
+        ig = instagram.Instagram(Http(dry_run=True, out=out))
+        ig.post_reel("cap", video_url="https://pages/v.mp4", mode="url", trial="SS_PERFORMANCE")
+        self.assertIn('"graduation_strategy": "SS_PERFORMANCE"', out.getvalue())
+        self.assertNotIn("share_to_feed", out.getvalue())
