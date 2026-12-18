@@ -23,7 +23,7 @@ import sys
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from .common import (MAX_FAILURES, MAX_LATE_HOURS, PLATFORMS, Assets, PermanentError, PublishError, SkipForNow, UncertainError,
+from .common import (MAX_FAILURES, MAX_LATE_HOURS, MIRRORS, PLATFORMS, Assets, PermanentError, PublishError, SkipForNow, UncertainError,
                      iso, kind_of, now_utc, parse_time)
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -33,10 +33,11 @@ RENDER_TIMEOUT = 900
 PUBLISHERS = {
     "instagram": "publish.instagram:publish",
     "linkedin": "publish.linkedin:publish",
+    "facebook": "publish.facebook:publish",
     "tiktok": "publish.zernio:publish_tiktok",
     "youtube": "publish.zernio:publish_youtube",
 }
-URL_PLATFORMS = {"instagram", "tiktok", "youtube"}  # fetch media from GitHub Pages
+URL_PLATFORMS = {"instagram", "tiktok", "youtube", "facebook"}  # fetch media from GitHub Pages
 
 
 def get_publisher(platform: str):
@@ -84,6 +85,18 @@ def given_up(spec: dict, platform: str) -> bool:
 MAX_LATE = timedelta(hours=MAX_LATE_HOURS)
 
 
+def schedule_of(spec: dict) -> dict:
+    """The spec's schedule plus mirrored slots (Facebook at the Instagram time) where none is set."""
+    sched = dict(spec.get("schedule") or {})
+    for platform, source in MIRRORS.items():
+        off = os.environ.get(f"FB_MIRROR_{source.upper()}", "").strip().lower() in ("off", "false", "no", "0")
+        if platform == "facebook" and off:
+            continue
+        if platform not in sched and source in sched:
+            sched[platform] = sched[source]
+    return sched
+
+
 def due_slots(specs: list[tuple[Path, dict]], now: datetime, only: str | None = None) -> list[tuple]:
     """(path, spec, platform, when) for every slot to try now, oldest first.
 
@@ -93,7 +106,7 @@ def due_slots(specs: list[tuple[Path, dict]], now: datetime, only: str | None = 
     due = []
     for path, spec in specs:
         published = spec.get("published") or {}
-        for platform, when_raw in (spec.get("schedule") or {}).items():
+        for platform, when_raw in schedule_of(spec).items():
             if only and platform != only:
                 continue
             if platform not in PLATFORMS:

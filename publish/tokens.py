@@ -13,7 +13,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
-from . import instagram, linkedin, zernio
+from . import facebook, instagram, linkedin, zernio
 from .common import PublishError, SkipForNow
 from .http import Http
 
@@ -34,6 +34,18 @@ def whoami(http: Http) -> list[str]:
                 problems.append(f"IG_USER_ID does not match the token's user_id ({me.get('user_id')}).")
         except PublishError as e:
             problems.append(f"Instagram token check failed: {e}")
+    if os.environ.get("FB_PAGE_TOKEN"):
+        try:
+            r = http.request("GET", f"{facebook.HOST}/{facebook.API_VERSION}/me",
+                             headers={"Authorization": f"Bearer {os.environ['FB_PAGE_TOKEN']}"},
+                             params={"fields": "id,name"})
+            me = http.check(r, "Facebook /me").json()
+            print(f"Facebook: page {me.get('name')} id={me.get('id')}")
+            if os.environ.get("FB_PAGE_ID") and str(me.get("id")) != os.environ["FB_PAGE_ID"]:
+                problems.append(f"FB_PAGE_ID does not match the token's page id ({me.get('id')}). "
+                                "FB_PAGE_TOKEN must be the Page's token, not your personal one.")
+        except PublishError as e:
+            problems.append(f"Facebook Page token check failed: {e}")
     if os.environ.get("LINKEDIN_ACCESS_TOKEN"):
         try:
             r = http.request("GET", "https://api.linkedin.com/v2/userinfo",

@@ -200,6 +200,8 @@ def check_spec(spec: dict) -> dict[str, list[str]]:
             w = youtube_meta(spec)[2] if kind == "video" else ["youtube: only takes video formats, this slot will fail"]
         elif platform == "linkedin":
             w = linkedin_commentary(spec)[1] + linkedin_title(spec)[1]
+        elif platform == "facebook":
+            w = []
         else:
             w = [f"{platform}: unknown platform, it will be skipped"]
         if w:

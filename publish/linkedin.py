@@ -12,7 +12,7 @@ from datetime import date, datetime
 from urllib.parse import quote
 
 from . import captions
-from .common import PermanentError, PublishError, env
+from .common import PermanentError, PublishError, SkipForNow, env
 from .http import Http
 
 API = "https://api.linkedin.com/rest"
@@ -162,7 +162,14 @@ def publish(http: Http, spec: dict, assets) -> dict:
     text, warnings = captions.linkedin_commentary(spec)
     title, w = captions.linkedin_title(spec)
     warnings += w
-    li = LinkedIn(http)
+    # Company page only (Graham, 7 Dec 2026). LINKEDIN_ORG_URN is the page (urn:li:organization:<id>);
+    # the token (secret LINKEDIN_PAGE_TOKEN) needs w_organization_social from the Community Management API.
+    org = os.environ.get("LINKEDIN_ORG_URN", "").strip()
+    if not org and not http.dry_run:
+        raise SkipForNow("LINKEDIN_ORG_URN is not set: LinkedIn posts only from the Pryce Digital company page")
+    if org and not org.startswith("urn:li:"):
+        org = f"urn:li:organization:{org}"
+    li = LinkedIn(http, person=org or None)
     if assets.kind == "carousel":
         if not assets.pdf:
             raise PublishError(f"no carousel.pdf in {assets.dir}")

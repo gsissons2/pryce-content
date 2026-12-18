@@ -1,0 +1,35 @@
+name: Comment DMs
+
+# Answers keyword comments ("Comment DATES") on Instagram and Facebook with a private DM and a
+# public "Sent you a DM" reply, through our own Meta app (publish/replies.py, docs/COMMENTS.md).
+# Started by Tick every 10 minutes; the schedule below is a backup. Does nothing until the
+# Instagram or Facebook secrets are set.
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch: {}
+
+concurrency:
+  group: comment-dms
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  replies:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -q requests
+      - name: Answer keyword comments
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: python -m publish.replies --apply

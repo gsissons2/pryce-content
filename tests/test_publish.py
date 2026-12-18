@@ -18,6 +18,18 @@ from publish import captions, cleanup, instagram, linkedin, media, run as runmod
 from publish.common import Assets, PermanentError, PublishError, SkipForNow, UncertainError
 from publish.http import FakeResponse, Http
 
+_saved_mirrors = dict(runmod.MIRRORS)
+
+
+def setUpModule():
+    # These tests were written before Facebook mirrored Instagram; test_facebook.py covers the mirror.
+    # Not a mock patch: one test calls mock.patch.stopall.
+    runmod.MIRRORS.clear()
+
+
+def tearDownModule():
+    runmod.MIRRORS.update(_saved_mirrors)
+
 NOW = datetime(2026, 11, 20, 0, 0, tzinfo=timezone.utc)
 
 
@@ -54,7 +66,7 @@ def http():
 
 ENV = {
     "IG_USER_ID": "1784", "IG_ACCESS_TOKEN": "igtoken",
-    "LINKEDIN_ACCESS_TOKEN": "litoken", "LINKEDIN_PERSON_URN": "urn:li:person:abc",
+    "LINKEDIN_ACCESS_TOKEN": "litoken", "LINKEDIN_PERSON_URN": "urn:li:person:abc", "LINKEDIN_ORG_URN": "urn:li:organization:42",
     "ZERNIO_API_KEY": "zkey", "ZERNIO_TIKTOK_ACCOUNT_ID": "tt1", "ZERNIO_YOUTUBE_ACCOUNT_ID": "yt1",
     "IG_REELS_UPLOAD": "",
 }
@@ -255,7 +267,7 @@ class TestLinkedIn(Base):
         self.assertEqual(res["id"], "urn:li:share:999")
         self.assertEqual(res["url"], "https://www.linkedin.com/feed/update/urn:li:share:999/")
         init = self.t.find("POST", r"documents")[0]
-        self.assertEqual(init["json"], {"initializeUploadRequest": {"owner": "urn:li:person:abc"}})
+        self.assertEqual(init["json"], {"initializeUploadRequest": {"owner": "urn:li:organization:42"}})
         for c in self.t.find("POST", r"/rest/"):
             self.assertEqual(c["headers"]["Linkedin-Version"], linkedin.LINKEDIN_VERSION)
             self.assertEqual(c["headers"]["X-Restli-Protocol-Version"], "2.0.0")
@@ -264,7 +276,7 @@ class TestLinkedIn(Base):
         put = self.t.find("PUT", r"dms-uploads")[0]
         self.assertEqual(put["data"], a.pdf.read_bytes())
         post = self.t.find("POST", r"/rest/posts$")[0]["json"]
-        self.assertEqual(post["author"], "urn:li:person:abc")
+        self.assertEqual(post["author"], "urn:li:organization:42")
         self.assertEqual(post["content"]["media"], {"title": "Is this café open right now?", "id": "urn:li:document:D1"})
         self.assertEqual(post["commentary"], "Concept redesign \\(fictional\\). Hours first, {hashtag|\\#|webdesign}.")
         self.assertEqual(post["lifecycleState"], "PUBLISHED")
@@ -297,7 +309,7 @@ class TestLinkedIn(Base):
 
         init = self.t.find("POST", r"initializeUpload")[0]["json"]["initializeUploadRequest"]
         self.assertEqual(init["fileSizeBytes"], size)
-        self.assertEqual(init["owner"], "urn:li:person:abc")
+        self.assertEqual(init["owner"], "urn:li:organization:42")
         puts = self.t.find("PUT", r"dms-uploads")
         self.assertEqual([len(p["data"]) for p in puts], [4194304, size - 4194304])
         self.assertEqual(puts[0]["headers"]["Content-Type"], "application/octet-stream")

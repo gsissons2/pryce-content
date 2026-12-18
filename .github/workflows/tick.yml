@@ -28,3 +28,4 @@ jobs:
           gh workflow run telegram-poll.yml --ref main
           gh workflow run publish.yml --ref main -f dry_run=false
           gh workflow run inbox-report.yml --ref main
+          gh workflow run comment-dms.yml --ref main
