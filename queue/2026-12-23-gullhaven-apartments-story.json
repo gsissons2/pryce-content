@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-23-gullhaven-apartments-story",
+ "format": "story-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-23T12:30:00+11:00",
+  "tiktok": "2026-12-23T12:45:00+11:00",
+  "youtube": "2026-12-23T18:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "Holiday apartment owners: someone wants your New Year’s tonight. Can they book it from your homepage, or do they have to ring the office?\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "tiktok": "Holiday apartment owners: can someone book your New Year’s tonight, or do they have to ring the office? #accommodationmarketing #tourismbusiness #webdesign",
+  "youtube": {
+   "title": "Holiday apartments: New Year’s bookings shouldn’t be phone only",
+   "description": "A typical holiday apartment homepage that takes peak season bookings by phone only, rebuilt to show what’s free for New Year’s and book it on a phone. Free homepage review: prycedigital.com/book"
+  }
+ },
+ "alt": [],
+ "data": {
+  "business": "Gullhaven Apartments",
+  "before": {
+   "screen": "screens/gullhaven-before.json"
+  },
+  "after": {
+   "screen": "screens/gullhaven-after.json"
+  },
+  "cta": "bio",
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Right now. New Year’s. Your website.",
+    "vo": "[urgent] Right now, someone wants New Year’s on your website."
+   },
+   {
+    "show": "before",
+    "focus": [
+     "call",
+     "phone"
+    ],
+    "tags": [
+     "Peak season: phone only",
+     "Office: weekdays, 9 to 4"
+    ],
+    "tagPos": [
+     "above",
+     null
+    ],
+    "text": "Call the office. 9 to 4.",
+    "vo": "[dry] It says call the office. Nine to four."
+   },
+   {
+    "show": "before",
+    "text": "It’s 9 pm. Booking.com.",
+    "vo": "[sigh] It’s nine pm. Booking.com."
+   },
+   {
+    "show": "after",
+    "focus": "nye",
+    "text": "Shows what’s free,",
+    "vo": "[upbeat] Ours shows what’s free,"
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "tap": "book",
+    "text": "Booked tonight.",
+    "vo": "[pleased] booked tonight."
+   },
+   {
+    "show": "end",
+    "text": "Can yours take a booking tonight?",
+    "vo": "[warm] Can yours take a booking tonight? Link in bio."
+   }
+  ],
+  "closeup": {
+   "before": "call",
+   "after": "nye"
+  },
+  "cover": {
+   "bg": "blue",
+   "text": "Holiday apartments: New Year’s bookings by phone only?"
+  },
+  "transition": "flip",
+  "payoff": {
+   "kind": "booked",
+   "title": "Booking confirmed",
+   "sub": "2-bedroom, sea view · Tue 29 Dec to Fri 1 Jan · $1,020, booked direct"
+  },
+  "look": {
+   "before": "Old site",
+   "after": "Rebuilt",
+   "hookTag": "Website redesign · Before → After",
+   "bar": "thick",
+   "barText": "Homepage rebuild",
+   "pill": "acc"
+  }
+ },
+ "published": {}
+}

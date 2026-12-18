@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-22-one-in-eight",
+ "format": "stat-carousel",
+ "design": 2,
+ "schedule": {
+  "instagram": "2026-12-22T19:00:00+11:00",
+  "tiktok": "2026-12-22T19:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Just over 1 in 8 small-business websites score ‘good’ for speed on a phone.\n\nI ran Google’s lab test on 12,621 Australian small-business websites. It scores how fast a page loads on a simulated mid-range phone, out of 100. Google calls 90 and up ‘good’. Only 12.8% of sites got there. 59.9% landed in ‘needs work’ (50 to 89) and 27.3% scored under 50, which Google rates ‘poor’. The typical site scored 61.\n\nMost sites aren’t broken. They’re in the middle, a few fixes away from good.\n\nWhere does yours land? Comment SPEED and I’ll send you your score, a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free.\n\n#smallbusinessowner #australianbusiness #tradiebusiness #accommodationmarketing #webdesign",
+  "tiktok": "Just over 1 in 8 small-business websites score ‘good’ for speed on a phone. Most sit in the middle. Where does yours land? Comment SPEED. #smallbusinessowner #australianbusiness #webdesign"
+ },
+ "alt": [
+  "From our study. 1 in 8. Just over 1 in 8 small-business sites score ‘good’ for speed. 12.8% of 12,621 Australian small-business sites scored 90 or more on Google’s phone test.",
+  "Speed score, Google’s lab test. Most sit in the middle. Good, 90 to 100: 12.8% of sites, highlighted. Needs work, 50 to 89: 59.9%. Poor, under 50: 27.3%.",
+  "By the numbers. Sites tested: 12,621. Typical score: 61 out of 100. Good starts at 90. Got there: 1,621 sites.",
+  "Where does yours land? Comment SPEED and I’ll send you your score, a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free."
+ ],
+ "sources": [
+  "Pryce Digital Lighthouse study 2026, 12,621 Australian small-business sites (prycedigital.com/research)",
+  "overall_scores.performance: n 12,621, good_pct 12.8, needs_improvement_pct 59.9, poor_pct 27.3, median 61; chart_data.performance_histogram_10pt_bins, data/lighthouse-2026.json"
+ ],
+ "data": {
+  "hook": "Just over 1 in 8 small-business sites score ‘good’ for speed.",
+  "footer": "Google’s lab test · 12,621 AU sites · May–Sep 2026",
+  "coverKicker": "From our study of 12,621 Australian small-business websites",
+  "coverStat": {
+   "value": "1 in 8",
+   "label": "Just over 1 in 8: 12.8% scored 90 or more out of 100 on Google’s phone test"
+  },
+  "cover": {
+   "layout": "number",
+   "bg": "blue"
+  },
+  "slides": [
+   {
+    "type": "bars",
+    "kicker": "Speed score, Google’s lab test",
+    "title": "Most sit in the middle.",
+    "unit": "%",
+    "max": 100,
+    "bars": [
+     {
+      "label": "Good, 90 to 100",
+      "value": 12.8,
+      "highlight": true
+     },
+     {
+      "label": "Needs work, 50 to 89",
+      "value": 59.9
+     },
+     {
+      "label": "Poor, under 50",
+      "value": 27.3
+     }
+    ],
+    "foot": "Share of 12,621 sites"
+   },
+   {
+    "type": "statement",
+    "kicker": "By the numbers",
+    "size": 80,
+    "title": "Typical score: 61.",
+    "facts": [
+     {
+      "label": "Sites tested",
+      "value": "12,621 small-business sites"
+     },
+     {
+      "label": "Typical score",
+      "value": "61 out of 100"
+     },
+     {
+      "label": "Good starts at",
+      "value": "90 out of 100"
+     },
+     {
+      "label": "Got there",
+      "value": "1,621 sites"
+     }
+    ],
+    "foot": "Google’s lab test, simulated mid-range phone"
+   },
+   {
+    "type": "cta",
+    "foot": "Free · no obligation",
+    "cta": {
+     "dm": true,
+     "kicker": "Where does yours land?",
+     "headline": "Comment SPEED.",
+     "sub": "I’ll send you your score, a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free.",
+     "gets": [
+      "Your score, out of 100",
+      "Where a customer gives up",
+      "The first thing I’d fix"
+     ],
+     "gauge": {
+      "value": "?",
+      "needle": 50
+     }
+    }
+   }
+  ]
+ },
+ "published": {}
+}

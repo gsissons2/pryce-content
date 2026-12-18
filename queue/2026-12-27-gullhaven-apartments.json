@@ -1,0 +1,146 @@
+{
+ "id": "2026-12-27-gullhaven-apartments",
+ "format": "redesign-carousel",
+ "design": 2,
+ "markStyle": "numbers",
+ "schedule": {
+  "instagram": "2026-12-27T19:00:00+11:00",
+  "tiktok": "2026-12-27T19:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Holiday apartment owners: “phone bookings only” over New Year’s hands the booking to Booking.com.\n\nIt’s the busiest week of your year, and people are booking it on their phones at night, after the kids are down. A typical holiday apartment homepage tells them peak season is phone only, the office is open 9 to 4 on weekdays, and rates are on application. So they book what Booking.com shows as free, tonight. On a 3-night, $1,020 New Year’s stay, about 15% commission is $153.\n\nThe redesign says what’s free on the first photo, shows the dates and the minimum stay with the price, and books it with one button. No phone call.\n\nCan someone book your New Year’s tonight? Comment DATES and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "tiktok": "Holiday apartments: “phone only” over New Year’s hands the booking to Booking.com. Comment DATES for a free 2-min screen recording of your homepage. #accommodationmarketing #tourismbusiness #webdesign"
+ },
+ "alt": [
+  "Website redesign, for holiday apartment owners. New Year’s bookings: phone only, 9 to 4. People book at night, on Booking.com. A phone showing the usual holiday apartment homepage, angled, its ‘bookings are taken by phone only’ line ringed.",
+  "Up close: the usual homepage’s ‘Peak season bookings are taken by phone only. Please call during office hours.’ next to the redesign’s ‘New Year’s: 2 apartments free’.",
+  "The usual homepage with numbered problems: peak season bookings by phone only, rates on application, and an office open Monday to Friday, 9am to 4pm.",
+  "The redesign: ‘New Year’s: 2 apartments free’ on the first photo, a 2-bedroom sea-view apartment for Tue 29 Dec to Fri 1 Jan, 3 nights at $340 a night, $1,020, booked with one button, and the minimum stays listed.",
+  "9 pm, a parent wants New Year’s at the beach. Who gets the booking? Your site now, phone only, 9 to 4: closed. Booking.com: now, and about $153 of a $1,020 stay. Your site redesigned, free dates and the price: now, booked direct.",
+  "Can someone book your New Year’s tonight? Comment DATES and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free."
+ ],
+ "data": {
+  "business": "Gullhaven Apartments",
+  "post": "30",
+  "banner": false,
+  "bannerSub": "For holiday apartment owners",
+  "footLabel": "Website redesign",
+  "hook": "Holiday apartments: New Year’s is phone only, 9 to 4.",
+  "hookSub": "Holiday apartments: people book at night. This homepage says call the office.",
+  "before": {
+   "screen": "screens/gullhaven-before.json",
+   "title": "Call us. Weekdays.",
+   "stat": "New Year’s: phone only",
+   "items": [
+    {
+     "title": "Phone bookings only",
+     "body": "Over the busiest week of the year.",
+     "mark": "call",
+     "anchor": {
+      "x": 0.95,
+      "y": 0.4
+     }
+    },
+    {
+     "title": "Rates on application",
+     "body": "No price until they ring and ask.",
+     "mark": "min",
+     "anchor": {
+      "x": 0.9,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "Office: 9 to 4",
+     "body": "Weekdays. People book at night.",
+     "mark": "phone",
+     "anchor": {
+      "x": 0.8,
+      "y": 0.75
+     }
+    }
+   ]
+  },
+  "after": {
+   "screen": "screens/gullhaven-after.json",
+   "title": "Book it tonight.",
+   "stat": "New Year’s: book online",
+   "items": [
+    {
+     "title": "What’s still free",
+     "body": "New Year’s, said on the first photo.",
+     "mark": "nye",
+     "anchor": {
+      "x": 1.1,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "Dates, nights, price",
+     "body": "3-night minimum and $1,020, shown up front.",
+     "mark": "rate",
+     "anchor": {
+      "x": 0.6,
+      "y": 0.95
+     }
+    },
+    {
+     "title": "One button books it",
+     "body": "No phone call, no office hours.",
+     "mark": "book",
+     "anchor": {
+      "x": 1.09,
+      "y": 0.5
+     }
+    }
+   ]
+  },
+  "closeup": {
+   "before": 0,
+   "after": 0,
+   "title": "Call the office, or book?",
+   "beforeTitle": "Phone only.",
+   "afterTitle": "2 apartments free."
+  },
+  "cover": {
+   "layout": "tilt",
+   "bg": "paper",
+   "mark": "call"
+  },
+  "money": {
+   "kicker": "9 pm. A parent wants New Year’s at the beach.",
+   "title": "Who gets the booking?",
+   "rows": [
+    {
+     "label": "Your site, now",
+     "note": "Phone only, 9 to 4 on weekdays",
+     "value": "Closed"
+    },
+    {
+     "label": "Booking.com",
+     "note": "Keeps about $153 of a $1,020 stay",
+     "value": "Now"
+    },
+    {
+     "label": "Your site, redesigned",
+     "note": "Free dates and the price, booked direct",
+     "value": "Now",
+     "good": true
+    }
+   ],
+   "foot": "About 15% commission on a 3-night, $1,020 stay is $153."
+  },
+  "cta": {
+   "dm": true,
+   "kicker": "Want to see yours?",
+   "headline": "Comment DATES.",
+   "sub": "I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free.",
+   "gets": [
+    "Your homepage, recorded on a phone",
+    "Where a guest gives up",
+    "The first thing I’d fix"
+   ]
+  }
+ },
+ "published": {}
+}

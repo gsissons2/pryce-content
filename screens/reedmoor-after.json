@@ -1,0 +1,118 @@
+{
+ "business": "Reedmoor Motor Inn",
+ "state": "after",
+ "theme": {
+  "bg": "#EEF0EC",
+  "ink": "#1B2422",
+  "muted": "#5B6662",
+  "accent": "#24584F",
+  "accent2": "#C2612D",
+  "box": "#F5F7F3",
+  "line": "#D8DED7",
+  "display": "'DM Serif Display'"
+ },
+ "blocks": [
+  {
+   "type": "photoOverlay",
+   "id": "photo-header",
+   "height": 244,
+   "photo": "motel/boat-trailer-house.jpg",
+   "pos": "center 42%",
+   "shade": "linear-gradient(180deg, rgba(20,22,18,0.60) 0%, rgba(20,22,18,0.05) 42%, rgba(20,22,18,0.68) 100%)",
+   "blocks": [
+    {
+     "type": "status",
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "header",
+     "height": 52,
+     "logo": "Reedmoor Motor Inn",
+     "logoFont": "'DM Serif Display'",
+     "logoSize": 22,
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "spacer"
+    },
+    {
+     "type": "group",
+     "padding": "0 20px 8px",
+     "blocks": [
+      {
+       "type": "chip",
+       "id": "boat",
+       "text": "Boat and trailer parking on site",
+       "bg": "#24584F",
+       "dot": "#FFD27A"
+      }
+     ]
+    },
+    {
+     "type": "caption",
+     "text": "Motel by the lakes · Lakes Entrance"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "padding": "12px 16px 0",
+   "gap": 12,
+   "blocks": [
+    {
+     "type": "group",
+     "padding": "0 4px",
+     "blocks": [
+      {
+       "type": "menuList",
+       "id": "anglers",
+       "title": "Bringing the boat?",
+       "link": "Map",
+       "items": [
+        [
+         "Trailer bays",
+         "Up to 12 m"
+        ],
+        [
+         "Nearest boat ramp",
+         "4 min drive"
+        ],
+        [
+         "Fish cleaning bench",
+         "Out the back"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "bookingCard",
+     "id": "booking",
+     "dates": [
+      [
+       "CHECK IN",
+       "Fri 8 Jan"
+      ],
+      [
+       "CHECK OUT",
+       "Mon 11 Jan"
+      ]
+     ],
+     "guests": [
+      "GUESTS",
+      "2 adults"
+     ],
+     "room": "Queen room + trailer bay, 3 nights",
+     "roomSub": "$165 a night · bay included",
+     "price": "$495",
+     "button": "Book room and bay",
+     "note": "Your trailer bay is held with the room."
+    }
+   ]
+  }
+ ],
+ "browser": {
+  "url": "reedmoormotorinn.com.au",
+  "tone": "light"
+ }
+}

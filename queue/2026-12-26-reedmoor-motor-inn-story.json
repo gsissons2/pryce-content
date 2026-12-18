@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-26-reedmoor-motor-inn-story",
+ "format": "story-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-26T12:30:00+11:00",
+  "tiktok": "2026-12-26T12:45:00+11:00",
+  "youtube": "2026-12-26T18:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "Motel owners: read your homepage like the guest towing a boat. Does it say where the trailer goes?\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "tiktok": "Motel owners: read your homepage like the guest towing a boat. Does it say where the trailer goes? #accommodationmarketing #tourismbusiness #webdesign",
+  "youtube": {
+   "title": "Motel owners: ‘ample parking’ won’t book the guest with a boat",
+   "description": "A typical motel homepage that says ‘ample parking’, rebuilt to say boat and trailer parking on site and book the room with a trailer bay. Free homepage review: prycedigital.com/book"
+  }
+ },
+ "alt": [],
+ "data": {
+  "business": "Reedmoor Motor Inn",
+  "before": {
+   "screen": "screens/reedmoor-before.json"
+  },
+  "after": {
+   "screen": "screens/reedmoor-after.json"
+  },
+  "cta": "bio",
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Your motel’s website. Towing a boat.",
+    "vo": "[playful] Read your motel’s website like a guest towing a boat."
+   },
+   {
+    "show": "before",
+    "focus": "list",
+    "tags": "‘Ample parking’",
+    "text": "‘Ample parking.’ For a 6-metre boat?",
+    "vo": "[deadpan] ‘Ample parking.’ For a six-metre boat?"
+   },
+   {
+    "show": "before",
+    "focus": "book",
+    "text": "No idea. No booking.",
+    "vo": "[dry] No idea. No booking."
+   },
+   {
+    "show": "after",
+    "focus": "boat",
+    "text": "Trailer parking, on site.",
+    "vo": "[upbeat] Ours says trailer parking, on site."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "tap": "book",
+    "text": "Room and bay, booked.",
+    "vo": "[pleased] Room and bay, booked."
+   },
+   {
+    "show": "end",
+    "text": "Which guest does yours forget?",
+    "vo": "[warm] Which guest does yours forget? Link in bio."
+   }
+  ],
+  "closeup": {
+   "before": "list",
+   "after": "boat"
+  },
+  "cover": {
+   "bg": "ink",
+   "text": "Motel owners: ‘ample parking’ won’t book the boat crowd."
+  },
+  "transition": "swipe",
+  "payoff": {
+   "kind": "booked",
+   "title": "Booking confirmed",
+   "sub": "Queen room + trailer bay · Fri 8 to Mon 11 Jan · $495, booked direct"
+  },
+  "look": {
+   "before": "Read aloud",
+   "after": "Our redesign",
+   "bar": "none",
+   "barText": "Before / after",
+   "pill": "line"
+  }
+ },
+ "published": {}
+}
