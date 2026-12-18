@@ -1,0 +1,128 @@
+{
+ "business": "Thistlewick Homestead",
+ "state": "before",
+ "theme": {
+  "bg": "#F6F6F6",
+  "ink": "#3B332B",
+  "muted": "#7A6F63",
+  "accent": "#6B4A2B",
+  "line": "#DDD6CB",
+  "display": "'Playfair Display'"
+ },
+ "blocks": [
+  {
+   "type": "photoOverlay",
+   "id": "hero",
+   "height": 236,
+   "photo": "cand/house-red-roof.jpg",
+   "pos": "center 60%",
+   "shade": "rgba(24,18,12,0.34)",
+   "blocks": [
+    {
+     "type": "status",
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "header",
+     "height": 56,
+     "logo": "Thistlewick Homestead",
+     "logoFont": "'Playfair Display'",
+     "logoItalic": true,
+     "logoSize": 23,
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "spacer"
+    },
+    {
+     "type": "group",
+     "padding": "0 24px 20px",
+     "gap": 6,
+     "blocks": [
+      {
+       "type": "h1",
+       "text": "Country bed & breakfast",
+       "size": 26,
+       "weight": 400,
+       "font": "'Playfair Display'",
+       "color": "#FFFFFF",
+       "ls": 0
+      },
+      {
+       "type": "para",
+       "text": "Mirboo North, South Gippsland",
+       "size": 14,
+       "font": "'Open Sans'",
+       "color": "rgba(255,255,255,0.88)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "id": "enquiry-head",
+   "bg": "#F6F6F6",
+   "padding": "22px 20px 0",
+   "gap": 8,
+   "blocks": [
+    {
+     "type": "h1",
+     "text": "Booking Enquiry",
+     "size": 21,
+     "weight": 700,
+     "font": "Montserrat",
+     "color": "#6B4A2B",
+     "ls": 0
+    },
+    {
+     "type": "group",
+     "id": "reply",
+     "padding": "0 30px 0 0",
+     "blocks": [
+      {
+       "type": "para",
+       "text": "To check availability, please complete this form. We will reply to your enquiry within 24–48 hours.",
+       "size": 13,
+       "font": "'Open Sans'",
+       "color": "#666666"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "longForm",
+   "id": "form",
+   "titleColor": "#6B4A2B",
+   "title": "",
+   "intro": "",
+   "rows": [
+    [
+     "Your Name *"
+    ],
+    [
+     "Email *",
+     "Phone *"
+    ],
+    [
+     "Arrival Date *",
+     "Departure Date *"
+    ],
+    [
+     "Number of Guests *"
+    ],
+    [
+     "Your Message"
+    ]
+   ]
+  }
+ ],
+ "browser": {
+  "url": "thistlewickhomestead.com.au",
+  "tone": "light"
+ },
+ "clutter": [
+  "cookie"
+ ]
+}

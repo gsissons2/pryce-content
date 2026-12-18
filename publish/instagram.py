@@ -155,9 +155,15 @@ class Instagram:
         return str(cid)
 
     def post_reel(self, caption: str, *, video_path=None, video_url: str | None = None,
-                  cover_url: str | None = None, mode: str = "resumable", share_to_feed: bool = True) -> dict:
+                  cover_url: str | None = None, mode: str = "resumable", share_to_feed: bool = True,
+                  trial: str | None = None) -> dict:
         self.ensure_quota()
         body = {"media_type": "REELS", "caption": caption, "share_to_feed": bool(share_to_feed)}
+        if trial:
+            # Trial Reel: shown to non-followers first. SS_PERFORMANCE lets Instagram share it with
+            # followers if it does well; MANUAL leaves that to us. Trial reels never show on the grid.
+            body["trial_params"] = {"graduation_strategy": trial}
+            body.pop("share_to_feed")
         if cover_url:
             body["cover_url"] = cover_url
         cid = None
@@ -180,6 +186,16 @@ class Instagram:
         return {"id": mid, "url": self.permalink(mid)}
 
 
+def trial_strategy(spec: dict) -> str | None:
+    """data.trialReel: true = SS_PERFORMANCE (auto-share to followers if it performs), "MANUAL", or false/absent."""
+    value = (spec.get("data") or {}).get("trialReel", spec.get("trialReel"))
+    if value is True:
+        return "SS_PERFORMANCE"
+    if isinstance(value, str) and value.upper() in ("SS_PERFORMANCE", "MANUAL"):
+        return value.upper()
+    return None
+
+
 def publish(http: Http, spec: dict, assets) -> dict:
     caption, warnings = captions.instagram_caption(spec)
     ig = Instagram(http)
@@ -195,7 +211,7 @@ def publish(http: Http, spec: dict, assets) -> dict:
         video_url = assets.urls.get(assets.video.name)
         # "instagramGrid": false posts the Reel to the Reels tab only, keeping it off the profile grid (WRITER.md, Grid variety)
         result = ig.post_reel(caption, video_path=assets.video, video_url=video_url, cover_url=cover, mode=mode,
-                              share_to_feed=spec.get("instagramGrid", True) is not False)
+                              share_to_feed=spec.get("instagramGrid", True) is not False, trial=trial_strategy(spec))
     result["warnings"] = warnings + ig.warnings
     return result
 

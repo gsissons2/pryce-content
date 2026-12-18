@@ -35,15 +35,25 @@ If a TikTok post is still processing when the run finishes (TikTok can take hour
 2. **[Graham]** Go to developers.facebook.com, log in, My Apps, Create app. Pick the use case for managing messaging and content on Instagram. Name it `Pryce Publisher`. This gives you "Instagram API" with "API setup with Instagram login".
 3. **[Graham]** App roles, Roles, Add people, **Instagram Tester**, enter `madebypryce`.
 4. **[Graham]** Accept the invite as @madebypryce: open instagram.com in a browser, Settings, Apps and websites, Tester invites, Accept. (Meta moves this page around. If it is not there, search Instagram Help for "tester invite".)
-5. **[Graham]** Back in the app: Instagram, API setup with Instagram login. Check the permissions list has `instagram_business_basic` and `instagram_business_content_publish`. Standard Access is enough because you own the account. No App Review.
+5. **[Graham]** Back in the app: Instagram, API setup with Instagram login. Check the permissions list has `instagram_business_basic`, `instagram_business_content_publish`, `instagram_business_manage_comments` and `instagram_business_manage_messages` (the last two answer "Comment DATES" with a DM, docs/COMMENTS.md). Standard Access is enough because you own the account. No App Review.
 6. **[Graham]** Under "Generate access tokens", Add account, log in as @madebypryce, allow. Click Generate token and copy it. It lasts 60 days. Add it as secret `IG_ACCESS_TOKEN`.
 7. **[Graham]** The same section shows the account's id. Add it as secret `IG_USER_ID`.
 8. **[Graham]** Check it: run Token check. It should print `Instagram: @madebypryce user_id=...`, and that number must equal `IG_USER_ID`. If they differ, use the printed `user_id`.
-9. Leave the app in Development mode. That is fine for your own tester account.
+9. Publishing works in Development mode. For keyword DMs to reach people who are not on the app, switch the app to **Live** (top of the dashboard). Live needs a privacy policy URL (`https://prycedigital.com/privacy`) and a category; Standard Access still needs no App Review. If Meta refuses a DM anyway, the comment gets a public reply with the link instead.
 
 Token check refreshes this token every week, which pushes its expiry out another 60 days. If Instagram ever hands back a different token string, Token check opens an issue and you redo step 6.
 
-## D. LinkedIn (your personal profile)
+## D. LinkedIn (Pryce Digital company page only)
+
+Posts go out only as the company page (linkedin.com/company/prycedigital), never your profile. Posting as a page needs LinkedIn's **Community Management API**, which LinkedIn grants on application (free; needs a registered business, a business email and you as the page's super admin). Until it is granted, every LinkedIn slot is skipped.
+
+1. **[Graham]** In the Pryce Publisher LinkedIn app (steps below if it doesn't exist), Products tab, request **Community Management API**. Fill in the form as Pryce Digital with studio@prycedigital.com. Wait for approval (Development tier first).
+2. **[Graham]** Token generator (step 5 below) with scopes `w_organization_social`, `r_organization_social`, `rw_organization_admin`. Add it as secret `LINKEDIN_PAGE_TOKEN` (not `LINKEDIN_ACCESS_TOKEN`, which is the old personal one and is never used).
+3. **[Graham]** Add variable `LINKEDIN_ORG_URN` = `urn:li:organization:<id>`. The id is the number in the page admin URL (linkedin.com/company/<id>/admin).
+4. **[Graham]** Update `LINKEDIN_TOKEN_EXPIRES` (today plus 60 days). Every 60 days, redo step 2.
+5. Writers add a `linkedin` slot and caption to specs again (docs/WRITER.md).
+
+The app setup from before (personal profile) is kept below for reference.
 
 1. **[Graham]** LinkedIn only allows a developer app that is tied to a Company Page. If Pryce Digital has no page yet: linkedin.com, the grid icon (For Business), Create a Company Page. Free.
 2. **[Graham]** Go to linkedin.com/developers/apps, Create app. Name `Pryce Publisher`, LinkedIn Page: Pryce Digital, privacy policy URL from your site, a logo. Create.
@@ -92,6 +102,12 @@ Taps are picked up every 10 minutes, so an approval can take up to 10 minutes (s
 | `LINKEDIN_TOKEN_EXPIRES` | variable | LinkedIn token expiry, `YYYY-MM-DD` |
 | `ZERNIO_TIKTOK_PRIVACY` | variable, optional | TikTok privacy level, default `PUBLIC_TO_EVERYONE` |
 | `IG_REELS_UPLOAD` | variable, optional | `url` to always send Reels by link instead of direct upload |
+| `FB_PAGE_ID` | secret | Pryce Digital Facebook Page id (section J) |
+| `FB_PAGE_TOKEN` | secret | Page access token, never expires (section J) |
+| `FB_MIRROR_INSTAGRAM` | variable, optional | `off` stops Facebook posting at every Instagram time |
+| `LINKEDIN_PAGE_TOKEN` | secret | LinkedIn token with `w_organization_social` (section D) |
+| `LINKEDIN_ORG_URN` | variable | `urn:li:organization:<id>` of the Pryce Digital page |
+| `AUTO_APPROVE_HOURS` | variable, optional | hours before an un-held batch merges itself (default 24, `off`) |
 | `TELEGRAM_BOT_TOKEN` | secret | Telegram bot token from @BotFather |
 | `TELEGRAM_CHAT_ID` | secret | your Telegram chat id (the bot tells you) |
 | `GMAIL_USER` | secret | mailbox for the inbox report, `studio@prycedigital.com` |
@@ -134,6 +150,17 @@ The folders and which senders go where are in `config/inbox-rules.json`. `"autof
 
 This repo is public, so the report script never prints senders, subjects or counts to the Actions log.
 
+
+## J. Facebook Page (about 15 minutes)
+
+Every post that has an Instagram slot also goes to the Pryce Digital Facebook Page at the same time: carousels as a multi-photo post, videos as a Page Reel. Keyword comments there get the same DM as on Instagram.
+
+1. **[Graham]** If there is no Pryce Digital Facebook Page yet: facebook.com, Menu, Page, Create. Name `Pryce Digital`, category Web Designer, then add the logo, prycedigital.com and studio@prycedigital.com. Location just Melbourne.
+2. **[Graham]** In the same Meta app (Pryce Publisher), Use cases, Add use case, **Manage everything on your Page**. Add the permissions `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`, `pages_manage_engagement` and `pages_messaging`.
+3. **[Graham]** Open developers.facebook.com/tools/explorer. Pick the app, User token, tick those permissions, Generate Access Token, allow the Pryce Digital Page.
+4. **[Graham]** Click the blue info icon next to the token, Open in Access Token Tool, **Extend Access Token** (makes a 60-day user token). Paste that long token back into the Explorer.
+5. **[Graham]** In the Explorer, run `me/accounts`. Copy the Page's `id` into secret `FB_PAGE_ID` and its `access_token` into secret `FB_PAGE_TOKEN`. A Page token made from a long-lived user token does not expire.
+6. **[Graham]** Run Token check. It should print `Facebook: page Pryce Digital id=...`.
 
 ## K. Swipe file (optional, about 5 minutes once Meta is set up)
 

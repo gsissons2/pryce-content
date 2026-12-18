@@ -1,0 +1,110 @@
+{
+ "business": "Thistlewick Homestead",
+ "state": "after",
+ "theme": {
+  "bg": "#F4EFE6",
+  "ink": "#26221C",
+  "muted": "#6F675B",
+  "accent": "#5B4A2E",
+  "accent2": "#A8442A",
+  "box": "#F8F4EC",
+  "line": "#E5DCCB",
+  "display": "'DM Serif Display'"
+ },
+ "blocks": [
+  {
+   "type": "photoOverlay",
+   "id": "photo-header",
+   "height": 236,
+   "photo": "cand/house-red-roof.jpg",
+   "pos": "center 60%",
+   "shade": "linear-gradient(180deg, rgba(20,22,18,0.60) 0%, rgba(20,22,18,0.05) 42%, rgba(20,22,18,0.68) 100%)",
+   "blocks": [
+    {
+     "type": "status",
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "header",
+     "height": 52,
+     "logo": "Thistlewick Homestead",
+     "logoFont": "'DM Serif Display'",
+     "logoSize": 23,
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "spacer"
+    },
+    {
+     "type": "group",
+     "padding": "0 20px 8px",
+     "blocks": [
+      {
+       "type": "chip",
+       "id": "free",
+       "text": "2 rooms free for your dates",
+       "bg": "#5B4A2E",
+       "dot": "#B9E3A0"
+      }
+     ]
+    },
+    {
+     "type": "caption",
+     "text": "Bed & breakfast · Mirboo North · 4 rooms"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "padding": "16px 16px 0",
+   "gap": 18,
+   "blocks": [
+    {
+     "type": "bookingCard",
+     "id": "booking",
+     "dates": [
+      [
+       "CHECK IN",
+       "Fri 15 Jan"
+      ],
+      [
+       "CHECK OUT",
+       "Sun 17 Jan"
+      ]
+     ],
+     "guests": [
+      "GUESTS",
+      "2 adults"
+     ],
+     "room": "Verandah Room, 2 nights",
+     "roomSub": "$200 a night · cooked breakfast",
+     "price": "$400",
+     "button": "Book these dates",
+     "note": "Confirmed straight away. No enquiry form."
+    },
+    {
+     "type": "roomCards",
+     "id": "rooms",
+     "title": "Rooms",
+     "link": "See all 4",
+     "rooms": [
+      {
+       "photo": "motel/bnb-bed-fireplace.jpg",
+       "name": "Verandah",
+       "price": "from $200"
+      },
+      {
+       "photo": "motel/bnb-bed-check.jpg",
+       "name": "Garden",
+       "price": "from $180"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "browser": {
+  "url": "thistlewickhomestead.com.au",
+  "tone": "light"
+ }
+}
