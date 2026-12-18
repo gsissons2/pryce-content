@@ -6,7 +6,10 @@ from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from pathlib import Path
 
-PLATFORMS = ("instagram", "tiktok", "youtube", "linkedin")
+PLATFORMS = ("instagram", "tiktok", "youtube", "linkedin", "facebook")
+# A platform with no slot of its own posts at the same time as another one's slot.
+# Facebook mirrors Instagram unless FB_MIRROR_INSTAGRAM=off (Graham, 18 Dec 2026: "we should post on facebook").
+MIRRORS = {"facebook": "instagram"}
 CAROUSEL_FORMATS = {"redesign-carousel", "stat-carousel"}
 VIDEO_FORMATS = {"redesign-video", "stat-video", "story-video"}
 MAX_FAILURES = 3
