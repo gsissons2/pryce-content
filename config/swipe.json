@@ -1,0 +1,8 @@
+{
+  "_about": "Weekly swipe file (publish/swipe.py, .github/workflows/swipe.yml). Instagram business or creator accounts whose Reels speak to accommodation and trades owners. The run lists any account it can't read: replace those. Add accounts the writer keeps seeing do well. Only hook structures are copied, never words, footage or looks.",
+  "accounts": ["littlehotelier", "cloudbeds", "siteminder", "hostaway"],
+  "perAccount": 25,
+  "days": 45,
+  "minOutlier": 2.0,
+  "top": 15
+}

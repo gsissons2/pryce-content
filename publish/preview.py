@@ -52,9 +52,10 @@ def _checks_table(checks) -> str:
     return "\n".join(rows) + "\n"
 
 
-def build_section(spec: dict, code: int, log: str, checks, assets: Assets | None, urls: dict, note: str) -> str:
+def build_section(spec: dict, code: int, log: str, checks, assets: Assets | None, urls: dict, note: str,
+                  prepost: dict | None = None) -> str:
     sid = spec["id"]
-    status = "PASS" if code == 0 else "FAIL"
+    status = "FAIL" if code != 0 else "HOLD" if prepost and prepost.get("hold") else "PASS"
     lines = [f"### {status} `{sid}` ({spec.get('format', '?')})", ""]
     sched = spec.get("schedule") or {}
     if sched:
@@ -74,6 +75,8 @@ def build_section(spec: dict, code: int, log: str, checks, assets: Assets | None
     elif note:
         lines += [f"_{note}_", ""]
     lines += ["**Checks**", "", _checks_table(checks)]
+    if prepost:
+        lines += [prepost_md(prepost)]
     warnings = captions.check_spec(spec)
     if warnings:
         lines += ["**Caption warnings**", ""]
@@ -84,7 +87,21 @@ def build_section(spec: dict, code: int, log: str, checks, assets: Assets | None
     return "\n".join(lines)
 
 
-def summary_entry(spec: dict, code: int, assets: Assets | None, urls: dict) -> dict:
+def prepost_md(r: dict) -> str:
+    sys.path.insert(0, str(ROOT / "engine"))
+    import prepost
+    return prepost.markdown(r)
+
+
+def load_prepost(out_dir: Path) -> dict | None:
+    f = out_dir / "prepost.json"
+    try:
+        return json.loads(f.read_text(encoding="utf-8")) if f.is_file() else None
+    except ValueError:
+        return None
+
+
+def summary_entry(spec: dict, code: int, assets: Assets | None, urls: dict, prepost: dict | None = None) -> dict:
     """One post for the Telegram notifier: image links, video link, first caption."""
     caps = spec.get("captions") or {}
     caption = next((caps[k] for k in ("instagram", "tiktok", "linkedin") if caps.get(k)), "")
@@ -96,10 +113,12 @@ def summary_entry(spec: dict, code: int, assets: Assets | None, urls: dict) -> d
             if assets.cover and assets.cover.name in urls:
                 images = [urls[assets.cover.name]]
             video = urls.get(assets.video.name, "")
-    return {"id": spec["id"], "format": spec.get("format", "?"), "status": "PASS" if code == 0 else "FAIL",
+    return {"id": spec["id"], "format": spec.get("format", "?"), "status": "FAIL" if code != 0 else "HOLD" if prepost and prepost.get("hold") else "PASS",
             "schedule": spec.get("schedule") or {}, "caption": caption,
             "captions": {k: v for k, v in caps.items() if isinstance(v, str) and v.strip()},
-            "images": images, "video": video}
+            "images": images, "video": video,
+            "prepost": None if not prepost else {"score": prepost["score"], "hold": prepost["hold"],
+                                                 "top": [f["msg"] for f in prepost["fixes"] if f["pts"]][:2]}}
 
 
 def grid_preview(specs: list[dict], out: Path, media_root: Path | None, pr, summary: dict) -> str:
@@ -167,8 +186,11 @@ def main(argv: list[str] | None = None) -> int:
                                               media.RAW_BASE) for f in files}
         except PublishError as e:
             note = f"Previews not staged: {e}"
-        sections.append(build_section(spec, code, log, checks, assets, urls, note))
-        summary_posts.append(summary_entry(spec, code, assets, urls))
+        pp = load_prepost(out_dir)
+        if pp and pp.get("hold"):
+            failed = True  # a held post fails the preview check, so its batch can't auto-post
+        sections.append(build_section(spec, code, log, checks, assets, urls, note, pp))
+        summary_posts.append(summary_entry(spec, code, assets, urls, pp))
         rendered.append(spec)
 
     head = [MARKER, "## Render preview", ""]

@@ -1,0 +1,271 @@
+#!/usr/bin/env python3
+"""Pre-post check: score a post out of 100 before it goes out, with each fix pinned to a second.
+
+Rules, not a trained model. They come from WRITER.md ("What works on short-form", the strict
+audits of Dec 2026) and the Ripping-style checks Graham asked for on 18 Dec 2026: the hook lands
+in the first 3 seconds, one idea per line, no dead air, a live comment keyword, nothing under the
+app buttons. The retention curve is a rough guide built from the same rules, never a measurement.
+
+render.py calls run() after each render and writes out/<id>/prepost.json. publish/preview.py
+shows the score in the PR comment and fails the check (so the batch can't auto-post) when a post
+scores under config/prepost.json "holdBelow". It never blocks the publisher itself.
+
+    python engine/prepost.py queue/<spec>.json [...]   # quick check without rendering (estimates timing)
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+CONFIG = ROOT / "config" / "prepost.json"
+KEYWORDS_FILE = ROOT / "config" / "comment-automations.json"
+CAROUSELS = {"redesign-carousel", "stat-carousel"}
+WORDS_PER_SEC = 2.9      # Emma on Eleven v4 at tempo 1.15, measured on Dec 2026 renders; only for estimates
+HOOK_SECS = 3.0
+WEBSITE = re.compile(r"\b(website|homepage|home page|site|web site)\b", re.I)
+HOOKY = re.compile(r"(\?|\$|\d|\byou\b|\byour\b|\byou're\b|\bstop\b|\bnever\b|\bevery\b)", re.I)
+TAG = re.compile(r"\[[^\]]*\]")
+COMMENT_WORD = re.compile(r"\bComment\s+([A-Z]{3,})\b")
+
+
+def config() -> dict:
+    base = {"enabled": True, "holdBelow": 60}
+    if CONFIG.is_file():
+        base.update(json.loads(CONFIG.read_text()))
+    return base
+
+
+def live_keywords() -> set[str]:
+    if not KEYWORDS_FILE.is_file():
+        return set()
+    sets = json.loads(KEYWORDS_FILE.read_text()).get("sets", [])
+    return {k.upper() for s in sets for k in s.get("keywords", [])}
+
+
+def _words(text: str) -> list[str]:
+    return [w for w in TAG.sub(" ", text or "").replace("...", " ").split() if re.search(r"\w", w)]
+
+
+def _sentences(text: str) -> int:
+    """Full stops, not the "..." pauses the voice direction uses."""
+    text = re.sub(r"\.\.\.|…", " ", TAG.sub(" ", text or ""))
+    return len([s for s in re.split(r"[.?!]+", text) if re.search(r"\w", s)])
+
+
+class Report:
+    def __init__(self):
+        self.score = 100
+        self.fixes: list[dict] = []
+        self.dips: list[tuple[float, float]] = []  # (second, extra drop in %)
+
+    def fix(self, pts: int, msg: str, at: float | None = None, area: str = ""):
+        self.score -= pts
+        self.fixes.append({"pts": pts, "at": None if at is None else round(at, 1), "area": area, "msg": msg})
+
+
+# Video ---------------------------------------------------------------------
+def _timeline(spec: dict, meta: dict | None, voice: list | None):
+    """Per beat: (start s, spoken start s, spoken end s, [[word, abs s]]). Estimated when there's no render."""
+    beats = spec.get("data", {}).get("beats") or []
+    starts = (meta or {}).get("starts") or []
+    rows, t = [], 0.0
+    for i, b in enumerate(beats):
+        v = voice[i] if voice and i < len(voice) else None
+        n = len(_words(b.get("vo", "")))
+        secs = v["secs"] if v else n / WORDS_PER_SEC
+        s0 = starts[i] if i < len(starts) else t
+        vo0 = s0 + 0.02
+        words = [[w, vo0 + ws] for w, ws in (v.get("words") or [])] if v else \
+            [[w, vo0 + k / WORDS_PER_SEC] for k, w in enumerate(_words(b.get("vo", "")))]
+        rows.append((s0, vo0, vo0 + secs, words))
+        t = vo0 + secs + 0.25
+    duration = (meta or {}).get("duration") or (t if rows else 0)
+    return rows, duration, bool(voice and any(voice))
+
+
+def check_video(spec: dict, rep: Report, meta: dict | None, voice: list | None):
+    d = spec.get("data", {})
+    beats = d.get("beats") or []
+    if not beats:
+        rep.fix(10, "No beats to check: only story-style videos with data.beats get a full check", area="hook")
+        return 0.0
+    rows, dur, measured = _timeline(spec, meta, voice)
+    first = beats[0]
+    s0, vo0, vo1, words = rows[0]
+
+    # Hook: the first 3 seconds (35 points)
+    if vo0 > 1.0:
+        rep.fix(10, f"The voice starts at {vo0:.1f} s. Start talking within the first second.", vo0, "hook")
+    said_site = next((t for w, t in (w for r in rows for w in r[3]) if WEBSITE.search(w)), None)
+    if said_site is None or said_site > HOOK_SECS:
+        on_screen = WEBSITE.search(first.get("text", "")) or (d.get("coverOpen") is not False and WEBSITE.search(
+            json.dumps(d.get("cover", {})) + " Website redesign"))
+        if not on_screen:
+            rep.fix(10, "Nobody says or shows \"website\" in the first 3 s. Put it in the first spoken line.",
+                    said_site or 0.0, "hook")
+        elif said_site is None or said_site > HOOK_SECS + 2:
+            rep.fix(4, "\"Website\" is only on screen early, not said. Say it in the first line too.", 0.0, "hook")
+    first_stop = next((t for w, t in words if re.search(r"[.?!]$", w.strip("\"'’”)"))), vo1)
+    if first_stop > HOOK_SECS:
+        rep.fix(8, f"The first sentence runs to {first_stop:.1f} s. Land the hook by 3 s: cut it in two.",
+                first_stop, "hook")
+    if not HOOKY.search(TAG.sub("", first.get("vo", ""))):
+        rep.fix(7, "The opening line has no number, question or \"you/your\". Lead with the owner's loss.", 0.0, "hook")
+
+    # One idea per line (15 points)
+    lost = 0
+    for i, b in enumerate(beats):
+        at = rows[i][0]
+        if b.get("show") != "end" and (len(_words(b.get("text", ""))) > 6 or _sentences(b.get("text", "")) > 2):
+            lost += 3
+            rep.fix(3, f"Beat {i + 1}: on-screen line holds more than one idea. Two short phrases, 6 words max.", at, "one idea")
+        n = len(_words(b.get("vo", "")))
+        if n > 18 or _sentences(b.get("vo", "")) > 3:
+            lost += 3
+            rep.fix(3, f"Beat {i + 1}: spoken line is {n} words. Split it so each line makes one point.", at, "one idea")
+        if lost >= 15:
+            break
+
+    # Pacing (20 points)
+    pace = 0
+    for i in range(len(rows)):
+        nxt = rows[i + 1][1] if i + 1 < len(rows) else dur
+        gap = nxt - rows[i][2]
+        if i + 1 < len(rows) and gap > 1.0 and pace < 20:
+            pace += 4
+            rep.fix(4, f"{gap:.1f} s of silence after beat {i + 1}. Trim it or start the next line sooner.", rows[i][2], "pacing")
+            rep.dips.append((rows[i][2], 6))
+        held = (rows[i + 1][0] if i + 1 < len(rows) else dur) - rows[i][0]
+        if held > 4.0 and pace < 20 and not beats[i].get("focus") and not beats[i].get("tap"):
+            pace += 3
+            rep.fix(3, f"Beat {i + 1} holds one picture for {held:.1f} s. Add a focus move or a tap.", rows[i][0], "pacing")
+            rep.dips.append((rows[i][0] + 3, 5))
+    if dur > 25:
+        rep.fix(12, f"{dur:.1f} s long. Aim for 15 to 20 s: cut a beat.", dur, "pacing")
+    elif dur > 20.5:
+        rep.fix(5, f"{dur:.1f} s long. Aim for 15 to 20 s: trim words.", dur, "pacing")
+    elif 0 < dur < 7:
+        rep.fix(5, f"Only {dur:.1f} s. Under 7 s rarely makes the point.", dur, "pacing")
+    if not measured:
+        rep.fixes.append({"pts": 0, "at": None, "area": "note", "msg": "Timing estimated from word counts (no voiced render)."})
+    return dur
+
+
+def retention(rep: Report, dur: float) -> list[int]:
+    """A rough per-second curve: an opening drop that grows with every hook fault, a slow slide, dips at dead air."""
+    hook_pts = sum(f["pts"] for f in rep.fixes if f["area"] == "hook")
+    level, out = 100.0, []
+    for s in range(int(dur) + 1):
+        if s <= 3:
+            level -= (25 + hook_pts) / 4
+        else:
+            level -= 2.5
+        level -= sum(x for at, x in rep.dips if s <= at < s + 1)
+        out.append(max(0, round(level)))
+    return out
+
+
+# Carousel ------------------------------------------------------------------
+def check_carousel(spec: dict, rep: Report):
+    d = spec.get("data", {})
+    hook = d.get("hook") or ""
+    if isinstance(hook, dict):
+        hook = hook.get("text", "")
+    if not hook:
+        rep.fix(15, "No cover hook (data.hook).", area="hook")
+    else:
+        if len(hook) > 50 or len(_words(hook)) > 9:
+            rep.fix(10, f"Cover hook is {len(_words(hook))} words. Keep it to 9 or fewer so it reads as a thumbnail.", area="hook")
+        if not HOOKY.search(hook):
+            rep.fix(7, "Cover hook has no number, question or \"you/your\". Lead with the owner's loss.", area="hook")
+    if spec["format"] == "redesign-carousel" and not WEBSITE.search(d.get("hookSub", "")):
+        rep.fix(5, "hookSub doesn't say website or homepage, so it may not read as a redesign.", area="hook")
+
+
+# Shared --------------------------------------------------------------------
+def check_captions_cta(spec: dict, rep: Report, keywords: set[str]):
+    caps = spec.get("captions") or {}
+    texts = [v if isinstance(v, str) else " ".join(map(str, v.values())) for v in caps.values() if v]
+    asked = {w for t in texts for w in COMMENT_WORD.findall(t)}
+    cta = spec.get("data", {}).get("cta")
+    dead = sorted(w for w in asked if w not in keywords)
+    if dead:
+        rep.fix(10, f"Comment {', '.join(dead)} has no auto-reply set up. Add it to config/comment-automations.json "
+                    "or use a live word.", area="cta")
+    elif not asked and cta not in ("save",):
+        rep.fix(5, "No \"Comment WORD\" ask in the captions. Give people one small thing to do.", area="cta")
+    ig = caps.get("instagram")
+    if isinstance(ig, str) and ig:
+        first = ig.strip().splitlines()[0]
+        if len(first) > 125:
+            rep.fix(3, "The Instagram caption's first line is cut off at about 125 characters. Shorten it.", area="cta")
+
+
+def check_layout(checks: list, rep: Report):
+    warns = [c for c in checks or [] if c.get("level") == "warn"]
+    for c in warns[:5]:
+        rep.fix(3, f"Render warning: {c.get('msg', '')}", area="layout")
+
+
+def run(spec: dict, checks: list | None = None, meta: dict | None = None, voice: list | None = None) -> dict:
+    cfg = config()
+    rep = Report()
+    curve: list[int] = []
+    if spec.get("format") in CAROUSELS:
+        check_carousel(spec, rep)
+    else:
+        dur = check_video(spec, rep, meta, voice)
+        curve = retention(rep, dur) if dur else []
+    check_captions_cta(spec, rep, live_keywords())
+    check_layout(checks or [], rep)
+    score = max(0, rep.score)
+    hold = bool(cfg.get("enabled", True)) and score < cfg["holdBelow"] and not spec.get("prepostOverride")
+    return {"id": spec.get("id"), "score": score, "holdBelow": cfg["holdBelow"], "hold": hold,
+            "override": spec.get("prepostOverride"),
+            "fixes": sorted([f for f in rep.fixes], key=lambda f: (f["at"] is None, f["at"] or 0, -f["pts"])),
+            "retention": curve}
+
+
+SPARK = "▁▂▃▄▅▆▇█"
+
+
+def sparkline(curve: list[int]) -> str:
+    return "".join(SPARK[min(7, max(0, v * 8 // 101))] for v in curve)
+
+
+def markdown(r: dict) -> str:
+    head = f"**Pre-post check: {r['score']}/100**"
+    if r.get("hold"):
+        head += f" (under {r['holdBelow']}: held, fix before it can post)"
+    elif r.get("override"):
+        head += f" (override: {r['override']})"
+    lines = [head, ""]
+    if r.get("retention"):
+        c = r["retention"]
+        lines += [f"Rough retention guide, per second: `{sparkline(c)}` about {c[3] if len(c) > 3 else c[-1]}% "
+                  f"at 3 s, {c[-1]}% at the end (estimated from these rules, not measured).", ""]
+    fixes = [f for f in r["fixes"] if f["pts"] or f["area"] == "note"]
+    if not fixes:
+        lines.append("Nothing to fix.")
+    for f in fixes:
+        at = f"{f['at']:.1f} s, " if f["at"] is not None else ""
+        pts = f" (−{f['pts']})" if f["pts"] else ""
+        lines.append(f"- {at}{f['area']}{pts}: {f['msg']}")
+    return "\n".join(lines) + "\n"
+
+
+def main(argv: list[str]) -> int:
+    worst = 100
+    for p in argv:
+        spec = json.loads(Path(p).read_text())
+        r = run(spec)
+        worst = min(worst, r["score"])
+        print(f"## {r['id']}\n{markdown(r)}")
+    return 0 if worst >= config()["holdBelow"] else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
