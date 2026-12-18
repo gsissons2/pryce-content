@@ -29,6 +29,7 @@ Rotation rules (checked by `python engine/grid.py <specs> --render`, and shown i
 - Posts 4 apart never share a background; the same business never twice within 6 posts; at most 1 video in any 3 posts; a business's carousel and video at least 2 days apart.
 - Video covers count as layout `video`; their background is measured from the rendered cover (each pixel votes for the nearest brand colour, anything dark is ink).
 - `"instagramGrid": false` on a story-video keeps its Reel off the profile grid (Reels tab only); the grid check then ignores it.
+- `"data": {"trialReel": true}` posts the Reel as an Instagram Trial Reel (shown to non-followers first; Instagram shares it with followers if it performs, `SS_PERFORMANCE`). `"MANUAL"` leaves sharing to us. Trial Reels never appear on the grid.
 
 Design 2 story videos get a designed Reel cover (`cover.jpg`, used as the Instagram cover): a solid band (`data.cover.bg`, default ink) with a big "Website redesign" pill and the hook beat's line (or `data.cover.text`), over a dimmed screenshot of the `closeup.before` block, ringed in amber. The logo and header stay hidden under the band.
 

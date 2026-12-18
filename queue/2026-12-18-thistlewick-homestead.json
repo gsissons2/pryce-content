@@ -1,0 +1,151 @@
+{
+ "id": "2026-12-18-thistlewick-homestead",
+ "format": "redesign-carousel",
+ "design": 2,
+ "markStyle": "numbers",
+ "schedule": {
+  "instagram": "2026-12-18T19:00:00+11:00",
+  "tiktok": "2026-12-18T19:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "B&B owners: an enquiry form is not a booking.\n\nA typical B&B homepage has a lovely photo and a “Booking Enquiry” form: name, email, dates, message, and a promise to reply within 24 to 48 hours. No calendar, no price. The guest wanted a yes tonight, so they book the place that gives one, usually through Booking.com. On a 2-night, $400 stay, about 15% commission is $60.\n\nOn 9 Dec I checked 48 independent Gippsland accommodation homepages: 39 show no price at all.\n\nThe redesign shows which rooms are free for the guest’s dates, puts the price next to them, and has one button that books it there and then. Enquiries still work for the odd question. They just stop being the only way in.\n\nWant to see yours? Comment DATES and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "tiktok": "B&B owners: an enquiry form is not a booking. Guests want a yes tonight, so they book whoever gives one. Comment DATES for a free 2-min screen recording of your homepage. #bnbowner #guesthouseowner #accommodationmarketing"
+ },
+ "alt": [
+  "Website redesign, for B&B owners. Your enquiry form loses tonight’s booking. Guests want a yes tonight. This homepage replies in 24 to 48 hours. A phone showing the usual B&B homepage, its booking enquiry form ringed.",
+  "Up close: the usual homepage says ‘We will reply to your enquiry within 24–48 hours’, next to the redesign’s ‘2 rooms free for your dates’.",
+  "The usual homepage with numbered problems: booking is an enquiry form, the reply takes 24 to 48 hours, and there is no price anywhere.",
+  "The redesign: ‘2 rooms free for your dates’ on the first photo, the price beside the dates (Verandah Room, Fri 15 to Sun 17 Jan, 2 nights, $400), and one Book these dates button.",
+  "39 of 48 independent Gippsland accommodation homepages checked on 9 Dec 2026 show no price at all. Sunday, 10:40 pm, a guest wants next weekend. Who says yes first? Your enquiry form: a reply in 24 to 48 hours. Booking.com: now, and it keeps about $60 of a $400 stay. Your site, redesigned: now, booked direct.",
+  "Want to see yours? Comment DATES and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free."
+ ],
+ "data": {
+  "business": "Thistlewick Homestead",
+  "post": "25",
+  "banner": false,
+  "bannerSub": "For B&B owners",
+  "footLabel": "Website redesign",
+  "hook": "B&B owners: your enquiry form loses tonight’s booking.",
+  "hookSub": "Guests want a yes tonight. This homepage replies in 24 to 48 hours.",
+  "before": {
+   "screen": "screens/thistlewick-before.json",
+   "title": "Ask, then wait.",
+   "stat": "Answer: in 24 to 48 hours",
+   "items": [
+    {
+     "title": "Enquiry, not booking",
+     "body": "A form to fill in. No calendar, no rooms.",
+     "mark": "form",
+     "anchor": {
+      "x": 0.93,
+      "y": 0.2
+     }
+    },
+    {
+     "title": "Reply in 24 to 48 hours",
+     "body": "They wanted a yes tonight.",
+     "mark": "reply",
+     "anchor": {
+      "x": 1.0,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "No price anywhere",
+     "body": "Not on the photo, not on the form.",
+     "mark": "hero",
+     "anchor": {
+      "x": 0.93,
+      "y": 0.8
+     }
+    }
+   ]
+  },
+  "after": {
+   "screen": "screens/thistlewick-after.json",
+   "title": "Yes, tonight.",
+   "stat": "Answer: straight away",
+   "items": [
+    {
+     "title": "Free for your dates",
+     "body": "Rooms that are free, said on the first photo.",
+     "mark": "free",
+     "anchor": {
+      "x": 1.1,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "The price, shown",
+     "body": "$200 a night, before anyone asks.",
+     "mark": "rate",
+     "anchor": {
+      "x": 0.66,
+      "y": 0.4
+     }
+    },
+    {
+     "title": "One button books it",
+     "body": "Confirmed on the spot. No waiting on an email.",
+     "mark": "book",
+     "anchor": {
+      "x": 1.09,
+      "y": 0.5
+     }
+    }
+   ]
+  },
+  "closeup": {
+   "before": 1,
+   "after": 0,
+   "title": "Who answers tonight?",
+   "beforeTitle": "A reply in two days.",
+   "afterTitle": "Free for your dates."
+  },
+  "cover": {
+   "layout": "tilt",
+   "bg": "blue",
+   "mark": "enquiry-head"
+  },
+  "money": {
+   "kicker": "Sunday, 10:40 pm. A guest wants next weekend.",
+   "title": "Who says yes first?",
+   "rows": [
+    {
+     "label": "Your enquiry form",
+     "note": "A reply in 24 to 48 hours",
+     "value": "Tuesday"
+    },
+    {
+     "label": "Booking.com",
+     "note": "Keeps about $60 of a $400 stay",
+     "value": "Now"
+    },
+    {
+     "label": "Your site, redesigned",
+     "note": "Free dates and the price, booked direct",
+     "value": "Now",
+     "good": true
+    }
+   ],
+   "foot": "About 15% commission on a 2-night, $400 stay is $60.",
+   "survey": {
+    "value": "39 of 48",
+    "body": "independent Gippsland accommodation homepages I checked show no price at all.",
+    "foot": "Counted 9 Dec 2026 · names kept private"
+   }
+  },
+  "cta": {
+   "dm": true,
+   "kicker": "Want to see yours?",
+   "headline": "Comment DATES.",
+   "sub": "I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free.",
+   "gets": [
+    "Your homepage, recorded on a phone",
+    "Where a guest gives up",
+    "The first thing I’d fix"
+   ]
+  }
+ },
+ "published": {}
+}

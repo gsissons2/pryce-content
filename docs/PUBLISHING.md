@@ -1,6 +1,6 @@
 # How publishing works
 
-Merging a spec into `main` approves it. From then on the Publish workflow posts it on schedule. Setup is in `docs/SETUP.md`.
+Merging a spec into `main` approves it. Weekly batches (week/* PRs) merge themselves 24 hours after their render checks pass unless Graham taps Hold in Telegram (docs/SETUP.md section F). From then on the Publish workflow posts it on schedule. Setup is in `docs/SETUP.md`.
 
 ## The cycle
 

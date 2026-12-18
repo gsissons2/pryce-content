@@ -34,6 +34,9 @@ class FakeGitHub:
     def merge(self, n, sha):
         self.merged.append((n, sha))
 
+    def set_hold(self, n, on):
+        pass
+
     def comment(self, n, body):
         self.comments.append(n)
 
@@ -180,3 +183,70 @@ class TestFeedbackIssue(unittest.TestCase):
         gh = telegram.GitHub("o/r", "t", session=sess)
         self.assertEqual(gh.feedback_issue(), 3)
         self.assertEqual(sess.urls[1], "https://api.github.com/repos/o/r/issues")
+
+
+class AutoGitHub(FakeGitHub):
+    def __init__(self, done_hours_ago=25, labels=(), draft=False, state="success", ref="week/2026-12-14"):
+        super().__init__(state=state, ref=ref)
+        from datetime import datetime, timedelta, timezone
+        self.now = datetime(2026, 12, 18, 0, 0, tzinfo=timezone.utc)
+        self.done = self.now - timedelta(hours=done_hours_ago)
+        self.labels, self.draft, self.holds = list(labels), draft, []
+
+    def open_prs(self):
+        return [{"number": 64, "title": "Posts", "draft": self.draft, "labels": [{"name": n} for n in self.labels],
+                 "head": {"ref": self.ref, "sha": "abc"}}]
+
+    def preview_check(self, sha):
+        return self.state, (self.done if self.state == "success" else None)
+
+    def set_hold(self, n, on):
+        self.holds.append((n, on))
+
+
+class TestAutoApprove(unittest.TestCase):
+    def run_poll(self, gh, updates=None):
+        bot = FakeBot(updates)
+        telegram.poll(bot, gh, "42", now=gh.now)
+        return bot
+
+    def test_merges_after_24_hours(self):
+        gh = AutoGitHub(done_hours_ago=25)
+        bot = self.run_poll(gh)
+        self.assertEqual(gh.merged, [(64, "abc")])
+        self.assertIn("posted automatically", str(bot.calls))
+
+    def test_waits_before_24_hours(self):
+        gh = AutoGitHub(done_hours_ago=23)
+        self.run_poll(gh)
+        self.assertEqual(gh.merged, [])
+
+    def test_hold_label_blocks(self):
+        gh = AutoGitHub(labels=["on-hold"])
+        self.run_poll(gh)
+        self.assertEqual(gh.merged, [])
+
+    def test_hold_tap_sets_label(self):
+        gh = AutoGitHub(done_hours_ago=1)
+        self.run_poll(gh, [tap("hold:64")])
+        self.assertEqual(gh.holds, [(64, True)])
+
+    def test_failed_checks_never_auto_merge(self):
+        gh = AutoGitHub(state="failure")
+        self.run_poll(gh)
+        self.assertEqual(gh.merged, [])
+
+    def test_code_and_draft_prs_skipped(self):
+        for gh in (AutoGitHub(ref="fix"), AutoGitHub(draft=True)):
+            self.run_poll(gh)
+            self.assertEqual(gh.merged, [])
+
+    def test_off_switch(self):
+        import os
+        os.environ["AUTO_APPROVE_HOURS"] = "off"
+        try:
+            gh = AutoGitHub()
+            self.run_poll(gh)
+            self.assertEqual(gh.merged, [])
+        finally:
+            del os.environ["AUTO_APPROVE_HOURS"]

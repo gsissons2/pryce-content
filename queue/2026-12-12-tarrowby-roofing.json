@@ -1,143 +1,150 @@
 {
-  "id": "2026-12-12-tarrowby-roofing",
-  "format": "redesign-carousel",
-  "schedule": {
-    "instagram": "2026-12-12T17:30:00+11:00",
-    "tiktok": "2026-12-12T17:30:00+11:00"
+ "id": "2026-12-12-tarrowby-roofing",
+ "format": "redesign-carousel",
+ "schedule": {
+  "instagram": "2026-12-12T17:30:00+11:00",
+  "tiktok": "2026-12-12T17:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Roofers: Saturday leak. Your site says Mon to Fri.\n\nA typical roofer’s homepage leads with a slogan, puts the phone number inside the logo, and only lists Monday to Friday, 8 to 4. In storm season, someone with water through the ceiling on a Saturday rings the next roofer. And Saturday’s make-safe is Monday’s repair quote.\n\nThe redesign makes leaks the headline, keeps a call button on screen the whole way down, and, if you do weekend call-outs, says so right under the headline. If you don’t, it says when you’ll call back.\n\nOpen your homepage on your phone. No ‘leaks’? Comment ROOF (or DM me ROOF) and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free. (If you want it fixed after that, our Fix Sprint starts at $990.)\n\n#roofingbusiness #roofingcontractors #roofingaustralia #tradiesofaustralia #tradiebusiness",
+  "tiktok": "Roofers: Saturday, roof’s leaking, and your site says Mon to Fri. Do weekend call-outs? Say it on the first screen. Comment ROOF for a free 2-min screen recording of your homepage. #roofingbusiness #roofingcontractor #tradie"
+ },
+ "alt": [
+  "Website redesign, for roofers. Saturday leak. Your site says Mon to Fri. A big crop of the usual roofer homepage’s office hours bar, Monday to Friday, 8am to 4pm, ringed. Storm season: if you do weekend call-outs, say so.",
+  "Up close: the usual homepage’s office hours, Monday to Friday, 8am to 4pm, next to the redesign’s ‘Leaking now? Weekend call-outs, Sat & Sun.’",
+  "The usual homepage with numbered problems: a phone number inside the logo that can’t be tapped, a slogan instead of services, and office hours of Monday to Friday, 8 to 4.",
+  "The redesign: ‘Roof leaking? We’ll make it safe.’ as the headline over a roofer repairing tiles, ‘Leaking now? Weekend call-outs, Sat & Sun.’ under it, roof job photos, and a call button that stays on screen.",
+  "Saturday, 9am, water through the ceiling. Who gets the call? Your site says Mon to Fri: they ring the next roofer. Your site says weekend call-outs: you. Saturday’s make-safe is Monday’s repair quote. Only if you do weekends; if you don’t, say when you’ll call back.",
+  "Open your homepage on your phone. No ‘leaks’? Comment ROOF and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free."
+ ],
+ "data": {
+  "business": "Tarrowby Roofing",
+  "post": "20",
+  "hook": "Roofers: Saturday leak. Your site says Mon to Fri.",
+  "hookSub": "Storm season. If you do weekend call-outs, say so.",
+  "before": {
+   "screen": "screens/tarrowby-before.json",
+   "title": "Weekdays only.",
+   "stat": "Weekends: not mentioned",
+   "items": [
+    {
+     "title": "Number in the logo",
+     "body": "Part of the wordmark, not a button. No way to tap and call.",
+     "mark": "header",
+     "anchor": {
+      "x": 0.62,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "A slogan, not a service",
+     "body": "Nothing says they fix leaks or storm damage.",
+     "mark": "headline",
+     "anchor": {
+      "x": 0.92,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "Weekdays, 8 to 4",
+     "body": "No word on storms, weekends or after hours.",
+     "mark": "hours",
+     "anchor": {
+      "x": 0.9,
+      "y": 0.45
+     }
+    }
+   ]
   },
-  "captions": {
-    "instagram": "Roofers: Saturday leak. Your site says Mon to Fri.\n\nA typical roofer’s homepage leads with a slogan, puts the phone number inside the logo, and only lists Monday to Friday, 8 to 4. In storm season, someone with water through the ceiling on a Saturday rings the next roofer. And Saturday’s make-safe is Monday’s repair quote.\n\nThe redesign makes leaks the headline, keeps a call button on screen the whole way down, and, if you do weekend call-outs, says so right under the headline. If you don’t, it says when you’ll call back.\n\nOpen your homepage on your phone. No ‘leaks’? Comment ROOF (or DM me ROOF) and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free. (If you want it fixed after that, our Fix Sprint starts at $990.)\n\n#roofingbusiness #roofingcontractors #roofingaustralia #tradiesofaustralia #tradiebusiness",
-    "tiktok": "Roofers: Saturday, roof’s leaking, and your site says Mon to Fri. Do weekend call-outs? Say it on the first screen. Comment ROOF for a free 2-min screen recording of your homepage. #roofingbusiness #roofingcontractor #tradie"
+  "after": {
+   "screen": "screens/tarrowby-after.json",
+   "title": "Leaks first.",
+   "stat": "Weekends: first screen",
+   "items": [
+    {
+     "title": "Leaks, said up top",
+     "body": "The job you came for is the headline.",
+     "mark": "headline",
+     "anchor": {
+      "x": 0.95,
+      "y": 0.3
+     }
+    },
+    {
+     "title": "Weekend call-outs? Say it",
+     "body": "If you do them, put it under the headline.",
+     "mark": "weekend",
+     "anchor": {
+      "x": 1.06,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "One tap to call",
+     "body": "A real button that stays as you scroll.",
+     "mark": "call",
+     "anchor": {
+      "x": 1.04,
+      "y": 0.5
+     }
+    }
+   ]
   },
-  "alt": [
-    "Website redesign, for roofers. Saturday leak. Your site says Mon to Fri. A big crop of the usual roofer homepage’s office hours bar, Monday to Friday, 8am to 4pm, ringed. Storm season: if you do weekend call-outs, say so.",
-    "Up close: the usual homepage’s office hours, Monday to Friday, 8am to 4pm, next to the redesign’s ‘Leaking now? Weekend call-outs, Sat & Sun.’",
-    "The usual homepage with numbered problems: a phone number inside the logo that can’t be tapped, a slogan instead of services, and office hours of Monday to Friday, 8 to 4.",
-    "The redesign: ‘Roof leaking? We’ll make it safe.’ as the headline over a roofer repairing tiles, ‘Leaking now? Weekend call-outs, Sat & Sun.’ under it, roof job photos, and a call button that stays on screen.",
-    "Saturday, 9am, water through the ceiling. Who gets the call? Your site says Mon to Fri: they ring the next roofer. Your site says weekend call-outs: you. Saturday’s make-safe is Monday’s repair quote. Only if you do weekends; if you don’t, say when you’ll call back.",
-    "Open your homepage on your phone. No ‘leaks’? Comment ROOF and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free."
-  ],
-  "data": {
-    "business": "Tarrowby Roofing",
-    "post": "20",
-    "hook": "Roofers: Saturday leak. Your site says Mon to Fri.",
-    "hookSub": "Storm season. If you do weekend call-outs, say so.",
-    "before": {
-      "screen": "screens/tarrowby-before.json",
-      "title": "Weekdays only.",
-      "stat": "Weekends: not mentioned",
-      "items": [
-        {
-          "title": "Number in the logo",
-          "body": "Part of the wordmark, not a button. No way to tap and call.",
-          "mark": "header",
-          "anchor": {
-            "x": 0.62,
-            "y": 0.5
-          }
-        },
-        {
-          "title": "A slogan, not a service",
-          "body": "Nothing says they fix leaks or storm damage.",
-          "mark": "headline",
-          "anchor": {
-            "x": 0.92,
-            "y": 0.5
-          }
-        },
-        {
-          "title": "Weekdays, 8 to 4",
-          "body": "No word on storms, weekends or after hours.",
-          "mark": "hours",
-          "anchor": {
-            "x": 0.9,
-            "y": 0.45
-          }
-        }
-      ]
-    },
-    "after": {
-      "screen": "screens/tarrowby-after.json",
-      "title": "Leaks first.",
-      "stat": "Weekends: first screen",
-      "items": [
-        {
-          "title": "Leaks, said up top",
-          "body": "The job you came for is the headline.",
-          "mark": "headline",
-          "anchor": {
-            "x": 0.95,
-            "y": 0.3
-          }
-        },
-        {
-          "title": "Weekend call-outs? Say it",
-          "body": "If you do them, put it under the headline.",
-          "mark": "weekend",
-          "anchor": {
-            "x": 1.06,
-            "y": 0.5
-          }
-        },
-        {
-          "title": "One tap to call",
-          "body": "A real button that stays as you scroll.",
-          "mark": "call",
-          "anchor": {
-            "x": 1.04,
-            "y": 0.5
-          }
-        }
-      ]
-    },
-    "cta": {
-      "dm": true,
-      "kicker": "Open your homepage on your phone.",
-      "headline": "No ‘leaks’? Comment ROOF.",
-      "sub": "I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free. Rather not comment? DM me ROOF.",
-      "gets": [
-        "Your homepage, recorded on a phone",
-        "Where a Saturday caller gives up",
-        "The first thing I’d fix",
-        "Want it fixed? Fix Sprint from $990."
-      ]
-    },
-    "closeup": {
-      "beforeMark": "hours",
-      "afterMark": "hero-copy",
-      "before": 1,
-      "after": 0,
-      "title": "Say you do weekends.",
-      "beforeTitle": "Mon to Fri only.",
-      "afterTitle": "Weekends, said up top."
-    },
-    "cover": {
-      "layout": "phone",
-      "bg": "ink",
-      "mark": "hours"
-    },
-    "money": {
-      "kicker": "Saturday, 9am, water through the ceiling",
-      "title": "Who gets the call?",
-      "rows": [
-        {
-          "label": "Your site says Mon to Fri, 8 to 4",
-          "note": "They ring the next roofer",
-          "value": "Not you"
-        },
-        {
-          "label": "Your site says weekend call-outs",
-          "note": "They ring you. You quote Monday.",
-          "value": "You",
-          "good": true
-        }
-      ],
-      "foot": "Saturday’s make-safe is Monday’s repair quote. Only if you do weekends; if you don’t, say when you’ll call back."
-    },
-    "bannerSub": "For roofers",
-    "banner": false
+  "cta": {
+   "dm": true,
+   "kicker": "Open your homepage on your phone.",
+   "headline": "No ‘leaks’? Comment ROOF.",
+   "sub": "I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free. Rather not comment? DM me ROOF.",
+   "gets": [
+    "Your homepage, recorded on a phone",
+    "Where a Saturday caller gives up",
+    "The first thing I’d fix",
+    "Want it fixed? Fix Sprint from $990."
+   ]
   },
-  "published": {},
-  "design": 2,
-  "markStyle": "numbers"
+  "closeup": {
+   "beforeMark": "hours",
+   "afterMark": "hero-copy",
+   "before": 1,
+   "after": 0,
+   "title": "Say you do weekends.",
+   "beforeTitle": "Mon to Fri only.",
+   "afterTitle": "Weekends, said up top."
+  },
+  "cover": {
+   "layout": "phone",
+   "bg": "ink",
+   "mark": "hours"
+  },
+  "money": {
+   "kicker": "Saturday, 9am, water through the ceiling",
+   "title": "Who gets the call?",
+   "rows": [
+    {
+     "label": "Your site says Mon to Fri, 8 to 4",
+     "note": "They ring the next roofer",
+     "value": "Not you"
+    },
+    {
+     "label": "Your site says weekend call-outs",
+     "note": "They ring you. You quote Monday.",
+     "value": "You",
+     "good": true
+    }
+   ],
+   "foot": "Saturday’s make-safe is Monday’s repair quote. Only if you do weekends; if you don’t, say when you’ll call back."
+  },
+  "bannerSub": "For roofers",
+  "banner": false
+ },
+ "published": {
+  "tiktok": {
+   "id": "6b1ceaa78c5cb32de4d2f264",
+   "url": null,
+   "at": "2026-12-12T06:33:31Z",
+   "platform_id": "p_inbox_url~v2.7718301525974419476"
+  }
+ },
+ "design": 2,
+ "markStyle": "numbers"
 }

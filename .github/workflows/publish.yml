@@ -122,10 +122,13 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_REELS_UPLOAD: ${{ vars.IG_REELS_UPLOAD }}
-          # LinkedIn is off (7 Dec 2026): posts must come from the Pryce Digital company page, not
-          # Graham's personal profile. With no token every LinkedIn slot is skipped. Put this line back,
-          # LINKEDIN_ACCESS_TOKEN: secrets.LINKEDIN_ACCESS_TOKEN, only once linkedin.py posts as the page.
-          LINKEDIN_PERSON_URN: ${{ secrets.LINKEDIN_PERSON_URN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_MIRROR_INSTAGRAM: ${{ vars.FB_MIRROR_INSTAGRAM }}
+          # LinkedIn posts only as the Pryce Digital company page (7 Dec 2026). The page token is a separate
+          # secret so the old personal-profile token is never used; without LINKEDIN_ORG_URN every slot skips.
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_PAGE_TOKEN }}
+          LINKEDIN_ORG_URN: ${{ vars.LINKEDIN_ORG_URN }}
           LINKEDIN_TOKEN_EXPIRES: ${{ vars.LINKEDIN_TOKEN_EXPIRES }}
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
           # Optional. Account ids are looked up from the key; these only pick one if several are connected.

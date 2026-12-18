@@ -1,0 +1,102 @@
+{
+ "business": "Tanglefern Cottages",
+ "state": "after",
+ "theme": {
+  "bg": "#F1F0E9",
+  "ink": "#1F2620",
+  "muted": "#626B60",
+  "accent": "#3C5A3E",
+  "accent2": "#B4542A",
+  "box": "#F6F5EF",
+  "line": "#DEDFD3",
+  "display": "'DM Serif Display'"
+ },
+ "blocks": [
+  {
+   "type": "heroPhoto",
+   "id": "hero",
+   "height": 376,
+   "photo": "cand-au/cottage-green-b.jpg",
+   "pos": "center 40%",
+   "shade": "linear-gradient(180deg,rgba(12,20,14,.62) 0%,rgba(12,20,14,.08) 28%,rgba(12,20,14,.30) 48%,rgba(12,20,14,.88) 100%)",
+   "blocks": [
+    {
+     "type": "status",
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "header",
+     "height": 52,
+     "logo": "Tanglefern Cottages",
+     "logoFont": "'DM Serif Display'",
+     "logoSize": 23,
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "spacer"
+    },
+    {
+     "type": "heroText",
+     "id": "answer",
+     "eyebrow": "Beech Forest · Otway Ranges",
+     "text": "Three rainforest cottages, each for two.",
+     "size": 34,
+     "sub": "Wood fire, deep bath, no neighbours. From $260 a night.",
+     "padding": "0 20px 20px"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "padding": "14px 16px 0",
+   "gap": 16,
+   "blocks": [
+    {
+     "type": "bookingCard",
+     "id": "booking",
+     "dates": [
+      [
+       "CHECK IN",
+       "Fri 5 Feb"
+      ],
+      [
+       "CHECK OUT",
+       "Sun 7 Feb"
+      ]
+     ],
+     "guests": [
+      "GUESTS",
+      "2 adults"
+     ],
+     "room": "Fern Cottage, 2 nights",
+     "roomSub": "$260 a night · wood fire · bath",
+     "price": "$520",
+     "button": "Book Fern Cottage",
+     "note": "Free to cancel up to 7 days before."
+    },
+    {
+     "type": "roomCards",
+     "id": "cottages",
+     "title": "The cottages",
+     "link": "See all 3",
+     "rooms": [
+      {
+       "photo": "motel/cabin-bed-wood-panel.jpg",
+       "name": "Fern",
+       "price": "from $260"
+      },
+      {
+       "photo": "motel/cabin-stove-chair.jpg",
+       "name": "Myrtle",
+       "price": "from $260"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "browser": {
+  "url": "tanglefern.com.au",
+  "tone": "light"
+ }
+}
