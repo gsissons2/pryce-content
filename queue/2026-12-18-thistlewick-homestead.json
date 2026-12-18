@@ -147,5 +147,12 @@
    ]
   }
  },
- "published": {}
+ "published": {
+  "tiktok": {
+   "id": "6b24ef8e963a1643b8c39da0",
+   "url": null,
+   "at": "2026-12-18T08:32:34Z",
+   "platform_id": "p_inbox_url~v2.7720558859778869269"
+  }
+ }
 }
