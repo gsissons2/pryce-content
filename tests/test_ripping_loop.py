@@ -80,3 +80,39 @@ def test_swipe_outliers_against_own_median():
     media.append({"media_product_type": "FEED", "like_count": 9999, "timestamp": "2026-12-10T00:00:00+0000"})
     out = swipe.outliers("acct", media, datetime(2026, 11, 1, tzinfo=timezone.utc), 2.0)
     assert [o["views"] for o in out] == [900] and out[0]["hook"] == "Hook line" and out[0]["ratio"] >= 8
+
+
+def test_calibration_learns_weights_and_accuracy():
+    import calibrate
+    now = datetime(2026, 12, 21, tzinfo=timezone.utc)
+    hist = []
+    for k in range(12):  # rule "hook.no_pull" fires on the 6 posts that did badly
+        bad = k < 6
+        hist.append({"id": str(k), "platform": "tiktok", "at": "2026-12-14", "rel": 0.4 if bad else 1.6,
+                     "score": 70 if bad else 95, "rules": ["hook.no_pull"] if bad else [], "base": {"hook.no_pull": 7}})
+    cfg, notes = calibrate.tune(hist, {"enabled": True, "holdBelow": 60}, now)
+    assert cfg["accuracy"]["correlation"] > 0.8
+    assert cfg["weights"]["hook.no_pull"] > 7 and any("hook.no_pull" in n for n in notes)
+    for h in hist:  # now the rule fires on the good posts: it should lose weight
+        h["rules"] = [] if h["rules"] else ["hook.no_pull"]
+    cfg2, _ = calibrate.tune(hist, {"weights": {"hook.no_pull": 7}}, now)
+    assert cfg2["weights"]["hook.no_pull"] < 7
+
+
+def test_calibration_switches_hold_off_when_score_is_useless():
+    import calibrate
+    now = datetime(2026, 12, 21, tzinfo=timezone.utc)
+    hist = [{"id": str(k), "platform": "t", "at": "2026-12-14", "rel": 1.0 + (k % 2), "score": 90 - (k % 2) * 10,
+             "rules": [], "base": {}} for k in range(24)]  # higher score, worse result
+    cfg, notes = calibrate.tune(hist, {"enabled": True}, now)
+    assert cfg["enabled"] is False and any("no longer holds" in n for n in notes)
+
+
+def test_swipe_account_list_improves_itself():
+    cfg = {"accounts": [], "maxActive": 30, "tryPerRun": 5, "dropAfterRuns": 2, "dropAfterErrors": 2}
+    st = {"active": {"old": {"added": "x", "runs": 3, "outliers": 0, "lastOutlier": None, "errors": 0, "dry": 1}},
+          "candidates": ["newgood", "newbad"], "dropped": {}}
+    notes = swipe.update_state(st, cfg, {"newgood": {"reels": 10, "outliers": 1, "mentions": ["Studio.X"]},
+                                         "newbad": {"error": "HTTP 400"}, "old": {"reels": 10, "outliers": 0}}, "2026-12-18")
+    assert "newgood" in st["active"] and "newbad" in st["dropped"] and "old" in st["dropped"]
+    assert "studio.x" in st["candidates"] and notes

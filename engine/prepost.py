@@ -56,14 +56,17 @@ def _sentences(text: str) -> int:
 
 
 class Report:
-    def __init__(self):
+    def __init__(self, weights: dict | None = None):
+        self.weights = weights or {}
         self.score = 100
         self.fixes: list[dict] = []
         self.dips: list[tuple[float, float]] = []  # (second, extra drop in %)
 
-    def fix(self, pts: int, msg: str, at: float | None = None, area: str = ""):
+    def fix(self, rule: str, pts: int, msg: str, at: float | None = None, area: str = ""):
+        """pts is the starting weight; config/prepost.json "weights" (tuned weekly by engine/calibrate.py) wins."""
+        base, pts = pts, int(round(self.weights.get(rule, pts)))
         self.score -= pts
-        self.fixes.append({"pts": pts, "at": None if at is None else round(at, 1), "area": area, "msg": msg})
+        self.fixes.append({"rule": rule, "base": base, "pts": pts, "at": None if at is None else round(at, 1), "area": area, "msg": msg})
 
 
 # Video ---------------------------------------------------------------------
@@ -90,7 +93,7 @@ def check_video(spec: dict, rep: Report, meta: dict | None, voice: list | None):
     d = spec.get("data", {})
     beats = d.get("beats") or []
     if not beats:
-        rep.fix(10, "No beats to check: only story-style videos with data.beats get a full check", area="hook")
+        rep.fix("video.no_beats", 10, "No beats to check: only story-style videos with data.beats get a full check", area="hook")
         return 0.0
     rows, dur, measured = _timeline(spec, meta, voice)
     first = beats[0]
@@ -98,22 +101,22 @@ def check_video(spec: dict, rep: Report, meta: dict | None, voice: list | None):
 
     # Hook: the first 3 seconds (35 points)
     if vo0 > 1.0:
-        rep.fix(10, f"The voice starts at {vo0:.1f} s. Start talking within the first second.", vo0, "hook")
+        rep.fix("hook.voice_late", 10, f"The voice starts at {vo0:.1f} s. Start talking within the first second.", vo0, "hook")
     said_site = next((t for w, t in (w for r in rows for w in r[3]) if WEBSITE.search(w)), None)
     if said_site is None or said_site > HOOK_SECS:
         on_screen = WEBSITE.search(first.get("text", "")) or (d.get("coverOpen") is not False and WEBSITE.search(
             json.dumps(d.get("cover", {})) + " Website redesign"))
         if not on_screen:
-            rep.fix(10, "Nobody says or shows \"website\" in the first 3 s. Put it in the first spoken line.",
+            rep.fix("hook.no_website", 10, "Nobody says or shows \"website\" in the first 3 s. Put it in the first spoken line.",
                     said_site or 0.0, "hook")
         elif said_site is None or said_site > HOOK_SECS + 2:
-            rep.fix(4, "\"Website\" is only on screen early, not said. Say it in the first line too.", 0.0, "hook")
+            rep.fix("hook.website_not_said", 4, "\"Website\" is only on screen early, not said. Say it in the first line too.", 0.0, "hook")
     first_stop = next((t for w, t in words if re.search(r"[.?!]$", w.strip("\"'’”)"))), vo1)
     if first_stop > HOOK_SECS:
-        rep.fix(8, f"The first sentence runs to {first_stop:.1f} s. Land the hook by 3 s: cut it in two.",
+        rep.fix("hook.first_sentence_long", 8, f"The first sentence runs to {first_stop:.1f} s. Land the hook by 3 s: cut it in two.",
                 first_stop, "hook")
     if not HOOKY.search(TAG.sub("", first.get("vo", ""))):
-        rep.fix(7, "The opening line has no number, question or \"you/your\". Lead with the owner's loss.", 0.0, "hook")
+        rep.fix("hook.no_pull", 7, "The opening line has no number, question or \"you/your\". Lead with the owner's loss.", 0.0, "hook")
 
     # One idea per line (15 points)
     lost = 0
@@ -121,11 +124,11 @@ def check_video(spec: dict, rep: Report, meta: dict | None, voice: list | None):
         at = rows[i][0]
         if b.get("show") != "end" and (len(_words(b.get("text", ""))) > 6 or _sentences(b.get("text", "")) > 2):
             lost += 3
-            rep.fix(3, f"Beat {i + 1}: on-screen line holds more than one idea. Two short phrases, 6 words max.", at, "one idea")
+            rep.fix("idea.screen_line", 3, f"Beat {i + 1}: on-screen line holds more than one idea. Two short phrases, 6 words max.", at, "one idea")
         n = len(_words(b.get("vo", "")))
         if n > 18 or _sentences(b.get("vo", "")) > 3:
             lost += 3
-            rep.fix(3, f"Beat {i + 1}: spoken line is {n} words. Split it so each line makes one point.", at, "one idea")
+            rep.fix("idea.spoken_line", 3, f"Beat {i + 1}: spoken line is {n} words. Split it so each line makes one point.", at, "one idea")
         if lost >= 15:
             break
 
@@ -136,21 +139,21 @@ def check_video(spec: dict, rep: Report, meta: dict | None, voice: list | None):
         gap = nxt - rows[i][2]
         if i + 1 < len(rows) and gap > 1.0 and pace < 20:
             pace += 4
-            rep.fix(4, f"{gap:.1f} s of silence after beat {i + 1}. Trim it or start the next line sooner.", rows[i][2], "pacing")
+            rep.fix("pace.dead_air", 4, f"{gap:.1f} s of silence after beat {i + 1}. Trim it or start the next line sooner.", rows[i][2], "pacing")
             rep.dips.append((rows[i][2], 6))
         held = (rows[i + 1][0] if i + 1 < len(rows) else dur) - rows[i][0]
         if held > 4.0 and pace < 20 and not beats[i].get("focus") and not beats[i].get("tap"):
             pace += 3
-            rep.fix(3, f"Beat {i + 1} holds one picture for {held:.1f} s. Add a focus move or a tap.", rows[i][0], "pacing")
+            rep.fix("pace.long_hold", 3, f"Beat {i + 1} holds one picture for {held:.1f} s. Add a focus move or a tap.", rows[i][0], "pacing")
             rep.dips.append((rows[i][0] + 3, 5))
     if dur > 25:
-        rep.fix(12, f"{dur:.1f} s long. Aim for 15 to 20 s: cut a beat.", dur, "pacing")
+        rep.fix("pace.over_25s", 12, f"{dur:.1f} s long. Aim for 15 to 20 s: cut a beat.", dur, "pacing")
     elif dur > 20.5:
-        rep.fix(5, f"{dur:.1f} s long. Aim for 15 to 20 s: trim words.", dur, "pacing")
+        rep.fix("pace.over_20s", 5, f"{dur:.1f} s long. Aim for 15 to 20 s: trim words.", dur, "pacing")
     elif 0 < dur < 7:
-        rep.fix(5, f"Only {dur:.1f} s. Under 7 s rarely makes the point.", dur, "pacing")
+        rep.fix("pace.under_7s", 5, f"Only {dur:.1f} s. Under 7 s rarely makes the point.", dur, "pacing")
     if not measured:
-        rep.fixes.append({"pts": 0, "at": None, "area": "note", "msg": "Timing estimated from word counts (no voiced render)."})
+        rep.fixes.append({"rule": "note", "pts": 0, "at": None, "area": "note", "msg": "Timing estimated from word counts (no voiced render)."})
     return dur
 
 
@@ -175,14 +178,14 @@ def check_carousel(spec: dict, rep: Report):
     if isinstance(hook, dict):
         hook = hook.get("text", "")
     if not hook:
-        rep.fix(15, "No cover hook (data.hook).", area="hook")
+        rep.fix("cover.no_hook", 15, "No cover hook (data.hook).", area="hook")
     else:
         if len(hook) > 50 or len(_words(hook)) > 9:
-            rep.fix(10, f"Cover hook is {len(_words(hook))} words. Keep it to 9 or fewer so it reads as a thumbnail.", area="hook")
+            rep.fix("cover.hook_long", 10, f"Cover hook is {len(_words(hook))} words. Keep it to 9 or fewer so it reads as a thumbnail.", area="hook")
         if not HOOKY.search(hook):
-            rep.fix(7, "Cover hook has no number, question or \"you/your\". Lead with the owner's loss.", area="hook")
+            rep.fix("cover.no_pull", 7, "Cover hook has no number, question or \"you/your\". Lead with the owner's loss.", area="hook")
     if spec["format"] == "redesign-carousel" and not WEBSITE.search(d.get("hookSub", "")):
-        rep.fix(5, "hookSub doesn't say website or homepage, so it may not read as a redesign.", area="hook")
+        rep.fix("cover.no_website", 5, "hookSub doesn't say website or homepage, so it may not read as a redesign.", area="hook")
 
 
 # Shared --------------------------------------------------------------------
@@ -193,26 +196,26 @@ def check_captions_cta(spec: dict, rep: Report, keywords: set[str]):
     cta = spec.get("data", {}).get("cta")
     dead = sorted(w for w in asked if w not in keywords)
     if dead:
-        rep.fix(10, f"Comment {', '.join(dead)} has no auto-reply set up. Add it to config/comment-automations.json "
+        rep.fix("cta.dead_keyword", 10, f"Comment {', '.join(dead)} has no auto-reply set up. Add it to config/comment-automations.json "
                     "or use a live word.", area="cta")
     elif not asked and cta not in ("save",):
-        rep.fix(5, "No \"Comment WORD\" ask in the captions. Give people one small thing to do.", area="cta")
+        rep.fix("cta.no_ask", 5, "No \"Comment WORD\" ask in the captions. Give people one small thing to do.", area="cta")
     ig = caps.get("instagram")
     if isinstance(ig, str) and ig:
         first = ig.strip().splitlines()[0]
         if len(first) > 125:
-            rep.fix(3, "The Instagram caption's first line is cut off at about 125 characters. Shorten it.", area="cta")
+            rep.fix("cta.caption_cut", 3, "The Instagram caption's first line is cut off at about 125 characters. Shorten it.", area="cta")
 
 
 def check_layout(checks: list, rep: Report):
     warns = [c for c in checks or [] if c.get("level") == "warn"]
     for c in warns[:5]:
-        rep.fix(3, f"Render warning: {c.get('msg', '')}", area="layout")
+        rep.fix("layout.warning", 3, f"Render warning: {c.get('msg', '')}", area="layout")
 
 
 def run(spec: dict, checks: list | None = None, meta: dict | None = None, voice: list | None = None) -> dict:
     cfg = config()
-    rep = Report()
+    rep = Report(cfg.get("weights"))
     curve: list[int] = []
     if spec.get("format") in CAROUSELS:
         check_carousel(spec, rep)

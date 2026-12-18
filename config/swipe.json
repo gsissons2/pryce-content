@@ -1,8 +1,16 @@
 {
-  "_about": "Weekly swipe file (publish/swipe.py, .github/workflows/swipe.yml). Instagram business or creator accounts whose Reels speak to accommodation and trades owners. The run lists any account it can't read: replace those. Add accounts the writer keeps seeing do well. Only hook structures are copied, never words, footage or looks.",
-  "accounts": ["littlehotelier", "cloudbeds", "siteminder", "hostaway"],
+  "_about": "Weekly swipe file (publish/swipe.py, .github/workflows/swipe.yml). Our niche is web design studios and website builders (Graham, 18 Dec 2026): accounts that sell websites, like us. These are seeds only. The live list is data/swipe-state.json and looks after itself: each run tries a few new candidates (seeds, and accounts that standout Reels mention), keeps ones with 4+ Reels, drops any that can't be read twice in a row or have no standout Reel in 6 weeks. Add a handle here to have it tried. Only hook structures and pace are copied, never words, footage, music or looks.",
+  "accounts": [
+    "wix", "wixstudio", "squarespace", "webflow", "framer",
+    "uxui_shrut", "iambeccaluna", "thejeremymura", "webdesign.uiux", "karolainewaysla",
+    "kevinfigman", "creaticdigitalagency", "thefutur", "flux.academy"
+  ],
   "perAccount": 25,
   "days": 45,
   "minOutlier": 2.0,
-  "top": 15
+  "top": 15,
+  "maxActive": 30,
+  "tryPerRun": 5,
+  "dropAfterRuns": 6,
+  "dropAfterErrors": 2
 }

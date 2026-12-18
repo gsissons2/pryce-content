@@ -157,6 +157,7 @@ def main(argv: list[str]) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=7)
     ap.add_argument("--issue", action="store_true")
+    ap.add_argument("--calibrate", action="store_true", help="teach the pre-post check from these results (engine/calibrate.py)")
     args = ap.parse_args(argv)
     key = os.environ.get("ZERNIO_API_KEY", "")
     ig_token = os.environ.get("IG_ACCESS_TOKEN", "")
@@ -172,8 +173,14 @@ def main(argv: list[str]) -> int:
         rows.append({"id": spec["id"], "platform": platform, "format": spec.get("format", ""),
                      "variant": (spec.get("experiment") or {}).get("variant"),
                      "hook": str((spec.get("data") or {}).get("hook") or ((spec.get("data") or {}).get("beats") or [{}])[0].get("text") or ""),
-                     "m": m})
+                     "m": m, "spec": spec})
     text = report(rows, args.days)
+    if args.calibrate:
+        sys.path.insert(0, str(ROOT / "engine"))
+        import calibrate
+        import prepost
+        notes = calibrate.run(rows, score, prepost.run)
+        text += "\n\n**Pre-post check, learning from these results**\n\n" + "\n".join(f"- {n}" for n in notes)
     print(text)
     if args.issue:
         open_issue(text, f"Weekly review, week to {datetime.now(timezone.utc):%d %b %Y}")
