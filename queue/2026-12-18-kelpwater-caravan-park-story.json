@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-18-kelpwater-caravan-park-story",
+ "format": "story-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-18T12:30:00+11:00",
+  "tiktok": "2026-12-18T12:45:00+11:00",
+  "youtube": "2026-12-18T18:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "Caravan park owners: school holidays start this week. Could a parent book a January site from your homepage tonight, on a phone?\n\n#caravanparkowner #holidayparkowner #tourismbusiness #accommodationmarketing #smallbusinessowner",
+  "tiktok": "Caravan park owners: could a parent book a January site from your homepage tonight, on a phone? #caravanparkowner #holidayparkowner #tourismbusiness",
+  "youtube": {
+   "title": "Caravan park owners: your January rates are still a PDF",
+   "description": "A typical caravan park homepage with a PDF tariff and a booking form to print, rebuilt so January’s rates are on the page and a site can be booked on a phone. Free homepage review: prycedigital.com/book"
+  }
+ },
+ "alt": [],
+ "data": {
+  "business": "Kelpwater Caravan Park",
+  "before": {
+   "screen": "screens/kelpwater-before.json"
+  },
+  "after": {
+   "screen": "screens/kelpwater-after.json"
+  },
+  "cta": "bio",
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Right now. Your caravan park’s website.",
+    "vo": "[curious] Right now, a parent’s on your caravan park’s website."
+   },
+   {
+    "show": "before",
+    "focus": [
+     "pdf",
+     "form-pdf"
+    ],
+    "tags": [
+     "Rates: a PDF download",
+     "Booking: a form to print"
+    ],
+    "text": "A PDF. A form to print.",
+    "vo": "[sigh] You hand them a PDF... and a form to PRINT."
+   },
+   {
+    "show": "before",
+    "focus": "office",
+    "tags": "Office hours: 9 to 5",
+    "text": "The park down the road.",
+    "vo": "[dry] So they book the park down the road."
+   },
+   {
+    "show": "after",
+    "focus": "rates",
+    "text": "January’s rates. On the page.",
+    "vo": "[upbeat] Ours has January’s rates on the page,"
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "tap": "book",
+    "text": "Booked before the kettle boils.",
+    "vo": "[pleased] booked before the kettle boils."
+   },
+   {
+    "show": "end",
+    "text": "Is your January still a PDF?",
+    "vo": "[warm] Is your January still a PDF? Link in bio."
+   }
+  ],
+  "closeup": {
+   "before": "pdf",
+   "after": "rates"
+  },
+  "cover": {
+   "bg": "amber",
+   "text": "Caravan parks: your January rates are a PDF."
+  },
+  "transition": "swipe",
+  "payoff": {
+   "kind": "booked",
+   "title": "Booking confirmed",
+   "sub": "Powered site · Sat 9 to Sat 16 Jan · $406, booked direct"
+  },
+  "look": {
+   "before": "Old site",
+   "after": "Rebuilt",
+   "hookTag": "Website redesign",
+   "bar": "thick",
+   "barText": "Homepage rebuild",
+   "pill": "paper"
+  }
+ },
+ "published": {}
+}

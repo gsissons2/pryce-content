@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-15-search-basics",
+ "format": "stat-carousel",
+ "design": 2,
+ "schedule": {
+  "instagram": "2026-12-15T19:00:00+11:00",
+  "tiktok": "2026-12-15T19:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Over 1 in 3 small-business websites miss Google’s search basics.\n\nI ran Google’s lab test on 12,621 Australian small-business websites. One part of it checks the basics a page needs to be found and read in search: a title that says what you do, a one-line summary, links that say where they go, nothing telling Google to stay away. 34.1% of sites scored under 90 out of 100 on it.\n\nIt’s a lab check of the basics, not a ranking. But they are the cheapest things on a website to fix.\n\nSave this and check yours tonight. Want a second pair of eyes? Free homepage review, link in bio.\n\n#smallbusinessowner #australianbusiness #tradiebusiness #accommodationmarketing #webdesign",
+  "tiktok": "Over 1 in 3 small-business websites miss Google’s search basics. A clear title, a one-line summary, links that say where they go. Save this and check yours tonight. #smallbusinessowner #australianbusiness #webdesign"
+ },
+ "alt": [
+  "From our study of 12,621 Australian small-business websites. 1 in 3. Over 1 in 3 small-business sites miss Google’s search basics: 34.1% scored under 90 out of 100.",
+  "What Google’s check looks for. Can search read it? Title: says what you do and where. Summary: one line to show under the link. Links: say where they go, not ‘click here’. Access: nothing telling Google to stay away.",
+  "Search basics score, Google’s lab test. A third fall short. Good, 90 to 100: 65.9% of sites. Needs work, 50 to 89: 31.9%. Poor, under 50: 2.1%.",
+  "Check yours tonight. Check these three: search your own name and town and read what shows under the link; does the title say what you do and where, not just ‘Home’; is there a one-line summary you wrote.",
+  "Worth keeping. Save this. Check your site tonight. Want a second pair of eyes? Free homepage review, link in bio."
+ ],
+ "sources": [
+  "Pryce Digital Lighthouse study 2026, 12,621 Australian small-business sites (prycedigital.com/research)",
+  "overall_scores.seo: n 12,620, good_pct 65.9 (so 34.1% under 90), needs_improvement_pct 31.9, poor_pct 2.1, data/lighthouse-2026.json"
+ ],
+ "data": {
+  "hook": "Over 1 in 3 small-business sites miss Google’s search basics.",
+  "footer": "Google’s lab test · 12,621 AU sites · May–Sep 2026",
+  "coverKicker": "From our study of 12,621 Australian small-business websites",
+  "coverStat": {
+   "value": "1 in 3",
+   "label": "Over 1 in 3: 34.1% scored under 90 out of 100 on Google’s search basics check"
+  },
+  "cover": {
+   "layout": "number",
+   "bg": "paper"
+  },
+  "slides": [
+   {
+    "type": "statement",
+    "kicker": "What Google’s check looks for",
+    "size": 80,
+    "title": "Can search read it?",
+    "facts": [
+     {
+      "label": "Title",
+      "value": "Says what you do and where."
+     },
+     {
+      "label": "Summary",
+      "value": "One line to show under the link."
+     },
+     {
+      "label": "Links",
+      "value": "Say where they go, not “click here”."
+     },
+     {
+      "label": "Access",
+      "value": "Nothing telling Google to stay away."
+     }
+    ],
+    "foot": "Some of what the check looks for"
+   },
+   {
+    "type": "bars",
+    "kicker": "Search basics score, Google’s lab test",
+    "title": "A third fall short.",
+    "unit": "%",
+    "max": 100,
+    "bars": [
+     {
+      "label": "Good, 90 to 100",
+      "value": 65.9
+     },
+     {
+      "label": "Needs work, 50 to 89",
+      "value": 31.9,
+      "highlight": true
+     },
+     {
+      "label": "Poor, under 50",
+      "value": 2.1
+     }
+    ],
+    "foot": "Share of 12,620 sites with a score"
+   },
+   {
+    "type": "list",
+    "kicker": "Check yours tonight",
+    "title": "Check these three.",
+    "size": 84,
+    "items": [
+     {
+      "title": "Search your own name",
+      "body": "Google your business and your town. Read what shows under the link."
+     },
+     {
+      "title": "Does the title say it?",
+      "body": "What you do and where, not just “Home”."
+     },
+     {
+      "title": "Is there a summary?",
+      "body": "One plain line under the title, written by you."
+     }
+    ],
+    "foot": "A lab check of the basics, not a ranking"
+   },
+   {
+    "type": "cta",
+    "cta": "save"
+   }
+  ]
+ },
+ "published": {}
+}
