@@ -100,6 +100,12 @@
    "url": null,
    "at": "2026-12-18T01:52:48Z",
    "platform_id": "v_inbox_url~v2.7720455645363177492"
+  },
+  "youtube": {
+   "id": "6b24daa877ad6709f2af57b9",
+   "url": "https://www.youtube.com/watch?v=4FOvj9SKQqw",
+   "at": "2026-12-18T07:03:07Z",
+   "platform_id": "4FOvj9SKQqw"
   }
  }
 }
