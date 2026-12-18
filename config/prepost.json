@@ -1,0 +1,5 @@
+{
+  "_about": "Pre-post check (engine/prepost.py). A post scoring under holdBelow fails the PR preview, so its batch cannot auto-post until it is fixed. A spec can set \"prepostOverride\": \"reason\" to post anyway. enabled false shows scores without holding anything.",
+  "enabled": true,
+  "holdBelow": 60
+}

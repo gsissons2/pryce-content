@@ -123,7 +123,7 @@ def render_carousel(spec, outdir: Path, page):
     return checks
 
 
-def render_video(spec, outdir: Path, page, silent=False):
+def render_video(spec, outdir: Path, page, silent=False, ctx=None):
     # Deterministic: window.renderVideo(spec) prepares, window.frame(t) draws time t.
     voice, vchecks = [], []
     if spec["format"] == "story-video":
@@ -134,6 +134,8 @@ def render_video(spec, outdir: Path, page, silent=False):
             spec["data"]["voWords"] = [v.get("words") if v else None for v in voice]
     meta = page.evaluate("(s) => window.prepareVideo(s)", spec)
     checks = vchecks + meta.get("checks", [])
+    if ctx is not None:  # timing for the pre-post check (engine/prepost.py)
+        ctx.update(meta=meta, voice=voice)
     fps, dur = meta["fps"], meta["duration"]
     tmp = Path(tempfile.mkdtemp(prefix="frames_"))
     try:
@@ -203,15 +205,19 @@ def main():
                 failed = True
                 continue
             page.goto(KIT.as_uri())
-            checks = render_carousel(spec, outdir, page) if fmt in CAROUSELS else render_video(spec, outdir, page, silent=args.silent)
+            ctx = {}
+            checks = render_carousel(spec, outdir, page) if fmt in CAROUSELS else render_video(spec, outdir, page, silent=args.silent, ctx=ctx)
             from factcheck import check as factcheck
             checks += factcheck(spec)
+            import prepost  # score and fixes, shown in the PR preview; never fails the render itself
+            pp = prepost.run(spec, checks, ctx.get("meta"), ctx.get("voice"))
+            (outdir / "prepost.json").write_text(json.dumps(pp, indent=1, ensure_ascii=False))
             page.close()
             (outdir / "checks.json").write_text(json.dumps(checks, indent=1, ensure_ascii=False))
             errs = [c for c in checks if c["level"] == "error"]
             warns = [c for c in checks if c["level"] == "warn"]
             status = "FAIL" if errs else "ok"
-            print(f"{status}  {spec['id']}  ({len(errs)} errors, {len(warns)} warnings)")
+            print(f"{status}  {spec['id']}  ({len(errs)} errors, {len(warns)} warnings, pre-post {pp['score']}/100)")
             for c in errs + warns:
                 where = f"slide {c['slide']}: " if "slide" in c else ""
                 print(f"   {c['level']}: {where}{c['msg']}")

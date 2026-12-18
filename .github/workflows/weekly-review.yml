@@ -1,19 +1,20 @@
 name: Weekly review
 
 # Monday morning in Melbourne: last week's numbers into a "weekly-review" issue for Friday's writer.
-# Off until the repository variable WEEKLY_REVIEW is set to "on" (see docs/IMPROVE.md).
+# On by default since 18 Dec 2026 (Graham: build the next batch from what worked, remix winners).
+# Set the repository variable WEEKLY_REVIEW to "off" to stop it.
 on:
   schedule:
     - cron: '17 21 * * 0'   # Sunday 21:17 UTC = Monday 8:17am Melbourne (summer)
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write   # commits the pre-post check's tuned weights and history
   issues: write
 
 jobs:
   review:
-    if: vars.WEEKLY_REVIEW == 'on' || github.event_name == 'workflow_dispatch'
+    if: vars.WEEKLY_REVIEW != 'off' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -25,5 +26,18 @@ jobs:
       - name: Review last week
         env:
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python -m publish.review --days 7 ${{ vars.WEEKLY_REVIEW == 'on' && '--issue' || '' }}
+        run: python -m publish.review --days 7 --calibrate ${{ vars.WEEKLY_REVIEW != 'off' && '--issue' || '' }}
+      - name: Save what the pre-post check learned
+        if: vars.WEEKLY_REVIEW != 'off'
+        run: |
+          git add config/prepost.json data/prepost-calibration.json
+          if git diff --cached --quiet; then echo "Nothing learned this week."; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Pre-post check: weekly calibration from real results [skip ci]"
+          for i in 1 2 3; do
+            if git pull -q --rebase --autostash origin main && git push -q origin HEAD:main; then echo "Pushed."; exit 0; fi
+            sleep 5
+          done
+          echo "::warning::could not push the calibration"

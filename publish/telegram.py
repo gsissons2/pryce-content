@@ -163,7 +163,12 @@ def _caption(post: dict) -> str:
     lines = [f"{post['id']} ({post.get('format', '?')})"]
     for platform, when in sorted(sched.items(), key=lambda kv: kv[1]):
         lines.append(f"{PLATFORM_NAMES.get(platform, platform)}: {str(when).replace('T', ' ')[:16]}")
-    if post.get("status") != "PASS":
+    pp = post.get("prepost") or {}
+    if pp:
+        lines.append(f"Pre-post check: {pp.get('score')}/100" + (f". Fix first: {pp['top'][0]}" if pp.get("top") else ""))
+    if post.get("status") == "HOLD":
+        lines.append("HELD: pre-post score too low, this batch won't post until it's fixed.")
+    elif post.get("status") != "PASS":
         lines.append("CHECKS FAILED, this batch can't be approved until it's fixed.")
     return "\n".join(lines)[:1000]
 

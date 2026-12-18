@@ -59,6 +59,24 @@ def metrics_for(http: Http, key: str, post_id: str) -> dict:
     return a or {}
 
 
+IG_HOST = "https://graph.instagram.com"
+IG_METRICS = "views,reach,likes,comments,shares,saved"
+
+
+def ig_metrics_for(http: Http, token: str, media_id: str) -> dict:
+    """Instagram's own insights for a post we published direct (no Zernio needed)."""
+    from .instagram import API_VERSION
+    r = http.request("GET", f"{IG_HOST}/{API_VERSION}/{media_id}/insights",
+                     params={"metric": IG_METRICS, "access_token": token}, dry={"data": []})
+    if r.status_code >= 400:
+        return {}
+    out = {}
+    for row in r.json().get("data") or []:
+        vals = row.get("values") or [{}]
+        out["saves" if row.get("name") == "saved" else row.get("name")] = vals[0].get("value")
+    return out
+
+
 def score(m: dict) -> float:
     """Saves and shares count most: they're what the platforms reward and what signals intent."""
     return (m.get("views") or 0) * 0.01 + (m.get("likes") or 0) + 3 * (m.get("comments") or 0) \
@@ -88,9 +106,42 @@ def report(rows: list[dict], days: int) -> str:
         out.append(f"- {g}: {sum(v) / len(v):.1f} over {len(v)} posts")
     best, worst = rows and max(rows, key=lambda r: score(r["m"])), min(rows, key=lambda r: score(r["m"]))
     out += ["", f"Best: {best['id']} on {best['platform']}. Worst: {worst['id']} on {worst['platform']}.",
-            "", "Friday writer: read this, say in the PR body what you're repeating from the best posts and "
-            "what you're dropping from the worst, then close this issue."]
+            ""] + remix_section(rows) + [
+            "", "Writer: read this, say in the PR body what you're repeating from the best posts and "
+            "what you're dropping from the worst, queue the remixes above, then close this issue."]
     return "\n".join(out)
+
+
+def winners(rows: list[dict], top: int = 3) -> list[dict]:
+    """Posts that clearly beat the rest: at least twice the median score and a real signal
+    (a comment, a save or share, or 300+ views). Best post per spec only."""
+    if not rows:
+        return []
+    scores = sorted(score(r["m"]) for r in rows)
+    median = scores[len(scores) // 2]
+    best: dict[str, dict] = {}
+    for r in rows:
+        m, sc = r["m"], score(r["m"])
+        signal = (m.get("comments") or 0) + (m.get("saves") or 0) + (m.get("shares") or 0) >= 1 or (m.get("views") or 0) >= 300
+        if signal and sc >= 2 * median and (r["id"] not in best or sc > score(best[r["id"]]["m"])):
+            best[r["id"]] = r
+    return sorted(best.values(), key=lambda r: -score(r["m"]))[:top]
+
+
+def remix_section(rows: list[dict]) -> list[str]:
+    """Ripping-style "repurpose the winners": each winner becomes 2 or 3 new posts next week."""
+    win = winners(rows)
+    if not win:
+        return ["**Remix:** no post clearly beat the rest this week (needs 2x the median score and a comment, "
+                "save, share or 300+ views). Keep the mix."]
+    out = ["**Remix these winners next week** (tag each new spec `\"remixOf\": \"<id>\"`):", ""]
+    for r in win:
+        other = "a carousel" if "video" in r["format"] else "a story-video"
+        out += [f"- `{r['id']}` ({r['format']} on {r['platform']}, hook: \"{r['hook'][:60]}\")",
+                f"  1. Same angle, new hook: a different opening line for the same loss, new business, same format.",
+                f"  2. Same hook, other format: turn it into {other}.",
+                f"  3. Same idea, other industry: the same problem for a different accommodation or trade business."]
+    return out
 
 
 def open_issue(body: str, title: str) -> None:
@@ -106,18 +157,30 @@ def main(argv: list[str]) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=7)
     ap.add_argument("--issue", action="store_true")
+    ap.add_argument("--calibrate", action="store_true", help="teach the pre-post check from these results (engine/calibrate.py)")
     args = ap.parse_args(argv)
     key = os.environ.get("ZERNIO_API_KEY", "")
+    ig_token = os.environ.get("IG_ACCESS_TOKEN", "")
     http = Http(dry_run=not key)
+    ig_http = Http(dry_run=not ig_token)
     since = datetime.now(timezone.utc) - timedelta(days=args.days)
     rows = []
     for spec, platform, entry in posted_in_window(ROOT / "queue", since):
-        m = metrics_for(http, key, str(entry["id"]))
+        if platform == "instagram" and ig_token:
+            m = ig_metrics_for(ig_http, ig_token, str(entry["id"]))
+        else:
+            m = metrics_for(http, key, str(entry["id"]))
         rows.append({"id": spec["id"], "platform": platform, "format": spec.get("format", ""),
                      "variant": (spec.get("experiment") or {}).get("variant"),
                      "hook": str((spec.get("data") or {}).get("hook") or ((spec.get("data") or {}).get("beats") or [{}])[0].get("text") or ""),
-                     "m": m})
+                     "m": m, "spec": spec})
     text = report(rows, args.days)
+    if args.calibrate:
+        sys.path.insert(0, str(ROOT / "engine"))
+        import calibrate
+        import prepost
+        notes = calibrate.run(rows, score, prepost.run)
+        text += "\n\n**Pre-post check, learning from these results**\n\n" + "\n".join(f"- {n}" for n in notes)
     print(text)
     if args.issue:
         open_issue(text, f"Weekly review, week to {datetime.now(timezone.utc):%d %b %Y}")

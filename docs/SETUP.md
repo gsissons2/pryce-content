@@ -112,6 +112,9 @@ Taps are picked up every 10 minutes, so an approval can take up to 10 minutes (s
 | `TELEGRAM_CHAT_ID` | secret | your Telegram chat id (the bot tells you) |
 | `GMAIL_USER` | secret | mailbox for the inbox report, `studio@prycedigital.com` |
 | `GMAIL_APP_PASSWORD` | secret | Google app password for that mailbox (section I) |
+| `SWIPE_TOKEN` | secret, optional | Facebook Login token for the weekly swipe file (section K) |
+| `SWIPE_IG_USER_ID` | secret, optional | Instagram account id seen through the Facebook Page (section K) |
+| `WEEKLY_REVIEW` | variable, optional | `off` stops the Monday review (on by default since 18 Dec 2026) |
 
 The workflows use GitHub's built-in token for everything inside the repo, so there is no GitHub token to create.
 
@@ -158,3 +161,16 @@ Every post that has an Instagram slot also goes to the Pryce Digital Facebook Pa
 4. **[Graham]** Click the blue info icon next to the token, Open in Access Token Tool, **Extend Access Token** (makes a 60-day user token). Paste that long token back into the Explorer.
 5. **[Graham]** In the Explorer, run `me/accounts`. Copy the Page's `id` into secret `FB_PAGE_ID` and its `access_token` into secret `FB_PAGE_TOKEN`. A Page token made from a long-lived user token does not expire.
 6. **[Graham]** Run Token check. It should print `Facebook: page Pryce Digital id=...`.
+
+## K. Swipe file (optional, about 5 minutes once Meta is set up)
+
+The Friday swipe file (`publish/swipe.py`) reads other accounts' public Reel numbers through Instagram's Business Discovery. Meta only offers that through the Instagram API with **Facebook** Login, so it needs a different token from the publisher's.
+
+1. In the same Meta app, add the "Facebook Login for Business" product if it isn't there.
+2. In Graph API Explorer, pick the app, add `instagram_basic`, `pages_show_list` and `business_management`, and generate a user token as yourself. Exchange it for a long-lived one (Access Token Debugger, Extend).
+3. Ask the Explorer `me/accounts?fields=instagram_business_account` and copy the `instagram_business_account.id` of the Pryce Page.
+4. Add the secrets `SWIPE_TOKEN` (the long-lived token) and `SWIPE_IG_USER_ID` (that id).
+5. Actions, Swipe file, Run workflow. It opens a "swipe-file" issue and lists any account in `config/swipe.json` it couldn't read.
+
+Until these are set the run skips quietly, and the writer finds reference Reels by web search instead (WRITER.md).
+

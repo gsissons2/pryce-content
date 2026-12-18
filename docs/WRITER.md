@@ -6,9 +6,10 @@ This is the instruction file for the weekly writing run (a scheduled Claude task
 
 1. Clone `gsissons2/pryce-content`, create branch `week/<YYYY-MM-DD>` (the Monday the batch starts).
 2. Read `docs/SPEC.md`, `docs/FORMATS.md`, `docs/BLOCKS.md`, `data/README.md`, and the last 4 weeks of `queue/` so nothing repeats (same business type two weeks in a row, same stat angle within a month).
-3. If `data/performance.json` exists, weight next week's mix toward the formats and topics with the best saves, shares and watch time. Never drop a format entirely on one bad week.
+3. Read the open `weekly-review` issue (results and "Remix these winners") and the open `swipe-file` issue (Reels from web design studios and website builders that beat their own average). If there's no swipe-file issue, web search for 3 recent short-form videos from web design studios or website builders that clearly beat their account's usual numbers, and use those. Weight next week's mix toward what worked, never drop a format entirely on one bad week. See "Remix and swipe" below.
 4. Write the specs for the week (mix below) into `queue/`.
 5. If you need new photos, get them first (see Photos below). Then run `python engine/render.py queue/<new files> --out out/`. Fix every error and every warning by editing the spec, never the templates. Re-render until clean.
+5a. Read each post's `out/<id>/prepost.json` (the pre-post check). Fix every hook and one-idea point by editing the spec, and get every post to 80 or more. Under 60 the batch is held and won't post. `python engine/prepost.py queue/<spec>.json` checks a spec quickly before rendering.
 6. Look at every rendered slide and the video cover frames yourself. If anything looks wrong (marker on top of text, awkward line break, photo that does not fit the business), fix it.
 7. Check the grid: `python engine/grid.py <last week's final 3 Instagram specs> queue/<new files> --render --out out/grid.jpg`. Look at `out/grid.jpg` and fix every rotation warning by changing `data.cover` (or swapping two posts' days), then re-render those posts. See "Grid variety" below.
 8. Commit the specs (not `out/`), push the branch, open a PR titled `Posts for week of <date>` (or mark the draft ready). The PR body is a table: date, time, platforms, format, hook. The render-preview workflow adds the images.
@@ -76,6 +77,12 @@ From published retention studies and what designer accounts that grow do (source
 - **Pattern interrupts must connect to the story.** A cut or strike-through works because it shows the problem; random zooms or sound effects that don't mean anything lower completion.
 - **Test hooks, not looks.** Accounts that try several hook styles retain better. When the hook test in config/experiments.json is on, follow it.
 - **Proven formats are fine to repeat.** Before/after is a proven format; keep it, and vary the angle, the business type and the hook.
+
+## Remix and swipe (Graham, 18 Dec 2026)
+
+- **Remix winners.** Each winner in the weekly review gets 2 or 3 new specs next week, from its three remix lines: same angle with a new hook, same hook in the other format, same idea for another accommodation or trade. Tag each `"remixOf": "<winner id>"`. Remixes count toward the weekly mix; they don't add to it. Never repost the winner itself.
+- **Swipe file.** Our niche is web design studios and website builders; our audience is still accommodation and trades owners. Watch the top 5 Reels in the issue (its pace column is measured from the video). For each, note the hook's structure (a number, a time, a quote, an opinion, a question), how fast it gets to the point and how it ends. Use 2 of those structures, rewritten for our owners, in this batch's hooks and name them in the PR body ("Hook structure from the swipe file: price-first number"). Copy structure only, never their words, footage, music or look. Close the issue.
+- **Trial reels.** Set `data.trialReel: true` on 2 of the week's Reels (the ones with the newest hook structure), so Instagram tries them on non-followers first.
 
 ## Weekly review and hook test
 
