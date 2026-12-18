@@ -29,7 +29,7 @@ Graham saw Ripping (getripping.com, a paid Reels tool on Claude Code) and asked 
 
 - **Pre-post check (live).** `engine/prepost.py` scores every rendered post out of 100 and pins each fix to a second: hook said by 3 s, "website" said early, a number or "you" in the opening line, one idea per line, no dead air or long holds, 15 to 20 s, a live comment keyword, render warnings. It draws a rough retention guide (rules, not measured). The PR preview and Telegram show the score. A post under `config/prepost.json` `holdBelow` (60) fails the preview, so its batch can't auto-post until it's fixed or the spec sets `"prepostOverride": "reason"`. Check a spec without rendering: `python engine/prepost.py queue/<spec>.json`.
 - **Instagram trial reels.** Set `data.trialReel: true` on a Reel and Instagram shows it to non-followers first, then shares it with followers if it does well (publish/instagram.py, FORMATS.md).
-- **Swipe file (built, needs SETUP.md section J).** `publish/swipe.py`, Friday 8:07am: Reels from `config/swipe.json` accounts that beat their own median by 2x, into a "swipe-file" issue. The writer copies hook structures only.
+- **Swipe file (built, needs SETUP.md section K).** `publish/swipe.py`, Friday 8:07am: Reels from `config/swipe.json` accounts that beat their own median by 2x, into a "swipe-file" issue. The writer copies hook structures only.
 - **Remix winners (live).** The Monday review lists remixes for clear winners (section 4).
 - **Style from a reference.** `python engine/reference.py <clip or link> --name <style>` measures a Reel we like (length, cuts, cuts in the first 3 s, longest hold, palette) and draws a contact sheet; a Claude Code session builds a new style family from the card in our own look.
 

@@ -96,8 +96,8 @@ Taps are picked up every 10 minutes, so an approval can take up to 10 minutes (s
 | `TELEGRAM_CHAT_ID` | secret | your Telegram chat id (the bot tells you) |
 | `GMAIL_USER` | secret | mailbox for the inbox report, `studio@prycedigital.com` |
 | `GMAIL_APP_PASSWORD` | secret | Google app password for that mailbox (section I) |
-| `SWIPE_TOKEN` | secret, optional | Facebook Login token for the weekly swipe file (section J) |
-| `SWIPE_IG_USER_ID` | secret, optional | Instagram account id seen through the Facebook Page (section J) |
+| `SWIPE_TOKEN` | secret, optional | Facebook Login token for the weekly swipe file (section K) |
+| `SWIPE_IG_USER_ID` | secret, optional | Instagram account id seen through the Facebook Page (section K) |
 | `WEEKLY_REVIEW` | variable, optional | `off` stops the Monday review (on by default since 18 Dec 2026) |
 
 The workflows use GitHub's built-in token for everything inside the repo, so there is no GitHub token to create.
@@ -135,7 +135,7 @@ The folders and which senders go where are in `config/inbox-rules.json`. `"autof
 This repo is public, so the report script never prints senders, subjects or counts to the Actions log.
 
 
-## J. Swipe file (optional, about 5 minutes once Meta is set up)
+## K. Swipe file (optional, about 5 minutes once Meta is set up)
 
 The Friday swipe file (`publish/swipe.py`) reads other accounts' public Reel numbers through Instagram's Business Discovery. Meta only offers that through the Instagram API with **Facebook** Login, so it needs a different token from the publisher's.
 
