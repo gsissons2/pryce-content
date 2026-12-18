@@ -8,13 +8,13 @@
   "tiktok": "2026-12-27T19:30:00+11:00"
  },
  "captions": {
-  "instagram": "Holiday apartment owners: “phone bookings only” over New Year’s hands the booking to Booking.com.\n\nIt’s the busiest week of your year, and people are booking it on their phones at night, after the kids are down. A typical holiday apartment homepage tells them peak season is phone only, the office is open 9 to 4 on weekdays, and rates are on application. So they book what Booking.com shows as free, tonight. On a 3-night, $1,020 New Year’s stay, about 15% commission is $153.\n\nThe redesign says what’s free on the first photo, shows the dates and the minimum stay with the price, and books it with one button. No phone call.\n\nCan someone book your New Year’s tonight? Comment DATES and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
-  "tiktok": "Holiday apartments: “phone only” over New Year’s hands the booking to Booking.com. Comment DATES for a free 2-min screen recording of your homepage. #accommodationmarketing #tourismbusiness #webdesign"
+  "instagram": "Holiday apartment owners: if guests can’t book New Year’s on your website, they book it on Booking.com.\n\nPeople book holidays on their phones at night. A typical holiday apartment homepage says: ring the office to book. The office is shut. So they book on Booking.com instead. On a 3-night, $1,020 New Year’s stay, about 15% commission is $153.\n\nThe redesign says what’s free on the first photo, shows the dates and the minimum stay with the price, and books it with one button. No phone call.\n\nCan someone book your New Year’s tonight? Comment DATES and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "tiktok": "Holiday apartments: if guests can’t book New Year’s on your site, they use Booking.com. Comment DATES for a free 2-min screen recording of your homepage. #accommodationmarketing #tourismbusiness #webdesign"
  },
  "alt": [
-  "Website redesign, for holiday apartment owners. New Year’s bookings: phone only, 9 to 4. People book at night, on Booking.com. A phone showing the usual holiday apartment homepage, angled, its ‘bookings are taken by phone only’ line ringed.",
-  "Up close: the usual homepage’s ‘Peak season bookings are taken by phone only. Please call during office hours.’ next to the redesign’s ‘New Year’s: 2 apartments free’.",
-  "The usual homepage with numbered problems: peak season bookings by phone only, rates on application, and an office open Monday to Friday, 9am to 4pm.",
+  "Website redesign, for holiday apartment owners. Apartments: New Year’s guests can’t book online. They’d have to ring the office. At 9 pm, they book Booking.com instead. A phone showing the usual holiday apartment homepage, angled, its ‘bookings are by phone only’ line ringed.",
+  "Up close: the usual homepage’s ‘Christmas and New Year bookings are by phone only. Please call during office hours.’ next to the redesign’s ‘New Year’s: 2 apartments free’.",
+  "The usual homepage with numbered problems: Christmas and New Year bookings by phone only, rates on application, and an office open Monday to Friday, 9am to 4pm.",
   "The redesign: ‘New Year’s: 2 apartments free’ on the first photo, a 2-bedroom sea-view apartment for Tue 29 Dec to Fri 1 Jan, 3 nights at $340 a night, $1,020, booked with one button, and the minimum stays listed.",
   "9 pm, a parent wants New Year’s at the beach. Who gets the booking? Your site now, phone only, 9 to 4: closed. Booking.com: now, and about $153 of a $1,020 stay. Your site redesigned, free dates and the price: now, booked direct.",
   "Can someone book your New Year’s tonight? Comment DATES and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free."
@@ -25,8 +25,8 @@
   "banner": false,
   "bannerSub": "For holiday apartment owners",
   "footLabel": "Website redesign",
-  "hook": "Holiday apartments: New Year’s is phone only, 9 to 4.",
-  "hookSub": "Holiday apartments: people book at night. This homepage says call the office.",
+  "hook": "Apartments: New Year’s guests can’t book online.",
+  "hookSub": "They’d have to ring the office. At 9 pm, they book Booking.com instead.",
   "before": {
    "screen": "screens/gullhaven-before.json",
    "title": "Call us. Weekdays.",
@@ -51,7 +51,7 @@
      }
     },
     {
-     "title": "Office: 9 to 4",
+     "title": "Office hours only",
      "body": "Weekdays. People book at night.",
      "mark": "phone",
      "anchor": {

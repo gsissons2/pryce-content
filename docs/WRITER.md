@@ -19,7 +19,7 @@ This is the instruction file for the weekly writing run (a scheduled Claude task
 | Per week | What | Becomes |
 |---|---|---|
 | 4 | Redesigns (invented business) | 4 `redesign-carousel` + 4 `story-video` |
-| 3 | Data posts from the study | 3 `stat-carousel` (no video) |
+| 3 | 2 simple how-tos + 1 data post from the study | 3 `stat-carousel` (no video) |
 
 That is 7 carousels and 4 videos a week. Videos are `story-video` only (Graham, 7 Dec 2026): do not write `redesign-video` or `stat-video` any more, they are too fast to read and have no voice. Put the 4 videos on Mon, Wed, Fri, Sat. Daily slots (Melbourne time):
 
@@ -142,6 +142,19 @@ On-screen `text`, written after the script is final:
   2. Add `"<kit>/<short-name>.jpg": "https://images.unsplash.com/photo-...?fm=jpg&q=82&w=1400"` to `assets/photos/manifest.json`.
   3. Commit, push the branch and open the PR as a draft early. Within about two minutes the Render preview workflow commits a 400 px preview of each new photo to the branch ("Photo previews for new manifest entries [skip ci]"; it starts no new preview run, the earlier run already used the full-size photos).
   4. `git pull`, look at each preview yourself, drop any that do not fit, then render.
+
+## How-to posts (Graham, 18 Dec 2026)
+
+Graham found some redesign posts too hard to follow ("even I got confused reading it"), so each week also tests simpler ideas. Two of the three `stat-carousel` slots are plain how-tos, one is a data post, until the results say otherwise.
+
+- One everyday owner question per post, in the hook: "How to make your website load faster on a phone.", "How to keep people on your site longer." Other good ones: how to get more calls from your website, how to show up on Google Maps, how to write a homepage first line, how to take a booking at 9 pm, how to make your phone number tappable, how to check your site on a phone.
+- Cover: `coverKicker` "How to, in plain English", `coverStat.value` the number of steps ("3"), its label one plain sentence (a study number in it is fine, it is fact-checked).
+- Slides: one `list` with three fixes (a short title and one sentence each, no jargon), one `list` "Then check it" (three checks the owner can do on their phone tonight), then a call to action (`save`, or Comment SPEED/AUDIT).
+- Caption: the three fixes as a numbered list, so it still works without swiping.
+- Nothing an owner needs a developer for. If a tip needs a word like "LCP", "cache" or "lazy-load", rewrite it in plain words or drop it.
+- Don't repeat a how-to topic within a month.
+
+Redesign posts stay, but keep them simple too: one problem a stranger understands in one read. No times, date ranges or rules to work out in the hook ("New Year's is phone only, 9 to 4" was too much; "New Year's guests can't book online" is the same idea, said once).
 
 ## Data posts
 

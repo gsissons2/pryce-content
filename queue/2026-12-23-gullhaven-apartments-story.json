@@ -39,20 +39,20 @@
      "phone"
     ],
     "tags": [
-     "Peak season: phone only",
-     "Office: weekdays, 9 to 4"
+     "Bookings: phone only",
+     "Office hours only"
     ],
     "tagPos": [
      "above",
      null
     ],
-    "text": "Call the office. 9 to 4.",
-    "vo": "[dry] It says call the office. Nine to four."
+    "text": "Phone us. Office hours.",
+    "vo": "[dry] It says: phone us. Office hours."
    },
    {
     "show": "before",
-    "text": "It’s 9 pm. Booking.com.",
-    "vo": "[sigh] It’s nine pm. Booking.com."
+    "text": "It’s 9 pm. They use Booking.com.",
+    "vo": "[sigh] It’s nine pm. So they use Booking.com."
    },
    {
     "show": "after",
@@ -79,7 +79,7 @@
   },
   "cover": {
    "bg": "blue",
-   "text": "Holiday apartments: New Year’s bookings by phone only?"
+   "text": "Holiday apartments: guests can’t book New Year’s on your site."
   },
   "transition": "flip",
   "payoff": {
