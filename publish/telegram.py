@@ -8,7 +8,10 @@ Two commands, both run in GitHub Actions:
 
     python -m publish.telegram poll
         Reads button taps and messages sent to the bot since the last run. Approve merges the PR
-        (merge = approval, exactly as before). Hold leaves it open. "/pending" lists open batches.
+        (merge = approval, exactly as before). Hold labels the PR "on-hold" so it waits for Approve.
+        "/pending" lists open batches. Then auto-approves: a batch whose render checks passed at
+        least AUTO_APPROVE_HOURS ago (default 24, "off" disables) and that isn't on hold is merged,
+        so posting never stalls waiting for a tap (Graham's choice, 18 Dec 2026).
 
 Secrets: TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID. Without them both commands do nothing and
 exit 0, so the workflows stay green before setup. Only TELEGRAM_CHAT_ID can approve anything.
@@ -22,6 +25,7 @@ import json
 import os
 import sys
 import time
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Callable
 
@@ -32,6 +36,8 @@ GITHUB = "https://api.github.com"
 FEEDBACK_LABEL = "content-feedback"
 MEDIA_RAW = "https://raw.githubusercontent.com/gsissons2/pryce-content/media/"
 PREVIEW_CHECK = "preview"  # job name in render-preview.yml
+HOLD_LABEL = "on-hold"
+DEFAULT_AUTO_HOURS = 24
 
 
 class TelegramError(Exception):
@@ -91,16 +97,28 @@ class GitHub:
     def open_prs(self) -> list[dict]:
         return self._get("pulls?state=open&per_page=50")
 
-    def preview_state(self, sha: str) -> str:
-        """'success', 'failure', 'pending' or 'missing' for the Render preview job on this commit."""
+    def preview_check(self, sha: str) -> tuple[str, datetime | None]:
+        """('success'|'failure'|'pending'|'missing', when it completed) for the Render preview job on this commit."""
         runs = self._get(f"commits/{sha}/check-runs?per_page=100").get("check_runs", [])
         mine = [r for r in runs if r.get("name") == PREVIEW_CHECK]
         if not mine:
-            return "missing"
+            return "missing", None
         r = mine[0]
         if r.get("status") != "completed":
-            return "pending"
-        return "success" if r.get("conclusion") == "success" else "failure"
+            return "pending", None
+        done = None
+        if r.get("completed_at"):
+            done = datetime.fromisoformat(str(r["completed_at"]).replace("Z", "+00:00"))
+        return ("success" if r.get("conclusion") == "success" else "failure"), done
+
+    def preview_state(self, sha: str) -> str:
+        return self.preview_check(sha)[0]
+
+    def set_hold(self, n: int, on: bool) -> None:
+        if on:
+            self.s.post(f"{GITHUB}/repos/{self.repo}/issues/{n}/labels", json={"labels": [HOLD_LABEL]}, timeout=30)
+        else:
+            self.s.delete(f"{GITHUB}/repos/{self.repo}/issues/{n}/labels/{HOLD_LABEL}", timeout=30)
 
     def preview_summary(self, n: int) -> dict | None:
         """The batch summary the render job saved on the media branch, or None."""
@@ -207,7 +225,10 @@ def notify(bot: Bot, chat_id: str, pr: int, summary: dict, pr_url: str = "") -> 
         send_post(bot, chat_id, post)
     failed = any(p.get("status") != "PASS" for p in posts)
     text = (f"Some checks failed, so batch #{pr} can't go out yet." if failed
-            else f"That's all {len(posts)} posts in batch #{pr}. Approve to post them on schedule, or hold.")
+            else f"That's all {len(posts)} posts in batch #{pr}. Approve to post them on schedule, or hold."
+            if auto_hours() is None
+            else f"That's all {len(posts)} posts in batch #{pr}. They go out on schedule automatically in "
+                 f"{auto_hours():g} hours unless you tap Hold. Approve skips the wait.")
     payload = {"chat_id": chat_id, "text": text}
     if not failed:
         payload["reply_markup"] = {"inline_keyboard": [[{"text": "Approve all", "callback_data": f"approve:{pr}"},
@@ -248,6 +269,53 @@ def approve(gh: GitHub, n: int) -> str:
     return f"Approved. PR #{n} is merged and its posts go out on schedule."
 
 
+def auto_hours() -> float | None:
+    raw = os.environ.get("AUTO_APPROVE_HOURS", "").strip().lower()
+    if raw in ("off", "false", "no", "0"):
+        return None
+    try:
+        return float(raw) if raw else DEFAULT_AUTO_HOURS
+    except ValueError:
+        return DEFAULT_AUTO_HOURS
+
+
+def on_hold(pr: dict) -> bool:
+    return any((lab or {}).get("name") == HOLD_LABEL for lab in pr.get("labels") or [])
+
+
+def auto_approve(bot: Bot, gh: GitHub, chat_id: str, now: datetime | None = None) -> list[int]:
+    """Merge every batch that passed its render checks long enough ago and isn't on hold."""
+    hours = auto_hours()
+    if hours is None:
+        return []
+    now = now or datetime.now(timezone.utc)
+    merged = []
+    for p in gh.open_prs():
+        n = p.get("number")
+        if not is_batch(p) or p.get("draft") or on_hold(p):
+            continue
+        sha = (p.get("head") or {}).get("sha")
+        if not sha:
+            continue
+        try:
+            state, done = gh.preview_check(sha)
+            if state != "success" or done is None or now - done < timedelta(hours=hours):
+                continue
+            gh.merge(n, sha)
+            gh.comment(n, f"Auto-approved: render checks passed and no Hold within {hours:g} hours.")
+        except (TelegramError, requests.RequestException) as e:
+            print(f"::warning::auto-approve of PR #{n} failed: {type(e).__name__}")
+            continue
+        merged.append(n)
+        try:
+            bot.call("sendMessage", {"chat_id": chat_id, "text": (
+                f"Batch #{n} posted automatically (no Hold in {hours:g} hours). Its posts go out on schedule. "
+                "Posts whose time passed more than 6 hours ago are skipped.")})
+        except TelegramError as e:
+            print(f"::warning::{e}")
+    return merged
+
+
 def handle(update: dict, bot: Bot, gh: GitHub, chat_id: str) -> None:
     cb = update.get("callback_query")
     msg = update.get("message")
@@ -267,7 +335,12 @@ def handle(update: dict, bot: Bot, gh: GitHub, chat_id: str) -> None:
                 text = f"Couldn't approve PR #{n}: {type(e).__name__}. Nothing was posted."
             _reply(bot, chat_id, text, cb["id"])
         elif action == "hold":
-            _reply(bot, chat_id, f"Held. PR #{n} stays open and nothing posts until you approve it.", cb["id"])
+            try:
+                gh.set_hold(n, True)
+                text = f"Held. PR #{n} stays open and nothing posts until you tap Approve."
+            except requests.RequestException as e:
+                text = f"Couldn't hold PR #{n} ({type(e).__name__}). Tap Hold again."
+            _reply(bot, chat_id, text, cb["id"])
         return
     if msg:
         from_chat = str(msg.get("chat", {}).get("id", ""))
@@ -313,10 +386,20 @@ def save_feedback(bot: Bot, gh: GitHub, chat_id: str, msg: dict, text: str) -> N
     bot.call("sendMessage", {"chat_id": chat_id, "text": reply})
 
 
-def poll(bot: Bot, gh: GitHub | None, chat_id: str | None) -> int:
+def poll(bot: Bot, gh: GitHub | None, chat_id: str | None, now: datetime | None = None) -> int:
+    read_updates(bot, gh, chat_id)
+    if gh and chat_id:
+        try:
+            auto_approve(bot, gh, chat_id, now)
+        except requests.RequestException as e:
+            print(f"::warning::auto-approve skipped: {type(e).__name__}")
+    return 0
+
+
+def read_updates(bot: Bot, gh: GitHub | None, chat_id: str | None) -> None:
     updates = bot.call("getUpdates", {"timeout": 0, "allowed_updates": ["message", "callback_query"]})
     if not updates:
-        return 0
+        return
     print(f"{len(updates)} update(s): " + ", ".join(sorted({k for u in updates for k in u if k != "update_id"})))
     for u in updates:
         if not chat_id:
@@ -334,7 +417,6 @@ def poll(bot: Bot, gh: GitHub | None, chat_id: str | None) -> int:
             print(f"update {u.get('update_id')}: {e}")
     # Confirm everything read, so the next run doesn't see it again.
     bot.call("getUpdates", {"offset": max(u["update_id"] for u in updates) + 1, "timeout": 0})
-    return 0
 
 
 # ---------------------------------------------------------------- cli
