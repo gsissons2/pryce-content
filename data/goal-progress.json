@@ -1,0 +1,22 @@
+{
+ "_about": "The impressions goal, one snapshot a day (publish/goal.py; config/goal.json). 'views' is the lifetime views of every post published since the goal started, per platform; null means the platform could not be read. 'posts' keeps each post's last reading.",
+ "days": [
+  {
+   "date": "2026-12-20",
+   "total": 0,
+   "views": {
+    "instagram": 0,
+    "facebook": 0,
+    "tiktok": 0,
+    "youtube": 0
+   },
+   "posts": {
+    "instagram": 0,
+    "facebook": 0,
+    "tiktok": 0,
+    "youtube": 0
+   }
+  }
+ ],
+ "posts": {}
+}
