@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-29-trades-six-things-i-build",
+ "format": "list-carousel",
+ "account": "trades",
+ "funnel": "bottom",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "what-pryce-builds",
+  "hookShape": "how-it-is-made"
+ },
+ "schedule": {
+  "facebook": "2026-12-29T18:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Tradies: 6 things your tradie website may be missing.\n\nAt the top of your website: what you fix, where you work, a call button.\n\nUnder it: your hours this week, photos of your jobs, a short quote form.\n\nI rebuild websites for small accommodation businesses and trades. Pryce Digital is a one-person web design studio in Melbourne.\n\nStart with a free check: prycedigital.com/audit\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner"
+ },
+ "hooks": [
+  {
+   "text": "6 things your tradie website may be missing",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "What a rebuilt tradie website has at the top",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Does your tradie website have these 6 things?",
+   "score": 7
+  },
+  {
+   "text": "Stop paying for a website that hides your phone number.",
+   "score": 7
+  },
+  {
+   "text": "A tradie website built to make the phone ring",
+   "score": 6
+  }
+ ],
+ "alt": [
+  "For tradies. 6 things your tradie website may be missing. Small phones show example websites for a plumber, a roofer and an electrician.",
+  "At the top of your website. 1, What you fix: In the customer’s words: no hot water, roof leaking. 2, Where you work: The suburbs or towns, by name. 3, A call button: One press on a phone rings you.",
+  "Under it. 4, Your hours this week: Say if you take urgent jobs. 5, Photos of your jobs: Your own work, not pictures you bought. 6, A short quote form: It asks for a name, a phone number and the job.",
+  "Start with a free check. I rebuild websites for small accommodation businesses and trades. prycedigital.com/audit"
+ ],
+ "data": {
+  "audience": "Tradies",
+  "hook": "6 things your tradie website may be missing",
+  "footer": "Pryce Digital · websites for tradies",
+  "cover": {
+   "bg": "ink",
+   "screens": [
+    "southgate-before",
+    "southgate-after",
+    "stormwren-after",
+    "coppervane-after"
+   ]
+  },
+  "groups": [
+   {
+    "title": "At the top of your website",
+    "items": [
+     {
+      "name": "What you fix",
+      "why": "In the customer’s words: no hot water, roof leaking.",
+      "visual": {
+       "screen": "varrowdale-after",
+       "focus": "headline"
+      }
+     },
+     {
+      "name": "Where you work",
+      "why": "The suburbs or towns, by name.",
+      "visual": {
+       "screen": "stormwren-after",
+       "focus": "suburbs"
+      }
+     },
+     {
+      "name": "A call button",
+      "why": "One press on a phone rings you.",
+      "visual": {
+       "screen": "varrowdale-after",
+       "focus": "call"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Under it",
+    "items": [
+     {
+      "name": "Your hours this week",
+      "why": "Say if you take urgent jobs.",
+      "visual": {
+       "screen": "varrowdale-after",
+       "focus": "hours"
+      }
+     },
+     {
+      "name": "Photos of your jobs",
+      "why": "Your own work, not pictures you bought.",
+      "visual": {
+       "screen": "southgate-after",
+       "focus": "job-photos"
+      }
+     },
+     {
+      "name": "A short quote form",
+      "why": "It asks for a name, a phone number and the job.",
+      "visual": {
+       "screen": "southgate-after",
+       "focus": "quote-form",
+       "at": [
+        0.5,
+        0.3
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "kicker": "Pryce Digital",
+   "headline": "Start with a free check.",
+   "sub": "I rebuild websites for small accommodation businesses and trades.",
+   "label": "Free check of your website",
+   "url": "prycedigital.com/audit"
+  }
+ },
+ "published": {}
+}

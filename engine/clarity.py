@@ -499,8 +499,10 @@ def main(argv: list[str]) -> int:
         return 1
     key = []
     for n, p in enumerate(paths, 1):
-        print(pack(json.loads(p.read_text()), n))
-        key.append(f"{n}\t{p.name}")
+        spec = json.loads(p.read_text())
+        print(pack(spec, n))
+        # the key (stderr only) also says which lane account a post is for, so packs can be read per account
+        key.append(f"{n}\t{p.name}" + (f"\t{spec['account']}" if isinstance(spec, dict) and spec.get("account") else ""))
     sys.stderr.write("\n".join(key) + "\n")
     return 0
 

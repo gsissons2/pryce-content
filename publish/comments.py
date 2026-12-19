@@ -82,7 +82,7 @@ def main(argv: list[str]) -> int:
     http = Http(dry_run=not apply)
     cfg = json.loads(CONFIG.read_text())
     auth = {"Authorization": f"Bearer {key}"}
-    accounts = zernio.accounts(http, key)
+    accounts = zernio.list_accounts(http, key)
     r = http.request("GET", f"{zernio.BASE}/comment-automations", headers=auth, dry={"automations": []})
     existing = http.check(r, "Zernio comment automations").json().get("automations") or []
     todo, notes = plan(cfg, accounts, existing)

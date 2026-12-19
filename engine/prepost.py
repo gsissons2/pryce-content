@@ -420,7 +420,8 @@ def check_captions_cta(spec: dict, rep: Report, keywords: set[str]):
     if dead:
         rep.fix("cta.dead_keyword", 10, f"Comment {', '.join(dead)} has no auto-reply set up. Add it to config/comment-automations.json "
                     "or use a live word.", area="cta")
-    elif not asked and cta not in ("save",) and spec.get("funnel") != "top":  # top of funnel ends on save or follow, no ask
+    elif not asked and cta not in ("save",) and spec.get("funnel") != "top" and not spec.get("account"):
+        # top of funnel ends on save or follow, no ask; lane accounts ("account") have no comment replies yet
         rep.fix("cta.no_ask", 5, "No \"Comment WORD\" ask in the captions. Give people one small thing to do.", area="cta")
     ig = caps.get("instagram")
     if isinstance(ig, str) and ig:

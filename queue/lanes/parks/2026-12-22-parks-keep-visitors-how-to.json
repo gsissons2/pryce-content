@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-22-parks-keep-visitors-how-to",
+ "format": "stat-carousel",
+ "account": "parks",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "first-screen",
+  "hookShape": "question"
+ },
+ "schedule": {
+  "facebook": "2026-12-22T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Park and B&B owners: do people leave your website without booking a night? Three changes to the top of your website keep them there.\n\n1. Say what you are and where: caravan park, cabins or B&B, the town and the price a night. Not 'Welcome to'.\n2. Give one next step: one clear Book button.\n3. Remove pop-up boxes. A box that covers the page before people can read it makes them leave.\n\nThen check it on your phone, not your computer.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness"
+ },
+ "hooks": [
+  {
+   "text": "Do people leave your website without booking a night?",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "3 changes to the top of your park or B&B website.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Stop opening your website with ‘Welcome to’.",
+   "score": 7
+  },
+  {
+   "text": "Can a stranger tell what you are in one look?",
+   "score": 7
+  },
+  {
+   "text": "One Book button beats five choices.",
+   "score": 6
+  }
+ ],
+ "alt": [
+  "For park and B&B owners. Do people leave your website without booking a night? 3 changes to the top of your website that keep them there.",
+  "Three changes. 1, say what you are and where: caravan park, cabins or B&B, the town and the price a night, not ‘Welcome to’. 2, give one next step: one clear button, Book now, or Call. 3, remove pop-up boxes: a box that covers the page before people can read it makes them leave.",
+  "Then check it, on your phone, not your computer. One look: can you tell what you are and where? One button: is there one obvious button to press? No pop-ups: does a box cover the page before you can read it?",
+  "Try it tonight. Save this. Check your own website tonight. Follow Park and B&B Website Fixes for one website fix a day."
+ ],
+ "sources": [
+  "Pryce Digital Lighthouse study 2026, 12,621 Australian small-business sites (prycedigital.com/research)"
+ ],
+ "movedFrom": "2026-12-26-how-to-keep-visitors",
+ "data": {
+  "audience": "Park and B&B owners",
+  "hook": "Do people leave your website without booking a night?",
+  "footer": "Save this. Check yours tonight.",
+  "coverKicker": "For your park or B&B website",
+  "coverStat": {
+   "value": "3",
+   "label": "changes to the top of your website that keep them there."
+  },
+  "cover": {
+   "layout": "number",
+   "bg": "ink"
+  },
+  "slides": [
+   {
+    "type": "list",
+    "kicker": "So people stay and book",
+    "title": "Three changes.",
+    "size": 84,
+    "items": [
+     {
+      "title": "Say what you are and where",
+      "body": "Caravan park, cabins or B&B, the town and the price a night. Not “Welcome to”."
+     },
+     {
+      "title": "Give one next step",
+      "body": "One clear button: Book now, or Call."
+     },
+     {
+      "title": "Remove pop-up boxes",
+      "body": "A box that covers the page before people can read it makes them leave."
+     }
+    ],
+    "foot": "Changes to the top of your website"
+   },
+   {
+    "type": "list",
+    "kicker": "Then check",
+    "title": "Then check it.",
+    "size": 84,
+    "items": [
+     {
+      "title": "One look",
+      "body": "Can you tell what you are and where?"
+     },
+     {
+      "title": "One button",
+      "body": "Is there one obvious button to press?"
+     },
+     {
+      "title": "No pop-ups",
+      "body": "Does a box cover the page before you can read it?"
+     }
+    ],
+    "foot": "On your phone, not your computer"
+   },
+   {
+    "type": "cta",
+    "cta": {
+     "dm": true,
+     "rec": false,
+     "kicker": "Try it tonight",
+     "headline": "Save this. Check your own website tonight.",
+     "sub": "Follow Park and B&B Website Fixes for one website fix a day."
+    }
+   }
+  ]
+ },
+ "published": {}
+}

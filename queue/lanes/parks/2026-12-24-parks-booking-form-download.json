@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-24-parks-booking-form-download",
+ "format": "scene-video",
+ "account": "parks",
+ "funnel": "middle",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "booking-form-download",
+  "hookShape": "question"
+ },
+ "schedule": {
+  "facebook": "2026-12-24T12:00:00+11:00",
+  "youtube": "2026-12-24T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Park and B&B owners: is your booking form a download?\n\nThe guest has to print it, fill it in and send it back. On a phone, most will not. They book another park, one that takes the booking tonight. Let them book on the page instead.\n\nFree website check: prycedigital.com/audit\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
+  "youtube": {
+   "title": "Park and B&B owners: is your booking form a download?",
+   "description": "Park and B&B owners: is your booking form a download?\n\nThe guest has to print it, fill it in and send it back. On a phone, most will not. They book another park, one that takes the booking tonight. Let them book on the page instead.\n\nFree website check: prycedigital.com/audit"
+  }
+ },
+ "hooks": [
+  {
+   "text": "Is your booking form a download?",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "Nobody on a phone prints a booking form.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Print it, fill it in, post it back. Or book another park.",
+   "score": 8
+  },
+  {
+   "text": "Stop asking guests to post you a form.",
+   "score": 7
+  },
+  {
+   "text": "A booking taken on the page, with nothing to print",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "scene": "kinetic",
+  "audience": "Park and B&B owners",
+  "voice": {
+   "oneTake": true
+  },
+  "phone": {
+   "screen": "kelpwater-before",
+   "side": "right"
+  },
+  "beats": [
+   {
+    "text": "Is your booking form a *download*?",
+    "vo": "[curious] Is the booking form on your website a download?",
+    "phone": {
+     "focus": "form-pdf"
+    }
+   },
+   {
+    "tag": "What the guest has to do",
+    "bg": "amber",
+    "text": "Print it, fill it in and send it *back*.",
+    "vo": "[dry] The guest has to print it, fill it in and send it back.",
+    "phone": {
+     "focus": "office"
+    }
+   },
+   {
+    "bg": "ink",
+    "text": "So they book *another* park.",
+    "vo": "[flat] So they book another park, one that takes the booking tonight."
+   },
+   {
+    "tag": "The same website, fixed",
+    "bg": "blue",
+    "text": "Let them book on the *page*.",
+    "vo": "[upbeat] Let them book on the page instead.",
+    "phone": {
+     "screen": "kelpwater-after",
+     "focus": "booking"
+    }
+   },
+   {
+    "text": "",
+    "vo": "[warm] Free website check: pryce digital dot com, slash audit."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Free website check",
+   "headline": "prycedigital.com/audit",
+   "sub": "It tells you what to fix first, in plain English."
+  }
+ },
+ "published": {}
+}

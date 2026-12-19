@@ -18,7 +18,7 @@ from __future__ import annotations
 
 import os
 
-from . import captions
+from . import accounts, captions
 from .common import PermanentError, PublishError, SkipForNow, UncertainError, env
 from .http import Http
 
@@ -47,7 +47,7 @@ FAILED = {"failed", "error", "cancelled"}
 NAMES = {"tiktok": "TikTok", "youtube": "YouTube"}
 
 
-def accounts(http: Http, key: str) -> list[dict]:
+def list_accounts(http: Http, key: str) -> list[dict]:
     r = http.request("GET", f"{BASE}/accounts", headers={"Authorization": f"Bearer {key}"},
                      dry={"accounts": [{"_id": "<tiktok account>", "platform": "tiktok", "username": "prycedigital",
                                         "isActive": True},
@@ -58,10 +58,16 @@ def accounts(http: Http, key: str) -> list[dict]:
     return [a for a in rows if isinstance(a, dict)]
 
 
+def _id(row: dict) -> str:
+    return str(row.get("_id") or row.get("id") or "")
+
+
 def pick_account(rows: list[dict], platform: str, username: str | None = None) -> str:
-    """The Zernio account id for this platform. Skip (not a failure) when none is connected."""
+    """The MAIN account's Zernio account id for this platform. Skip (not a failure) when none is connected.
+    Accounts that config/accounts.json lists for a lane are never the main account's."""
     name = NAMES.get(platform, platform)
-    found = [a for a in rows if a.get("platform") == platform]
+    lane_ids = accounts.lane_ids(platform)
+    found = [a for a in rows if a.get("platform") == platform and _id(a) not in lane_ids]
     if username:
         want = username.lstrip("@").lower()
         found = [a for a in found if str(a.get("username") or "").lstrip("@").lower() == want]
@@ -100,12 +106,35 @@ class Zernio:
             h["Idempotency-Key"] = idem
         return h
 
-    def account_id(self, platform: str) -> str:
+    def account_id(self, platform: str, account: str = accounts.MAIN) -> str:
+        """The Zernio account to post to. The main account: as always (the override, else looked up from the
+        key). A lane: only the id config/accounts.json lists for it, and only if Zernio has it connected for
+        this platform; otherwise the post waits. Neither can ever get the other's id."""
+        if account != accounts.MAIN:
+            return self.lane_account_id(platform, account)
         override = os.environ.get(f"ZERNIO_{platform.upper()}_ACCOUNT_ID", "").strip()
         if override:
+            accounts.refuse_main_target(platform, override)
             return override
         username = os.environ.get(f"ZERNIO_{platform.upper()}_USERNAME", "").strip() or None
-        return pick_account(accounts(self.http, self.key), platform, username)
+        return pick_account(list_accounts(self.http, self.key), platform, username)
+
+    def lane_account_id(self, platform: str, lane: str) -> str:
+        want = accounts.target(lane, platform)
+        if not want:
+            raise SkipForNow(accounts.WAITING)
+        if want == os.environ.get(f"ZERNIO_{platform.upper()}_ACCOUNT_ID", "").strip():
+            raise SkipForNow(accounts.WAITING)
+        if self.http.dry_run:
+            return want
+        row = next((a for a in list_accounts(self.http, self.key) if _id(a) == want), None)
+        name = NAMES.get(platform, platform)
+        if not row or row.get("platform") != platform:
+            raise SkipForNow(f"{accounts.WAITING} (Zernio has no {name} account with the id listed for "
+                             f"{accounts.name_of(lane)}: docs/SETUP.md section L)")
+        if not row.get("isActive", True) or row.get("needsReconnection"):
+            raise PublishError(f"Zernio: the {accounts.name_of(lane)} {name} account needs reconnecting in the Zernio dashboard")
+        return want
 
     @staticmethod
     def _entry(body: dict, platform: str) -> tuple[dict, dict]:
@@ -264,7 +293,7 @@ def youtube_body(spec: dict, assets, account_id: str) -> tuple[dict, list[str]]:
 
 def publish_tiktok(http: Http, spec: dict, assets) -> dict:
     z = Zernio(http)
-    body, warnings = tiktok_body(spec, assets, z.account_id("tiktok"))
+    body, warnings = tiktok_body(spec, assets, z.account_id("tiktok", accounts.account_of(spec)))
     result = z.create_and_wait(body, "tiktok", idempotency_key(spec, "tiktok"))
     result["warnings"] = warnings
     return result
@@ -274,7 +303,7 @@ def publish_youtube(http: Http, spec: dict, assets) -> dict:
     if assets.kind != "video":
         raise PermanentError("YouTube only takes video formats")
     z = Zernio(http)
-    body, warnings = youtube_body(spec, assets, z.account_id("youtube"))
+    body, warnings = youtube_body(spec, assets, z.account_id("youtube", accounts.account_of(spec)))
     result = z.create_and_wait(body, "youtube", idempotency_key(spec, "youtube"))
     result["warnings"] = warnings
     return result

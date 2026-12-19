@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-27-motels-booking-page-rebuilt-story",
+ "format": "story-video",
+ "account": "motels",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "booking-steps",
+  "hookShape": "question"
+ },
+ "schedule": {
+  "facebook": "2026-12-27T12:00:00+11:00",
+  "youtube": "2026-12-27T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Motel owners: does booking a room on your website take six steps?\n\nOn a typical motel website it takes six steps, and the first one shows no price. On the rebuilt website the room and the price come first, and one button books the room. Count the steps on yours.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
+  "youtube": {
+   "title": "Motel owners: does booking a room on your website take six steps?",
+   "description": "Motel owners: does booking a room on your website take six steps?\n\nOn a typical motel website it takes six steps, and the first one shows no price. On the rebuilt website the room and the price come first, and one button books the room. Count the steps on yours.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes."
+  }
+ },
+ "hooks": [
+  {
+   "text": "Does booking a room on your website take six steps?",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Six steps to book a room becomes one button.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "How many steps does your booking page take?",
+   "score": 7
+  },
+  {
+   "text": "Stop hiding your price behind step three.",
+   "score": 7
+  },
+  {
+   "text": "A room can be booked with one button.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "audience": "Motel owners",
+  "business": "Wattle Creek Motel",
+  "before": {
+   "screen": "screens/wattlecreek-before.json"
+  },
+  "after": {
+   "screen": "screens/wattlecreek-after.json"
+  },
+  "cta": {
+   "kicker": "Try it tonight",
+   "headline": "Save this.",
+   "sub": "Count the booking steps on your own website.",
+   "label": "Count the booking steps on your own website",
+   "url": "Save this"
+  },
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Does booking take six steps?",
+    "vo": "[direct] Does booking on your website take six steps?"
+   },
+   {
+    "show": "before",
+    "focus": "steps",
+    "tags": "Six steps before a booking",
+    "text": "This website takes six steps.",
+    "vo": "[dry] On this website it takes six steps, and the first one shows no price."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "text": "The room and price come first.",
+    "vo": "[upbeat] On the rebuilt website, the room and the price come first."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "tap": "book",
+    "text": "One button books the room.",
+    "vo": "Then one button books the room."
+   },
+   {
+    "show": "end",
+    "text": "Count the steps on yours.",
+    "vo": "[warm] Count the steps on yours tonight. Save this."
+   }
+  ],
+  "closeup": {
+   "before": "steps",
+   "after": "booking"
+  },
+  "cover": {
+   "bg": "blue",
+   "text": "Does booking a room on your website take six steps?"
+  },
+  "transition": "swipe",
+  "look": {
+   "before": "A typical motel website",
+   "after": "The same website, rebuilt",
+   "bar": "none",
+   "barText": "Before / after",
+   "pill": "line",
+   "hookTag": "Your website"
+  }
+ },
+ "published": {}
+}

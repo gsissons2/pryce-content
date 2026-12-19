@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import re
 
-from . import links
+from . import accounts, links
 
 INSTAGRAM_CAPTION = 2200
 INSTAGRAM_HASHTAGS = 30
@@ -59,7 +59,9 @@ def first_sentence(text: str) -> str:
 def _caption(spec: dict, key: str, platform: str | None = None) -> str:
     """captions[key] with any prycedigital.com address tagged for the platform it is going to (publish/links.py)."""
     value = (spec.get("captions") or {}).get(key)
-    return links.tag_text(value, platform or key, spec.get("id", "")) if isinstance(value, str) else ""
+    if not isinstance(value, str):
+        return ""
+    return links.tag_text(value, platform or key, spec.get("id", ""), account=accounts.lane_of(spec))
 
 
 def instagram_caption(spec: dict, platform: str = "instagram") -> tuple[str, list[str]]:
@@ -128,7 +130,8 @@ def youtube_meta(spec: dict) -> tuple[str, str, list[str]]:
     yt = (spec.get("captions") or {}).get("youtube")
     yt = yt if isinstance(yt, dict) else {}
     title = (yt.get("title") or "").strip()
-    description = links.tag_text(yt.get("description") or "", "youtube", spec.get("id", ""))
+    description = links.tag_text(yt.get("description") or "", "youtube", spec.get("id", ""),
+                                account=accounts.lane_of(spec))
     if not title:
         title = first_line(_caption(spec, "tiktok", "youtube") or _caption(spec, "instagram", "youtube"))
         warnings.append("youtube: no captions.youtube.title, using the first line of another caption")

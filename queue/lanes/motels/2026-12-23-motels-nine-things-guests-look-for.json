@@ -1,0 +1,168 @@
+{
+ "id": "2026-12-23-motels-nine-things-guests-look-for",
+ "format": "list-carousel",
+ "account": "motels",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "what-guests-look-for",
+  "hookShape": "list"
+ },
+ "schedule": {
+  "facebook": "2026-12-23T18:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Motel owners: 9 things guests look for on a motel website.\n\nBefore they scroll: a room price, your town, a Book button.\n\nQuestions they ask: where do I park?, what are the rooms?, can I ring you?.\n\nBefore they book: photos of the rooms, reception hours, dates typed once.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
+ },
+ "hooks": [
+  {
+   "text": "9 things guests look for on a motel website",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "The 3 things a guest wants before they scroll",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Does your motel website answer these 9 things?",
+   "score": 7
+  },
+  {
+   "text": "Stop making guests ring to ask where to park.",
+   "score": 6
+  },
+  {
+   "text": "A motel website that answers 9 questions before the phone rings",
+   "score": 6
+  }
+ ],
+ "alt": [
+  "For motel owners. 9 things guests look for on a motel website. Small phones show example websites for three motels.",
+  "Before they scroll. 1, A room price: Show one nightly price at the top of your website. 2, Your town: Say the town and what is close by. 3, A Book button: It should book the room on your own website.",
+  "Questions they ask. 4, Where do I park?: Say what fits: cars, trailers, boats. 5, What are the rooms?: List each room with its price. 6, Can I ring you?: Your number should ring when it is pressed.",
+  "Before they book. 7, Photos of the rooms: Use your own photos, taken this year. 8, Reception hours: Say when someone picks up the phone. 9, Dates typed once: Never make a guest type their dates twice.",
+  "Save this. Check your own website tonight. Follow for more plain motel website fixes."
+ ],
+ "data": {
+  "audience": "Motel owners",
+  "hook": "9 things guests look for on a motel website",
+  "footer": "Save this. Check yours tonight.",
+  "cover": {
+   "bg": "blue",
+   "screens": [
+    "wattlecreek-after",
+    "reedmoor-after",
+    "thornquill-after",
+    "wattlecreek-after-ausday"
+   ]
+  },
+  "groups": [
+   {
+    "title": "Before they scroll",
+    "items": [
+     {
+      "name": "A room price",
+      "why": "Show one nightly price at the top of your website.",
+      "visual": {
+       "screen": "thornquill-after",
+       "focus": "rooms"
+      }
+     },
+     {
+      "name": "Your town",
+      "why": "Say the town and what is close by.",
+      "visual": {
+       "screen": "reedmoor-after",
+       "focus": "photo-header",
+       "at": [
+        0.5,
+        0.8
+       ]
+      }
+     },
+     {
+      "name": "A Book button",
+      "why": "It should book the room on your own website.",
+      "visual": {
+       "screen": "wattlecreek-after",
+       "focus": "booking",
+       "at": [
+        0.5,
+        0.85
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "title": "Questions they ask",
+    "items": [
+     {
+      "name": "Where do I park?",
+      "why": "Say what fits: cars, trailers, boats.",
+      "visual": {
+       "screen": "reedmoor-after",
+       "focus": "boat"
+      }
+     },
+     {
+      "name": "What are the rooms?",
+      "why": "List each room with its price.",
+      "visual": {
+       "screen": "wattlecreek-after",
+       "focus": "rooms"
+      }
+     },
+     {
+      "name": "Can I ring you?",
+      "why": "Your number should ring when it is pressed.",
+      "visual": {
+       "icon": "phone"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Before they book",
+    "items": [
+     {
+      "name": "Photos of the rooms",
+      "why": "Use your own photos, taken this year.",
+      "visual": {
+       "icon": "photo"
+      }
+     },
+     {
+      "name": "Reception hours",
+      "why": "Say when someone picks up the phone.",
+      "visual": {
+       "icon": "clock"
+      }
+     },
+     {
+      "name": "Dates typed once",
+      "why": "Never make a guest type their dates twice.",
+      "visual": {
+       "screen": "wattlecreek-after",
+       "focus": "booking",
+       "at": [
+        0.5,
+        0.25
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this. Check your own website tonight.",
+   "sub": "Follow for more plain motel website fixes."
+  }
+ },
+ "published": {}
+}

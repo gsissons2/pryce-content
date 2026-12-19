@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-26-motels-seven-questions",
+ "format": "list-carousel",
+ "account": "motels",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "answer-guest-questions",
+  "hookShape": "question"
+ },
+ "schedule": {
+  "facebook": "2026-12-26T18:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Motel owners: 7 questions your motel website should answer. Guests ring to ask them. Your website can answer them first.\n\nBefore they book: how much a night?, is a room available?, can I book right here?, can I cancel?.\n\nBefore they arrive: will my trailer fit?, when is check-in?, who do I ring?.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
+ },
+ "hooks": [
+  {
+   "text": "7 questions your motel website should answer",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Guests ring you with the same 7 questions.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Can your website answer ‘will my trailer fit?’",
+   "score": 7
+  },
+  {
+   "text": "Stop answering the same questions by phone.",
+   "score": 7
+  },
+  {
+   "text": "Answer 7 questions once, on your website.",
+   "score": 6
+  }
+ ],
+ "alt": [
+  "For motel owners. 7 questions your motel website should answer. Small phones show example websites for three motels.",
+  "Before they book. 1, How much a night?: Put one nightly price where nobody has to scroll. 2, Is a room available?: Show which rooms are available for their dates. 3, Can I book right here?: Let them book on your own website, not somewhere else. 4, Can I cancel?: Say your cancelling rule in one plain line.",
+  "Before they arrive. 5, Will my trailer fit?: Say if a boat, a trailer or a work ute fits. 6, When is check-in?: Give check-in and check-out times, and late arrival. 7, Who do I ring?: A phone number that rings when they press it.",
+  "Save this. Answer them on your website. Follow for more plain motel website fixes."
+ ],
+ "data": {
+  "audience": "Motel owners",
+  "hook": "7 questions your motel website should answer",
+  "footer": "Save this. Answer them on your website.",
+  "cover": {
+   "bg": "paper",
+   "screens": [
+    "thornquill-after",
+    "wattlecreek-after",
+    "reedmoor-after",
+    "wattlecreek-after-ausday"
+   ]
+  },
+  "groups": [
+   {
+    "title": "Before they book",
+    "items": [
+     {
+      "name": "How much a night?",
+      "why": "Put one nightly price where nobody has to scroll.",
+      "visual": {
+       "screen": "thornquill-after",
+       "focus": "rooms"
+      }
+     },
+     {
+      "name": "Is a room available?",
+      "why": "Show which rooms are available for their dates.",
+      "visual": {
+       "screen": "wattlecreek-after",
+       "focus": "booking",
+       "at": [
+        0.5,
+        0.25
+       ]
+      }
+     },
+     {
+      "name": "Can I book right here?",
+      "why": "Let them book on your own website, not somewhere else.",
+      "visual": {
+       "screen": "thornquill-after",
+       "focus": "direct"
+      }
+     },
+     {
+      "name": "Can I cancel?",
+      "why": "Say your cancelling rule in one plain line.",
+      "visual": {
+       "icon": "check"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Before they arrive",
+    "items": [
+     {
+      "name": "Will my trailer fit?",
+      "why": "Say if a boat, a trailer or a work ute fits.",
+      "visual": {
+       "screen": "reedmoor-after",
+       "focus": "anglers"
+      }
+     },
+     {
+      "name": "When is check-in?",
+      "why": "Give check-in and check-out times, and late arrival.",
+      "visual": {
+       "icon": "clock"
+      }
+     },
+     {
+      "name": "Who do I ring?",
+      "why": "A phone number that rings when they press it.",
+      "visual": {
+       "icon": "phone"
+      }
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this. Answer them on your website.",
+   "sub": "Follow for more plain motel website fixes."
+  }
+ },
+ "published": {}
+}

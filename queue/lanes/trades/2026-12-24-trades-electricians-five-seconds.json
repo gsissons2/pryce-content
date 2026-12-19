@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-24-trades-electricians-five-seconds",
+ "format": "scene-video",
+ "account": "trades",
+ "funnel": "middle",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "website-speed",
+  "hookShape": "question"
+ },
+ "schedule": {
+  "facebook": "2026-12-24T12:00:00+11:00",
+  "youtube": "2026-12-24T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Tradies: we timed 137 electricians' websites with Google's lab test, which opens each website the way a phone on mobile data would. The typical one took 5.6 seconds to open.\n\nA customer with no power won't wait. They ring the next electrician. Time yours tonight: wifi off, open your website, count.\n\nFree website check: prycedigital.com/audit\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
+  "youtube": {
+   "title": "Tradies: a typical electrician's website takes 5.6 seconds",
+   "description": "Tradies: we timed 137 electricians' websites with Google's lab test, which opens each website the way a phone on mobile data would. The typical one took 5.6 seconds to open.\n\nA customer with no power won't wait. They ring the next electrician. Time yours tonight: wifi off, open your website, count.\n\nFree website check: prycedigital.com/audit"
+  }
+ },
+ "hooks": [
+  {
+   "text": "We timed 137 electricians’ websites. Is yours this slow?",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "A typical electrician’s website takes 5.6 seconds to open.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Count to 5. Has your website opened yet?",
+   "score": 8
+  },
+  {
+   "text": "Stop making a customer with no power wait.",
+   "score": 6
+  },
+  {
+   "text": "A website that opens before they ring someone else",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "sources": [
+  "Pryce Digital study of 12,621 Australian small-business websites, Google Lighthouse mobile lab test, 2026 (data/lighthouse-2026.json): the median time to show the main content across the 137 electricians’ sites was 5.6 seconds (by_industry_min_n80, Electrician, median_lcp_ms 5565)"
+ ],
+ "data": {
+  "scene": "kinetic",
+  "audience": "Tradies",
+  "voice": {
+   "oneTake": true
+  },
+  "phone": {
+   "screen": "coppervane-before",
+   "side": "right"
+  },
+  "beats": [
+   {
+    "big": "5.6 sec",
+    "tag": "We timed 137 electricians’ websites",
+    "bg": "amber",
+    "text": "Is yours this *slow*?",
+    "vo": "[curious] Tradies: we timed a hundred and thirty-seven electricians' websites. Is yours this slow?"
+   },
+   {
+    "bg": "ink",
+    "text": "The typical one took 5.6 *seconds*.",
+    "vo": "[dry] The typical one took five point six seconds to open on a phone."
+   },
+   {
+    "bg": "blue",
+    "text": "A customer with no power won’t *wait*.",
+    "vo": "A customer with no power won't wait. They ring the next electrician."
+   },
+   {
+    "text": "",
+    "vo": "[warm] Free website check: pryce digital dot com, slash audit."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Free website check",
+   "headline": "prycedigital.com/audit",
+   "sub": "It tells you what to fix first, in plain English."
+  }
+ },
+ "published": {}
+}

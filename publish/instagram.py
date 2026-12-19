@@ -16,7 +16,7 @@ import os
 import re
 from datetime import timedelta
 
-from . import captions
+from . import accounts, captions
 from .common import PermanentError, PublishError, SkipForNow, UncertainError, env, iso, now_utc
 from .http import Http
 
@@ -239,7 +239,15 @@ def trial_strategy(spec: dict) -> str | None:
 
 def publish(http: Http, spec: dict, assets) -> dict:
     caption, warnings = captions.instagram_caption(spec)
-    ig = Instagram(http)
+    account = accounts.account_of(spec)
+    if account == accounts.MAIN:
+        ig = Instagram(http)
+        accounts.refuse_main_target("instagram", ig.user_id)   # the main account never posts to a lane's account
+    else:
+        from . import metaauth
+        user_id, token = metaauth.lane_instagram(account, http.dry_run)   # skips; never the main account
+        ig = Instagram(http, user_id=user_id, token=token)
+        ig.base = f"{FB_HOST}/{API_VERSION}"   # a lane always posts with its Page token
     if assets.kind == "carousel":
         alts, w = captions.instagram_alt(spec, len(assets.slides))
         warnings += w

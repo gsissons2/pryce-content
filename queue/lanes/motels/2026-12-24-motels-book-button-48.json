@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-24-motels-book-button-48",
+ "format": "scene-video",
+ "account": "motels",
+ "funnel": "middle",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "commission-sum",
+  "hookShape": "question"
+ },
+ "schedule": {
+  "facebook": "2026-12-24T12:00:00+11:00",
+  "youtube": "2026-12-24T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Motel owners: does your website send guests to Booking.com? Press your own Book button and see where it goes.\n\n2 nights at $160 is $320. Booking.com keeps about 15% of that, which is $48. When the guest books on your own website, you keep that money (less card fees).\n\nFree website check: prycedigital.com/audit\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
+  "youtube": {
+   "title": "Motel owners: does your website send guests to Booking.com?",
+   "description": "Motel owners: does your website send guests to Booking.com? Press your own Book button and see where it goes.\n\n2 nights at $160 is $320. Booking.com keeps about 15% of that, which is $48. When the guest books on your own website, you keep that money (less card fees).\n\nFree website check: prycedigital.com/audit"
+  }
+ },
+ "hooks": [
+  {
+   "text": "Does your website send guests to Booking.com?",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "Booking.com kept $48 of this 2-night booking.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Your Book button cost you $48 on one booking.",
+   "score": 7
+  },
+  {
+   "text": "Stop paying 15% on guests who found you first.",
+   "score": 7
+  },
+  {
+   "text": "Booked on your own website, you keep the $48.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "sources": [
+  "Commission rate: Booking.com says its standard commission is ‘at the global average of around 15 per cent’; operators report 12 to 15 per cent (ABC News, 30 May 2026, abc.net.au/news/2026-05-30/booking-com-price-parity-clauses/106727746)",
+  "The sum: 2 nights at $160 is $320; 15% of $320 is $48 (a typical rate, not a claim about a real motel)",
+  "Card fees apply to direct bookings and are not included"
+ ],
+ "data": {
+  "scene": "kinetic",
+  "audience": "Motel owners",
+  "voice": {
+   "oneTake": true
+  },
+  "phone": {
+   "screen": "thornquill-before",
+   "side": "right"
+  },
+  "beats": [
+   {
+    "bg": "amber",
+    "text": "Does your website send guests to *Booking.com*?",
+    "vo": "[curious] Motel owners: does your website send guests to Booking.com?",
+    "phone": {
+     "focus": "ota"
+    }
+   },
+   {
+    "big": "$48",
+    "tag": "2 nights at $160 is $320",
+    "bg": "ink",
+    "text": "Booking.com keeps about 15%, which is *$48*.",
+    "vo": "[dry] Two nights at a hundred and sixty dollars is three hundred and twenty. Booking.com keeps about fifteen percent, which is forty-eight dollars."
+   },
+   {
+    "bg": "blue",
+    "tag": "Booked on your own website",
+    "text": "You keep the *$48*.",
+    "vo": "[brisk] Booked on your own website, you keep the forty-eight dollars.",
+    "phone": {
+     "screen": "thornquill-after",
+     "focus": "booking"
+    }
+   },
+   {
+    "text": "",
+    "vo": "[warm] Free website check: pryce digital dot com, slash audit."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Free website check",
+   "headline": "prycedigital.com/audit",
+   "sub": "It tells you what to fix first, in plain English."
+  }
+ },
+ "published": {}
+}

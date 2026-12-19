@@ -1,0 +1,161 @@
+{
+ "id": "2026-12-25-trades-count-the-taps-walk",
+ "format": "race-video",
+ "account": "trades",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "call-button-up-top",
+  "hookShape": "question"
+ },
+ "schedule": {
+  "facebook": "2026-12-25T18:00:00+11:00",
+  "youtube": "2026-12-25T18:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Tradies: does one press on your website ring you?\n\nOn a website with a quote form it is name, email, phone, then send: four steps, and nobody has rung back yet. On a website with a call button, one press rings the electrician. Count the steps on yours.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
+  "youtube": {
+   "title": "Tradies: does one press on your website ring you?",
+   "description": "Tradies: does one press on your website ring you?\n\nOn a website with a quote form it is name, email, phone, then send: four steps, and nobody has rung back yet. On a website with a call button, one press rings the electrician. Count the steps on yours.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes."
+  }
+ },
+ "hooks": [
+  {
+   "text": "Does one press on your website ring you?",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "4 steps, and nobody has rung them back.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "How many steps does it take to reach you on your website?",
+   "score": 8
+  },
+  {
+   "text": "Stop making a customer fill in a form to talk to you.",
+   "score": 7
+  },
+  {
+   "text": "One press can ring your phone.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "mode": "walk",
+  "audience": "Tradies",
+  "business": "Coppervane Electrical",
+  "before": {
+   "screen": "screens/coppervane-before.json"
+  },
+  "after": {
+   "screen": "screens/coppervane-after.json"
+  },
+  "clock": "18:45",
+  "labels": {
+   "left": "Website with a quote form",
+   "right": "Website with a call button"
+  },
+  "done": {
+   "left": "✕ Rang another electrician",
+   "right": "✓ Talking to you"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "Does one press ring you?",
+    "vo": "[curious] Tradies: does one press on your website ring you?",
+    "left": [
+     {
+      "type": [
+       "Dana Reid",
+       "dana.reid@gmail.com",
+       "0491 570 157"
+      ],
+      "into": "form",
+      "at": 0.9,
+      "cps": 26
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "This website has a quote form.",
+    "vo": "[brisk] This website has a quote form: name, email, phone, then send.",
+    "left": [
+     {
+      "tap": "form",
+      "at": 0.9
+     },
+     {
+      "sheet": true,
+      "at": 1.15
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "4 steps, and nobody rings back.",
+    "vo": "[dry] Four steps, and nobody rings back.",
+    "left": [
+     {
+      "lost": true,
+      "at": 0.4
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "One press rings the electrician.",
+    "vo": "[upbeat] On this website, one press rings the electrician.",
+    "right": [
+     {
+      "tap": "call",
+      "at": 0.5
+     },
+     {
+      "sheet": true,
+      "at": 0.8
+     }
+    ]
+   },
+   {
+    "focus": "end",
+    "text": "Save this.",
+    "vo": "[warm] Save this, and count the steps to reach you on your own website."
+   }
+  ],
+  "sheets": {
+   "left": {
+    "kind": "web",
+    "title": "Thank you",
+    "sub": "Your request has been received. We will be in touch soon.",
+    "button": "OK"
+   },
+   "right": {
+    "kind": "booked",
+    "title": "Calling Coppervane Electrical",
+    "sub": "0491 570 156 · one press from the top of the website"
+   }
+  },
+  "lost": {
+   "title": "Rang another electrician",
+   "sub": "4 steps · still waiting for a call back"
+  },
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this.",
+   "sub": "Count the steps to reach you on your own website."
+  },
+  "counterLabel": "steps"
+ },
+ "published": {}
+}

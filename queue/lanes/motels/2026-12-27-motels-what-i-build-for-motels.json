@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-27-motels-what-i-build-for-motels",
+ "format": "scene-video",
+ "account": "motels",
+ "funnel": "bottom",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "what-pryce-builds",
+  "hookShape": "before/after"
+ },
+ "schedule": {
+  "facebook": "2026-12-27T18:00:00+11:00",
+  "youtube": "2026-12-27T18:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Motel owners: is your motel website like this?\n\nA typical motel website shows no room price, and its Book button sends guests to Booking.com. The rebuilt one puts the price and the Book button first.\n\nI rebuild websites for small accommodation businesses and trades. Pryce Digital is a one-person web design studio in Melbourne.\n\nStart with a free check: prycedigital.com/audit\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
+  "youtube": {
+   "title": "Motel owners: is your motel website like this?",
+   "description": "Motel owners: is your motel website like this?\n\nA typical motel website shows no room price, and its Book button sends guests to Booking.com. The rebuilt one puts the price and the Book button first.\n\nI rebuild websites for small accommodation businesses and trades. Pryce Digital is a one-person web design studio in Melbourne.\n\nStart with a free check: prycedigital.com/audit"
+  }
+ },
+ "hooks": [
+  {
+   "text": "Is your motel website like this?",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "3 things at the top of every motel website I build",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "What does a rebuilt motel website start with?",
+   "score": 7
+  },
+  {
+   "text": "Stop paying for a website with no price on it.",
+   "score": 6
+  },
+  {
+   "text": "A motel website that takes the booking itself",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "scene": "kinetic",
+  "audience": "Motel owners",
+  "voice": {
+   "oneTake": true
+  },
+  "phone": {
+   "screen": "thornquill-before",
+   "side": "right"
+  },
+  "beats": [
+   {
+    "text": "Is your motel website like *this*?",
+    "vo": "[direct] Is your motel website like this one?",
+    "phone": {
+     "focus": "hero"
+    }
+   },
+   {
+    "tag": "A typical motel website",
+    "bg": "amber",
+    "text": "It shows no price, and sends guests to *Booking.com*.",
+    "vo": "[dry] It shows no price, and sends guests to Booking.com.",
+    "phone": {
+     "focus": "ota"
+    }
+   },
+   {
+    "tag": "The same website, rebuilt",
+    "bg": "blue",
+    "text": "The price and the Book button come *first*.",
+    "vo": "[upbeat] Rebuilt, the price and the Book button come first.",
+    "phone": {
+     "screen": "thornquill-after",
+     "focus": "booking"
+    }
+   },
+   {
+    "tag": "Pryce Digital",
+    "bg": "ink",
+    "text": "I rebuild websites for small accommodation businesses and *trades*.",
+    "vo": "At Pryce Digital, I rebuild websites for small accommodation businesses and trades.",
+    "phone": {
+     "screen": "thornquill-after",
+     "focus": "booking"
+    }
+   },
+   {
+    "text": "",
+    "vo": "[warm] Start with a free check: pryce digital dot com, slash audit."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Pryce Digital",
+   "headline": "prycedigital.com/audit",
+   "sub": "Start with a free check of your website."
+  }
+ },
+ "published": {}
+}

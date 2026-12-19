@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-26-trades-plumber-13-seconds",
+ "format": "scene-video",
+ "account": "trades",
+ "funnel": "middle",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "website-speed",
+  "hookShape": "number"
+ },
+ "schedule": {
+  "facebook": "2026-12-26T12:00:00+11:00",
+  "youtube": "2026-12-26T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Tradies: how long does your website take to open?\n\nWe timed two real plumbers' websites with Google's lab test, which opens each website the way a phone on mobile data would. One took 13 seconds. The other opened in 4.2 seconds, three times faster. Tonight, turn wifi off, the way a customer on the road sees it, then open your website and count.\n\nFree website check: prycedigital.com/audit\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
+  "youtube": {
+   "title": "Tradies: one real plumber's website took 13 seconds to open",
+   "description": "Tradies: how long does your website take to open?\n\nWe timed two real plumbers' websites with Google's lab test, which opens each website the way a phone on mobile data would. One took 13 seconds. The other opened in 4.2 seconds, three times faster. Tonight, turn wifi off, the way a customer on the road sees it, then open your website and count.\n\nFree website check: prycedigital.com/audit"
+  }
+ },
+ "hooks": [
+  {
+   "text": "One real plumber’s website took 13 seconds to open.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Two plumbers’ websites: one opened in 4.2 seconds, one took 13.",
+   "score": 7,
+   "runnerUp": true
+  },
+  {
+   "text": "Turn your wifi off, open your website and count the seconds.",
+   "score": 7
+  },
+  {
+   "text": "Your website can open in 4 seconds.",
+   "score": 6
+  },
+  {
+   "text": "Stop testing your website on the office wifi.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "sources": [
+  "Two real plumber homepages, names hidden, one Google Lighthouse mobile lab run each on 9 Dec 2026 (assets/proof/plumber-a/result.json, assets/proof/plumber-b/result.json): main content shown at 4.2 seconds and 13.0 seconds"
+ ],
+ "movedFrom": "2026-12-27-plumber-13-seconds",
+ "data": {
+  "audience": "Tradies",
+  "phone": {
+   "screen": "southgate-before",
+   "side": "right"
+  },
+  "scene": "kinetic",
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "big": "13 sec",
+    "tag": "A real plumber’s website, name hidden",
+    "bg": "ink",
+    "text": "It took 13 *seconds* to open.",
+    "vo": "[firm] Tradies: how long does your website take to open? For one real plumber's website, it took thirteen seconds."
+   },
+   {
+    "big": "4.2 sec",
+    "tag": "Another plumber’s website, timed the same way",
+    "bg": "amber",
+    "text": "That is 3 times *faster*.",
+    "phone": {
+     "screen": "southgate-after"
+    },
+    "vo": "[dry] Another plumber's website opened in four point two seconds. That is three times faster."
+   },
+   {
+    "bg": "blue",
+    "tag": "Customers are not on your wifi",
+    "text": "Turn wifi *off*, then open your website.",
+    "vo": "[brisk] Tonight, turn wifi off, like a customer on the road. Then open your website and count."
+   },
+   {
+    "text": "",
+    "vo": "[warm] Or get a free website check at pryce digital dot com, slash audit."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Free website check",
+   "headline": "prycedigital.com/audit",
+   "sub": "It tells you what to fix first, in plain English."
+  }
+ },
+ "published": {}
+}

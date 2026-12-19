@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-25-motels-which-would-you-book",
+ "format": "scene-video",
+ "account": "motels",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "first-screen-layout",
+  "hookShape": "which-would-you-pick"
+ },
+ "schedule": {
+  "facebook": "2026-12-25T18:00:00+11:00",
+  "youtube": "2026-12-25T18:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Motel owners: same motel, two websites. Which would you book?\n\nWebsite one opens by asking for dates and shows no price. Website two shows the room, the price and one button. Guests pick the one with the price.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
+  "youtube": {
+   "title": "Motel owners: same motel, two websites. Which would you book?",
+   "description": "Motel owners: same motel, two websites. Which would you book?\n\nWebsite one opens by asking for dates and shows no price. Website two shows the room, the price and one button. Guests pick the one with the price.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes."
+  }
+ },
+ "hooks": [
+  {
+   "text": "Same motel, two websites. Which would you book?",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "One website asks for dates. One shows the price.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Which of these is your motel website?",
+   "score": 7
+  },
+  {
+   "text": "Stop opening your website on a search form.",
+   "score": 6
+  },
+  {
+   "text": "The room, the price and one button at the top of your website",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "scene": "kinetic",
+  "audience": "Motel owners",
+  "voice": {
+   "oneTake": true
+  },
+  "phone": {
+   "screen": "wattlecreek-before",
+   "side": "right"
+  },
+  "beats": [
+   {
+    "text": "Which motel would you *book*?",
+    "vo": "[curious] Motel owners: same motel, two websites. Which would you book?"
+   },
+   {
+    "tag": "Website one",
+    "text": "It asks for dates and shows no *price*.",
+    "vo": "[flat] Website one asks for dates, and it shows no price.",
+    "phone": {
+     "focus": "engine"
+    }
+   },
+   {
+    "tag": "Website two",
+    "bg": "blue",
+    "text": "The room, the price and one *button*.",
+    "vo": "[upbeat] Website two shows the room, the price and one button.",
+    "phone": {
+     "screen": "wattlecreek-after",
+     "focus": "booking"
+    }
+   },
+   {
+    "bg": "ink",
+    "text": "Guests pick the one with the *price*.",
+    "vo": "Guests pick the one with the price.",
+    "phone": {
+     "screen": "wattlecreek-after",
+     "focus": "booking"
+    }
+   },
+   {
+    "text": "",
+    "vo": "[warm] Save this, and look at yours tonight."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this.",
+   "sub": "Which one does your own website look like?"
+  }
+ },
+ "published": {}
+}

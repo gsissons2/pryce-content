@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-25-trades-seven-photos",
+ "format": "list-carousel",
+ "account": "trades",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "photos-of-your-work",
+  "hookShape": "list"
+ },
+ "schedule": {
+  "facebook": "2026-12-25T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Tradies: 7 photos to put on your tradie website. You can take every one of them on your phone, on your next job.\n\nPhotos of the work: a finished job, before and after, the tricky bit, a job in each suburb.\n\nPhotos of the business: your ute or van, your licence, your tools at work.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner"
+ },
+ "hooks": [
+  {
+   "text": "7 photos to put on your tradie website",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Your own job photos beat any picture you can buy.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Which of these 7 photos is missing from your website?",
+   "score": 7
+  },
+  {
+   "text": "Stop using bought photos of someone else’s work.",
+   "score": 7
+  },
+  {
+   "text": "7 photos you can take on your next job",
+   "score": 7
+  }
+ ],
+ "alt": [
+  "For tradies. 7 photos to put on your tradie website. Small phones show example websites for a plumber, a bathroom builder and two roofers.",
+  "Photos of the work. 1, A finished job: One clear photo, in good light. 2, Before and after: The same spot, from the same angle. 3, The tricky bit: The part of the job that shows your skill. 4, A job in each suburb: Say where it was under the photo.",
+  "Photos of the business. 5, Your ute or van: With your name on the side. 6, Your licence: A photo, or the number in plain text. 7, Your tools at work: On a real site, not a picture you bought.",
+  "Save this. Take them on your next job. Follow for more plain tradie website fixes."
+ ],
+ "data": {
+  "audience": "Tradies",
+  "hook": "7 photos to put on your tradie website",
+  "footer": "Save this. Take them on your next job.",
+  "cover": {
+   "bg": "ink",
+   "screens": [
+    "southgate-after",
+    "brindlow-after",
+    "stormwren-after",
+    "tarrowby-after"
+   ]
+  },
+  "groups": [
+   {
+    "title": "Photos of the work",
+    "items": [
+     {
+      "name": "A finished job",
+      "why": "One clear photo, in good light.",
+      "visual": {
+       "screen": "brindlow-after",
+       "focus": "hero",
+       "at": [
+        0.5,
+        0.3
+       ]
+      }
+     },
+     {
+      "name": "Before and after",
+      "why": "The same spot, from the same angle.",
+      "visual": {
+       "screen": "brindlow-after",
+       "focus": "jobs"
+      }
+     },
+     {
+      "name": "The tricky bit",
+      "why": "The part of the job that shows your skill.",
+      "visual": {
+       "screen": "southgate-after",
+       "focus": "job-photos"
+      }
+     },
+     {
+      "name": "A job in each suburb",
+      "why": "Say where it was under the photo.",
+      "visual": {
+       "screen": "stormwren-after",
+       "focus": "jobs"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Photos of the business",
+    "items": [
+     {
+      "name": "Your ute or van",
+      "why": "With your name on the side.",
+      "visual": {
+       "icon": "car"
+      }
+     },
+     {
+      "name": "Your licence",
+      "why": "A photo, or the number in plain text.",
+      "visual": {
+       "icon": "shield"
+      }
+     },
+     {
+      "name": "Your tools at work",
+      "why": "On a real site, not a picture you bought.",
+      "visual": {
+       "icon": "wrench"
+      }
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this. Take them on your next job.",
+   "sub": "Follow for more plain tradie website fixes."
+  }
+ },
+ "published": {}
+}

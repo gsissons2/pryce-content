@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-23-parks-inside-the-tent-story",
+ "format": "story-video",
+ "account": "parks",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "say-what-is-inside",
+  "hookShape": "question"
+ },
+ "schedule": {
+  "facebook": "2026-12-23T12:00:00+11:00",
+  "youtube": "2026-12-23T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Park and B&B owners: does your website say what is inside the cabin, the room or the tent?\n\nThis glamping website says 'a unique experience' and 'please enquire'. The rebuilt one says a real bed and your own bathroom, so the guest books without having to ask.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
+  "youtube": {
+   "title": "Park and B&B owners: does your website say what is inside?",
+   "description": "Park and B&B owners: does your website say what is inside the cabin, the room or the tent?\n\nThis glamping website says 'a unique experience' and 'please enquire'. The rebuilt one says a real bed and your own bathroom, so the guest books without having to ask.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes."
+  }
+ },
+ "hooks": [
+  {
+   "text": "Does your website say what is inside the cabin, the room or the tent?",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "‘A unique experience’ tells a guest nothing.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Guests ask: is there a real bed and a bathroom?",
+   "score": 8
+  },
+  {
+   "text": "Stop writing ‘please enquire for details’.",
+   "score": 7
+  },
+  {
+   "text": "Say the bed, the bathroom and the power.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "audience": "Park and B&B owners",
+  "business": "Sallowmere Glamping",
+  "before": {
+   "screen": "screens/sallowmere-before.json"
+  },
+  "after": {
+   "screen": "screens/sallowmere-after.json"
+  },
+  "cta": {
+   "kicker": "Try it tonight",
+   "headline": "Save this.",
+   "sub": "Read what your own website says is inside.",
+   "label": "Read what your own website says is inside",
+   "url": "Save this"
+  },
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Does your website say what’s inside?",
+    "vo": "[direct] Does your website say what's inside the room?"
+   },
+   {
+    "show": "before",
+    "focus": "unique",
+    "tags": "‘Please enquire for more details’",
+    "text": "This glamping website says please enquire.",
+    "vo": "[dry] This glamping website says a unique experience, and please enquire."
+   },
+   {
+    "show": "after",
+    "focus": "inside",
+    "text": "It lists a bed and bathroom.",
+    "vo": "[upbeat] Rebuilt, it lists a real bed and your own bathroom."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "tap": "book",
+    "text": "Then the guest books.",
+    "vo": "Then the guest books, without having to ask."
+   },
+   {
+    "show": "end",
+    "text": "What does yours say is inside?",
+    "vo": "[warm] What does yours say is inside? Save this."
+   }
+  ],
+  "closeup": {
+   "before": "unique",
+   "after": "inside"
+  },
+  "cover": {
+   "bg": "paper",
+   "text": "Does your website say what is inside?"
+  },
+  "transition": "swipe",
+  "look": {
+   "before": "A typical glamping website",
+   "after": "The same website, rebuilt",
+   "bar": "none",
+   "barText": "Before / after",
+   "pill": "line",
+   "hookTag": "Your website"
+  }
+ },
+ "published": {}
+}

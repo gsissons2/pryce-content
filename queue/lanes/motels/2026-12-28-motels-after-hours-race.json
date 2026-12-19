@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-28-motels-after-hours-race",
+ "format": "race-video",
+ "account": "motels",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "after-hours-booking",
+  "hookShape": "before/after"
+ },
+ "schedule": {
+  "facebook": "2026-12-28T18:00:00+11:00",
+  "youtube": "2026-12-28T18:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Motel owners: it is nine at night and a guest wants a room.\n\nOne website says ring reception, and reception closed at eight. The other takes the booking itself. Try to book your own room after hours tonight.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
+  "youtube": {
+   "title": "Motel owners: 9 pm, a guest wants a room. Can your website book it?",
+   "description": "Motel owners: it is nine at night and a guest wants a room.\n\nOne website says ring reception, and reception closed at eight. The other takes the booking itself. Try to book your own room after hours tonight.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes."
+  }
+ },
+ "hooks": [
+  {
+   "text": "9 pm. A guest wants a room. Can your website take the booking?",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "Reception closed at 8. The guest is still looking.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Two motel websites at 9 at night. One gets the booking.",
+   "score": 8
+  },
+  {
+   "text": "Stop telling late guests to ring reception.",
+   "score": 7
+  },
+  {
+   "text": "Your website can take a booking while you sleep.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "audience": "Motel owners",
+  "business": "Thornquill Motel",
+  "before": {
+   "screen": "screens/thornquill-before.json"
+  },
+  "after": {
+   "screen": "screens/thornquill-after.json"
+  },
+  "clock": "21:04",
+  "labels": {
+   "left": "Ring reception",
+   "right": "Book on the page"
+  },
+  "done": {
+   "left": "✕ Booked another motel",
+   "right": "✓ Booked with you"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "A guest wants a room.",
+    "vo": "[curious] Motel owners: it's nine at night, and a guest wants a room.",
+    "left": [
+     {
+      "tap": "phone",
+      "at": 1.4
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "Reception closed at 8.",
+    "vo": "[flat] This website says ring reception, and reception closed at eight.",
+    "left": [
+     {
+      "sheet": true,
+      "at": 0.3
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "The guest books another motel.",
+    "vo": "[dry] So the guest books another motel.",
+    "left": [
+     {
+      "lost": true,
+      "at": 0.4
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "This website takes the booking.",
+    "vo": "[upbeat] This website takes the booking itself, at any hour.",
+    "right": [
+     {
+      "tap": "book",
+      "at": 0.5
+     },
+     {
+      "sheet": true,
+      "at": 0.8
+     }
+    ]
+   },
+   {
+    "focus": "end",
+    "text": "Save this.",
+    "vo": "[warm] Save this, and try to book yours after hours."
+   }
+  ],
+  "sheets": {
+   "left": {
+    "kind": "web",
+    "title": "Reception is closed",
+    "sub": "Reception hours are 8am to 8pm daily. Please ring us tomorrow.",
+    "button": "OK"
+   },
+   "right": {
+    "kind": "booked",
+    "title": "Booking confirmed",
+    "sub": "Garden queen · tonight and tomorrow · $320, booked with you"
+   }
+  },
+  "lost": {
+   "title": "Booked another motel",
+   "sub": "9:04 pm · reception closed at 8"
+  },
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this.",
+   "sub": "Try to book your own room after reception closes."
+  },
+  "clockSec": 3
+ },
+ "published": {}
+}

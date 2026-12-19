@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-27-parks-what-i-build-for-parks",
+ "format": "scene-video",
+ "account": "parks",
+ "funnel": "bottom",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "what-pryce-builds",
+  "hookShape": "before/after"
+ },
+ "schedule": {
+  "facebook": "2026-12-27T18:00:00+11:00",
+  "youtube": "2026-12-27T18:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Park and B&B owners: is your website like this?\n\nA typical cabin park website shows no price and never says if the dog can come, so guests have to ring and ask. The rebuilt one answers the question, shows the price for their dates, and takes the booking.\n\nI rebuild websites for small accommodation businesses and trades. Pryce Digital is a one-person web design studio in Melbourne.\n\nStart with a free check: prycedigital.com/audit\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
+  "youtube": {
+   "title": "Park and B&B owners: is your website like this?",
+   "description": "Park and B&B owners: is your website like this?\n\nA typical cabin park website shows no price and never says if the dog can come, so guests have to ring and ask. The rebuilt one answers the question, shows the price for their dates, and takes the booking.\n\nI rebuild websites for small accommodation businesses and trades. Pryce Digital is a one-person web design studio in Melbourne.\n\nStart with a free check: prycedigital.com/audit"
+  }
+ },
+ "hooks": [
+  {
+   "text": "Is your park or B&B website like this?",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "3 things at the top of every park website I build",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "What does a rebuilt park website start with?",
+   "score": 7
+  },
+  {
+   "text": "Stop paying for a website that sends guests to a form.",
+   "score": 6
+  },
+  {
+   "text": "A park website that takes the booking itself",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "scene": "kinetic",
+  "audience": "Park and B&B owners",
+  "voice": {
+   "oneTake": true
+  },
+  "phone": {
+   "screen": "tidewhistle-before",
+   "side": "right"
+  },
+  "beats": [
+   {
+    "text": "Is your website like *this*?",
+    "vo": "[direct] Is your website like this one?",
+    "phone": {
+     "focus": "hero"
+    }
+   },
+   {
+    "tag": "A typical cabin park website",
+    "bg": "amber",
+    "text": "It has no price, and no word about *dogs*.",
+    "vo": "[dry] It shows no price, and has no word about dogs.",
+    "phone": {
+     "focus": "engine"
+    }
+   },
+   {
+    "tag": "The same website, rebuilt",
+    "bg": "blue",
+    "text": "It answers the question and shows the *price*.",
+    "vo": "[upbeat] Rebuilt, it answers the dog question and shows the price.",
+    "phone": {
+     "screen": "tidewhistle-after",
+     "focus": "dogs"
+    }
+   },
+   {
+    "tag": "Pryce Digital",
+    "bg": "ink",
+    "text": "I rebuild websites for small accommodation businesses and *trades*.",
+    "vo": "At Pryce Digital, I rebuild websites for small accommodation businesses and trades.",
+    "phone": {
+     "screen": "tidewhistle-after",
+     "focus": "dogs"
+    }
+   },
+   {
+    "text": "",
+    "vo": "[warm] Start with a free check: pryce digital dot com, slash audit."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Pryce Digital",
+   "headline": "prycedigital.com/audit",
+   "sub": "Start with a free check of your website."
+  }
+ },
+ "published": {}
+}

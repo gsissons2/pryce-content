@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-27-trades-first-screen-rebuilt-story",
+ "format": "story-video",
+ "account": "trades",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "first-screen-words",
+  "hookShape": "question"
+ },
+ "schedule": {
+  "facebook": "2026-12-27T12:00:00+11:00",
+  "youtube": "2026-12-27T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Tradies: is your website's first line a slogan?\n\nThis roofer's website opens on 'quality roofing solutions'. The rebuilt one opens on the customer's problem, 'Roof leaking? We'll make it safe', and one button rings the roofer, weekends too. What does your first line say?\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
+  "youtube": {
+   "title": "Tradies: is your website's first line a slogan?",
+   "description": "Tradies: is your website's first line a slogan?\n\nThis roofer's website opens on 'quality roofing solutions'. The rebuilt one opens on the customer's problem, 'Roof leaking? We'll make it safe', and one button rings the roofer, weekends too. What does your first line say?\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes."
+  }
+ },
+ "hooks": [
+  {
+   "text": "Is your website’s first line a slogan?",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "‘Quality roofing solutions’ becomes ‘Roof leaking?’",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "What does the first line of your website say?",
+   "score": 7
+  },
+  {
+   "text": "Open your website on the customer’s problem.",
+   "score": 7
+  },
+  {
+   "text": "A first line that names the customer’s problem",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "audience": "Tradies",
+  "business": "Tarrowby Roofing",
+  "before": {
+   "screen": "screens/tarrowby-before.json"
+  },
+  "after": {
+   "screen": "screens/tarrowby-after.json"
+  },
+  "cta": {
+   "kicker": "Try it tonight",
+   "headline": "Save this.",
+   "sub": "Read the first line of your own website.",
+   "label": "Read the first line of your own website",
+   "url": "Save this"
+  },
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Is your first line a slogan?",
+    "vo": "[direct] Tradies: is your website's first line a slogan?"
+   },
+   {
+    "show": "before",
+    "focus": "headline",
+    "tags": "A slogan, not the job",
+    "text": "This roofer’s website has one.",
+    "vo": "[dry] This roofer's website has one. It says: quality roofing solutions."
+   },
+   {
+    "show": "after",
+    "focus": "headline",
+    "text": "Roof leaking? We’ll make it safe.",
+    "vo": "[upbeat] The rebuilt one opens on the customer's problem. Roof leaking? We'll make it safe."
+   },
+   {
+    "show": "after",
+    "focus": "call",
+    "tap": "call",
+    "text": "One button rings the roofer.",
+    "vo": "Then one button rings the roofer, weekends too."
+   },
+   {
+    "show": "end",
+    "text": "What does your first line say?",
+    "vo": "[warm] What does your first line say? Save this."
+   }
+  ],
+  "closeup": {
+   "before": "headline",
+   "after": "headline"
+  },
+  "cover": {
+   "bg": "blue",
+   "text": "Is your website’s first line a slogan?"
+  },
+  "transition": "swipe",
+  "look": {
+   "before": "A typical roofer’s website",
+   "after": "The same website, rebuilt",
+   "bar": "none",
+   "barText": "Before / after",
+   "pill": "line",
+   "hookTag": "Your website"
+  }
+ },
+ "published": {}
+}

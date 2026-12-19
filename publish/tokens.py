@@ -23,7 +23,7 @@ PREFLIGHT_IMAGE = "https://gsissons2.github.io/pryce-content/previews/pr-1/pipel
 def whoami(http: Http) -> list[str]:
     """Read-only identity checks. Returns problems found."""
     problems = []
-    if os.environ.get("FB_USER_TOKEN") and not metaauth.setup():
+    if os.environ.get("FB_USER_TOKEN") and not metaauth.setup(list_pages=True):
         problems.append("FB_USER_TOKEN is set but did not give the Pryce Digital Page with @madebypryce. "
                         "It may have expired (it lasts about 60 days): make a new one (docs/SETUP.md, section J).")
     ig_token = os.environ.get("IG_ACCESS_TOKEN", "")
@@ -72,7 +72,7 @@ def whoami(http: Http) -> list[str]:
     if os.environ.get("ZERNIO_API_KEY"):
         key = os.environ["ZERNIO_API_KEY"]
         try:
-            rows = zernio.accounts(http, key)
+            rows = zernio.list_accounts(http, key)
             for a in rows:
                 state = "" if a.get("isActive", True) and not a.get("needsReconnection") else " (NEEDS RECONNECTING)"
                 print(f"Zernio: {a.get('platform')} @{a.get('username') or a.get('displayName')} "

@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-29-motels-six-things-i-build",
+ "format": "list-carousel",
+ "account": "motels",
+ "funnel": "bottom",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "what-pryce-builds",
+  "hookShape": "how-it-is-made"
+ },
+ "schedule": {
+  "facebook": "2026-12-29T18:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Motel owners: 6 things your motel website may be missing.\n\nAt the top of your website: the town and the room, one nightly price, one Book button.\n\nUnder it: every room, priced, the usual questions, a number that rings.\n\nI rebuild websites for small accommodation businesses and trades. Pryce Digital is a one-person web design studio in Melbourne.\n\nStart with a free check: prycedigital.com/audit\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
+ },
+ "hooks": [
+  {
+   "text": "6 things your motel website may be missing",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "What a rebuilt motel website has at the top",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Does your website have these 6 things?",
+   "score": 7
+  },
+  {
+   "text": "Stop paying for a website that can’t take a booking.",
+   "score": 6
+  },
+  {
+   "text": "A motel website built to take the booking itself",
+   "score": 6
+  }
+ ],
+ "alt": [
+  "For motel owners. 6 things your motel website may be missing. Small phones show example websites for three motels.",
+  "At the top of your website. 1, The town and the room: A stranger knows where you are and what you have. 2, One nightly price: Shown before anyone has to tap. 3, One Book button: It books the room on your own website.",
+  "Under it. 4, Every room, priced: Each room with a photo and a price. 5, The usual questions: Parking, check-in and pets, in plain words. 6, A number that rings: One press on a phone starts the call.",
+  "Start with a free check. I rebuild websites for small accommodation businesses and trades. prycedigital.com/audit"
+ ],
+ "data": {
+  "audience": "Motel owners",
+  "hook": "6 things your motel website may be missing",
+  "footer": "Pryce Digital · websites for motels",
+  "cover": {
+   "bg": "ink",
+   "screens": [
+    "thornquill-before",
+    "thornquill-after",
+    "wattlecreek-after",
+    "reedmoor-after"
+   ]
+  },
+  "groups": [
+   {
+    "title": "At the top of your website",
+    "items": [
+     {
+      "name": "The town and the room",
+      "why": "A stranger knows where you are and what you have.",
+      "visual": {
+       "screen": "thornquill-after",
+       "focus": "photo-header",
+       "at": [
+        0.5,
+        0.8
+       ]
+      }
+     },
+     {
+      "name": "One nightly price",
+      "why": "Shown before anyone has to tap.",
+      "visual": {
+       "screen": "thornquill-after",
+       "focus": "rooms"
+      }
+     },
+     {
+      "name": "One Book button",
+      "why": "It books the room on your own website.",
+      "visual": {
+       "screen": "thornquill-after",
+       "focus": "booking",
+       "at": [
+        0.5,
+        0.85
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "title": "Under it",
+    "items": [
+     {
+      "name": "Every room, priced",
+      "why": "Each room with a photo and a price.",
+      "visual": {
+       "screen": "wattlecreek-after",
+       "focus": "rooms"
+      }
+     },
+     {
+      "name": "The usual questions",
+      "why": "Parking, check-in and pets, in plain words.",
+      "visual": {
+       "screen": "reedmoor-after",
+       "focus": "anglers"
+      }
+     },
+     {
+      "name": "A number that rings",
+      "why": "One press on a phone starts the call.",
+      "visual": {
+       "icon": "phone"
+      }
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "kicker": "Pryce Digital",
+   "headline": "Start with a free check.",
+   "sub": "I rebuild websites for small accommodation businesses and trades.",
+   "label": "Free check of your website",
+   "url": "prycedigital.com/audit"
+  }
+ },
+ "published": {}
+}

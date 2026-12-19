@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-26-parks-boxing-day-126",
+ "format": "scene-video",
+ "account": "parks",
+ "funnel": "middle",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "commission-sum",
+  "hookShape": "number"
+ },
+ "schedule": {
+  "facebook": "2026-12-26T12:00:00+11:00",
+  "youtube": "2026-12-26T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Park and B&B owners: how many of your Boxing Day guests booked on Booking.com instead of on your own website?\n\n4 nights at $210 is $840. Booking.com keeps about 15% of that, which is $126. When the guest books on your own website, you keep that money (less card fees).\n\nFree website check: prycedigital.com/audit\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
+  "youtube": {
+   "title": "Park and B&B owners: what Booking.com keeps of a Boxing Day booking",
+   "description": "Park and B&B owners: how many of your Boxing Day guests booked on Booking.com instead of on your own website?\n\n4 nights at $210 is $840. Booking.com keeps about 15% of that, which is $126. When the guest books on your own website, you keep that money (less card fees).\n\nFree website check: prycedigital.com/audit"
+  }
+ },
+ "hooks": [
+  {
+   "text": "Booking.com kept $126 of this Boxing Day booking.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "4 nights came to $840. Booking.com kept $126 of it.",
+   "score": 7,
+   "runnerUp": true
+  },
+  {
+   "text": "Stop paying Booking.com $126 a booking in your busiest week.",
+   "score": 7
+  },
+  {
+   "text": "Did your Boxing Day guests book on your own website?",
+   "score": 6
+  },
+  {
+   "text": "When guests book on your own website, you keep the 15%.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "sources": [
+  "Commission rate: Booking.com says its standard commission is ‘at the global average of around 15 per cent’; operators report 12 to 15 per cent (ABC News, 30 May 2026, abc.net.au/news/2026-05-30/booking-com-price-parity-clauses/106727746)",
+  "The sum: 4 nights at $210 is $840; 15% of $840 is $126 (a typical rate, not a claim about a real park)",
+  "Card fees apply to direct bookings and are not included"
+ ],
+ "movedFrom": "2026-12-26-where-did-126-go",
+ "data": {
+  "audience": "Park and B&B owners",
+  "phone": {
+   "screen": "marramlea-before",
+   "side": "right"
+  },
+  "scene": "kinetic",
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "big": "$126",
+    "tag": "One 4-night Boxing Day booking",
+    "bg": "amber",
+    "text": "Booking.com kept *$126* of this booking.",
+    "vo": "[curious] Did Boxing Day guests book on your website? Booking.com kept a hundred and twenty-six dollars of this booking."
+   },
+   {
+    "big": "15%",
+    "tag": "4 nights at $210 is $840",
+    "bg": "ink",
+    "text": "Booking.com’s fee is *15%*.",
+    "vo": "[dry] Four nights at two hundred and ten dollars is eight hundred and forty. Booking.com's fee is fifteen percent."
+   },
+   {
+    "bg": "blue",
+    "tag": "When they book on your website",
+    "text": "You keep that *money*.",
+    "phone": {
+     "screen": "marramlea-after",
+     "focus": "booking"
+    },
+    "vo": "[brisk] Booked on your own website, you keep that money."
+   },
+   {
+    "text": "",
+    "vo": "[warm] Free website check: pryce digital dot com, slash audit."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Free website check",
+   "headline": "prycedigital.com/audit",
+   "sub": "It tells you what to fix first, in plain English."
+  }
+ },
+ "published": {}
+}

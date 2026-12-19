@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-29-trades-what-i-build-for-tradies",
+ "format": "scene-video",
+ "account": "trades",
+ "funnel": "bottom",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "what-pryce-builds",
+  "hookShape": "before/after"
+ },
+ "schedule": {
+  "facebook": "2026-12-29T12:00:00+11:00",
+  "youtube": "2026-12-29T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Tradies: is your tradie website like this?\n\nA typical tradie website opens on a bought photo and a long form to fill in. The rebuilt one says what you fix and where, with a call button at the top.\n\nI rebuild websites for small accommodation businesses and trades. Pryce Digital is a one-person web design studio in Melbourne.\n\nStart with a free check: prycedigital.com/audit\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
+  "youtube": {
+   "title": "Tradies: is your tradie website like this?",
+   "description": "Tradies: is your tradie website like this?\n\nA typical tradie website opens on a bought photo and a long form to fill in. The rebuilt one says what you fix and where, with a call button at the top.\n\nI rebuild websites for small accommodation businesses and trades. Pryce Digital is a one-person web design studio in Melbourne.\n\nStart with a free check: prycedigital.com/audit"
+  }
+ },
+ "hooks": [
+  {
+   "text": "Is your tradie website like this?",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "3 things at the top of every tradie website I build",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "What does a rebuilt tradie website start with?",
+   "score": 7
+  },
+  {
+   "text": "Stop paying for a website with a bought photo on it.",
+   "score": 6
+  },
+  {
+   "text": "A tradie website built to make the phone ring",
+   "score": 7
+  }
+ ],
+ "alt": [],
+ "data": {
+  "scene": "kinetic",
+  "audience": "Tradies",
+  "voice": {
+   "oneTake": true
+  },
+  "phone": {
+   "screen": "southgate-before",
+   "side": "right"
+  },
+  "beats": [
+   {
+    "text": "Is your tradie website like *this*?",
+    "vo": "[direct] Is your tradie website like this one?",
+    "phone": {
+     "focus": "stock-hero"
+    }
+   },
+   {
+    "tag": "A typical tradie website",
+    "bg": "amber",
+    "text": "It opens on a bought photo and a long *form*.",
+    "vo": "[dry] It opens on a bought photo, and a long form.",
+    "phone": {
+     "focus": "quote-form"
+    }
+   },
+   {
+    "tag": "The same website, rebuilt",
+    "bg": "blue",
+    "text": "It says what you fix, with a call *button*.",
+    "vo": "[upbeat] Rebuilt, it says what you fix, with a call button at the top.",
+    "phone": {
+     "screen": "southgate-after",
+     "focus": "call"
+    }
+   },
+   {
+    "tag": "Pryce Digital",
+    "bg": "ink",
+    "text": "I rebuild websites for small accommodation businesses and *trades*.",
+    "vo": "At Pryce Digital, I rebuild websites for small accommodation businesses and trades.",
+    "phone": {
+     "screen": "southgate-after",
+     "focus": "call"
+    }
+   },
+   {
+    "text": "",
+    "vo": "[warm] Start with a free check: pryce digital dot com, slash audit."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Pryce Digital",
+   "headline": "prycedigital.com/audit",
+   "sub": "Start with a free check of your website."
+  }
+ },
+ "published": {}
+}

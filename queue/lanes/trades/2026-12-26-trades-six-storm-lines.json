@@ -1,0 +1,129 @@
+{
+ "id": "2026-12-26-trades-six-storm-lines",
+ "format": "list-carousel",
+ "account": "trades",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "storm-ready-first-screen",
+  "hookShape": "number"
+ },
+ "schedule": {
+  "facebook": "2026-12-26T18:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Tradies: 6 lines your website needs after a storm. This is what a customer with storm damage looks for. The example is a roofer's website.\n\nAt the top: ‘Storm damage?’, ‘We’ll make it safe’, ‘Weekend call-outs’.\n\nUnder it: the towns you cover, a number that rings, photos of your repairs.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner"
+ },
+ "hooks": [
+  {
+   "text": "6 lines your website needs after a storm",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "After a storm, customers look for 6 lines.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Does your website say you come on weekends?",
+   "score": 7
+  },
+  {
+   "text": "Stop opening your website on ‘quality roofing’.",
+   "score": 7
+  },
+  {
+   "text": "6 lines that get the storm calls",
+   "score": 7
+  }
+ ],
+ "alt": [
+  "For tradies. 6 lines your website needs after a storm. Small phones show example websites for two roofers.",
+  "At the top. 1, ‘Storm damage?’: Open on the customer’s problem, not on a slogan. 2, ‘We’ll make it safe’: Say what you do first: make it safe, then repair. 3, ‘Weekend call-outs’: Say if you come on Saturday and Sunday.",
+  "Under it. 4, The towns you cover: Name them, so they know you come to them. 5, A number that rings: One press starts the call. 6, Photos of your repairs: Your own jobs, with the suburb named.",
+  "Save this. Add them before the next storm. Follow for more plain tradie website fixes."
+ ],
+ "data": {
+  "audience": "Tradies",
+  "hook": "6 lines your website needs after a storm",
+  "footer": "Save this. Add them before the next storm.",
+  "cover": {
+   "bg": "amber",
+   "screens": [
+    "tarrowby-after",
+    "stormwren-after",
+    "tarrowby-before",
+    "stormwren-before"
+   ]
+  },
+  "groups": [
+   {
+    "title": "At the top",
+    "items": [
+     {
+      "name": "‘Storm damage?’",
+      "why": "Open on the customer’s problem, not on a slogan.",
+      "visual": {
+       "screen": "tarrowby-after",
+       "focus": "headline"
+      }
+     },
+     {
+      "name": "‘We’ll make it safe’",
+      "why": "Say what you do first: make it safe, then repair.",
+      "visual": {
+       "screen": "tarrowby-after",
+       "focus": "storm"
+      }
+     },
+     {
+      "name": "‘Weekend call-outs’",
+      "why": "Say if you come on Saturday and Sunday.",
+      "visual": {
+       "screen": "tarrowby-after",
+       "focus": "weekend"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Under it",
+    "items": [
+     {
+      "name": "The towns you cover",
+      "why": "Name them, so they know you come to them.",
+      "visual": {
+       "screen": "stormwren-after",
+       "focus": "suburbs"
+      }
+     },
+     {
+      "name": "A number that rings",
+      "why": "One press starts the call.",
+      "visual": {
+       "screen": "tarrowby-after",
+       "focus": "call"
+      }
+     },
+     {
+      "name": "Photos of your repairs",
+      "why": "Your own jobs, with the suburb named.",
+      "visual": {
+       "screen": "tarrowby-after",
+       "focus": "job-photos"
+      }
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this. Add them before the next storm.",
+   "sub": "Follow for more plain tradie website fixes."
+  }
+ },
+ "published": {}
+}

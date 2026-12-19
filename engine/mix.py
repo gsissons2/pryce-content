@@ -7,6 +7,7 @@ day's and a week's videos must not all come from one template. Over a set of que
   b. the same family sits in the same slot two days running
   c. one family is used more than 5 times in a Monday to Sunday week
   d. two specs on the same platform carry the same script or hook (or the same rendered file)
+Each account is checked on its own: a lane's posts ("account": "<lane>") never count against the main account's rotation.
 Warnings only: it never fails a render or blocks a post.
 
     python engine/mix.py queue/*.json [--out out] [--only id,id] [--github]
@@ -85,7 +86,14 @@ def _file_hash(spec: dict, renders: Path | None) -> str | None:
 
 
 def problems(specs: list[dict], renders: Path | None = None, only: set[str] | None = None) -> list[str]:
-    """Warnings, in date order. With `only`, just the ones that involve one of those spec ids."""
+    """Warnings, in date order. With `only`, just the ones that involve one of those spec ids.
+    The rules apply per account: specs with a different top-level "account" (a lane, publish/accounts.py)
+    are never compared with each other or with the main account's."""
+    groups: dict[str, list[dict]] = {}
+    for sp in specs:
+        groups.setdefault(str(sp.get("account") or ""), []).append(sp)
+    if len(groups) > 1:
+        return [m for key in sorted(groups) for m in problems(groups[key], renders, only)]
     out: list[tuple[str, set[str], str]] = []
     vids = sorted(((when(s), family(s), s) for s in specs if family(s) and when(s)), key=lambda r: (r[0].replace(tzinfo=None), r[2].get("id", "")))
 

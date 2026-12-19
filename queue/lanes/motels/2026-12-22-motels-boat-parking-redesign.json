@@ -1,0 +1,177 @@
+{
+ "id": "2026-12-22-motels-boat-parking-redesign",
+ "format": "redesign-carousel",
+ "account": "motels",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "answer-the-parking-question",
+  "hookShape": "before/after"
+ },
+ "schedule": {
+  "facebook": "2026-12-22T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Motel owners: your website says 'ample parking'. A guest towing a boat or a trailer still has to ring and ask if it fits.\n\nSwipe to see a typical motel website and the redesign. The redesign says boat and trailer parking on the first photo, answers what boat owners ask, and holds the trailer bay with the room.\n\nNo boats near you? Think caravans, trailers and work utes.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
+ },
+ "hooks": [
+  {
+   "text": "Your website doesn’t say if a trailer fits.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "‘Ample parking’ tells a boat owner nothing.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Which motel website says the boat fits?",
+   "score": 7
+  },
+  {
+   "text": "Stop making boat owners ring to ask about parking.",
+   "score": 6
+  },
+  {
+   "text": "Say what fits in your car park, on the first photo of your website.",
+   "score": 6
+  }
+ ],
+ "alt": [
+  "Website redesign, for motel owners. Your website doesn’t say if a trailer fits. This website only says ‘ample parking’, so guests towing a boat or a caravan book elsewhere. The usual motel website and the redesign, angled side by side.",
+  "Up close: the usual website’s feature list, ‘Ample parking, close to all attractions’, next to the redesign’s ‘Boat and trailer parking on site’ on the first photo.",
+  "The usual website with numbered problems: ‘ample parking’ that doesn’t say if a boat fits, a heading that could be any motel, and a Book Now button with no word about the trailer.",
+  "The redesign: ‘Boat and trailer parking on site’ on the first photo, trailer bays up to 12 metres, the nearest boat ramp 4 minutes away, and a queen room with a trailer bay, Fri 8 to Mon 11 Jan, 3 nights, $495, booked with one button.",
+  "A guest towing a boat looks at your website. What do you earn from this guest? Your website today, which only says ‘ample parking’: $0, because the guest books elsewhere. Booking.com: $421, because Booking.com keeps about $74 of the $495 stay. Your website, fixed, which says the boat fits: $495.",
+  "No boats near you? Think caravans, trailers, work utes. Save this. Check your own website tonight. Does your website say what fits in your car park? Follow for one website fix a day."
+ ],
+ "movedFrom": "2026-12-21-reedmoor-motor-inn",
+ "data": {
+  "audience": "Motel owners",
+  "business": "Reedmoor Motor Inn",
+  "post": "27",
+  "banner": false,
+  "bannerSub": "For motel owners",
+  "footLabel": "Website redesign",
+  "hook": "Your website doesn’t say if a trailer fits.",
+  "hookSub": "This website only says ‘ample parking’, so guests towing a boat or a caravan book elsewhere.",
+  "before": {
+   "screen": "screens/reedmoor-before.json",
+   "title": "Ample for what?",
+   "stat": "Boat parking: ring and ask",
+   "items": [
+    {
+     "title": "“Ample parking”",
+     "body": "Fine for a car. A 6-metre boat? It doesn’t say.",
+     "mark": "list",
+     "anchor": {
+      "x": 0.7,
+      "y": 0.18
+     }
+    },
+    {
+     "title": "Could be any motel",
+     "body": "“Your home away from home.” Says nothing.",
+     "mark": "hero",
+     "anchor": {
+      "x": 0.9,
+      "y": 0.75
+     }
+    },
+    {
+     "title": "No boat spot to book",
+     "body": "Book Now never mentions a trailer, so they must ring.",
+     "mark": "book",
+     "anchor": {
+      "x": 0.95,
+      "y": 0.5
+     }
+    }
+   ]
+  },
+  "after": {
+   "screen": "screens/reedmoor-after.json",
+   "title": "Bring the boat.",
+   "stat": "Boat parking: on the first photo",
+   "items": [
+    {
+     "title": "Said on the photo",
+     "body": "Boat and trailer parking, on site.",
+     "mark": "boat",
+     "anchor": {
+      "x": 1.1,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "Boat owners ask this",
+     "body": "Trailer length, the boat ramp, where to clean fish.",
+     "mark": "anglers",
+     "anchor": {
+      "x": 1.0,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "Room and boat spot",
+     "body": "The trailer spot is held with the room.",
+     "mark": "book",
+     "anchor": {
+      "x": 1.09,
+      "y": 0.5
+     }
+    }
+   ]
+  },
+  "closeup": {
+   "before": 0,
+   "after": 0,
+   "title": "Which says the boat fits?",
+   "beforeTitle": "It says ‘ample parking’.",
+   "afterTitle": "It says ‘boat parking on site’."
+  },
+  "cover": {
+   "layout": "pair",
+   "bg": "amber",
+   "mark": "list",
+   "sub": true
+  },
+  "money": {
+   "kicker": "A guest towing a boat looks at your website",
+   "title": "What do you earn from this guest?",
+   "rows": [
+    {
+     "label": "Your website today",
+     "note": "It only says “ample parking”, so the guest books elsewhere",
+     "value": "$0"
+    },
+    {
+     "label": "Booking.com",
+     "note": "The guest books there, and Booking.com keeps about $74 of the $495",
+     "value": "$421"
+    },
+    {
+     "label": "Your website, fixed",
+     "note": "It says the boat fits, and the guest books with you",
+     "value": "$495",
+     "good": true
+    }
+   ],
+   "foot": "Booking.com keeps about 15%: $74 of a 3-night, $495 stay."
+  },
+  "cta": {
+   "dm": true,
+   "rec": false,
+   "kicker": "No boats near you? Think caravans, trailers, work utes.",
+   "headline": "Save this. Check your own website tonight.",
+   "sub": "Does your website say what fits in your car park? Follow for one website fix a day."
+  },
+  "beforeLabel": "The usual website"
+ },
+ "published": {},
+ "sources": [
+  "The sum: 3 nights at $165 is $495; about 15% of $495 is $74, leaving about $421 (a typical rate, not a claim about a real motel). Commission rate: Booking.com says its standard commission is ‘at the global average of around 15 per cent’ (ABC News, 30 May 2026). Card fees apply to direct bookings and are not included."
+ ]
+}

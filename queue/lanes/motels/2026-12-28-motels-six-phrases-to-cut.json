@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-28-motels-six-phrases-to-cut",
+ "format": "list-carousel",
+ "account": "motels",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "first-screen-words",
+  "hookShape": "list"
+ },
+ "schedule": {
+  "facebook": "2026-12-28T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Motel owners: 6 phrases to cut from your motel website. Each one could be about any motel. Say the real thing instead.\n\nAt the top of your website: ‘Welcome to’, ‘Home away from home’, ‘Affordable rooms’.\n\nFurther down: ‘Ample parking’, ‘Close to attractions’, ‘Enquire now’.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
+ },
+ "hooks": [
+  {
+   "text": "6 phrases to cut from your motel website",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "‘Home away from home’ is on every motel website.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "How many of these 6 phrases are on your website?",
+   "score": 8
+  },
+  {
+   "text": "Stop writing ‘ample parking’.",
+   "score": 7
+  },
+  {
+   "text": "Swap 6 phrases and your website answers guests.",
+   "score": 6
+  }
+ ],
+ "alt": [
+  "For motel owners. 6 phrases to cut from your motel website. Small phones show example websites for three motels.",
+  "At the top of your website. 1, ‘Welcome to’: They know where they are. Say the town and the price. 2, ‘Home away from home’: Every motel says it. Say what yours has. 3, ‘Affordable rooms’: Show the price and let the guest decide.",
+  "Further down. 4, ‘Ample parking’: Say what fits: a boat, a trailer, a work ute. 5, ‘Close to attractions’: Name the attraction and the minutes to it. 6, ‘Enquire now’: Let them book now, on your own website.",
+  "Save this. Read your own website tonight. Follow for more plain motel website fixes."
+ ],
+ "data": {
+  "audience": "Motel owners",
+  "hook": "6 phrases to cut from your motel website",
+  "footer": "Save this. Read your own website tonight.",
+  "cover": {
+   "bg": "amber",
+   "screens": [
+    "reedmoor-before",
+    "thornquill-before",
+    "wattlecreek-before",
+    "reedmoor-after"
+   ]
+  },
+  "groups": [
+   {
+    "title": "At the top of your website",
+    "items": [
+     {
+      "name": "‘Welcome to’",
+      "why": "They know where they are. Say the town and the price.",
+      "visual": {
+       "screen": "thornquill-before",
+       "focus": "hero"
+      }
+     },
+     {
+      "name": "‘Home away from home’",
+      "why": "Every motel says it. Say what yours has.",
+      "visual": {
+       "screen": "reedmoor-before",
+       "focus": "hero",
+       "at": [
+        0.5,
+        0.75
+       ]
+      }
+     },
+     {
+      "name": "‘Affordable rooms’",
+      "why": "Show the price and let the guest decide.",
+      "visual": {
+       "screen": "thornquill-before",
+       "focus": "about"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Further down",
+    "items": [
+     {
+      "name": "‘Ample parking’",
+      "why": "Say what fits: a boat, a trailer, a work ute.",
+      "visual": {
+       "screen": "reedmoor-before",
+       "focus": "list",
+       "at": [
+        0.5,
+        0.15
+       ]
+      }
+     },
+     {
+      "name": "‘Close to attractions’",
+      "why": "Name the attraction and the minutes to it.",
+      "visual": {
+       "screen": "reedmoor-before",
+       "focus": "list",
+       "at": [
+        0.5,
+        0.4
+       ]
+      }
+     },
+     {
+      "name": "‘Enquire now’",
+      "why": "Let them book now, on your own website.",
+      "visual": {
+       "icon": "chat"
+      }
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this. Read your own website tonight.",
+   "sub": "Follow for more plain motel website fixes."
+  }
+ },
+ "published": {}
+}

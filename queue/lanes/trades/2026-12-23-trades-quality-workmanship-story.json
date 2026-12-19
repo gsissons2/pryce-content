@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-23-trades-quality-workmanship-story",
+ "format": "story-video",
+ "account": "trades",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "show-a-real-job",
+  "hookShape": "question"
+ },
+ "schedule": {
+  "facebook": "2026-12-23T12:00:00+11:00",
+  "youtube": "2026-12-23T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Tradies: does your website say 'quality workmanship'? So does every other one.\n\nThis builder's rebuilt website shows one real job in one real suburb. Then a customer sends two photos of their job and gets a price range back. Which of your own jobs would you show first?\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
+  "youtube": {
+   "title": "Tradies: does your website say 'quality workmanship'?",
+   "description": "Tradies: does your website say 'quality workmanship'? So does every other one.\n\nThis builder's rebuilt website shows one real job in one real suburb. Then a customer sends two photos of their job and gets a price range back. Which of your own jobs would you show first?\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes."
+  }
+ },
+ "hooks": [
+  {
+   "text": "Does your website say ‘quality workmanship’? So does every other one.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "One real job beats ‘attention to detail’.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Which job would you put first on your website?",
+   "score": 7
+  },
+  {
+   "text": "Stop writing ‘we pride ourselves’.",
+   "score": 7
+  },
+  {
+   "text": "Show one job, one suburb and a price range.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "audience": "Tradies",
+  "business": "Brindlow Bathrooms",
+  "before": {
+   "screen": "screens/brindlow-before.json"
+  },
+  "after": {
+   "screen": "screens/brindlow-after.json"
+  },
+  "cta": {
+   "kicker": "Try it tonight",
+   "headline": "Save this.",
+   "sub": "Pick one of your own jobs to show first.",
+   "label": "Pick one of your own jobs to show first",
+   "url": "Save this"
+  },
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Does your website say ‘quality workmanship’?",
+    "vo": "[direct] Tradies: does your website say quality workmanship? So does every other one."
+   },
+   {
+    "show": "before",
+    "focus": "pride",
+    "tags": "Could be any builder",
+    "text": "This website could be any builder’s.",
+    "vo": "[dry] This builder's website could be any builder's, anywhere."
+   },
+   {
+    "show": "after",
+    "focus": "hero-copy",
+    "text": "The rebuilt website shows one job.",
+    "vo": "[upbeat] The rebuilt website shows one real job, in one real suburb."
+   },
+   {
+    "show": "after",
+    "focus": "quote",
+    "text": "A customer gets a price range.",
+    "vo": "Then a customer sends two photos, and gets a price range back."
+   },
+   {
+    "show": "end",
+    "text": "Which of your jobs would you show?",
+    "vo": "[warm] Which of your own jobs would you show first? Save this."
+   }
+  ],
+  "closeup": {
+   "before": "pride",
+   "after": "hero-copy"
+  },
+  "cover": {
+   "bg": "ink",
+   "text": "Does your website say ‘quality workmanship’?"
+  },
+  "transition": "swipe",
+  "look": {
+   "before": "A typical builder’s website",
+   "after": "The same website, rebuilt",
+   "bar": "none",
+   "barText": "Before / after",
+   "pill": "line",
+   "hookTag": "Your website"
+  }
+ },
+ "published": {}
+}

@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-21-parks-find-your-price-test",
+ "format": "scene-video",
+ "account": "parks",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "price-on-the-page",
+  "hookShape": "question"
+ },
+ "schedule": {
+  "facebook": "2026-12-21T18:00:00+11:00",
+  "youtube": "2026-12-21T18:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Park and B&B owners: can a guest find the nightly price on your website?\n\nOn a typical park website the price is in a file the guest has to download, and a guest on a phone will not open it. On the fixed website the price is on the page. Look for yours tonight.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
+  "youtube": {
+   "title": "Park and B&B owners: can a guest find the nightly price on your website?",
+   "description": "Park and B&B owners: can a guest find the nightly price on your website?\n\nOn a typical park website the price is in a file the guest has to download, and a guest on a phone will not open it. On the fixed website the price is on the page. Look for yours tonight.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes."
+  }
+ },
+ "hooks": [
+  {
+   "text": "Can a guest find the nightly price on your website?",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Your price is in a download. Guests don’t open it.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Open your own website and look for your nightly price.",
+   "score": 7
+  },
+  {
+   "text": "Stop putting your tariff in a file.",
+   "score": 7
+  },
+  {
+   "text": "A nightly price on the page, not in a download",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "scene": "kinetic",
+  "audience": "Park and B&B owners",
+  "voice": {
+   "oneTake": true
+  },
+  "phone": {
+   "screen": "kelpwater-before",
+   "side": "right"
+  },
+  "beats": [
+   {
+    "text": "Can guests find the *price* on your website?",
+    "vo": "[direct] Can guests find the price on your website?"
+   },
+   {
+    "tag": "A typical park website",
+    "text": "The price is in a file to *download*.",
+    "vo": "[dry] On this one, the price is in a file the guest has to download.",
+    "phone": {
+     "focus": "pdf"
+    }
+   },
+   {
+    "text": "A guest on a phone will not *open* it.",
+    "vo": "A guest on a phone will not open it."
+   },
+   {
+    "tag": "The same website, fixed",
+    "bg": "blue",
+    "text": "The price is on the *page*.",
+    "vo": "[upbeat] On the fixed website, the price is on the page.",
+    "phone": {
+     "screen": "kelpwater-after",
+     "focus": "rates"
+    }
+   },
+   {
+    "text": "",
+    "vo": "[warm] Save this, and look for yours tonight."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this.",
+   "sub": "Look for the nightly price on your own website tonight."
+  }
+ },
+ "published": {}
+}

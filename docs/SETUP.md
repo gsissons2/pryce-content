@@ -190,3 +190,52 @@ The Friday swipe file (`publish/swipe.py`) reads other accounts' public Reel num
 
 Until these are set the run skips quietly, and the writer finds reference Reels by web search instead (WRITER.md).
 
+## L. Lane accounts (connect one at a time)
+
+Three lane accounts post beside the main one: `motels` ("Motel Website Fixes"), `parks` ("Park and B&B Website
+Fixes") and `trades` ("Tradie Website Fixes"), each "by Pryce Digital". Facebook Pages and YouTube channels come
+first, Instagram later, TikTok last. Their posts live in `queue/lanes/<lane>/` and carry `"account": "<lane>"`.
+
+Everything about where a lane posts is in **`config/accounts.json`**, under `lanes.<lane>.targets`. The four
+values are ids, not secrets, and all start empty:
+
+| Key | What goes in it | Where the id comes from |
+|---|---|---|
+| `facebook` | The lane's Facebook Page id (digits) | Token check prints it, step 3 below |
+| `instagram` | The id of the Instagram account linked to that Page | Token check prints it beside the Page |
+| `youtube` | Zernio's account id for the lane's YouTube channel | Token check prints `Zernio: youtube ... id=...` |
+| `tiktok` | Zernio's account id for the lane's TikTok account | Token check prints `Zernio: tiktok ... id=...` |
+
+While a value is empty that lane's posts for that platform **wait**: the publisher skips them quietly
+("waiting: account not connected"), nothing is rendered or voiced, nothing fails, and they never go to the main
+account. A slot more than 6 hours old is not posted late, so connect the account before the dates you want.
+The main account's ids cannot be used as a lane's (the config is refused), and a lane post only ever goes to
+the id listed here.
+
+**Facebook Page**
+
+1. **[Graham]** Create the Page (facebook.com, Menu, Pages, Create), e.g. `Motel Website Fixes`, category Web Designer. In the intro say "by Pryce Digital".
+2. **[Graham]** Make `FB_USER_TOKEN` again exactly as in section J, and when Facebook asks which Pages the app may use, **tick the new Page as well as Pryce Digital**. A token only covers the Pages ticked when it was made, so the old token cannot see a Page created after it. Extend it and save it over the `FB_USER_TOKEN` secret. Keep Pryce Digital and @madebypryce ticked, or the main account stops posting.
+3. **[Graham]** Run Actions, Token check. The log prints `Meta login: the token also covers Page 'Motel Website Fixes' (1234567890), ...`.
+4. Put that number in `config/accounts.json` at `lanes.motels.targets.facebook` and merge. The next Token check prints `Meta login: lane motels uses Page 'Motel Website Fixes' (1234567890).`
+
+**Instagram (later)**: make the Instagram account a professional account, link it to the lane's Page (Page
+settings, Linked accounts), re-issue `FB_USER_TOKEN` once more with the Instagram account ticked, run Token
+check, and put the `Instagram account` id printed beside the Page in `targets.instagram`. It is only used if it
+is the account linked to that lane's own Page.
+
+**YouTube (and TikTok, last)**
+
+1. **[Graham]** First, before connecting anything new: set the repository variables `ZERNIO_YOUTUBE_USERNAME` (and `ZERNIO_TIKTOK_USERNAME`) to the **main** account's name as Token check prints it. With two channels connected and neither that variable nor a lane id set, the publisher cannot tell which one is main and stops main YouTube posts rather than guess.
+2. **[Graham]** Create the channel, then in zernio.com, Accounts, connect it. Zernio's free plan allows 2 connected accounts (already used by the main TikTok and YouTube), so lanes need a paid plan.
+3. **[Graham]** Run Token check. It prints `Zernio: youtube @<channel> id=<id>` for every connected account.
+4. Put the new channel's `id` in `targets.youtube` for that lane and merge. From then on the main account ignores that id and the lane uses only that id.
+
+**Links.** Writers still write the plain address (`prycedigital.com/audit`). The publisher adds the lane as an
+account tag: `https://prycedigital.com/go/fb/<post id>?a=motels` on Facebook, `prycedigital.com/go/yt/motels`
+on YouTube. For a lane's profile link use
+`python -c "from publish import links; print(links.tracked('facebook', 'motels', 'bio', account='motels'))"`.
+
+**Reports.** The daily socials report and the goal tracker count lane views in the total and add a line per
+account once a lane has posted.
+

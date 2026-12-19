@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-21-motels-read-it-out-loud",
+ "format": "scene-video",
+ "account": "motels",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "first-screen-words",
+  "hookShape": "question"
+ },
+ "schedule": {
+  "facebook": "2026-12-21T18:00:00+11:00",
+  "youtube": "2026-12-21T18:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Motel owners: what is the first line on your website?\n\nIf it says 'your home away from home', it could be any motel in any town. The fixed version says the town, the room and the price before anyone scrolls. Read your own first line out loud tonight.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
+  "youtube": {
+   "title": "Motel owners: what is the first line on your website?",
+   "description": "Motel owners: what is the first line on your website?\n\nIf it says 'your home away from home', it could be any motel in any town. The fixed version says the town, the room and the price before anyone scrolls. Read your own first line out loud tonight.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes."
+  }
+ },
+ "hooks": [
+  {
+   "text": "What is the first line on your website?",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "‘Your home away from home’ could be any motel.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Does the top of your website say your town and your price?",
+   "score": 7
+  },
+  {
+   "text": "Stop opening your website with a slogan.",
+   "score": 6
+  },
+  {
+   "text": "One line can tell a guest the town, the room and the price.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "scene": "kinetic",
+  "audience": "Motel owners",
+  "voice": {
+   "oneTake": true
+  },
+  "phone": {
+   "screen": "thornquill-before",
+   "side": "right"
+  },
+  "beats": [
+   {
+    "text": "What is the first line on your *website*?",
+    "vo": "[direct] What is the first line on your website?"
+   },
+   {
+    "tag": "A typical motel website",
+    "text": "‘Your home away from *home*.’",
+    "vo": "[dry] This one says: your home away from home.",
+    "phone": {
+     "focus": "about"
+    }
+   },
+   {
+    "text": "That could be *any* motel.",
+    "vo": "That could be any motel, in any town."
+   },
+   {
+    "tag": "The same website, fixed",
+    "bg": "blue",
+    "text": "The town, the room and the *price*.",
+    "vo": "[upbeat] The fixed one says the town, the room and the price.",
+    "phone": {
+     "screen": "thornquill-after",
+     "focus": "booking"
+    }
+   },
+   {
+    "text": "",
+    "vo": "[warm] Save this, and read your own first line out loud tonight."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this.",
+   "sub": "Read the first line of your own website out loud tonight."
+  }
+ },
+ "published": {}
+}

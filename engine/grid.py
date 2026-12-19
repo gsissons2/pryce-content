@@ -94,7 +94,13 @@ def first_day(spec: dict) -> date | None:
 
 
 def rotation_problems(specs: list[dict], renders: Path | None = None) -> list[str]:
-    """Problems in posting order (oldest first), so the messages read in the order people see them."""
+    """Problems in posting order (oldest first), so the messages read in the order people see them.
+    Each account has its own grid: specs with a different top-level "account" (a lane) are judged apart."""
+    groups: dict[str, list[dict]] = {}
+    for sp in specs:
+        groups.setdefault(str(sp.get("account") or ""), []).append(sp)
+    if len(groups) > 1:
+        return [m for key in sorted(groups) for m in rotation_problems(groups[key], renders)]
     seq = list(reversed(grid_order(specs)))
     st = [cover_style(s, renders) for s in seq]
     biz = [((s.get("data") or {}).get("business") or "").strip().lower() for s in seq]

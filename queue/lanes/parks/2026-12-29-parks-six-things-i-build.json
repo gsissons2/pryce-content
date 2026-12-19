@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-29-parks-six-things-i-build",
+ "format": "list-carousel",
+ "account": "parks",
+ "funnel": "bottom",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "what-pryce-builds",
+  "hookShape": "how-it-is-made"
+ },
+ "schedule": {
+  "facebook": "2026-12-29T18:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Park and B&B owners: 6 things your park or B&B website may be missing.\n\nAt the top of your website: what you are, and where, the nightly prices, one Book button.\n\nUnder it: the question you get most, every cabin, with a photo, a number that rings.\n\nI rebuild websites for small accommodation businesses and trades. Pryce Digital is a one-person web design studio in Melbourne.\n\nStart with a free check: prycedigital.com/audit\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness"
+ },
+ "hooks": [
+  {
+   "text": "6 things your park or B&B website may be missing",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "What a rebuilt park website has at the top",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Does your park website have these 6 things?",
+   "score": 7
+  },
+  {
+   "text": "Stop paying for a website that can’t take a booking.",
+   "score": 6
+  },
+  {
+   "text": "A park website built to take the booking itself",
+   "score": 6
+  }
+ ],
+ "alt": [
+  "For park and B&B owners. 6 things your park or B&B website may be missing. Small phones show example websites for a caravan park, cabins and a B&B.",
+  "At the top of your website. 1, What you are, and where: Caravan park, cabins or B&B, and the town. 2, The nightly prices: Each site and cabin type, with its price. 3, One Book button: It books on your own website, with nothing to print.",
+  "Under it. 4, The question you get most: Dogs, linen, van length: answered at the top. 5, Every cabin, with a photo: So guests can pick one without ringing. 6, A number that rings: One press on a phone starts the call.",
+  "Start with a free check. I rebuild websites for small accommodation businesses and trades. prycedigital.com/audit"
+ ],
+ "data": {
+  "audience": "Park and B&B owners",
+  "hook": "6 things your park or B&B website may be missing",
+  "footer": "Pryce Digital · websites for parks and B&Bs",
+  "cover": {
+   "bg": "blue",
+   "screens": [
+    "kelpwater-before",
+    "kelpwater-after",
+    "tidewhistle-after",
+    "thistlewick-after"
+   ]
+  },
+  "groups": [
+   {
+    "title": "At the top of your website",
+    "items": [
+     {
+      "name": "What you are, and where",
+      "why": "Caravan park, cabins or B&B, and the town.",
+      "visual": {
+       "screen": "kelpwater-after",
+       "focus": "photo-header",
+       "at": [
+        0.5,
+        0.8
+       ]
+      }
+     },
+     {
+      "name": "The nightly prices",
+      "why": "Each site and cabin type, with its price.",
+      "visual": {
+       "screen": "kelpwater-after",
+       "focus": "rates"
+      }
+     },
+     {
+      "name": "One Book button",
+      "why": "It books on your own website, with nothing to print.",
+      "visual": {
+       "screen": "kelpwater-after",
+       "focus": "booking",
+       "at": [
+        0.5,
+        0.85
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "title": "Under it",
+    "items": [
+     {
+      "name": "The question you get most",
+      "why": "Dogs, linen, van length: answered at the top.",
+      "visual": {
+       "screen": "tidewhistle-after",
+       "focus": "dogs"
+      }
+     },
+     {
+      "name": "Every cabin, with a photo",
+      "why": "So guests can pick one without ringing.",
+      "visual": {
+       "screen": "tidewhistle-after",
+       "focus": "cabins"
+      }
+     },
+     {
+      "name": "A number that rings",
+      "why": "One press on a phone starts the call.",
+      "visual": {
+       "icon": "phone"
+      }
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "kicker": "Pryce Digital",
+   "headline": "Start with a free check.",
+   "sub": "I rebuild websites for small accommodation businesses and trades.",
+   "label": "Free check of your website",
+   "url": "prycedigital.com/audit"
+  }
+ },
+ "published": {}
+}
