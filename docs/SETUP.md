@@ -112,6 +112,7 @@ Taps are picked up every 10 minutes, so an approval can take up to 10 minutes (s
 | `TELEGRAM_CHAT_ID` | secret | your Telegram chat id (the bot tells you) |
 | `GMAIL_USER` | secret | mailbox for the inbox report, `studio@prycedigital.com` |
 | `GMAIL_APP_PASSWORD` | secret | Google app password for that mailbox (section I) |
+| `ANTHROPIC_API_KEY` | secret, optional | lets Claude sort inbox emails no rule knows (section I, step 4) |
 | `SWIPE_TOKEN` | secret, optional | Facebook Login token for the weekly swipe file (section K) |
 | `SWIPE_IG_USER_ID` | secret, optional | Instagram account id seen through the Facebook Page (section K) |
 | `WEEKLY_REVIEW` | variable, optional | `off` stops the Monday review (on by default since 18 Dec 2026) |
@@ -140,13 +141,16 @@ Any plain message Graham sends the bot (not a /command) is saved as a comment on
 
 ## I. Inbox report on Telegram (about 5 minutes)
 
-At 9am, 1pm and 5pm Melbourne time the bot sends a report on the studio@prycedigital.com inbox: the emails that need a reply, anything marked **Action needed**, and what arrived since the last report and which folder it went to. It reads the mailbox with a Google app password, which only works for mail and can be removed at any time.
+At 9am, 1pm and 5pm Melbourne time the bot sends a report on the studio@prycedigital.com inbox in three parts: **Needs you** (rare, each with the reason), **Done for you** (what Claude dealt with; any reply is saved in Drafts, never sent) and what was filed, plus anything marked **Action needed**. It reads the mailbox with a Google app password, which only works for mail and can be removed at any time.
 
 1. **[Graham]** Signed in as studio@prycedigital.com, open https://myaccount.google.com/apppasswords (2-Step Verification must be on). Create one called `Inbox report`. Google shows a 16-letter password once.
 2. **[Graham]** In GitHub, Settings, Secrets and variables, Actions, add two repository secrets: `GMAIL_USER` = `studio@prycedigital.com` and `GMAIL_APP_PASSWORD` = the 16 letters.
 3. **[Graham]** Actions, Inbox report, Run workflow, tick **force**. A report should arrive in Telegram within a minute.
+4. **[Graham, optional]** At https://platform.claude.com/settings/keys create an API key called `Inbox triage` and add it as the repository secret `ANTHROPIC_API_KEY`. Claude Opus 5.5 at low effort reads only the emails no rule knows (at most 25 a run), so it costs cents a day.
 
-The folders and which senders go where are in `config/inbox-rules.json`. `"autofile"` is `true`, so each run also files new mail that matches a rule: it adds the folder's label and takes the email out of the inbox. Set it to `false` and the report only reads the mailbox. It never deletes anything, and it leaves alone anything labelled **Action needed** and anything from a sender it does not know.
+The folders and which senders go where are in `config/inbox-rules.json`. `"autofile"` is `true`, so each run also files new mail that matches a rule: it adds the folder's label and takes the email out of the inbox. Set it to `false` and the report only reads the mailbox.
+
+Mail no rule knows goes through `publish/inbox_triage.py`. Bounces, no-reply senders and mailing lists are filed straight away. With `ANTHROPIC_API_KEY` set, Claude reads the rest and either files it, handles it (files it and saves a reply draft when one helps) or leaves it in the inbox labelled **Needs Graham** with a one-line reason. Without the key those emails wait in the inbox under "Not sorted yet". It never deletes, sends or clicks anything, and it leaves alone anything labelled **Action needed** or **Needs Graham**. Email text goes to the Claude API only when the key is set.
 
 This repo is public, so the report script never prints senders, subjects or counts to the Actions log.
 
