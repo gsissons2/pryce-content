@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-24-tradies-one-line-before-break",
+ "format": "scene-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-24T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Tradies: you’ve knocked off. Does your website know?\n\nOne line tonight: when you’re back, and a number for emergencies if you’re doing call-outs. Comment AUDIT for a free homepage review.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #smallbusinessowner #australianbusiness"
+ },
+ "hooks": [
+  {
+   "text": "Tradies: add 1 line before you knock off.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Tradies: your website says ‘call now’. You’re away.",
+   "score": 7,
+   "runnerUp": true
+  },
+  {
+   "text": "Closed till 11 January? Your homepage doesn’t know.",
+   "score": 7
+  },
+  {
+   "text": "Your website can take call-outs while you’re off.",
+   "score": 6
+  },
+  {
+   "text": "Stop letting Christmas callers ring out.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "scene": "kinetic",
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "big": "1 line",
+    "tag": "Tradies · before you knock off",
+    "bg": "ink",
+    "text": "on your website. *Tonight.*",
+    "vo": "[firm] Tradies: one line on your website. Tonight, before you knock off."
+   },
+   {
+    "bg": "amber",
+    "tag": "Top of your homepage",
+    "text": "Back Monday 11 *January.*",
+    "vo": "[dry] Back Monday, eleventh of January."
+   },
+   {
+    "bg": "blue",
+    "tag": "Doing call-outs?",
+    "text": "Say so. Add your *number*.",
+    "vo": "[brisk] Doing call-outs? Say so. Add your number."
+   },
+   {
+    "text": "",
+    "vo": "[warm] Want it checked? Comment AUDIT."
+   }
+  ],
+  "cta": {
+   "word": "AUDIT",
+   "kicker": "Does your website know you’re off?",
+   "sub": "Tonight: one line at the top with the day you’re back. I’ll send the link for a free homepage review."
+  },
+  "trialReel": true
+ },
+ "published": {}
+}
