@@ -219,7 +219,7 @@ The kit sets the fonts; the writer's job is to write words that suit them.
 - The serif never goes below 72px, and never on small labels: it is thin, and on black it breaks up.
 - No tracked mono caps anywhere (no "PRYCE DIGITAL", "01 / 06", "SWIPE →"). Three type styles only.
 - Never mix the two display faces in one line, never set body copy in either, and never add a fourth font.
-- The website uses the same pairing (brand.md in the site repo).
+- The website uses the same pairing. Colours, type settings, texture and motion for posts are in docs/BRAND.md (values in config/brand.json); read it before changing how anything looks.
 
 ## Words
 

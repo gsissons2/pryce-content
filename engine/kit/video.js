@@ -192,7 +192,7 @@
   }
 
   function buildStory(spec) {
-    const d = spec.data, S = 1.9, v2 = (spec.design || 1) >= 2;
+    const d = spec.data, S = 1.9, v2 = (spec.design || 2) >= 2;
     CAM = v2 ? STORY_CAM2 : STORY_CAM;
     OPEN_AFTER = v2 && !d.coldOpen ? 0 : 0.8;
     // how the old site becomes the redesign: "flip" (the phone turns over) or "swipe" (a thumb swipes the new site in)
@@ -567,7 +567,7 @@
     else if (spec.format === "story-video") built = buildStory(spec);
     else return { checks: [{ level: "error", msg: `Unknown video format ${spec.format}` }], fps: 30, duration: 0 };
     stage.innerHTML = built.html;
-    stage.classList.toggle("v2", (spec.design || 1) >= 2);
+    stage.classList.toggle("v2", (spec.design || 2) >= 2);
     if (built.look) {
       document.getElementById("v").classList.add(`bar-${built.look.bar}`);
       const ps = document.querySelector("#pha .screen");
@@ -577,7 +577,7 @@
     await window.KIT.waitImages(checks);
     await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
     window.KIT.audFit(900);
-    TL = { ...built, spec, markIdx: { before: [], after: [] }, v2: (spec.design || 1) >= 2 };
+    TL = { ...built, spec, markIdx: { before: [], after: [] }, v2: (spec.design || 2) >= 2 };
     if (spec.format === "redesign-video") {
       window.KIT.placeMarkers({ phb: spec.data.before.items, pha: spec.data.after.items }, checks);
       TL.markIdx.before = built.T.before; TL.markIdx.after = built.T.after;

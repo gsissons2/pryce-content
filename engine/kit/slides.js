@@ -38,7 +38,7 @@
 
   // ---------- design 2 (Dec 2026) ----------
   const keep = t => esc(t).replace(/(\S+-\S+)/g, '<span style="white-space:nowrap">$1</span>');
-  const isV2 = spec => ((spec && spec.design) || 1) >= 2;
+  const isV2 = spec => ((spec && spec.design) || 2) >= 2;
   const cls = (extra) => `slide v2${extra ? " " + extra : ""}`;
   const pick = (items, k) => items[Math.min(Math.max(k || 0, 0), items.length - 1)];
   function closeup(d) {

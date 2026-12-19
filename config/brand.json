@@ -1,0 +1,368 @@
+{
+  "name": "Pryce Digital brand tokens",
+  "version": "2026-12-19",
+  "source": "gsissons2/prycedigital main (app/globals.css, app/motion.css, brand.md), checked against gsissons2/pryce-content engine/kit/kit.css",
+  "identity": {
+    "name": "Pryce Digital",
+    "domain": "prycedigital.com",
+    "audit_url": "prycedigital.com/audit",
+    "location": "Melbourne",
+    "phone": "0421 933 907",
+    "instagram": "@prycedigital",
+    "logo": {
+      "on_dark": "prycelogowhite.svg",
+      "on_light": "prycelogoblack.svg",
+      "colours_allowed": [
+        "#FFFFFF",
+        "#000000"
+      ]
+    }
+  },
+  "color": {
+    "ink": "#0B0B0B",
+    "ink_2": "#121212",
+    "ink_3": "#1A1A1A",
+    "paper": "#F4F1EA",
+    "paper_2": "#D9D5CA",
+    "paper_3": "#8A867D",
+    "ink_soft": "#5C594F",
+    "blue": "#8DC8E8",
+    "blue_dim": "#6FB4DB",
+    "blue_deep": "#2B6A94",
+    "blue_ink": "#2E4A5C",
+    "amber": "#F5B841",
+    "green": "#5BE08A",
+    "red": "#FF5C5C",
+    "blue_pantone": "2905 C",
+    "retired": [
+      "#EAFF00",
+      "#C9A96E",
+      "#3B82F6",
+      "#55524B"
+    ]
+  },
+  "alpha": {
+    "hairline_on_ink": "rgba(244,241,234,0.07)",
+    "rule_on_ink": "rgba(244,241,234,0.15)",
+    "hairline_on_paper": "rgba(11,11,11,0.12)",
+    "blue_rule": "rgba(141,200,232,0.28)",
+    "blue_wash": "rgba(141,200,232,0.08)",
+    "blue_border_hover": "rgba(141,200,232,0.45)",
+    "scrim": "rgba(11,11,11,0.86)"
+  },
+  "surfaces": {
+    "ink": {
+      "bg": "#0B0B0B",
+      "text": "#F4F1EA",
+      "text_2": "#D9D5CA",
+      "muted": "#8A867D",
+      "accent": "#8DC8E8",
+      "phone_frame": "black"
+    },
+    "paper": {
+      "bg": "#F4F1EA",
+      "text": "#0B0B0B",
+      "text_2": "#1A1A1A",
+      "muted": "#5C594F",
+      "accent": "#2B6A94",
+      "phone_frame": "silver"
+    },
+    "blue": {
+      "bg": "#8DC8E8",
+      "text": "#0B0B0B",
+      "text_2": "#1E3442",
+      "muted": "#2E4A5C",
+      "accent": "#0B0B0B",
+      "phone_frame": "black"
+    },
+    "amber": {
+      "bg": "#F5B841",
+      "text": "#0B0B0B",
+      "text_2": "#3A2A06",
+      "muted": "#5A4512",
+      "accent": "#0B0B0B",
+      "phone_frame": "black",
+      "note": "social covers only; status colour on the website"
+    }
+  },
+  "gradient": {
+    "blue_panel": "radial-gradient(120% 90% at 80% 0%, rgba(244,241,234,0.35), transparent 55%), linear-gradient(165deg, #8DC8E8 0%, #6FB4DB 45%, #2B6A94 110%)",
+    "ink_light": "radial-gradient(90% 70% at 78% 18%, rgba(141,200,232,0.16), rgba(141,200,232,0) 60%), radial-gradient(130% 95% at 20% 0%, rgba(255,255,255,0.05), rgba(255,255,255,0) 55%, rgba(0,0,0,0.35) 100%)",
+    "blue_light": "radial-gradient(120% 90% at 18% 10%, rgba(255,255,255,0.28), rgba(255,255,255,0) 50%, rgba(11,30,44,0.22) 100%)",
+    "paper_light": "radial-gradient(120% 90% at 22% 8%, rgba(255,255,255,0.5), rgba(255,255,255,0) 50%, rgba(60,40,0,0.12) 100%)"
+  },
+  "texture": {
+    "grain_tile_px": 512,
+    "paper_fibre_tile_px": 768,
+    "files_site": [
+      "grain-a.webp",
+      "grain-l.webp"
+    ],
+    "files_posts": [
+      "grain-soft.png",
+      "paper.png"
+    ],
+    "surfaces": [
+      "ink",
+      "blue",
+      "paper",
+      "amber",
+      "blue_panel"
+    ],
+    "layers_max": {
+      "ink": 1,
+      "blue": 1,
+      "amber": 1,
+      "blue_panel": 1,
+      "paper": 2
+    },
+    "vary_by": "light position (highlight corner), not grain strength",
+    "rules": [
+      "use on every background colour",
+      "subtle, never overwhelming: not the first thing seen at phone size",
+      "background layer only, never over a phone screen, card, button, pill or type",
+      "one grain scale, never stacked"
+    ]
+  },
+  "font": {
+    "hook": {
+      "family": "Big Shoulders Display",
+      "weight": 800,
+      "case": "upper",
+      "letter_spacing": "0",
+      "line_height": 0.9,
+      "file": "big-shoulders-display-800-normal.woff2",
+      "fallback": [
+        "Arial Narrow",
+        "Impact"
+      ],
+      "use": [
+        "hooks",
+        "stat numbers",
+        "list numbers",
+        "phone numbers",
+        "link"
+      ]
+    },
+    "display": {
+      "family": "Gloock",
+      "weight": 400,
+      "style": "normal",
+      "letter_spacing": "-0.005em",
+      "line_height": 1.02,
+      "file": "gloock-400-normal.woff2",
+      "fallback": [
+        "Georgia"
+      ],
+      "use": [
+        "headlines",
+        "section titles",
+        "closing lines",
+        "serif labels"
+      ],
+      "min_px_in_posts": 72
+    },
+    "body": {
+      "family": "Geist",
+      "weights": {
+        "body": 400,
+        "label": 500,
+        "button": 600
+      },
+      "letter_spacing": "0",
+      "line_height": 1.55,
+      "fallback": [
+        "system-ui"
+      ],
+      "use": [
+        "everything else"
+      ]
+    },
+    "mono": {
+      "family": "Geist Mono",
+      "weight": 400,
+      "use": [
+        "code samples only"
+      ]
+    },
+    "rules": [
+      "no tracked caps",
+      "no fourth font",
+      "never mix hook and display faces in one line",
+      "no faux bold or italic on Gloock",
+      "hooks about 6 words, max 9"
+    ],
+    "retired": [
+      "Martian Mono",
+      "Instrument Serif",
+      "IBM Plex Sans"
+    ],
+    "post_letter_spacing": {
+      "hook": ".005em",
+      "display": "-.015em",
+      "note": "posts set type at 76 to 106px, so they keep the kit's slightly tighter tracking; the website values are in font.hook and font.display"
+    }
+  },
+  "type_scale_web": {
+    "hook": "clamp(72px, 10vw, 172px)",
+    "page_title": "clamp(38px, 5.2vw, 84px)",
+    "section_title_md": "clamp(40px, 5.4vw, 88px)",
+    "section_title_sm": "clamp(32px, 3.8vw, 56px)",
+    "article_title": "clamp(34px, 4.2vw, 58px)",
+    "lede": "clamp(22px, 2.2vw, 28px)",
+    "body": "16px",
+    "label": "14px",
+    "button": "15px",
+    "min": "12px"
+  },
+  "type_scale_post_1080": {
+    "cover_hook": 106,
+    "slide_headline": [
+      76,
+      100
+    ],
+    "sub": [
+      34,
+      36
+    ],
+    "item_title": 30,
+    "item_body": 23,
+    "cta_link": 64
+  },
+  "space": {
+    "grid": 4,
+    "steps": [
+      4,
+      8,
+      12,
+      16,
+      20,
+      32,
+      40,
+      48
+    ],
+    "section_y": "clamp(96px, 12vw, 168px)",
+    "gutter_x": "clamp(24px, 5vw, 64px)",
+    "max_width": 1440,
+    "prose_width": 1100,
+    "breakpoints": [
+      768,
+      900
+    ]
+  },
+  "canvas": {
+    "carousel": {
+      "w": 1080,
+      "h": 1350,
+      "padding": [
+        88,
+        88,
+        80,
+        88
+      ]
+    },
+    "video": {
+      "w": 1080,
+      "h": 1920,
+      "fps": 30
+    },
+    "share_image": {
+      "w": 1200,
+      "h": 630
+    }
+  },
+  "radius": {
+    "web": {
+      "button": 0,
+      "chip": 8,
+      "card": 12
+    },
+    "post": {
+      "banner": 18,
+      "ring": 18,
+      "card": 28
+    },
+    "dot": "50%"
+  },
+  "shadow": {
+    "phone": "0 40px 90px rgba(0,0,0,0.55), 0 10px 26px rgba(0,0,0,0.4)",
+    "blue_glow": "0 50px 140px -50px rgba(141,200,232,0.5)"
+  },
+  "motif": {
+    "blue_rule": {
+      "line_px": 1,
+      "tick_px": 7,
+      "tick_color": "#8DC8E8"
+    },
+    "problem_ring": {
+      "border_px": 6,
+      "radius": 18,
+      "color": "#F5B841"
+    },
+    "fix_ring": {
+      "border_px": 6,
+      "radius": 18,
+      "color": "#8DC8E8"
+    },
+    "marker_dot": {
+      "size": 48,
+      "bg": "#8DC8E8",
+      "text": "#0B0B0B"
+    },
+    "headline_full_stop": "#8DC8E8"
+  },
+  "motion": {
+    "ease_out": "cubic-bezier(0.16, 1, 0.3, 1)",
+    "ease_out_js": "1 - Math.pow(1 - x, 3)",
+    "ease_in_out": "cubic-bezier(0.76, 0, 0.24, 1)",
+    "duration_ms": {
+      "hover": 250,
+      "enter_small": 500,
+      "enter": 600,
+      "reveal": 820,
+      "pen_draw": 900,
+      "headline_mask": 1000,
+      "hero_phone": 1200,
+      "camera_move": 700,
+      "marker_pop": 250,
+      "stagger": 150
+    },
+    "distance_px": {
+      "reveal_rise": 24,
+      "card_rise": 64,
+      "title_rise": 60,
+      "phone_stand_up": 140,
+      "hero_phone_rise": 220,
+      "float": 16
+    },
+    "angles_deg": {
+      "fan_tilt": 9,
+      "phone_stand_up_lean": 32,
+      "hero_phone_turn": 6
+    },
+    "float_loop_s": [
+      6.5,
+      8.5
+    ],
+    "rules": [
+      "ease out, no bounce",
+      "never animate prices",
+      "stats may count up",
+      "no micro zoom jumps between cuts",
+      "full hook on frame 0",
+      "position, rotation, scale and opacity only"
+    ]
+  },
+  "never": [
+    "Brunswick West or any suburb",
+    "people or faces on camera",
+    "drawn flat phones",
+    "ruled blueprint grid on feature surfaces",
+    "9:41 clock",
+    "flat colour fills on feature surfaces",
+    "tracked mono caps",
+    "yellow or gold",
+    "concept or fictional disclaimers",
+    "invented business named as a real client"
+  ]
+}
