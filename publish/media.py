@@ -6,6 +6,7 @@ it stages files, builds public URLs and waits until Pages serves them.
 
     python -m publish.media checkout _media      # check out `media`, or create it as an orphan
     python -m publish.media push _media -m MSG   # commit everything in _media and push `media`
+    python -m publish.media checkout _voice --branch voice   # the saved voice (engine/voiceover.py), same way
 """
 from __future__ import annotations
 
@@ -167,11 +168,15 @@ def main(argv: list[str] | None = None) -> int:
     p = sub.add_parser("push")
     p.add_argument("dest")
     p.add_argument("-m", "--message", required=True)
+    for s in (c, p):  # the saved voice lives on its own branch (`voice`), handled the same way
+        s.add_argument("--branch", default=BRANCH)
     args = ap.parse_args(argv)
     if args.cmd == "checkout":
-        print(f"media branch: {checkout(Path(args.dest))} in {args.dest}")
+        print(f"{args.branch} branch: {checkout(Path(args.dest), branch=args.branch)} in {args.dest}")
+    elif not Path(args.dest).is_dir():
+        print(f"{args.dest} was never checked out, nothing to push")
     else:
-        print("pushed" if push(Path(args.dest), args.message) else "nothing to push")
+        print("pushed" if push(Path(args.dest), args.message, branch=args.branch) else "nothing to push")
     return 0
 
 

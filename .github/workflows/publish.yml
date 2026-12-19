@@ -60,6 +60,7 @@ jobs:
       # story-video voiceover (engine/voiceover.py). The voice can be swapped with the repo variable.
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
       ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
+      VO_SHARED: ${{ github.workspace }}/_voice
     permissions:
       contents: write   # push the media branch and the queue results
       issues: write
@@ -74,13 +75,6 @@ jobs:
           ref: main
           fetch-depth: 0
 
-      # keep ElevenLabs clips between runs (keyed by text + voice + settings in engine/voiceover.py),
-      # so a re-render of an unchanged line costs no credits (Graham, 17 Dec: stay on ElevenLabs, cut waste)
-      - uses: actions/cache@v4
-        with:
-          path: out/.vo-cache
-          key: vo-cache-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: vo-cache-
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -100,6 +94,14 @@ jobs:
         if: env.DRY_RUN != 'true'
         run: python -m publish.media checkout _media
 
+      # Saved voice, on the `voice` branch: every clip ElevenLabs has made, by text + voice + settings
+      # (engine/voiceover.py), plus takes made ahead of time (engine/prevoice.py). One store for every PR
+      # and for main, so a line is voiced once. The Actions cache it replaces was per branch: each PR
+      # paid again for lines another branch had already voiced (19 Dec: 40,000 credits in one night).
+      - name: Check out the saved voice
+        if: env.DRY_RUN != 'true'
+        run: python -m publish.media checkout _voice --branch voice
+
       - name: Render and stage media
         id: stage
         if: env.DRY_RUN != 'true'
@@ -108,6 +110,11 @@ jobs:
           [ -n "$ONLY" ] && args+=(--only "$ONLY")
           [ -n "$NOW" ] && args+=(--now "$NOW")
           python -m publish.run "${args[@]}"
+
+      - name: Save new voice clips
+        if: always() && env.DRY_RUN != 'true'
+        run: |
+          python -m publish.media push _voice --branch voice -m "voice: publish"
 
       - name: Push the media branch
         if: steps.stage.outputs.changed == 'true'

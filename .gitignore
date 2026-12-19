@@ -3,6 +3,7 @@ __pycache__/
 *.pyc
 .DS_Store
 _media/
+_voice/
 # Local secrets written by `elevenlabs onboard`
 /.env
 .whisper/
