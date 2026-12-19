@@ -20,6 +20,9 @@
 //   bg   "ink" (default) | "blue" | "paper" | "amber"
 //   vo   optional: one short spoken sentence
 //   secs optional length, 6 to 8 (default 7; a longer voice line stretches it, the render fails past 8)
+//   audience  (data.audience) the reader in a chip above the kicker, which then drops its own chip
+//   phone     (data.phone {screen, focus, side: "right"|"left"}) an invented website on a phone beside the words:
+//             the words take the other column and shrink to fit; the source line stays full width underneath
 // Numbers are fact-checked like stat posts (engine/factcheck.py): they must be in data/lighthouse-2026.json
 // or assets/proof/*/result.json, and the spec needs "sources".
 (function () {
@@ -36,6 +39,7 @@
     amber: { bg: "#F5B841", fg: "#0B0B0B", problem: "#0B0B0B", fix: "#0B0B0B", dim: "rgba(11,11,11,.72)", light: "rgba(255,255,255,.32)", off: "rgba(11,11,11,.16)" },
   };
   const LINE_IN = 0.9, LINE_OUT = 0.5; // the supporting line lands at 0.9 s and is gone 0.5 s before the loop
+  const COL = 470, PS = 0.98; // the words' column beside a phone, and the phone's scale
   let F = null;
 
   const STYLE = `
@@ -49,24 +53,34 @@
   #fl .bar{display:flex;gap:8px;width:900px;height:34px;margin:8px 0 40px;position:relative}
   #fl .bar i{flex:1;border-radius:6px}
   #fl .ln{font-size:72px;line-height:1.1;max-width:900px;margin:0;transform-origin:0 100%}
-  #fl .sr{font-size:30px;line-height:1.25;font-weight:500;margin-top:auto;max-width:900px}`;
+  #fl .sr{font-size:30px;line-height:1.25;font-weight:500;margin-top:auto;max-width:900px}
+  #fl .aud{margin-bottom:24px}
+  #fl.hasaud .kk{background:none!important;padding:0;border-radius:0;margin-bottom:26px}
+  #fl.hasphone .box>*:not(.sr):not(.aud){max-width:${COL}px}
+  #fl.hasphone .bar{width:${COL}px}
+  #fl.hasphone .ln{font-size:54px}
+  #fl.sp-left .box>*:not(.sr):not(.aud){margin-left:${900 - COL}px}`;
 
   function build(spec) {
     const d = spec.data, f = d.flash || {}, c = BG[d.bg] || BG.ink, num = c[d.tone === "fix" ? "fix" : "problem"];
     const share = f.share == null ? null : clamp(+f.share / 100);
     const bar = share == null ? "" : `<div class="bar" id="flbar">${Array.from({ length: 20 }, (_, k) => `<i data-k="${k}" style="background:${k < Math.round(share * 20) ? num : c.off}"></i>`).join("")}</div>`;
-    const html = `<style>${STYLE}</style><div id="fl" style="background:${c.bg};color:${c.fg}">
-      <div class="lt" id="fllt" style="background:radial-gradient(circle,${c.light},rgba(0,0,0,0) 62%)"></div>
+    const K = window.KIT, aud = K.audHTML(d, d.bg && d.bg !== "ink" && BG[d.bg] ? "dark" : "light");
+    const side = K.hasPhone(d) ? K.sideOf(d, ["right", "left"], window.__checks) : null;
+    const phone = side ? K.sidePhoneHTML(d, PS).replace('class="sph" id="sph" style="', `class="sph" id="sph" style="left:${side === "left" ? SAFE.x0 - 4 : SAFE.x1 - Math.round(390 * PS) - 16}px;top:450px;`) : "";
+    const html = `<style>${STYLE}</style><div id="fl" class="${aud ? "hasaud" : ""}${side ? ` hasphone sp-${side}` : ""}" style="background:${c.bg};color:${c.fg}">
+      <div class="lt" id="fllt" style="background:radial-gradient(circle,${c.light},rgba(0,0,0,0) 62%)"></div>${phone}
       <div class="box">
-        <span class="kk" data-safe="kicker" style="background:${c.fg};color:${c.bg}">${esc(f.kicker || "From our study")}</span>
-        <h1 class="hk bs" data-safe="hook" data-max-lines="3">${esc(f.hook || "")}</h1>
+        ${aud ? aud.replace('data-aud="1"', 'data-aud="1" data-safe="audience"') : ""}
+        <span class="kk" data-safe="kicker" style="background:${c.fg};color:${aud ? c.dim : c.bg}">${esc(f.kicker || "From our study")}</span>
+        <h1 class="hk bs" data-safe="hook" data-max-lines="${side ? 6 : 3}">${esc(f.hook || "")}</h1>
         ${f.qualifier ? `<p class="ql" data-safe="qualifier" style="color:${c.dim}">${esc(f.qualifier)}</p>` : ""}
         <div class="nm bs" id="flnum" data-safe="number" style="color:${num}">${esc(String(f.value == null ? "" : f.value))}</div>
         ${bar}
-        <p class="ln is" id="flline" data-safe="supporting line" data-max-lines="3">${esc(f.line || "")}</p>
+        <p class="ln is" id="flline" data-safe="supporting line" data-max-lines="${side ? 6 : 3}">${esc(f.line || "")}</p>
         <p class="sr" data-safe="source" data-max-lines="2" style="color:${c.dim}">${esc(f.source || "")}</p>
       </div></div>`;
-    return { html, share };
+    return { html, share, side };
   }
 
   function length(d, checks) {
@@ -80,6 +94,7 @@
   function pose(t) {
     const { dur, share } = F, q = s => document.querySelector(s);
     const ph = (t % dur) / dur * Math.PI * 2; // one turn per loop
+    if (F.P) window.KIT.sidePhonePose(F.P, t, 0, 0, { loop: (t % dur) / dur, tilt: F.side === "left" ? 6 : -6 });
     q("#fllt").style.transform = `translate(${-420 + 260 * Math.cos(ph)}px,${-520 + 200 * Math.sin(ph)}px)`;
     // the number: whole from frame 0, breathing in and out once per loop, with a small kick as the line lands
     const kick = t >= LINE_IN ? Math.sin(clamp((t - LINE_IN) / 0.3) * Math.PI) * 0.035 : 0;
@@ -109,9 +124,25 @@
     if (/\d\.\d/.test(String(f.value || "")) || String(f.value || "").length > 7) checks.push({ level: "warn", msg: `Big number "${f.value}" should be short and whole (like "3 in 4"); put the exact figure in the line or the source` });
     // the number is as big as the box allows
     const num = document.getElementById("flnum");
-    let px = 440; while (px > 120 && num.scrollWidth > 850) { px -= 10; num.style.fontSize = px + "px"; }
+    let px = 440; while (px > 120 && num.scrollWidth > (b.side ? COL - 40 : 850)) { px -= 10; num.style.fontSize = px + "px"; }
     F = { ...b, spec, dur: 0 };
     F.dur = Math.round(length(d, checks) * 30) / 30;
+    window.KIT.audFit(900);
+    if (b.side || d.audience) {
+      // beside a phone, or under the audience chip: the hook, then the number, give way until the source line is back inside the safe box
+      const hk = document.querySelector("#fl .hk"), sr = document.querySelector("#fl .sr"), box = document.querySelector("#fl .box"), ln = document.getElementById("flline");
+      let hp = b.side ? 84 : 112, guard = 0;
+      const lines = el => Math.round(el.offsetHeight / parseFloat(getComputedStyle(el).lineHeight));
+      const over = () => { const last = sr.previousElementSibling; return last.offsetTop + last.offsetHeight + 30 + sr.offsetHeight > box.clientHeight || (b.side && (lines(hk) > 6 || [...hk.textContent.split(/\s+/)].some(w => w.length * hp * 0.5 > COL))); };
+      if (b.side) hk.style.fontSize = hp + "px";
+      while (over() && guard++ < 60) {
+        if (hp > (b.side ? 60 : 88)) { hp -= 4; hk.style.fontSize = hp + "px"; }
+        else if (px > 170) { px -= 10; num.style.fontSize = px + "px"; }
+        else break;
+      }
+      void ln;
+    }
+    if (b.side) F.P = window.KIT.sidePhonePrepare(d, PS, checks);
     // layout: line counts, then every text block inside the safe box with the supporting line showing
     pose(F.dur / 2);
     num.style.transform = "scale(1.06)"; // its largest size
@@ -126,6 +157,7 @@
     });
     const els = [...document.querySelectorAll("#fl [data-safe]")].map(el => [el.dataset.safe, el.getBoundingClientRect()]).filter(([, r]) => r.height);
     for (let i = 1; i < els.length; i++) if (els[i][1].top < els[i - 1][1].bottom - 28) checks.push({ level: "error", msg: `The ${els[i][0]} overlaps the ${els[i - 1][0]}: shorten the text` });
+    if (F.P) window.KIT.phoneOverlap("#fl [data-safe]", checks, "text");
     window.frame(0);
     return { fps: 30, duration: F.dur, coverAt: F.dur / 2, checks, starts: [0], coverMode: false,
              sfx: [{ at: 0.02, kind: "hit" }, { at: LINE_IN, kind: "pop" }, { at: F.dur - LINE_OUT, kind: "whoosh" }] };

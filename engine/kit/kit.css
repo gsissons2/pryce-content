@@ -238,3 +238,15 @@ p,h1,h2,span,div{font-kerning:normal}
 .v2.sv .mid .ppanel{padding:44px 40px;flex:none}
 .v2 .sbs .c.ppanel{padding:26px 24px 30px;margin:-26px -24px -30px;color:#0B0B0B}
 .v2 .sbs .c.ppanel .mono{color:#0B0B0B}
+
+/* data.audience: the reader named first, a chip in the hook face (engine/kit/extras.js) */
+.aud{display:inline-flex;align-self:flex-start;align-items:center;flex:none;white-space:nowrap;font-family:"Big Shoulders",Geist,sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.012em;font-size:58px;line-height:1;padding:12px 24px 14px;border-radius:14px;background:#F4F1EA;color:#0B0B0B;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.aud.dark{background:#0B0B0B;color:#F4F1EA;box-shadow:0 10px 30px rgba(11,11,11,.22)}
+.audw{position:absolute;left:72px;top:252px;z-index:92;display:flex}
+/* data.phone: the invented website on a phone beside the words */
+.sph{position:absolute;z-index:6}
+.v2 .hook2.hasaud{gap:24px;padding-top:36px}
+.v2 .hook2 .aud{margin-bottom:-4px}
+.aud.audstat{margin-bottom:-12px}
+.v2 .covcrop.hasaud{margin-top:34px}.v2 .covcrop.hasaud .aud{margin-bottom:20px}
+.v2 .hook2.low.hasaud h1{font-size:92px}

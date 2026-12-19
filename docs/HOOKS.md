@@ -314,9 +314,15 @@ PR body table, per post:
 | Banned openers | First words of the hook and of the first spoken line | `cover.banned_opener`, `hook.banned_opener` |
 | Hook on frame 0 | The first beat has on-screen text | `hook.no_frame0_text` |
 | The ask | The comment word is live, in captions or `data.cta` | `cta.dead_keyword`, `cta.no_ask` |
+| Reader named first | `data.audience`, or the hook's first words | bonus `hook.reader_first` (+3 with `data.audience`, +2 without) |
+| A website on screen | `data.phone` on kinetic, flash and receipt videos | `visual.text_only` |
 | Proof on frame 0, motion in 3 s, opens a question, only us | Not measurable from a spec | The writer's score |
 
 The weekly calibration (engine/calibrate.py) tunes each rule's weight from real results, so a rule that does not predict views loses weight by itself.
+
+## Name the reader first, then check it reads (Graham, 19 Dec 2026)
+
+Graham's best-liked hooks "literally go 'motel owners' or 'tradies' as the first word". So every post sets `data.audience` and the kit shows it as a label before anything else, on frame 0 and on the cover. The hook under it is a full plain sentence with a verb: no shorthand, no number without what it counts. The pre-post check gives a small bonus for it (`hook.reader_first`) and takes 3 points from a kinetic, flash or receipt video with no website on screen (`visual.text_only`). Before a batch is queued it goes through the clarity audit (docs/WRITER.md): a fresh reader sees only what is on screen, what is said and the caption, and anything that is not CLEAR is rewritten.
 
 ## Always
 

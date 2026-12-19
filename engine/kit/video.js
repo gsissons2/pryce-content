@@ -209,14 +209,15 @@
       : `<div class="cks">${(b.show === "end" ? [b.text || ""] : chunkText(b.text || "")).map((w, j) => `<span class="${b.show === "hook" ? "bs" : "is"} ck" data-j="${j}" data-max-lines="2">${esc(w)}</span>`).join("")}</div>`;
     const caps = d.beats.map((b, i) => b.show === "end" && !v2 ? "" :
       `<div class="scap${b.show === "hook" ? " shook" : ""}" data-b="${i}">${tag(b)}${capText(b, i)}</div>`).join("");
-    const html = shell(v2 ? V.barText : LABEL) + caps +
+    const aud = window.KIT.audHTML(d, "light");
+    const html = shell(v2 ? V.barText : LABEL).replace('<div id="v">', `<div id="v"${aud ? ' class="hasaud"' : ""}>`) + (aud ? `<div class="audw">${aud}</div>` : "") + caps +
       `<div id="win" style="position:absolute;left:0;right:0;top:${CAM.winTop}px;height:${CAM.winH}px;overflow:hidden${v2 ? ";perspective:2400px;perspective-origin:50% 42%" : ""}${v2 ? `;-webkit-mask-image:linear-gradient(to bottom,#000 ${CAM.safeMaxY + 60 - CAM.winTop}px,transparent ${CAM.safeMaxY + 200 - CAM.winTop}px)` : ""}">
        <div id="cam" style="position:absolute;left:0;top:0;width:${PW}px;height:${PH}px;transform-origin:0 0">
          <div id="lb" style="position:absolute;left:0;top:0;z-index:1">${window.KIT.phone("phb", d.before.screen, S)}</div>
          <div id="la" style="position:absolute;left:0;top:0;z-index:2${flip ? ";transform:scaleX(-1);visibility:hidden" : ""}">${window.KIT.phone("pha", d.after.screen, S)}</div>
          <div class="wipe" id="wipe"></div>
        </div><div id="tap"><i></i></div></div>` +
-      (v2 ? `<div id="vcover" class="bg-${esc(((d.cover || {}).bg) || "ink")}"><div class="vband"><span class="vpill is it">Website redesign</span><span class="vhook bs" data-max-lines="3">${esc((d.cover || {}).text || (d.beats[0] || {}).text || "")}</span></div><div class="vring"></div></div>` : "") +
+      (v2 ? `<div id="vcover" class="bg-${esc(((d.cover || {}).bg) || "ink")}"><div class="vband">${window.KIT.audHTML(d, ["blue", "paper", "amber"].includes((d.cover || {}).bg) ? "dark" : "light")}<span class="vpill is it">Website redesign</span><span class="vhook bs" data-max-lines="3">${esc((d.cover || {}).text || (d.beats[0] || {}).text || "")}</span></div><div class="vring"></div></div>` : "") +
       (v2 ? `<div id="endpill" class="ep-${V.pill}"><span class="mono">${esc(c.label)}</span><span class="bs">${esc(c.url)}</span></div>${d.strikeText ? `<div id="strike"><i></i><span>${esc(d.strikeText)}</span></div>` : ""}` : "") +
       `<div class="end"${v2 ? ' style="display:none"' : ""}><div style="display:flex;flex-direction:column;gap:28px"><span class="kick mono" style="font-size:30px">${esc(c.kicker)}</span><h2 class="is" data-max-lines="3">${esc(c.headline)}</h2><p class="sub" data-max-lines="2">${esc(c.sub)}</p></div>
          <div class="card"><span class="mono">${esc(c.label)}</span><span class="u bs">${esc(c.url)}</span></div></div></div>` +
@@ -224,6 +225,8 @@
         #v .scap{position:absolute;left:72px;right:72px;top:210px;opacity:0}
         #v .scap span{display:block;font-size:112px;line-height:.98}
         #v .scap.shook span{font-size:132px;line-height:.94}
+        #v.hasaud .scap{top:${v2 ? 356 : 350}px}#v .audw{top:${v2 ? 258 : 252}px}
+        #v #vcover .aud{margin-bottom:-8px}
         ${v2 ? `#v .scap{top:300px}
         #v .scap.shook span{font-size:104px}
         #v #endpill{position:absolute;left:120px;right:120px;top:1130px;z-index:90;opacity:0;background:var(--acc);color:#0B0B0B;border:0;border-radius:26px;padding:30px 36px;display:flex;flex-direction:column;gap:14px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
@@ -573,6 +576,7 @@
     await window.KIT.checkFonts(checks);
     await window.KIT.waitImages(checks);
     await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+    window.KIT.audFit(900);
     TL = { ...built, spec, markIdx: { before: [], after: [] }, v2: (spec.design || 1) >= 2 };
     if (spec.format === "redesign-video") {
       window.KIT.placeMarkers({ phb: spec.data.before.items, pha: spec.data.after.items }, checks);
