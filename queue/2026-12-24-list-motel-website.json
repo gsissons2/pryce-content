@@ -3,6 +3,7 @@
  "format": "list-carousel",
  "funnel": "top",
  "design": 2,
+ "experiment": {"breadth": "niche", "topic": "25-things-motel-website", "hookShape": "list"},
  "schedule": {
   "instagram": "2026-12-24T19:00:00+11:00",
   "tiktok": "2026-12-24T19:30:00+11:00"

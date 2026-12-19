@@ -1,0 +1,155 @@
+{
+ "id": "2026-12-24-tof-why-websites-feel-fast-race",
+ "format": "race-video",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "anyone",
+  "topic": "too-many-steps-to-book",
+  "hookShape": "question"
+ },
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-24T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Ever given up booking a room online? Two websites, same motel, same time of night. Watch which one gets the booking.\n\nOne has six steps and still shows no price at step two. The other shows the price first.\n\nSave this, and count the steps it takes to book or buy on your own website tonight. Follow for more side by sides.\n\n#webdesign #websitedesign #beforeandafter #websitetips #smallbusinessowner"
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "Ever given up booking a room?",
+   "structure": "2 motion toward the payoff",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "6 steps against 1 screen. Same room.",
+   "structure": "1 promise and proof",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Stop asking for 6 steps to book.",
+   "structure": "4 command",
+   "score": 7
+  },
+  {
+   "text": "Your website can book in one tap.",
+   "structure": "5 capability",
+   "score": 6
+  },
+  {
+   "text": "This shows the price before step 1.",
+   "structure": "6 outcome",
+   "score": 6
+  }
+ ],
+ "data": {
+  "audience": "Anyone with a website",
+  "business": "Wattle Creek Motel",
+  "trialReel": true,
+  "before": {
+   "screen": "screens/wattlecreek-before.json"
+  },
+  "after": {
+   "screen": "screens/wattlecreek-after.json"
+  },
+  "clock": "20:30",
+  "labels": {
+   "left": "6 steps to book",
+   "right": "1 screen to book"
+  },
+  "done": {
+   "left": "✕ Gave up",
+   "right": "✓ Booked"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "Ever given up booking a room?",
+    "vo": "[curious] Ever given up booking a room on a website? Time these two.",
+    "left": [
+     {
+      "tap": "engine",
+      "at": 1.9
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "This website has 6 steps.",
+    "vo": "[flat] This website has six steps to book.",
+    "left": [
+     {
+      "tap": "engine-button",
+      "at": 0.5
+     },
+     {
+      "sheet": true,
+      "at": 0.75
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "Step 2, and still no price.",
+    "vo": "[dry] Step two, and still no price. You give up.",
+    "left": [
+     {
+      "lost": true,
+      "at": 1.0
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "This website shows the price first.",
+    "vo": "[upbeat] This website shows the price first. One step books it.",
+    "right": [
+     {
+      "tap": "book",
+      "at": 2.2
+     },
+     {
+      "sheet": true,
+      "at": 2.45
+     }
+    ]
+   },
+   {
+    "focus": "end",
+    "text": "Save this.",
+    "vo": "[warm] Save this, and count the steps on your own website."
+   }
+  ],
+  "sheets": {
+   "left": {
+    "kind": "web",
+    "title": "Step 2 of 6: Select your room",
+    "sub": "Room rates are displayed once you have selected your room type.",
+    "button": "CONTINUE"
+   },
+   "right": {
+    "kind": "booked",
+    "title": "Booking confirmed",
+    "sub": "Queen room · Sat 9 to Mon 11 Jan · $278"
+   }
+  },
+  "lost": {
+   "title": "Gave up",
+   "sub": "Step 2 of 6 · still no price"
+  },
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this.",
+   "sub": "Count the steps to book or buy on your own website."
+  },
+  "clockSec": 4
+ },
+ "published": {}
+}
