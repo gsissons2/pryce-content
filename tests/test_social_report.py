@@ -37,3 +37,12 @@ def test_empty_queue_is_flagged():
 def test_draft_detection():
     assert sr.is_draft({"platform_id": "v_inbox_url~v2.1"})
     assert not sr.is_draft({"platform_id": "7720"})
+
+
+def test_trial_reel_outcome_is_shown():
+    specs = [spec("2026-12-19-b", {"instagram": "2026-12-19T12:30:00+11:00"},
+                  published={"instagram": {"id": "1", "url": "u", "at": "2026-12-19T08:53:00Z", "trial": "refused"}}),
+             spec("2026-12-19-c", {"instagram": "2026-12-19T12:30:00+11:00"},
+                  published={"instagram": {"id": "2", "url": "u", "at": "2026-12-19T08:54:00Z", "trial": "on"}})]
+    text = sr.build(sr.summarise(specs, NOW), {}, {}, [], NOW)
+    assert "b (Trial Reel refused, posted off the grid)" in text and "c (Trial Reel) u" in text

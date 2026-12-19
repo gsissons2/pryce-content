@@ -1,0 +1,91 @@
+{
+ "id": "example-scene-chat-enquiry",
+ "format": "scene-video",
+ "design": 2,
+ "schedule": {},
+ "captions": {
+  "instagram": "B&B owners: your enquiry form works Monday to Friday, 9 to 5. Your guests book at 10:41 on a Friday night.\n\nComment DATES and I’ll send a 2-minute recording of your homepage.\n\n#bnbowner #accommodationmarketing #directbookings",
+  "tiktok": "B&B owners: your enquiry form works 9 to 5. Your guests book at 10:41 on a Friday night. Comment DATES #bnbowner #accommodationmarketing #directbookings",
+  "youtube": {
+   "title": "B&B owners: what an enquiry form costs you on a Friday night",
+   "description": "B&B owners: your enquiry form works Monday to Friday, 9 to 5. Your guests book at 10:41 on a Friday night.\n\nComment DATES and I’ll send a 2-minute recording of your homepage.\n\n#bnbowner #accommodationmarketing #directbookings\n\nprycedigital.com/audit"
+  }
+ },
+ "alt": [],
+ "data": {
+  "scene": "chat",
+  "business": "Thistlewick Homestead",
+  "voice": {
+   "oneTake": true
+  },
+  "chat": {
+   "name": "Thistlewick Homestead",
+   "sub": "Booking enquiry"
+  },
+  "beats": [
+   {
+    "text": "Friday night. An enquiry.",
+    "vo": "[dry] Friday night, ten forty one. An enquiry goes in.",
+    "msgs": [
+     {
+      "time": "Fri 10:41 pm"
+     },
+     {
+      "from": "me",
+      "text": "Hi! Do you have Sat 16 Jan for 2? The Verandah Room if it’s free."
+     }
+    ]
+   },
+   {
+    "text": "She waits.",
+    "vo": "[sigh] She waits. And waits.",
+    "msgs": [
+     {
+      "time": "Sat 8:15 am"
+     },
+     {
+      "from": "me",
+      "text": "Hi again, just checking on Saturday?"
+     },
+     {
+      "seen": "Delivered"
+     }
+    ]
+   },
+   {
+    "text": "Monday: ‘Sorry, just saw this.’",
+    "vo": "[dry] Monday morning: sorry, just saw this.",
+    "msgs": [
+     {
+      "time": "Mon 9:02 am"
+     },
+     {
+      "from": "them",
+      "text": "Hi Sarah, sorry just saw this! We do have the Verandah Room free."
+     }
+    ]
+   },
+   {
+    "text": "She booked Friday night.",
+    "vo": "[flat] She booked on Booking.com. Friday night.",
+    "msgs": [
+     {
+      "from": "me",
+      "text": "Thanks, we booked somewhere else on Friday night."
+     }
+    ]
+   },
+   {
+    "text": "",
+    "vo": "[warm] Want guests booking at ten forty one? Comment DATES."
+   }
+  ],
+  "cta": {
+   "word": "DATES",
+   "kicker": "Want bookings at 10:41 pm?",
+   "sub": "I’ll send a 2-minute recording of your homepage on a phone, and the first thing I’d fix."
+  }
+ },
+ "published": {},
+ "instagramGrid": false
+}

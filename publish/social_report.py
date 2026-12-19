@@ -4,6 +4,7 @@
     python -m publish.social_report --print    # prints instead (local check only, never in Actions)
 
 What it says, from queue/ and the platforms' own numbers:
+- the impressions goal: views so far, pace, verdict, top posts (publish/goal.py, config/goal.json)
 - what went out in the last 24 h, per platform, with links
 - what failed in the last 24 h
 - what is queued for the next 24 h, and the last day the queue covers
@@ -172,10 +173,14 @@ def build(s: dict, totals: dict, followers: dict, notes: list[str], now: datetim
     counts: dict[str, int] = {}
     for r in s["posted"]:
         counts[r["platform"]] = counts.get(r["platform"], 0) + 1
+    lines += s.get("goal") or []  # the impressions goal (publish/goal.py), filled in by main()
     if s["posted"]:
         lines.append("Went out (last 24 h): " + ", ".join(f"{NAMES.get(p, p)} {n}" for p, n in counts.items()))
         for r in s["posted"]:
             tag = " (draft in TikTok inbox)" if is_draft(r["entry"]) else ""
+            trial = r["entry"].get("trial")  # written by publish/instagram.py when the spec asked for a Trial Reel
+            if trial:
+                tag += " (Trial Reel refused, posted off the grid)" if trial == "refused" else " (Trial Reel)"
             url = r["entry"].get("url") or ""
             lines.append(f"- {NAMES.get(r['platform'], r['platform'])}: {r['id'][11:]}{tag} {url}".rstrip())
     else:
@@ -225,6 +230,11 @@ def main(argv: list[str] | None = None) -> int:
     s = summarise(load_queue(ROOT / "queue"), now)
     http = Http(dry_run=False)
     notes: list[str] = []
+    try:  # the 1,000,000 impressions goal; also writes today's snapshot to data/goal-progress.json
+        from . import goal
+        s["goal"] = goal.section(http, load_queue(ROOT / "queue"), now, write=not args.print)
+    except Exception as e:
+        s["goal"] = [f"Goal: numbers unavailable ({type(e).__name__}).", ""]
     try:
         totals, followers = meta_numbers(http, s["week"])
     except Exception as e:  # never let numbers stop the report

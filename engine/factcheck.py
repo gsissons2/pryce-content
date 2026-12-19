@@ -1,4 +1,4 @@
-"""Block unsourced numbers in stat posts.
+"""Block unsourced numbers in stat posts and number flashes (scene-video, data.scene "flash").
 
 Every number written on a stat slide must exist in data/lighthouse-2026.json (allowing the
 usual conversions: ms to seconds, rounding to 0 or 1 decimal) or in the small list of
@@ -40,7 +40,8 @@ def numbers_in(text):
 
 
 def check(spec):
-    if spec.get("format") not in ("stat-carousel", "stat-video"):
+    flash = spec.get("format") == "scene-video" and (spec.get("data") or {}).get("scene") == "flash"
+    if spec.get("format") not in ("stat-carousel", "stat-video") and not flash:
         return []
     checks = []
     if not spec.get("sources"):
@@ -50,7 +51,7 @@ def check(spec):
     def walk(o, key=""):
         if isinstance(o, dict):
             for k, v in o.items():
-                if k in ("type", "secs", "size", "max", "dots", "proof", "ms", "zoom", "mark"): continue
+                if k in ("type", "secs", "size", "max", "dots", "proof", "ms", "zoom", "mark", "share"): continue
                 walk(v, k)
         elif isinstance(o, list):
             for v in o: walk(v, key)
@@ -58,7 +59,8 @@ def check(spec):
             texts.append(o)
         elif isinstance(o, (int, float)) and key == "value":
             texts.append(str(o))
-    walk(spec.get("data", {}))
+    # a number flash is checked on what it shows (data.flash), not on its spoken line or timing fields
+    walk((spec.get("data") or {}).get("flash") or {} if flash else spec.get("data", {}))
     for t in texts:
         for raw, v in numbers_in(t):
             if v in ok or round(v, 1) in ok:

@@ -122,7 +122,9 @@
       const read = 0.3 + words(b.text) / 3.8;
       // design 2: the last line gets 0.45 s of room after it, so the loop never clips the last word
       const tail = v2 && i === d.beats.length - 1 ? 0.3 : 0.04;
-      const voice = vd[i] != null ? vd[i] + tail : (b.vo ? 0.05 + words(b.vo) / 3.4 + tail : 0);
+      // the first line starts after a short lead-in (data.voLead), so autoplay and loops don't eat the first word
+      const lead = i === 0 ? (d.voLead || 0) : 0;
+      const voice = lead + (vd[i] != null ? vd[i] + tail : (b.vo ? 0.05 + words(b.vo) / 3.4 + tail : 0));
       const min = b.show === "end" ? (v2 ? 1.2 : 2.4) : b.show === "hook" ? (v2 ? 1.9 : 1.4) : v2 && b.tap && d.payoff ? 2.3 : 1.0;
       const len = b.secs || Math.max(read, voice, min);
       const r = [t, t + len]; t += len; return r;
@@ -357,7 +359,8 @@
       // if any group can't be found in the speech, or the times would hide a group, spread them all
       const prop = wc.map((_, j) => ka + (kb - ka) * wc.slice(0, j).reduce((x, y) => x + y, 0) / tot);
       const sayAt = TL.sayAt && TL.sayAt[k];
-      let st = sayAt ? sayAt.map((v, j) => j === 0 ? ka : v == null ? null : ka + v) : null;
+      const lead = k === 0 ? (d.voLead || 0) : 0;
+      let st = sayAt ? sayAt.map((v, j) => j === 0 ? ka : v == null ? null : ka + lead + v) : null;
       if (!st || st.length !== cks.length || st.some((v, j) => v == null || (j > 0 && v < st[j - 1] + 0.25)) || st[st.length - 1] > kb - 0.25) st = prop;
       cks.forEach((c, j) => {
         const s0 = st[j], s1 = j === cks.length - 1 ? kb : st[j + 1];

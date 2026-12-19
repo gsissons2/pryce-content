@@ -1,0 +1,56 @@
+{
+ "id": "example-scene-kinetic-welcome",
+ "format": "scene-video",
+ "design": 2,
+ "schedule": {},
+ "captions": {
+  "instagram": "Accommodation owners: stop opening your homepage with ‘Welcome to’. Say what it is, where, and how much.\n\nComment AUDIT and I’ll send a 2-minute recording of yours.\n\n#accommodationmarketing #bnbowner #webdesign",
+  "tiktok": "Accommodation owners: stop opening your homepage with ‘Welcome to’. Say what it is, where, and how much. Comment AUDIT #accommodationmarketing #bnbowner #webdesign",
+  "youtube": {
+   "title": "What to put on a motel or B&B website: skip ‘Welcome to’",
+   "description": "Accommodation owners: stop opening your homepage with ‘Welcome to’. Say what it is, where, and how much.\n\nComment AUDIT and I’ll send a 2-minute recording of yours.\n\n#accommodationmarketing #bnbowner #webdesign\n\nprycedigital.com/audit"
+  }
+ },
+ "alt": [],
+ "data": {
+  "scene": "kinetic",
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "text": "Stop opening with *‘Welcome* to’.",
+    "vo": "[firm] Stop opening your website with 'Welcome to'."
+   },
+   {
+    "big": "1",
+    "text": "One screen. That’s it.",
+    "vo": "[dry] Your guest gives you one screen. That's it."
+   },
+   {
+    "text": "What is it? Where? *How* much?",
+    "vo": "[brisk] So say what it is, where it is, and how much."
+   },
+   {
+    "tag": "Like this",
+    "text": "‘Cabins in Lorne. From $180.’",
+    "vo": "[upbeat] Cabins in Lorne, from a hundred and eighty a night. Done."
+   },
+   {
+    "text": "Then one *Book* button.",
+    "vo": "[warm] Then one button that says book."
+   },
+   {
+    "text": "",
+    "vo": "[warm] Want me to rewrite your first line? Comment AUDIT."
+   }
+  ],
+  "cta": {
+   "word": "AUDIT",
+   "kicker": "Want your first line rewritten?",
+   "sub": "I’ll send a 2-minute recording of your homepage on a phone, and the first line I’d write."
+  }
+ },
+ "published": {},
+ "instagramGrid": false
+}

@@ -1,0 +1,36 @@
+{
+ "id": "example-flash-four-seconds",
+ "format": "scene-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {},
+ "captions": {
+  "instagram": "Nearly 3 in 4 small-business websites took over 4 seconds to show their main content on a phone in Google's lab test.\n\nIs yours one of them? Comment SPEED and I'll time it for you.\n\n#smallbusinessowner #webdesign #australianbusiness #tradiebusiness #accommodationmarketing",
+  "tiktok": "Nearly 3 in 4 small-business websites took over 4 seconds on a phone. Is yours one of them? Comment SPEED #smallbusinessowner #webdesign #australianbusiness",
+  "youtube": {
+   "title": "Why is my website so slow? 3 in 4 small-business sites take over 4 seconds",
+   "description": "We ran Google's lab test on 12,621 Australian small-business websites. 74.3% took over 4 seconds to show their main content on a phone. Free homepage review: prycedigital.com/book"
+  }
+ },
+ "alt": [],
+ "sources": [
+  "Pryce Digital study of 12,621 Australian small-business websites, Google Lighthouse mobile lab test, 2026: 74.3% took over 4 seconds to show their main content (data/lighthouse-2026.json, lcp_gt_4s_pct)"
+ ],
+ "data": {
+  "scene": "flash",
+  "tone": "problem",
+  "bg": "ink",
+  "flash": {
+   "kicker": "We tested 12,621 websites",
+   "hook": "Your website is probably this slow.",
+   "qualifier": "Nearly",
+   "value": "3 in 4",
+   "share": 74.3,
+   "line": "small-business sites took over 4 seconds to load on a phone.",
+   "source": "Pryce Digital study, 12,621 Australian sites, Google's lab test, 2026. Exact figure: 74.3%."
+  },
+  "vo": "[dry] Nearly three in four small-business websites took over four seconds to load on a phone.",
+  "secs": 7
+ },
+ "published": {}
+}

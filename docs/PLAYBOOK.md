@@ -83,8 +83,8 @@ How to get more direct bookings. Is Booking.com worth it for a small motel. Book
 ## The test loop (from the Reel Graham sent, 19 Dec)
 
 1. Find what is beating its own account's average (the swipe file) and what owners search.
-2. Write one idea with three hooks.
-3. Ship the hooks as separate edits, days apart, off the grid (`variantOf`).
+2. Write one idea with five hooks and score them (docs/HOOKS.md, "Write five, ship the best two").
+3. Ship the best two as separate edits, 3 or more days apart, off the grid (`variantOf`).
 4. The weekly review picks the winner. The winner goes on the grid as next week's story video or carousel, and to LinkedIn with a different opener.
 5. Log it. The pre-post check learns from the results.
 
