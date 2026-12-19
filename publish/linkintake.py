@@ -148,11 +148,7 @@ def _location(url: str) -> tuple[int, str]:
                 body += chunk
                 if len(body) > 1_500_000:
                     break
-            text = body.decode("utf-8", "replace")
-            loc = page_target(text, url)
-            title = re.search(r"<title[^>]*>([^<]{0,80})", text)
-            print(f"share page: {len(body)} bytes, title {title.group(1).strip() if title else 'none'!r}, "
-                  f"{len(set(POST_PATH.findall(text)))} post address(es), login form: {'loginForm' in text or '/accounts/login' in text}")
+            loc = page_target(body.decode("utf-8", "replace"), url)
         r.close()
     except requests.RequestException as e:
         raise Declined(f"couldn't open the link ({type(e).__name__})") from None
@@ -403,6 +399,8 @@ def fetch_apify(link: dict, tmp: Path, token: str) -> tuple[dict, Path | None, l
     if not items:
         raise Declined("Apify returned nothing for this link (private or removed post?)")
     meta, video, images = meta_from_apify(items[0], link["platform"])
+    if link.get("shareOnly") and items[0].get("shortCode"):  # now we know which post the share link meant
+        link.update(id=items[0]["shortCode"], url=f"https://www.instagram.com/reel/{items[0]['shortCode']}/")
     if video:
         return meta, _download(video, tmp / "media.mp4", "the video from Apify"), []
     files = [_download(u, tmp / f"image-{k + 1:02d}.jpg", "an image from Apify") for k, u in enumerate(images[:20])]
@@ -415,13 +413,15 @@ def fetch(link: dict, tmp: Path) -> dict:
     """Try the anonymous route, then Instagram's public embed page, then Apify if Graham has added it."""
     reasons = []
     try:
+        if link.get("shareOnly"):
+            raise Declined(link["shareOnly"])
         info, video = fetch_ytdlp(link, tmp)
         if video is None:
             raise Declined(f"{PLATFORM_NAMES[link['platform']]} gave no video for this link (an image post?)")
         return {"provider": "yt-dlp", "meta": meta_from_ytdlp(info, link["platform"]), "video": video, "images": []}
     except Declined as e:
         reasons.append(str(e))
-    if link["platform"] == "instagram":
+    if link["platform"] == "instagram" and not link.get("shareOnly"):
         try:
             meta, video, images = fetch_embed(link, tmp)
             return {"provider": "instagram-embed", "meta": meta, "video": video, "images": images}
@@ -681,11 +681,19 @@ def tell_graham(text: str) -> None:
 # ---------------------------------------------------------------- run
 
 def intake(url: str, note: str, out: Path, media_dir: Path | None, today: str) -> dict:
-    link = resolve(url)
-    name = slug(link, today)
+    try:
+        link = resolve(url)
+    except Declined as e:
+        # An Instagram share link that won't say where it goes can still be handed to Apify, if Graham added it.
+        if not (os.environ.get("APIFY_TOKEN", "").strip() and platform_of(url) == "instagram"
+                and urlsplit(url).path.startswith("/share/")):
+            raise
+        link = {"platform": "instagram", "id": urlsplit(url).path.rstrip("/").split("/")[-1], "kind": "reel",
+                "url": url, "source": url, "shareOnly": str(e)}
     print(f"{PLATFORM_NAMES[link['platform']]} {link['kind']} {link['id']}")
     with tempfile.TemporaryDirectory() as td:
         got = fetch(link, Path(td))
+        name = slug(link, today)
         rec = {"slug": name, "url": link["url"], "sourceUrl": link["source"], "platform": link["platform"],
                "id": link["id"], "kind": link["kind"], "provider": got["provider"], "note": note,
                "fetchedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), **got["meta"]}

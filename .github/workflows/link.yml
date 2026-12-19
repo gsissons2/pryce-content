@@ -1,5 +1,5 @@
 name: Link reader
-run-name: "Link reader: ${{ inputs.url || 'test' }} ${{ inputs.source }}"
+run-name: "Link reader: ${{ inputs.url }} ${{ inputs.source }}"
 
 # Graham sends a link to a public Reel, post, Short or TikTok. This fetches what a logged-out visitor
 # sees, transcribes it, draws low-res contact sheets and opens a "swipe-link" issue a Claude session
@@ -22,8 +22,6 @@ on:
         description: Filled in by the Telegram bot (tg-<message id>-<n>); leave empty
         required: false
         type: string
-  push:            # TEMPORARY, testing only: removed before merge
-    branches: [link-reader]
 
 permissions:
   contents: write   # sheets to the media branch, data/links/*.json to this branch
@@ -33,13 +31,8 @@ jobs:
   read:
     runs-on: ubuntu-latest
     timeout-minutes: 25
-    strategy:      # TEMPORARY, testing only
-      fail-fast: false
-      matrix:
-        url:
-          - https://www.instagram.com/share/GpsPNiCDq
     env:
-      LINK_URL: ${{ inputs.url || matrix.url }}
+      LINK_URL: ${{ inputs.url }}
       LINK_NOTE: ${{ inputs.note }}
       LINK_SOURCE: ${{ inputs.source }}
       WHISPER_MODEL: small
@@ -65,8 +58,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
-          TELEGRAM_BOT_TOKEN: ${{ github.event_name == 'workflow_dispatch' && secrets.TELEGRAM_BOT_TOKEN || '' }}
-          TELEGRAM_CHAT_ID: ${{ github.event_name == 'workflow_dispatch' && secrets.TELEGRAM_CHAT_ID || '' }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python -m publish.linkintake "$LINK_URL" --note "$LINK_NOTE" --source "$LINK_SOURCE" --media-dir _media --issue
       - name: Save the write-up (text only, never the video)
         env:

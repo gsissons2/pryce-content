@@ -18,7 +18,17 @@ Code: `publish/linkintake.py`. Workflow: `.github/workflows/link.yml`. Tests: `t
 | Telegram | Send the bot a message with the link in it. Anything else in the message is kept as a note ("look at the hook"). Several links in one message are read one by one. | "Reading it now" within about 10 minutes (the bot checks its messages every 10 minutes), then, a few minutes later, "Got it: @handle, 66 s. Transcript and frames saved for Claude." or the exact reason it failed. |
 | A Claude chat | Paste the link and ask Claude to read it. | Claude starts the workflow itself (below), waits for it, and reads the issue. |
 
-Links that work: `instagram.com/reel/...`, `/reels/...`, `/p/...`, `instagram.com/share/...`, `tiktok.com/@name/video/...`, `vm.tiktok.com/...`, `youtube.com/shorts/...`, `youtube.com/watch?v=...`, `youtu.be/...`. Only Graham's own chat can start it; every other chat is ignored. A message with a link is not saved as content feedback.
+What worked when this was built (real runs on GitHub, 19 Dec 2026):
+
+| Link | Result |
+|---|---|
+| `instagram.com/reel/...` or `/reels/...` (in the app: three dots, **Copy link**) | Read in full, twice: caption, likes, comments, transcript, sheets. Instagram showed no view count. |
+| `tiktok.com/@name/video/...` | Read in full, twice, including views, shares and saves. |
+| `instagram.com/share/...` (the app's **Share** button) | **Not read.** Instagram answers a logged-out request for a share link with a blank app page that doesn't say which post it is. Use Copy link instead, or switch on the paid fallback below. |
+| `youtube.com/shorts/...`, `youtu.be/...` | **Not read**, twice: YouTube answered GitHub's servers with "Sign in to confirm you're not a bot". It may let some runs through; there is no paid fallback for YouTube. |
+| `vm.tiktok.com/...`, `instagram.com/p/...` | Handled in code and tests, not tried for real yet. |
+ 
+Only Graham's own chat can start it; every other chat is ignored. A message with a link is not saved as content feedback.
 
 ## How a Claude session uses it
 
@@ -78,8 +88,8 @@ The run goes red, a `Link not read` issue gives the reason, and Telegram gets th
 
 | Reason given | What it means | What to do |
 |---|---|---|
-| "asked for a login from GitHub's servers" | The platform shows this post to people at home but not to a logged-out request from a data centre. Instagram does this often, YouTube sometimes. | Try again later once. If it keeps happening for Instagram or TikTok, switch on the paid fallback below. Or save the video and give the file to a Claude session directly. |
-| "asked for a login before showing where this share link goes" | An `instagram.com/share/...` link would not say which post it points to. | In the app: three dots, Copy link, send that link (`instagram.com/reel/...`). |
+| "asked for a login from GitHub's servers" | The platform shows this post to people at home but not to a logged-out request from a data centre. YouTube did this on both test runs; Instagram is known to do it at times. | Try again later once. If it keeps happening for Instagram or TikTok, switch on the paid fallback below. Or save the video and give the file to a Claude session directly. |
+| "didn't say which post this share link points to without a login" | An `instagram.com/share/...` link. Instagram only resolves these inside its app or for a logged-in browser. | In the app: three dots, Copy link, send that link (`instagram.com/reel/...`). With the paid fallback on, share links are handed to it instead. |
 | "said too many requests" | Rate limit. | Wait an hour. |
 | "private, removed or unavailable" | The post isn't public (or is region-locked or age-restricted). | Nothing: private posts are never read. |
 | "live stream or longer than 20 minutes" | Not a short-form post. | Send a shorter clip. |
@@ -91,6 +101,8 @@ Other limits: a carousel that mixes videos and images is read as its first video
 
 If Instagram or TikTok declines the anonymous request, and a repository secret named `APIFY_TOKEN` exists, the reader asks Apify (a paid third-party scraping service) for the same public post instead: actor `apify/instagram-scraper` for Instagram, `clockworks/tiktok-scraper` for TikTok. Without the secret this step is skipped and the failure message says so. YouTube never uses it.
 
-To switch it on: **[Graham]** create an Apify account, copy the API token (Settings, API & Integrations), and add it in GitHub under Settings, Secrets and variables, Actions as `APIFY_TOKEN`. Nothing else changes. Apify's prices and free monthly credit are on apify.com/pricing; each link read is one result.
+To switch it on: **[Graham]** create an Apify account, copy the API token (Settings, API & Integrations), and add it in GitHub under Settings, Secrets and variables, Actions as `APIFY_TOKEN`. Nothing else changes.
+
+Cost (apify.com/pricing and the actor's pricing page, read 19 Dec 2026): the Free plan gives $5 of usage a month, renewing monthly, no card needed. `apify/instagram-scraper` charges $2.70 per 1,000 results on the Free plan, and each link read is one result, so about a quarter of a cent a link: the free $5 covers far more links than Graham will send. The TikTok actor has its own price, shown on its Apify page.
 
 This path was written from Apify's documentation and has not been run with a real token yet. The first real use should be watched.
