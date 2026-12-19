@@ -7,8 +7,8 @@
   "tiktok": "2026-12-24T19:30:00+11:00"
  },
  "captions": {
-  "instagram": "Over 6 in 10 small-business websites fall short of Google’s accessibility mark.\n\nI ran Google’s lab test on 12,621 Australian small-business websites. One part of it checks whether everyone can use the page: text dark enough to read, buttons that say what they do, photos with a description for screen readers, links big enough to tap. 63.1% of sites scored under 90 out of 100 on it, Google’s mark for ‘good’.\n\nThink of the guest who reads your site in the sun, the one with their font size turned up, the one using a screen reader. They book too.\n\nSave this and run the three checks on your own site tonight. Want a second pair of eyes? Free homepage review, link in bio.\n\n#smallbusinessowner #australianbusiness #accommodationmarketing #tradiebusiness #webdesign",
-  "tiktok": "Over 6 in 10 small-business websites fall short of Google’s accessibility mark. Three checks you can do tonight. Save this. #smallbusinessowner #australianbusiness #webdesign"
+  "instagram": "Over 6 in 10 small-business websites are harder to read and use than Google says they should be.\n\nWe ran Google’s test on 12,621 Australian small-business websites. One part of it checks whether every customer can use the page: text dark enough to read, buttons that say what they do, photos described for people who can’t see them, links big enough to tap. 63.1% of websites scored under 90 out of 100, which is Google’s mark for ‘good’.\n\nThink of the guest reading your website in the sun, or the customer with the text size turned up on their phone. They book too.\n\nSave this and run the three checks on your own website tonight. Want a second pair of eyes? Free review of your homepage, link in bio.\n\n#smallbusinessowner #australianbusiness #accommodationmarketing #tradiebusiness #webdesign",
+  "tiktok": "Over 6 in 10 small-business websites are harder to read and use than Google says they should be. Three checks you can do on your own website tonight. Save this. #smallbusinessowner #australianbusiness #webdesign"
  },
  "alt": [
   "From our study. 63%. Over 6 in 10 small-business sites fall short on accessibility: 63.1% of 12,621 sites scored under 90 out of 100 on Google’s accessibility check.",
@@ -22,12 +22,13 @@
   "overall_scores.accessibility: n 12,621, good_pct 36.9 (so 63.1% under 90), needs_improvement_pct 60.7, poor_pct 2.4, data/lighthouse-2026.json"
  ],
  "data": {
-  "hook": "Over 6 in 10 small-business sites fall short on accessibility.",
+  "audience": "Tradies and motel owners",
+  "hook": "6 in 10 websites miss Google’s easy-to-use mark.",
   "footer": "Google’s lab test · 12,621 AU sites · May–Sep 2026",
   "coverKicker": "From our study of 12,621 Australian small-business websites",
   "coverStat": {
    "value": "63%",
-   "label": "Over 6 in 10: 63.1% scored under 90 out of 100 on Google’s accessibility check"
+   "label": "Over 6 in 10: 63.1% scored under 90 out of 100 on Google’s easy-to-use check"
   },
   "cover": {
    "layout": "type",
@@ -36,9 +37,9 @@
   "slides": [
    {
     "type": "statement",
-    "kicker": "What Google’s check looks for",
+    "kicker": "What Google’s test looks for",
     "size": 80,
-    "title": "Can everyone use it?",
+    "title": "Can every customer use it?",
     "facts": [
      {
       "label": "Text",
@@ -50,7 +51,7 @@
      },
      {
       "label": "Photos",
-      "value": "Described for screen readers."
+      "value": "Described for people who can’t see them."
      },
      {
       "label": "Links",
@@ -61,7 +62,7 @@
    },
    {
     "type": "bars",
-    "kicker": "Accessibility score, Google’s lab test",
+    "kicker": "Easy-to-use score on Google’s test",
     "title": "Most fall short.",
     "unit": "%",
     "max": 100,
@@ -84,7 +85,7 @@
    },
    {
     "type": "list",
-    "kicker": "Check yours tonight",
+    "kicker": "Check your website tonight",
     "title": "Three checks.",
     "size": 84,
     "items": [
@@ -101,7 +102,7 @@
       "body": "With your thumb. Do they all go where they say?"
      }
     ],
-    "foot": "A lab check, not a legal audit"
+    "foot": "Quick checks, on your own phone"
    },
    {
     "type": "cta",

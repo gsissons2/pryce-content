@@ -9,15 +9,16 @@
   "youtube": "2026-12-25T18:00:00+11:00"
  },
  "captions": {
-  "instagram": "Electricians: power’s out, someone has your homepage open. How many taps to your number?\n\n#electricalcontractor #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
-  "tiktok": "Electricians: power’s out and your homepage is open. How many taps to your number? #electricalcontractor #tradiebusiness #smallbusinessowner",
+  "instagram": "The power’s out and someone has your website open on their phone. Where is your phone number?\n\nOn a typical electrician’s website it’s at the very bottom of the page. Put a call button at the top. Free review of your homepage: link in bio.\n\n#electricalcontractor #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "tiktok": "Electricians: the power’s out and your website is open on their phone. Where is your phone number? #electricalcontractor #tradiebusiness #smallbusinessowner",
   "youtube": {
-   "title": "Electricians: one website change that gets more calls",
-   "description": "A typical electrician’s homepage with the phone number in the footer, rebuilt with a big call button at the top. Free homepage review: prycedigital.com/book"
+   "title": "Electricians: where is the phone number on your website?",
+   "description": "A typical electrician’s website has the phone number at the very bottom of the page. The rebuilt website has a big call button at the top. Free homepage review: prycedigital.com/book"
   }
  },
  "alt": [],
  "data": {
+  "audience": "Electricians",
   "business": "Coppervane Electrical",
   "before": {
    "screen": "screens/coppervane-before.json"
@@ -29,27 +30,27 @@
   "beats": [
    {
     "show": "hook",
-    "text": "One change. More calls.",
-    "vo": "[direct] Electricians: one change to your website. More calls."
+    "text": "Where is your phone number?",
+    "vo": "[direct] Electricians: on your website, where is your phone number?"
    },
    {
     "show": "before",
     "focus": "header",
-    "tags": "Phone number: in the footer",
-    "text": "Your number’s in the footer.",
-    "vo": "[dry] Your number’s down in the footer."
+    "tags": "Phone number: at the very bottom",
+    "text": "It’s at the very bottom.",
+    "vo": "[dry] On this website, it's at the very bottom of the page."
    },
    {
     "show": "after",
     "focus": "call",
     "tap": "call",
-    "text": "Under their thumb.",
-    "vo": "[upbeat] Put it under their thumb."
+    "text": "Put a call button up top.",
+    "vo": "[upbeat] Put a call button up top, where a customer can tap it."
    },
    {
     "show": "end",
-    "text": "Power out? They call you.",
-    "vo": "[warm] Power out? They call you. Link in bio."
+    "text": "Power out? One tap calls you.",
+    "vo": "[warm] Power out? One tap calls you. Free review in bio."
    }
   ],
   "closeup": {
@@ -58,7 +59,7 @@
   },
   "cover": {
    "bg": "amber",
-   "text": "Electricians: one change to your website. More calls."
+   "text": "Where is the phone number on your website?"
   },
   "transition": "swipe",
   "payoff": {
@@ -67,8 +68,8 @@
    "sub": "calling…"
   },
   "look": {
-   "before": "Before",
-   "after": "After",
+   "before": "A typical electrician’s website",
+   "after": "The same website, rebuilt",
    "bar": "none",
    "barText": "Before / after",
    "pill": "line"

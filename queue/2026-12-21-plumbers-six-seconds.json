@@ -8,33 +8,33 @@
   "youtube": "2026-12-21T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Plumbers: when a pipe bursts this week, how long does your website take to show up on a phone?\n\nThe typical plumber’s site took 6.5 seconds in Google’s lab test. Comment SPEED and I’ll time yours.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "instagram": "When a pipe bursts this week, how long does your website take to open on a customer’s phone?\n\nWe timed 147 Australian plumbers’ websites with Google’s speed test. The typical one took 6.5 seconds to show its main content on a phone. Comment SPEED and I’ll send you a free 2-minute video of your website loading on a phone.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
   "youtube": {
-   "title": "Why is my plumbing website so slow? The typical one takes 6 s",
-   "description": "We ran Google’s lab test on 147 Australian plumbers’ websites. The typical one took 6.5 seconds to show its main content on a phone. Comment SPEED and I’ll time yours, or visit prycedigital.com/audit"
+   "title": "Plumbers: the typical plumber’s website takes 6 seconds to open",
+   "description": "We timed 147 Australian plumbers’ websites with Google’s lab test. The typical one took 6.5 seconds to show its main content on a phone. Comment SPEED and I’ll send you a free 2-minute video of your website loading on a phone, or visit prycedigital.com/audit"
   }
  },
  "hooks": [
   {
-   "text": "Plumbers: burst pipe. Your website takes 6 seconds.",
+   "text": "Burst-pipe callers wait 6 seconds for your website.",
    "score": 8,
    "picked": true
   },
   {
-   "text": "Plumbers: one real website took 13 seconds. Time yours.",
+   "text": "One real plumber’s website took 13 seconds to open.",
    "score": 7,
    "runnerUp": true
   },
   {
-   "text": "Plumbers: 147 websites tested. The typical one: 6.5 seconds.",
+   "text": "We timed 147 plumbers’ websites. The typical one took 6.5 seconds.",
    "score": 7
   },
   {
-   "text": "Your website can load before they hit back.",
+   "text": "Your website can open before the customer gives up.",
    "score": 5
   },
   {
-   "text": "Stop losing the Christmas call-out to a faster site.",
+   "text": "Stop losing the Christmas call-out to a faster website.",
    "score": 5
   }
  ],
@@ -43,19 +43,24 @@
   "Pryce Digital study of 12,621 Australian small-business websites, Google Lighthouse mobile lab test, 2026 (data/lighthouse-2026.json): the median time to show the main content across the 147 plumbers’ sites was 6.5 seconds (by_industry_min_n80, Plumber, median_lcp_ms 6463)"
  ],
  "data": {
+  "audience": "Plumbers",
+  "phone": {
+   "screen": "southgate-before",
+   "side": "right"
+  },
   "scene": "flash",
   "tone": "problem",
   "bg": "ink",
   "secs": 7,
   "flash": {
-   "kicker": "We tested 147 plumbers’ websites",
-   "hook": "Plumbers: burst pipe. Your website takes 6 seconds.",
+   "kicker": "We timed 147 plumbers’ websites",
+   "hook": "Burst-pipe callers wait 6 seconds for your website.",
    "qualifier": "Over",
-   "value": "6 s",
-   "line": "is what the typical plumber’s website took to show up on a phone.",
-   "source": "Pryce Digital study, 147 Australian plumbers’ sites, Google’s lab test, 2026. Median: 6.5 seconds."
+   "value": "6 sec",
+   "line": "is how long the typical plumber’s website took to open on a phone.",
+   "source": "Pryce Digital study, 147 Australian plumbers’ websites, Google’s lab test, 2026. Middle result: 6.5 seconds."
   },
-  "vo": "[dry] Plumbers: the typical website took over six seconds to show up on a phone.",
+  "vo": "[dry] Plumbers: the typical plumber's website took over six seconds to open on a phone.",
   "trialReel": true
  },
  "published": {}

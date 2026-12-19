@@ -20,13 +20,14 @@
   "Can someone book your New Year’s tonight? Comment DATES and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free."
  ],
  "data": {
+  "audience": "Holiday apartment owners",
   "business": "Gullhaven Apartments",
   "post": "30",
   "banner": false,
   "bannerSub": "For holiday apartment owners",
   "footLabel": "Website redesign",
-  "hook": "Apartments: New Year’s guests can’t book online.",
-  "hookSub": "They’d have to ring the office. At 9 pm, they book Booking.com instead.",
+  "hook": "New Year’s guests can’t book on your website tonight.",
+  "hookSub": "This homepage says to ring the office. At 9 pm, they book on Booking.com instead.",
   "before": {
    "screen": "screens/gullhaven-before.json",
    "title": "Call us. Weekdays.",
@@ -67,7 +68,7 @@
    "stat": "New Year’s: book online",
    "items": [
     {
-     "title": "What’s still free",
+     "title": "What’s still available",
      "body": "New Year’s, said on the first photo.",
      "mark": "nye",
      "anchor": {
@@ -118,17 +119,17 @@
     },
     {
      "label": "Booking.com",
-     "note": "Keeps about $153 of a $1,020 stay",
+     "note": "Takes the booking, keeps about $153 of $1,020",
      "value": "Now"
     },
     {
      "label": "Your site, redesigned",
-     "note": "Free dates and the price, booked direct",
+     "note": "Available dates and the price, booked direct",
      "value": "Now",
      "good": true
     }
    ],
-   "foot": "About 15% commission on a 3-night, $1,020 stay is $153."
+   "foot": "Booking.com keeps about 15%: $153 of a 3-night, $1,020 stay."
   },
   "cta": {
    "dm": true,

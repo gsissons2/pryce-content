@@ -20,13 +20,14 @@
   "Who stays with you that your homepage ignores? Comment AUDIT and I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English."
  ],
  "data": {
+  "audience": "Motel owners",
   "business": "Reedmoor Motor Inn",
   "post": "27",
   "banner": false,
   "bannerSub": "For motel owners",
   "footLabel": "Website redesign",
-  "hook": "Motels: ‘ample parking’ won’t book the boat crowd.",
-  "hookSub": "Guests towing a boat need to know the trailer fits. This homepage says ‘ample’.",
+  "hook": "‘Ample parking’ won’t book your guest with a boat.",
+  "hookSub": "Guests towing a boat need to know the trailer fits. This homepage only says ‘ample’.",
   "before": {
    "screen": "screens/reedmoor-before.json",
    "title": "Ample for what?",
@@ -51,7 +52,7 @@
      }
     },
     {
-     "title": "Book Now, no boat",
+     "title": "Book Now, no boat bay",
      "body": "No trailer bay to pick, so they ring first.",
      "mark": "book",
      "anchor": {
@@ -85,7 +86,7 @@
      }
     },
     {
-     "title": "Books room and bay",
+     "title": "Books room and boat bay",
      "body": "The trailer bay is held with the room.",
      "mark": "book",
      "anchor": {
@@ -119,7 +120,7 @@
     },
     {
      "label": "Booking.com",
-     "note": "Keeps about $74 of a $495 stay",
+     "note": "Takes the booking, keeps about $74 of $495",
      "value": "Them"
     },
     {
@@ -129,7 +130,7 @@
      "good": true
     }
    ],
-   "foot": "About 15% commission on a 3-night, $495 stay is $74."
+   "foot": "Booking.com keeps about 15%: $74 of a 3-night, $495 stay."
   },
   "cta": {
    "dm": true,

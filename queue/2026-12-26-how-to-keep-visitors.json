@@ -8,7 +8,7 @@
  },
  "captions": {
   "instagram": "How to keep people on your website longer. Three changes to your homepage.\n\n1. Say what you do first. Your first line answers what, where and how much. Not “Welcome to”.\n2. Give one next step. One clear button: Book, Call or Get a quote. Not five.\n3. Stop the page jumping. Pop-ups and banners that push the page around make people leave. Over 1 in 5 small-business sites we tested jump while they load.\n\nThen read your homepage on your phone like a stranger would.\n\nSave this. Want a second pair of eyes? Comment AUDIT and I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English.\n\n#smallbusinessowner #australianbusiness #tradiebusiness #accommodationmarketing #webdesign",
-  "tiktok": "How to keep people on your website longer. Say what you do first, give one next step, stop the page jumping. Comment AUDIT. #smallbusinessowner #australianbusiness #webdesign"
+  "tiktok": "How to keep people on your website longer: say what you do first, give one clear button, stop the page jumping. Comment AUDIT and I’ll send you a free review of your homepage. #smallbusinessowner #australianbusiness #webdesign"
  },
  "alt": [
   "How to, in plain English. How to keep people on your website longer. 3 changes to your homepage. Over 1 in 5 of 12,621 small-business sites we tested jump around while they load.",
@@ -21,12 +21,13 @@
   "core_web_vitals.lab.cls.pass_le_0_1_pct 78.2 (so 21.8% shift more than Google’s ‘good’ limit), data/lighthouse-2026.json"
  ],
  "data": {
+  "audience": "Tradies and motel owners",
   "hook": "How to keep people on your site longer.",
   "footer": "Google’s lab test · 12,621 AU sites · May–Sep 2026",
   "coverKicker": "How to, in plain English",
   "coverStat": {
    "value": "3",
-   "label": "changes to your homepage. Over 1 in 5 of the 12,621 sites we tested jump around while they load."
+   "label": "changes to your homepage. On over 1 in 5 of the 12,621 websites we tested, the page jumps around while it loads."
   },
   "cover": {
    "layout": "number",

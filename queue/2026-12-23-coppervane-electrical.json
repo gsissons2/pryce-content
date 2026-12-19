@@ -8,7 +8,7 @@
   "tiktok": "2026-12-23T19:30:00+11:00"
  },
  "captions": {
-  "instagram": "Electricians: “Powering your future” doesn’t get the call when the power’s out.\n\nSomeone with a tripped safety switch and a fridge full of Christmas food wants one thing from your homepage: your number, now. A typical sparky’s homepage gives them a stock light bulb, “Powering your future”, a Learn More button and a quote form. The number is down in the footer. So they call the next electrician in the results.\n\nThe redesign opens with “Power out? We pick up.”, says you’re on call today, and puts a big call button under the thumb. Your real switchboards sit underneath.\n\nWhere’s your number on a phone? Comment AUDIT and I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English.\n\n#electricalcontractor #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "instagram": "Electricians: “Powering your future” doesn’t get the call when the power’s out.\n\nSomeone with a tripped safety switch and a fridge full of Christmas food wants one thing from your homepage: your number, now. A typical sparky’s homepage gives them a stock light bulb, “Powering your future”, a Learn More button and a quote form. The number is down at the very bottom of the page. So they call the next electrician in the results.\n\nThe redesign opens with “Power out? We pick up.”, says you’re on call today, and puts a big call button where a thumb can tap it. Your real switchboards sit underneath.\n\nWhere’s your number on a phone? Comment AUDIT and I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English.\n\n#electricalcontractor #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
   "tiktok": "Electricians: “Powering your future” doesn’t get the call when the power’s out. Put the number up top. Comment AUDIT for a free homepage review. #electricalcontractor #tradiebusiness #smallbusinessowner"
  },
  "alt": [
@@ -20,17 +20,18 @@
   "Where’s your number on a phone? Comment AUDIT and I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English."
  ],
  "data": {
+  "audience": "Electricians",
   "business": "Coppervane Electrical",
   "post": "28",
   "banner": false,
   "bannerSub": "For electricians",
   "footLabel": "Website redesign",
-  "hook": "Electricians: power’s out. Your number’s in the footer.",
-  "hookSub": "Electricians: they want a number. This homepage opens on a stock light bulb.",
+  "hook": "Power’s out and your phone number is hidden.",
+  "hookSub": "They want a phone number. This homepage opens on a stock photo of a light bulb.",
   "before": {
    "screen": "screens/coppervane-before.json",
-   "title": "Lovely bulb. Number?",
-   "stat": "Phone number: in the footer",
+   "title": "Nice bulb. Where’s the number?",
+   "stat": "Phone number: bottom of the page",
    "items": [
     {
      "title": "A stock light bulb",
@@ -43,7 +44,7 @@
     },
     {
      "title": "No number up top",
-     "body": "Logo, menu, and the number’s in the footer.",
+     "body": "Logo, menu, and the number is at the very bottom.",
      "mark": "header",
      "anchor": {
       "x": 0.95,
@@ -64,7 +65,7 @@
   "after": {
    "screen": "screens/coppervane-after.json",
    "title": "Call, now.",
-   "stat": "Phone number: under the thumb",
+   "stat": "Phone number: top of the page",
    "items": [
     {
      "title": "Says you’ll answer",
@@ -77,7 +78,7 @@
     },
     {
      "title": "One big call button",
-     "body": "The number, right where the thumb is.",
+     "body": "The number, where a thumb can tap it.",
      "mark": "call",
      "anchor": {
       "x": 1.0,
@@ -114,7 +115,7 @@
     {
      "label": "Your site, now",
      "note": "A stock bulb and a quote form",
-     "value": "Next result"
+     "value": "Someone else"
     },
     {
      "label": "Your site, redesigned",

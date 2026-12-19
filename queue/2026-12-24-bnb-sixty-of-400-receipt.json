@@ -8,34 +8,34 @@
   "youtube": "2026-12-24T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "B&B owners: what does a $400 weekend pay you when your website’s form sends the guest to Booking.com?\n\n15% of $400 is $60. Comment DATES and I’ll count the taps on your booking page.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "instagram": "What does a $400 weekend pay you when the guest books on Booking.com instead of on your own website?\n\nBooking.com keeps about 15%, which is $60, and you bank $340. Comment DATES and I’ll send you a free 2-minute video of your website on a phone, and the first thing I’d fix.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
   "youtube": {
-   "title": "Booking.com commission Australia: your $400 weekend, itemised",
-   "description": "B&B owners: 2 nights at $200 is $400. At around 15% commission, $60 goes to Booking.com and you bank $340. Booked on your own site, the $60 stays (less card fees). Comment DATES for a free 2-minute recording of your booking page, or visit prycedigital.com/audit"
+   "title": "B&B owners: what Booking.com keeps of a $400 weekend",
+   "description": "B&B owners: 2 nights at $200 is $400. Booking.com keeps about 15%, which is $60, and you bank $340. When the guest books on your own website, the $60 stays with you (less card fees). Comment DATES for a free 2-minute video of your website on a phone, or visit prycedigital.com/audit"
   }
  },
  "variantOf": "2026-12-20-bnb-five-taps-walk",
  "hooks": [
   {
-   "text": "B&B owners: $60 of your $400 weekend is gone.",
+   "text": "Booking.com kept $60 of this $400 weekend.",
    "score": 8,
    "picked": true
   },
   {
-   "text": "2 nights, $400. You bank $340.",
+   "text": "You bank $340 of a $400 weekend.",
    "score": 7,
    "runnerUp": true
   },
   {
-   "text": "Stop paying $60 for a guest you already had.",
+   "text": "Stop paying $60 for a guest who already found you.",
    "score": 7
   },
   {
-   "text": "Your website can bank the full $400.",
+   "text": "A booking on your own website banks the full $400.",
    "score": 6
   },
   {
-   "text": "An enquiry form is a $60 detour.",
+   "text": "An enquiry form sends the guest, and $60, to Booking.com.",
    "score": 6
   }
  ],
@@ -46,6 +46,12 @@
   "Card fees apply to direct bookings and are not included"
  ],
  "data": {
+  "audience": "B&B owners",
+  "phone": {
+   "screen": "thistlewick-before",
+   "side": "right",
+   "focus": "form"
+  },
   "scene": "receipt",
   "voice": {
    "oneTake": true
@@ -56,8 +62,8 @@
   },
   "beats": [
    {
-    "text": "$60 of your $400 weekend. Gone.",
-    "vo": "[dry] B&B owners: your website. Sixty of your four hundred dollar weekend. Gone.",
+    "text": "Booking.com kept $60 of this weekend.",
+    "vo": "[dry] B&B owners: is your website losing weekend bookings? Booking.com kept sixty dollars of this weekend.",
     "lines": [
      {
       "head": "BOOKED ON BOOKING.COM"
@@ -67,15 +73,15 @@
       "r": "$400.00"
      },
      {
-      "l": "Commission 15%",
+      "l": "Booking.com fee, 15%",
       "r": "-$60.00",
       "red": true
      }
     ]
    },
    {
-    "text": "Your form made them wait.",
-    "vo": "[flat] Your form made them wait.",
+    "text": "You bank $340, not $400.",
+    "vo": "[flat] You bank three hundred and forty dollars, not four hundred.",
     "lines": [
      {
       "rule": true
@@ -88,14 +94,18 @@
     ]
    },
    {
-    "text": "A Book button keeps it.",
-    "vo": "[upbeat] A Book button on your site keeps it.",
+    "text": "Your own website keeps the $60.",
+    "phone": {
+     "screen": "thistlewick-after",
+     "focus": "booking"
+    },
+    "vo": "[upbeat] A booking on your own website keeps the sixty dollars.",
     "lines": [
      {
       "rule": true
      },
      {
-      "l": "Booked direct",
+      "l": "Booked on your website",
       "r": "+$60.00",
       "big": true
      }
@@ -103,13 +113,13 @@
    },
    {
     "text": "",
-    "vo": "[warm] Want your taps counted? Comment DATES."
+    "vo": "[warm] Comment DATES and I'll send a free video check."
    }
   ],
   "cta": {
    "word": "DATES",
-   "kicker": "Form, or Book button?",
-   "sub": "I’ll send a 2-minute recording of your booking page on a phone, with the taps counted."
+   "kicker": "Can guests book on your own website?",
+   "sub": "Comment DATES and I’ll send you a free 2-minute video of your website on a phone, and the first thing I’d fix."
   },
   "trialReel": true
  },

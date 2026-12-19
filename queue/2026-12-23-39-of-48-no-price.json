@@ -8,25 +8,25 @@
   "youtube": "2026-12-23T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Accommodation owners: if you handed your phone to a mate, could they find your price?\n\nOn 9 Dec I opened 48 independent Gippsland homepages. 39 showed no price. Comment AUDIT for a free homepage review.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "instagram": "If you handed your phone to a mate with your website open, could they find your nightly price?\n\nOn 9 December we opened 48 independent Gippsland accommodation websites. 39 showed no price on the homepage. Comment AUDIT and I’ll send you the link for a free review of your homepage: what to fix first, in plain English.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
   "youtube": {
-   "title": "What to put on a motel or B&B website: 39 of 48 skip this",
-   "description": "Accommodation owners: on 9 Dec 2026 I opened 48 independent Gippsland accommodation homepages. 39 showed no price. One step for tonight: hand your phone to a mate and ask them to find your nightly price. Free homepage review: comment AUDIT, or visit prycedigital.com/audit"
+   "title": "Motel and B&B owners: 39 of 48 websites showed no price",
+   "description": "Accommodation owners: on 9 Dec 2026 we opened 48 independent Gippsland accommodation websites. 39 showed no price on the homepage. One step for tonight: open your website on your phone, hand it to a mate and ask them to find your nightly price. Comment AUDIT for a free review of your homepage, or visit prycedigital.com/audit"
   }
  },
  "hooks": [
   {
-   "text": "Accommodation owners: 39 of 48 homepages show no price.",
+   "text": "39 of 48 accommodation websites showed no price.",
    "score": 8,
    "picked": true
   },
   {
-   "text": "Owners: can a mate find your price?",
+   "text": "Can a mate find the price on your website?",
    "score": 7,
    "runnerUp": true
   },
   {
-   "text": "School holidays: guests compare prices. 39 sites show none.",
+   "text": "Guests compare prices. 39 of 48 websites showed none.",
    "score": 7
   },
   {
@@ -34,7 +34,7 @@
    "score": 6
   },
   {
-   "text": "Stop hiding your nightly rate behind ‘Enquire’.",
+   "text": "Stop hiding your nightly price behind an ‘Enquire’ button.",
    "score": 6
   }
  ],
@@ -43,6 +43,11 @@
   "Pryce Digital check of independent Gippsland accommodation homepages listed on the regional tourism board’s site, each opened once on 9 Dec 2026, chains left out (assets/proof/scan-gippsland/result.json): 39 of 48 homepages showed no price (n_all, all_no_price)"
  ],
  "data": {
+  "audience": "Accommodation owners",
+  "phone": {
+   "screen": "kelpwater-before",
+   "side": "right"
+  },
   "scene": "kinetic",
   "voice": {
    "oneTake": true
@@ -50,36 +55,40 @@
   "beats": [
    {
     "big": "39",
-    "tag": "Gippsland stays · checked 9 Dec",
+    "tag": "Accommodation websites, checked 9 December",
     "bg": "ink",
-    "text": "of 48 homepages. No *price.*",
-    "vo": "[firm] Accommodation owners: thirty-nine of forty-eight homepages. No price."
+    "text": "of 48 websites showed no *price*.",
+    "vo": "[firm] Accommodation owners: is there a price on your website? Thirty-nine of forty-eight accommodation websites showed no price."
    },
    {
     "bg": "amber",
-    "text": "Guests compare *tonight*.",
-    "vo": "[dry] School holidays. Guests compare tonight."
+    "text": "Guests compare *prices* before they book.",
+    "vo": "[dry] School holiday guests compare prices before they book."
    },
    {
     "bg": "blue",
     "tag": "Do this tonight",
-    "text": "Hand your phone to a *mate*.",
-    "vo": "[brisk] Hand your phone to a mate."
+    "text": "Hand a mate your *phone*.",
+    "vo": "[brisk] Tonight, hand a mate your phone with your website open."
    },
    {
     "bg": "paper",
     "text": "Can they find your *price*?",
+    "phone": {
+     "screen": "kelpwater-after",
+     "focus": "rates"
+    },
     "vo": "[curious] Can they find your price?"
    },
    {
     "text": "",
-    "vo": "[warm] They can't? Comment AUDIT."
+    "vo": "[warm] If not, comment AUDIT for a free homepage review."
    }
   ],
   "cta": {
    "word": "AUDIT",
    "kicker": "Can a mate find your price?",
-   "sub": "I’ll send the link for a free homepage review: your site on a phone, and what to fix first."
+   "sub": "Comment AUDIT and I’ll send you the link for a free review of your homepage: what to fix first, in plain English."
   },
   "trialReel": true
  },

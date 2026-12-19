@@ -7,34 +7,35 @@
   "instagram": "2026-12-23T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Roofers: a storm lifts tiles this week. Can a customer tap the phone number on your website?\n\nComment ROOF and I’ll record yours on a phone.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign"
+  "instagram": "A storm lifts tiles this week. When a customer taps the phone number on your website, does it ring you?\n\nOn a typical roofer’s website the number can’t be tapped, so the customer ends up on a quote form with a reply the next business day. Comment ROOF and I’ll send you a free 2-minute video of your website on a phone, with the taps counted.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign"
  },
  "hooks": [
   {
-   "text": "Roofers: tiles off. Your website: 3 taps, no call.",
+   "text": "The phone number on this roofer’s website can’t be tapped.",
    "score": 8,
    "picked": true
   },
   {
-   "text": "Roofers: can a customer tap your phone number?",
+   "text": "Tap the phone number on your website. Does it ring?",
    "score": 7,
    "runnerUp": true
   },
   {
-   "text": "Your website can ring you in 1 tap.",
+   "text": "One tap on your website can ring you.",
    "score": 7
   },
   {
-   "text": "Storm season: your quote form replies next business day.",
+   "text": "In storm season, this quote form replies next business day.",
    "score": 6
   },
   {
-   "text": "Stop hiding your number in the header.",
+   "text": "Stop making storm customers fill in a quote form.",
    "score": 6
   }
  ],
  "alt": [],
  "data": {
+  "audience": "Roofers",
   "mode": "walk",
   "business": "Tarrowby Roofing",
   "before": {
@@ -45,8 +46,8 @@
   },
   "clock": "18:20",
   "labels": {
-   "left": "The usual website",
-   "right": "Our redesign"
+   "left": "A typical roofer’s website",
+   "right": "The same roofer, rebuilt"
   },
   "done": {
    "left": "✕ Rang the next roofer",
@@ -58,8 +59,8 @@
   "beats": [
    {
     "focus": "both",
-    "text": "Tiles off. 3 taps, no call.",
-    "vo": "[dry] Roofers: tiles off in the storm. Your website: three taps, no call.",
+    "text": "This phone number can’t be tapped.",
+    "vo": "[dry] Roofers: does one tap on your website ring you? This phone number can't be tapped.",
     "left": [
      {
       "tap": "header",
@@ -69,8 +70,8 @@
    },
    {
     "focus": "left-big",
-    "text": "The number won’t tap.",
-    "vo": "[flat] The number won't tap. So: free quote.",
+    "text": "The customer taps the quote button.",
+    "vo": "[flat] The number won't ring, so the customer taps the quote button.",
     "left": [
      {
       "tap": "header",
@@ -88,8 +89,8 @@
    },
    {
     "focus": "left-big",
-    "text": "Three taps. Next business day.",
-    "vo": "[dry] Three taps. A reply... next business day.",
+    "text": "The reply comes next business day.",
+    "vo": "[dry] The reply comes the next business day.",
     "left": [
      {
       "lost": true,
@@ -99,8 +100,8 @@
    },
    {
     "focus": "right-big",
-    "text": "One tap. You pick up.",
-    "vo": "[upbeat] Our redesign: one tap. You pick up.",
+    "text": "One tap rings you.",
+    "vo": "[upbeat] On the rebuilt website, one tap rings you.",
     "right": [
      {
       "tap": "call",
@@ -115,7 +116,7 @@
    {
     "focus": "end",
     "text": "Comment ROOF.",
-    "vo": "[warm] Count yours tonight. Comment ROOF."
+    "vo": "[warm] Does your number ring? Comment ROOF for a free check."
    }
   ],
   "sheets": {
@@ -137,8 +138,8 @@
   },
   "cta": {
    "word": "ROOF",
-   "kicker": "How many taps is yours?",
-   "sub": "Tonight: open your site on a phone and tap your own number. Or I’ll record it, with the taps counted."
+   "kicker": "Does your number ring when tapped?",
+   "sub": "Comment ROOF and I’ll send you a free 2-minute video of your website on a phone, with the taps counted."
   },
   "trialReel": true
  },

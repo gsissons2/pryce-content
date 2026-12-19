@@ -9,35 +9,35 @@
   "tiktok": "2026-12-24T12:45:00+11:00"
  },
  "captions": {
-  "instagram": "Park owners: when a guest asks ‘can the dog come?’ at 9 pm, what does your website say?\n\n16 of the 33 Gippsland park homepages I opened never mention dogs. Comment DOGS and I’ll record yours.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
-  "tiktok": "Park owners: same dog, two websites. One says phone the office. One says dogs welcome and takes the $380. Which is yours? Comment DOGS #holidayparkowner #caravanparkowner #webdesign",
+  "instagram": "When a guest wonders ‘can the dog come?’ at 9 pm, what does your website tell them?\n\nWe opened 33 independent Gippsland caravan park websites. 16 never mention dogs on the homepage. Comment DOGS and I’ll send you a free 2-minute video of your website on a phone, and the first thing I’d fix.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "tiktok": "Park owners: same guest, same dog, two park websites. One says phone the office. One says dogs welcome and takes the $380 booking. Which is yours? Comment DOGS for a free video check of your website. #holidayparkowner #caravanparkowner #webdesign",
   "youtube": {
-   "title": "How to get more direct bookings: answer the dog question",
-   "description": "Cabin and caravan park owners: 16 of the 33 independent Gippsland park homepages I opened on 9 Dec 2026 never mention dogs or pets. Same guest, same dog, two typical park websites: one says phone the office, one says dogs welcome and takes the booking. One step for tonight: put ‘Dogs welcome’ in your first line. Comment DOGS for a free 2-minute recording, or visit prycedigital.com/audit"
+   "title": "Park owners: does your website say dogs are welcome?",
+   "description": "Cabin and caravan park owners: 16 of the 33 independent Gippsland park websites we opened on 9 Dec 2026 never mention dogs or pets on the homepage. Same guest, same dog, two typical park websites: one says phone the office, one says dogs welcome and takes the booking. One step for tonight: put ‘Dogs welcome’ in the first line of your homepage. Comment DOGS for a free 2-minute video of your website on a phone, or visit prycedigital.com/audit"
   }
  },
  "hooks": [
   {
-   "text": "Park owners: the dog question just cost you $380.",
+   "text": "This website never mentions dogs, and loses a $380 booking.",
    "score": 9,
    "picked": true
   },
   {
-   "text": "Same dog, two park websites. One takes the $380.",
+   "text": "Same dog, two park websites. One takes the $380 booking.",
    "score": 7,
    "runnerUp": true
   },
   {
-   "text": "Your homepage can say ‘dogs welcome’ in 1 line.",
+   "text": "One line on your homepage can say ‘dogs welcome’.",
    "score": 7
   },
   {
-   "text": "Stop making dog owners ring the office.",
+   "text": "Stop making dog owners ring the office to ask.",
    "score": 7
   },
   {
-   "text": "Summer holidays: half your guests travel with a dog.",
-   "score": 4
+   "text": "Does your website say whether the dog can come?",
+   "score": 6
   }
  ],
  "alt": [],
@@ -46,6 +46,7 @@
   "The sum: 2 nights at $190 is $380 (a typical rate, not a claim about a real park)"
  ],
  "data": {
+  "audience": "Caravan park owners",
   "business": "Tidewhistle Cabins",
   "before": {
    "screen": "screens/tidewhistle-before.json"
@@ -56,8 +57,8 @@
   "clock": "21:15",
   "clockSec": 4,
   "labels": {
-   "left": "No word on dogs",
-   "right": "Dogs welcome"
+   "left": "No mention of dogs",
+   "right": "Says dogs welcome"
   },
   "done": {
    "left": "✕ Booked elsewhere",
@@ -69,8 +70,8 @@
   "beats": [
    {
     "focus": "both",
-    "text": "The dog question. $380 gone.",
-    "vo": "[urgent] Park owners: your website. The dog question. Three eighty gone.",
+    "text": "This park website never mentions dogs.",
+    "vo": "[urgent] Park owners: does your website say dogs are welcome? This park website never mentions dogs.",
     "left": [
      {
       "tap": "engine",
@@ -86,8 +87,8 @@
    },
    {
     "focus": "left-big",
-    "text": "Phone the office. At nine.",
-    "vo": "[dry] This one says: phone the office. At nine at night.",
+    "text": "This one says phone the office.",
+    "vo": "[dry] This one says: phone the office, nine to five.",
     "left": [
      {
       "sheet": true,
@@ -107,13 +108,13 @@
    },
    {
     "focus": "right-big",
-    "text": "Dogs welcome. Booked.",
-    "vo": "[upbeat] This one says dogs welcome. Booked."
+    "text": "This one says dogs welcome.",
+    "vo": "[upbeat] This one says dogs welcome, so they book."
    },
    {
     "focus": "left-big",
-    "text": "Three eighty, down the road.",
-    "vo": "[flat] Three eighty, gone down the road.",
+    "text": "The booking goes to another park.",
+    "vo": "[flat] So the three hundred and eighty dollar booking goes to another park.",
     "left": [
      {
       "lost": true,
@@ -124,7 +125,7 @@
    {
     "focus": "end",
     "text": "Comment DOGS.",
-    "vo": "[warm] What does yours say? Comment DOGS."
+    "vo": "[warm] What does yours say? Comment DOGS for a free check."
    }
   ],
   "sheets": {
@@ -142,12 +143,12 @@
   },
   "lost": {
    "title": "Booked somewhere else",
-   "sub": "2 nights · $380 · the park that says yes"
+   "sub": "2 nights · $380 · at a park that says dogs welcome"
   },
   "cta": {
    "word": "DOGS",
-   "kicker": "What does yours say about dogs?",
-   "sub": "Tonight: put ‘Dogs welcome’ in your first line. Or I’ll send a 2-minute recording of yours on a phone."
+   "kicker": "What does your website say about dogs?",
+   "sub": "Comment DOGS and I’ll send you a free 2-minute video of your website on a phone, and the first thing I’d fix."
   },
   "trialReel": true
  },

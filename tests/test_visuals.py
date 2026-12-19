@@ -178,7 +178,7 @@ def test_pack_race_story_and_carousels_say_where_the_pictures_are():
     w = clarity.shown(walk)
     assert w[0] == "MOTEL OWNERS:" and "[a tap counter above each phone]" in w
     story = clarity.shown(load("2026-12-26-reedmoor-motor-inn-story.json"))
-    assert story[0] == "[phone showing reedmoor-before website, later reedmoor-after website]"
+    assert "[phone showing reedmoor-before website, later reedmoor-after website]" in story[:2]  # after the reader label, if set
     car = load("2026-12-27-gullhaven-apartments.json")
     car["data"]["audience"] = "Apartment owners"
     c = clarity.shown(car)

@@ -7,17 +7,17 @@
   "instagram": "2026-12-26T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Park owners: is ‘how much is a site?’ the question you answer most?\n\n26 of the 33 Gippsland park homepages I opened showed no price. Comment DATES and I’ll record yours.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
+  "instagram": "Is ‘how much is a site?’ the question you answer most?\n\nWe opened 33 independent Gippsland caravan park websites. 26 showed no price on the homepage, so the guest has to ask. Comment DATES and I’ll send you a free 2-minute video of your website on a phone, and the first thing I’d fix.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
  },
  "variantOf": "2026-12-22-park-how-much-chat",
  "hooks": [
   {
-   "text": "Park owners: guests keep asking ‘how much?’ Why?",
+   "text": "Why do guests keep asking you ‘how much?’",
    "score": 8,
    "picked": true
   },
   {
-   "text": "26 of 33 park homepages make the guest ask.",
+   "text": "26 of 33 park websites make the guest ask the price.",
    "score": 7,
    "runnerUp": true
   },
@@ -26,11 +26,11 @@
    "score": 6
   },
   {
-   "text": "Your first screen can carry one nightly price.",
+   "text": "Your homepage can show one nightly price.",
    "score": 6
   },
   {
-   "text": "Stop answering ‘how much?’ by text.",
+   "text": "Stop answering ‘how much?’ by text message.",
    "score": 6
   }
  ],
@@ -39,19 +39,24 @@
   "Pryce Digital check of independent Gippsland accommodation homepages listed on the regional tourism board’s site, each opened once on 9 Dec 2026, chains left out (assets/proof/scan-gippsland/result.json): 26 of 33 cabin and caravan park homepages showed no price (n_parks, parks_no_price)"
  ],
  "data": {
+  "audience": "Caravan park owners",
+  "phone": {
+   "screen": "kelpwater-before",
+   "side": "right"
+  },
   "scene": "flash",
   "tone": "problem",
   "bg": "paper",
   "secs": 7,
   "flash": {
-   "kicker": "We opened 33 park homepages",
-   "hook": "Park owners: guests keep asking ‘how much?’ Why?",
+   "kicker": "We opened 33 park websites",
+   "hook": "Why do guests keep asking you ‘how much?’",
    "value": "26",
    "share": 79,
-   "line": "of the 33 independent park homepages we opened showed no price at all.",
+   "line": "of the 33 park websites we opened showed no price on the homepage.",
    "source": "Pryce Digital check of 33 independent Gippsland park homepages, 9 Dec 2026. 26 showed no price."
   },
-  "vo": "[dry] Twenty-six of thirty-three park homepages we opened showed no price at all.",
+  "vo": "[dry] Twenty-six of the thirty-three park websites we opened showed no price on the homepage.",
   "trialReel": true
  },
  "published": {}

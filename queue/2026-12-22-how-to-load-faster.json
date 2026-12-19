@@ -7,8 +7,8 @@
   "tiktok": "2026-12-22T19:30:00+11:00"
  },
  "captions": {
-  "instagram": "How to make your website load faster on a phone. Three fixes, no new website needed.\n\n1. Shrink your photos. Save them at the size a phone shows, not straight off the camera.\n2. Lose the slider. One good photo loads faster than five you have to wait for.\n3. Switch off what nobody uses. Old chat pop-ups, feeds and plug-ins all load before your page does.\n\nThen test it: open your homepage on your phone, on mobile data, and count. If it takes over 4 seconds to show what you sell, it’s slow.\n\nSave this for later. Want me to look at yours? Comment SPEED and I’ll send you a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free.\n\n#smallbusinessowner #australianbusiness #tradiebusiness #accommodationmarketing #webdesign",
-  "tiktok": "How to make your website load faster on a phone. Shrink your photos, lose the slider, switch off what nobody uses. Comment SPEED. #smallbusinessowner #australianbusiness #webdesign"
+  "instagram": "How to make your website load faster on a phone. Three fixes, no new website needed.\n\n1. Shrink your photos. Save them at the size a phone shows, not straight off the camera.\n2. Lose the slider. One good photo loads faster than five you have to wait for.\n3. Switch off what nobody uses. Old chat pop-ups and add-ons all load before your page does.\n\nThen test it: open your homepage on your phone, on mobile data, and count. If it takes over 4 seconds to show what you sell, it’s slow.\n\nSave this for later. Want me to look at yours? Comment SPEED and I’ll send you a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free.\n\n#smallbusinessowner #australianbusiness #tradiebusiness #accommodationmarketing #webdesign",
+  "tiktok": "How to make your website load faster on a phone: shrink your photos, lose the photo slider, switch off what nobody uses. Comment SPEED and I’ll send you a free 2-minute video of your website loading on a phone. #smallbusinessowner #australianbusiness #webdesign"
  },
  "alt": [
   "How to, in plain English. How to make your website load faster on a phone. 3 fixes, no new website. Only 12.8% of 12,621 small-business sites score ‘good’ for speed on Google’s phone test.",
@@ -21,12 +21,13 @@
   "overall_scores.performance.good_pct 12.8, data/lighthouse-2026.json"
  ],
  "data": {
+  "audience": "Tradies and motel owners",
   "hook": "How to make your website load faster on a phone.",
   "footer": "Google’s lab test · 12,621 AU sites · May–Sep 2026",
   "coverKicker": "How to, in plain English",
   "coverStat": {
    "value": "3",
-   "label": "fixes, no new website. Only 12.8% of the 12,621 small-business sites we tested score ‘good’ for speed."
+   "label": "fixes, no new website. Only 12.8% of the 12,621 small-business websites we tested score ‘good’ for speed on Google’s test."
   },
   "cover": {
    "layout": "number",
@@ -49,7 +50,7 @@
      },
      {
       "title": "Switch off what nobody uses",
-      "body": "Old chat pop-ups, feeds and plug-ins load before your page does."
+      "body": "Old chat pop-ups and add-ons load before your page does."
      }
     ],
     "foot": "No new website needed"

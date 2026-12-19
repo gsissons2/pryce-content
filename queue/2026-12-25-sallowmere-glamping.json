@@ -20,13 +20,14 @@
   "What do guests email you before they book? Comment AUDIT and I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English."
  ],
  "data": {
+  "audience": "Glamping owners",
   "business": "Sallowmere Glamping",
   "post": "29",
   "banner": false,
   "bannerSub": "For glamping owners",
   "footLabel": "Website redesign",
-  "hook": "Glamping owners: guests keep emailing ‘is there a toilet?’",
-  "hookSub": "Glamping: guests want a bed, a bathroom, power. This homepage says ‘please enquire’.",
+  "hook": "Guests keep emailing ‘is there a toilet?’",
+  "hookSub": "Guests want a bed, a bathroom and power. This homepage only says ‘please enquire’.",
   "before": {
    "screen": "screens/sallowmere-before.json",
    "title": "Please enquire.",
@@ -43,7 +44,7 @@
     },
     {
      "title": "“Everything you need”",
-     "body": "Provided, apparently. A toilet? A bed?",
+     "body": "It doesn’t say if there’s a toilet or a bed.",
      "mark": "unique",
      "anchor": {
       "x": 1.0,
@@ -118,7 +119,7 @@
     },
     {
      "label": "Booking.com",
-     "note": "Keeps about $87 of a $580 stay",
+     "note": "Answers it, keeps about $87 of $580",
      "value": "Now"
     },
     {
@@ -128,7 +129,7 @@
      "good": true
     }
    ],
-   "foot": "About 15% commission on a 2-night, $580 stay is $87."
+   "foot": "Booking.com keeps about 15%: $87 of a 2-night, $580 stay."
   },
   "cta": {
    "dm": true,
