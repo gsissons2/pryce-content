@@ -1,6 +1,7 @@
 {
  "id": "2026-12-28-brindlow-bathrooms",
  "format": "redesign-carousel",
+ "funnel": "top",
  "design": 2,
  "markStyle": "numbers",
  "schedule": {
@@ -8,16 +9,16 @@
   "tiktok": "2026-12-28T19:30:00+11:00"
  },
  "captions": {
-  "instagram": "Bathroom renovators: your best work isn’t on your website.\n\nA typical renovator’s homepage opens on a bought photo of a tap, says “quality workmanship” like every other one, and leaves the real jobs in an Instagram box that never loads. Someone choosing who to trust with their bathroom wants to see one you finished, in a house like theirs, in a suburb near theirs. If they can’t, they close your website and pick someone else.\n\nThe redesign opens on a finished job with the suburb on it, shows more of them underneath, and lets a customer send two photos of their own bathroom to start a quote.\n\nIs your best work on your website? Comment AUDIT and I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first, in plain English.\n\n#tradiebusiness #smallbusinessowner #webdesign #australianbusiness #plumbingbusiness",
-  "tiktok": "Bathroom renovators: your best work is on Instagram, and your website opens on a bought photo of a tap. Comment AUDIT for a free check of your website. #tradiebusiness #smallbusinessowner #webdesign"
+  "instagram": "Bathroom renovators: your best work isn’t on your website.\n\nA typical renovator’s homepage opens on a bought photo of a tap, says “quality workmanship” like every other one, and leaves the real jobs at the bottom of the page, in a box that stays blank. Someone choosing who to trust with their bathroom wants to see one you finished, in a house like theirs, in a suburb near theirs. If they can’t, they close your website and pick someone else.\n\nThe fix: open on a finished job with the suburb on it, show more of them underneath, and let a customer send two photos of their own bathroom to start a quote.\n\nSave this and look at the first photo on your own website tonight. Follow for one website fix a day.\n\n#tradiebusiness #smallbusinessowner #webdesign #australianbusiness #plumbingbusiness",
+  "tiktok": "Bathroom renovators: your best work is on Instagram, and your website opens on a bought photo of a tap. Save this and look at your own first photo tonight. #tradiebusiness #smallbusinessowner #webdesign"
  },
  "alt": [
   "Website redesign, for bathroom renovators. Your best bathrooms aren’t on your website. A big crop of the usual renovator homepage: ‘Quality bathroom renovations’ over a bought photo of a tap.",
   "Up close: the usual homepage’s stock tap photo with ‘Quality bathroom renovations, excellence in every detail’, next to the redesign’s finished job: ‘Our work, Thornbury. Bath out. Shower in.’",
-  "The usual homepage with numbered problems: a bought photo instead of their work, ‘quality workmanship’ that could be anyone, and the real jobs in an Instagram box that never loads.",
+  "The usual homepage with numbered problems: a bought photo instead of their work, ‘quality workmanship’ that could be anyone, and the finished bathrooms at the bottom of the page in a box that stays blank.",
   "The redesign: a finished Thornbury bathroom as the first photo with what was done, more jobs underneath, and a form where a customer sends two photos of their bathroom to get a price range.",
   "Someone is choosing who rebuilds their bathroom. Who gets shortlisted? Your site now, a bought tap photo and ‘quality workmanship’: skipped. Your site redesigned, your own finished jobs first, with the suburb: shortlisted. People want to see a bathroom you finished in a home like theirs.",
-  "Is your best work on your website? Comment AUDIT and I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first, in plain English."
+  "Know one? Send this to a renovator whose first photo is bought. Or save it, and look at the first photo on your own website tonight. Follow for one website fix a day."
  ],
  "data": {
   "business": "Brindlow Bathrooms",
@@ -52,7 +53,7 @@
     },
     {
      "title": "Real jobs don’t show",
-     "body": "The finished work is in an Instagram box that never loads.",
+     "body": "Your finished bathrooms sit at the bottom of the page, in a box that stays blank.",
      "mark": "ig",
      "anchor": {
       "x": 0.9,
@@ -127,13 +128,13 @@
    "foot": "People want to see a bathroom you finished, in a home like theirs."
   },
   "cta": {
-   "dm": true,
-   "rec": false,
-   "kicker": "Is your best work on your website?",
-   "headline": "Comment AUDIT.",
-   "sub": "I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first, in plain English."
+   "kicker": "Know one?",
+   "headline": "Save this. Check your own website tonight.",
+   "sub": "Or save it, and look at the first photo on your own website tonight. Follow for one website fix a day.",
+   "shareSub": "Or save it, and look at the first photo on your own website tonight. Follow for one website fix a day."
   },
-  "audience": "Bathroom renovators"
+  "audience": "Bathroom renovators",
+  "share": "Send this to a renovator whose first photo is bought."
  },
  "published": {}
 }

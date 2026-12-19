@@ -1,18 +1,14 @@
 {
  "id": "2026-12-28-flash-motel-price",
  "format": "scene-video",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
-  "instagram": "2026-12-28T07:30:00+11:00",
-  "youtube": "2026-12-28T07:15:00+11:00"
+  "instagram": "2026-12-28T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Motel owners: open your website on your phone. Can you see a room price without tapping anything?\n\nWe opened 15 independent motel websites in Gippsland on 9 Dec 2026, and 13 of them showed no price at all. A guest who can’t see a price usually goes back to Booking.com, where they can.\n\nComment AUDIT and I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
-  "youtube": {
-   "title": "What to put on a motel website: show the price first",
-   "description": "We opened 15 independent Gippsland motel websites on 9 Dec 2026. 13 of them showed no room price at all. Open yours on a phone: can you see a price without tapping anything? Comment AUDIT and I’ll send you a link to book a free check of your website, or visit prycedigital.com/audit"
-  }
+  "instagram": "Motel owners: open your website on your phone. Can you see a room price without tapping anything?\n\nWe opened 15 independent motel websites in Gippsland on 9 Dec 2026, and 13 of them showed no price at all. A guest who can’t see a price usually goes back to Booking.com, where they can.\n\nSave this and check your own website tonight. Follow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
  },
  "alt": [],
  "hooks": [
@@ -52,7 +48,7 @@
    "hook": "No price on your website? Guests book elsewhere.",
    "value": "13",
    "share": 87,
-   "line": "of the 15 motel websites we opened showed no room price at all.",
+   "line": "of the 15 motel websites we opened showed no room price. Check yours tonight.",
    "source": "Pryce Digital check of 15 independent Gippsland motel websites, 9 Dec 2026. 13 showed no price."
   },
   "vo": "[dry] Thirteen of the fifteen motel websites we opened showed no room price at all.",
