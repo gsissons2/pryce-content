@@ -410,7 +410,7 @@ def check_captions_cta(spec: dict, rep: Report, keywords: set[str]):
     texts = [v if isinstance(v, str) else " ".join(map(str, v.values())) for v in caps.values() if v]
     asked = {w for t in texts for w in COMMENT_WORD.findall(t)}
     cta = spec.get("data", {}).get("cta")
-    if spec.get("format") == "list-carousel" and (cta is None or (isinstance(cta, dict) and not cta.get("headline"))):
+    if spec.get("format") == "list-carousel" and (cta is None or (isinstance(cta, dict) and not cta.get("headline") and cta.get("mode") not in ("save", "follow"))):
         asked.add("AUDIT")  # the list's own last slide: "Comment AUDIT." (engine/kit/list.js DEFAULT_CTA)
     if isinstance(cta, dict):  # the word a video types on screen at the end, or a carousel's "Comment AUDIT." slide
         if isinstance(cta.get("word"), str) and cta["word"].strip():
@@ -420,7 +420,7 @@ def check_captions_cta(spec: dict, rep: Report, keywords: set[str]):
     if dead:
         rep.fix("cta.dead_keyword", 10, f"Comment {', '.join(dead)} has no auto-reply set up. Add it to config/comment-automations.json "
                     "or use a live word.", area="cta")
-    elif not asked and cta not in ("save",):
+    elif not asked and cta not in ("save",) and spec.get("funnel") != "top":  # top of funnel ends on save or follow, no ask
         rep.fix("cta.no_ask", 5, "No \"Comment WORD\" ask in the captions. Give people one small thing to do.", area="cta")
     ig = caps.get("instagram")
     if isinstance(ig, str) and ig:

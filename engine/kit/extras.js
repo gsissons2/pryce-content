@@ -114,5 +114,34 @@
     if (hit) checks.push({ level: "error", msg: `The ${what} runs over the phone: shorten "${hit}"` });
   }
 
-  Object.assign(K, { audLabel, audHTML, audFit, SIDES, hasPhone, sideOf, sidePhoneHTML, sidePhonePrepare, sidePhonePose, phoneOverlap });
+  // ---------- end card of scene and race videos ----------
+  // data.cta {word, kicker, sub}                      a pill that says "Comment WORD", then one line (the default)
+  // data.cta {mode: "save", headline, kicker, sub}    a free line in the pill instead ("Save this."), no "Comment".
+  //          mode "follow" is the same with "Follow for more." as the default line; the preset names "save" and
+  //          "follow" work too. The fields are the carousels' cta fields (kicker, headline, sub).
+  const END_FREE = { save: { kicker: "Worth keeping", headline: "Save this." }, follow: { kicker: "More like this", headline: "Follow for more." } };
+  function endCta(cta) {
+    const c = typeof cta === "string" ? (END_FREE[cta] ? { mode: cta } : {}) : (cta && typeof cta === "object" ? cta : {});
+    const free = !!END_FREE[c.mode] || (!c.mode && !c.word && !!c.headline);
+    if (!free) return { free, kicker: c.kicker || "Want yours checked?", big: `Comment ${c.word || "AUDIT"}`, sub: c.sub || "" };
+    const base = END_FREE[c.mode] || END_FREE.save;
+    return { free, kicker: c.kicker || base.kicker, big: c.headline || base.headline, sub: c.sub || "" };
+  }
+  function endCardHTML(cta) {
+    const e = endCta(cta);
+    return `<div class="endc${e.free ? " free" : ""}" id="endc"><div class="pill"><span class="mono">${esc(e.kicker)}</span><span class="w">${esc(e.big)}</span></div><p class="sub" data-max-lines="3">${esc(e.sub)}</p></div>`;
+  }
+  // the pill stays inside the 900 px safe width whatever the words; a long free line wraps once it is as small as it goes
+  function endFit(checks) {
+    const w = document.querySelector("#endc .pill .w"); if (!w) return;
+    const free = w.closest(".endc").classList.contains("free"), min = free ? 104 : 80;
+    let px = 150; while (px > min && w.closest(".pill").offsetWidth > 888) { px -= 4; w.style.fontSize = px + "px"; }
+    if (free && w.closest(".pill").offsetWidth > 888) {
+      w.style.whiteSpace = "normal"; w.style.lineHeight = ".92";
+      const lines = Math.round(w.getBoundingClientRect().height / (px * 0.92));
+      if (lines > 3) (checks || []).push({ level: "error", msg: `End card: the line is too long (${lines} lines, 3 at most): "${w.textContent.trim().slice(0, 60)}"` });
+    }
+  }
+
+  Object.assign(K, { endCta, endCardHTML, endFit, audLabel, audHTML, audFit, SIDES, hasPhone, sideOf, sidePhoneHTML, sidePhonePrepare, sidePhonePose, phoneOverlap });
 })();

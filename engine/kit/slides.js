@@ -45,7 +45,7 @@
     const c = d.closeup || {};
     const b = pick(d.before.items, c.before), a = pick(d.after.items, c.after);
     // closeup.beforeTitle/afterTitle relabel the cards when beforeMark/afterMark crop a different block
-    return { b: c.beforeTitle ? { ...b, title: c.beforeTitle } : b, a: c.afterTitle ? { ...a, title: c.afterTitle } : a, title: c.title };
+    return { b: c.beforeTitle ? { ...b, title: c.beforeTitle } : b, a: c.afterTitle ? { ...a, title: c.afterTitle } : a, title: c.title, kicker: c.kicker };
   }
   // with a share line (design 2 redesign decks), the share ask is the headline and the booking line drops
   // to the sub: people who won't buy can still send it on, and the box keeps the booking route
@@ -98,7 +98,7 @@
       if (!d.closeup) (window.__checks || []).push({ level: "warn", msg: "No data.closeup: pick the before problem and after fix for the Up close slide" });
       // Graham 8 Dec ("still weak"): rebuilt to the site's card system: the old block on a dull ink card, the fix on
       // the site's grainy 2905 product panel, each with a big serif label, filling the slide
-      return `<div class="${cls("uc")}">${head(2, total)}<div class="close"><div class="col-h"><span class="kick mono">Up close</span><h2 class="is" data-max-lines="2">${dotted(c.title || "The change that matters most")}</h2></div>
+      return `<div class="${cls("uc")}">${head(2, total)}<div class="close"><div class="col-h"><span class="kick mono">${esc(c.kicker || "Up close")}</span><h2 class="is" data-max-lines="2">${dotted(c.title || "The change that matters most")}</h2></div>
         <div class="ucard old"><div class="uh"><span class="pill b">${esc(d.beforeLabel || "The usual homepage")}</span><span class="is ut" data-max-lines="1">${dotted(c.b.title)}</span></div><div class="crop" id="cb"></div></div>
         <div class="ucard new"><div class="uh"><span class="pill a">Redesign</span><span class="is ut" data-max-lines="1">${dotted(c.a.title)}</span></div><div class="crop" id="ca"></div></div>
         </div>${foot(d.footLabel || "Website redesign", "Swipe →")}</div>`;
