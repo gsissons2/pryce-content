@@ -216,6 +216,20 @@ All four together: "If the phone still rings at 9 pm asking 'how much?', even wi
 
 On a cover or frame 0 there is room for steps 1 and 4 only (9 words). Steps 2 and 3 are the hookSub, the second caption or the first spoken line. The post must then pay off the breadcrumb.
 
+## Layer the hook (from a Reel Graham sent, 19 Dec 2026)
+
+A 20 second Reel with 91,000 likes (link reader issue 98) rewrites one hook five times, adding a layer each time. Run every candidate up this ladder and stop at the rung that still reads in one go.
+
+| Layer | Adds | Ours |
+|---|---|---|
+| Plain | the topic | "How to get direct bookings." |
+| Outcome | what the owner gets or stops losing | "How to stop paying 15% on your own guests." |
+| Number | how many | "3 lines on your homepage that stop the 15%." |
+| Proof | why believe it | "We checked 48 homepages. 39 hide the price." |
+| Time | how soon | "One change you can make tonight." |
+
+Proof layers may only use numbers the fact check accepts.
+
 ## Score every hook out of 10
 
 | Point | Marks | Full marks when |
