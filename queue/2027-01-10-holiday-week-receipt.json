@@ -1,13 +1,14 @@
 {
  "id": "2027-01-10-holiday-week-receipt",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
   "instagram": "2027-01-10T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Caravan park owners: what does one school holiday week cost you when it’s booked on Booking.com?\n\nA cabin for 7 nights at $160 is $1,120. Booking.com keeps about 15%, which is $168. Three more weeks like that is $504.\n\nComment DATES and I’ll send you a free 2-minute video of your booking page on a phone.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #australianbusiness"
+  "instagram": "Caravan park owners: what does one school holiday week cost you when it’s booked on Booking.com?\n\nA cabin for 7 nights at $160 is $1,120. Booking.com keeps about 15%, which is $168. Three more weeks like that is $504.\n\nComment AUDIT and I’ll message you a link to book a free check of your website: I open your homepage on a phone and tell you what I’d fix first, in plain English.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #australianbusiness"
  },
  "hooks": [
   {
@@ -25,11 +26,11 @@
    "score": 8
   },
   {
-   "text": "You keep $952 of a $1,120 cabin week on Booking.com.",
+   "text": "You are paid $952 of a $1,120 cabin week on Booking.com.",
    "score": 7
   },
   {
-   "text": "Take bookings on your own website and keep the $168.",
+   "text": "Take bookings on your own website and you keep the $168.",
    "score": 7
   }
  ],
@@ -46,16 +47,16 @@
    "oneTake": true
   },
   "receipt": {
-   "title": "School holiday booking",
+   "title": "Booked on Booking.com, not your website",
    "sub": "Cabin, sleeps 4 · Sat 9 to Sat 16 Jan"
   },
   "beats": [
    {
     "text": "Booking.com kept $168 of this week.",
-    "vo": "[dry] Your website lost this booking. Booking.com kept one sixty-eight of this week.",
+    "vo": "[dry] Your website can’t take bookings. So Booking.com kept one sixty-eight of this week.",
     "lines": [
      {
-      "l": "7 nights x $160",
+      "l": "A cabin for 7 nights at $160",
       "r": "$1,120.00"
      },
      {
@@ -66,28 +67,28 @@
     ]
    },
    {
-    "text": "You keep $952 of your $1,120.",
-    "vo": "[flat] So you keep nine fifty-two of your eleven twenty.",
+    "text": "You are paid $952 of $1,120.",
+    "vo": "[flat] You are paid nine fifty-two of your eleven twenty.",
     "lines": [
      {
       "rule": true
      },
      {
-      "l": "You keep",
+      "l": "You are paid",
       "r": "$952.00",
       "big": true
      }
     ]
    },
    {
-    "text": "Three more weeks cost you $504.",
-    "vo": "[serious] Three more weeks cost you five hundred and four.",
+    "text": "Three more weeks cost another $504.",
+    "vo": "[serious] Three more weeks like that cost another five hundred and four.",
     "lines": [
      {
       "rule": true
      },
      {
-      "l": "3 more weeks at $168",
+      "l": "3 more weeks on Booking.com",
       "r": "-$504.00",
       "red": true,
       "big": true
@@ -96,7 +97,7 @@
    },
    {
     "text": "Take bookings on your own website.",
-    "vo": "[upbeat] Take bookings on your own website, and keep it.",
+    "vo": "[upbeat] Take bookings on your own website, and keep that money.",
     "phone": {
      "screen": "kelpwater-after",
      "focus": "booking"
@@ -104,13 +105,13 @@
    },
    {
     "text": "",
-    "vo": "[warm] Comment DATES for a free check."
+    "vo": "[warm] Comment AUDIT for a free check."
    }
   ],
   "cta": {
-   "word": "DATES",
-   "kicker": "Does your own website take the booking?",
-   "sub": "Comment DATES and I’ll send you a free 2-minute video of your booking page on a phone."
+   "word": "AUDIT",
+   "kicker": "Can guests book on your own website?",
+   "sub": "Comment the word AUDIT and I’ll message you a link to book a free check of your website."
   },
   "trialReel": true,
   "phone": {

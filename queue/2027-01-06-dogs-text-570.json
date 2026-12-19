@@ -1,6 +1,7 @@
 {
  "id": "2027-01-06-dogs-text-570",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -8,7 +9,7 @@
   "youtube": "2027-01-06T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Cabin park owners: does your homepage say whether the dog can come?\n\n16 of the 33 Gippsland park homepages I opened never mention dogs. A guest who has to ask often books the park that already says yes. On 3 nights at $190, that is a $570 booking.\n\nComment DOGS and I’ll send you a free 2-minute video of your homepage on a phone.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "instagram": "Cabin park owners: does your homepage say whether the dog can come?\n\n16 of the 33 Gippsland park homepages I opened never mention dogs. A guest who has to ask often books the park that already says yes. On 3 nights at $190, that is a $570 booking.\n\nComment DOGS and I’ll send you a free 2-minute video of your homepage on a phone, showing what a guest with a dog sees.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
   "youtube": {
    "title": "How to get more direct bookings: say ‘dogs welcome’ up top",
    "description": "Cabin and caravan park owners: 16 of the 33 independent Gippsland park homepages I opened on 9 Dec 2026 never mention dogs or pets. A guest who has to ask often books the park that already says yes. One step for tonight: put ‘Dogs welcome’ in the first line of your homepage. Comment DOGS and I’ll send you a free 2-minute video of your homepage on a phone, or visit prycedigital.com/audit"
@@ -16,7 +17,7 @@
  },
  "hooks": [
   {
-   "text": "Your website lost you $570.",
+   "text": "Your site never mentions dogs. It cost $570.",
    "score": 9,
    "picked": true
   },
@@ -52,28 +53,25 @@
   },
   "chat": {
    "name": "Tidewhistle Cabins",
-   "sub": "A guest asks about booking"
+   "sub": "A guest texts the park"
   },
   "beats": [
    {
-    "text": "Your website lost you $570.",
-    "vo": "[dry] Your website lost you five hundred and seventy dollars.",
+    "text": "Your site never mentions dogs. It cost $570.",
+    "vo": "[dry] Your site never mentions dogs. It cost you a five hundred and seventy dollar booking.",
     "msgs": [
      {
       "time": "Wed 9:14 pm"
      },
      {
       "from": "me",
-      "text": "Hi! Can we bring our dog? Sat 23 to Tue 26 Jan, 3 nights."
-     },
-     {
-      "seen": "Delivered"
+      "text": "Hi! Your website doesn’t say. Can we bring our dog? Sat 23 to Tue 26 Jan, 3 nights."
      }
     ]
    },
    {
-    "text": "It never says dogs are welcome.",
-    "vo": "[flat] It never says dogs are welcome, so the guest booked another park.",
+    "text": "The guest booked another park.",
+    "vo": "[flat] So the guest had to ask, then booked another park.",
     "msgs": [
      {
       "time": "Wed 9:52 pm"
@@ -105,7 +103,7 @@
   "cta": {
    "word": "DOGS",
    "kicker": "Does your homepage say ‘dogs welcome’?",
-   "sub": "Comment DOGS and I’ll send you a free 2-minute video of your homepage on a phone."
+   "sub": "Comment the word DOGS and I’ll send you a free 2-minute video of your homepage on a phone."
   },
   "trialReel": true
  },
