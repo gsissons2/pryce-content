@@ -1,0 +1,160 @@
+{
+ "id": "2026-12-24-tof-why-websites-feel-fast-race",
+ "format": "race-video",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "anyone",
+  "topic": "why-some-websites-feel-fast",
+  "hookShape": "question"
+ },
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-24T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Why do some websites feel faster? Watch two websites book the same motel room. The fast one just asks for less.\n\nFollow for more side by sides.\n\n#webdesign #websitedesign #beforeandafter #websitetips #smallbusinessowner"
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "Why do some websites feel faster?",
+   "structure": "2 motion toward the payoff",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "6 steps against 1 screen. Same room.",
+   "structure": "1 promise and proof",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Stop asking for 6 steps to book.",
+   "structure": "4 command",
+   "score": 7
+  },
+  {
+   "text": "Your website can book in one tap.",
+   "structure": "5 capability",
+   "score": 6
+  },
+  {
+   "text": "This shows the price before step 1.",
+   "structure": "6 outcome",
+   "score": 6
+  }
+ ],
+ "data": {
+  "audience": "Anyone with a website",
+  "business": "Wattle Creek Motel",
+  "trialReel": true,
+  "before": {
+   "screen": "screens/wattlecreek-before.json"
+  },
+  "after": {
+   "screen": "screens/wattlecreek-after.json"
+  },
+  "clock": "20:30",
+  "clockSec": 4,
+  "labels": {
+   "left": "6 steps to book",
+   "right": "1 screen to book"
+  },
+  "done": {
+   "left": "✕ Gave up",
+   "right": "✓ Booked"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "Why do some websites feel faster?",
+    "vo": "[curious] Why do some websites feel faster? Watch two book the same room.",
+    "left": [
+     {
+      "type": [
+       " ",
+       " "
+      ],
+      "into": "engine",
+      "at": 1.0,
+      "cps": 12
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "This one has 6 steps.",
+    "vo": "[flat] This one has six steps: dates, room, rate, extras, details, pay.",
+    "left": [
+     {
+      "tap": "engine-button",
+      "at": 0.5
+     },
+     {
+      "sheet": true,
+      "at": 0.75
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "Step 2, and still no price.",
+    "vo": "[dry] Step two, and still no price.",
+    "left": [
+     {
+      "lost": true,
+      "at": 1.0
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "This one shows the price first.",
+    "vo": "[upbeat] This one shows the dates and the price first. One tap books it.",
+    "right": [
+     {
+      "tap": "book",
+      "at": 2.2
+     },
+     {
+      "sheet": true,
+      "at": 2.45
+     }
+    ]
+   },
+   {
+    "focus": "end",
+    "text": "Fast is fewer steps.",
+    "vo": "[warm] Fast is fewer steps. Follow for more."
+   }
+  ],
+  "sheets": {
+   "left": {
+    "kind": "web",
+    "title": "Step 2 of 6: Select your room",
+    "sub": "Room rates are displayed once you have selected your room type.",
+    "button": "CONTINUE"
+   },
+   "right": {
+    "kind": "booked",
+    "title": "Booking confirmed",
+    "sub": "Queen room · Sat 9 to Mon 11 Jan · $278"
+   }
+  },
+  "lost": {
+   "title": "Gave up",
+   "sub": "Step 2 of 6 · still no price"
+  },
+  "cta": {
+   "mode": "follow",
+   "kicker": "Fast is fewer steps",
+   "headline": "Follow for more.",
+   "sub": "Side by sides of how websites work."
+  }
+ },
+ "published": {}
+}

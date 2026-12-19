@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-22-tof-arms-length-test",
+ "format": "scene-video",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "business-owner",
+  "topic": "text-too-small-arms-length-test",
+  "hookShape": "test-yourself"
+ },
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-22T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Business owners: is your website hard to read on a phone?\n\nHold it at arm’s length. If you can’t read it, the words are too small.\n\nSave this and try it on your own website tonight. Follow for more plain website tips.\n\n#smallbusinessowner #websitetips #smallbusinesstips #webdesign #australiansmallbusiness"
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "Is your website hard to read?",
+   "structure": "2 motion toward the payoff",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "1 test: hold your website at arm’s length.",
+   "structure": "4 command",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "This menu is a photo. Nobody can read it.",
+   "structure": "1 promise and proof",
+   "score": 7
+  },
+  {
+   "text": "Your website can be read without pinching.",
+   "structure": "5 capability",
+   "score": 5
+  },
+  {
+   "text": "This makes a menu big enough to read.",
+   "structure": "6 outcome",
+   "score": 5
+  }
+ ],
+ "data": {
+  "scene": "kinetic",
+  "audience": "Business owners",
+  "voice": {
+   "oneTake": true
+  },
+  "trialReel": true,
+  "phone": {
+   "screen": "corrabelle-before",
+   "side": "right"
+  },
+  "beats": [
+   {
+    "text": "Is your website *hard* to read?",
+    "vo": "[curious] Is your website hard to read on a phone?"
+   },
+   {
+    "tag": "1 test",
+    "text": "Hold your phone at arm’s *length*.",
+    "vo": "Hold your phone at arm’s length."
+   },
+   {
+    "tag": "1 test",
+    "bg": "amber",
+    "text": "Can you still *read* it?",
+    "vo": "Can you still read it?",
+    "phone": {
+     "focus": "menu-photo"
+    }
+   },
+   {
+    "tag": "Too small",
+    "text": "This menu is a *photo*.",
+    "vo": "[dry] This menu is a photo. People have to pinch.",
+    "phone": {
+     "focus": "menu-photo"
+    }
+   },
+   {
+    "tag": "Fixed",
+    "bg": "blue",
+    "text": "Real words, big enough to *read*.",
+    "vo": "[upbeat] Here it is as real words, big enough to read.",
+    "phone": {
+     "screen": "corrabelle-after",
+     "focus": "menu"
+    }
+   },
+   {
+    "text": "",
+    "vo": "[warm] Save this, and try it on yours tonight."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this.",
+   "sub": "Hold your own website at arm’s length tonight."
+  }
+ },
+ "published": {}
+}

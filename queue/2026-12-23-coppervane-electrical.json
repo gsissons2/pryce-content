@@ -3,6 +3,7 @@
  "format": "redesign-carousel",
  "funnel": "top",
  "design": 2,
+ "experiment": {"breadth": "niche", "topic": "phone-number-hidden", "hookShape": "before/after"},
  "markStyle": "rings",
  "schedule": {
   "instagram": "2026-12-23T19:00:00+11:00",

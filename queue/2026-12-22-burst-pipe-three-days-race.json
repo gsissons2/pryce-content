@@ -3,6 +3,7 @@
  "format": "race-video",
  "funnel": "top",
  "design": 2,
+ "experiment": {"breadth": "niche", "topic": "quote-form-loses-urgent-jobs", "hookShape": "before/after"},
  "instagramGrid": false,
  "schedule": {
   "instagram": "2026-12-22T12:30:00+11:00",

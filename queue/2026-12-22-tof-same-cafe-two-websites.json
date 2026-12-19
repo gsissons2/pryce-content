@@ -1,0 +1,155 @@
+{
+ "id": "2026-12-22-tof-same-cafe-two-websites",
+ "format": "redesign-carousel",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "anyone",
+  "topic": "same-cafe-before-and-after",
+  "hookShape": "before/after"
+ },
+ "markStyle": "rings",
+ "schedule": {
+  "instagram": "2026-12-22T19:00:00+11:00",
+  "tiktok": "2026-12-22T19:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Same café, two websites. Can you spot 3 changes?\n\nThe first one has photos that slide past, a menu you have to download and a feed that never loads. The second says open now, shows the menu with prices and has one button.\n\nSave this and look at your own website tonight. Follow for more before and afters.\n\n#webdesign #websitedesign #beforeandafter #websitetips #smallbusinessowner",
+  "tiktok": "Same café, two websites. Swipe to see what changed. Save it and follow for more before and afters. #webdesign #beforeandafter #websitetips"
+ },
+ "alt": [
+  "Before and after. Same café, two websites. Can you spot 3 changes? Two phones side by side: a café homepage with a big sliding photo, and the same café’s rebuilt homepage with ‘Open now’ at the top.",
+  "Look closer: the menu. On the first website it is a download, ‘View our menu (PDF)’. On the second it is on the page, with prices.",
+  "The first website with three things ringed: photos that slide past, a menu that is a download, and a feed that never loads.",
+  "The second website with three things ringed: open now at the top, one button to order for pickup, and the menu with prices on the page.",
+  "It is 1 pm and you are hungry. Which would you pick? The first website, sliding photos and a menu to download: keep looking. The second website, open now, the menu and one button: lunch. Same café, same food, a different website.",
+  "Worth keeping. Save this. Look at your own website tonight. Does your first screen answer the first question? Follow for more before and afters."
+ ],
+ "hooks": [
+  {
+   "text": "Same café, two websites. Can you spot 3 changes?",
+   "structure": "2 motion toward the payoff",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "3 changes to one café website.",
+   "structure": "1 promise and proof",
+   "score": 7,
+   "runnerUp": true
+  },
+  {
+   "text": "Same café, two websites. Which would you pick?",
+   "structure": "3 a figure to beat",
+   "score": 7
+  },
+  {
+   "text": "Stop making people download your menu.",
+   "structure": "4 command",
+   "score": 6
+  },
+  {
+   "text": "This café website now says open.",
+   "structure": "6 outcome",
+   "score": 5
+  }
+ ],
+ "data": {
+  "audience": "Anyone with a website",
+  "business": "Fernleaf Café",
+  "post": "30",
+  "banner": false,
+  "bannerSub": "Before and after",
+  "beforeLabel": "The first website",
+  "footLabel": "Before and after",
+  "hook": "Same café, two websites. Can you spot 3 changes?",
+  "hookSub": "Three changes to one website. Swipe to see them.",
+  "before": {
+   "screen": "screens/fernleaf-before.json",
+   "title": "Pretty. No answers.",
+   "stat": "Menu: a download",
+   "items": [
+    {
+     "title": "Photos that slide past",
+     "body": "Nice to look at. They tell you nothing.",
+     "mark": "slider",
+     "anchor": {
+      "x": 0.9,
+      "y": 0.3
+     }
+    },
+    {
+     "title": "The menu is a download",
+     "body": "A big file to open, just to see a price.",
+     "mark": "menu-pdf"
+    },
+    {
+     "title": "A feed that never loads",
+     "body": "A grey box where the page should be.",
+     "mark": "instagram"
+    }
+   ]
+  },
+  "after": {
+   "screen": "screens/fernleaf-after.json",
+   "title": "Answers first.",
+   "stat": "Menu: on the page",
+   "items": [
+    {
+     "title": "Open now, up top",
+     "body": "The first thing you see is whether to come.",
+     "mark": "open-now"
+    },
+    {
+     "title": "One button",
+     "body": "Order for pickup, in one tap.",
+     "mark": "order"
+    },
+    {
+     "title": "The menu, with prices",
+     "body": "On the page. Nothing to download.",
+     "mark": "menu"
+    }
+   ]
+  },
+  "closeup": {
+   "before": 1,
+   "after": 2,
+   "kicker": "Look closer",
+   "title": "The menu.",
+   "beforeTitle": "A download.",
+   "afterTitle": "On the page."
+  },
+  "cover": {
+   "layout": "pair",
+   "bg": "blue",
+   "mark": "menu-pdf"
+  },
+  "money": {
+   "kicker": "It is 1 pm and you are hungry.",
+   "title": "Which would you pick?",
+   "rows": [
+    {
+     "label": "The first website",
+     "note": "Sliding photos and a menu to download",
+     "value": "Keep looking"
+    },
+    {
+     "label": "The second website",
+     "note": "Open now, the menu and one button",
+     "value": "Lunch",
+     "good": true
+    }
+   ],
+   "foot": "Same café. Same food. A different website."
+  },
+  "cta": {
+   "dm": true,
+   "rec": false,
+   "kicker": "Worth keeping",
+   "headline": "Save this. Look at your own website tonight.",
+   "sub": "Does your first screen answer the first question? Follow for more before and afters."
+  }
+ },
+ "published": {}
+}

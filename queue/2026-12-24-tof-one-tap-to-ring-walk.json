@@ -1,0 +1,157 @@
+{
+ "id": "2026-12-24-tof-one-tap-to-ring-walk",
+ "format": "race-video",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "business-owner",
+  "topic": "where-the-phone-number-goes",
+  "hookShape": "test-yourself"
+ },
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-24T12:30:00+11:00",
+  "youtube": "2026-12-24T12:15:00+11:00",
+  "tiktok": "2026-12-24T12:45:00+11:00"
+ },
+ "captions": {
+  "instagram": "Business owners: on your website, does one tap ring you? Count the taps on these two.\n\nSave this and count the taps on your own website tonight. Follow for more plain website tips.\n\n#smallbusinessowner #websitetips #smallbusinesstips #webdesign #australiansmallbusiness",
+  "tiktok": "Business owners: on your website, does one tap ring you? Same pizza shop, two websites: 3 taps and still not ringing, or 1 tap. Save this and count your own tonight. #smallbusinessowner #websitetips #webdesign",
+  "youtube": {
+   "title": "On your website, does one tap ring you?",
+   "description": "Business owners: same pizza shop, two websites. On one the phone number is on another page. On the other the number is the button, and one tap rings.\n\nSave this and count the taps on your own website tonight.\n\n#smallbusinessowner #websitetips #webdesign"
+  }
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "Does 1 tap ring you?",
+   "structure": "2 motion toward the payoff",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "3 taps. Still not ringing.",
+   "structure": "1 promise and proof",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Put your phone number on a button.",
+   "structure": "4 command",
+   "score": 7
+  },
+  {
+   "text": "Your website can ring you in 1 tap.",
+   "structure": "5 capability",
+   "score": 7
+  },
+  {
+   "text": "This button rings you in 1 tap.",
+   "structure": "6 outcome",
+   "score": 6
+  }
+ ],
+ "data": {
+  "audience": "Business owners",
+  "mode": "walk",
+  "counterLabel": "taps",
+  "business": "Corrabelle Pizza",
+  "trialReel": true,
+  "before": {
+   "screen": "screens/corrabelle-before.json"
+  },
+  "after": {
+   "screen": "screens/corrabelle-after.json"
+  },
+  "clock": "18:10",
+  "labels": {
+   "left": "Number on another page",
+   "right": "Number on a button"
+  },
+  "done": {
+   "left": "✕ Ordered elsewhere",
+   "right": "✓ Ringing"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "Does 1 tap ring you?",
+    "vo": "[curious] On your website, does one tap ring you? Count with me.",
+    "left": [
+     {
+      "tap": "menu-photo",
+      "at": 1.9
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "The number is on another page.",
+    "vo": "[flat] Here, the number is on another page.",
+    "left": [
+     {
+      "tap": "order-note",
+      "at": 0.4
+     },
+     {
+      "tap": "hero",
+      "at": 1.5
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "3 taps. Still not ringing.",
+    "vo": "[dry] Three taps. Still not ringing.",
+    "left": [
+     {
+      "lost": true,
+      "at": 0.9
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "The number is the button.",
+    "vo": "[upbeat] Here, the number is the button. One tap rings.",
+    "right": [
+     {
+      "tap": "call",
+      "at": 1.8
+     },
+     {
+      "sheet": true,
+      "at": 2.05
+     }
+    ]
+   },
+   {
+    "focus": "end",
+    "text": "Save this.",
+    "vo": "[warm] Save this, and count the taps on your own website."
+   }
+  ],
+  "sheets": {
+   "right": {
+    "kind": "booked",
+    "title": "Ringing Corrabelle Pizza",
+    "sub": "0491 570 006 · open tonight"
+   }
+  },
+  "lost": {
+   "title": "Ordered elsewhere",
+   "sub": "3 taps · still not ringing"
+  },
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this.",
+   "sub": "Count the taps to ring you from your own website."
+  }
+ },
+ "published": {}
+}

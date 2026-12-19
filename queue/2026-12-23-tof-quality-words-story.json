@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-23-tof-quality-words-story",
+ "format": "story-video",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "business-owner",
+  "topic": "show-a-real-job-not-quality",
+  "hookShape": "question"
+ },
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-23T12:30:00+11:00",
+  "tiktok": "2026-12-23T12:45:00+11:00",
+  "youtube": "2026-12-23T18:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "Business owners: does your website say ‘quality’? So does every other one. Show one real job instead.\n\nSave this and read your own first line tonight. Follow for more plain website tips.\n\n#smallbusinessowner #websitetips #smallbusinesstips #webdesign #australiansmallbusiness",
+  "tiktok": "Business owners: does your website say ‘quality’? So does every other one. Show one real job instead. Save this and read your first line tonight. #smallbusinessowner #websitetips #webdesign",
+  "youtube": {
+   "title": "Does your website say ‘quality’? So does every other one",
+   "description": "Business owners: quality, excellence, pride. Every website says it, so nobody believes it. Show one real job instead, with real photos of your own work.\n\nSave this and read your own first line tonight.\n\n#smallbusinessowner #websitetips #webdesign"
+  }
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "Does your website say ‘quality’?",
+   "structure": "2 motion toward the payoff",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Show 1 real job, not the word quality.",
+   "structure": "4 command",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "1 word every website uses: quality.",
+   "structure": "1 promise and proof",
+   "score": 7
+  },
+  {
+   "text": "Your website can prove it with one job.",
+   "structure": "5 capability",
+   "score": 6
+  },
+  {
+   "text": "This first line shows a real job.",
+   "structure": "6 outcome",
+   "score": 5
+  }
+ ],
+ "data": {
+  "audience": "Business owners",
+  "business": "Brindlow Bathrooms",
+  "before": {
+   "screen": "screens/brindlow-before.json"
+  },
+  "after": {
+   "screen": "screens/brindlow-after.json"
+  },
+  "cta": {
+   "kicker": "Try it tonight",
+   "headline": "Save this.",
+   "sub": "Read your own first line tonight.",
+   "label": "Read your own first line tonight",
+   "url": "Save this"
+  },
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Does your website say ‘quality’?",
+    "vo": "[curious] Does your website say ‘quality’? So does every other one."
+   },
+   {
+    "show": "before",
+    "focus": [
+     "stock-hero",
+     "pride"
+    ],
+    "tags": [
+     "‘Quality’ on a bought photo",
+     "‘We pride ourselves…’"
+    ],
+    "text": "Quality. Excellence. Pride.",
+    "vo": "[dry] Quality. Excellence. Pride. Every business says it."
+   },
+   {
+    "show": "before",
+    "text": "Nobody believes it.",
+    "vo": "[flat] So nobody believes it."
+   },
+   {
+    "show": "after",
+    "focus": "headline",
+    "text": "Show 1 real job instead.",
+    "vo": "[upbeat] Show one real job instead. Bath out, shower in."
+   },
+   {
+    "show": "after",
+    "focus": "jobs",
+    "text": "Real photos prove the quality.",
+    "vo": "Real photos of your own work prove the quality."
+   },
+   {
+    "show": "end",
+    "text": "What does yours say?",
+    "vo": "[warm] What does yours say? Save this, and check tonight."
+   }
+  ],
+  "closeup": {
+   "before": "stock-hero",
+   "after": "headline"
+  },
+  "strikeText": "Every website says this.",
+  "cover": {
+   "bg": "ink",
+   "text": "Does your website say ‘quality’? So does every other one.",
+   "pill": "Same website, fixed"
+  },
+  "transition": "swipe",
+  "look": {
+   "before": "A typical homepage",
+   "after": "The same website, rebuilt",
+   "hookTag": "Your website",
+   "bar": "thin",
+   "barText": "Before and after",
+   "pill": "paper"
+  }
+ },
+ "published": {}
+}

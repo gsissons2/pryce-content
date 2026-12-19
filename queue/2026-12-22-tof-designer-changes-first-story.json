@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-22-tof-designer-changes-first-story",
+ "format": "story-video",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "anyone",
+  "topic": "what-a-designer-changes-first",
+  "hookShape": "how-it-is-made"
+ },
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-22T07:30:00+11:00",
+  "youtube": "2026-12-22T07:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "Web designers change 3 things first: the first line, the button, then the photos.\n\nFollow for more of how websites get made, in plain English.\n\n#webdesign #websitedesign #beforeandafter #websitetips #smallbusinessowner",
+  "youtube": {
+   "title": "What a web designer changes first on a homepage",
+   "description": "Three changes, in order: the first line says what they do and where, the button rings them, and real photos of their own jobs replace the bought one.\n\nFollow for more of how websites get made, in plain English.\n\n#webdesign #beforeandafter #websitetips"
+  }
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "Web designers change 3 things first.",
+   "structure": "1 promise and proof",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "What a web designer changes first.",
+   "structure": "2 motion toward the payoff",
+   "score": 7,
+   "runnerUp": true
+  },
+  {
+   "text": "Stop opening with ‘quality you can trust’.",
+   "structure": "4 command",
+   "score": 6
+  },
+  {
+   "text": "Your first line can say what and where.",
+   "structure": "5 capability",
+   "score": 6
+  },
+  {
+   "text": "This first line tells people what you do.",
+   "structure": "6 outcome",
+   "score": 5
+  }
+ ],
+ "data": {
+  "audience": "Anyone with a website",
+  "business": "Stormwren Roofing",
+  "trialReel": true,
+  "before": {
+   "screen": "screens/stormwren-before.json"
+  },
+  "after": {
+   "screen": "screens/stormwren-after.json"
+  },
+  "cta": {
+   "kicker": "More like this",
+   "headline": "Follow for more.",
+   "sub": "How websites get made, in plain English.",
+   "label": "How websites get made",
+   "url": "Follow for more"
+  },
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Web designers change 3 things first.",
+    "vo": "[curious] Web designers change three things first. Watch."
+   },
+   {
+    "show": "before",
+    "focus": [
+     "headline",
+     "contact"
+    ],
+    "tags": [
+     "Any roofer could say this",
+     "‘Contact us’ opens a form"
+    ],
+    "text": "Any roofer. Anywhere.",
+    "vo": "[dry] The old homepage could be any roofer. Anywhere."
+   },
+   {
+    "show": "after",
+    "focus": "headline",
+    "text": "The first line says what.",
+    "vo": "[upbeat] One. The first line says what they do, and where."
+   },
+   {
+    "show": "after",
+    "focus": "call",
+    "text": "The button. It rings them.",
+    "vo": "Two. The button. It rings them."
+   },
+   {
+    "show": "after",
+    "focus": "jobs",
+    "text": "Real photos, their own jobs.",
+    "vo": "Three. Real photos, of their own jobs."
+   },
+   {
+    "show": "end",
+    "text": "Which would you change first?",
+    "vo": "[warm] Which would you change first? Follow for more."
+   }
+  ],
+  "closeup": {
+   "before": "headline",
+   "after": "headline"
+  },
+  "strikeText": "This could be anyone.",
+  "cover": {
+   "bg": "blue",
+   "text": "Web designers change 3 things first.",
+   "pill": "How websites are made"
+  },
+  "transition": "swipe",
+  "look": {
+   "before": "The old homepage",
+   "after": "The same website, rebuilt",
+   "hookTag": "How websites are made",
+   "bar": "thin",
+   "barText": "How websites are made",
+   "pill": "paper"
+  }
+ },
+ "published": {}
+}

@@ -1,0 +1,154 @@
+{
+ "id": "2026-12-23-tof-open-today-race",
+ "format": "race-video",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "anyone",
+  "topic": "open-today-on-first-screen",
+  "hookShape": "which-would-you-pick"
+ },
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-23T07:30:00+11:00",
+  "youtube": "2026-12-23T07:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "Two websites for the same plumber. Which one tells you they are open today?\n\nSave this and check what your own website says this week. Follow for more side by sides.\n\n#webdesign #websitedesign #beforeandafter #websitetips #smallbusinessowner",
+  "youtube": {
+   "title": "Two websites, same plumber. Which one says they are open?",
+   "description": "One says closed for Christmas, then weekday office hours. The other says open today on the first screen, and one tap rings them.\n\nSave this and check what your own website says this week.\n\n#webdesign #beforeandafter #websitetips"
+  }
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "Which one says they are open?",
+   "structure": "2 motion toward the payoff",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "2 websites, 1 plumber. Only 1 says open.",
+   "structure": "1 promise and proof",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Say you are open on your first screen.",
+   "structure": "4 command",
+   "score": 7
+  },
+  {
+   "text": "Your website can say open today.",
+   "structure": "5 capability",
+   "score": 6
+  },
+  {
+   "text": "This line tells people you are open.",
+   "structure": "6 outcome",
+   "score": 5
+  }
+ ],
+ "data": {
+  "audience": "Anyone with a website",
+  "business": "Varrowdale Plumbing",
+  "trialReel": true,
+  "before": {
+   "screen": "screens/varrowdale-before.json"
+  },
+  "after": {
+   "screen": "screens/varrowdale-after.json"
+  },
+  "clock": "07:30",
+  "clockSec": 2,
+  "labels": {
+   "left": "Website one",
+   "right": "Website two"
+  },
+  "done": {
+   "left": "✕ Tried someone else",
+   "right": "✓ Call answered"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "Which one says they are open?",
+    "vo": "[curious] Two websites, same plumber. Which one says they are open today?",
+    "left": [
+     {
+      "tap": "notice",
+      "at": 1.8
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "This one says closed for Christmas.",
+    "vo": "[flat] This one says closed for Christmas, then weekday office hours.",
+    "left": [
+     {
+      "tap": "notice",
+      "at": 0.4
+     },
+     {
+      "tap": "contact",
+      "at": 2.2
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "So is it open or not?",
+    "vo": "[dry] So is it open or not? You give up.",
+    "left": [
+     {
+      "lost": true,
+      "at": 1.5
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "This one says open today.",
+    "vo": "[upbeat] This one says open today. One tap, and it rings.",
+    "right": [
+     {
+      "tap": "call",
+      "at": 1.7
+     },
+     {
+      "sheet": true,
+      "at": 1.95
+     }
+    ]
+   },
+   {
+    "focus": "end",
+    "text": "Check what yours says today.",
+    "vo": "[warm] Save this, and check what yours says today."
+   }
+  ],
+  "sheets": {
+   "right": {
+    "kind": "booked",
+    "title": "Call answered",
+    "sub": "Varrowdale Plumbing · open today"
+   }
+  },
+  "lost": {
+   "title": "Tried someone else",
+   "sub": "Could not tell if they were open"
+  },
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this.",
+   "sub": "Check what your own website says today."
+  }
+ },
+ "published": {}
+}

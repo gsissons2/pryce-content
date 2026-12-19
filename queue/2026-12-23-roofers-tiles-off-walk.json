@@ -3,6 +3,7 @@
  "format": "race-video",
  "funnel": "top",
  "design": 2,
+ "experiment": {"breadth": "niche", "topic": "phone-number-does-nothing", "hookShape": "test-yourself"},
  "instagramGrid": false,
  "schedule": {
   "instagram": "2026-12-23T20:30:00+11:00"
