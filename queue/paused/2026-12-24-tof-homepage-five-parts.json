@@ -1,0 +1,125 @@
+{
+ "id": "2026-12-24-tof-homepage-five-parts",
+ "format": "scene-video",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "anyone",
+  "topic": "anatomy-of-a-homepage",
+  "hookShape": "how-it-is-made"
+ },
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-24T07:30:00+11:00",
+  "youtube": "2026-12-24T07:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "A good homepage has 5 parts, in this order.\n\nIt says you are open, shows what you sell, has one main button, shows what it costs and shows where you are.\n\nSave this and count the parts on your own. Follow for more of how websites get made.\n\n#webdesign #websitedesign #beforeandafter #websitetips #smallbusinessowner",
+  "youtube": {
+   "title": "A good homepage has 5 parts",
+   "description": "In order: it says you are open, shows what you sell, has one main button, shows what it costs and shows where you are.\n\nSave this and count the parts on your own homepage.\n\n#webdesign #beforeandafter #websitetips"
+  }
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "A good homepage has 5 parts.",
+   "structure": "1 promise and proof",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Count the 5 parts on your homepage.",
+   "structure": "4 command",
+   "score": 7,
+   "runnerUp": true
+  },
+  {
+   "text": "Every homepage you like has these 5 parts.",
+   "structure": "2 motion toward the payoff",
+   "score": 7
+  },
+  {
+   "text": "Your homepage can answer 5 things.",
+   "structure": "5 capability",
+   "score": 6
+  },
+  {
+   "text": "These 5 parts make a homepage work.",
+   "structure": "6 outcome",
+   "score": 6
+  }
+ ],
+ "data": {
+  "scene": "kinetic",
+  "audience": "Anyone with a website",
+  "voice": {
+   "oneTake": true
+  },
+  "trialReel": true,
+  "phone": {
+   "screen": "fernleaf-after",
+   "side": "right"
+  },
+  "beats": [
+   {
+    "text": "A good homepage has 5 *parts*.",
+    "vo": "[firm] A good homepage has five parts, in this order."
+   },
+   {
+    "tag": "Part 1",
+    "text": "It says you are *open*.",
+    "vo": "One. It says you are open.",
+    "phone": {
+     "focus": "open-now"
+    }
+   },
+   {
+    "tag": "Part 2",
+    "bg": "paper",
+    "text": "It shows what you *sell*.",
+    "vo": "Two. It shows what you sell.",
+    "phone": {
+     "focus": "photo"
+    }
+   },
+   {
+    "tag": "Part 3",
+    "text": "It has one main *button*.",
+    "vo": "Three. It has one main button.",
+    "phone": {
+     "focus": "order"
+    }
+   },
+   {
+    "tag": "Part 4",
+    "bg": "amber",
+    "text": "It shows what it *costs*.",
+    "vo": "Four. It shows what it costs.",
+    "phone": {
+     "focus": "menu"
+    }
+   },
+   {
+    "tag": "Part 5",
+    "bg": "blue",
+    "text": "It shows where you *are*.",
+    "vo": "Five. It shows where you are.",
+    "phone": {
+     "focus": "map"
+    }
+   },
+   {
+    "text": "",
+    "vo": "[warm] Save this, and count the parts on yours."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this.",
+   "sub": "Count the parts on your own homepage."
+  }
+ },
+ "published": {}
+}

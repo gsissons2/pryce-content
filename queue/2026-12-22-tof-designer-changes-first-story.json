@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-22-tof-designer-changes-first-story",
+ "format": "story-video",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "business-owner",
+  "topic": "three-things-to-change-first",
+  "hookShape": "list"
+ },
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-22T07:30:00+11:00",
+  "youtube": "2026-12-22T07:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "Business owners: change these 3 things on your website first.\n\n1. Make your first line say what you do, and where. 2. Make the main button ring you. 3. Show photos of your own work.\n\nSave this and check all 3 on your own website tonight. Follow for more plain website tips.\n\n#smallbusinessowner #websitetips #smallbusinesstips #webdesign #australiansmallbusiness",
+  "youtube": {
+   "title": "Change these 3 things on your website first",
+   "description": "Business owners: three changes, in order. Make your first line say what you do and where. Make the main button ring you. Show photos of your own work in place of a bought photo.\n\nSave this and check all 3 on your own website tonight.\n\n#smallbusinessowner #websitetips #webdesign"
+  }
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "Change these 3 things first.",
+   "structure": "4 command",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "3 things to change on your website first.",
+   "structure": "1 promise and proof",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Could your first line be any business?",
+   "structure": "3 question",
+   "score": 7
+  },
+  {
+   "text": "Stop opening with ‘quality you can trust’.",
+   "structure": "4 command",
+   "score": 6
+  },
+  {
+   "text": "Your first line can say what and where.",
+   "structure": "5 capability",
+   "score": 6
+  }
+ ],
+ "data": {
+  "audience": "Business owners",
+  "business": "Stormwren Roofing",
+  "trialReel": true,
+  "before": {
+   "screen": "screens/stormwren-before.json"
+  },
+  "after": {
+   "screen": "screens/stormwren-after.json"
+  },
+  "cta": {
+   "kicker": "Try it tonight",
+   "headline": "Save this.",
+   "sub": "Check these 3 things on your own website tonight.",
+   "label": "Check these 3 on your own website",
+   "url": "Save this"
+  },
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Change these 3 things first.",
+    "vo": "[curious] Change these three things on your website first."
+   },
+   {
+    "show": "before",
+    "focus": [
+     "headline",
+     "contact"
+    ],
+    "tags": [
+     "Any roofer could say this",
+     "‘Contact us’ opens a form"
+    ],
+    "text": "This could be any roofer.",
+    "vo": "[dry] This old first page could be any roofer."
+   },
+   {
+    "show": "after",
+    "focus": "headline",
+    "text": "Say what you do and where.",
+    "vo": "[upbeat] One. Say what you do and where."
+   },
+   {
+    "show": "after",
+    "focus": "call",
+    "text": "Make the main button ring you.",
+    "vo": "Two. Make the main button ring you."
+   },
+   {
+    "show": "after",
+    "focus": "jobs",
+    "text": "Show photos of your own work.",
+    "vo": "Three. Show photos of your own work."
+   },
+   {
+    "show": "end",
+    "text": "Which will you change first?",
+    "vo": "[warm] Which will you change first? Save this."
+   }
+  ],
+  "closeup": {
+   "before": "headline",
+   "after": "headline"
+  },
+  "strikeText": "Any roofer could say this.",
+  "cover": {
+   "bg": "blue",
+   "text": "Change these 3 things on your website first.",
+   "pill": "Same website, fixed"
+  },
+  "transition": "swipe",
+  "look": {
+   "before": "The old first page",
+   "after": "The same website, rebuilt",
+   "hookTag": "Your website",
+   "bar": "thin",
+   "barText": "Before and after",
+   "pill": "paper"
+  }
+ },
+ "published": {}
+}

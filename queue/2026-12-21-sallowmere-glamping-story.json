@@ -1,8 +1,13 @@
 {
  "id": "2026-12-21-sallowmere-glamping-story",
  "format": "story-video",
- "funnel": "top",
+ "funnel": "middle",
  "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "guests-ask-is-there-a-toilet",
+  "hookShape": "question"
+ },
  "instagramGrid": false,
  "schedule": {
   "instagram": "2026-12-21T12:30:00+11:00",
@@ -10,11 +15,11 @@
   "youtube": "2026-12-21T18:00:00+11:00"
  },
  "captions": {
-  "instagram": "What do guests email you to ask before they book? If it’s “is there a toilet?”, your website should already say so.\n\nMost guests won’t email. They book somewhere that tells them. Save this and check what your own website says tonight. Follow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #holidayparkowner #smallbusinessowner #webdesign",
-  "tiktok": "Glamping owners: if guests have to email you to ask “is there a toilet?”, your website should already say so. Check yours tonight. Follow for one website fix a day. #accommodationmarketing #tourismbusiness #webdesign",
+  "instagram": "What do guests email you to ask before they book? If it’s “is there a toilet?”, your website should already say so.\n\nMost guests won’t email. They book somewhere that tells them. Comment AUDIT for a free check of your website. I’ll send you the link, and it tells you what to fix first, in plain English.\n\n#accommodationmarketing #tourismbusiness #holidayparkowner #smallbusinessowner #webdesign",
+  "tiktok": "Glamping owners: if guests have to email you to ask “is there a toilet?”, your website should already say so. Most won’t email. They book elsewhere. Comment AUDIT for a free check of your website. #accommodationmarketing #tourismbusiness #webdesign",
   "youtube": {
    "title": "Glamping owners: the question your website should answer",
-   "description": "A typical glamping website only says ‘everything you need is provided’, so guests have to email to ask if there is a toilet. The rebuilt website says a real bed and your own bathroom on the first screen. One step for tonight: write down the question guests ask you most, and check your website answers it. Save this, and follow for one website fix a day."
+   "description": "A typical glamping website only says ‘everything you need is provided’, so guests have to email to ask if there is a toilet. Most don’t ask. They book elsewhere. The rebuilt website says a real bed and your own bathroom on the first screen. Comment AUDIT for a free check of your website, or visit prycedigital.com/audit"
   }
  },
  "alt": [],
@@ -28,11 +33,11 @@
    "screen": "screens/sallowmere-after.json"
   },
   "cta": {
-   "kicker": "Try it tonight",
-   "headline": "Save this.",
-   "sub": "Check your own website tonight.",
-   "label": "Check your own website tonight",
-   "url": "Save this"
+   "kicker": "For a free check of your website:",
+   "headline": "Comment AUDIT.",
+   "sub": "I’ll send you the link. It says what to fix first, in plain English.",
+   "label": "For a free check of your website",
+   "url": "Comment AUDIT"
   },
   "beats": [
    {
@@ -78,7 +83,7 @@
    {
     "show": "end",
     "text": "What do guests ask you?",
-    "vo": "[warm] What do guests ask you? Save this, and check yours."
+    "vo": "[warm] What do guests ask you? Comment AUDIT for a free check of your website."
    }
   ],
   "closeup": {

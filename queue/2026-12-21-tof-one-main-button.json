@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-21-tof-one-main-button",
+ "format": "scene-video",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "business-owner",
+  "topic": "one-main-button",
+  "hookShape": "rule"
+ },
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-21T07:30:00+11:00",
+  "youtube": "2026-12-21T07:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "Business owners: your website needs one main button.\n\nFor a plumber it is Call. For a motel it is Book. For a café it is Order. Pick the one thing you want people to do and make that button the biggest thing on the page.\n\nSave this and count the buttons on your own website tonight. Follow for more plain website tips.\n\n#smallbusinessowner #websitetips #smallbusinesstips #webdesign #australiansmallbusiness",
+  "youtube": {
+   "title": "Your website needs one main button",
+   "description": "Business owners: for a plumber it is Call, for a motel it is Book, for a café it is Order. Pick the one thing you want people to do and make that button the biggest thing on the page.\n\nSave this and count the buttons on your own website tonight.\n\n#smallbusinessowner #websitetips #webdesign"
+  }
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "Your website needs 1 main button.",
+   "structure": "4 command",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Count the buttons on your website. You need 1.",
+   "structure": "2 motion toward the payoff",
+   "score": 7,
+   "runnerUp": true
+  },
+  {
+   "text": "3 businesses, 3 websites, 1 button each.",
+   "structure": "1 promise and proof",
+   "score": 7
+  },
+  {
+   "text": "Your website can do one job well.",
+   "structure": "5 capability",
+   "score": 5
+  },
+  {
+   "text": "This one button gets pressed.",
+   "structure": "6 outcome",
+   "score": 5
+  }
+ ],
+ "data": {
+  "scene": "kinetic",
+  "audience": "Business owners",
+  "voice": {
+   "oneTake": true
+  },
+  "trialReel": true,
+  "phone": {
+   "screen": "southgate-after",
+   "side": "right"
+  },
+  "beats": [
+   {
+    "text": "Your website needs 1 main *button*.",
+    "vo": "[firm] Your website needs one main button."
+   },
+   {
+    "tag": "A plumber",
+    "text": "For a plumber, it is *Call*.",
+    "vo": "For a plumber, it is Call.",
+    "phone": {
+     "screen": "southgate-after",
+     "focus": "call"
+    }
+   },
+   {
+    "tag": "A motel",
+    "text": "For a motel, it is *Book*.",
+    "vo": "For a motel, it is Book.",
+    "phone": {
+     "screen": "wattlecreek-after",
+     "focus": "book"
+    }
+   },
+   {
+    "tag": "A café",
+    "text": "For a café, it is *Order*.",
+    "vo": "For a café, it is Order.",
+    "phone": {
+     "screen": "fernleaf-after",
+     "focus": "order"
+    }
+   },
+   {
+    "tag": "Your website",
+    "bg": "blue",
+    "text": "Make that button the *biggest*.",
+    "vo": "[upbeat] Pick the one thing you want people to do. Make that button the biggest.",
+    "phone": {
+     "screen": "southgate-after",
+     "focus": "call"
+    }
+   },
+   {
+    "text": "",
+    "vo": "[warm] Save this, and count your own buttons tonight."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this.",
+   "sub": "Count the buttons on your own website tonight."
+  }
+ },
+ "published": {}
+}
