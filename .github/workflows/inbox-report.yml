@@ -24,7 +24,13 @@ permissions:
 jobs:
   report:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
+    # Job permissions replace the ones at the top of this file. contents: write lets the 9am run commit
+    # data/goal-progress.json (the impressions goal's daily snapshot). id-token is listed so the website
+    # numbers in the socials report (publish/funnel.py) keep their sign-in.
+    permissions:
+      contents: write
+      id-token: write
     steps:
       - name: Is a report due?
         id: due
@@ -86,6 +92,21 @@ jobs:
           FB_MIRROR_INSTAGRAM: ${{ vars.FB_MIRROR_INSTAGRAM }}
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
         run: python -m publish.social_report
+
+      # The impressions goal (publish/goal.py): one snapshot a day, committed like the weekly calibration.
+      - name: Save the goal snapshot
+        if: steps.due.outputs.slot != '' && steps.sent.outputs.cache-hit != 'true' && (endsWith(steps.due.outputs.slot, '-9') || startsWith(steps.due.outputs.slot, 'manual-'))
+        continue-on-error: true
+        run: |
+          git add data/goal-progress.json 2>/dev/null || { echo "No goal snapshot."; exit 0; }
+          if git diff --cached --quiet; then echo "No change to the goal snapshot."; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Goal: daily impressions snapshot [skip ci]"
+          for i in 1 2 3; do
+            if git pull -q --rebase --autostash origin main && git push -q origin HEAD:main; then echo "Pushed."; exit 0; fi
+            sleep 5
+          done
+          echo "::warning::could not push the goal snapshot"
 
       - name: Remember it was sent
         if: steps.due.outputs.slot != '' && steps.sent.outputs.cache-hit != 'true'
