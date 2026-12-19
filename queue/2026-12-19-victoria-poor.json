@@ -132,10 +132,21 @@
    }
   ]
  },
- "published": {},
+ "published": {
+  "facebook": {
+   "id": "1424105964130333_122100068565589562",
+   "url": "https://www.facebook.com/122100068655589562/posts/122100068565589562",
+   "at": "2026-12-19T08:52:25Z"
+  },
+  "instagram": {
+   "id": "18122566159800269",
+   "url": "https://www.instagram.com/p/DhH8XI7jbmT/",
+   "at": "2026-12-19T08:53:14Z"
+  }
+ },
  "failed": {
   "tiktok": {
-   "at": "2026-12-19T08:41:55Z",
+   "at": "2026-12-19T08:53:19Z",
    "error": "Zernio tiktok publish failed: TikTok is currently rejecting public photo posts (a TikTok-side issue we have reported). Video posts and photo posts with Followers, Friends or Only-me visibility work. Retry later or change visibility.",
    "history": [
     {
@@ -145,8 +156,13 @@
     {
      "at": "2026-12-19T08:41:55Z",
      "error": "Zernio tiktok publish failed: TikTok is currently rejecting public photo posts (a TikTok-side issue we have reported). Video posts and photo posts with Followers, Friends or Only-me visibility work. Retry later or change visibility."
+    },
+    {
+     "at": "2026-12-19T08:53:19Z",
+     "error": "Zernio tiktok publish failed: TikTok is currently rejecting public photo posts (a TikTok-side issue we have reported). Video posts and photo posts with Followers, Friends or Only-me visibility work. Retry later or change visibility."
     }
-   ]
+   ],
+   "gave_up": true
   }
  }
 }
