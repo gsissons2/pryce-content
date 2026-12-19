@@ -99,3 +99,21 @@ python -m unittest tests.test_publish
 - **Token check** (weekly, Monday morning): prints who each credential belongs to, refreshes the Instagram token, and opens an issue if a token expires within 10 days.
 - **Redeploy media** (manual): publishes the `media` branch to Pages again. Use it if a Publish run failed at the Pages step.
 - **Media cleanup** (monthly): on the `media` branch, deletes `media/` folders older than 45 days and `previews/` older than 14 days, squashes the branch to one commit so old videos stop taking space, force-pushes only `media`, and redeploys Pages. Preview links on old PRs stop working after that.
+
+## Tracked links
+
+Every prycedigital.com address in a caption, DM reply or comment reply is tagged when it goes out
+(`publish/links.py`), so the site can tell which platform and which post a visitor came from. Write
+plain addresses (`prycedigital.com/book`) in specs; never write the tagged form by hand.
+
+- Clickable places (Facebook, LinkedIn, keyword DMs, emails, letters' QR codes):
+  `https://prycedigital.com/go/<where>/<post id>?p=<placement>&to=/book`
+- Typed places (Instagram, TikTok and YouTube Shorts captions, profile links):
+  `prycedigital.com/ig`, `/tt`, `/yt`, `/fb`, `/in` (lands on /audit), or `prycedigital.com/ig/book`.
+- Profile links must be the short form for that platform, e.g. the Instagram bio link is `prycedigital.com/ig`.
+- For anything outside this repo (a letter, an email, a press mention) make the link with
+  `python -c "from publish import links; print(links.tracked('letter', 'batch3-017', 'qr'))"`.
+
+The daily socials report's Website section (`publish/funnel.py`) reads the totals back: visits by
+source, taps per link, and enquiries. It signs in with the workflow's own GitHub token, so there is
+no secret to set.

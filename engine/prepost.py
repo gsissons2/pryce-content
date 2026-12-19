@@ -6,6 +6,12 @@ audits of Dec 2026) and the Ripping-style checks Graham asked for on 18 Dec 2026
 in the first 3 seconds, one idea per line, no dead air, a live comment keyword, nothing under the
 app buttons. The retention curve is a rough guide built from the same rules, never a measurement.
 
+Hooks first (Graham, 19 Dec 2026; docs/HOOKS.md): on carousels and videos alike the opening is also
+checked for what the hook rubric can measure from a spec: a number or dollar figure, the reader named,
+no banned opener, and for videos the hook on screen in the first beat and a comment word that is live.
+The rubric's other points (proof on frame 0, motion in 3 s, an open question, only-us) need eyes: the
+writer scores them in the PR body.
+
 render.py calls run() after each render and writes out/<id>/prepost.json. publish/preview.py
 shows the score in the PR comment and fails the check (so the batch can't auto-post) when a post
 scores under config/prepost.json "holdBelow". It never blocks the publisher itself.
@@ -29,6 +35,16 @@ WEBSITE = re.compile(r"\b(websites?|homepages?|home pages?|sites?|web sites?)\b"
 HOOKY = re.compile(r"(\?|\$|\d|\byou\b|\byour\b|\byou're\b|\bstop\b|\bnever\b|\bevery\b)", re.I)
 TAG = re.compile(r"\[[^\]]*\]")
 COMMENT_WORD = re.compile(r"\bComment\s+([A-Z]{3,})\b")
+NUMBER = re.compile(r"(\$|\d|\b(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|(thir|four|fif|six|seven|eigh|nine)teen|twenty|thirty|forty|fifty|"
+                    r"sixty|seventy|eighty|ninety|hundred|thousand|million|half|twice|double)\b)", re.I)
+# Starting lists; config/prepost.json "readers" and "bannedOpeners" replace them.
+READERS = ["motel", "motor inn", "caravan park", "holiday park", "cabin", "cottage", "b&b", "bnb", "bed and breakfast",
+           "guesthouse", "guest house", "glamping", "apartment", "accommodation", "homestead", "inn", "lodge", "retreat",
+           "plumber", "electrician", "sparky", "roofer", "builder", "tradie", "trades", "owner"]
+BANNED_OPENERS = ["welcome", "hi ", "hi,", "hey", "hello", "g'day", "gday", "did you know", "have you ever", "ever wondered",
+                  "in this video", "in this post", "today we", "today i", "let's talk about", "lets talk about",
+                  "we're pryce", "we are pryce", "i'm ", "my name is", "here are", "tips for", "are you a", "are you an",
+                  "looking for"]
 
 
 def config() -> dict:
@@ -45,6 +61,42 @@ def live_keywords() -> set[str]:
     return {k.upper() for s in sets for k in s.get("keywords", [])}
 
 
+def _plain(text: str) -> str:
+    """Voice tags, kinetic *marks* and curly quotes out, so "[dry] ‘Welcome to..." starts with "welcome"."""
+    text = TAG.sub(" ", str(text or "")).replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"')
+    return " ".join(text.replace("*", "").split())
+
+
+def names_reader(text: str, readers: list[str]) -> bool:
+    low = _plain(text).lower()
+    return any(re.search(r"(?<![a-z])" + re.escape(r.lower()) + r"(s|es|'s)?(?![a-z])", low) for r in readers)
+
+
+def banned_opener(text: str, banned: list[str]) -> str | None:
+    low = _plain(text).lower().lstrip("\"' ")
+    for b in banned:
+        if low.startswith(b.lower()) and (b.endswith((" ", ",")) or not low[len(b):len(b) + 1].isalpha()):
+            return b.strip(" ,")
+    return None
+
+
+def check_hook_rubric(rep: "Report", cfg: dict, prefix: str, hook: str, support: str, number_in: str,
+                      where: str, support_name: str) -> None:
+    """What docs/HOOKS.md's rubric asks that a spec can show. prefix is "cover" (carousels) or "hook" (videos)."""
+    if not _plain(hook):
+        return
+    opener = banned_opener(hook, cfg.get("bannedOpeners") or BANNED_OPENERS)
+    if opener:
+        rep.fix(f"{prefix}.banned_opener", 8, f"{where} opens with \"{opener}\", a banned opener (docs/HOOKS.md). "
+                "Open on what the owner loses or gains.", 0.0, "hook")
+    if not NUMBER.search(_plain(hook) + " " + _plain(number_in)):
+        rep.fix(f"{prefix}.no_number", 4, f"{where} has no number or dollar figure. Put one in: a dollar loss, "
+                "a count of taps, a share of sites.", 0.0, "hook")
+    if not names_reader(hook + " " + support, cfg.get("readers") or READERS):
+        rep.fix(f"{prefix}.no_reader", 4, f"Neither {where[0].lower() + where[1:]} nor {support_name} names the reader. "
+                "Say who it is for: motel owners, caravan parks, B&Bs, plumbers.", 0.0, "hook")
+
+
 def _words(text: str) -> list[str]:
     return [w for w in TAG.sub(" ", text or "").replace("...", " ").split() if re.search(r"\w", w)]
 
@@ -52,12 +104,14 @@ def _words(text: str) -> list[str]:
 def _sentences(text: str) -> int:
     """Full stops, not the "..." pauses the voice direction uses."""
     text = re.sub(r"\.\.\.|…", " ", TAG.sub(" ", text or ""))
-    return len([s for s in re.split(r"[.?!]+", text) if re.search(r"\w", s)])
+    # a full stop inside "6.5" or "Booking.com" doesn't end a sentence
+    return len([s for s in re.split(r"[.?!]+(?=\s|$|[\"'’”)])", text) if re.search(r"\w", s)])
 
 
 class Report:
-    def __init__(self, weights: dict | None = None):
+    def __init__(self, weights: dict | None = None, cfg: dict | None = None):
         self.weights = weights or {}
+        self.cfg = cfg or {}
         self.score = 100
         self.fixes: list[dict] = []
         self.dips: list[tuple[float, float]] = []  # (second, extra drop in %)
@@ -100,10 +154,12 @@ def check_flash(spec: dict, rep: Report, meta: dict | None) -> float:
     else:
         if len(_words(hook)) > 9:
             rep.fix("hook.long", 8, f"The hook is {len(_words(hook))} words. Keep it to 9 or fewer: it is read in one glance.", 0.0, "hook")
-        if not HOOKY.search(hook):
+        if not HOOKY.search(hook) and not NUMBER.search(hook):
             rep.fix("hook.no_pull", 7, "The hook has no number, question or \"you/your\". Lead with the owner's loss.", 0.0, "hook")
         if not WEBSITE.search(hook + " " + str(f.get("kicker") or "")):
             rep.fix("hook.no_website", 6, "Neither the hook nor the kicker says website or homepage.", 0.0, "hook")
+        check_hook_rubric(rep, rep.cfg, "hook", hook, f"{f.get('kicker') or ''} {f.get('line') or ''} {d.get('vo') or ''}",
+                          value, "The hook", "the kicker, the line under the number or the spoken line")
     if not value:
         rep.fix("flash.no_number", 15, "No big number (data.flash.value).", 0.0, "hook")
     if not f.get("line"):
@@ -150,8 +206,18 @@ def check_video(spec: dict, rep: Report, meta: dict | None, voice: list | None):
     if first_stop > HOOK_SECS:
         rep.fix("hook.first_sentence_long", 8, f"The first sentence runs to {first_stop:.1f} s. Land the hook by 3 s: cut it in two.",
                 first_stop, "hook")
-    if not HOOKY.search(TAG.sub("", first.get("vo", ""))):
+    if not HOOKY.search(TAG.sub("", first.get("vo", ""))) and not NUMBER.search(_plain(first.get("vo", ""))):
         rep.fix("hook.no_pull", 7, "The opening line has no number, question or \"you/your\". Lead with the owner's loss.", 0.0, "hook")
+    # The hook rubric (docs/HOOKS.md): the hook is on screen in the first beat, with a number, for a named reader
+    if not _plain(first.get("text", "")):
+        rep.fix("hook.no_frame0_text", 6, "The first beat has no on-screen text, so the hook isn't on the first frame. "
+                "Give beat 1 a \"text\" line.", 0.0, "hook")
+    opener = banned_opener(first.get("vo", ""), rep.cfg.get("bannedOpeners") or BANNED_OPENERS)
+    if opener and not banned_opener(first.get("text", ""), rep.cfg.get("bannedOpeners") or BANNED_OPENERS):
+        rep.fix("hook.banned_opener", 8, f"The first spoken line opens with \"{opener}\", a banned opener (docs/HOOKS.md). "
+                "Open on what the owner loses or gains.", 0.0, "hook")
+    check_hook_rubric(rep, rep.cfg, "hook", first.get("text", "") or first.get("vo", ""), first.get("vo", ""),
+                      first.get("vo", ""), "The opening line", "the first spoken line")
 
     # One idea per line (15 points)
     lost = 0
@@ -218,10 +284,13 @@ def check_carousel(spec: dict, rep: Report):
     else:
         if len(hook) > 50 or len(_words(hook)) > 9:
             rep.fix("cover.hook_long", 10, f"Cover hook is {len(_words(hook))} words. Keep it to 9 or fewer so it reads as a thumbnail.", area="hook")
-        if not HOOKY.search(hook):
+        if not HOOKY.search(hook) and not NUMBER.search(hook):
             rep.fix("cover.no_pull", 7, "Cover hook has no number, question or \"you/your\". Lead with the owner's loss.", area="hook")
     if spec["format"] == "redesign-carousel" and not WEBSITE.search(d.get("hookSub", "")):
         rep.fix("cover.no_website", 5, "hookSub doesn't say website or homepage, so it may not read as a redesign.", area="hook")
+    stat = d.get("coverStat") or {}
+    check_hook_rubric(rep, rep.cfg, "cover", hook, f"{d.get('hookSub') or ''} {d.get('coverKicker') or ''} {stat.get('label') or ''}",
+                      str(stat.get("value") or ""), "The cover hook", "hookSub")
 
 
 # Shared --------------------------------------------------------------------
@@ -230,6 +299,10 @@ def check_captions_cta(spec: dict, rep: Report, keywords: set[str]):
     texts = [v if isinstance(v, str) else " ".join(map(str, v.values())) for v in caps.values() if v]
     asked = {w for t in texts for w in COMMENT_WORD.findall(t)}
     cta = spec.get("data", {}).get("cta")
+    if isinstance(cta, dict):  # the word a video types on screen at the end, or a carousel's "Comment AUDIT." slide
+        if isinstance(cta.get("word"), str) and cta["word"].strip():
+            asked.add(cta["word"].strip().upper())
+        asked |= set(COMMENT_WORD.findall(str(cta.get("headline") or "")))
     dead = sorted(w for w in asked if w not in keywords)
     if dead:
         rep.fix("cta.dead_keyword", 10, f"Comment {', '.join(dead)} has no auto-reply set up. Add it to config/comment-automations.json "
@@ -243,6 +316,24 @@ def check_captions_cta(spec: dict, rep: Report, keywords: set[str]):
             rep.fix("cta.caption_cut", 3, "The Instagram caption's first line is cut off at about 125 characters. Shorten it.", area="cta")
 
 
+def check_candidates(spec: dict, rep: Report):
+    """The optional "hooks" list (docs/SPEC.md): the five hooks written for this post. Advice only, no points."""
+    hooks = spec.get("hooks")
+    if hooks is None:
+        return
+    rows = [h for h in hooks if isinstance(h, dict) and h.get("text")] if isinstance(hooks, list) else []
+    picked = [h for h in rows if h.get("picked")]
+    msg = None
+    if len(rows) < 5:
+        msg = f"\"hooks\" lists {len(rows)} candidate{'s' if len(rows) != 1 else ''}. Write five, ship the best two (docs/HOOKS.md)."
+    elif len(picked) != 1:
+        msg = f"\"hooks\" marks {len(picked)} as picked. Mark exactly one."
+    elif any(isinstance(h.get("score"), (int, float)) and h["score"] > picked[0].get("score", 0) for h in rows):
+        msg = "A hook in \"hooks\" outscores the picked one. Ship the best, or say why not in the PR body."
+    if msg:
+        rep.fixes.append({"rule": "note", "pts": 0, "at": None, "area": "note", "msg": msg})
+
+
 def check_layout(checks: list, rep: Report):
     warns = [c for c in checks or [] if c.get("level") == "warn"]
     for c in warns[:5]:
@@ -251,7 +342,7 @@ def check_layout(checks: list, rep: Report):
 
 def run(spec: dict, checks: list | None = None, meta: dict | None = None, voice: list | None = None) -> dict:
     cfg = config()
-    rep = Report(cfg.get("weights"))
+    rep = Report(cfg.get("weights"), cfg)
     curve: list[int] = []
     if spec.get("format") in CAROUSELS:
         check_carousel(spec, rep)
@@ -259,6 +350,7 @@ def run(spec: dict, checks: list | None = None, meta: dict | None = None, voice:
         dur = check_video(spec, rep, meta, voice)
         curve = retention(rep, dur) if dur else []
     check_captions_cta(spec, rep, live_keywords())
+    check_candidates(spec, rep)
     check_layout(checks or [], rep)
     score = max(0, rep.score)
     hold = bool(cfg.get("enabled", True)) and score < cfg["holdBelow"] and not spec.get("prepostOverride")

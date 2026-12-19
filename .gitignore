@@ -5,3 +5,4 @@ __pycache__/
 _media/
 # Local secrets written by `elevenlabs onboard`
 /.env
+.whisper/

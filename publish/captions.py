@@ -3,6 +3,8 @@ from __future__ import annotations
 
 import re
 
+from . import links
+
 INSTAGRAM_CAPTION = 2200
 INSTAGRAM_HASHTAGS = 30
 INSTAGRAM_MENTIONS = 20
@@ -54,14 +56,16 @@ def first_sentence(text: str) -> str:
     return re.split(r"(?<=[.?!])\s+", line, maxsplit=1)[0] if line else ""
 
 
-def _caption(spec: dict, platform: str) -> str:
-    value = (spec.get("captions") or {}).get(platform)
-    return value if isinstance(value, str) else ""
+def _caption(spec: dict, key: str, platform: str | None = None) -> str:
+    """captions[key] with any prycedigital.com address tagged for the platform it is going to (publish/links.py)."""
+    value = (spec.get("captions") or {}).get(key)
+    return links.tag_text(value, platform or key, spec.get("id", "")) if isinstance(value, str) else ""
 
 
-def instagram_caption(spec: dict) -> tuple[str, list[str]]:
+def instagram_caption(spec: dict, platform: str = "instagram") -> tuple[str, list[str]]:
+    """`platform` is where the caption is going when another platform borrows it (Facebook mirrors Instagram)."""
     warnings = []
-    text = _caption(spec, "instagram")
+    text = _caption(spec, "instagram", platform)
     if not text:
         warnings.append("instagram: no caption, posting without one")
     tags = HASHTAG.findall(text)
@@ -103,7 +107,7 @@ def tiktok_caption(spec: dict, kind: str) -> tuple[dict, list[str]]:
     warnings = []
     text = _caption(spec, "tiktok")
     if not text:
-        text = _caption(spec, "instagram")
+        text = _caption(spec, "instagram", "tiktok")
         warnings.append("tiktok: no caption, using the Instagram caption")
     if kind == "video":
         caption, cut = trim(text, TIKTOK_VIDEO_CAPTION, utf16_len)
@@ -124,9 +128,9 @@ def youtube_meta(spec: dict) -> tuple[str, str, list[str]]:
     yt = (spec.get("captions") or {}).get("youtube")
     yt = yt if isinstance(yt, dict) else {}
     title = (yt.get("title") or "").strip()
-    description = yt.get("description") or ""
+    description = links.tag_text(yt.get("description") or "", "youtube", spec.get("id", ""))
     if not title:
-        title = first_line(_caption(spec, "tiktok") or _caption(spec, "instagram"))
+        title = first_line(_caption(spec, "tiktok", "youtube") or _caption(spec, "instagram", "youtube"))
         warnings.append("youtube: no captions.youtube.title, using the first line of another caption")
     if not title:
         title = spec.get("id", "Pryce Digital")
