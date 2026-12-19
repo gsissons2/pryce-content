@@ -1,6 +1,7 @@
 {
  "id": "2026-12-31-receipt-six-steps",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -9,24 +10,25 @@
   "tiktok": "2026-12-31T12:45:00+11:00"
  },
  "captions": {
-  "instagram": "Motel owners: how many steps does the booking form on your website have?\nA guest who gives up part way books on Booking.com instead, and Booking.com keeps about 15%. That is $41.70 of a 2-night, $278 stay. Ten bookings like that cost $417.\n\nComment STEPS and I’ll send you a free 2-minute video of your own website on a phone, with the steps to book counted.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
-  "tiktok": "Motel owners: how many steps is the booking form on your website? A guest who gives up books on Booking.com, which keeps about 15%. Comment STEPS for a free video of yours. #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "instagram": "Motel owners: how many steps does the booking form on your website have?\nA guest who gives up part way books on Booking.com instead, and Booking.com keeps about 15%. That is $41.70 of a 2-night, $278 stay. Ten bookings like that cost $417.\n\nComment AUDIT and I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "tiktok": "Motel owners: how many steps is the booking form on your website? A guest who gives up books on Booking.com, which keeps about 15%. Comment AUDIT for a free check of your website. #accommodationmarketing #tourismbusiness #smallbusinessowner",
   "youtube": {
    "title": "Is Booking.com worth it for a small motel? One stay, itemised",
-   "description": "A guest gives up on a six-step booking form and books the same motel room on Booking.com. On a 2-night, $278 stay, Booking.com keeps about 15%, which is $41.70, so the motel keeps $236.30. Ten bookings like that cost $417. Comment STEPS for a free 2-minute video of your own website on a phone, or visit prycedigital.com/audit"
+   "description": "A guest gives up on a six-step booking form and books the same motel room on Booking.com. On a 2-night, $278 stay, Booking.com keeps about 15%, which is $41.70, so the motel keeps $236.30. Ten bookings like that cost $417. Comment AUDIT and I’ll send you a link to book a free check of your website, or visit prycedigital.com/audit"
   }
  },
  "alt": [],
  "variantOf": "2026-12-28-walk-motel-taps",
  "hooks": [
   {
-   "text": "Your website’s booking form has 6 steps. Guests give up at step 2.",
+   "text": "Your 6-step booking form loses guests, and each one costs you $41.70.",
    "score": 9,
    "picked": true
   },
   {
    "text": "Booking.com keeps $41.70 when a guest gives up on your booking form.",
-   "score": 8
+   "score": 8,
+   "runnerUp": true
   },
   {
    "text": "Ten guests who give up on your booking form cost you $417.",
@@ -51,14 +53,34 @@
    "oneTake": true
   },
   "receipt": {
-   "title": "Booking statement",
+   "title": "One motel booking",
    "sub": "Queen room · Sat 9 to Mon 11 Jan"
   },
   "beats": [
    {
-    "text": "Your booking form has 6 steps.",
-    "vo": "[dry] Your website's booking form has six steps.",
+    "text": "Your 6-step booking form loses guests.",
+    "vo": "[dry] Your website’s six-step booking form loses guests. Here is what one costs you.",
     "lines": [
+     {
+      "l": "Guest started on",
+      "r": "Your website"
+     },
+     {
+      "l": "Gave up at",
+      "r": "Step 2 of 6",
+      "red": true
+     }
+    ]
+   },
+   {
+    "text": "They book on Booking.com.",
+    "vo": "[flat] They give up at step two and book on Booking.com instead.",
+    "lines": [
+     {
+      "l": "Booked through",
+      "r": "Booking.com",
+      "red": true
+     },
      {
       "l": "2 nights x $139",
       "r": "$278.00"
@@ -66,18 +88,7 @@
     ]
    },
    {
-    "text": "Guests give up at step 2.",
-    "vo": "[flat] Guests give up at step two and book on Booking.com instead.",
-    "lines": [
-     {
-      "l": "Booked through",
-      "r": "Booking.com",
-      "red": true
-     }
-    ]
-   },
-   {
-    "text": "Booking.com keeps $41.70.",
+    "text": "Booking.com keeps $41.70 of $278.",
     "vo": "[dry] Booking.com keeps forty-one dollars seventy of your two seventy-eight.",
     "lines": [
      {
@@ -116,13 +127,13 @@
    },
    {
     "text": "",
-    "vo": "[warm] Comment STEPS and I'll count yours for free."
+    "vo": "[warm] Comment AUDIT for a free check of your website."
    }
   ],
   "cta": {
-   "word": "STEPS",
-   "kicker": "How many steps is your booking form?",
-   "sub": "I’ll send you a free 2-minute video of your own website on a phone, with the steps to book counted."
+   "word": "AUDIT",
+   "kicker": "Want a free check of your website?",
+   "sub": "I’ll send you a link to book it. I look at your website on a phone and tell you what to fix first."
   },
   "audience": "Motel owners",
   "phone": {

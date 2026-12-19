@@ -1,13 +1,14 @@
 {
  "id": "2027-01-01-kelpwater-caravan-park-story",
  "format": "story-video",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
   "instagram": "2027-01-01T12:30:00+11:00"
  },
  "captions": {
-  "instagram": "Caravan park owners: it’s school holidays. Could a parent book a January site on your website tonight, on a phone, without printing anything?\n\nFree check of your website: link in bio.\n\n#caravanparkowner #holidayparkowner #tourismbusiness #accommodationmarketing #smallbusinessowner"
+  "instagram": "Caravan park owners: could a parent book a January camp site on your website tonight, on a phone, without printing anything?\n\nPut the prices on the page and let them book there. Save this and check your own website tonight. Follow for one website fix a day.\n\n#caravanparkowner #holidayparkowner #tourismbusiness #accommodationmarketing #smallbusinessowner"
  },
  "alt": [],
  "data": {
@@ -18,12 +19,15 @@
   "after": {
    "screen": "screens/kelpwater-after.json"
   },
-  "cta": "bio",
+  "cta": {
+   "label": "Save this video",
+   "url": "Check yours tonight"
+  },
   "beats": [
    {
     "show": "hook",
-    "text": "A parent is on your website.",
-    "vo": "[curious] A parent is on your website right now."
+    "text": "Your website’s PDF prices lose bookings.",
+    "vo": "[dry] Your website’s PDF prices lose bookings. Here’s how."
    },
    {
     "show": "before",
@@ -35,8 +39,8 @@
      "Prices: a PDF to download",
      "To book: a form to print"
     ],
-    "text": "They must print a form.",
-    "vo": "[sigh] To book, they must download prices and print a form."
+    "text": "Parents must print a form.",
+    "vo": "[sigh] To book, parents must download the prices and print a form."
    },
    {
     "show": "before",
@@ -48,20 +52,20 @@
    {
     "show": "after",
     "focus": "rates",
-    "text": "This website shows January’s prices.",
-    "vo": "[upbeat] Rebuilt, this website shows January’s prices."
+    "text": "Fixed. It shows January’s prices.",
+    "vo": "[upbeat] Here’s that website, fixed. It shows January’s prices on the page."
    },
    {
     "show": "after",
     "focus": "booking",
     "tap": "book",
-    "text": "They book a site straight away.",
-    "vo": "[pleased] And they book a site straight away."
+    "text": "They book a camp site tonight.",
+    "vo": "[pleased] And they book a camp site tonight."
    },
    {
     "show": "end",
     "text": "Are your prices still a PDF?",
-    "vo": "[warm] Are your prices still a PDF? Link in bio."
+    "vo": "[warm] Are your prices still a PDF? Save this."
    }
   ],
   "closeup": {
@@ -80,13 +84,37 @@
   },
   "look": {
    "before": "The usual website",
-   "after": "Rebuilt",
-   "hookTag": "Website redesign",
+   "after": "The same website, fixed",
+   "hookTag": "A caravan park website, before and after",
    "bar": "thick",
-   "barText": "Homepage rebuild",
+   "barText": "Before and after",
    "pill": "paper"
   },
   "audience": "Caravan park owners"
  },
- "published": {}
+ "published": {},
+ "hooks": [
+  {
+   "text": "Your website’s PDF prices lose bookings.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "Your January prices are a PDF download.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "A parent can’t book your park without a printer.",
+   "score": 8
+  },
+  {
+   "text": "Could a parent book a January camp site on your website tonight?",
+   "score": 7
+  },
+  {
+   "text": "Are your prices still a PDF?",
+   "score": 6
+  }
+ ]
 }

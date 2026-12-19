@@ -1,6 +1,7 @@
 {
  "id": "2026-12-29-receipt-holiday-week",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -48,7 +49,7 @@
    "oneTake": true
   },
   "receipt": {
-   "title": "Booking statement",
+   "title": "One cabin booking",
    "sub": "Family cabin · Sat 2 to Thu 7 Jan"
   },
   "beats": [
@@ -108,13 +109,13 @@
    },
    {
     "text": "",
-    "vo": "[warm] Want guests to book on your own website? Comment AUDIT."
+    "vo": "[warm] Comment AUDIT for a free check of your website."
    }
   ],
   "cta": {
    "word": "AUDIT",
-   "kicker": "Want guests booking on your own website?",
-   "sub": "I’ll send you a link to book a free check of your website: what I’d change so holiday guests book with you, not Booking.com."
+   "kicker": "Want a free check of your website?",
+   "sub": "I’ll send you a link to book it: what I’d change so holiday guests book with you, not Booking.com."
   },
   "audience": "Caravan park owners",
   "phone": {

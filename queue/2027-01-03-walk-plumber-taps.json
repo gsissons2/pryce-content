@@ -1,6 +1,7 @@
 {
  "id": "2027-01-03-walk-plumber-taps",
  "format": "race-video",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -9,35 +10,36 @@
   "tiktok": "2027-01-03T12:45:00+11:00"
  },
  "captions": {
-  "instagram": "Plumbers: how many taps does it take a customer to reach you from your website?\nOn a typical quote form it takes five, and then they wait 2 to 3 business days for a reply. A Call button takes one.\n\nComment PIPE and send you a free 2-minute video of your own website on a phone, with the taps counted.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
-  "tiktok": "Plumbers: we counted the taps it takes to reach a typical plumber from their website. Five, then a 2 to 3 day wait for a reply. How many is yours? Comment PIPE for a free video of your website. #plumbingbusiness #tradiebusiness #smallbusinessowner",
+  "instagram": "Plumbers: how many steps does it take a customer to reach you from your website?\nOn a typical quote form it takes five, and then they wait 2 to 3 business days for a reply. A Call button takes one.\n\nSave this and count the steps on your own website tonight. Follow for one website fix a day.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "tiktok": "Plumbers: we counted the steps it takes to reach a typical plumber from their website. Five, then a 2 to 3 day wait for a reply. Save this and count yours tonight. #plumbingbusiness #tradiebusiness #smallbusinessowner",
   "youtube": {
-   "title": "How to get more leads as a plumber: count the taps to call you",
-   "description": "We counted the taps it takes to reach a plumber from a typical plumbing website: five taps into a quote form, then a reply in 2 to 3 business days. On the fixed website it is one tap on a Call button. Comment PIPE for a free 2-minute video of your own website on a phone, or visit prycedigital.com/audit"
+   "title": "How to get more leads as a plumber: count the steps to call you",
+   "description": "We counted the steps it takes to reach a plumber from a typical plumbing website: five steps into a quote form, then a reply in 2 to 3 business days. On the same website, fixed, it is one press on a Call button. Save this and count the steps on your own website tonight."
   }
  },
  "alt": [],
  "variantOf": "2026-12-29-kinetic-plumber-number",
  "hooks": [
   {
-   "text": "Your website takes 5 taps to reach you. It should take 1.",
+   "text": "Your website takes 5 steps to reach you. It should take 1.",
    "score": 9,
    "picked": true
   },
   {
    "text": "A customer with a burst pipe won’t fill in your quote form.",
-   "score": 8
+   "score": 8,
+   "runnerUp": true
   },
   {
    "text": "Your quote form makes a customer wait 2 to 3 days for a reply.",
    "score": 7
   },
   {
-   "text": "We counted the taps it takes to call a plumber from a website.",
+   "text": "We counted the steps it takes to call a plumber from a website.",
    "score": 6
   },
   {
-   "text": "A Call button on your website reaches you in one tap.",
+   "text": "A Call button on your website reaches you in one press.",
    "score": 6
   }
  ],
@@ -66,8 +68,8 @@
   "beats": [
    {
     "focus": "both",
-    "text": "Reaching you takes 5 taps.",
-    "vo": "[curious] On your website, reaching you takes five taps.",
+    "text": "Reaching you takes 5 steps.",
+    "vo": "[curious] On your website, reaching you takes five steps.",
     "left": [
      {
       "tap": "quote-form",
@@ -113,8 +115,8 @@
    },
    {
     "focus": "right-big",
-    "text": "Here one tap calls you.",
-    "vo": "[upbeat] Here, on the fixed website, one tap calls you.",
+    "text": "Fixed, one press calls you.",
+    "vo": "[upbeat] On the same website, fixed, one press calls you.",
     "right": [
      {
       "tap": "call",
@@ -127,9 +129,9 @@
     ]
    },
    {
-    "focus": "end",
-    "text": "Comment PIPE.",
-    "vo": "[warm] Comment PIPE for a free video of your website."
+    "focus": "both",
+    "text": "Count the steps on yours tonight.",
+    "vo": "[warm] Save this, and count the steps on yours tonight."
    }
   ],
   "sheets": {
@@ -142,17 +144,12 @@
    "right": {
     "kind": "booked",
     "title": "Calling Southgate Plumbing",
-    "sub": "0491 570 156 · one tap from the homepage"
+    "sub": "0491 570 156 · one press from the homepage"
    }
   },
   "lost": {
    "title": "Called the next plumber",
-   "sub": "5 taps, then a 2 to 3 day wait for a reply"
-  },
-  "cta": {
-   "word": "PIPE",
-   "kicker": "How many taps does your website take?",
-   "sub": "I’ll send you a free 2-minute video of your own website on a phone, with the taps counted."
+   "sub": "5 steps, then a 2 to 3 day wait for a reply"
   },
   "audience": "Plumbers"
  },

@@ -1,0 +1,126 @@
+{
+ "id": "2026-12-29-story-rebuild-free-check",
+ "format": "story-video",
+ "design": 2,
+ "funnel": "bottom",
+ "experiment": {
+  "breadth": "business-owner",
+  "topic": "rebuild-offer-trade",
+  "hookShape": "before/after"
+ },
+ "schedule": {
+  "instagram": "2026-12-29T07:30:00+11:00",
+  "youtube": "2026-12-29T07:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "Business owners: does your website look like the first one here?\n\nA typical plumber’s website opens on a bought photo and a slogan, and never says if they are open. Rebuilt, it says what the plumber fixes, says they are open today, and one tap rings them.\n\nI rebuild websites for small accommodation businesses and trades. Start with a free check: prycedigital.com/audit\n\n#smallbusinessowner #tradiebusiness #accommodationmarketing #webdesign #websitetips",
+  "youtube": {
+   "title": "Does your website look like this? Before and after a rebuild",
+   "description": "A typical plumber’s website opens on a bought photo and a slogan, and never says if they are open. Rebuilt, it says what the plumber fixes, says they are open today, and one tap rings them.\n\nI rebuild websites for small accommodation businesses and trades. Start with a free check: prycedigital.com/audit\n\n#smallbusinessowner #websitetips #webdesign"
+  }
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "Does your website look like this one?",
+   "structure": "question the owner can answer tonight",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "One plumber’s website, before and after I rebuilt it.",
+   "structure": "2 motion toward the payoff",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Your website can say you are open today.",
+   "structure": "5 capability",
+   "score": 6
+  },
+  {
+   "text": "I rebuild websites for small businesses.",
+   "structure": "5 capability",
+   "score": 5
+  },
+  {
+   "text": "Stop opening your website on a bought photo.",
+   "structure": "4 command",
+   "score": 6
+  }
+ ],
+ "data": {
+  "trialReel": true,
+  "audience": "Business owners",
+  "business": "Varrowdale Plumbing",
+  "before": {
+   "screen": "screens/varrowdale-before.json"
+  },
+  "after": {
+   "screen": "screens/varrowdale-after.json"
+  },
+  "cta": {
+   "label": "Free check of your website",
+   "url": "prycedigital.com/audit"
+  },
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Does your website look like this?",
+    "vo": "[curious] Does your website look like this one?"
+   },
+   {
+    "show": "before",
+    "focus": "stock-hero",
+    "tags": "A bought photo and a slogan",
+    "text": "It opens on a bought photo.",
+    "vo": "[dry] It opens on a bought photo and a slogan."
+   },
+   {
+    "show": "after",
+    "focus": "headline",
+    "tags": "It says what the plumber fixes",
+    "text": "I rebuilt it.",
+    "vo": "[upbeat] I rebuilt it. Now it says what the plumber fixes, and they are open."
+   },
+   {
+    "show": "after",
+    "focus": "call",
+    "tap": "call",
+    "text": "One tap rings them.",
+    "vo": "And one tap rings them."
+   },
+   {
+    "show": "after",
+    "focus": "hours",
+    "text": "I rebuild websites like this one.",
+    "vo": "[warm] I rebuild websites like this one, for small accommodation businesses and trades."
+   },
+   {
+    "show": "end",
+    "text": "Start with a free check.",
+    "vo": "Start with a free check of yours."
+   }
+  ],
+  "closeup": {
+   "before": "stock-hero",
+   "after": "headline"
+  },
+  "strikeText": "This could be any business.",
+  "cover": {
+   "bg": "ink",
+   "text": "One website, before and after a rebuild."
+  },
+  "transition": "swipe",
+  "look": {
+   "before": "A typical trade website",
+   "after": "The same website, rebuilt",
+   "bar": "none",
+   "barText": "Before / after",
+   "pill": "line",
+   "hookTag": "Website rebuild"
+  }
+ },
+ "published": {},
+ "instagramGrid": false
+}

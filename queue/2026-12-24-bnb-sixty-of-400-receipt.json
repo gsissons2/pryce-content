@@ -9,7 +9,7 @@
   "youtube": "2026-12-24T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "What does a $400 weekend pay you when the guest books on Booking.com instead of on your own website?\n\nBooking.com keeps about 15%, which is $60, and you bank $340. When the guest books on your own website, you keep the $60. Comment AUDIT for a free check of your website. I’ll send you the link, and it tells you what to fix first, in plain English.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "instagram": "What does a $400 weekend pay you when the guest books on Booking.com instead of on your own website?\n\nBooking.com keeps about 15%, which is $60, and you bank $340. When the guest books on your own website, you keep the $60. Comment AUDIT for a free check of your website. I’ll message you a link to ask for it, and the check shows why guests book elsewhere.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
   "youtube": {
    "title": "B&B owners: what Booking.com keeps of a $400 weekend",
    "description": "B&B owners: 2 nights at $200 is $400. Booking.com keeps about 15%, which is $60, and you bank $340. When the guest books on your own website, you keep the $60 (less card fees). Comment AUDIT for a free check of your website, or visit prycedigital.com/audit"
@@ -58,13 +58,13 @@
    "oneTake": true
   },
   "receipt": {
-   "title": "Weekend statement",
+   "title": "One weekend booking",
    "sub": "Verandah Room · Sat 2 to Mon 4 Jan"
   },
   "beats": [
    {
     "text": "Booking.com kept $60 of this weekend.",
-    "vo": "[dry] B&B owners: is your website losing weekend bookings? Booking.com kept sixty dollars of this weekend.",
+    "vo": "[dry] B&B owners: your website missed this booking. Booking.com kept sixty dollars of this weekend.",
     "lines": [
      {
       "head": "BOOKED ON BOOKING.COM"
@@ -120,7 +120,7 @@
   "cta": {
    "word": "AUDIT",
    "kicker": "For a free check of your website:",
-   "sub": "Comment AUDIT and I’ll send you the link. It says what to fix first, in plain English."
+   "sub": "Comment AUDIT and I’ll message you a link to ask for it. It shows why guests book elsewhere."
   },
   "trialReel": true
  },

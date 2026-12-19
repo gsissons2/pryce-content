@@ -1,6 +1,7 @@
 {
  "id": "2027-01-01-kinetic-fifteen-of-hundred",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -70,7 +71,7 @@
    },
    {
     "text": "",
-    "vo": "[warm] Want more bookings on your own website? Comment AUDIT.",
+    "vo": "[warm] Comment AUDIT for a free check of your website.",
     "phone": {
      "screen": "kelpwater-after",
      "focus": "booking"
@@ -79,8 +80,8 @@
   ],
   "cta": {
    "word": "AUDIT",
-   "kicker": "Want more bookings on your own website?",
-   "sub": "I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first."
+   "kicker": "Want a free check of your website?",
+   "sub": "I’ll send you a link to book it. I look at your website on a phone and tell you what to fix first."
   },
   "audience": "Caravan park owners",
   "phone": {

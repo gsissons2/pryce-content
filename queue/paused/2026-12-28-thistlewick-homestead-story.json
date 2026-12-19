@@ -1,0 +1,129 @@
+{
+ "id": "2026-12-28-thistlewick-homestead-story",
+ "format": "story-video",
+ "funnel": "top",
+ "design": 2,
+ "schedule": {
+  "instagram": "2026-12-28T12:30:00+11:00",
+  "tiktok": "2026-12-28T12:45:00+11:00",
+  "youtube": "2026-12-28T18:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "B&B owners: can a guest book on your website tonight, or must they fill in a form and wait for a reply?\n\nShow which rooms are left and the price, and let them book on the spot. Save this and check your own website tonight. Follow for one website fix a day.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "tiktok": "B&B owners: when a guest wants to book tonight, does your website let them, or make them wait for a reply? Save this and check yours tonight. #bnbowner #guesthouseowner #accommodationmarketing",
+  "youtube": {
+   "title": "B&B owners: your enquiry form is losing tonight’s booking",
+   "description": "A typical B&B website asks a guest to fill in an enquiry form and wait up to two days for a reply, so the guest books on Booking.com instead. The same website, fixed, shows which rooms are left and the price, so the guest books on the spot. Save this and check your own website tonight."
+  }
+ },
+ "alt": [],
+ "data": {
+  "business": "Thistlewick Homestead",
+  "before": {
+   "screen": "screens/thistlewick-before.json"
+  },
+  "after": {
+   "screen": "screens/thistlewick-after.json"
+  },
+  "cta": {
+   "label": "Save this video",
+   "url": "Check yours tonight"
+  },
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Your website’s form loses tonight’s booking.",
+    "vo": "[dry] Your website’s enquiry form loses tonight’s booking. Here’s how."
+   },
+   {
+    "show": "before",
+    "focus": [
+     "form",
+     "reply"
+    ],
+    "tags": [
+     "To book: fill in a form",
+     "Reply: 24 to 48 hours"
+    ],
+    "tagPos": [
+     "above",
+     null
+    ],
+    "text": "The reply takes two days.",
+    "vo": "[dry] A guest fills in the form, and the reply takes two days."
+   },
+   {
+    "show": "before",
+    "text": "So they book on Booking.com.",
+    "vo": "[dry] So they book on Booking.com instead."
+   },
+   {
+    "show": "after",
+    "focus": "free",
+    "text": "Fixed. It shows rooms and prices.",
+    "vo": "[upbeat] Here’s that website, fixed. It shows rooms and prices."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "tap": "book",
+    "text": "They book in one minute.",
+    "vo": "[pleased] So they book in one minute."
+   },
+   {
+    "show": "end",
+    "text": "Does your form make guests wait?",
+    "vo": "[warm] Does your form make guests wait? Save this."
+   }
+  ],
+  "closeup": {
+   "before": "reply",
+   "after": "free"
+  },
+  "cover": {
+   "bg": "ink",
+   "text": "Your enquiry form loses tonight’s booking."
+  },
+  "transition": "swipe",
+  "payoff": {
+   "kind": "booked",
+   "title": "Booking confirmed",
+   "sub": "Verandah Room · Fri 15 to Sun 17 Jan · $400, booked with you"
+  },
+  "look": {
+   "before": "The usual website",
+   "after": "The same website, fixed",
+   "bar": "none",
+   "barText": "Before / after",
+   "pill": "line",
+   "hookTag": "A B&B website, before and after"
+  },
+  "audience": "B&B owners"
+ },
+ "published": {},
+ "instagramGrid": false,
+ "hooks": [
+  {
+   "text": "Your website’s form loses tonight’s booking.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "Your enquiry form makes guests wait two days for a yes.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "A guest who wants to book tonight can’t wait two days.",
+   "score": 7
+  },
+  {
+   "text": "Can a guest book on your website tonight?",
+   "score": 7
+  },
+  {
+   "text": "An enquiry form is not a booking.",
+   "score": 6
+  }
+ ]
+}

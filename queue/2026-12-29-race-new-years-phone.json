@@ -1,24 +1,31 @@
 {
  "id": "2026-12-29-race-new-years-phone",
  "format": "race-video",
+ "funnel": "middle",
+ "experiment": {
+  "breadth": "niche",
+  "topic": "apartments-new-years-phone",
+  "hookShape": "owner-loss"
+ },
  "design": 2,
  "instagramGrid": false,
  "schedule": {
   "instagram": "2026-12-29T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Holiday apartment owners: at 9 pm, can a guest book on your website, or does it tell them to ring the office?\nIf the office is shut, they book on Booking.com instead. Booking.com keeps about 15%, which is $153 of a 3-night, $1,020 stay.\n\nComment DATES and send you a free 2-minute video of your own website on a phone, and the first thing I’d fix.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
+  "instagram": "Holiday apartment owners: at 9 at night, can a guest book on your website, or does it tell them to ring the office?\nIf the office is shut, they book on Booking.com instead. Booking.com keeps about 15%, which is $153 of a 3-night, $1,020 stay.\n\nComment AUDIT for a free check of your website. I look at it on a phone and tell you what to fix first, in plain English.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
  },
  "alt": [],
  "hooks": [
   {
-   "text": "At 9 pm your website says ‘ring us’. The office shut at 4.",
+   "text": "At 9 at night your website says ‘ring us’. The office shut at 4.",
    "score": 9,
    "picked": true
   },
   {
    "text": "Booking.com keeps $153 because your office shut at 4.",
-   "score": 8
+   "score": 8,
+   "runnerUp": true
   },
   {
    "text": "Can a guest book on your website after the office closes?",
@@ -29,7 +36,7 @@
    "score": 7
   },
   {
-   "text": "One guest tries to book on two websites at 9 pm.",
+   "text": "One guest tries to book on two websites at 9 at night.",
    "score": 6
   }
  ],
@@ -48,8 +55,8 @@
   "clock": "21:02",
   "clockSec": 7,
   "labels": {
-   "left": "Bookings by phone only",
-   "right": "Bookings on the website"
+   "left": "The usual website",
+   "right": "The same website, fixed"
   },
   "done": {
    "left": "✕ Gone to Booking.com",
@@ -62,17 +69,11 @@
    {
     "focus": "both",
     "text": "Your website says ‘ring the office’.",
-    "vo": "[urgent] It's nine pm. Your website says ring the office.",
+    "vo": "[urgent] It’s nine at night. Your website says ring the office.",
     "left": [
      {
       "tap": "phone",
       "at": 1.5
-     }
-    ],
-    "right": [
-     {
-      "tap": "dates",
-      "at": 1.1
      }
     ]
    },
@@ -84,16 +85,6 @@
      {
       "sheet": true,
       "at": 0.2
-     }
-    ],
-    "right": [
-     {
-      "tap": "book",
-      "at": 0.5
-     },
-     {
-      "sheet": true,
-      "at": 0.75
      }
     ]
    },
@@ -110,13 +101,27 @@
    },
    {
     "focus": "right-big",
-    "text": "This website took the booking itself.",
-    "vo": "[upbeat] This website took the booking itself, so you pay no commission."
+    "text": "The fixed website takes the booking.",
+    "vo": "[upbeat] The same website, fixed, takes the booking itself, so you pay no commission.",
+    "right": [
+     {
+      "tap": "dates",
+      "at": 0.4
+     },
+     {
+      "tap": "book",
+      "at": 1.0
+     },
+     {
+      "sheet": true,
+      "at": 1.25
+     }
+    ]
    },
    {
     "focus": "end",
-    "text": "Comment DATES.",
-    "vo": "[warm] Which one is yours? Comment DATES for a free check."
+    "text": "",
+    "vo": "[warm] Can guests book on yours tonight? Comment AUDIT for a free check."
    }
   ],
   "sheets": {
@@ -136,12 +141,12 @@
    "title": "Booked on Booking.com",
    "sub": "Booking.com keeps $153 of this $1,020 stay"
   },
+  "audience": "Holiday apartment owners",
   "cta": {
-   "word": "DATES",
+   "word": "AUDIT",
    "kicker": "Can guests book on your website at night?",
-   "sub": "I’ll send you a free 2-minute video of your own website on a phone, and the first thing I’d fix."
-  },
-  "audience": "Holiday apartment owners"
+   "sub": "Comment the word AUDIT and I’ll message you a link to ask for your free check."
+  }
  },
  "published": {}
 }

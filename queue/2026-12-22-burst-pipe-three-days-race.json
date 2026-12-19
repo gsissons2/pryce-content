@@ -15,11 +15,11 @@
   "tiktok": "2026-12-22T12:45:00+11:00"
  },
  "captions": {
-  "instagram": "A pipe bursts three days before Christmas. Can the customer ring you from your website with one press?\n\nOr does it ask them to fill in a quote form and wait? They will not wait. They ring another plumber. Comment AUDIT for a free check of your website. I’ll send you the link, and it tells you what to fix first, in plain English.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
-  "tiktok": "Plumbers: same burst pipe, two websites. One rings the plumber with one press. The other has a quote form that promises a reply in 2 to 3 business days. Comment AUDIT for a free check of your website. #plumbingbusiness #tradiebusiness #webdesign",
+  "instagram": "A pipe bursts three days before Christmas. Can the customer ring you from your website with one press?\n\nOr does it ask them to fill in a quote form and wait? They will not wait. They ring another plumber. Comment AUDIT for a free check of your website. I’ll message you a link to ask for it, and the check tells you what to fix first, in plain English.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "tiktok": "Plumbers: same burst pipe, two websites. One rings the plumber with one press. The other has a quote form that promises a reply within 3 business days. Comment AUDIT for a free check of your website. #plumbingbusiness #tradiebusiness #webdesign",
   "youtube": {
    "title": "Plumbers: can a burst-pipe customer ring you from your website?",
-   "description": "Same burst pipe, two typical plumbers’ websites on a phone. One rings the plumber with one press. The other has a seven-box quote form and promises a reply in 2 to 3 business days, so the customer rings another plumber. Comment AUDIT for a free check of your website, or visit prycedigital.com/audit"
+   "description": "Same burst pipe, two typical plumbers’ websites on a phone. One rings the plumber with one press. The other has a seven-box quote form and promises a reply within 3 business days, so the customer rings another plumber. Comment AUDIT for a free check of your website, or visit prycedigital.com/audit"
   }
  },
  "hooks": [
@@ -138,7 +138,7 @@
    "left": {
     "kind": "web",
     "title": "Thank you",
-    "sub": "A member of our team will contact you within 2–3 business days.",
+    "sub": "A member of our team will contact you within 3 business days.",
     "button": "OK"
    },
    "right": {
@@ -149,13 +149,13 @@
   },
   "lost": {
    "title": "Rang another plumber",
-   "sub": "Tue 22 Dec · reply due after Christmas"
+   "sub": "Tue 22 Dec, 7:40 pm · reply due after Christmas"
   },
   "trialReel": true,
   "cta": {
    "word": "AUDIT",
    "kicker": "For a free check of your website:",
-   "sub": "Comment AUDIT and I’ll send you the link. It says what to fix first, in plain English."
+   "sub": "Comment AUDIT and I’ll message you a link to ask for your free check. It tells you what to fix first, in plain English."
   }
  },
  "published": {}

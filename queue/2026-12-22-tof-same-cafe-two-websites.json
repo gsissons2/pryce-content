@@ -14,34 +14,34 @@
   "tiktok": "2026-12-22T19:30:00+11:00"
  },
  "captions": {
-  "instagram": "Same café, two websites. Can you spot 3 changes? Swipe to check your answers.\n\nSave this and look at your own website tonight. Does your first screen say if you are open? Follow for more before and afters.\n\n#webdesign #websitedesign #beforeandafter #websitetips #smallbusinessowner",
-  "tiktok": "Same café, two websites. Swipe to see what changed. Save it and follow for more before and afters. #webdesign #beforeandafter #websitetips"
+  "instagram": "3 changes that make a café website easier to use. It is the same café with two websites. Swipe to see each change.\n\nSave this and look at your own website tonight. Does your first screen say if you are open? Follow for more plain website tips.\n\n#webdesign #websitedesign #beforeandafter #websitetips #smallbusinessowner",
+  "tiktok": "3 changes that make a café website easier to use. Swipe to see each one. Save it and follow for more plain website tips. #webdesign #beforeandafter #websitetips"
  },
  "alt": [
-  "Before and after. Same café, two websites. Can you spot 3 changes? Two phones side by side: a café homepage with a big sliding photo, and the same café’s rebuilt homepage with ‘Open now’ at the top.",
-  "Look closer: the menu. On the first website it is a download, ‘View our menu (PDF)’. On the second it is on the page, with prices.",
-  "The first website with three things ringed: photos that slide past, a menu that is a download, and a box that never loads.",
-  "The second website with three things ringed: open now at the top, one button to order for pickup, and the menu with prices on the page.",
-  "It is 1 pm and you are hungry. Which would you pick? The first website, sliding photos and a menu to download: keep looking. The second website, open now, the menu and one button: lunch. Same café, same food, a different website.",
-  "Worth keeping. Save this. Look at your own website tonight. Does your first screen say if you are open? Follow for more before and afters."
+  "3 changes that make a café website easier. Same café, two websites. Two phones side by side: a café’s first page with a big sliding photo, and the same café’s rebuilt first page with ‘Open now’ at the top.",
+  "Look closer at the menu. On the first website you have to download it: ‘View our menu (PDF)’. On the second it is on the page, with prices.",
+  "The first website with three things ringed: the photos slide past, the menu is a file to download, and one box never loads.",
+  "The second website with three things ringed: it says ‘Open now’ at the top, there is one main button to order for pickup, and the menu shows prices on the page.",
+  "It is 1 pm and you are hungry. Which would you pick? The first website, sliding photos and a menu to download: keep looking. The second website, open now, the menu and one button: lunch. It is the same café and the same food. Only the website changed.",
+  "Worth keeping. Save this. Look at your own website tonight. Does your first screen say if you are open? Follow for more plain website tips."
  ],
  "hooks": [
   {
-   "text": "Same café, two websites. Can you spot 3 changes?",
-   "structure": "2 motion toward the payoff",
+   "text": "3 changes that make a café website easier.",
+   "structure": "1 promise and proof",
    "score": 8,
    "picked": true
   },
   {
-   "text": "3 changes to one café website.",
-   "structure": "1 promise and proof",
+   "text": "Same café, two websites. Which is easier to use?",
+   "structure": "3 a figure to beat",
    "score": 7,
    "runnerUp": true
   },
   {
-   "text": "Same café, two websites. Which would you pick?",
-   "structure": "3 a figure to beat",
-   "score": 7
+   "text": "Same café, two websites. Can you spot 3 changes?",
+   "structure": "2 motion toward the payoff",
+   "score": 6
   },
   {
    "text": "Stop making people download your menu.",
@@ -62,16 +62,16 @@
   "bannerSub": "Before and after",
   "beforeLabel": "The first website",
   "footLabel": "Before and after",
-  "hook": "Same café, two websites. Can you spot 3 changes?",
-  "hookSub": "Three changes to one website. Swipe to see them.",
+  "hook": "3 changes that make a café website easier.",
+  "hookSub": "It is the same café with two websites. Swipe to see what makes the second one easier to use.",
   "before": {
    "screen": "screens/fernleaf-before.json",
-   "title": "Pretty. No answers.",
-   "stat": "Menu: a download",
+   "title": "It looks nice but it gives no answers.",
+   "stat": "Menu: a file to download",
    "items": [
     {
-     "title": "Photos that slide past",
-     "body": "Nice to look at. They tell you nothing.",
+     "title": "The photos slide past.",
+     "body": "They are nice to look at, but they tell you nothing.",
      "mark": "slider",
      "anchor": {
       "x": 0.9,
@@ -79,35 +79,35 @@
      }
     },
     {
-     "title": "The menu is a download",
-     "body": "A big file to open, just to see a price.",
+     "title": "You have to download the menu.",
+     "body": "You open a big file just to see a price.",
      "mark": "menu-pdf"
     },
     {
-     "title": "A box that never loads",
-     "body": "A grey box where photos should be.",
+     "title": "This box never loads.",
+     "body": "You see a grey box where photos should be.",
      "mark": "instagram"
     }
    ]
   },
   "after": {
    "screen": "screens/fernleaf-after.json",
-   "title": "Answers first.",
+   "title": "It answers you first.",
    "stat": "Menu: on the page",
    "items": [
     {
-     "title": "Open now, up top",
+     "title": "It says ‘Open now’ at the top.",
      "body": "The first thing you see is whether to come.",
      "mark": "open-now"
     },
     {
-     "title": "One button",
-     "body": "Order for pickup, in one tap.",
+     "title": "You get one main button to tap.",
+     "body": "One tap orders your food for pickup.",
      "mark": "order"
     },
     {
-     "title": "The menu, with prices",
-     "body": "On the page. Nothing to download.",
+     "title": "The menu has prices on it.",
+     "body": "It is on the page, with nothing to download.",
      "mark": "menu"
     }
    ]
@@ -116,9 +116,9 @@
    "before": 1,
    "after": 2,
    "kicker": "Look closer",
-   "title": "The menu.",
-   "beforeTitle": "A download.",
-   "afterTitle": "On the page."
+   "title": "Look at the menu.",
+   "beforeTitle": "You have to download it.",
+   "afterTitle": "It is on the page."
   },
   "cover": {
    "layout": "pair",
@@ -141,14 +141,14 @@
      "good": true
     }
    ],
-   "foot": "Same café. Same food. A different website."
+   "foot": "It is the same café and the same food. Only the website changed."
   },
   "cta": {
    "dm": true,
    "rec": false,
    "kicker": "Worth keeping",
    "headline": "Save this. Look at your own website tonight.",
-   "sub": "Does your first screen say if you are open? Follow for more before and afters."
+   "sub": "Does your first screen say if you are open? Follow for more plain website tips."
   }
  },
  "published": {}

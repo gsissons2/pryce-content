@@ -1,6 +1,7 @@
 {
  "id": "2026-12-31-walk-glamping-slider",
  "format": "race-video",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -8,10 +9,10 @@
   "youtube": "2026-12-31T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Glamping owners: does your website open on a row of photos with no price? Count the taps from there to a price.\nA guest who can’t find one books on Booking.com instead, and Booking.com keeps about 15%, which is $87 of a 2-night, $580 stay.\n\nComment DATES and send you a free 2-minute video of your own website on a phone, with the taps counted.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "instagram": "Glamping owners: does your website open on a row of photos with no price? Count the taps from there to a price.\nA guest who can’t find one books on Booking.com instead, and Booking.com keeps about 15%, which is $87 of a 2-night, $580 stay.\n\nSave this and count the taps to a price on your own website tonight. Follow for one website fix a day.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
   "youtube": {
    "title": "How to get more bookings on your own website: show the price first",
-   "description": "A typical glamping website opens on a row of photos and an Enquire Now button: four taps and still no price. The guest books on Booking.com instead, and Booking.com keeps about 15%, which is $87 of a 2-night, $580 stay. The fixed website puts the price first: two taps and it is booked. Comment DATES for a free 2-minute video of your own website on a phone, or visit prycedigital.com/audit"
+   "description": "A typical glamping website opens on a row of photos and an Enquire Now button: four taps and still no price. The guest books on Booking.com instead, and Booking.com keeps about 15%, which is $87 of a 2-night, $580 stay. The fixed website puts the price first: two taps and it is booked. Save this and count the taps to a price on your own website tonight."
   }
  },
  "alt": [],
@@ -111,8 +112,8 @@
    },
    {
     "focus": "right-big",
-    "text": "Here the price comes first.",
-    "vo": "[upbeat] Here the price comes first. Two taps and it's booked.",
+    "text": "Fixed, the price comes first.",
+    "vo": "[upbeat] On the same website, fixed, the price comes first. Two taps and it’s booked.",
     "right": [
      {
       "tap": "dates",
@@ -129,9 +130,9 @@
     ]
    },
    {
-    "focus": "end",
-    "text": "Comment DATES.",
-    "vo": "[warm] Comment DATES for a free video of your website."
+    "focus": "both",
+    "text": "Count the taps on yours tonight.",
+    "vo": "[warm] Save this, and count the taps on yours tonight."
    }
   ],
   "sheets": {
@@ -150,11 +151,6 @@
   "lost": {
    "title": "Booked on Booking.com",
    "sub": "Booking.com keeps $87 of this $580 stay"
-  },
-  "cta": {
-   "word": "DATES",
-   "kicker": "How many taps to a price on your website?",
-   "sub": "I’ll send you a free 2-minute video of your own website on a phone, with the taps counted."
   },
   "audience": "Glamping owners"
  },

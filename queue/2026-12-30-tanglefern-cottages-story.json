@@ -1,6 +1,7 @@
 {
  "id": "2026-12-30-tanglefern-cottages-story",
  "format": "story-video",
+ "funnel": "top",
  "design": 2,
  "schedule": {
   "instagram": "2026-12-30T12:30:00+11:00",
@@ -8,11 +9,11 @@
   "youtube": "2026-12-30T18:00:00+11:00"
  },
  "captions": {
-  "instagram": "Cottage owners: what is the first line on your website? If it is “Welcome to”, a guest has learned nothing about the price or the dates.\n\nFree check of your website: link in bio.\n\n#accommodationmarketing #tourismbusiness #bnbowner #smallbusinessowner #webdesign",
-  "tiktok": "Cottage owners: what is the first line on your website? If it is “Welcome to”, watch this. #accommodationmarketing #tourismbusiness #webdesign",
+  "instagram": "Cottage owners: what is your website’s first line? If it is “Welcome to”, guests still don’t know your price.\n\nOpen with what it is, where it is and what it costs. Save this and check your own website tonight. Follow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #bnbowner #smallbusinessowner #webdesign",
+  "tiktok": "Cottage owners: what is the first line on your website? If it is “Welcome to”, guests still don’t know your price. Save this and check yours tonight. #accommodationmarketing #tourismbusiness #webdesign",
   "youtube": {
    "title": "Holiday cottage owners: stop opening your website with ‘Welcome to’",
-   "description": "A typical holiday cottage website opens with ‘Welcome to’. The rebuilt one opens with what it is, where it is and how much it costs. Free check of your website: prycedigital.com/book"
+   "description": "A typical holiday cottage website opens with ‘Welcome to’, so a guest learns nothing about the price or the dates. The same website, fixed, opens with what it is, where it is and how much it costs. Save this and check your own website tonight."
   }
  },
  "alt": [],
@@ -24,12 +25,15 @@
   "after": {
    "screen": "screens/tanglefern-after.json"
   },
-  "cta": "bio",
+  "cta": {
+   "label": "Save this video",
+   "url": "Check yours tonight"
+  },
   "beats": [
    {
     "show": "hook",
-    "text": "Your website opens with ‘Welcome to’.",
-    "vo": "[dry] Your website opens with ‘Welcome to’. Stop doing that."
+    "text": "Your website’s first line loses bookings.",
+    "vo": "[dry] Your website’s first line loses bookings. It says ‘Welcome to’."
    },
    {
     "show": "before",
@@ -41,19 +45,19 @@
      "First line: ‘Welcome to’",
      "Next: ‘Nestled in the heart of’"
     ],
-    "text": "Guests spend 5 seconds reading hello.",
-    "vo": "[sigh] Guests spend five seconds reading hello."
+    "text": "Guests want the price first.",
+    "vo": "[dry] Guests want the price first, and this doesn’t give it."
    },
    {
     "show": "before",
-    "text": "They see no price or dates.",
-    "vo": "[dry] They see no price or dates, and leave."
+    "text": "They see no price and leave.",
+    "vo": "[dry] They see no price or dates, and they leave."
    },
    {
     "show": "after",
     "focus": "answer",
-    "text": "This one opens with the price.",
-    "vo": "[upbeat] Rebuilt, this one opens with the price."
+    "text": "Fixed. It opens with the price.",
+    "vo": "[upbeat] Here’s that website, fixed. It opens with the price."
    },
    {
     "show": "after",
@@ -64,8 +68,8 @@
    },
    {
     "show": "end",
-    "text": "What is your first line?",
-    "vo": "[warm] What is your website’s first line? Link in bio."
+    "text": "What is your website’s first line?",
+    "vo": "[warm] What is your website’s first line? Save this."
    }
   ],
   "closeup": {
@@ -74,7 +78,7 @@
   },
   "cover": {
    "bg": "amber",
-   "text": "Stop opening your homepage with ‘Welcome to’."
+   "text": "Your website’s first line loses bookings."
   },
   "transition": "flip",
   "payoff": {
@@ -83,15 +87,39 @@
    "sub": "Fern Cottage · Fri 5 to Sun 7 Feb · $520, booked with you"
   },
   "look": {
-   "before": "The usual homepage",
-   "after": "Rebuilt",
-   "hookTag": "Website redesign · Before → After",
+   "before": "The usual website",
+   "after": "The same website, fixed",
+   "hookTag": "A cottage website, before and after",
    "bar": "thin",
-   "barText": "Website redesign",
+   "barText": "Before and after",
    "pill": "acc"
   },
   "audience": "Cottage owners"
  },
  "published": {},
- "instagramGrid": false
+ "instagramGrid": false,
+ "hooks": [
+  {
+   "text": "Your website’s first line loses bookings.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "Your website opens with ‘Welcome to’ and hides the price.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Guests want your price first, not ‘Welcome to’.",
+   "score": 8
+  },
+  {
+   "text": "What is the first line on your website?",
+   "score": 7
+  },
+  {
+   "text": "Stop opening your website with ‘Welcome to’.",
+   "score": 6
+  }
+ ]
 }

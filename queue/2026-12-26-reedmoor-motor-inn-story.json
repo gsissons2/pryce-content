@@ -1,7 +1,12 @@
 {
  "id": "2026-12-26-reedmoor-motor-inn-story",
  "format": "story-video",
- "funnel": "top",
+ "funnel": "middle",
+ "experiment": {
+  "breadth": "niche",
+  "topic": "motel-boat-trailer",
+  "hookShape": "question"
+ },
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -10,11 +15,11 @@
   "youtube": "2026-12-26T18:00:00+11:00"
  },
  "captions": {
-  "instagram": "Read your motel’s website the way a guest towing a boat would. Does it say where the trailer goes?\n\n‘Ample parking’ doesn’t tell them a boat trailer fits, so they don’t book. No boats near you? The same goes for caravans, trailers and work utes. Save this and check what your own website says tonight. Follow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
-  "tiktok": "Motel owners: read your website the way a guest towing a boat would. Does it say where the trailer goes? Check yours tonight. Follow for one website fix a day. #accommodationmarketing #tourismbusiness #webdesign",
+  "instagram": "Read your motel’s website the way a guest towing a boat would. Does it say where the trailer goes?\n\n‘Ample parking’ doesn’t tell them a boat trailer fits, so they don’t book. No boats near you? The same goes for caravans, trailers and work utes. Comment AUDIT for a free check of your website. I look at it on a phone and tell you what to fix first, in plain English.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "tiktok": "Motel owners: read your website the way a guest towing a boat would. Does it say where the trailer goes? Comment AUDIT for a free check of your website. #accommodationmarketing #tourismbusiness #webdesign",
   "youtube": {
    "title": "Motel owners: does your website say a boat trailer fits?",
-   "description": "A typical motel website only says ‘ample parking’, so a guest towing a boat can’t tell if the trailer fits. The rebuilt website says boat and trailer parking on site, and books the room with a trailer spot. One step for tonight: read what your own website says about parking. Save this, and follow for one website fix a day."
+   "description": "A typical motel website only says ‘ample parking’, so a guest towing a boat can’t tell if the trailer fits. The rebuilt website says boat and trailer parking on site, and books the room with a trailer spot. Comment AUDIT for a free check of your website."
   }
  },
  "alt": [],
@@ -28,11 +33,8 @@
    "screen": "screens/reedmoor-after.json"
   },
   "cta": {
-   "kicker": "Try it tonight",
-   "headline": "Save this.",
-   "sub": "Check your own website tonight.",
-   "label": "Check your own website tonight",
-   "url": "Save this"
+   "label": "For a free check of your website",
+   "url": "Comment AUDIT"
   },
   "beats": [
    {
@@ -68,8 +70,8 @@
    },
    {
     "show": "end",
-    "text": "Does yours say what fits?",
-    "vo": "[warm] Does yours say what fits? Save this."
+    "text": "Does yours say a trailer fits?",
+    "vo": "[warm] Does yours say a trailer fits? Comment AUDIT for a free check."
    }
   ],
   "closeup": {
@@ -84,7 +86,7 @@
   "payoff": {
    "kind": "booked",
    "title": "Booking confirmed",
-   "sub": "Queen room + trailer bay · Fri 8 to Mon 11 Jan · $495, booked direct"
+   "sub": "Queen room + trailer bay · Fri 8 to Mon 11 Jan · $495, booked on the motel’s website"
   },
   "look": {
    "before": "A typical motel website",

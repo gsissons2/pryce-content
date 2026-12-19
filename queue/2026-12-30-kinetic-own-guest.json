@@ -1,6 +1,7 @@
 {
  "id": "2026-12-30-kinetic-own-guest",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -8,29 +9,30 @@
   "youtube": "2026-12-30T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Motel and B&B owners: where does the Book button on your website go? Tap it tonight.\nIf it opens Booking.com, Booking.com keeps about 15% for a guest who was already on your website. On a 2-night, $400 stay that is $60.\n\nComment DATES and send you a free 2-minute video of your own website on a phone, and the first thing I’d fix.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "instagram": "Motel and B&B owners: where does the Book button on your website go? Press it tonight.\nIf it opens Booking.com, Booking.com keeps about 15% for a guest who was already on your website. On a 2-night, $400 stay that is $60.\n\nComment AUDIT and I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
   "youtube": {
    "title": "How to pay Booking.com less commission: check your Book button",
-   "description": "Tap the Book button on your own website tonight. If it opens Booking.com, Booking.com keeps about 15% for a guest who was already on your website: $60 of a 2-night, $400 stay. Comment DATES for a free 2-minute video of your own website on a phone, or visit prycedigital.com/audit"
+   "description": "Press the Book button on your own website tonight. If it opens Booking.com, Booking.com keeps about 15% for a guest who was already on your website: $60 of a 2-night, $400 stay. Comment AUDIT and I’ll send you a link to book a free check of your website, or visit prycedigital.com/audit"
   }
  },
  "alt": [],
  "hooks": [
   {
-   "text": "Your website’s Book button may cost you $60.",
+   "text": "Your Book button may open Booking.com. That costs you $60.",
    "score": 9,
    "picked": true
   },
   {
    "text": "If your Book button opens Booking.com, Booking.com keeps 15%.",
-   "score": 8
+   "score": 8,
+   "runnerUp": true
   },
   {
    "text": "Booking.com keeps $60 for a guest who was already on your website.",
    "score": 8
   },
   {
-   "text": "Tap your own Book button tonight and see where it goes.",
+   "text": "Press your own Book button tonight and see where it goes.",
    "score": 7
   },
   {
@@ -49,14 +51,15 @@
   },
   "beats": [
    {
-    "text": "Your *Book* button may cost $60.",
-    "vo": "[firm] Your website's Book button may cost you sixty dollars."
+    "tag": "It costs you $60 on a $400 weekend",
+    "text": "Your *Book* button may open Booking.com.",
+    "vo": "[firm] Your website’s Book button may open Booking.com."
    },
    {
     "bg": "blue",
     "tag": "Try it tonight",
-    "text": "See where it *takes* your guests.",
-    "vo": "[brisk] Tap it tonight and see where it takes your guests."
+    "text": "Press *Book*. See where it goes.",
+    "vo": "[brisk] Tonight, press Book and see where it goes."
    },
    {
     "bg": "amber",
@@ -75,13 +78,13 @@
    },
    {
     "text": "",
-    "vo": "[warm] Comment DATES and I'll check your button for free."
+    "vo": "[warm] Comment AUDIT for a free check of your website."
    }
   ],
   "cta": {
-   "word": "DATES",
-   "kicker": "Where does your Book button go?",
-   "sub": "I’ll send you a free 2-minute video of your own website on a phone, and the first thing I’d fix."
+   "word": "AUDIT",
+   "kicker": "Want a free check of your website?",
+   "sub": "I’ll send you a link to book it. I look at your website on a phone and tell you what to fix first."
   },
   "audience": "Motel and B&B owners",
   "phone": {
