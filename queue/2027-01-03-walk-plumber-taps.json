@@ -9,36 +9,36 @@
   "tiktok": "2027-01-03T12:45:00+11:00"
  },
  "captions": {
-  "instagram": "Plumbers: how many taps does it take a customer to reach you from your website?\nOn a typical quote form it’s five, then a wait of 2 to 3 business days.\n\nComment PIPE and I’ll count yours on a 2-minute recording.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
-  "tiktok": "Plumbers: we counted the taps to reach a typical plumber’s website. Five, then a 2 to 3 day wait. How many is yours? Comment PIPE #plumbingbusiness #tradiebusiness #smallbusinessowner",
+  "instagram": "Plumbers: how many taps does it take a customer to reach you from your website?\nOn a typical quote form it takes five, and then they wait 2 to 3 business days for a reply. A Call button takes one.\n\nComment PIPE and send you a free 2-minute video of your own website on a phone, with the taps counted.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "tiktok": "Plumbers: we counted the taps it takes to reach a typical plumber from their website. Five, then a 2 to 3 day wait for a reply. How many is yours? Comment PIPE for a free video of your website. #plumbingbusiness #tradiebusiness #smallbusinessowner",
   "youtube": {
    "title": "How to get more leads as a plumber: count the taps to call you",
-   "description": "We counted the taps to reach a plumber from a typical plumbing website: five taps into a quote form, then a reply in 2 to 3 business days. On the redesign it is one tap on a Call button. Comment PIPE for a free 2-minute recording of your homepage, or visit prycedigital.com/audit"
+   "description": "We counted the taps it takes to reach a plumber from a typical plumbing website: five taps into a quote form, then a reply in 2 to 3 business days. On the fixed website it is one tap on a Call button. Comment PIPE for a free 2-minute video of your own website on a phone, or visit prycedigital.com/audit"
   }
  },
  "alt": [],
  "variantOf": "2026-12-29-kinetic-plumber-number",
  "hooks": [
   {
-   "text": "Plumbers: 5 taps to reach you. Or 1.",
-   "score": 8,
+   "text": "Your website takes 5 taps to reach you. It should take 1.",
+   "score": 9,
    "picked": true
   },
   {
-   "text": "A burst pipe won’t fill in your quote form.",
+   "text": "A customer with a burst pipe won’t fill in your quote form.",
+   "score": 8
+  },
+  {
+   "text": "Your quote form makes a customer wait 2 to 3 days for a reply.",
    "score": 7
   },
   {
-   "text": "Plumbers: your quote form takes 3 days to answer.",
-   "score": 7
-  },
-  {
-   "text": "We counted the taps to call a plumber.",
+   "text": "We counted the taps it takes to call a plumber from a website.",
    "score": 6
   },
   {
-   "text": "Your Call button is your best salesperson.",
-   "score": 5
+   "text": "A Call button on your website reaches you in one tap.",
+   "score": 6
   }
  ],
  "data": {
@@ -53,12 +53,12 @@
   },
   "clock": "12:18",
   "labels": {
-   "left": "The usual website",
-   "right": "Our redesign"
+   "left": "The usual plumber’s website",
+   "right": "The same website, fixed"
   },
   "done": {
    "left": "✕ Called someone else",
-   "right": "✓ On the phone"
+   "right": "✓ Talking to you"
   },
   "voice": {
    "oneTake": true
@@ -66,8 +66,8 @@
   "beats": [
    {
     "focus": "both",
-    "text": "Plumbers: 5 taps. Or just 1.",
-    "vo": "[curious] Plumbers: your website. Five taps to reach you. Or just one.",
+    "text": "Reaching you takes 5 taps.",
+    "vo": "[curious] On your website, reaching you takes five taps.",
     "left": [
      {
       "tap": "quote-form",
@@ -87,8 +87,8 @@
    },
    {
     "focus": "left-big",
-    "text": "First name, last name, email, send.",
-    "vo": "[brisk] First name... last name... email... send.",
+    "text": "They type a name and email.",
+    "vo": "[brisk] They type a first name, a last name and an email, then send.",
     "left": [
      {
       "tap": "quote-form",
@@ -102,8 +102,8 @@
    },
    {
     "focus": "left-big",
-    "text": "5 taps. 2 to 3 days.",
-    "vo": "[dry] Five taps. Reply in two to three days.",
+    "text": "They wait 2 to 3 days.",
+    "vo": "[dry] Then they wait two to three days for a reply.",
     "left": [
      {
       "lost": true,
@@ -113,8 +113,8 @@
    },
    {
     "focus": "right-big",
-    "text": "1 tap. Ringing.",
-    "vo": "[upbeat] Ours: one tap. Ringing.",
+    "text": "Here one tap calls you.",
+    "vo": "[upbeat] Here, on the fixed website, one tap calls you.",
     "right": [
      {
       "tap": "call",
@@ -129,7 +129,7 @@
    {
     "focus": "end",
     "text": "Comment PIPE.",
-    "vo": "[warm] Count yours. Comment PIPE."
+    "vo": "[warm] Comment PIPE for a free video of your website."
    }
   ],
   "sheets": {
@@ -147,13 +147,14 @@
   },
   "lost": {
    "title": "Called the next plumber",
-   "sub": "5 taps · reply in 2 to 3 business days"
+   "sub": "5 taps, then a 2 to 3 day wait for a reply"
   },
   "cta": {
    "word": "PIPE",
-   "kicker": "How many taps is yours?",
-   "sub": "I’ll send a 2-minute recording of your homepage on a phone, with the taps counted."
-  }
+   "kicker": "How many taps does your website take?",
+   "sub": "I’ll send you a free 2-minute video of your own website on a phone, with the taps counted."
+  },
+  "audience": "Plumbers"
  },
  "published": {}
 }

@@ -9,34 +9,34 @@
   "tiktok": "2026-12-29T12:45:00+11:00"
  },
  "captions": {
-  "instagram": "Plumbers: open your website on your phone and tap your own number. Does it ring?\nBurst pipes don’t wait until you’re back on the 11th.\n\nComment PIPE and I’ll check yours on a 2-minute recording.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
-  "tiktok": "Plumbers: open your website on your phone and tap your own number. Does it ring? Comment PIPE #plumbingbusiness #tradiebusiness #smallbusinessowner",
+  "instagram": "Plumbers: open your website on your phone and tap your own phone number. Does it start a call?\nIf nothing happens, a customer with a burst pipe rings another plumber instead.\n\nComment PIPE and send you a free 2-minute video of your own website on a phone, and the first thing I’d fix.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "tiktok": "Plumbers: open your website on your phone and tap your own phone number. Does it start a call? Comment PIPE for a free 2-minute video of your website on a phone. #plumbingbusiness #tradiebusiness #smallbusinessowner",
   "youtube": {
    "title": "How to get more leads as a plumber: make your number tap-to-call",
-   "description": "Plumbers: open your website on your phone and tap your own number. One tap should call you. If nothing happens, make the number a button at the top of the page. Comment PIPE for a free 2-minute recording of your homepage, or visit prycedigital.com/audit"
+   "description": "Plumbers: open your website on your phone and tap your own phone number. One tap should start a call to you. If nothing happens, make the number a Call button at the top of the page. Comment PIPE for a free 2-minute video of your own website on a phone, or visit prycedigital.com/audit"
   }
  },
  "alt": [],
  "hooks": [
   {
-   "text": "Plumbers: 3-second test. Tap your own number.",
-   "score": 8,
+   "text": "Tap the phone number on your own website. Does it call you?",
+   "score": 9,
    "picked": true
   },
   {
-   "text": "Plumbers: 5 taps to reach you. Or 1.",
+   "text": "If your phone number can’t be tapped, customers ring another plumber.",
+   "score": 8
+  },
+  {
+   "text": "A 3-second test for your website: tap your phone number.",
+   "score": 8
+  },
+  {
+   "text": "A customer with a burst pipe needs to call you in one tap.",
    "score": 7
   },
   {
-   "text": "Burst pipe, New Year’s Eve. Can they call you?",
-   "score": 7
-  },
-  {
-   "text": "If your number isn’t a button, the job’s gone.",
-   "score": 6
-  },
-  {
-   "text": "Tradies: on break till the 11th? Your website isn’t.",
+   "text": "Make the phone number on your website a Call button.",
    "score": 6
   }
  ],
@@ -48,35 +48,44 @@
   },
   "beats": [
    {
-    "tag": "3-second test",
-    "text": "Plumbers: tap your *own* number.",
-    "vo": "[firm] Plumbers: open your website. Tap your own number."
+    "tag": "A 3-second test for your website",
+    "text": "Tap your own *phone* number.",
+    "vo": "[firm] This test takes three seconds. On your website, tap your own phone number."
    },
    {
-    "big": "1",
     "text": "One tap should *call* you.",
-    "vo": "[brisk] One tap should call you."
+    "vo": "[brisk] One tap should start a call to you."
    },
    {
     "bg": "amber",
-    "text": "Nothing happens? That job’s *gone*.",
-    "vo": "[dry] Nothing happens? That job's gone."
+    "text": "Nothing happens? Customers ring *another* plumber.",
+    "vo": "[dry] If nothing happens, customers ring another plumber."
    },
    {
-    "tag": "Fix it tonight",
+    "tag": "The fix",
     "bg": "blue",
-    "text": "A *button*. Top of page.",
-    "vo": "[upbeat] Make it a button, top of the page."
+    "text": "Make your number a *Call* button.",
+    "vo": "[upbeat] The fix: make your number a Call button at the top.",
+    "phone": {
+     "screen": "southgate-after",
+     "focus": "call"
+    }
    },
    {
     "text": "",
-    "vo": "[warm] Want yours checked? Comment PIPE."
+    "vo": "[warm] Comment PIPE and I'll check yours for free."
    }
   ],
   "cta": {
    "word": "PIPE",
-   "kicker": "Does your number ring?",
-   "sub": "I’ll send a 2-minute recording of your homepage on a phone, and the first thing I’d fix."
+   "kicker": "Does your phone number ring when tapped?",
+   "sub": "I’ll send you a free 2-minute video of your own website on a phone, and the first thing I’d fix."
+  },
+  "audience": "Plumbers",
+  "phone": {
+   "screen": "southgate-before",
+   "side": "right",
+   "focus": "header"
   }
  },
  "published": {}

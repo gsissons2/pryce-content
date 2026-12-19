@@ -8,34 +8,34 @@
   "youtube": "2026-12-28T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Motel owners: open your homepage on your phone. Can you see a price without tapping?\n\nComment AUDIT and I’ll send you the link for a free homepage review.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "instagram": "Motel owners: open your website on your phone. Can you see a room price without tapping anything?\n\nWe opened 15 independent motel websites in Gippsland on 9 Dec 2026, and 13 of them showed no price at all. A guest who can’t see a price usually goes back to Booking.com, where they can.\n\nComment AUDIT and I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
   "youtube": {
    "title": "What to put on a motel website: show the price first",
-   "description": "We opened 15 independent Gippsland motel homepages on 9 Dec 2026. 13 showed no price at all. Open yours on a phone: can you see a price without tapping? Comment AUDIT for a free homepage review, or visit prycedigital.com/audit"
+   "description": "We opened 15 independent Gippsland motel websites on 9 Dec 2026. 13 of them showed no room price at all. Open yours on a phone: can you see a price without tapping anything? Comment AUDIT and I’ll send you a link to book a free check of your website, or visit prycedigital.com/audit"
   }
  },
  "alt": [],
  "hooks": [
   {
-   "text": "Motel owners: does your homepage show a price?",
+   "text": "No price on your website? Guests book elsewhere.",
    "score": 9,
    "picked": true
   },
   {
-   "text": "5-second test: does your motel site show a price?",
+   "text": "13 of the 15 motel websites we opened showed no room price.",
    "score": 8
   },
   {
-   "text": "13 of 15 motel homepages hide the price.",
+   "text": "Can a guest see your room price without tapping?",
    "score": 7
   },
   {
-   "text": "Your motel’s price is missing. So is the booking.",
-   "score": 6
+   "text": "A guest who can’t see your price books somewhere else.",
+   "score": 7
   },
   {
-   "text": "Guests leave motel sites that hide the price.",
-   "score": 5
+   "text": "Does your motel’s website show what a room costs?",
+   "score": 6
   }
  ],
  "sources": [
@@ -48,14 +48,20 @@
   "bg": "ink",
   "secs": 7,
   "flash": {
-   "kicker": "We opened 15 motel homepages",
-   "hook": "Motel owners: does your homepage show a price?",
+   "kicker": "We opened 15 motel websites",
+   "hook": "No price on your website? Guests book elsewhere.",
    "value": "13",
    "share": 87,
-   "line": "of the 15 independent motel homepages we opened showed no price at all.",
-   "source": "Pryce Digital check of 15 independent Gippsland motel homepages, 9 Dec 2026. 13 showed no price (87%)."
+   "line": "of the 15 motel websites we opened showed no room price at all.",
+   "source": "Pryce Digital check of 15 independent Gippsland motel websites, 9 Dec 2026. 13 showed no price."
   },
-  "vo": "[dry] Thirteen of fifteen motel homepages we opened showed no price at all."
+  "vo": "[dry] Thirteen of the fifteen motel websites we opened showed no room price at all.",
+  "audience": "Motel owners",
+  "phone": {
+   "screen": "wattlecreek-before",
+   "side": "right",
+   "focus": "engine"
+  }
  },
  "published": {}
 }

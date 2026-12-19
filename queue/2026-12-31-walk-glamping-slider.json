@@ -8,33 +8,33 @@
   "youtube": "2026-12-31T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Glamping, cabin and B&B owners: does your homepage open on a photo slider? Count the taps from there to a price.\n\nComment DATES and I’ll count yours on a 2-minute recording.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "instagram": "Glamping owners: does your website open on a row of photos with no price? Count the taps from there to a price.\nA guest who can’t find one books on Booking.com instead, and Booking.com keeps about 15%, which is $87 of a 2-night, $580 stay.\n\nComment DATES and send you a free 2-minute video of your own website on a phone, with the taps counted.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
   "youtube": {
-   "title": "How to get more direct bookings: lose the homepage photo slider",
-   "description": "A typical glamping homepage opens on a photo slider and an Enquire Now button: four taps and still no price. On a 2-night, $580 stay, about 15% commission is $87. The redesign puts the price up top: two taps, booked. Comment DATES for a free 2-minute recording of your homepage, or visit prycedigital.com/audit"
+   "title": "How to get more bookings on your own website: show the price first",
+   "description": "A typical glamping website opens on a row of photos and an Enquire Now button: four taps and still no price. The guest books on Booking.com instead, and Booking.com keeps about 15%, which is $87 of a 2-night, $580 stay. The fixed website puts the price first: two taps and it is booked. Comment DATES for a free 2-minute video of your own website on a phone, or visit prycedigital.com/audit"
   }
  },
  "alt": [],
  "hooks": [
   {
-   "text": "Your photo slider just cost you $87.",
+   "text": "Your website shows guests photos, but no price.",
    "score": 9,
    "picked": true
   },
   {
-   "text": "‘Enquire now’ is not a booking button.",
+   "text": "After 4 taps, your website only says ‘Enquire now’.",
    "score": 8
   },
   {
-   "text": "Glamping owners: 4 taps and nothing to book.",
+   "text": "Booking.com keeps $87 when your website shows no price.",
+   "score": 8
+  },
+  {
+   "text": "‘Enquire now’ does not let a guest book.",
    "score": 7
   },
   {
-   "text": "If your site opens on a slider, count this.",
-   "score": 7
-  },
-  {
-   "text": "Guests swipe 4 photos, then leave.",
+   "text": "Count the taps from your first photo to your price.",
    "score": 6
   }
  ],
@@ -54,11 +54,11 @@
   "clock": "07:42",
   "labels": {
    "left": "The usual website",
-   "right": "Our redesign"
+   "right": "The same website, fixed"
   },
   "done": {
    "left": "✕ Gone to Booking.com",
-   "right": "✓ Booked direct"
+   "right": "✓ Booked with you"
   },
   "voice": {
    "oneTake": true
@@ -66,8 +66,8 @@
   "beats": [
    {
     "focus": "both",
-    "text": "Your photo slider cost you $87.",
-    "vo": "[dry] Your website's photo slider. It cost you eighty-seven dollars.",
+    "text": "Your website shows photos, not prices.",
+    "vo": "[dry] Your website shows guests photos, not prices. They tap three times.",
     "left": [
      {
       "tap": "controls",
@@ -85,8 +85,8 @@
    },
    {
     "focus": "left-big",
-    "text": "3 swipes, then ‘Enquire now’.",
-    "vo": "[brisk] Three swipes... then 'Enquire now'.",
+    "text": "The 4th tap says ‘Enquire now’.",
+    "vo": "[brisk] The fourth tap only says 'Enquire now'.",
     "left": [
      {
       "tap": "enquire",
@@ -100,8 +100,8 @@
    },
    {
     "focus": "left-big",
-    "text": "4 taps. No price.",
-    "vo": "[flat] Four taps. No price. They're gone.",
+    "text": "So they book on Booking.com.",
+    "vo": "[flat] So they book on Booking.com, which keeps eighty-seven dollars.",
     "left": [
      {
       "lost": true,
@@ -111,8 +111,8 @@
    },
    {
     "focus": "right-big",
-    "text": "Price up top. 2 taps.",
-    "vo": "[upbeat] Ours: price up top. Two taps. Booked.",
+    "text": "Here the price comes first.",
+    "vo": "[upbeat] Here the price comes first. Two taps and it's booked.",
     "right": [
      {
       "tap": "dates",
@@ -131,7 +131,7 @@
    {
     "focus": "end",
     "text": "Comment DATES.",
-    "vo": "[warm] Count yours. Comment DATES."
+    "vo": "[warm] Comment DATES for a free video of your website."
    }
   ],
   "sheets": {
@@ -144,18 +144,19 @@
    "right": {
     "kind": "booked",
     "title": "Booking confirmed",
-    "sub": "Ridge Dome · Fri 15 to Sun 17 Jan · $580, booked direct"
+    "sub": "Ridge Dome · Fri 15 to Sun 17 Jan · $580, booked with you"
    }
   },
   "lost": {
    "title": "Booked on Booking.com",
-   "sub": "$580 stay · $87 commission"
+   "sub": "Booking.com keeps $87 of this $580 stay"
   },
   "cta": {
    "word": "DATES",
-   "kicker": "How many taps to your price?",
-   "sub": "I’ll send a 2-minute recording of your homepage on a phone, with the taps counted."
-  }
+   "kicker": "How many taps to a price on your website?",
+   "sub": "I’ll send you a free 2-minute video of your own website on a phone, with the taps counted."
+  },
+  "audience": "Glamping owners"
  },
  "published": {}
 }

@@ -8,34 +8,34 @@
   "youtube": "2027-01-01T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Tradies: nearly 1 in 4 trade websites scored poor on Google’s phone speed test. Is yours one of them?\nWorth knowing before you’re back on the tools on the 11th.\n\nComment SPEED and I’ll time yours on a 2-minute recording.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #smallbusinessowner #webdesign",
+  "instagram": "Tradies: is your website quick enough on a customer’s phone?\nWe ran Google’s speed test on 2,049 Australian trade websites. Nearly 1 in 4 (23.2%) were rated poor for speed on a phone. A customer in a hurry won’t wait for a slow page.\n\nComment SPEED and I’ll send you a free 2-minute video of your own website loading on a phone, and the first thing I’d fix.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #smallbusinessowner #webdesign",
   "youtube": {
-   "title": "Do tradies need a fast website? 1 in 4 trade sites scored poor",
-   "description": "We ran Google’s lab test on 2,049 Australian trade websites. 23.2% scored poor (under 50 out of 100) for speed on a phone. Comment SPEED for a free 2-minute recording of your homepage, or visit prycedigital.com/audit"
+   "title": "Do tradies need a fast website? 1 in 4 trade websites rated poor",
+   "description": "We ran Google’s lab speed test on 2,049 Australian trade websites. 23.2% were rated poor for speed on a phone. Comment SPEED for a free 2-minute video of your own website loading on a phone, or visit prycedigital.com/audit"
   }
  },
  "alt": [],
  "hooks": [
   {
-   "text": "Tradies: is your website one of these?",
-   "score": 8,
+   "text": "Slow website? The customer rings someone else.",
+   "score": 9,
    "picked": true
   },
   {
-   "text": "Tradies: 1 in 4 websites failed. Is yours?",
+   "text": "Nearly 1 in 4 trade websites we tested were too slow on a phone.",
+   "score": 8
+  },
+  {
+   "text": "Is your website quick enough on a customer’s phone?",
    "score": 7
   },
   {
-   "text": "Back on the 11th? Test your website first.",
+   "text": "We tested 2,049 trade websites. Nearly 1 in 4 were rated poor for speed.",
    "score": 7
   },
   {
-   "text": "We tested 2,049 tradie websites. 1 in 4 failed.",
-   "score": 7
-  },
-  {
-   "text": "Your website is losing calls to a faster tradie.",
-   "score": 5
+   "text": "A slow website sends your calls to a faster tradie.",
+   "score": 6
   }
  ],
  "sources": [
@@ -49,14 +49,19 @@
   "secs": 7,
   "flash": {
    "kicker": "We tested 2,049 trade websites",
-   "hook": "Tradies: is your website one of these?",
+   "hook": "Slow website? The customer rings someone else.",
    "qualifier": "Nearly",
    "value": "1 in 4",
    "share": 23.2,
-   "line": "trade websites scored poor on Google’s phone speed test.",
-   "source": "Pryce Digital study, 2,049 Australian trade websites, Google’s lab test, 2026. Exact figure: 23.2% scored under 50."
+   "line": "trade websites we tested were rated poor for speed on a phone.",
+   "source": "Pryce Digital study, 2,049 Australian trade websites, Google’s lab speed test, 2026. Exact figure: 23.2% rated poor."
   },
-  "vo": "[dry] Nearly one in four trade websites scored poor on Google's phone speed test."
+  "vo": "[dry] Nearly one in four trade websites we tested were rated poor for speed on a phone.",
+  "audience": "Tradies",
+  "phone": {
+   "screen": "coppervane-before",
+   "side": "right"
+  }
  },
  "published": {}
 }

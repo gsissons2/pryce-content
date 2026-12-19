@@ -8,33 +8,33 @@
   "youtube": "2027-01-02T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Roofers: it’s 7:10 on a Saturday and a ceiling is dripping.\nHow many seconds until that customer can tap Call on your website?\n\nComment ROOF and I’ll time yours on a 2-minute recording.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "instagram": "Roofers: it’s 7:10 on a Saturday morning and a customer’s ceiling is dripping.\nCan they tap a Call button on your website, or does it show a quote form and office hours of Monday to Friday?\n\nComment ROOF and send you a free 2-minute video of your own website on a phone, and the first thing I’d fix.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
   "youtube": {
    "title": "How to get more roofing leads: can a customer call you in 5 seconds?",
-   "description": "Saturday, 7:10 am, a leaking roof. One roofer’s website shows office hours and a quote form. The other has a Call button and says weekend call-outs. Open your site on a phone and count the seconds until you can tap Call. Comment ROOF for a free 2-minute recording of your homepage, or visit prycedigital.com/audit"
+   "description": "Saturday, 7:10 am, a leaking roof. One roofer’s website shows office hours and a quote form. The other has a Call button and says it does weekend call-outs. Open your website on a phone and see how fast you can tap Call. Comment ROOF for a free 2-minute video of your own website on a phone, or visit prycedigital.com/audit"
   }
  },
  "alt": [],
  "hooks": [
   {
-   "text": "Roofers: how many seconds to call you?",
+   "text": "Can a customer call you from your website at 7 am on a Saturday?",
    "score": 9,
    "picked": true
   },
   {
-   "text": "Leaking roof, 7 am Saturday. Your office opens Monday.",
+   "text": "A roof leaks at 7 am Saturday. Your website says the office opens Monday.",
    "score": 8
   },
   {
-   "text": "Roofers: Saturday’s leak can’t reach you.",
+   "text": "A quote form on your website can’t stop a leak.",
    "score": 7
   },
   {
-   "text": "Your quote form can’t stop a leak.",
+   "text": "One roofer’s website has a Call button. The other has a quote form.",
    "score": 7
   },
   {
-   "text": "Same leak, two roofers’ websites.",
+   "text": "Saturday’s leaking roof can’t reach you through a quote form.",
    "score": 6
   }
  ],
@@ -50,12 +50,12 @@
   "clock": "07:10",
   "clockSec": 2,
   "labels": {
-   "left": "Quote form",
-   "right": "Call button"
+   "left": "Quote form only",
+   "right": "Call button up top"
   },
   "done": {
    "left": "✕ Called someone else",
-   "right": "✓ On the phone"
+   "right": "✓ Talking to you"
   },
   "voice": {
    "oneTake": true
@@ -63,8 +63,8 @@
   "beats": [
    {
     "focus": "both",
-    "text": "How many seconds to call you?",
-    "vo": "[urgent] Roofers: your website. How many seconds to call you?",
+    "text": "Can customers call from your website?",
+    "vo": "[urgent] Can customers call you from your website? It's seven am Saturday and a roof is leaking.",
     "left": [
      {
       "tap": "button",
@@ -84,13 +84,13 @@
    },
    {
     "focus": "right-big",
-    "text": "1 tap. Ringing.",
-    "vo": "[upbeat] This one: one tap. Ringing."
+    "text": "Here one tap starts the call.",
+    "vo": "[upbeat] Here one tap starts the call."
    },
    {
     "focus": "left-big",
-    "text": "‘Office hours: Monday to Friday.’",
-    "vo": "[dry] This one says... office hours: Monday to Friday.",
+    "text": "This website says ‘Monday to Friday’.",
+    "vo": "[dry] This website has a quote form and says Monday to Friday.",
     "left": [
      {
       "sheet": true,
@@ -100,7 +100,7 @@
    },
    {
     "focus": "left-big",
-    "text": "They call the next roofer.",
+    "text": "So they call the next roofer.",
     "vo": "[flat] So they call the next roofer.",
     "left": [
      {
@@ -112,7 +112,7 @@
    {
     "focus": "end",
     "text": "Comment ROOF.",
-    "vo": "[warm] Time yours tonight. Comment ROOF."
+    "vo": "[warm] Comment ROOF and I'll check yours for free."
    }
   ],
   "sheets": {
@@ -130,13 +130,14 @@
   },
   "lost": {
    "title": "Called the next roofer",
-   "sub": "Saturday 7:10 am · office opens Monday"
+   "sub": "It is Saturday 7:10 am and the office opens Monday"
   },
   "cta": {
    "word": "ROOF",
-   "kicker": "How many seconds is yours?",
-   "sub": "Open your site on a phone and count the seconds to the Call button. Or I’ll record it for you."
-  }
+   "kicker": "How fast can a customer call you?",
+   "sub": "I’ll send you a free 2-minute video of your own website on a phone, and the first thing I’d fix."
+  },
+  "audience": "Roofers"
  },
  "published": {}
 }

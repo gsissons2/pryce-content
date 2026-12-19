@@ -8,33 +8,33 @@
   "youtube": "2026-12-30T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Motel and B&B owners: where does your Book button go? Tap it tonight.\nIf it opens Booking.com, you pay about 15% for a guest who was already on your site.\n\nComment DATES and I’ll check yours on a 2-minute recording.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "instagram": "Motel and B&B owners: where does the Book button on your website go? Tap it tonight.\nIf it opens Booking.com, Booking.com keeps about 15% for a guest who was already on your website. On a 2-night, $400 stay that is $60.\n\nComment DATES and send you a free 2-minute video of your own website on a phone, and the first thing I’d fix.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
   "youtube": {
-   "title": "How to reduce OTA commission: check where your Book button goes",
-   "description": "Tap your own Book button tonight. If it opens Booking.com, you pay about 15% for a guest who was already on your website: $60 on a 2-night, $400 stay. Comment DATES for a free 2-minute recording of your homepage, or visit prycedigital.com/audit"
+   "title": "How to pay Booking.com less commission: check your Book button",
+   "description": "Tap the Book button on your own website tonight. If it opens Booking.com, Booking.com keeps about 15% for a guest who was already on your website: $60 of a 2-night, $400 stay. Comment DATES for a free 2-minute video of your own website on a phone, or visit prycedigital.com/audit"
   }
  },
  "alt": [],
  "hooks": [
   {
-   "text": "Don’t pay 15% for your own guest.",
+   "text": "Your website’s Book button may cost you $60.",
    "score": 9,
    "picked": true
   },
   {
-   "text": "If your Book button opens Booking.com, you pay.",
+   "text": "If your Book button opens Booking.com, Booking.com keeps 15%.",
    "score": 8
   },
   {
-   "text": "$60 gone, and the guest was already yours.",
+   "text": "Booking.com keeps $60 for a guest who was already on your website.",
+   "score": 8
+  },
+  {
+   "text": "Tap your own Book button tonight and see where it goes.",
    "score": 7
   },
   {
-   "text": "This button costs B&Bs $60 a weekend.",
-   "score": 7
-  },
-  {
-   "text": "You don’t need to leave Booking.com. Stop feeding it.",
+   "text": "You can stay on Booking.com and still stop sending it your own guests.",
    "score": 6
   }
  ],
@@ -49,36 +49,45 @@
   },
   "beats": [
    {
-    "big": "15%",
-    "text": "Don’t pay for your *own* guest.",
-    "vo": "[firm] Don't pay fifteen percent for your own guest."
+    "text": "Your *Book* button may cost $60.",
+    "vo": "[firm] Your website's Book button may cost you sixty dollars."
    },
    {
     "bg": "blue",
-    "tag": "Tonight",
-    "text": "Tap your *Book* button.",
-    "vo": "[brisk] Tap your website's Book button tonight."
+    "tag": "Try it tonight",
+    "text": "See where it *takes* your guests.",
+    "vo": "[brisk] Tap it tonight and see where it takes your guests."
    },
    {
     "bg": "amber",
-    "text": "Opens Booking.com, you *pay*.",
-    "vo": "[dry] If it opens Booking.com, you pay."
+    "text": "If Booking.com opens, it keeps *15%*.",
+    "vo": "[dry] If Booking.com opens, it keeps about fifteen percent."
    },
    {
     "bg": "ink",
-    "big": "$60",
-    "text": "$400 weekend. $60 *gone*.",
-    "vo": "[flat] Four hundred dollar weekend. Sixty dollars, gone."
+    "text": "On a $400 weekend, that’s *$60*.",
+    "vo": "[flat] On a four hundred dollar weekend, that's sixty dollars."
+   },
+   {
+    "bg": "blue",
+    "text": "That guest had already found *you*.",
+    "vo": "[dry] And that guest had already found you."
    },
    {
     "text": "",
-    "vo": "[warm] Want yours checked? Comment DATES."
+    "vo": "[warm] Comment DATES and I'll check your button for free."
    }
   ],
   "cta": {
    "word": "DATES",
    "kicker": "Where does your Book button go?",
-   "sub": "I’ll send a 2-minute recording of your homepage on a phone, and the first thing I’d fix."
+   "sub": "I’ll send you a free 2-minute video of your own website on a phone, and the first thing I’d fix."
+  },
+  "audience": "Motel and B&B owners",
+  "phone": {
+   "screen": "reedmoor-before",
+   "side": "right",
+   "focus": "book"
   }
  },
  "published": {}

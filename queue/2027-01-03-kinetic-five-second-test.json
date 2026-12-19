@@ -8,34 +8,34 @@
   "youtube": "2027-01-03T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Motel owners: open your site on your phone and count to five. Did you see a price?\nOf 15 independent motel homepages we opened on 9 Dec, 13 showed none.\n\nComment AUDIT and I’ll send you the link for a free homepage review.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "instagram": "Motel owners: open your website on your phone and count to five. Did you see a room price?\nWe opened 15 independent motel websites on 9 Dec, and 13 of them showed no price.\n\nComment AUDIT and I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
   "youtube": {
    "title": "What to put on a motel website: the 5-second price test",
-   "description": "Open your motel’s website on a phone and count to five. No price yet? We opened 15 independent Gippsland motel homepages on 9 Dec 2026 and 13 showed no price at all. Comment AUDIT for a free homepage review, or visit prycedigital.com/audit"
+   "description": "Open your motel’s website on a phone and count to five. No price yet? We opened 15 independent Gippsland motel websites on 9 Dec 2026 and 13 showed no price at all. Comment AUDIT and I’ll send you a link to book a free check of your website, or visit prycedigital.com/audit"
   }
  },
  "alt": [],
  "variantOf": "2026-12-28-flash-motel-price",
  "hooks": [
   {
-   "text": "5-second test: does your motel site show a price?",
-   "score": 8,
+   "text": "A 5-second test: does your website show a price?",
+   "score": 9,
    "picked": true
   },
   {
-   "text": "Motel owners: count to five on your own homepage.",
+   "text": "13 of the 15 motel websites we opened showed no price.",
+   "score": 8
+  },
+  {
+   "text": "Open your own website and count to five. Can you see a price?",
    "score": 7
   },
   {
-   "text": "5, 3, 1: your price still isn’t on screen.",
+   "text": "A guest who sees no price in five seconds has gone.",
    "score": 7
   },
   {
-   "text": "13 of 15 motels failed this 5-second test.",
-   "score": 7
-  },
-  {
-   "text": "No price in five seconds, no booking.",
+   "text": "No price in five seconds means no booking.",
    "score": 6
   }
  ],
@@ -51,10 +51,10 @@
   "beats": [
    {
     "bg": "blue",
-    "tag": "Motel owners · 5-second test",
+    "tag": "A 5-second test",
     "big": "5",
-    "text": "Does your site show a *price*?",
-    "vo": "[brisk] Motel owners, five seconds. Does your site show a price?"
+    "text": "Does your website show a *price*?",
+    "vo": "[brisk] Here's a five second test. Does your website show a price?"
    },
    {
     "bg": "ink",
@@ -65,24 +65,34 @@
    {
     "bg": "amber",
     "big": "1",
-    "text": "No price? They’ve *gone*.",
-    "vo": "[dry] No price? They've gone."
+    "text": "No price? That guest has *gone*.",
+    "vo": "[dry] No price yet? That guest has gone."
    },
    {
     "bg": "ink",
-    "tag": "15 motel homepages, opened 9 Dec",
-    "text": "13 of 15 showed *none*.",
-    "vo": "[flat] Thirteen of fifteen we opened showed none."
+    "tag": "We opened 15 motel websites",
+    "text": "13 of 15 showed no *price*.",
+    "vo": "[flat] Thirteen of the fifteen motel websites we opened showed no price."
    },
    {
     "text": "",
-    "vo": "[warm] Want yours checked? Comment AUDIT."
+    "vo": "[warm] Comment AUDIT for a free check of yours.",
+    "phone": {
+     "screen": "wattlecreek-after",
+     "focus": "booking"
+    }
    }
   ],
   "cta": {
    "word": "AUDIT",
-   "kicker": "Does yours show a price?",
-   "sub": "I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first."
+   "kicker": "Does your website show a price?",
+   "sub": "I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first."
+  },
+  "audience": "Motel owners",
+  "phone": {
+   "screen": "wattlecreek-before",
+   "side": "right",
+   "focus": "engine"
   }
  },
  "published": {}

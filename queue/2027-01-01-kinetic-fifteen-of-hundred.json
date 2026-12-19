@@ -7,31 +7,31 @@
   "instagram": "2027-01-01T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Cabin and caravan park owners: how many of last month’s bookings came through Booking.com?\nCount them tonight. At about 15%, a 5-night, $1,100 cabin week costs you $165.\n\nComment AUDIT and I’ll send you the link for a free homepage review.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
+  "instagram": "Caravan park owners: how many of last month’s bookings came through Booking.com?\nCount them tonight. Booking.com keeps about 15% of each one, which is $165 of a 5-night, $1,100 cabin week.\n\nComment AUDIT and I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
  },
  "alt": [],
  "variantOf": "2026-12-29-receipt-holiday-week",
  "hooks": [
   {
-   "text": "$15 of every $100 never reaches you.",
+   "text": "$15 of every $100 a guest pays never reaches you.",
    "score": 9,
    "picked": true
   },
   {
-   "text": "Park owners: count last month’s Booking.com bookings.",
+   "text": "Booking.com keeps 15% of every booking it sends you.",
+   "score": 8
+  },
+  {
+   "text": "Booking.com keeps $165 of a $1,100 school-holiday cabin week.",
+   "score": 8
+  },
+  {
+   "text": "Count how many of last month’s bookings came through Booking.com.",
    "score": 7
   },
   {
-   "text": "15% sounds small. $165 a week doesn’t.",
-   "score": 7
-  },
-  {
-   "text": "Where $165 of your school-holiday week went.",
-   "score": 7
-  },
-  {
-   "text": "Booking.com is your most expensive staff member.",
-   "score": 5
+   "text": "15% sounds small until it is $165 of one cabin week.",
+   "score": 6
   }
  ],
  "sources": [
@@ -49,34 +49,44 @@
     "bg": "amber",
     "big": "$15",
     "text": "of every $100 never reaches *you*.",
-    "vo": "[flat] Fifteen dollars of every hundred. It never reaches you."
+    "vo": "[flat] Fifteen dollars of every hundred never reaches you."
    },
    {
     "bg": "ink",
-    "text": "Every Booking.com booking: *15%*.",
-    "vo": "[dry] Every Booking.com booking. Fifteen percent."
+    "text": "Booking.com keeps *15%* of every booking.",
+    "vo": "[dry] Booking.com keeps about fifteen percent of every booking it sends you."
    },
    {
     "bg": "blue",
     "big": "$165",
-    "text": "One school-holiday week: *gone*.",
-    "vo": "[serious] One school-holiday cabin week: one sixty-five, gone."
+    "text": "comes off a $1,100 cabin *week*.",
+    "vo": "[serious] One hundred and sixty-five dollars comes off a cabin week of eleven hundred dollars."
    },
    {
     "bg": "paper",
-    "tag": "Tonight",
+    "tag": "Do this tonight",
     "text": "Count last month’s Booking.com *bookings*.",
-    "vo": "[brisk] Tonight: count last month's Booking.com bookings."
+    "vo": "[brisk] Tonight, count last month's Booking.com bookings."
    },
    {
     "text": "",
-    "vo": "[warm] Want them direct? Comment AUDIT."
+    "vo": "[warm] Want more bookings on your own website? Comment AUDIT.",
+    "phone": {
+     "screen": "kelpwater-after",
+     "focus": "booking"
+    }
    }
   ],
   "cta": {
    "word": "AUDIT",
-   "kicker": "Want more of them direct?",
-   "sub": "I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first."
+   "kicker": "Want more bookings on your own website?",
+   "sub": "I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first."
+  },
+  "audience": "Caravan park owners",
+  "phone": {
+   "screen": "kelpwater-before",
+   "side": "right",
+   "focus": "rates"
   }
  },
  "published": {}
