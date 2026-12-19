@@ -110,6 +110,7 @@ Taps are picked up every 10 minutes, so an approval can take up to 10 minutes (s
 | `AUTO_APPROVE_HOURS` | variable, optional | hours before an un-held batch merges itself (default 24, `off`) |
 | `TELEGRAM_BOT_TOKEN` | secret | Telegram bot token from @BotFather |
 | `TELEGRAM_CHAT_ID` | secret | your Telegram chat id (the bot tells you) |
+| `APIFY_TOKEN` | secret | optional: paid fallback for the link reader when Instagram or TikTok declines (docs/LINKS.md) |
 | `GMAIL_USER` | secret | mailbox for the inbox report, `studio@prycedigital.com` |
 | `GMAIL_APP_PASSWORD` | secret | Google app password for that mailbox (section I) |
 | `ANTHROPIC_API_KEY` | secret, optional | lets Claude sort inbox emails no rule knows (section I, step 4) |
