@@ -11,7 +11,8 @@
 //   visual       { screen: "<screens/ name>", focus: "<block id>", zoom?, at?: [x, y] } a crop of that block,
 //                or { icon: "<name>" } (ICONS below)
 // data.cta       a preset name, an object like the other carousels' ({kicker, headline, sub, label, url}), or
-//                left out: "Comment AUDIT." with prycedigital.com/audit in the box
+//                left out: "Comment AUDIT." with prycedigital.com/audit in the box. With mode "save" or "follow"
+//                ({mode, headline, sub}) the last slide is that line alone: no comment word, no link box
 // data.footer    the small note at the foot of every slide
 // render.py puts every screen the spec names in data.screens ({name: screen}).
 (function () {
@@ -127,7 +128,11 @@
       const total = countOf(d);
       if (i === 1) return cover(d, total);
       if (i === total) {
-        const c = d.cta && typeof d.cta === "object" ? { ...DEFAULT_CTA, ...d.cta } : (K.CTA[d.cta] || DEFAULT_CTA);
+        // {mode: "save" | "follow", headline, sub}: a free last slide with no "Comment AUDIT" and no link box (the
+        // same cta contract as the scene and race videos, extras.js endCta); anything else fills in from the default
+        const free = d.cta && typeof d.cta === "object" && (d.cta.mode === "save" || d.cta.mode === "follow");
+        const c = free ? (({ kicker, big }) => ({ kicker, headline: big, sub: "", ...d.cta }))(K.endCta({ mode: d.cta.mode }))
+          : d.cta && typeof d.cta === "object" ? { ...DEFAULT_CTA, ...d.cta } : (K.CTA[d.cta] || DEFAULT_CTA);
         return K.ctaSlide(c, total, total, d.footer || "Save this for later", null, "dm");
       }
       return itemSlide(d, i, total);

@@ -7,7 +7,8 @@
 //   "lock"      notifications stack on a phone's lock screen; the clock moves on
 //   "flash"     a 6 to 8 s single-number video; built in flash.js
 // Every beat has a spoken line (vo) and on-screen words lifted from it (text). The end beat
-// (scene: any, beat.end true or last beat) shows "Comment WORD" from data.cta.
+// (scene: any, beat.end true or last beat) shows "Comment WORD" from data.cta, or a free line
+// ("Save this.") when data.cta is {mode: "save", headline, sub} (extras.js endCta).
 //
 // Beat extras by scene:
 //   kinetic: {text, big?: "15%", bg?: "ink"|"blue"|"amber"|"paper"}  *word* = highlighted word
@@ -155,7 +156,7 @@
   function build(spec) {
     const d = spec.data, sc = d.scene || "kinetic", T = timing(d), duration = T[T.length - 1][1];
     const endIdx = d.beats.findIndex(b => b.end) >= 0 ? d.beats.findIndex(b => b.end) : d.beats.length - 1;
-    const c = d.cta || {}, K = window.KIT;
+    const K = window.KIT;
     const aud = K.audHTML(d, sc === "chat" ? "dark" : "light");
     const canPhone = sc === "kinetic" || sc === "receipt";
     if (!canPhone && K.hasPhone(d)) (window.__checks || []).push({ level: "warn", msg: `data.phone is ignored in the ${sc} scene (it is already a picture of a phone). Use kinetic, flash or receipt to show a website.` });
@@ -206,7 +207,7 @@
       body = `<div class="lk-date">${esc(lk.date || "")}</div><div class="lk-time" id="lkt">${esc((d.beats[0] || {}).time || "9:41")}</div><div class="lk-list">${notes.join("")}</div>`;
     }
     const html = `<style>${STYLE}</style><div id="z" class="${sc}${aud ? " hasaud" : ""}${side ? ` hasphone sp-${side}` : ""}"><div class="bgp" id="bgp"></div>${phone}${body}${caps}${aud ? `<div class="audw" id="audw">${aud}</div>` : ""}
-      <div class="endc" id="endc"><div class="pill"><span class="mono">${esc(c.kicker || "Want yours checked?")}</span><span class="w">Comment ${esc(c.word || "AUDIT")}</span></div><p class="sub" data-max-lines="3">${esc(c.sub || "")}</p></div></div>`;
+      ${K.endCardHTML(d.cta)}</div>`;
     return { html, T, duration, sc, endIdx, side, pg };
   }
   // kinetic words beside a phone or under the audience chip: the largest size at which every beat fits its box
@@ -352,7 +353,7 @@
     await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
     Z = { ...b, spec };
     // the "Comment WORD" pill stays inside the 900 px safe width whatever the word
-    { const w = document.querySelector("#endc .pill .w"); let px = 150; while (w && px > 80 && w.closest(".pill").offsetWidth > 888) { px -= 4; w.style.fontSize = px + "px"; } }
+    window.KIT.endFit(checks);
     prepare(spec, checks);
     spec.data.beats.forEach((bt, i) => {
       if (!bt.vo) checks.push({ level: "error", msg: `Beat ${i + 1}: no spoken line (vo)` });
