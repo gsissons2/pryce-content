@@ -7,7 +7,7 @@
   "instagram": "2027-01-01T12:30:00+11:00"
  },
  "captions": {
-  "instagram": "Caravan park owners: it’s school holidays. Could a parent book a January site from your homepage tonight, on a phone?\n\n#caravanparkowner #holidayparkowner #tourismbusiness #accommodationmarketing #smallbusinessowner"
+  "instagram": "Caravan park owners: it’s school holidays. Could a parent book a January site on your website tonight, on a phone, without printing anything?\n\nFree check of your website: link in bio.\n\n#caravanparkowner #holidayparkowner #tourismbusiness #accommodationmarketing #smallbusinessowner"
  },
  "alt": [],
  "data": {
@@ -22,8 +22,8 @@
   "beats": [
    {
     "show": "hook",
-    "text": "Right now. Your caravan park’s website.",
-    "vo": "[curious] Right now, a parent’s on your caravan park’s website."
+    "text": "A parent is on your website.",
+    "vo": "[curious] A parent is on your website right now."
    },
    {
     "show": "before",
@@ -32,36 +32,36 @@
      "form-pdf"
     ],
     "tags": [
-     "Rates: a PDF download",
-     "Booking: a form to print"
+     "Prices: a PDF to download",
+     "To book: a form to print"
     ],
-    "text": "A PDF. A form to print.",
-    "vo": "[sigh] You hand them a PDF... and a form to PRINT."
+    "text": "They must print a form.",
+    "vo": "[sigh] To book, they must download prices and print a form."
    },
    {
     "show": "before",
     "focus": "office",
     "tags": "Office hours: 9 to 5",
-    "text": "The park down the road.",
-    "vo": "[dry] So they book the park down the road."
+    "text": "So they book another park.",
+    "vo": "[dry] So they book another park online."
    },
    {
     "show": "after",
     "focus": "rates",
-    "text": "January’s rates. On the page.",
-    "vo": "[upbeat] Ours has January’s rates on the page,"
+    "text": "This website shows January’s prices.",
+    "vo": "[upbeat] Rebuilt, this website shows January’s prices."
    },
    {
     "show": "after",
     "focus": "booking",
     "tap": "book",
-    "text": "Booked before the kettle boils.",
-    "vo": "[pleased] booked before the kettle boils."
+    "text": "They book a site straight away.",
+    "vo": "[pleased] And they book a site straight away."
    },
    {
     "show": "end",
-    "text": "Is your January still a PDF?",
-    "vo": "[warm] Is your January still a PDF? Link in bio."
+    "text": "Are your prices still a PDF?",
+    "vo": "[warm] Are your prices still a PDF? Link in bio."
    }
   ],
   "closeup": {
@@ -70,22 +70,23 @@
   },
   "cover": {
    "bg": "amber",
-   "text": "Caravan parks: your January rates are a PDF."
+   "text": "Your January prices are a PDF download."
   },
   "transition": "swipe",
   "payoff": {
    "kind": "booked",
    "title": "Booking confirmed",
-   "sub": "Powered site · Sat 9 to Sat 16 Jan · $406, booked direct"
+   "sub": "Powered site · Sat 9 to Sat 16 Jan · $406, booked with you"
   },
   "look": {
-   "before": "Old site",
+   "before": "The usual website",
    "after": "Rebuilt",
    "hookTag": "Website redesign",
    "bar": "thick",
    "barText": "Homepage rebuild",
    "pill": "paper"
-  }
+  },
+  "audience": "Caravan park owners"
  },
  "published": {}
 }

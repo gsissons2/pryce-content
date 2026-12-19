@@ -8,11 +8,11 @@
   "youtube": "2026-12-28T18:00:00+11:00"
  },
  "captions": {
-  "instagram": "B&B owners: how long does your website take to say yes to a guest? I timed a typical B&B homepage against a rebuilt one.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
-  "tiktok": "B&B owners: how long does your website take to say yes to a guest? #bnbowner #guesthouseowner #accommodationmarketing",
+  "instagram": "B&B owners: when a guest wants to book tonight, does your website let them, or does it ask them to fill in a form and wait for a reply?\n\nFree check of your website: link in bio.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "tiktok": "B&B owners: when a guest wants to book tonight, does your website let them, or make them wait for a reply? #bnbowner #guesthouseowner #accommodationmarketing",
   "youtube": {
    "title": "B&B owners: your enquiry form is losing tonight’s booking",
-   "description": "A typical B&B homepage with a booking enquiry form, rebuilt so a guest can see free dates and the price and book on the spot. Free homepage review: prycedigital.com/book"
+   "description": "A typical B&B website asks a guest to fill in an enquiry form and wait up to two days for a reply. The rebuilt one shows which rooms are left and the price, so the guest books on the spot. Free check of your website: prycedigital.com/book"
   }
  },
  "alt": [],
@@ -28,8 +28,8 @@
   "beats": [
    {
     "show": "hook",
-    "text": "10:40. Your B&B’s website.",
-    "vo": "[curious] Ten-forty, Sunday night. Someone’s on your B&B’s website."
+    "text": "A guest is on your website.",
+    "vo": "[curious] A guest is on your website. It’s ten-forty at night."
    },
    {
     "show": "before",
@@ -38,33 +38,38 @@
      "reply"
     ],
     "tags": [
-     "Booking: an enquiry form",
+     "To book: fill in a form",
      "Reply: 24 to 48 hours"
     ],
     "tagPos": [
      "above",
      null
     ],
-    "text": "An enquiry form. Booking.com says yes.",
-    "vo": "[dry] You hand them an enquiry form. Booking.com says yes TONIGHT."
+    "text": "Your form makes them wait.",
+    "vo": "[dry] Your form makes them wait two days for a yes."
+   },
+   {
+    "show": "before",
+    "text": "So they book on Booking.com.",
+    "vo": "[dry] So they book on Booking.com instead."
    },
    {
     "show": "after",
     "focus": "free",
-    "text": "Same guest. Our version.",
-    "vo": "[upbeat] Same guest, our version:"
+    "text": "This website shows rooms and prices.",
+    "vo": "[upbeat] This website, rebuilt, shows rooms and prices."
    },
    {
     "show": "after",
     "focus": "booking",
     "tap": "book",
-    "text": "Dates free. Booked by 10:41.",
-    "vo": "[pleased] dates free, booked by ten forty-one."
+    "text": "They book in one minute.",
+    "vo": "[pleased] So they book in one minute."
    },
    {
     "show": "end",
-    "text": "Want me to time yours?",
-    "vo": "[warm] Want me to time yours? Link in bio."
+    "text": "Want your website checked?",
+    "vo": "[warm] Want your website checked for free? Link in bio."
    }
   ],
   "closeup": {
@@ -73,21 +78,22 @@
   },
   "cover": {
    "bg": "ink",
-   "text": "B&B owners: 10:40 pm. Your enquiry form can’t say yes."
+   "text": "Your enquiry form makes guests wait two days."
   },
   "transition": "swipe",
   "payoff": {
    "kind": "booked",
    "title": "Booking confirmed",
-   "sub": "Verandah Room · Fri 15 to Sun 17 Jan · $400, booked direct"
+   "sub": "Verandah Room · Fri 15 to Sun 17 Jan · $400, booked with you"
   },
   "look": {
-   "before": "Before",
-   "after": "Our version",
+   "before": "The usual website",
+   "after": "Rebuilt",
    "bar": "none",
    "barText": "Before / after",
    "pill": "line"
-  }
+  },
+  "audience": "B&B owners"
  },
  "published": {},
  "instagramGrid": false

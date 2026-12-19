@@ -8,11 +8,11 @@
   "youtube": "2026-12-30T18:00:00+11:00"
  },
  "captions": {
-  "instagram": "Cottage owners: what’s the first line on your homepage? If it’s “Welcome to”, this one’s for you.\n\n#accommodationmarketing #tourismbusiness #bnbowner #smallbusinessowner #webdesign",
-  "tiktok": "Cottage owners: what’s the first line on your homepage? If it’s “Welcome to”, watch this. #accommodationmarketing #tourismbusiness #webdesign",
+  "instagram": "Cottage owners: what is the first line on your website? If it is “Welcome to”, a guest has learned nothing about the price or the dates.\n\nFree check of your website: link in bio.\n\n#accommodationmarketing #tourismbusiness #bnbowner #smallbusinessowner #webdesign",
+  "tiktok": "Cottage owners: what is the first line on your website? If it is “Welcome to”, watch this. #accommodationmarketing #tourismbusiness #webdesign",
   "youtube": {
    "title": "Holiday cottage owners: stop opening your website with ‘Welcome to’",
-   "description": "A typical holiday cottage homepage that opens with ‘Welcome to’, rebuilt so the first line says what it is, where it is and how much. Free homepage review: prycedigital.com/book"
+   "description": "A typical holiday cottage website opens with ‘Welcome to’. The rebuilt one opens with what it is, where it is and how much it costs. Free check of your website: prycedigital.com/book"
   }
  },
  "alt": [],
@@ -28,8 +28,8 @@
   "beats": [
    {
     "show": "hook",
-    "text": "Stop opening with ‘Welcome to’.",
-    "vo": "[dry] Cottage owners: stop opening your website with ‘Welcome to’."
+    "text": "Your website opens with ‘Welcome to’.",
+    "vo": "[dry] Your website opens with ‘Welcome to’. Stop doing that."
    },
    {
     "show": "before",
@@ -39,33 +39,33 @@
     ],
     "tags": [
      "First line: ‘Welcome to’",
-     "Then: ‘Nestled in the heart of’"
+     "Next: ‘Nestled in the heart of’"
     ],
-    "text": "Five seconds. Saying hello.",
-    "vo": "[sigh] Five seconds, spent saying hello."
+    "text": "Guests spend 5 seconds reading hello.",
+    "vo": "[sigh] Guests spend five seconds reading hello."
    },
    {
     "show": "before",
-    "text": "No price. No dates. Booking.com.",
-    "vo": "[dry] No price, no dates. Back to Booking.com."
+    "text": "They see no price or dates.",
+    "vo": "[dry] They see no price or dates, and leave."
    },
    {
     "show": "after",
     "focus": "answer",
-    "text": "Opens with the answer.",
-    "vo": "[upbeat] Ours opens with the answer."
+    "text": "This one opens with the price.",
+    "vo": "[upbeat] Rebuilt, this one opens with the price."
    },
    {
     "show": "after",
     "focus": "booking",
     "tap": "book",
-    "text": "Pick dates. Book direct.",
-    "vo": "[pleased] They pick dates and book. Direct."
+    "text": "They pick dates and book.",
+    "vo": "[pleased] They pick dates and book with you."
    },
    {
     "show": "end",
-    "text": "What’s your first line?",
-    "vo": "[warm] What’s your first line? Link in bio."
+    "text": "What is your first line?",
+    "vo": "[warm] What is your website’s first line? Link in bio."
    }
   ],
   "closeup": {
@@ -74,22 +74,23 @@
   },
   "cover": {
    "bg": "amber",
-   "text": "Cottage owners: stop opening your homepage with ‘Welcome to’."
+   "text": "Stop opening your homepage with ‘Welcome to’."
   },
   "transition": "flip",
   "payoff": {
    "kind": "booked",
    "title": "Booking confirmed",
-   "sub": "Fern Cottage · Fri 5 to Sun 7 Feb · $520, booked direct"
+   "sub": "Fern Cottage · Fri 5 to Sun 7 Feb · $520, booked with you"
   },
   "look": {
    "before": "The usual homepage",
-   "after": "Our redesign",
+   "after": "Rebuilt",
    "hookTag": "Website redesign · Before → After",
    "bar": "thin",
    "barText": "Website redesign",
    "pill": "acc"
-  }
+  },
+  "audience": "Cottage owners"
  },
  "published": {},
  "instagramGrid": false

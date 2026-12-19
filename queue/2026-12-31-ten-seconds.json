@@ -7,27 +7,27 @@
   "tiktok": "2026-12-31T19:30:00+11:00"
  },
  "captions": {
-  "instagram": "Nearly 1 in 3 small-business websites took over 10 seconds to show up on a phone.\n\nI ran Google’s lab test (a simulated mid-range phone on a slow connection) on 12,621 Australian small-business websites. 32.2% took more than 10 seconds to show their main content. 74.3% took more than 4. Google’s own mark for ‘good’ is 2.5 seconds.\n\nBy sector, the typical hospitality site took 7.5 seconds and the typical trades site 6.6. That’s a guest waiting on your Book button, or someone with a leak waiting on your phone number.\n\nWhat’s yours? Comment SPEED and I’ll send you your score, a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free.\n\n#smallbusinessowner #hospitalitymarketing #tradiebusiness #accommodationmarketing #australianbusiness",
-  "tiktok": "Nearly 1 in 3 small-business websites took over 10 seconds to show up on a phone. That’s Google’s lab test. What’s yours? Comment SPEED. #smallbusinessowner #hospitalitymarketing #tradiebusiness"
+  "instagram": "Tradies and motel owners: nearly 1 in 3 small-business websites took over 10 seconds to show up on a phone.\n\nI ran Google’s own website test on 12,621 Australian small-business websites, set up like a mid-priced phone on a slow mobile connection. 32.2% took more than 10 seconds to show their main content. 74.3% took more than 4. Google says a good website shows in 2.5 seconds.\n\nA typical hospitality website took 7.5 seconds and a typical trades website took 6.6. That is a guest waiting for your Book button, or someone with a leak waiting for your phone number.\n\nHow long does yours take? Comment SPEED and I’ll send you a free 2-minute video of your own website loading on a phone, your speed score, and the first thing I’d fix.\n\n#smallbusinessowner #hospitalitymarketing #tradiebusiness #accommodationmarketing #australianbusiness",
+  "tiktok": "Tradies and motel owners: nearly 1 in 3 small-business websites we tested took over 10 seconds to show up on a phone. How long does yours take? Comment SPEED for a free video of your website loading. #smallbusinessowner #hospitalitymarketing #tradiebusiness"
  },
  "alt": [
-  "From our study. Nearly 1 in 3 sites: over 10 seconds to show on a phone. 32.2% of 12,621 Australian small-business sites, Google’s lab test.",
-  "Ten seconds in. Still loading. A phone screen still loading at 10 seconds. In Google’s lab test, 4,062 of 12,621 sites took over 10 seconds to show their main content on a phone.",
-  "Median time to show the main content, by sector, lower is better. Retail 8.9 seconds, real estate 7.7, hospitality 7.5 (highlighted), education 7.1, health 7.0, fitness and wellness 6.9, trades 6.6 (highlighted), professional services 6.4. Google’s ‘good’ mark is 2.5 seconds. Hospitality and trades are highlighted because they are who we build for.",
+  "For tradies and motel owners. Nearly 1 in 3 websites take over 10 seconds to load. 32.2% of the 12,621 Australian small-business websites we tested took over 10 seconds to show their main content on a phone.",
+  "Ten seconds in, it is still loading. A phone screen still loading after 10 seconds. 4,062 of the 12,621 websites we tested took over 10 seconds to show their main content on a phone.",
+  "Seconds for a typical website to show its main content, by type of business, shorter is better. Retail 8.9 seconds, real estate 7.7, hospitality 7.5 (marked), education 7.1, health 7.0, fitness and wellness 6.9, trades 6.6 (marked), professional services 6.4. Google says a good website shows in 2.5 seconds.",
   "74.3% of sites took over 4 seconds to show their main content. A grid of 100 squares with 74 filled.",
-  "What’s yours? Comment SPEED and I’ll send you your score, a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free."
+  "How long does your website take? Comment SPEED and I’ll send you a free 2-minute video of your own website loading on a phone, your speed score, and the first thing I’d fix."
  ],
  "sources": [
   "Pryce Digital Lighthouse study 2026, 12,621 Australian small-business sites (prycedigital.com/research)",
   "page_weight.lcp_gt_10s_pct 32.2 (n 4,062), lcp_gt_4s_pct 74.3; by_sector median_lcp_ms for retail/ecommerce, real estate, hospitality, education, health, fitness/wellness, trades, professional services, data/lighthouse-2026.json"
  ],
  "data": {
-  "hook": "Nearly 1 in 3 sites: over 10 seconds to show on a phone.",
-  "footer": "Google’s lab test · 12,621 AU sites · May–Sep 2026",
-  "coverKicker": "From our study of 12,621 Australian small-business websites",
+  "hook": "Nearly 1 in 3 websites take over 10 seconds to load.",
+  "footer": "Google’s lab test · 12,621 Australian websites · May to Sep 2026",
+  "coverKicker": "We tested 12,621 Australian small-business websites",
   "coverStat": {
-   "value": "10 s+",
-   "label": "32.2% took over 10 seconds to show their main content in Google’s lab test"
+   "value": "1 in 3",
+   "label": "32.2% of the websites we tested took over 10 seconds to show their main content on a phone"
   },
   "cover": {
    "layout": "type",
@@ -36,14 +36,14 @@
   "slides": [
    {
     "type": "loading",
-    "title": "Ten seconds in. Still loading.",
-    "body": "In Google’s lab test, 4,062 of 12,621 sites took over 10 seconds to show their main content on a phone.",
+    "title": "Ten seconds in, it is still loading.",
+    "body": "4,062 of the 12,621 websites we tested took over 10 seconds to show their main content on a phone.",
     "button": "Book now",
-    "status": "Still loading · 10 s"
+    "status": "Still loading after 10 seconds"
    },
    {
     "type": "bars",
-    "kicker": "Median time to show the main content · lower is better",
+    "kicker": "Seconds for a typical website to show its main content",
     "title": "Hospitality: 7.5 seconds.",
     "unit": " s",
     "max": 10,
@@ -85,25 +85,25 @@
     ],
     "marker": {
      "value": 2.5,
-     "note": "Google’s ‘good’ mark is 2.5 seconds. No sector’s typical site comes close."
+     "note": "Google says a good website shows in 2.5 seconds. No group’s typical website comes close."
     },
-    "foot": "Highlighted: the two sectors we build for · Google’s lab test"
+    "foot": "Marked in colour: hospitality and trades · Shorter is better"
    },
    {
     "type": "percent",
-    "kicker": "12,621 sites, Google’s lab test",
+    "kicker": "12,621 websites tested",
     "value": "74.3%",
-    "body": "of sites took over 4 seconds to show their main content. Google calls that slow.",
-    "foot": "Simulated mid-range phone, slow connection"
+    "body": "of the websites took over 4 seconds to show their main content. Google calls that slow.",
+    "foot": "Tested as a mid-priced phone on a slow mobile connection"
    },
    {
     "type": "cta",
     "foot": "Free · no obligation",
     "cta": {
      "dm": true,
-     "kicker": "What’s yours?",
+     "kicker": "How long does your website take?",
      "headline": "Comment SPEED.",
-     "sub": "I’ll send you your score, a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free.",
+     "sub": "I’ll send you a free 2-minute video of your own website loading on a phone, your speed score, and the first thing I’d fix.",
      "gets": [
       "Your site, loading on a phone",
       "Where a customer gives up",
@@ -115,7 +115,8 @@
      }
     }
    }
-  ]
+  ],
+  "audience": "Tradies and motel owners"
  },
  "published": {}
 }
