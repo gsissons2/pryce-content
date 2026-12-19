@@ -2,18 +2,27 @@
 
 This is the instruction file for the weekly writing run (a scheduled Claude task, or Graham in a Claude Code session). The run drafts next week's posts as spec files, renders them, and opens one pull request. Graham approves by merging. Nothing is ever posted from a branch.
 
+## Hooks first (Graham, 19 Dec 2026)
+
+Graham: "I think in particular our hooks need improvement. Both on carousels and on video formats." The goal is 1,000,000 views by 1 February, tracked at the top of the daily socials report (config/goal.json).
+
+- Read `docs/HOOKS.md` before writing anything. It has the structures with worked examples for videos and covers, the score out of 10, the banned openers and the carousel rules.
+- Every post gets five hooks, scored. The best is the post (8 or more). The runner-up ships as a `variantOf` edit 3 or more days later (step 4a).
+- The hook and its number are on the first frame or the cover. Nothing about us before the owner's loss.
+
 ## The run, step by step
 
 1. Clone `gsissons2/pryce-content`, create branch `week/<YYYY-MM-DD>` (the Monday the batch starts).
 2. Read `docs/SPEC.md`, `docs/FORMATS.md`, `docs/BLOCKS.md`, `data/README.md`, and the last 4 weeks of `queue/` so nothing repeats (same business type two weeks in a row, same stat angle within a month).
 3. Read the open `weekly-review` issue (results and "Remix these winners") and the open `swipe-file` issue (Reels from web design studios and website builders that beat their own average). If there's no swipe-file issue, web search for 3 recent short-form videos from web design studios or website builders that clearly beat their account's usual numbers, and use those. Weight next week's mix toward what worked, never drop a format entirely on one bad week. See "Remix and swipe" below.
 4. Write the specs for the week (mix below) into `queue/`.
+4a. Hooks first (`docs/HOOKS.md`, "Write five, ship the best two"). For every post write five hooks from different structures and score each out of 10 with the rubric. The best (8 or more) is the post's hook. Put all five in the spec's `hooks` list with `"picked": true` on the best and `"runnerUp": true` on the second (SPEC.md `hooks`), and in the PR body as a table per post: hook, structure, score, with the chosen one and the runner-up marked. The week's five highest-scoring runner-ups each ship as a `variantOf` edit at least 3 days after the first, with a different first picture and style family (Daily mix allows 5 variants a week); the other runner-ups stay in the table for next week.
 5. If you need new photos, get them first (see Photos below). Then run `python engine/render.py queue/<new files> --out out/`. Fix every error and every warning by editing the spec, never the templates. Re-render until clean.
 5a. Read each post's `out/<id>/prepost.json` (the pre-post check). Fix every hook and one-idea point by editing the spec, and get every post to 80 or more. Under 60 the batch is held and won't post. `python engine/prepost.py queue/<spec>.json` checks a spec quickly before rendering.
 6. Look at every rendered slide and the video cover frames yourself. If anything looks wrong (marker on top of text, awkward line break, photo that does not fit the business), fix it.
 7. Check the grid: `python engine/grid.py <last week's final 3 Instagram specs> queue/<new files> --render --out out/grid.jpg`. Look at `out/grid.jpg` and fix every rotation warning by changing `data.cover` (or swapping two posts' days), then re-render those posts. See "Grid variety" below.
 7a. Check the style rotation: `python engine/mix.py queue/*.json --out out/` (the PR preview runs it too and lists the same warnings under "Style mix"). It warns when one video style family (the format plus `data.scene`, or `data.mode` for the booking walk) is used twice in one day, sits in the same slot (morning, lunch, evening, night) two days running, or is used more than 5 times in a Monday to Sunday week, and when two specs put the same script, hook or rendered file on one platform. Fix each by swapping days or slots, or by changing the family; a hook variant (`"variantOf"`, SPEC.md) needs a new opening line and a different family, not the same script again. They are warnings, not failures.
-8. Commit the specs (not `out/`), push the branch, open a PR titled `Posts for week of <date>` (or mark the draft ready). The PR body is a table: date, time, platforms, format, hook. The render-preview workflow adds the images.
+8. Commit the specs (not `out/`), push the branch, open a PR titled `Posts for week of <date>` (or mark the draft ready). The PR body is a table: date, time, platforms, format, hook, then the hooks table for each post from step 4a. The render-preview workflow adds the images.
 9. Stop. Do not merge.
 
 ## Daily mix (Graham, 19 Dec 2026: "multiple posts every day")
@@ -83,7 +92,7 @@ From published retention studies and what designer accounts that grow do (source
 ## Remix and swipe (Graham, 18 Dec 2026)
 
 - **Remix winners.** Each winner in the weekly review gets 2 or 3 new specs next week, from its three remix lines: same angle with a new hook, same hook in the other format, same idea for another accommodation or trade. Tag each `"remixOf": "<winner id>"`. Remixes count toward the weekly mix; they don't add to it. Never repost the winner itself.
-- **Swipe file.** Our niche is web design studios and website builders; our audience is still accommodation and trades owners. Watch the top 5 Reels in the issue (its pace column is measured from the video). For each, note the hook's structure (a number, a time, a quote, an opinion, a question), how fast it gets to the point and how it ends. Use 2 of those structures, rewritten for our owners, in this batch's hooks and name them in the PR body ("Hook structure from the swipe file: price-first number"). Copy structure only, never their words, footage, music or look. Close the issue.
+- **Swipe file.** Our niche is web design studios and website builders; our audience is still accommodation and trades owners. Watch the top 5 Reels in the issue (its pace column is measured from the video). For each, note the hook's structure (a number, a time, a quote, an opinion, a question), how fast it gets to the point and how it ends. Use 2 of those structures, rewritten for our owners, among this batch's five-hook sets (step 4a) and name them in the PR body ("Hook structure from the swipe file: price-first number"). A structure that keeps winning gets added to `docs/HOOKS.md`. Copy structure only, never their words, footage, music or look. Close the issue.
 - **Trial reels.** Every off-grid short video sets `data.trialReel: true` (see Daily mix).
 
 ## Weekly review and hook test
@@ -193,7 +202,7 @@ The kit sets the fonts; the writer's job is to write words that suit them.
 
 - Plain and direct. Short sentences. No jargon on slides (no "LCP", say "time to show the main content"). No hype, no "game-changer", no emojis on slides.
 - Australian spelling. No em dashes, use commas or full stops.
-- Hooks are blunt statements of what a business owner is losing, in their words: "You're losing step-free bookings.", "Your website says you're closed when it rains."
+- Hooks are blunt statements of what a business owner is losing, in their words, with a number where the repo has one: "13 of 15 motel sites show no price.", "You're losing step-free bookings." The full rules are in `docs/HOOKS.md`.
 - Captions: the carousel and the video of the same business get different captions. Carousel (Instagram): open with the owner's loss, then 2 or 3 short paragraphs (the typical old site, what we changed), then the call to action, then hashtags. Video (Instagram Reel, TikTok): one or two lines, a question to the owner ("Would your website pass the Saturday-leak test?"), then hashtags. YouTube title under 70 characters, aimed at owners ("Cabin park owners: why dog owners book you on Booking.com"). LinkedIn plain text in Graham's voice when it returns.
 - Hashtags: owner-intent only, never the customer's interest (no #dogfriendly, #accessibletravel, #glutenfree, #travel). Instagram 5, TikTok 3. Pick from #smallbusinessowner #webdesign plus the industry: #guesthouseowner #bnbowner #accommodationmarketing #holidayparkowner #caravanparkowner #tourismbusiness #hospitalitymarketing #cafeowner #restaurantowner #tradiebusiness #roofingbusiness #plumbingbusiness #electricalcontractor #australianbusiness.
 - No "concept", "fictional business" or "not a client project" disclaimer in captions, slides or videos (Graham, 8 Dec 2026: nobody is confused by it). The businesses are still invented, and the never-real-businesses rules above still apply.
@@ -216,5 +225,6 @@ Built since this list began (FORMATS.md has each one): the number flash (`scene-
 Still to build, ranked by the 19 Dec 2026 research (docs/PLAYBOOK.md):
 - `answer-video`: one question an owner would search ("Is Booking.com worth it for a small motel?"), answered in 15 seconds with one sum or one step on screen.
 - `spot-the-problem`: a before screen shown for 3 seconds with "what's wrong here?", then the answer.
+- `split-frame`: an animated sum or step list in the top half, the phone in the bottom half, a two or three word caption at the seam with one word highlighted, a new labelled step every 2.5 to 3 seconds, and the comment word typed on screen at the end (docs/HOOKS.md, structures 7 and 8).
 - `checklist-carousel`: five checks an owner can do on their own phone, written to be sent to whoever runs their website.
 - A `story-video` take on the data posts (one number, a guest or owner reacting to it).
