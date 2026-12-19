@@ -1,17 +1,18 @@
 {
  "id": "2027-01-06-roofers-missed-calls",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
   "instagram": "2027-01-06T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Roofers: you can’t answer the phone on a roof. Callers who get no answer ring the next roofer.\n\nA short form on your website (name, suburb, what’s wrong) takes the job down while you’re up there, so you can ring back.\n\nComment ROOF and I’ll send you a free 2-minute video of your homepage on a phone.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign"
+  "instagram": "Roofers: you can’t answer the phone on a roof. Callers who get no answer ring the next roofer.\n\nA short form on your website (name, suburb, what’s wrong) takes a message while you’re up there, so you can ring back.\n\nComment ROOF and I’ll send you a free 2-minute video of your homepage on a phone, showing what a caller sees.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign"
  },
  "hooks": [
   {
-   "text": "Your website let 3 callers go.",
+   "text": "3 missed calls. Your website took no message.",
    "score": 9,
    "picked": true
   },
@@ -21,15 +22,15 @@
    "runnerUp": true
   },
   {
-   "text": "You missed 3 calls on the roof, and they rang another roofer.",
-   "score": 8
-  },
-  {
-   "text": "Who takes the job while you’re on the roof?",
+   "text": "Callers who get no answer ring the next roofer.",
    "score": 7
   },
   {
-   "text": "A short form on your website takes the job when you can’t.",
+   "text": "Can your website take a message while you’re on a roof?",
+   "score": 7
+  },
+  {
+   "text": "A short form on your website takes a message when you can’t.",
    "score": 6
   }
  ],
@@ -46,8 +47,8 @@
   "beats": [
    {
     "time": "7:12",
-    "text": "Your website let 3 callers go.",
-    "vo": "[dry] Your website let three callers go. You were up on a roof.",
+    "text": "3 missed calls. Your website took no message.",
+    "vo": "[dry] Three missed calls. Your website took no message, and you were up on a roof.",
     "notes": [
      {
       "app": "Phone",
@@ -66,16 +67,16 @@
    {
     "time": "7:30",
     "text": "They rang the next roofer.",
-    "vo": "[flat] You couldn’t answer, so they rang the next roofer."
+    "vo": "[flat] So they rang the next roofer."
    },
    {
     "time": "7:31",
-    "text": "A short form takes the job.",
-    "vo": "[upbeat] A short form on your website takes the job down for you.",
+    "text": "A short form takes the message.",
+    "vo": "[upbeat] A short form on your website takes the message, so you can ring back.",
     "notes": [
      {
       "app": "Messages",
-      "title": "New job from your website form",
+      "title": "New message from your website",
       "body": "Dana in Croydon: tiles lifted in the storm, water in the hallway. Please call back.",
       "ago": "now"
      }
@@ -89,8 +90,8 @@
   ],
   "cta": {
    "word": "ROOF",
-   "kicker": "Who takes the job while you’re on the roof?",
-   "sub": "Comment ROOF and I’ll send you a free 2-minute video of your homepage on a phone."
+   "kicker": "Can your website take a message?",
+   "sub": "Comment the word ROOF and I’ll send you a free 2-minute video of your homepage on a phone."
   },
   "trialReel": true
  },

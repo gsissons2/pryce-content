@@ -1,13 +1,14 @@
 {
  "id": "2027-01-04-kelpwater-printer-walk",
  "format": "race-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
   "instagram": "2027-01-04T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Caravan park owners: can a guest book a powered site on your website without a printer?\n\nOn a typical park website the booking form is a PDF to print, fill in and post back. A family who wanted 7 nights at $58 a night ($406) books another park instead.\n\nComment DATES and I’ll send you a free 2-minute video of your booking page on a phone, showing where a guest gets stuck.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
+  "instagram": "Caravan park owners: can a guest book a powered site on your website without a printer?\n\nOn a typical park website the booking form is a file to download, print, fill in and post back. A family who wanted 7 nights at $58 a night ($406) books another park instead.\n\nComment AUDIT and I’ll message you a link to book a free check of your website: I open your homepage on a phone and tell you what I’d fix first, in plain English.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
  },
  "hooks": [
   {
@@ -114,8 +115,8 @@
    },
    {
     "focus": "end",
-    "text": "Comment DATES.",
-    "vo": "[warm] Is your booking form a PDF? Comment DATES for a free check."
+    "text": "Comment AUDIT.",
+    "vo": "[warm] Do guests have to print your booking form? Comment AUDIT for a free check of your website."
    }
   ],
   "sheets": {
@@ -128,7 +129,7 @@
    "right": {
     "kind": "booked",
     "title": "Booking confirmed",
-    "sub": "Powered site · Sat 9 to Sat 16 Jan · $406, booked direct"
+    "sub": "Powered site · Sat 9 to Sat 16 Jan · $406, booked on your website"
    }
   },
   "lost": {
@@ -136,9 +137,9 @@
    "sub": "7 nights at $58 is $406"
   },
   "cta": {
-   "word": "DATES",
-   "kicker": "Is your booking form a PDF?",
-   "sub": "Comment DATES and I’ll send you a free 2-minute video of your booking page on a phone."
+   "word": "AUDIT",
+   "kicker": "Do guests have to print your booking form?",
+   "sub": "Comment the word AUDIT and I’ll message you a link to book a free check of your website."
   },
   "trialReel": true
  },
