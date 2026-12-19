@@ -1,33 +1,34 @@
 {
  "id": "2026-12-22-how-to-load-faster",
  "format": "stat-carousel",
+ "funnel": "top",
  "design": 2,
  "schedule": {
   "instagram": "2026-12-22T19:00:00+11:00",
   "tiktok": "2026-12-22T19:30:00+11:00"
  },
  "captions": {
-  "instagram": "How to make your website load faster on a phone. Three fixes, no new website needed.\n\n1. Shrink your photos. Save them at the size a phone shows, not straight off the camera.\n2. Lose the slider. One good photo loads faster than five you have to wait for.\n3. Switch off what nobody uses. Old chat pop-ups and add-ons all load before your page does.\n\nThen test it: open your homepage on your phone, on mobile data, and count. If it takes over 4 seconds to show what you sell, it’s slow.\n\nSave this for later. Want me to look at yours? Comment SPEED and I’ll send you a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free.\n\n#smallbusinessowner #australianbusiness #tradiebusiness #accommodationmarketing #webdesign",
-  "tiktok": "How to make your website load faster on a phone: shrink your photos, lose the photo slider, switch off what nobody uses. Comment SPEED and I’ll send you a free 2-minute video of your website loading on a phone. #smallbusinessowner #australianbusiness #webdesign"
+  "instagram": "How to make your website open faster on a phone. Three fixes, no new website needed.\n\n1. Make your photos smaller. Photos straight off a camera are huge. Ask whoever looks after your website to shrink them.\n2. Use one photo, not a slideshow. One good photo opens faster than five that slide past.\n3. Switch off what nobody uses. Old chat boxes and extras all have to open before your page does.\n\nThen time it: turn off the wifi on your phone, open your website and count. If it takes over 4 seconds to show what you sell, it’s slow.\n\nSave this and time your own website tonight. Follow for one website fix a day.\n\n#smallbusinessowner #australianbusiness #tradiebusiness #accommodationmarketing #webdesign",
+  "tiktok": "How to make your website open faster on a phone: make your photos smaller, use one photo instead of a slideshow, switch off what nobody uses. Save this and time yours tonight. Follow for one website fix a day. #smallbusinessowner #australianbusiness #webdesign"
  },
  "alt": [
-  "How to, in plain English. How to make your website load faster on a phone. 3 fixes, no new website. Only 12.8% of 12,621 small-business sites score ‘good’ for speed on Google’s phone test.",
-  "Three fixes. 1, shrink your photos: save them at the size a phone shows, not straight off the camera. 2, lose the slider: one good photo loads faster than five. 3, switch off what nobody uses: old chat pop-ups, feeds and plug-ins load before your page does.",
-  "Test it tonight. Open your homepage on your phone, on mobile data, not wifi. Count until you can see what you sell. Over 4 seconds is slow.",
-  "Want me to look at yours? Comment SPEED and I’ll send you a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free."
+  "For tradies and motel owners. A slow website loses customers. How to make your website open faster on phones: 3 fixes you can do without a new website.",
+  "Three fixes. 1, make your photos smaller: photos straight off a camera are huge, so ask your website person to shrink them. 2, use one photo, not a slideshow: one good photo opens faster than five that slide past. 3, switch off what nobody uses: old chat boxes and extras have to open before your page does.",
+  "Time it tonight. Use your phone with the wifi turned off. Open your website and count the seconds until you can see what you sell. Over 4 seconds is slow.",
+  "Try it tonight. Save this. Time your own website tonight. Follow Pryce Digital for one website fix a day."
  ],
  "sources": [
   "Pryce Digital Lighthouse study 2026, 12,621 Australian small-business sites (prycedigital.com/research)",
-  "overall_scores.performance.good_pct 12.8, data/lighthouse-2026.json"
+  "The 4-second line: 4 seconds is Google’s line between ‘needs improvement’ and ‘poor’ for how fast the main part of a page shows"
  ],
  "data": {
   "audience": "Tradies and motel owners",
-  "hook": "How to make your website load faster on a phone.",
-  "footer": "Google’s lab test · 12,621 AU sites · May–Sep 2026",
-  "coverKicker": "How to, in plain English",
+  "hook": "How to make your website open faster on phones.",
+  "footer": "Save this. Time your website tonight.",
+  "coverKicker": "A slow website loses customers",
   "coverStat": {
    "value": "3",
-   "label": "fixes, no new website. Only 12.8% of the 12,621 small-business websites we tested score ‘good’ for speed on Google’s test."
+   "label": "fixes you can do without a new website."
   },
   "cover": {
    "layout": "number",
@@ -36,38 +37,38 @@
   "slides": [
    {
     "type": "list",
-    "kicker": "How to load faster",
+    "kicker": "How to open faster",
     "title": "Three fixes.",
     "size": 84,
     "items": [
      {
-      "title": "Shrink your photos",
-      "body": "Save them at the size a phone shows, not straight off the camera."
+      "title": "Make your photos smaller",
+      "body": "Photos straight off a camera are huge. Ask your website person to shrink them."
      },
      {
-      "title": "Lose the slider",
-      "body": "One good photo loads faster than five you wait for."
+      "title": "Use one photo, not a slideshow",
+      "body": "One good photo opens faster than five that slide past."
      },
      {
       "title": "Switch off what nobody uses",
-      "body": "Old chat pop-ups and add-ons load before your page does."
+      "body": "Old chat boxes and extras have to open before your page does."
      }
     ],
     "foot": "No new website needed"
    },
    {
     "type": "list",
-    "kicker": "Then test it",
-    "title": "Test it tonight.",
+    "kicker": "Then time it",
+    "title": "Time it tonight.",
     "size": 84,
     "items": [
      {
       "title": "Use your phone",
-      "body": "On mobile data, not wifi. That’s how customers see it."
+      "body": "Turn the wifi off first. That’s how customers on the road see it."
      },
      {
-      "title": "Open your homepage",
-      "body": "Count until you can see what you sell."
+      "title": "Open your website",
+      "body": "Count the seconds until you can see what you sell."
      },
      {
       "title": "Over 4 seconds?",
@@ -78,21 +79,12 @@
    },
    {
     "type": "cta",
-    "foot": "Free · no obligation",
     "cta": {
      "dm": true,
-     "kicker": "Want me to look at yours?",
-     "headline": "Comment SPEED.",
-     "sub": "I’ll send you a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free.",
-     "gets": [
-      "Your site, loading on a phone",
-      "Where a customer gives up",
-      "The first thing I’d fix"
-     ],
-     "gauge": {
-      "value": "?",
-      "needle": 50
-     }
+     "rec": false,
+     "kicker": "Try it tonight",
+     "headline": "Save this. Time your own website tonight.",
+     "sub": "Follow Pryce Digital for one website fix a day."
     }
    }
   ]

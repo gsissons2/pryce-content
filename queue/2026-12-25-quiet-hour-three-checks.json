@@ -1,13 +1,14 @@
 {
  "id": "2026-12-25-quiet-hour-three-checks",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
   "instagram": "2026-12-25T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Got a quiet hour tonight? Open your own website on your phone and try three things a guest would.\n\nFind your price. Tap your phone number to see if it rings. Try to book one of your own rooms. Merry Christmas. If one of them stumps you, comment AUDIT and I’ll send you the link for a free review of your homepage.\n\n#smallbusinessowner #accommodationmarketing #tourismbusiness #australianbusiness #webdesign"
+  "instagram": "Got a quiet hour tonight? Open your own website on your phone and try three things a guest would.\n\nFind your price. Press your phone number to see if it rings. Try to book one of your own rooms. If you get stuck on one, comment AUDIT for a free check of your website. I’ll send you the link, and it tells you what to fix first, in plain English. Merry Christmas.\n\n#smallbusinessowner #accommodationmarketing #tourismbusiness #australianbusiness #webdesign"
  },
  "hooks": [
   {
@@ -60,12 +61,12 @@
    {
     "time": "8:41",
     "text": "Find your price. Ring your number.",
-    "vo": "[soft] One: can you find your price? Two: does your phone number ring when you tap it?",
+    "vo": "[soft] One: can you find your price? Two: does your phone number ring when you press it?",
     "notes": [
      {
       "app": "Calendar",
       "title": "Checks 1 and 2",
-      "body": "Can you find a price? Does your phone number ring when you tap it?",
+      "body": "Can you find a price? Does your phone number ring when you press it?",
       "ago": "now"
      }
     ]
@@ -86,13 +87,13 @@
    {
     "time": "8:43",
     "text": "",
-    "vo": "[warm] Stuck on one? Comment AUDIT for a free review."
+    "vo": "[warm] Stuck? Comment AUDIT for a free website check."
    }
   ],
   "cta": {
    "word": "AUDIT",
-   "kicker": "Merry Christmas.",
-   "sub": "If one of the three checks stumps you, comment AUDIT and I’ll send you the link for a free review of your homepage."
+   "kicker": "For a free check of your website:",
+   "sub": "Stuck on one of the three checks? Comment AUDIT and I’ll send you the link. Merry Christmas."
   },
   "trialReel": true
  },

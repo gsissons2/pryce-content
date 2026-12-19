@@ -1,6 +1,7 @@
 {
  "id": "2026-12-25-coppervane-electrical-story",
  "format": "story-video",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -9,11 +10,11 @@
   "youtube": "2026-12-25T18:00:00+11:00"
  },
  "captions": {
-  "instagram": "The power’s out and someone has your website open on their phone. Where is your phone number?\n\nOn a typical electrician’s website it’s at the very bottom of the page. Put a call button at the top. Free review of your homepage: link in bio.\n\n#electricalcontractor #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
-  "tiktok": "Electricians: the power’s out and your website is open on their phone. Where is your phone number? #electricalcontractor #tradiebusiness #smallbusinessowner",
+  "instagram": "The power’s out and someone has your website open on their phone. Where is your phone number?\n\nOn a typical electrician’s website it’s at the very bottom of the page. Put a call button at the top. Save this and check your own website on your phone tonight. Follow for one website fix a day.\n\n#electricalcontractor #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "tiktok": "Electricians: the power’s out and your website is open on their phone. Where is your phone number? Check yours tonight. Follow for one website fix a day. #electricalcontractor #tradiebusiness #smallbusinessowner",
   "youtube": {
    "title": "Electricians: where is the phone number on your website?",
-   "description": "A typical electrician’s website has the phone number at the very bottom of the page. The rebuilt website has a big call button at the top. Free homepage review: prycedigital.com/book"
+   "description": "A typical electrician’s website has the phone number at the very bottom of the page. The rebuilt website has a big call button at the top. One step for tonight: open your own website on your phone and see how far you scroll before you find your number. Save this, and follow for one website fix a day."
   }
  },
  "alt": [],
@@ -26,7 +27,13 @@
   "after": {
    "screen": "screens/coppervane-after.json"
   },
-  "cta": "bio",
+  "cta": {
+   "kicker": "Try it tonight",
+   "headline": "Save this.",
+   "sub": "Check your own website tonight.",
+   "label": "Check your own website tonight",
+   "url": "Save this"
+  },
   "beats": [
    {
     "show": "hook",
@@ -45,12 +52,12 @@
     "focus": "call",
     "tap": "call",
     "text": "Put a call button up top.",
-    "vo": "[upbeat] Put a call button up top, where a customer can tap it."
+    "vo": "[upbeat] Put a call button up top, where a customer can press it."
    },
    {
     "show": "end",
-    "text": "Power out? One tap calls you.",
-    "vo": "[warm] Power out? One tap calls you. Free review in bio."
+    "text": "Power out? One press calls you.",
+    "vo": "[warm] Power out? One press calls you. Save this."
    }
   ],
   "closeup": {
@@ -72,7 +79,8 @@
    "after": "The same website, rebuilt",
    "bar": "none",
    "barText": "Before / after",
-   "pill": "line"
+   "pill": "line",
+   "hookTag": "Your website"
   }
  },
  "published": {}

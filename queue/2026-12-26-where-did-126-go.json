@@ -1,6 +1,7 @@
 {
  "id": "2026-12-26-where-did-126-go",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -8,10 +9,10 @@
   "youtube": "2026-12-26T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "How many of your Boxing Day guests booked on Booking.com instead of on your own website?\n\n4 nights at $210 is $840. Booking.com keeps about 15% of that, which is $126. When the guest books on your own website, that money stays with you. Comment AUDIT and I’ll send you the link for a free review of your homepage: what to fix first, in plain English.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "instagram": "How many of your Boxing Day guests booked on Booking.com instead of on your own website?\n\n4 nights at $210 is $840. Booking.com keeps about 15% of that, which is $126. When the guest books on your own website, you keep that money. Comment AUDIT for a free check of your website. I’ll send you the link, and it tells you what to fix first, in plain English.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
   "youtube": {
    "title": "Park owners: what Booking.com keeps of a Boxing Day booking",
-   "description": "Park owners: 4 nights from Boxing Day at $210 is $840. Booking.com keeps about 15% of that, which is $126. When the guest books on your own website, that money stays with you (less card fees). Comment AUDIT for a free review of your homepage, or visit prycedigital.com/audit"
+   "description": "Park owners: 4 nights from Boxing Day at $210 is $840. Booking.com keeps about 15% of that, which is $126. When the guest books on your own website, you keep that money (less card fees). Comment AUDIT for a free check of your website, or visit prycedigital.com/audit"
   }
  },
  "variantOf": "2026-12-21-boxing-day-126-lock",
@@ -35,7 +36,7 @@
    "score": 6
   },
   {
-   "text": "A booking on your own website keeps the 15%.",
+   "text": "When guests book on your own website, you keep the 15%.",
    "score": 6
   }
  ],
@@ -73,22 +74,22 @@
    {
     "bg": "blue",
     "tag": "When they book on your website",
-    "text": "That money stays with you.",
+    "text": "You keep that *money*.",
     "phone": {
      "screen": "kelpwater-after",
      "focus": "booking"
     },
-    "vo": "[brisk] Booked on your own website, that money stays with you."
+    "vo": "[brisk] Booked on your own website, you keep that money."
    },
    {
     "text": "",
-    "vo": "[warm] Comment AUDIT and I'll send a free homepage review."
+    "vo": "[warm] Comment AUDIT for a free check of your website."
    }
   ],
   "cta": {
    "word": "AUDIT",
-   "kicker": "Do guests book on your own website?",
-   "sub": "Comment AUDIT and I’ll send you the link for a free review of your homepage: what to fix first, in plain English."
+   "kicker": "For a free check of your website:",
+   "sub": "Comment AUDIT and I’ll send you the link. It says what to fix first, in plain English."
   },
   "trialReel": true
  },

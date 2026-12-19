@@ -1,27 +1,28 @@
 {
  "id": "2026-12-23-roofers-tiles-off-walk",
  "format": "race-video",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
   "instagram": "2026-12-23T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "A storm lifts tiles this week. When a customer taps the phone number on your website, does it ring you?\n\nOn a typical roofer’s website the number can’t be tapped, so the customer ends up on a quote form with a reply the next business day. Comment ROOF and I’ll send you a free 2-minute video of your website on a phone, with the taps counted.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign"
+  "instagram": "A storm lifts tiles this week. When a customer presses the phone number on your website, does it ring you?\n\nOn a typical roofer’s website pressing the number does nothing, so the customer ends up on a quote form with a reply the next business day. Open your own website on your phone tonight and press your number.\n\nSave this so you remember. Follow for one website fix a day.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign"
  },
  "hooks": [
   {
-   "text": "The phone number on this roofer’s website can’t be tapped.",
-   "score": 8,
+   "text": "Pressing this phone number does nothing.",
+   "score": 9,
    "picked": true
   },
   {
-   "text": "Tap the phone number on your website. Does it ring?",
-   "score": 7,
+   "text": "Press the phone number on your website. Does it ring?",
+   "score": 8,
    "runnerUp": true
   },
   {
-   "text": "One tap on your website can ring you.",
+   "text": "One press on your website can ring you.",
    "score": 7
   },
   {
@@ -59,8 +60,8 @@
   "beats": [
    {
     "focus": "both",
-    "text": "This phone number can’t be tapped.",
-    "vo": "[dry] Roofers: does one tap on your website ring you? This phone number can't be tapped.",
+    "text": "Pressing this phone number does nothing.",
+    "vo": "[dry] Roofers: press the phone number on your website. On this one, pressing the phone number does nothing.",
     "left": [
      {
       "tap": "header",
@@ -70,8 +71,8 @@
    },
    {
     "focus": "left-big",
-    "text": "The customer taps the quote button.",
-    "vo": "[flat] The number won't ring, so the customer taps the quote button.",
+    "text": "So customers fill in a form.",
+    "vo": "[flat] So storm customers fill in a form instead.",
     "left": [
      {
       "tap": "header",
@@ -100,8 +101,8 @@
    },
    {
     "focus": "right-big",
-    "text": "One tap rings you.",
-    "vo": "[upbeat] On the rebuilt website, one tap rings you.",
+    "text": "One press rings you.",
+    "vo": "[upbeat] On the rebuilt website, one press rings you.",
     "right": [
      {
       "tap": "call",
@@ -114,9 +115,9 @@
     ]
    },
    {
-    "focus": "end",
-    "text": "Comment ROOF.",
-    "vo": "[warm] Does your number ring? Comment ROOF for a free check."
+    "focus": "right-big",
+    "text": "Press your own number tonight.",
+    "vo": "[warm] Save this, and press your own number tonight."
    }
   ],
   "sheets": {
@@ -129,17 +130,12 @@
    "right": {
     "kind": "booked",
     "title": "Calling Tarrowby Roofing",
-    "sub": "0491 570 158 · storm call-outs, make-safe tonight"
+    "sub": "0491 570 158 · storm call-outs answered tonight"
    }
   },
   "lost": {
    "title": "Rang the next roofer",
-   "sub": "3 taps · reply next business day"
-  },
-  "cta": {
-   "word": "ROOF",
-   "kicker": "Does your number ring when tapped?",
-   "sub": "Comment ROOF and I’ll send you a free 2-minute video of your website on a phone, with the taps counted."
+   "sub": "Quote form · reply next business day"
   },
   "trialReel": true
  },

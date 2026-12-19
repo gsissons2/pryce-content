@@ -1,6 +1,7 @@
 {
  "id": "2026-12-21-sallowmere-glamping-story",
  "format": "story-video",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -9,11 +10,11 @@
   "youtube": "2026-12-21T18:00:00+11:00"
  },
  "captions": {
-  "instagram": "What do guests email you to ask before they book? If it’s “is there a toilet?”, your website should already say so.\n\nMost guests won’t email. They book somewhere that tells them. Free review of your homepage: link in bio.\n\n#accommodationmarketing #tourismbusiness #holidayparkowner #smallbusinessowner #webdesign",
-  "tiktok": "Glamping owners: if guests have to email you to ask “is there a toilet?”, your website should already say so. #accommodationmarketing #tourismbusiness #webdesign",
+  "instagram": "What do guests email you to ask before they book? If it’s “is there a toilet?”, your website should already say so.\n\nMost guests won’t email. They book somewhere that tells them. Save this and check what your own website says tonight. Follow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #holidayparkowner #smallbusinessowner #webdesign",
+  "tiktok": "Glamping owners: if guests have to email you to ask “is there a toilet?”, your website should already say so. Check yours tonight. Follow for one website fix a day. #accommodationmarketing #tourismbusiness #webdesign",
   "youtube": {
    "title": "Glamping owners: the question your website should answer",
-   "description": "A typical glamping website only says ‘everything you need is provided’, so guests have to email to ask if there is a toilet. The rebuilt website says a real bed and your own bathroom on the first screen. Free homepage review: prycedigital.com/book"
+   "description": "A typical glamping website only says ‘everything you need is provided’, so guests have to email to ask if there is a toilet. The rebuilt website says a real bed and your own bathroom on the first screen. One step for tonight: write down the question guests ask you most, and check your website answers it. Save this, and follow for one website fix a day."
   }
  },
  "alt": [],
@@ -26,7 +27,13 @@
   "after": {
    "screen": "screens/sallowmere-after.json"
   },
-  "cta": "bio",
+  "cta": {
+   "kicker": "Try it tonight",
+   "headline": "Save this.",
+   "sub": "Check your own website tonight.",
+   "label": "Check your own website tonight",
+   "url": "Save this"
+  },
   "beats": [
    {
     "show": "hook",
@@ -71,7 +78,7 @@
    {
     "show": "end",
     "text": "What do guests ask you?",
-    "vo": "[warm] What do guests ask you? Free review, link in bio."
+    "vo": "[warm] What do guests ask you? Save this, and check yours."
    }
   ],
   "closeup": {
@@ -86,12 +93,12 @@
   "payoff": {
    "kind": "booked",
    "title": "Booking confirmed",
-   "sub": "Ridge Dome · Fri 15 to Sun 17 Jan · $580, booked direct"
+   "sub": "Dome tent · Fri 15 to Sun 17 Jan · $580, booked direct"
   },
   "look": {
    "before": "A typical glamping website",
    "after": "The same website, rebuilt",
-   "hookTag": "Website redesign",
+   "hookTag": "Your website",
    "bar": "thin",
    "barText": "Website redesign",
    "pill": "paper"

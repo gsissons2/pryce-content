@@ -1,6 +1,7 @@
 {
  "id": "2026-12-27-count-to-ten-flash",
  "format": "scene-video",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -8,10 +9,10 @@
   "youtube": "2026-12-27T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Open your own website on your phone and count to 10. Has it loaded yet?\n\nNearly 1 in 3 small-business websites took over 10 seconds to load on a phone in Google’s lab test. Comment SPEED and I’ll send you a free 2-minute video of your website loading on a phone.\n\n#smallbusinessowner #accommodationmarketing #tradiebusiness #australianbusiness #webdesign",
+  "instagram": "Open your own website on your phone and count to 10. Has it opened yet?\n\nNearly 1 in 3 small-business websites took over 10 seconds to open on a phone in Google’s lab test, which opens each website on a test phone. Turn off the wifi and count yours tonight.\n\nSave this so you remember. Follow for one website fix a day.\n\n#smallbusinessowner #accommodationmarketing #tradiebusiness #australianbusiness #webdesign",
   "youtube": {
    "title": "Why is my website so slow? Count to 10 on your own phone",
-   "description": "We ran Google’s lab test on 12,621 Australian small-business websites. 32.2% took over 10 seconds to show their main content on a phone. One step for today: open your own website on mobile data and count. Comment SPEED and I’ll send you a free 2-minute video of your website loading on a phone, or visit prycedigital.com/audit"
+   "description": "We ran Google’s lab test on 12,621 Australian small-business websites. It opens each website on a test phone. 32.2% took over 10 seconds to open. One step for today: turn off the wifi on your phone, open your own website and count. Save this, and follow for one website fix a day."
   }
  },
  "hooks": [
@@ -30,7 +31,7 @@
    "score": 6
   },
   {
-   "text": "Try your website on mobile data this quiet Sunday.",
+   "text": "Turn off the wifi and open your website this quiet Sunday.",
    "score": 5
   },
   {
@@ -57,11 +58,10 @@
    "hook": "Count to 10. Has your website loaded yet?",
    "qualifier": "Nearly",
    "value": "1 in 3",
-   "share": 32.2,
-   "line": "small-business websites took over 10 seconds to load on a phone.",
-   "source": "Pryce Digital study, 12,621 Australian sites, Google’s lab test, 2026. Exact figure: 32.2%."
+   "line": "small-business websites took over 10 seconds to open on a phone, so time yours.",
+   "source": "Pryce Digital study, 2026. 12,621 Australian websites in Google’s lab test. 32.2% took over 10 seconds."
   },
-  "vo": "[dry] Nearly one in three small-business websites took over ten seconds to load on a phone.",
+  "vo": "[dry] Nearly one in three small-business websites took over ten seconds to open on a phone, so time yours.",
   "trialReel": true
  },
  "published": {}

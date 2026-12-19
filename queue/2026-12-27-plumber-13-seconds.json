@@ -1,13 +1,14 @@
 {
  "id": "2026-12-27-plumber-13-seconds",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
   "instagram": "2026-12-27T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Have you timed how long your own website takes to open on a phone?\n\nWe timed two real plumbers’ websites with Google’s speed test. One opened in 4.2 seconds, the other took 13. Comment SPEED and I’ll send you a free 2-minute video of your website loading on a phone.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign"
+  "instagram": "Have you timed how long your own website takes to open on a phone?\n\nWe timed two real plumbers’ websites the same way. One opened in 4.2 seconds, the other took 13. Comment SPEED and I’ll send you a free 2-minute video of your own website opening on a phone.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign"
  },
  "variantOf": "2026-12-21-plumbers-six-seconds",
  "hooks": [
@@ -50,15 +51,15 @@
   },
   "beats": [
    {
-    "big": "13 s",
+    "big": "13 sec",
     "tag": "A real plumber’s website, name hidden",
     "bg": "ink",
     "text": "It took 13 *seconds* to open.",
     "vo": "[firm] Plumbers: how long does your website take to open? For one real plumber's website, it took thirteen seconds."
    },
    {
-    "big": "4.2 s",
-    "tag": "Another plumber’s website, same test",
+    "big": "4.2 sec",
+    "tag": "Another plumber’s website, timed the same way",
     "bg": "amber",
     "text": "That is 3 times *faster*.",
     "phone": {
@@ -68,19 +69,19 @@
    },
    {
     "bg": "blue",
-    "tag": "Tonight, like a customer on mobile data",
+    "tag": "Do this tonight",
     "text": "Turn wifi *off*. Open your website.",
     "vo": "[brisk] Tonight, turn wifi off, open your website and count."
    },
    {
     "text": "",
-    "vo": "[warm] Or comment SPEED and I'll time it for you, free."
+    "vo": "[warm] Or comment SPEED and I'll time yours for you, free."
    }
   ],
   "cta": {
    "word": "SPEED",
-   "kicker": "How many seconds does your website take?",
-   "sub": "Comment SPEED and I’ll send you a free 2-minute video of your website loading on a phone, and the first thing I’d fix."
+   "kicker": "To have your website timed, free:",
+   "sub": "Comment SPEED and I’ll send you a free 2-minute video of your website opening on a phone, and the first thing I’d fix."
   },
   "trialReel": true
  },

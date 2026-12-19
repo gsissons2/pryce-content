@@ -1,6 +1,7 @@
 {
  "id": "2026-12-22-new-years-108-receipt",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -8,10 +9,10 @@
   "youtube": "2026-12-22T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "What does a New Year’s booking pay you when the guest books on Booking.com instead of on your own website?\n\n3 nights at $240 is $720. Booking.com keeps about 15%, which is $108, and you bank $612. Comment AUDIT and I’ll send you the link for a free review of your homepage: what to fix first, in plain English.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #bnbowner #smallbusinessowner",
+  "instagram": "What does a New Year’s booking pay you when the guest books on Booking.com instead of on your own website?\n\n3 nights at $240 is $720. Booking.com keeps about 15%, which is $108, and you bank $612. When the guest books on your own website, you keep the $108. Comment AUDIT for a free check of your website. I’ll send you the link, and it tells you what to fix first, in plain English.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #bnbowner #smallbusinessowner",
   "youtube": {
    "title": "Cottage owners: what Booking.com keeps of a New Year’s booking",
-   "description": "Cottage owners: 3 nights over New Year’s at $240 is $720. Booking.com keeps about 15%, which is $108, and you bank $612. When the guest books on your own website, the $108 stays with you (less card fees). Comment AUDIT for a free review of your homepage, or visit prycedigital.com/audit"
+   "description": "Cottage owners: 3 nights over New Year’s at $240 is $720. Booking.com keeps about 15%, which is $108, and you bank $612. When the guest books on your own website, you keep the $108 (less card fees). Comment AUDIT for a free check of your website, or visit prycedigital.com/audit"
   }
  },
  "hooks": [
@@ -26,7 +27,7 @@
    "runnerUp": true
   },
   {
-   "text": "A booking on your own website keeps all $720.",
+   "text": "When guests book on your own website, you keep all $720.",
    "score": 7
   },
   {
@@ -92,12 +93,12 @@
     ]
    },
    {
-    "text": "Your own website keeps the $108.",
+    "text": "On your website, you keep $108.",
     "phone": {
      "screen": "tanglefern-after",
      "focus": "booking"
     },
-    "vo": "[upbeat] A booking on your own website keeps the hundred and eight dollars.",
+    "vo": "[upbeat] Booked on your own website, you keep the hundred and eight dollars.",
     "lines": [
      {
       "rule": true
@@ -111,13 +112,13 @@
    },
    {
     "text": "",
-    "vo": "[warm] Comment AUDIT and I'll send a free homepage review."
+    "vo": "[warm] Comment AUDIT for a free check of your website."
    }
   ],
   "cta": {
    "word": "AUDIT",
-   "kicker": "Do guests book on your own website?",
-   "sub": "Comment AUDIT and I’ll send you the link for a free review of your homepage: what to fix first, in plain English."
+   "kicker": "For a free check of your website:",
+   "sub": "Comment AUDIT and I’ll send you the link. It says what to fix first, in plain English."
   },
   "trialReel": true
  },

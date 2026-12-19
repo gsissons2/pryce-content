@@ -1,6 +1,7 @@
 {
  "id": "2026-12-27-cottage-text-78-chat",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -9,16 +10,16 @@
   "tiktok": "2026-12-27T12:45:00+11:00"
  },
  "captions": {
-  "instagram": "Has a guest ever told you they booked on Booking.com because it was quicker than your own website?\n\nBooking.com keeps about 15%. On a $520 stay that is $78. Comment DATES and I’ll send you a free 2-minute video of your website on a phone, and the first thing I’d fix.\n\n#accommodationmarketing #tourismbusiness #bnbowner #guesthouseowner #smallbusinessowner",
-  "tiktok": "Cottage owners: ‘I booked through Booking.com, it was quicker than your website.’ That text costs you $78 on a $520 stay. Comment DATES for a free video check of your website. #accommodationmarketing #bnbowner #webdesign",
+  "instagram": "Has a guest ever told you they booked on Booking.com because your website only had an enquiry form?\n\nBooking.com keeps about 15%. On a $520 stay that is $78. Comment AUDIT for a free check of your website. I’ll send you the link, and it tells you what to fix first, in plain English.\n\n#accommodationmarketing #tourismbusiness #bnbowner #guesthouseowner #smallbusinessowner",
+  "tiktok": "Cottage owners: ‘Your website only had an enquiry form, so I booked on Booking.com.’ On a $520 stay, Booking.com keeps $78. Comment AUDIT for a free check of your website. #accommodationmarketing #bnbowner #webdesign",
   "youtube": {
-   "title": "Cottage owners: the guest text that costs you $78",
-   "description": "Cottage owners: a guest finds your website, hits an enquiry form, and books on Booking.com because it is quicker. Booking.com keeps about 15%, which is $78 of a $520 stay. One step for today: try to book your own cottage on your phone. Comment DATES for a free 2-minute video of your website on a phone, or visit prycedigital.com/audit"
+   "title": "Cottage owners: the enquiry form that costs you $78",
+   "description": "Cottage owners: a guest finds your website, hits an enquiry form, and books on Booking.com because it is quicker. Booking.com keeps about 15%, which is $78 of a $520 stay. One step for today: try to book your own cottage on your phone. Comment AUDIT for a free check of your website, or visit prycedigital.com/audit"
   }
  },
  "hooks": [
   {
-   "text": "This text from a guest cost you $78.",
+   "text": "Your enquiry form cost you $78.",
    "score": 9,
    "picked": true
   },
@@ -28,7 +29,7 @@
    "runnerUp": true
   },
   {
-   "text": "‘It was quicker than your website.’ That cost you $78.",
+   "text": "‘Your website only had an enquiry form.’ That cost you $78.",
    "score": 8
   },
   {
@@ -59,15 +60,15 @@
   },
   "beats": [
    {
-    "text": "This text cost you $78.",
-    "vo": "[dry] Cottage owners: your website lost this booking. This text cost you seventy-eight dollars.",
+    "text": "Your enquiry form cost you $78.",
+    "vo": "[dry] Cottage owners: your website's enquiry form cost you seventy-eight.",
     "msgs": [
      {
       "time": "Sun 11:52 am"
      },
      {
       "from": "me",
-      "text": "Hi! I just booked the cottage for 8 to 10 Jan. I went through Booking.com, it was quicker than your website."
+      "text": "Hi! Your website only had an enquiry form, so I booked the cottage on Booking.com instead. 8 to 10 Jan, $520."
      },
      {
       "seen": "Delivered"
@@ -75,8 +76,8 @@
     ]
    },
    {
-    "text": "Booking.com kept 15%, which is $78.",
-    "vo": "[flat] Two nights came to five hundred and twenty dollars. Booking.com kept fifteen percent, which is seventy-eight.",
+    "text": "Booking.com kept $78 of the $520.",
+    "vo": "[flat] Booking.com kept seventy-eight dollars of the five hundred and twenty. That is its fifteen percent fee.",
     "msgs": [
      {
       "from": "them",
@@ -85,27 +86,27 @@
     ]
    },
    {
-    "text": "They were already on your website.",
-    "vo": "[sigh] And they were already on your website.",
+    "text": "Let guests book on your website.",
+    "vo": "[brisk] Let guests book and pay on your website, and you keep it.",
     "msgs": [
      {
       "time": "Sun 11:55 am"
      },
      {
       "from": "me",
-      "text": "Your website only had an enquiry form, so I went where I could book and pay."
+      "text": "Thanks! I’d have booked with you direct if I could have paid on your website."
      }
     ]
    },
    {
     "text": "",
-    "vo": "[warm] Comment DATES and I'll send a free video check."
+    "vo": "[warm] Comment AUDIT for a free check of your website."
    }
   ],
   "cta": {
-   "word": "DATES",
-   "kicker": "Is your website quick to book on?",
-   "sub": "Comment DATES and I’ll send you a free 2-minute video of your website on a phone, and the first thing I’d fix."
+   "word": "AUDIT",
+   "kicker": "For a free check of your website:",
+   "sub": "Comment AUDIT and I’ll send you the link. It says what to fix first, in plain English."
   },
   "trialReel": true
  },

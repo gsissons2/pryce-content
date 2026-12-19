@@ -1,13 +1,14 @@
 {
  "id": "2026-12-26-parks-how-much-flash",
  "format": "scene-video",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
   "instagram": "2026-12-26T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Is ‘how much is a site?’ the question you answer most?\n\nWe opened 33 independent Gippsland caravan park websites. 26 showed no price on the homepage, so the guest has to ask. Comment DATES and I’ll send you a free 2-minute video of your website on a phone, and the first thing I’d fix.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
+  "instagram": "Is ‘how much is a site?’ the question you answer most?\n\nWe opened 33 independent Gippsland caravan park websites. 26 showed no price on the first page, so the guest has to ask. Put one nightly price at the top of yours.\n\nSave this and check your own website tonight. Follow for one website fix a day.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
  },
  "variantOf": "2026-12-22-park-how-much-chat",
  "hooks": [
@@ -26,7 +27,7 @@
    "score": 6
   },
   {
-   "text": "Your homepage can show one nightly price.",
+   "text": "Your website can show one nightly price.",
    "score": 6
   },
   {
@@ -52,11 +53,10 @@
    "kicker": "We opened 33 park websites",
    "hook": "Why do guests keep asking you ‘how much?’",
    "value": "26",
-   "share": 79,
-   "line": "of the 33 park websites we opened showed no price on the homepage.",
+   "line": "of 33 park websites we opened showed no price, so put one on yours.",
    "source": "Pryce Digital check of 33 independent Gippsland park homepages, 9 Dec 2026. 26 showed no price."
   },
-  "vo": "[dry] Twenty-six of the thirty-three park websites we opened showed no price on the homepage.",
+  "vo": "[dry] Twenty-six of the thirty-three park websites we opened showed no price, so put one on yours.",
   "trialReel": true
  },
  "published": {}

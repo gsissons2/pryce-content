@@ -1,6 +1,7 @@
 {
  "id": "2026-12-23-39-of-48-no-price",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -8,10 +9,10 @@
   "youtube": "2026-12-23T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "If you handed your phone to a mate with your website open, could they find your nightly price?\n\nOn 9 December we opened 48 independent Gippsland accommodation websites. 39 showed no price on the homepage. Comment AUDIT and I’ll send you the link for a free review of your homepage: what to fix first, in plain English.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "instagram": "If you handed your phone to a mate with your website open, could they find your nightly price?\n\nOn 9 December we opened 48 independent Gippsland accommodation websites. 39 showed no price on the first page. Comment AUDIT for a free check of your website. I’ll send you the link, and it tells you what to fix first, in plain English.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
   "youtube": {
    "title": "Motel and B&B owners: 39 of 48 websites showed no price",
-   "description": "Accommodation owners: on 9 Dec 2026 we opened 48 independent Gippsland accommodation websites. 39 showed no price on the homepage. One step for tonight: open your website on your phone, hand it to a mate and ask them to find your nightly price. Comment AUDIT for a free review of your homepage, or visit prycedigital.com/audit"
+   "description": "Accommodation owners: on 9 Dec 2026 we opened 48 independent Gippsland accommodation websites. 39 showed no price on the first page. One step for tonight: open your website on your phone, hand it to a mate and ask them to find your nightly price. Comment AUDIT for a free check of your website, or visit prycedigital.com/audit"
   }
  },
  "hooks": [
@@ -30,7 +31,7 @@
    "score": 7
   },
   {
-   "text": "Your homepage can show a price before they scroll.",
+   "text": "Your website can show a price before they scroll.",
    "score": 6
   },
   {
@@ -82,13 +83,13 @@
    },
    {
     "text": "",
-    "vo": "[warm] If not, comment AUDIT for a free homepage review."
+    "vo": "[warm] No? Comment AUDIT for a free website check."
    }
   ],
   "cta": {
    "word": "AUDIT",
-   "kicker": "Can a mate find your price?",
-   "sub": "Comment AUDIT and I’ll send you the link for a free review of your homepage: what to fix first, in plain English."
+   "kicker": "For a free check of your website:",
+   "sub": "Comment AUDIT and I’ll send you the link. It says what to fix first, in plain English."
   },
   "trialReel": true
  },

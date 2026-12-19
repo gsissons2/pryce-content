@@ -1,13 +1,14 @@
 {
  "id": "2026-12-22-park-how-much-chat",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
   "instagram": "2026-12-22T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Can a guest find your nightly price on your website without having to text you?\n\nWe opened 33 independent Gippsland caravan park websites. 26 showed no price on the homepage. Comment DATES and I’ll send you a free 2-minute video of your website on a phone, and the first thing I’d fix.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
+  "instagram": "Can a guest find your nightly price on your website without having to text you?\n\nWe opened 33 independent Gippsland caravan park websites. 26 showed no price on the first page. Comment AUDIT for a free check of your website. I’ll send you the link, and it tells you what to fix first, in plain English.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
  },
  "hooks": [
   {
@@ -21,7 +22,7 @@
    "runnerUp": true
   },
   {
-   "text": "One line on your homepage can answer ‘how much?’",
+   "text": "One line on your website can answer ‘how much?’",
    "score": 7
   },
   {
@@ -79,8 +80,8 @@
     ]
    },
    {
-    "text": "Put one price on your homepage.",
-    "vo": "[brisk] Tonight, put one nightly price on your homepage, at the top.",
+    "text": "Put one price on your website.",
+    "vo": "[brisk] Tonight, put one nightly price on your website, at the top.",
     "msgs": [
      {
       "time": "Wed 7:58 am"
@@ -93,13 +94,13 @@
    },
    {
     "text": "",
-    "vo": "[warm] Comment DATES and I'll send a free video check."
+    "vo": "[warm] Comment AUDIT for a free check of your website."
    }
   ],
   "cta": {
-   "word": "DATES",
-   "kicker": "Can a guest find your price?",
-   "sub": "Comment DATES and I’ll send you a free 2-minute video of your website on a phone, and the first thing I’d fix."
+   "word": "AUDIT",
+   "kicker": "For a free check of your website:",
+   "sub": "Comment AUDIT and I’ll send you the link. It says what to fix first, in plain English."
   },
   "trialReel": true
  },

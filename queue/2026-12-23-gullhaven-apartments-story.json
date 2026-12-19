@@ -1,6 +1,7 @@
 {
  "id": "2026-12-23-gullhaven-apartments-story",
  "format": "story-video",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -9,11 +10,11 @@
   "youtube": "2026-12-23T18:00:00+11:00"
  },
  "captions": {
-  "instagram": "Someone wants your apartment for New Year’s tonight. Can they book it on your website?\n\nIf it tells them to ring the office, at 9 pm the office is shut, so they book on Booking.com instead. Free review of your homepage: link in bio.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
-  "tiktok": "Holiday apartment owners: can a guest book New Year’s on your website tonight, or does it tell them to ring the office? #accommodationmarketing #tourismbusiness #webdesign",
+  "instagram": "Someone wants your apartment for New Year’s tonight. Can they book it on your website?\n\nIf it tells them to ring the office, at 9 pm the office is shut, so they book on Booking.com instead. Save this and try to book on your own website tonight. Follow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "tiktok": "Holiday apartment owners: can a guest book New Year’s on your website tonight, or does it tell them to ring the office? Try it tonight. Follow for one website fix a day. #accommodationmarketing #tourismbusiness #webdesign",
   "youtube": {
    "title": "Holiday apartments: can guests book New Year’s on your website?",
-   "description": "A typical holiday apartment website takes peak season bookings by phone only, in office hours. The rebuilt website shows which New Year’s nights are still available and lets the guest book on a phone. Free homepage review: prycedigital.com/book"
+   "description": "A typical holiday apartment website takes peak season bookings by phone only, in office hours. The rebuilt website shows which New Year’s nights are still available and lets the guest book on a phone. One step for tonight: try to book a night on your own website after the office has shut. Save this, and follow for one website fix a day."
   }
  },
  "alt": [],
@@ -26,7 +27,13 @@
   "after": {
    "screen": "screens/gullhaven-after.json"
   },
-  "cta": "bio",
+  "cta": {
+   "kicker": "Try it tonight",
+   "headline": "Save this.",
+   "sub": "Try to book on your own website tonight.",
+   "label": "Try to book on your own website",
+   "url": "Save this"
+  },
   "beats": [
    {
     "show": "hook",
@@ -47,8 +54,8 @@
      "above",
      null
     ],
-    "text": "This website says: phone the office.",
-    "vo": "[dry] This website says: phone the office, in office hours."
+    "text": "It says: phone the office.",
+    "vo": "[dry] It says: phone the office, in office hours."
    },
    {
     "show": "before",
@@ -71,7 +78,7 @@
    {
     "show": "end",
     "text": "Can yours take a booking tonight?",
-    "vo": "[warm] Can yours take a booking tonight? Free review in bio."
+    "vo": "[warm] Can yours take a booking tonight? Save this."
    }
   ],
   "closeup": {
@@ -91,7 +98,7 @@
   "look": {
    "before": "A typical apartment website",
    "after": "The same website, rebuilt",
-   "hookTag": "Website redesign · Before → After",
+   "hookTag": "Your website",
    "bar": "thick",
    "barText": "Homepage rebuild",
    "pill": "acc"

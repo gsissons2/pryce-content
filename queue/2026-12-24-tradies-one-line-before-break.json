@@ -1,13 +1,14 @@
 {
  "id": "2026-12-24-tradies-one-line-before-break",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
   "instagram": "2026-12-24T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "You’ve knocked off for Christmas. Does your website tell customers when you’re back?\n\nAdd one line at the top of your homepage tonight: the day you’re back at work, and your phone number if you’re taking emergency call-outs. Comment AUDIT and I’ll send you the link for a free review of your homepage: what to fix first, in plain English.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #smallbusinessowner #australianbusiness"
+  "instagram": "Before you knock off for Christmas: does your website tell customers when you’re back?\n\nAsk whoever looks after your website to add one line at the top tonight: the day you’re back at work, and your phone number if you’re taking emergency call-outs. Comment AUDIT for a free check of your website. I’ll send you the link, and it tells you what to fix first, in plain English.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #smallbusinessowner #australianbusiness"
  },
  "hooks": [
   {
@@ -54,7 +55,7 @@
    },
    {
     "bg": "amber",
-    "tag": "So customers know when you’re back",
+    "tag": "Ask your website person to put this at the top",
     "text": "‘Back at work *Monday* 11 January.’",
     "vo": "[dry] Write: back at work Monday the eleventh of January."
    },
@@ -66,13 +67,13 @@
    },
    {
     "text": "",
-    "vo": "[warm] Comment AUDIT and I'll send a free homepage review."
+    "vo": "[warm] Comment AUDIT for a free check of your website."
    }
   ],
   "cta": {
    "word": "AUDIT",
-   "kicker": "Does your website say when you’re back?",
-   "sub": "Comment AUDIT and I’ll send you the link for a free review of your homepage: what to fix first, in plain English."
+   "kicker": "For a free check of your website:",
+   "sub": "Comment AUDIT and I’ll send you the link. It says what to fix first, in plain English."
   },
   "trialReel": true
  },

@@ -1,27 +1,28 @@
 {
  "id": "2026-12-21-boxing-day-126-lock",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
   "instagram": "2026-12-21T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "A cabin at your park is booked for Boxing Day. Was it booked on your own website, or on Booking.com?\n\n4 nights at $210 is $840. Booking.com keeps about 15% of that, which is $126. A guest who sees no price on your website often goes there to book. Comment DATES and I’ll send you a free 2-minute video of your website on a phone, and the first thing I’d fix.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
+  "instagram": "A cabin at your park is booked for Boxing Day. Was it booked on your own website, or on Booking.com?\n\n4 nights at $210 is $840. Booking.com keeps about 15% of that, which is $126. A guest who sees no price on your website often goes there to book. Comment AUDIT for a free check of your website. I’ll send you the link, and it tells you what to fix first, in plain English.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
  },
  "hooks": [
   {
-   "text": "Booking.com kept $126 of this Boxing Day booking.",
+   "text": "No price on your website cost you $126.",
    "score": 9,
    "picked": true
   },
   {
-   "text": "Your website showed no price, so Booking.com took $126.",
+   "text": "Booking.com kept $126 of this Boxing Day booking.",
    "score": 8,
    "runnerUp": true
   },
   {
-   "text": "A price on your website keeps $126 of Boxing Day.",
+   "text": "A price on your website keeps $126 of a Boxing Day booking with you.",
    "score": 7
   },
   {
@@ -51,12 +52,12 @@
   "beats": [
    {
     "time": "9:12",
-    "text": "This time, Booking.com kept $126.",
-    "vo": "[dry] Park owners: your website lost this Boxing Day booking. This time, Booking.com kept a hundred and twenty-six dollars.",
+    "text": "No price on your website cost you $126.",
+    "vo": "[dry] Park owners: no price on your website? That cost you a hundred and twenty-six dollars.",
     "notes": [
      {
       "app": "Booking.com",
-      "title": "New booking",
+      "title": "New booking for Boxing Day",
       "body": "Lake cabin · Sat 26 to Wed 30 Dec · 4 nights · $840",
       "ago": "now"
      }
@@ -64,8 +65,8 @@
    },
    {
     "time": "9:12",
-    "text": "Your website showed no price.",
-    "vo": "[flat] Your website showed no price, so the guest booked on Booking.com.",
+    "text": "Booking.com keeps 15% of the booking.",
+    "vo": "[flat] The guest booked Boxing Day on Booking.com instead, and Booking.com keeps fifteen percent of the booking.",
     "notes": [
      {
       "app": "Booking.com",
@@ -77,8 +78,8 @@
    },
    {
     "time": "9:13",
-    "text": "Your own website keeps that money.",
-    "vo": "[upbeat] A booking on your own website keeps that money with you.",
+    "text": "On your website, you keep $126.",
+    "vo": "[upbeat] Booked on your own website, you keep the hundred and twenty-six dollars.",
     "notes": [
      {
       "app": "Bookings",
@@ -91,13 +92,13 @@
    {
     "time": "9:13",
     "text": "",
-    "vo": "[warm] Comment DATES and I'll send a free video check."
+    "vo": "[warm] Comment AUDIT for a free check of your website."
    }
   ],
   "cta": {
-   "word": "DATES",
-   "kicker": "Does your website show a price?",
-   "sub": "Comment DATES and I’ll send you a free 2-minute video of your website on a phone, and the first thing I’d fix."
+   "word": "AUDIT",
+   "kicker": "For a free check of your website:",
+   "sub": "Comment AUDIT and I’ll send you the link. It says what to fix first, in plain English."
   },
   "trialReel": true
  },

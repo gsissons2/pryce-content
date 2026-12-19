@@ -1,6 +1,7 @@
 {
  "id": "2026-12-24-bnb-sixty-of-400-receipt",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -8,10 +9,10 @@
   "youtube": "2026-12-24T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "What does a $400 weekend pay you when the guest books on Booking.com instead of on your own website?\n\nBooking.com keeps about 15%, which is $60, and you bank $340. Comment DATES and I’ll send you a free 2-minute video of your website on a phone, and the first thing I’d fix.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "instagram": "What does a $400 weekend pay you when the guest books on Booking.com instead of on your own website?\n\nBooking.com keeps about 15%, which is $60, and you bank $340. When the guest books on your own website, you keep the $60. Comment AUDIT for a free check of your website. I’ll send you the link, and it tells you what to fix first, in plain English.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
   "youtube": {
    "title": "B&B owners: what Booking.com keeps of a $400 weekend",
-   "description": "B&B owners: 2 nights at $200 is $400. Booking.com keeps about 15%, which is $60, and you bank $340. When the guest books on your own website, the $60 stays with you (less card fees). Comment DATES for a free 2-minute video of your website on a phone, or visit prycedigital.com/audit"
+   "description": "B&B owners: 2 nights at $200 is $400. Booking.com keeps about 15%, which is $60, and you bank $340. When the guest books on your own website, you keep the $60 (less card fees). Comment AUDIT for a free check of your website, or visit prycedigital.com/audit"
   }
  },
  "variantOf": "2026-12-20-bnb-five-taps-walk",
@@ -31,7 +32,7 @@
    "score": 7
   },
   {
-   "text": "A booking on your own website banks the full $400.",
+   "text": "When guests book on your own website, you bank the full $400.",
    "score": 6
   },
   {
@@ -94,12 +95,12 @@
     ]
    },
    {
-    "text": "Your own website keeps the $60.",
+    "text": "On your website, you keep $60.",
     "phone": {
      "screen": "thistlewick-after",
      "focus": "booking"
     },
-    "vo": "[upbeat] A booking on your own website keeps the sixty dollars.",
+    "vo": "[upbeat] Booked on your own website, you keep the sixty dollars.",
     "lines": [
      {
       "rule": true
@@ -113,13 +114,13 @@
    },
    {
     "text": "",
-    "vo": "[warm] Comment DATES and I'll send a free video check."
+    "vo": "[warm] Comment AUDIT for a free check of your website."
    }
   ],
   "cta": {
-   "word": "DATES",
-   "kicker": "Can guests book on your own website?",
-   "sub": "Comment DATES and I’ll send you a free 2-minute video of your website on a phone, and the first thing I’d fix."
+   "word": "AUDIT",
+   "kicker": "For a free check of your website:",
+   "sub": "Comment AUDIT and I’ll send you the link. It says what to fix first, in plain English."
   },
   "trialReel": true
  },

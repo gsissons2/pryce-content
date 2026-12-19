@@ -1,13 +1,14 @@
 {
  "id": "2026-12-20-motel-24-a-night",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
   "instagram": "2026-12-20T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Booking.com keeps about 15% of every room it books for your motel.\n\nOn a $160 room that is $24. When the same guest books on your own website, that $24 stays with you. Comment AUDIT and I’ll send you the link for a free review of your homepage: what to fix first, in plain English.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
+  "instagram": "Booking.com keeps about 15% of every room it books for your motel.\n\nOn a $160 room that is $24. When the same guest books on your own website, you keep that $24. Comment AUDIT for a free check of your website. I’ll send you the link, and it tells you what to fix first, in plain English.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
  },
  "hooks": [
   {
@@ -21,7 +22,7 @@
    "runnerUp": true
   },
   {
-   "text": "A booking on your own website keeps the whole $160.",
+   "text": "When guests book on your own website, you keep the whole $160.",
    "score": 7
   },
   {
@@ -61,27 +62,28 @@
     "big": "15%",
     "bg": "amber",
     "text": "Booking.com charges you a *15%* fee.",
-    "vo": "[dry] That is because Booking.com charges you a fifteen percent fee on each booking."
+    "vo": "[dry] That is because Booking.com charges you a fifteen percent fee on each booking.",
+    "tag": "Booked on Booking.com, not on your website"
    },
    {
     "bg": "blue",
-    "tag": "When they book on your website",
-    "text": "The *$24* stays with you.",
+    "tag": "Booked on your own website",
+    "text": "You keep the *$24*.",
     "phone": {
      "screen": "reedmoor-after",
      "focus": "booking"
     },
-    "vo": "[brisk] Booked on your website, the twenty-four dollars stays with you."
+    "vo": "[brisk] Booked on your own website, you keep the twenty-four dollars."
    },
    {
     "text": "",
-    "vo": "[warm] Comment AUDIT and I'll send a free homepage review."
+    "vo": "[warm] Comment AUDIT for a free check of your website."
    }
   ],
   "cta": {
    "word": "AUDIT",
-   "kicker": "Do guests book on your own website?",
-   "sub": "Comment AUDIT and I’ll send you the link for a free review of your homepage: what to fix first, in plain English."
+   "kicker": "For a free check of your website:",
+   "sub": "Comment AUDIT and I’ll send you the link. It says what to fix first, in plain English."
   },
   "trialReel": true
  },
