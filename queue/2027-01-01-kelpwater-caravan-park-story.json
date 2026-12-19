@@ -1,0 +1,92 @@
+{
+ "id": "2027-01-01-kelpwater-caravan-park-story",
+ "format": "story-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-01T12:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Caravan park owners: it’s school holidays. Could a parent book a January site on your website tonight, on a phone, without printing anything?\n\nFree check of your website: link in bio.\n\n#caravanparkowner #holidayparkowner #tourismbusiness #accommodationmarketing #smallbusinessowner"
+ },
+ "alt": [],
+ "data": {
+  "business": "Kelpwater Caravan Park",
+  "before": {
+   "screen": "screens/kelpwater-before.json"
+  },
+  "after": {
+   "screen": "screens/kelpwater-after.json"
+  },
+  "cta": "bio",
+  "beats": [
+   {
+    "show": "hook",
+    "text": "A parent is on your website.",
+    "vo": "[curious] A parent is on your website right now."
+   },
+   {
+    "show": "before",
+    "focus": [
+     "pdf",
+     "form-pdf"
+    ],
+    "tags": [
+     "Prices: a PDF to download",
+     "To book: a form to print"
+    ],
+    "text": "They must print a form.",
+    "vo": "[sigh] To book, they must download prices and print a form."
+   },
+   {
+    "show": "before",
+    "focus": "office",
+    "tags": "Office hours: 9 to 5",
+    "text": "So they book another park.",
+    "vo": "[dry] So they book another park online."
+   },
+   {
+    "show": "after",
+    "focus": "rates",
+    "text": "This website shows January’s prices.",
+    "vo": "[upbeat] Rebuilt, this website shows January’s prices."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "tap": "book",
+    "text": "They book a site straight away.",
+    "vo": "[pleased] And they book a site straight away."
+   },
+   {
+    "show": "end",
+    "text": "Are your prices still a PDF?",
+    "vo": "[warm] Are your prices still a PDF? Link in bio."
+   }
+  ],
+  "closeup": {
+   "before": "pdf",
+   "after": "rates"
+  },
+  "cover": {
+   "bg": "amber",
+   "text": "Your January prices are a PDF download."
+  },
+  "transition": "swipe",
+  "payoff": {
+   "kind": "booked",
+   "title": "Booking confirmed",
+   "sub": "Powered site · Sat 9 to Sat 16 Jan · $406, booked with you"
+  },
+  "look": {
+   "before": "The usual website",
+   "after": "Rebuilt",
+   "hookTag": "Website redesign",
+   "bar": "thick",
+   "barText": "Homepage rebuild",
+   "pill": "paper"
+  },
+  "audience": "Caravan park owners"
+ },
+ "published": {}
+}
