@@ -11,22 +11,47 @@
   "instagram": "Plumbers: you’re back on Monday. Does your website know?\n\nFirst week back, someone’s hot water has died over the break. They open a typical plumber’s homepage and the first thing on it is the Christmas notice: closed from 23 December, reopening in the new year. Open or not? It doesn’t say. So they ring the next plumber in the results.\n\nThe redesign says ‘Open today’ at the top, shows this week’s hours and puts a call button under the thumb.\n\nBefore Monday, open your own homepage on your phone and read the first line. Want a second pair of eyes? Free homepage review, link in bio.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
   "tiktok": "Plumbers: you’re back on Monday. Your website still says closed for Christmas. Check yours tonight. Free homepage review, link in bio. #plumbingbusiness #tradiebusiness #smallbusinessowner"
  },
+ "hooks": [
+  {
+   "text": "Your website still says ‘closed’.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Your website still has the Christmas notice up in January.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Customers who read ‘closed’ ring the next plumber.",
+   "score": 7
+  },
+  {
+   "text": "Does your website say you’re open today?",
+   "score": 7
+  },
+  {
+   "text": "Put ‘Open today’ at the top of your homepage.",
+   "score": 6
+  }
+ ],
  "alt": [
-  "Website redesign, for plumbers. Plumbers: your site still says ‘closed’. The usual plumber homepage with its Christmas closure notice ringed, beside the redesign with ‘Open today’ ringed.",
+  "Plumbers: website redesign. Your website still says ‘closed’. The usual plumber homepage with its Christmas closure notice ringed, beside the redesign with ‘Open today’ ringed.",
   "Up close: the usual homepage’s notice, ‘Our office is closed from Wednesday 23 December and will reopen in the new year’, next to the redesign’s ‘Open today, answering now’.",
-  "The usual homepage with numbered problems: the Christmas closure notice still up in January, a stock photo with ‘Your local plumbing experts’, and office hours with no word on today.",
+  "The usual homepage with numbered problems: the Christmas closure notice still up in January, a photo that isn’t the plumber’s own, with ‘Your local plumbing experts’, and office hours with no word on today.",
   "The redesign: ‘Open today, answering now’, the headline ‘No hot water? We’re open.’, a big call button, this week’s hours and photos of real jobs.",
-  "Monday morning, no hot water, your homepage open. Who do they call? Your site now, ‘closed from 23 December’: not you. Your site redesigned, ‘Open today’ and a call button: you.",
+  "Monday morning, no hot water. They look at your homepage. Who do they call? Your site now, ‘closed from 23 December’: not you. Your site redesigned, ‘Open today’ and a call button: you.",
   "Know one? Send this to a plumber whose website still says closed. Want yours checked? It’s free, in plain English, no obligation. Link in bio."
  ],
  "data": {
+  "audience": "Plumbers",
   "business": "Varrowdale Plumbing",
   "post": "33",
   "banner": false,
   "bannerSub": "For plumbers",
   "footLabel": "Website redesign",
-  "hook": "Plumbers: your site still says ‘closed’.",
-  "hookSub": "Plumbers: you’re back on Monday. This homepage still has the Christmas notice up.",
+  "hook": "Your website still says ‘closed’.",
+  "hookSub": "You’re back at work on Monday. This homepage still has the Christmas notice up.",
   "before": {
    "screen": "screens/varrowdale-before.json",
    "title": "Closed, it says.",
@@ -42,7 +67,7 @@
      }
     },
     {
-     "title": "A stock photo",
+     "title": "Not your own photo",
      "body": "‘Your local plumbing experts.’ Open or not?",
      "mark": "stock-hero",
      "anchor": {
@@ -108,7 +133,7 @@
    "mark": "notice"
   },
   "money": {
-   "kicker": "Monday morning. No hot water. Your homepage is open.",
+   "kicker": "Monday morning, no hot water. They look at your homepage.",
    "title": "Who do they call?",
    "rows": [
     {

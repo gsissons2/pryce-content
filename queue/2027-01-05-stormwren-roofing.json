@@ -11,22 +11,47 @@
   "instagram": "Roofers: ‘servicing all areas’ loses the local job.\n\nSomeone in Buninyong has a leak after last night’s storm. They open two roofers’ homepages. A typical roofer’s homepage says ‘Quality roofing you can trust’ and ‘Servicing all areas’. Do you come to Buninyong? It never says. So they ring the roofer who names their suburb.\n\nThe redesign says ‘Roof repairs in Ballarat’, lists the suburbs you drive to, and puts a call button under the thumb.\n\nDoes your homepage name a single suburb? Comment ROOF and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
   "tiktok": "Roofers: ‘servicing all areas’ loses the local job. Name the suburbs you drive to. Comment ROOF for a free 2-min screen recording of your homepage. #roofingbusiness #tradiebusiness #smallbusinessowner"
  },
+ "hooks": [
+  {
+   "text": "‘Servicing all areas’ loses you local jobs.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Does your website name a single suburb you work in?",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "A customer with a leak can’t tell if you come to their suburb.",
+   "score": 7
+  },
+  {
+   "text": "Name the 4 suburbs you drive to on your homepage.",
+   "score": 7
+  },
+  {
+   "text": "People ring the roofer whose website names their suburb.",
+   "score": 6
+  }
+ ],
  "alt": [
-  "Website redesign, for roofers. Roofers: your ‘all areas’ line loses local jobs. They want to know you come to their suburb. This homepage won’t say. A big crop of the usual roofer homepage: ‘Servicing all areas’.",
+  "Roofers: website redesign. ‘Servicing all areas’ loses you local jobs. A customer wants to know you come to their suburb. This homepage won’t say. A big crop of the usual roofer homepage: ‘Servicing all areas’.",
   "Up close: the usual homepage’s ‘Servicing all areas’ next to the redesign’s ‘We come to Ballarat, Buninyong, Creswick and Sebastopol.’",
-  "The usual homepage with numbered problems: ‘Servicing all areas’ with no suburb named, the slogan ‘Quality roofing you can trust’, and a Contact us button with no number to tap.",
+  "The usual homepage with numbered problems: ‘Servicing all areas’ with no suburb named, a slogan that doesn’t say what you do, and a Contact us button with no number to tap.",
   "The redesign: ‘Roof repairs in Ballarat’, the suburbs listed, a big call button, a map of where the roofer works and photos of real jobs.",
-  "A leak in Buninyong, two roofers’ homepages open. Who gets the call? Your site now, ‘Servicing all areas’: not sure you come. Your site redesigned, Buninyong named and a call button: you.",
+  "A leak in Buninyong, two roofers’ homepages open. Who gets the call? Your site now, ‘Servicing all areas’: maybe not you. Your site redesigned, Buninyong named and a call button: you.",
   "Does yours name a suburb? Comment ROOF and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free."
  ],
  "data": {
+  "audience": "Roofers",
   "business": "Stormwren Roofing",
   "post": "31",
   "banner": false,
   "bannerSub": "For roofers",
   "footLabel": "Website redesign",
-  "hook": "Roofers: your ‘all areas’ line loses local jobs.",
-  "hookSub": "Roofers: they want to know you come to their suburb. This homepage won’t say.",
+  "hook": "‘Servicing all areas’ loses you local jobs.",
+  "hookSub": "A customer wants to know you come to their suburb. This homepage won’t say.",
   "before": {
    "screen": "screens/stormwren-before.json",
    "title": "Which areas?",
@@ -42,8 +67,8 @@
      }
     },
     {
-     "title": "A slogan, not a job",
-     "body": "Repairs? Gutters? Re-roofs? It doesn’t say.",
+     "title": "Doesn’t say what you do",
+     "body": "Repairs? Gutters? Re-roofs? It’s only a slogan.",
      "mark": "headline",
      "anchor": {
       "x": 0.97,
@@ -114,7 +139,7 @@
     {
      "label": "Your site, now",
      "note": "‘Servicing all areas’",
-     "value": "Not sure"
+     "value": "Maybe not you"
     },
     {
      "label": "Your site, redesigned",

@@ -9,15 +9,40 @@
   "youtube": "2027-01-06T12:15:00+11:00"
  },
  "captions": {
-  "instagram": "Plumbers: five-second test before you’re back on the tools.\n\nOpen your own website on your phone. Does the first line say you’re open? Comment PIPE and I’ll send you a free 2-minute screen recording of your homepage on a phone.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
-  "tiktok": "Plumbers: five-second test. Open your own website. Does the first line say you’re open, or closed for Christmas? #plumbingbusiness #tradiebusiness #smallbusinessowner",
+  "instagram": "Plumbers: does your website still say you’re closed for Christmas?\n\nOpen your own website on your phone before Monday. If the Christmas notice is still at the top, customers think you’re shut and ring another plumber.\n\nComment PIPE and I’ll send you a free 2-minute video of your homepage on a phone.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "tiktok": "Plumbers: does your website still say you’re closed for Christmas? Customers who read ‘closed’ ring another plumber. Comment PIPE for a free 2-minute video of your homepage. #plumbingbusiness #tradiebusiness #smallbusinessowner",
   "youtube": {
    "title": "Plumbers: does your website still say closed for Christmas?",
-   "description": "A typical plumber’s homepage with the Christmas closure notice still up in January, rebuilt to say ‘Open today’ at the top with one big call button. Free homepage review: prycedigital.com/book"
+   "description": "A typical plumber’s homepage with the Christmas closure notice still showing in January, rebuilt to say ‘Open today’ at the top with one big call button. Free homepage check: prycedigital.com/book"
   }
  },
+ "hooks": [
+  {
+   "text": "Does your website still say closed?",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Your website still says closed for Christmas, and it’s January.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Customers who read ‘closed’ on your website ring another plumber.",
+   "score": 7
+  },
+  {
+   "text": "Check the first line of your website before Monday.",
+   "score": 6
+  },
+  {
+   "text": "Your website should say ‘Open today’ at the top.",
+   "score": 6
+  }
+ ],
  "alt": [],
  "data": {
+  "audience": "Plumbers",
   "business": "Varrowdale Plumbing",
   "trialReel": true,
   "before": {
@@ -26,44 +51,47 @@
   "after": {
    "screen": "screens/varrowdale-after.json"
   },
-  "cta": "bio",
+  "cta": {
+   "label": "Free 2-minute video of your homepage",
+   "url": "Comment PIPE"
+  },
   "beats": [
    {
     "show": "hook",
-    "text": "5-second test. Your website: open?",
-    "vo": "[direct] Plumbers, five-second test. Does your website say you’re open?"
+    "text": "Does your website still say closed?",
+    "vo": "[direct] Does your website still say closed for Christmas?"
    },
    {
     "show": "before",
     "focus": "notice",
-    "tags": "Still up in January",
-    "text": "Still says closed for Christmas.",
-    "vo": "[deadpan] This one still says closed for Christmas."
+    "tags": "A Christmas notice, still showing in January",
+    "text": "It says closed, in January.",
+    "vo": "[deadpan] This one still has the Christmas notice up. It says closed, in January."
    },
    {
     "show": "before",
     "focus": "contact",
-    "tags": "Office hours only",
-    "text": "First job goes elsewhere.",
-    "vo": "[dry] So the first job goes elsewhere."
+    "tags": "Nothing says you’re open today",
+    "text": "So they call the next one.",
+    "vo": "[dry] Customers think you’re shut. So they call the next one."
    },
    {
     "show": "after",
     "focus": "open",
-    "text": "Open today. Up top.",
-    "vo": "[upbeat] Ours says open today, up top."
+    "text": "Rebuilt, it says: ‘Open today’.",
+    "vo": "[upbeat] Rebuilt, it says open today, at the top."
    },
    {
     "show": "after",
     "focus": "call",
     "tap": "call",
-    "text": "One tap. They’re calling you.",
-    "vo": "[pleased] One tap, and they’re calling you."
+    "text": "One tap, and they call.",
+    "vo": "[pleased] One tap, and they call you."
    },
    {
     "show": "end",
     "text": "Check yours before Monday.",
-    "vo": "[warm] Check yours before Monday. Link in bio."
+    "vo": "[warm] Check yours before Monday. Comment PIPE."
    }
   ],
   "closeup": {
@@ -72,7 +100,7 @@
   },
   "cover": {
    "bg": "blue",
-   "text": "Plumbers: your website still says closed for Christmas."
+   "text": "Your website still says closed for Christmas."
   },
   "transition": "flip",
   "payoff": {
@@ -81,8 +109,8 @@
    "sub": "calling…"
   },
   "look": {
-   "before": "Before",
-   "after": "After",
+   "before": "A typical plumber’s site",
+   "after": "The same site, rebuilt",
    "bar": "thin",
    "barText": "Website redesign",
    "pill": "acc"

@@ -10,6 +10,30 @@
   "instagram": "How to get more calls from your website. Three changes to your homepage before the phones start again on Monday.\n\n1. Put your number at the top, and make it tappable. One tap should start the call.\n2. Say you’re open. Today’s hours, or ‘back Monday 11 Jan’. Take the Christmas notice down.\n3. Name your suburbs and your jobs. ‘Hot water in Geelong’, not ‘quality service, all areas’.\n\nThen pick up your own phone and check it.\n\nSave this for tonight. Want a second pair of eyes? Free homepage review, link in bio.\n\n#tradiebusiness #smallbusinessowner #australianbusiness #plumbingbusiness #webdesign",
   "tiktok": "How to get more calls from your website: number at the top and tappable, say you’re open, name your suburbs. Save this before Monday. #tradiebusiness #smallbusinessowner #webdesign"
  },
+ "hooks": [
+  {
+   "text": "How to get more calls from your website.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "3 changes to your homepage that get you more calls.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Can a customer ring you from your website in 1 tap?",
+   "score": 7
+  },
+  {
+   "text": "Does your website say you’re open, or closed?",
+   "score": 6
+  },
+  {
+   "text": "Name your suburbs and your jobs on your homepage.",
+   "score": 6
+  }
+ ],
  "alt": [
   "How to, in plain English. 3. How to get more calls from your website. 3 changes to your homepage before the phones start again on Monday.",
   "Three changes. 1, number at the top: big, and one tap starts the call. 2, say you’re open: today’s hours, or the day you’re back. 3, name suburbs and jobs: ‘Hot water in Geelong’, not ‘all areas’.",
@@ -20,6 +44,7 @@
   "No study numbers in this post. The count of 3 is the number of steps."
  ],
  "data": {
+  "audience": "Tradies",
   "hook": "How to get more calls from your website.",
   "footer": "Three changes · your homepage · tonight",
   "coverKicker": "How to, in plain English",
@@ -55,7 +80,7 @@
    },
    {
     "type": "list",
-    "kicker": "Then check",
+    "kicker": "On your own phone",
     "title": "Then check it.",
     "size": 84,
     "items": [

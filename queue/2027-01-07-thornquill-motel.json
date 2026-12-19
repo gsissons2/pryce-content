@@ -11,8 +11,32 @@
   "instagram": "Motel owners: if your Book button opens Booking.com, you’re paying commission on your own guest.\n\nA guest searches your motel by name and lands on your homepage. A typical motel homepage has a Book Now button that sends them to Booking.com to finish. They were already yours. Booking.com says its standard commission is around 15%, so on a 2-night, $320 stay that’s $48.\n\nThe redesign shows the dates and the price on your own page, and the button books it right there.\n\nWhere does your Book button go? Comment DATES and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
   "tiktok": "Motel owners: if your Book button opens Booking.com, you pay commission on your own guest. Comment DATES for a free 2-min screen recording of your homepage. #accommodationmarketing #tourismbusiness #webdesign"
  },
+ "hooks": [
+  {
+   "text": "Your Book button opens Booking.com.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Booking.com keeps $48 of your own guest’s $320 stay.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "You pay about 15% for a guest who was already on your homepage.",
+   "score": 7
+  },
+  {
+   "text": "Where does the Book button on your website go?",
+   "score": 7
+  },
+  {
+   "text": "Let guests book on your own page and keep the $48.",
+   "score": 6
+  }
+ ],
  "alt": [
-  "Website redesign, for motel owners. Your Book button opens Booking.com. Motels: guests on your homepage book through the app. You pay 15% for your own guest. A phone showing the usual motel homepage, angled, its Book Now button ringed.",
+  "Motel owners: website redesign. Your Book button opens Booking.com. Guests already on your homepage get sent to Booking.com, and it keeps about 15%. A phone showing the usual motel homepage, angled, its Book Now button ringed.",
   "Up close: the usual homepage’s Book Now button, which opens Booking.com, next to the redesign’s Book direct button.",
   "The usual homepage with its problems ringed: a Book Now button that leaves the site, the line ‘You will be taken to Booking.com to complete your reservation’, and three rooms listed with no price.",
   "The redesign: ‘Book direct, right here’ on the first photo, a garden queen room for Fri 15 to Sun 17 Jan, 2 nights at $160 a night, $320, and a Book direct button.",
@@ -20,16 +44,17 @@
   "Where does your Book button go? Comment DATES and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free."
  ],
  "data": {
+  "audience": "Motel owners",
   "business": "Thornquill Motel",
   "post": "32",
   "banner": false,
   "bannerSub": "For motel owners",
   "footLabel": "Website redesign",
   "hook": "Your Book button opens Booking.com.",
-  "hookSub": "Motels: guests on your homepage book through the app. You pay 15% for your own guest.",
+  "hookSub": "Guests already on your homepage get sent to Booking.com, and it keeps about 15%.",
   "before": {
    "screen": "screens/thornquill-before.json",
-   "title": "Books somewhere else.",
+   "title": "Guests book somewhere else.",
    "stat": "Commission on $320: $48",
    "items": [
     {
@@ -68,7 +93,7 @@
    "items": [
     {
      "title": "Books on your page",
-     "body": "One button. No app in the middle.",
+     "body": "One button. No Booking.com in the middle.",
      "mark": "book",
      "anchor": {
       "x": 1.09,

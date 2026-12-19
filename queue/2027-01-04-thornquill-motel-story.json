@@ -9,15 +9,40 @@
   "youtube": "2027-01-04T12:15:00+11:00"
  },
  "captions": {
-  "instagram": "Motel owners: where does your Book button go?\n\nIf it opens Booking.com, you pay commission on a guest who was already on your website. Comment DATES and I’ll send you a free 2-minute screen recording of your homepage on a phone.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
-  "tiktok": "Motel owners: where does your Book button go? If it opens Booking.com, you pay commission on your own guest. #accommodationmarketing #tourismbusiness #webdesign",
+  "instagram": "Motel owners: where does the Book button on your website go?\n\nIf it opens Booking.com, Booking.com keeps about 15% of the booking. On a 2-night, $320 stay that is $48, for a guest who was already on your website.\n\nComment DATES and I’ll send you a free 2-minute video of your homepage on a phone.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "tiktok": "Motel owners: if the Book button on your website opens Booking.com, Booking.com keeps about 15% of your own guest’s booking. Comment DATES for a free 2-minute video of your homepage. #accommodationmarketing #tourismbusiness #webdesign",
   "youtube": {
    "title": "Motel owners: what a Book button that opens Booking.com costs you",
-   "description": "A typical motel homepage whose Book Now button sends guests to Booking.com, rebuilt to show the price and take the booking on its own page. Booking.com says its standard commission is around 15%, so a 2-night, $320 stay costs about $48. Free homepage review: prycedigital.com/book"
+   "description": "A typical motel homepage whose Book Now button sends guests to Booking.com, rebuilt to show the price and take the booking on its own page. Booking.com says its standard commission is around 15%, so on a 2-night, $320 stay it keeps about $48. Free homepage check: prycedigital.com/book"
   }
  },
+ "hooks": [
+  {
+   "text": "Your Book button costs you $48.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "Your Book button opens Booking.com, and it keeps 15%.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Booking.com keeps $48 of your own guest’s $320 stay.",
+   "score": 8
+  },
+  {
+   "text": "Where does the Book button on your website go?",
+   "score": 7
+  },
+  {
+   "text": "Guests who book on your own page save you $48.",
+   "score": 7
+  }
+ ],
  "alt": [],
  "data": {
+  "audience": "Motel owners",
   "business": "Thornquill Motel",
   "before": {
    "screen": "screens/thornquill-before.json"
@@ -25,38 +50,42 @@
   "after": {
    "screen": "screens/thornquill-after.json"
   },
-  "cta": "bio",
+  "cta": {
+   "label": "Free 2-minute video of your homepage",
+   "url": "Comment DATES"
+  },
   "beats": [
    {
     "show": "hook",
-    "text": "$48. Your motel’s website cost you.",
-    "vo": "[dry] Forty-eight dollars. Your motel’s website just cost you that."
+    "text": "Your Book button costs you $48.",
+    "vo": "[dry] Your motel website’s Book button costs you forty-eight dollars."
    },
    {
     "show": "before",
     "focus": "ota",
     "tap": "booknow",
-    "tags": "Book Now opens Booking.com",
-    "text": "Book opens Booking.com.",
-    "vo": "[curious] Your Book button opens Booking.com... they keep fifteen percent."
+    "tags": "This button opens Booking.com",
+    "text": "Tap it, and guests leave.",
+    "vo": "[curious] Tap it, and guests leave for Booking.com, which keeps fifteen percent."
    },
    {
-    "show": "after",
-    "focus": "booking",
-    "text": "Books on your own page.",
-    "vo": "[upbeat] Ours books on your own page."
+    "show": "before",
+    "focus": "leaves",
+    "tags": "15% of a $320 stay is $48",
+    "text": "That’s $48 of a $320 stay.",
+    "vo": "[flat] That’s forty-eight dollars of a three twenty stay."
    },
    {
     "show": "after",
     "focus": "booking",
     "tap": "book",
-    "text": "Same guest. The $48 stays.",
-    "vo": "[pleased] Same guest. The forty-eight stays."
+    "text": "Rebuilt, guests book on your page.",
+    "vo": "[upbeat] Rebuilt, guests book on your own page, and you keep the forty-eight."
    },
    {
     "show": "end",
     "text": "Where does your Book button go?",
-    "vo": "[warm] Where does your Book button go? Link in bio."
+    "vo": "[warm] Where does your Book button go? Comment DATES."
    }
   ],
   "closeup": {
@@ -65,7 +94,7 @@
   },
   "cover": {
    "bg": "amber",
-   "text": "Motel owners: your Book button opens Booking.com."
+   "text": "Your Book button opens Booking.com."
   },
   "transition": "swipe",
   "payoff": {
@@ -74,8 +103,8 @@
    "sub": "Garden queen · Fri 15 to Sun 17 Jan · $320, booked direct"
   },
   "look": {
-   "before": "The usual homepage",
-   "after": "Our redesign",
+   "before": "A typical motel website",
+   "after": "The same site, rebuilt",
    "bar": "none",
    "barText": "Before / after",
    "pill": "line"
