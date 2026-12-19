@@ -27,7 +27,7 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from . import facebook, instagram
+from . import facebook, instagram, metaauth
 from .common import PublishError, parse_time
 from .comments import CONFIG, sets
 from .http import Http
@@ -88,8 +88,9 @@ class Instagram(Platform):
         super().__init__(http)
         self.token = os.environ["IG_ACCESS_TOKEN"]
         self.user_id = os.environ["IG_USER_ID"]
-        self.base = f"{instagram.HOST}/{instagram.API_VERSION}"
-        me = self._req("GET", f"{self.base}/me", "Instagram /me", params={"fields": "username"},
+        self.base = f"{instagram.host_for(self.token)}/{instagram.API_VERSION}"
+        self.via_page = self.base.startswith(instagram.FB_HOST)
+        me = self._req("GET", f"{self.base}/{self.user_id}", "Instagram account", params={"fields": "username"},
                        dry={"username": "madebypryce"})
         self.username = me.get("username") or ""
 
@@ -110,7 +111,9 @@ class Instagram(Platform):
         return any(r.get("username") == self.username for r in rows)
 
     def private_reply(self, comment_id: str, text: str) -> None:
-        self._req("POST", f"{self.base}/{self.user_id}/messages", "Instagram private reply",
+        # Facebook Login: Instagram messages go through the linked Page (/{page-id}/messages).
+        sender = os.environ.get("FB_PAGE_ID") if self.via_page else self.user_id
+        self._req("POST", f"{self.base}/{sender}/messages", "Instagram private reply",
                   body={"recipient": {"comment_id": comment_id}, "message": {"text": text}})
 
     def public_reply(self, comment_id: str, text: str) -> None:
@@ -183,6 +186,7 @@ def main(argv: list[str] | None = None) -> int:
     cfg = json.loads(Path(CONFIG).read_text(encoding="utf-8"))
     http = Http(dry_run=not args.apply)
     now = datetime.now(timezone.utc)
+    metaauth.setup()
     makers = []
     if os.environ.get("IG_ACCESS_TOKEN") and os.environ.get("IG_USER_ID"):
         makers.append(Instagram)

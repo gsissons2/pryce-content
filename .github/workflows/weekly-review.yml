@@ -27,6 +27,7 @@ jobs:
         env:
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          FB_USER_TOKEN: ${{ secrets.FB_USER_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python -m publish.review --days 7 --calibrate ${{ vars.WEEKLY_REVIEW != 'off' && '--issue' || '' }}
       - name: Save what the pre-post check learned

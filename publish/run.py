@@ -419,6 +419,9 @@ def main(argv: list[str] | None = None) -> int:
             Path(args.summary).write_text(json.dumps(res, indent=2, ensure_ascii=False), encoding="utf-8")
         return 0
 
+    if not args.dry_run:
+        from . import metaauth
+        metaauth.setup()
     summary = run(Path(args.queue), Path(args.out), now, dry_run=args.dry_run, only=args.only,
                   media_dir=Path(args.media_dir) if args.media_dir else None)
     if args.summary:

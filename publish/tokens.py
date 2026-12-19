@@ -13,7 +13,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
-from . import facebook, instagram, linkedin, zernio
+from . import facebook, instagram, linkedin, metaauth, zernio
 from .common import PublishError, SkipForNow
 from .http import Http
 
@@ -23,7 +23,19 @@ PREFLIGHT_IMAGE = "https://gsissons2.github.io/pryce-content/previews/pr-1/pipel
 def whoami(http: Http) -> list[str]:
     """Read-only identity checks. Returns problems found."""
     problems = []
-    if os.environ.get("IG_ACCESS_TOKEN"):
+    if os.environ.get("FB_USER_TOKEN") and not metaauth.setup():
+        problems.append("FB_USER_TOKEN is set but did not give the Pryce Digital Page with @madebypryce. "
+                        "It may have expired (it lasts about 60 days): make a new one (docs/SETUP.md, section J).")
+    ig_token = os.environ.get("IG_ACCESS_TOKEN", "")
+    if ig_token and instagram.host_for(ig_token) == instagram.FB_HOST:
+        try:
+            r = http.request("GET", f"{instagram.FB_HOST}/{instagram.API_VERSION}/{os.environ.get('IG_USER_ID')}",
+                             headers={"Authorization": f"Bearer {ig_token}"}, params={"fields": "id,username"})
+            me = http.check(r, "Instagram account").json()
+            print(f"Instagram (via Page): @{me.get('username')} id={me.get('id')}")
+        except PublishError as e:
+            problems.append(f"Instagram (via Page) check failed: {e}")
+    elif ig_token:
         try:
             r = http.request("GET", f"{instagram.HOST}/{instagram.API_VERSION}/me",
                              headers={"Authorization": f"Bearer {os.environ['IG_ACCESS_TOKEN']}"},
@@ -119,7 +131,7 @@ def main(argv: list[str] | None = None) -> int:
                             "with the token generator, update LINKEDIN_ACCESS_TOKEN and LINKEDIN_TOKEN_EXPIRES. "
                             "See docs/SETUP.md, LinkedIn steps.")
 
-    if os.environ.get("IG_ACCESS_TOKEN"):
+    if os.environ.get("IG_ACCESS_TOKEN") and instagram.host_for(os.environ["IG_ACCESS_TOKEN"]) != instagram.FB_HOST:
         try:
             res = instagram.refresh_token(http)
             days = res["expires_in"] // 86400

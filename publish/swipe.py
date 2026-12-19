@@ -29,6 +29,7 @@ from pathlib import Path
 
 import requests
 
+from . import metaauth
 from .http import Http
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -211,6 +212,7 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--issue", action="store_true")
     args = ap.parse_args(argv)
     cfg = load_config()
+    metaauth.setup()
     token, ig_id = os.environ.get("SWIPE_TOKEN", ""), os.environ.get("SWIPE_IG_USER_ID", "")
     if not (token and ig_id):
         print("Swipe file skipped: SWIPE_TOKEN and SWIPE_IG_USER_ID aren't set yet (see docs/SETUP.md).")

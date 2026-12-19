@@ -27,6 +27,7 @@ jobs:
       - name: Find this week's outliers
         env:
           SWIPE_TOKEN: ${{ secrets.SWIPE_TOKEN }}
+          FB_USER_TOKEN: ${{ secrets.FB_USER_TOKEN }}
           SWIPE_IG_USER_ID: ${{ secrets.SWIPE_IG_USER_ID }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python -m publish.swipe --issue
