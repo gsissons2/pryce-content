@@ -60,7 +60,7 @@ jobs:
 
   preview:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 100
     env:
       PR: ${{ github.event.pull_request.number }}
       BASE_REF: ${{ github.base_ref }}
