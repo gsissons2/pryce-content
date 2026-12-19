@@ -132,5 +132,17 @@
    }
   ]
  },
- "published": {}
+ "published": {},
+ "failed": {
+  "tiktok": {
+   "at": "2026-12-19T08:31:59Z",
+   "error": "Zernio tiktok publish failed: TikTok is currently rejecting public photo posts (a TikTok-side issue we have reported). Video posts and photo posts with Followers, Friends or Only-me visibility work. Retry later or change visibility.",
+   "history": [
+    {
+     "at": "2026-12-19T08:31:59Z",
+     "error": "Zernio tiktok publish failed: TikTok is currently rejecting public photo posts (a TikTok-side issue we have reported). Video posts and photo posts with Followers, Friends or Only-me visibility work. Retry later or change visibility."
+    }
+   ]
+  }
+ }
 }
