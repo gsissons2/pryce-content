@@ -7,22 +7,22 @@
  "experiment": {
   "breadth": "niche",
   "topic": "first-screen-words",
-  "hookShape": "test-yourself"
+  "hookShape": "question"
  },
  "schedule": {
   "facebook": "2026-12-21T18:00:00+11:00",
   "youtube": "2026-12-21T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Motel owners: open your website on your phone and read the first screen out loud.\n\nIf it says 'your home away from home', it could be any motel in any town. The fixed version says the town, the room and the price before anyone scrolls.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
+  "facebook": "Motel owners: what is the first line on your website?\n\nIf it says 'your home away from home', it could be any motel in any town. The fixed version says the town, the room and the price before anyone scrolls. Read your own first line out loud tonight.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
   "youtube": {
-   "title": "Motel owners: read your website's first screen out loud",
-   "description": "Motel owners: open your website on your phone and read the first screen out loud.\n\nIf it says 'your home away from home', it could be any motel in any town. The fixed version says the town, the room and the price before anyone scrolls.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes."
+   "title": "Motel owners: what is the first line on your website?",
+   "description": "Motel owners: what is the first line on your website?\n\nIf it says 'your home away from home', it could be any motel in any town. The fixed version says the town, the room and the price before anyone scrolls. Read your own first line out loud tonight.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes."
   }
  },
  "hooks": [
   {
-   "text": "Read your first screen out loud.",
+   "text": "What is the first line on your website?",
    "score": 8,
    "picked": true
   },
@@ -32,7 +32,7 @@
    "runnerUp": true
   },
   {
-   "text": "Does your first screen say your town and your price?",
+   "text": "Does the top of your website say your town and your price?",
    "score": 7
   },
   {
@@ -57,8 +57,8 @@
   },
   "beats": [
    {
-    "text": "Read your first screen out *loud*.",
-    "vo": "[direct] Motel owners: open your website and read your first screen out loud."
+    "text": "What is the first line on your *website*?",
+    "vo": "[direct] What is the first line on your website?"
    },
    {
     "tag": "A typical motel website",
@@ -84,14 +84,14 @@
    },
    {
     "text": "",
-    "vo": "[warm] Save this, and read yours out loud tonight."
+    "vo": "[warm] Save this, and read your own first line out loud tonight."
    }
   ],
   "cta": {
    "mode": "save",
    "kicker": "Worth keeping",
    "headline": "Save this.",
-   "sub": "Read your own first screen out loud tonight."
+   "sub": "Read the first line of your own website out loud tonight."
   }
  },
  "published": {}

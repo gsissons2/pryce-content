@@ -13,7 +13,7 @@
   "facebook": "2026-12-25T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Motel owners: how to make your website open faster on phones. Three fixes you can do without a new website.\n\n1. Make your photos smaller. Photos straight off a camera are huge.\n2. Use one photo, not a slideshow.\n3. Switch off what nobody uses, like old chat boxes.\n\nThen time it: wifi off, open your website, count the seconds until you can see your rooms. Over 4 seconds is slow.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
+  "facebook": "Motel owners: how to make your website open faster on phones. Three fixes that do not need a new website. Your website person can do each one.\n\n1. Make your photos smaller. Photos straight off a camera are huge.\n2. Use one photo, not a slideshow.\n3. Remove what nobody uses, like an old chat box or a pop-up.\n\nThen time it: wifi off, open your website, count the seconds until you can see your rooms. Over 4 seconds is slow.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
  },
  "hooks": [
   {
@@ -22,7 +22,7 @@
    "picked": true
   },
   {
-   "text": "3 fixes for a slow motel website, no new website needed.",
+   "text": "3 fixes for a slow motel website that do not need a new website.",
    "score": 8,
    "runnerUp": true
   },
@@ -40,8 +40,8 @@
   }
  ],
  "alt": [
-  "For motel owners. A slow website loses guests. How to make your website open faster on phones: 3 fixes you can do without a new website.",
-  "Three fixes. 1, make your photos smaller: photos straight off a camera are huge, so ask your website person to shrink them. 2, use one photo, not a slideshow: one good photo opens faster than five that slide past. 3, switch off what nobody uses: old chat boxes and extras have to open before your page does.",
+  "For motel owners. A slow website loses guests. How to make your website open faster on phones: 3 fixes that do not need a new website.",
+  "Three fixes. 1, make your photos smaller: photos straight off a camera are huge, so ask your website person to shrink them. 2, use one photo, not a slideshow: one good photo opens faster than five that slide past. 3, remove what nobody uses: an old chat box or pop-up has to open before your page does, so ask your website person to remove it.",
   "Time it tonight. Use your phone with the wifi turned off. Open your website and count the seconds until you can see your rooms. Over 4 seconds is slow.",
   "Try it tonight. Save this. Time your own website tonight. Follow Motel Website Fixes for one website fix a day."
  ],
@@ -57,7 +57,7 @@
   "coverKicker": "A slow website loses guests",
   "coverStat": {
    "value": "3",
-   "label": "fixes you can do without a new website."
+   "label": "fixes that do not need a new website."
   },
   "cover": {
    "layout": "number",
@@ -79,8 +79,8 @@
       "body": "One good photo opens faster than five that slide past."
      },
      {
-      "title": "Switch off what nobody uses",
-      "body": "Old chat boxes and extras have to open before your page does."
+      "title": "Remove what nobody uses",
+      "body": "An old chat box or pop-up has to open before your page does. Ask your website person to remove it."
      }
     ],
     "foot": "No new website needed"

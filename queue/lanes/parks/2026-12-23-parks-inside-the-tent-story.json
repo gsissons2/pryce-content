@@ -14,15 +14,15 @@
   "youtube": "2026-12-23T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Glamping owners: does your website say what is inside the tent?\n\nA typical glamping website says 'a unique experience' and 'please enquire'. The rebuilt one says a real bed and your own bathroom, so the guest books without having to ask.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
+  "facebook": "Park and B&B owners: does your website say what is inside the cabin, the room or the tent?\n\nThis glamping website says 'a unique experience' and 'please enquire'. The rebuilt one says a real bed and your own bathroom, so the guest books without having to ask.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
   "youtube": {
-   "title": "Glamping owners: does your website say what is inside the tent?",
-   "description": "Glamping owners: does your website say what is inside the tent?\n\nA typical glamping website says 'a unique experience' and 'please enquire'. The rebuilt one says a real bed and your own bathroom, so the guest books without having to ask.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes."
+   "title": "Park and B&B owners: does your website say what is inside?",
+   "description": "Park and B&B owners: does your website say what is inside the cabin, the room or the tent?\n\nThis glamping website says 'a unique experience' and 'please enquire'. The rebuilt one says a real bed and your own bathroom, so the guest books without having to ask.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes."
   }
  },
  "hooks": [
   {
-   "text": "Does your website say what is inside the tent?",
+   "text": "Does your website say what is inside the cabin, the room or the tent?",
    "score": 9,
    "picked": true
   },
@@ -46,7 +46,7 @@
  ],
  "alt": [],
  "data": {
-  "audience": "Glamping owners",
+  "audience": "Park and B&B owners",
   "business": "Sallowmere Glamping",
   "before": {
    "screen": "screens/sallowmere-before.json"
@@ -64,21 +64,21 @@
   "beats": [
    {
     "show": "hook",
-    "text": "What is inside the tent?",
-    "vo": "[direct] Glamping owners: does your website say what is inside the tent?"
+    "text": "Does your website say what’s inside?",
+    "vo": "[direct] Does your website say what's inside the room?"
    },
    {
     "show": "before",
     "focus": "unique",
     "tags": "‘Please enquire for more details’",
-    "text": "This website says please enquire.",
-    "vo": "[dry] This website says a unique experience, and please enquire."
+    "text": "This glamping website says please enquire.",
+    "vo": "[dry] This glamping website says a unique experience, and please enquire."
    },
    {
     "show": "after",
     "focus": "inside",
-    "text": "A real bed. Your own bathroom.",
-    "vo": "[upbeat] The rebuilt website says a real bed, and your own bathroom."
+    "text": "It lists a bed and bathroom.",
+    "vo": "[upbeat] Rebuilt, it lists a real bed and your own bathroom."
    },
    {
     "show": "after",
@@ -89,7 +89,7 @@
    },
    {
     "show": "end",
-    "text": "What does yours say?",
+    "text": "What does yours say is inside?",
     "vo": "[warm] What does yours say is inside? Save this."
    }
   ],
@@ -99,7 +99,7 @@
   },
   "cover": {
    "bg": "paper",
-   "text": "Does your website say what is inside the tent?"
+   "text": "Does your website say what is inside?"
   },
   "transition": "swipe",
   "look": {

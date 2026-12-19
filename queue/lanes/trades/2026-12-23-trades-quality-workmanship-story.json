@@ -7,22 +7,22 @@
  "experiment": {
   "breadth": "niche",
   "topic": "show-a-real-job",
-  "hookShape": "before/after"
+  "hookShape": "question"
  },
  "schedule": {
   "facebook": "2026-12-23T12:00:00+11:00",
   "youtube": "2026-12-23T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Builders: your website says 'quality workmanship'. So does every builder's.\n\nThe rebuilt website shows one real job in one real suburb, then asks for two photos and replies with a price range.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
+  "facebook": "Tradies: does your website say 'quality workmanship'? So does every other one.\n\nThis builder's rebuilt website shows one real job in one real suburb. Then a customer sends two photos of their job and gets a price range back. Which of your own jobs would you show first?\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
   "youtube": {
-   "title": "Builders: your website says 'quality workmanship'. So does every one",
-   "description": "Builders: your website says 'quality workmanship'. So does every builder's.\n\nThe rebuilt website shows one real job in one real suburb, then asks for two photos and replies with a price range.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes."
+   "title": "Tradies: does your website say 'quality workmanship'?",
+   "description": "Tradies: does your website say 'quality workmanship'? So does every other one.\n\nThis builder's rebuilt website shows one real job in one real suburb. Then a customer sends two photos of their job and gets a price range back. Which of your own jobs would you show first?\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes."
   }
  },
  "hooks": [
   {
-   "text": "Your website says ‘quality workmanship’. So does every builder’s.",
+   "text": "Does your website say ‘quality workmanship’? So does every other one.",
    "score": 9,
    "picked": true
   },
@@ -46,7 +46,7 @@
  ],
  "alt": [],
  "data": {
-  "audience": "Builders",
+  "audience": "Tradies",
   "business": "Brindlow Bathrooms",
   "before": {
    "screen": "screens/brindlow-before.json"
@@ -57,39 +57,39 @@
   "cta": {
    "kicker": "Try it tonight",
    "headline": "Save this.",
-   "sub": "Pick the one job you would show first.",
-   "label": "Pick the one job you would show first",
+   "sub": "Pick one of your own jobs to show first.",
+   "label": "Pick one of your own jobs to show first",
    "url": "Save this"
   },
   "beats": [
    {
     "show": "hook",
-    "text": "‘Quality workmanship.’ So does every builder.",
-    "vo": "[direct] Builders: your website says quality workmanship. So does every builder."
+    "text": "Does your website say ‘quality workmanship’?",
+    "vo": "[direct] Tradies: does your website say quality workmanship? So does every other one."
    },
    {
     "show": "before",
     "focus": "pride",
     "tags": "Could be any builder",
-    "text": "It could be any builder.",
-    "vo": "[dry] On this website, it could be any builder, anywhere."
+    "text": "This website could be any builder’s.",
+    "vo": "[dry] This builder's website could be any builder's, anywhere."
    },
    {
     "show": "after",
     "focus": "hero-copy",
-    "text": "One real job. One real suburb.",
+    "text": "The rebuilt website shows one job.",
     "vo": "[upbeat] The rebuilt website shows one real job, in one real suburb."
    },
    {
     "show": "after",
     "focus": "quote",
-    "text": "Two photos. A price range.",
-    "vo": "Then it asks for two photos, and replies with a price range."
+    "text": "A customer gets a price range.",
+    "vo": "Then a customer sends two photos, and gets a price range back."
    },
    {
     "show": "end",
-    "text": "Which job would you show?",
-    "vo": "[warm] Which job would you show first? Save this."
+    "text": "Which of your jobs would you show?",
+    "vo": "[warm] Which of your own jobs would you show first? Save this."
    }
   ],
   "closeup": {
@@ -98,7 +98,7 @@
   },
   "cover": {
    "bg": "ink",
-   "text": "‘Quality workmanship.’ So does every builder."
+   "text": "Does your website say ‘quality workmanship’?"
   },
   "transition": "swipe",
   "look": {

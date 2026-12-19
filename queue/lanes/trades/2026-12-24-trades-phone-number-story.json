@@ -14,10 +14,10 @@
   "youtube": "2026-12-24T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Electricians: on your website, where is your phone number?\n\nOn a typical electrician's website it is at the very bottom of the page. Put a call button up top, where a customer with the power out can press it.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
+  "facebook": "Tradies: on your website, where is your phone number?\n\nOn a typical electrician's website it is at the very bottom of the page. Put a call button up top, where a customer with the power out can press it.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
   "youtube": {
-   "title": "Electricians: where is the phone number on your website?",
-   "description": "Electricians: on your website, where is your phone number?\n\nOn a typical electrician's website it is at the very bottom of the page. Put a call button up top, where a customer with the power out can press it.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes."
+   "title": "Tradies: where is the phone number on your website?",
+   "description": "Tradies: on your website, where is your phone number?\n\nOn a typical electrician's website it is at the very bottom of the page. Put a call button up top, where a customer with the power out can press it.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes."
   }
  },
  "hooks": [
@@ -47,7 +47,7 @@
  "alt": [],
  "movedFrom": "2026-12-25-coppervane-electrical-story",
  "data": {
-  "audience": "Electricians",
+  "audience": "Tradies",
   "business": "Coppervane Electrical",
   "before": {
    "screen": "screens/coppervane-before.json"
@@ -66,7 +66,7 @@
    {
     "show": "hook",
     "text": "Where is your phone number?",
-    "vo": "[direct] Electricians: on your website, where is your phone number?"
+    "vo": "[direct] Tradies: on your website, where is your phone number?"
    },
    {
     "show": "before",

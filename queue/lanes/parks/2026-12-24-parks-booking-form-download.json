@@ -14,10 +14,10 @@
   "youtube": "2026-12-24T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Park owners: is your booking form a download?\n\nThe guest has to print it, fill it in and send it back. On a phone, most will not. They book another park, one that takes the booking tonight. Let them book on the page instead.\n\nFree website check: prycedigital.com/audit\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
+  "facebook": "Park and B&B owners: is your booking form a download?\n\nThe guest has to print it, fill it in and send it back. On a phone, most will not. They book another park, one that takes the booking tonight. Let them book on the page instead.\n\nFree website check: prycedigital.com/audit\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
   "youtube": {
-   "title": "Park owners: is your booking form a download?",
-   "description": "Park owners: is your booking form a download?\n\nThe guest has to print it, fill it in and send it back. On a phone, most will not. They book another park, one that takes the booking tonight. Let them book on the page instead.\n\nFree website check: prycedigital.com/audit"
+   "title": "Park and B&B owners: is your booking form a download?",
+   "description": "Park and B&B owners: is your booking form a download?\n\nThe guest has to print it, fill it in and send it back. On a phone, most will not. They book another park, one that takes the booking tonight. Let them book on the page instead.\n\nFree website check: prycedigital.com/audit"
   }
  },
  "hooks": [
@@ -47,7 +47,7 @@
  "alt": [],
  "data": {
   "scene": "kinetic",
-  "audience": "Caravan park owners",
+  "audience": "Park and B&B owners",
   "voice": {
    "oneTake": true
   },
@@ -58,7 +58,7 @@
   "beats": [
    {
     "text": "Is your booking form a *download*?",
-    "vo": "[curious] Park owners: is your booking form a download?",
+    "vo": "[curious] Is the booking form on your website a download?",
     "phone": {
      "focus": "form-pdf"
     }

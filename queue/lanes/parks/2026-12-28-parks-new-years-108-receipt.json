@@ -14,10 +14,10 @@
   "youtube": "2026-12-28T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Cottage owners: is your website losing New Year's bookings?\n\nOn a $720 New Year's stay, Booking.com keeps about 15%, which is $108. You bank $612. Booked on your own website, you keep the $108 (less card fees).\n\nFree website check: prycedigital.com/audit\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
+  "facebook": "Park and B&B owners: is your website losing New Year's bookings?\n\nOn a $720 New Year's stay, Booking.com keeps about 15%, which is $108. You bank $612. Booked on your own website, you keep the $108 (less card fees).\n\nFree website check: prycedigital.com/audit\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
   "youtube": {
-   "title": "Cottage owners: Booking.com kept $108 of this New Year's stay",
-   "description": "Cottage owners: is your website losing New Year's bookings?\n\nOn a $720 New Year's stay, Booking.com keeps about 15%, which is $108. You bank $612. Booked on your own website, you keep the $108 (less card fees).\n\nFree website check: prycedigital.com/audit"
+   "title": "Park and B&B owners: Booking.com kept $108 of this New Year's stay",
+   "description": "Park and B&B owners: is your website losing New Year's bookings?\n\nOn a $720 New Year's stay, Booking.com keeps about 15%, which is $108. You bank $612. Booked on your own website, you keep the $108 (less card fees).\n\nFree website check: prycedigital.com/audit"
   }
  },
  "hooks": [
@@ -52,7 +52,7 @@
  ],
  "movedFrom": "2026-12-22-new-years-108-receipt",
  "data": {
-  "audience": "Cottage owners",
+  "audience": "Park and B&B owners",
   "phone": {
    "screen": "tanglefern-before",
    "side": "right"
@@ -68,7 +68,7 @@
   "beats": [
    {
     "text": "Booking.com kept $108 here.",
-    "vo": "[dry] Cottage owners: is your website losing New Year's bookings? Booking.com kept a hundred and eight dollars here.",
+    "vo": "[dry] Park and B&B owners: is your website losing New Year's bookings? Booking.com kept a hundred and eight dollars here.",
     "lines": [
      {
       "head": "BOOKED ON BOOKING.COM"

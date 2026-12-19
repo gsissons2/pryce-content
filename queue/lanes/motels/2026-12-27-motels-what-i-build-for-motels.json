@@ -7,27 +7,27 @@
  "experiment": {
   "breadth": "niche",
   "topic": "what-pryce-builds",
-  "hookShape": "list"
+  "hookShape": "before/after"
  },
  "schedule": {
   "facebook": "2026-12-27T18:00:00+11:00",
   "youtube": "2026-12-27T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Motel owners: Pryce Digital is a one-person web design studio in Melbourne that builds motel websites.\n\nEvery first screen gets three things: your room price, a Book button that books on your own website, and a phone number that rings when pressed.\n\nTo start, get a free website check. I open your website on a phone and tell you what to fix first, in plain English.\n\nFree website check: prycedigital.com/audit\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
+  "facebook": "Motel owners: is your motel website like this?\n\nA typical motel website shows no room price, and its Book button sends guests to Booking.com. The rebuilt one puts the price and the Book button first.\n\nI rebuild websites for small accommodation businesses and trades. Pryce Digital is a one-person web design studio in Melbourne.\n\nStart with a free check: prycedigital.com/audit\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
   "youtube": {
-   "title": "Motel owners: what Pryce Digital builds for motels",
-   "description": "Motel owners: Pryce Digital is a one-person web design studio in Melbourne that builds motel websites.\n\nEvery first screen gets three things: your room price, a Book button that books on your own website, and a phone number that rings when pressed.\n\nTo start, get a free website check. I open your website on a phone and tell you what to fix first, in plain English.\n\nFree website check: prycedigital.com/audit"
+   "title": "Motel owners: is your motel website like this?",
+   "description": "Motel owners: is your motel website like this?\n\nA typical motel website shows no room price, and its Book button sends guests to Booking.com. The rebuilt one puts the price and the Book button first.\n\nI rebuild websites for small accommodation businesses and trades. Pryce Digital is a one-person web design studio in Melbourne.\n\nStart with a free check: prycedigital.com/audit"
   }
  },
  "hooks": [
   {
-   "text": "What I build for motels.",
+   "text": "Is your motel website like this?",
    "score": 8,
    "picked": true
   },
   {
-   "text": "3 things on the first screen of every motel website I build",
+   "text": "3 things at the top of every motel website I build",
    "score": 8,
    "runnerUp": true
   },
@@ -52,47 +52,56 @@
    "oneTake": true
   },
   "phone": {
-   "screen": "thornquill-after",
+   "screen": "thornquill-before",
    "side": "right"
   },
   "beats": [
    {
-    "text": "What I build for *motels*.",
-    "vo": "[direct] Motel owners: Pryce Digital builds motel websites. Here is what I build for motels."
-   },
-   {
-    "tag": "1",
-    "text": "Your room *price*.",
-    "vo": "One. Your room price.",
+    "text": "Is your motel website like *this*?",
+    "vo": "[direct] Is your motel website like this one?",
     "phone": {
-     "focus": "rooms"
+     "focus": "hero"
     }
    },
    {
-    "tag": "2",
-    "bg": "blue",
-    "text": "A Book button that books *here*.",
-    "vo": "Two. A Book button that books here, on your own website.",
+    "tag": "A typical motel website",
+    "bg": "amber",
+    "text": "It shows no price, and sends guests to *Booking.com*.",
+    "vo": "[dry] It shows no price, and sends guests to Booking.com.",
     "phone": {
+     "focus": "ota"
+    }
+   },
+   {
+    "tag": "The same website, rebuilt",
+    "bg": "blue",
+    "text": "The price and the Book button come *first*.",
+    "vo": "[upbeat] Rebuilt, the price and the Book button come first.",
+    "phone": {
+     "screen": "thornquill-after",
      "focus": "booking"
     }
    },
    {
-    "tag": "3",
+    "tag": "Pryce Digital",
     "bg": "ink",
-    "text": "A phone number that *rings*.",
-    "vo": "Three. A phone number that rings when pressed."
+    "text": "I rebuild websites for small accommodation businesses and *trades*.",
+    "vo": "At Pryce Digital, I rebuild websites for small accommodation businesses and trades.",
+    "phone": {
+     "screen": "thornquill-after",
+     "focus": "booking"
+    }
    },
    {
     "text": "",
-    "vo": "[warm] Start with a free website check: pryce digital dot com, slash audit."
+    "vo": "[warm] Start with a free check: pryce digital dot com, slash audit."
    }
   ],
   "cta": {
    "mode": "save",
-   "kicker": "To start: a free website check",
+   "kicker": "Pryce Digital",
    "headline": "prycedigital.com/audit",
-   "sub": "I open your website on a phone and tell you what to fix first."
+   "sub": "Start with a free check of your website."
   }
  },
  "published": {}

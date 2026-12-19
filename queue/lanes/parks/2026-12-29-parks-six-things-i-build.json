@@ -13,16 +13,16 @@
   "facebook": "2026-12-29T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Caravan park owners: 6 things I put on every park website. Pryce Digital is a one-person web design studio in Melbourne that builds websites for parks, cabins and B&Bs.\n\nThe first screen: what you are, and where, the nightly prices, one Book button.\n\nUnder it: the question you get most, every cabin, with a photo, a number that rings.\n\nTo start, get a free website check. I open your website on a phone and tell you what to fix first, in plain English.\n\nFree website check: prycedigital.com/audit\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness"
+  "facebook": "Park and B&B owners: 6 things your park or B&B website may be missing.\n\nAt the top of your website: what you are, and where, the nightly prices, one Book button.\n\nUnder it: the question you get most, every cabin, with a photo, a number that rings.\n\nI rebuild websites for small accommodation businesses and trades. Pryce Digital is a one-person web design studio in Melbourne.\n\nStart with a free check: prycedigital.com/audit\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness"
  },
  "hooks": [
   {
-   "text": "6 things I put on every park website",
+   "text": "6 things your park or B&B website may be missing",
    "score": 8,
    "picked": true
   },
   {
-   "text": "What a rebuilt park website has on its first screen",
+   "text": "What a rebuilt park website has at the top",
    "score": 8,
    "runnerUp": true
   },
@@ -40,27 +40,27 @@
   }
  ],
  "alt": [
-  "For caravan park owners. 6 things I put on every park website. Small phones show example websites for a caravan park, cabins, a holiday park and a B&B.",
-  "The first screen. 1, What you are, and where: Caravan park, cabins or B&B, and the town. 2, The nightly prices: Each site and cabin type, with its price. 3, One Book button: It books on your own website, with nothing to print.",
+  "For park and B&B owners. 6 things your park or B&B website may be missing. Small phones show example websites for a caravan park, cabins and a B&B.",
+  "At the top of your website. 1, What you are, and where: Caravan park, cabins or B&B, and the town. 2, The nightly prices: Each site and cabin type, with its price. 3, One Book button: It books on your own website, with nothing to print.",
   "Under it. 4, The question you get most: Dogs, linen, van length: answered at the top. 5, Every cabin, with a photo: So guests can pick one without ringing. 6, A number that rings: One press on a phone starts the call.",
-  "Free website check. I open your website on a phone and tell you what to fix first, in plain English. prycedigital.com/audit"
+  "Start with a free check. I rebuild websites for small accommodation businesses and trades. prycedigital.com/audit"
  ],
  "data": {
-  "audience": "Caravan park owners",
-  "hook": "6 things I put on every park website",
+  "audience": "Park and B&B owners",
+  "hook": "6 things your park or B&B website may be missing",
   "footer": "Pryce Digital · websites for parks and B&Bs",
   "cover": {
    "bg": "blue",
    "screens": [
+    "kelpwater-before",
     "kelpwater-after",
     "tidewhistle-after",
-    "marramlea-after",
     "thistlewick-after"
    ]
   },
   "groups": [
    {
-    "title": "The first screen",
+    "title": "At the top of your website",
     "items": [
      {
       "name": "What you are, and where",
@@ -126,10 +126,10 @@
    }
   ],
   "cta": {
-   "kicker": "How to start",
-   "headline": "Free website check.",
-   "sub": "I open your website on a phone and tell you what to fix first, in plain English.",
-   "label": "Free website check",
+   "kicker": "Pryce Digital",
+   "headline": "Start with a free check.",
+   "sub": "I rebuild websites for small accommodation businesses and trades.",
+   "label": "Free check of your website",
    "url": "prycedigital.com/audit"
   }
  },

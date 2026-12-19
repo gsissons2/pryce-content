@@ -13,11 +13,11 @@
   "facebook": "2026-12-26T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Cottage owners: 6 phrases to swap on your cottage website. Each one could be about any cottage. Say the real thing instead.\n\nAt the top: ‘Nestled in the heart of’, ‘A unique experience’, ‘Luxury accommodation’.\n\nFurther down: ‘Hustle and bustle’, ‘Please enquire’, ‘We will reply soon’.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness"
+  "facebook": "Park and B&B owners: 6 phrases to swap on your website. Each one could be about any place to stay. Say the real thing instead.\n\nAt the top: ‘Nestled in the heart of’, ‘A unique experience’, ‘Luxury accommodation’.\n\nFurther down: ‘Hustle and bustle’, ‘Please enquire’, ‘We will reply soon’.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness"
  },
  "hooks": [
   {
-   "text": "6 phrases to swap on your cottage website",
+   "text": "6 phrases to swap on your website",
    "score": 8,
    "picked": true
   },
@@ -40,14 +40,14 @@
   }
  ],
  "alt": [
-  "For cottage owners. 6 phrases to swap on your cottage website. Small phones show example websites for cottages, a glamping site and a B&B.",
+  "For park and B&B owners. 6 phrases to swap on your website. Small phones show example websites for cottages, a glamping site and a B&B.",
   "At the top. 1, ‘Nestled in the heart of’: Name the town and the drive from the city. 2, ‘A unique experience’: Say what is in the room: the bed, the bath, the fire. 3, ‘Luxury accommodation’: Show the price and one honest photo.",
-  "Further down. 4, ‘Hustle and bustle’: Say what there is to do, and how close it is. 5, ‘Please enquire’: Let them book on the page, tonight. 6, ‘We will reply soon’: Show which nights are free straight away.",
-  "Save this. Read your own website tonight. Follow for more plain website fixes for cottages and B&Bs."
+  "Further down. 4, ‘Hustle and bustle’: Say what there is to do, and how close it is. 5, ‘Please enquire’: Let them book on the page, tonight. 6, ‘We will reply soon’: Show which nights are available straight away.",
+  "Save this. Read your own website tonight. Follow for more plain website fixes for parks and B&Bs."
  ],
  "data": {
-  "audience": "Cottage owners",
-  "hook": "6 phrases to swap on your cottage website",
+  "audience": "Park and B&B owners",
+  "hook": "6 phrases to swap on your website",
   "footer": "Save this. Read your own website tonight.",
   "cover": {
    "bg": "amber",
@@ -109,7 +109,7 @@
      },
      {
       "name": "‘We will reply soon’",
-      "why": "Show which nights are free straight away.",
+      "why": "Show which nights are available straight away.",
       "visual": {
        "screen": "thistlewick-before",
        "focus": "reply"
@@ -122,7 +122,7 @@
    "mode": "save",
    "kicker": "Worth keeping",
    "headline": "Save this. Read your own website tonight.",
-   "sub": "Follow for more plain website fixes for cottages and B&Bs."
+   "sub": "Follow for more plain website fixes for parks and B&Bs."
   }
  },
  "published": {}

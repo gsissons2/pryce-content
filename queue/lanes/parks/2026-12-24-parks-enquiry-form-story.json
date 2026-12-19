@@ -14,15 +14,15 @@
   "youtube": "2026-12-24T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "B&B owners: does your website's enquiry form make guests wait?\n\nOn a typical B&B website a guest fills in a form and the reply takes two days. Here is the same website fixed: it shows rooms and prices, and the guest books in a minute.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
+  "facebook": "Park and B&B owners: does your website's enquiry form make guests wait?\n\nOn a typical B&B website a guest fills in a form and the reply takes two days. Here is the same website fixed: it shows rooms and prices, and the guest books in a minute.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
   "youtube": {
-   "title": "B&B owners: your enquiry form loses tonight's booking",
-   "description": "B&B owners: does your website's enquiry form make guests wait?\n\nOn a typical B&B website a guest fills in a form and the reply takes two days. Here is the same website fixed: it shows rooms and prices, and the guest books in a minute.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes."
+   "title": "Park and B&B owners: your enquiry form loses tonight's booking",
+   "description": "Park and B&B owners: does your website's enquiry form make guests wait?\n\nOn a typical B&B website a guest fills in a form and the reply takes two days. Here is the same website fixed: it shows rooms and prices, and the guest books in a minute.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes."
   }
  },
  "hooks": [
   {
-   "text": "Your website’s form loses tonight’s booking.",
+   "text": "Your enquiry form loses tonight’s booking.",
    "score": 9,
    "picked": true
   },
@@ -61,7 +61,7 @@
   "beats": [
    {
     "show": "hook",
-    "text": "Your website’s form loses tonight’s booking.",
+    "text": "Your enquiry form loses tonight’s booking.",
     "vo": "[dry] Your website’s enquiry form loses tonight’s booking. Here’s how."
    },
    {
@@ -89,8 +89,8 @@
    {
     "show": "after",
     "focus": "free",
-    "text": "Fixed. It shows rooms and prices.",
-    "vo": "[upbeat] Here’s that website, fixed. It shows rooms and prices."
+    "text": "It now shows rooms and prices.",
+    "vo": "[upbeat] Here’s that website, fixed. It now shows rooms and prices."
    },
    {
     "show": "after",
@@ -127,7 +127,7 @@
    "pill": "line",
    "hookTag": "A B&B website, before and after"
   },
-  "audience": "B&B owners"
+  "audience": "Park and B&B owners"
  },
  "published": {}
 }

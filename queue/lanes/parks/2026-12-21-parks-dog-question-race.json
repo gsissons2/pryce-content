@@ -7,22 +7,22 @@
  "experiment": {
   "breadth": "niche",
   "topic": "answer-the-dog-question",
-  "hookShape": "which-would-you-pick"
+  "hookShape": "question"
  },
  "schedule": {
   "facebook": "2026-12-21T12:00:00+11:00",
   "youtube": "2026-12-21T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Park owners: what does your website say about dogs?\n\nTwo websites for the same cabin park, at nine at night. One says phone the office, nine to five. The other says dogs welcome and takes the booking.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
+  "facebook": "Park and B&B owners: does your website say if dogs can come?\n\nTwo websites for the same cabin park, at nine at night. One says phone the office, nine to five. The other says dogs welcome and takes the booking.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
   "youtube": {
-   "title": "Park owners: is your website silent on dogs?",
-   "description": "Park owners: what does your website say about dogs?\n\nTwo websites for the same cabin park, at nine at night. One says phone the office, nine to five. The other says dogs welcome and takes the booking.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes."
+   "title": "Park and B&B owners: does your website say if dogs can come?",
+   "description": "Park and B&B owners: does your website say if dogs can come?\n\nTwo websites for the same cabin park, at nine at night. One says phone the office, nine to five. The other says dogs welcome and takes the booking.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes."
   }
  },
  "hooks": [
   {
-   "text": "No word about dogs loses bookings.",
+   "text": "Does your website mention dogs at all?",
    "score": 9,
    "picked": true
   },
@@ -40,7 +40,7 @@
    "score": 7
   },
   {
-   "text": "Does your website say whether the dog can come?",
+   "text": "No word about dogs on your website loses bookings.",
    "score": 6
   }
  ],
@@ -51,7 +51,7 @@
  ],
  "movedFrom": "2026-12-24-park-dog-question-race",
  "data": {
-  "audience": "Caravan park owners",
+  "audience": "Park and B&B owners",
   "business": "Tidewhistle Cabins",
   "before": {
    "screen": "screens/tidewhistle-before.json"
@@ -67,7 +67,7 @@
   },
   "done": {
    "left": "✕ Booked elsewhere",
-   "right": "✓ Booked direct"
+   "right": "✓ Booked with you"
   },
   "voice": {
    "oneTake": true
@@ -75,8 +75,8 @@
   "beats": [
    {
     "focus": "both",
-    "text": "No word about dogs loses bookings.",
-    "vo": "[urgent] Park owners: is your website silent on dogs? No word about dogs loses bookings.",
+    "text": "Does your website mention dogs?",
+    "vo": "[urgent] Does your website mention dogs at all?",
     "left": [
      {
       "tap": "engine",
@@ -141,7 +141,7 @@
    "right": {
     "kind": "booked",
     "title": "Booking confirmed",
-    "sub": "Dog-friendly cabin · Fri 22 to Sun 24 Jan · $380, booked direct"
+    "sub": "Dog-friendly cabin · Fri 22 to Sun 24 Jan · $380, booked with you"
    }
   },
   "lost": {

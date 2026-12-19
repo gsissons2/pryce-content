@@ -7,22 +7,22 @@
  "experiment": {
   "breadth": "niche",
   "topic": "price-on-the-page",
-  "hookShape": "test-yourself"
+  "hookShape": "question"
  },
  "schedule": {
   "facebook": "2026-12-21T18:00:00+11:00",
   "youtube": "2026-12-21T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Park owners: open your own website on your phone and look for your nightly price.\n\nOn a typical park website the price is in a download, and a guest on a phone will not open it. On the fixed website the price is on the page.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
+  "facebook": "Park and B&B owners: can a guest find the nightly price on your website?\n\nOn a typical park website the price is in a file the guest has to download, and a guest on a phone will not open it. On the fixed website the price is on the page. Look for yours tonight.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
   "youtube": {
-   "title": "Park owners: look for the nightly price on your own website",
-   "description": "Park owners: open your own website on your phone and look for your nightly price.\n\nOn a typical park website the price is in a download, and a guest on a phone will not open it. On the fixed website the price is on the page.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes."
+   "title": "Park and B&B owners: can a guest find the nightly price on your website?",
+   "description": "Park and B&B owners: can a guest find the nightly price on your website?\n\nOn a typical park website the price is in a file the guest has to download, and a guest on a phone will not open it. On the fixed website the price is on the page. Look for yours tonight.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes."
   }
  },
  "hooks": [
   {
-   "text": "Open your own website and look for your nightly price.",
+   "text": "Can a guest find the nightly price on your website?",
    "score": 8,
    "picked": true
   },
@@ -32,7 +32,7 @@
    "runnerUp": true
   },
   {
-   "text": "How long does it take to find your price?",
+   "text": "Open your own website and look for your nightly price.",
    "score": 7
   },
   {
@@ -47,7 +47,7 @@
  "alt": [],
  "data": {
   "scene": "kinetic",
-  "audience": "Caravan park owners",
+  "audience": "Park and B&B owners",
   "voice": {
    "oneTake": true
   },
@@ -57,19 +57,19 @@
   },
   "beats": [
    {
-    "text": "Look for your nightly *price*.",
-    "vo": "[direct] Park owners: open your own website and look for your nightly price."
+    "text": "Can guests find the *price* on your website?",
+    "vo": "[direct] Can guests find the price on your website?"
    },
    {
     "tag": "A typical park website",
-    "text": "The price is in a *download*.",
-    "vo": "[dry] On this one, the price is in a download.",
+    "text": "The price is in a file to *download*.",
+    "vo": "[dry] On this one, the price is in a file the guest has to download.",
     "phone": {
      "focus": "pdf"
     }
    },
    {
-    "text": "A guest will not *open* it.",
+    "text": "A guest on a phone will not *open* it.",
     "vo": "A guest on a phone will not open it."
    },
    {

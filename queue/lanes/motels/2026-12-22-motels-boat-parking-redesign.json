@@ -13,11 +13,11 @@
   "facebook": "2026-12-22T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Motel owners: your website says 'ample parking'. A guest towing a boat still has to ring and ask if it fits.\n\nSwipe to see a typical motel homepage and the redesign. The redesign says boat and trailer parking on the first photo, answers what boat owners ask, and holds the trailer bay with the room.\n\nNo boats near you? Think caravans, trailers and work utes.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
+  "facebook": "Motel owners: your website says 'ample parking'. A guest towing a boat or a trailer still has to ring and ask if it fits.\n\nSwipe to see a typical motel website and the redesign. The redesign says boat and trailer parking on the first photo, answers what boat owners ask, and holds the trailer bay with the room.\n\nNo boats near you? Think caravans, trailers and work utes.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
  },
  "hooks": [
   {
-   "text": "Your website doesn’t say if a boat fits.",
+   "text": "Your website doesn’t say if a trailer fits.",
    "score": 8,
    "picked": true
   },
@@ -35,16 +35,16 @@
    "score": 6
   },
   {
-   "text": "Say what fits in your car park, on the first photo.",
+   "text": "Say what fits in your car park, on the first photo of your website.",
    "score": 6
   }
  ],
  "alt": [
-  "Website redesign, for motel owners. Your website doesn’t say if a boat fits. This homepage only says ‘ample parking’, so guests towing a boat book elsewhere. The usual motel homepage and the redesign, angled side by side.",
-  "Up close: the usual homepage’s feature list, ‘Ample parking, close to all attractions’, next to the redesign’s ‘Boat and trailer parking on site’ on the first photo.",
-  "The usual homepage with numbered problems: ‘ample parking’ that doesn’t say if a boat fits, a heading that could be any motel, and a Book Now button with no word about the trailer.",
+  "Website redesign, for motel owners. Your website doesn’t say if a trailer fits. This website only says ‘ample parking’, so guests towing a boat or a caravan book elsewhere. The usual motel website and the redesign, angled side by side.",
+  "Up close: the usual website’s feature list, ‘Ample parking, close to all attractions’, next to the redesign’s ‘Boat and trailer parking on site’ on the first photo.",
+  "The usual website with numbered problems: ‘ample parking’ that doesn’t say if a boat fits, a heading that could be any motel, and a Book Now button with no word about the trailer.",
   "The redesign: ‘Boat and trailer parking on site’ on the first photo, trailer bays up to 12 metres, the nearest boat ramp 4 minutes away, and a queen room with a trailer bay, Fri 8 to Mon 11 Jan, 3 nights, $495, booked with one button.",
-  "A guest towing a boat looks at your homepage. Who gets the booking? Your site now, which only says ‘ample parking’: not you. Booking.com: Booking.com, which keeps about $74 of the $495 stay. Your site redesigned, which says boat trailers fit on the first photo: you.",
+  "A guest towing a boat looks at your website. What do you earn from this guest? Your website today, which only says ‘ample parking’: $0, because the guest books elsewhere. Booking.com: $421, because Booking.com keeps about $74 of the $495 stay. Your website, fixed, which says the boat fits: $495.",
   "No boats near you? Think caravans, trailers, work utes. Save this. Check your own website tonight. Does your website say what fits in your car park? Follow for one website fix a day."
  ],
  "movedFrom": "2026-12-21-reedmoor-motor-inn",
@@ -55,8 +55,8 @@
   "banner": false,
   "bannerSub": "For motel owners",
   "footLabel": "Website redesign",
-  "hook": "Your website doesn’t say if a boat fits.",
-  "hookSub": "This homepage only says ‘ample parking’, so guests towing a boat book elsewhere.",
+  "hook": "Your website doesn’t say if a trailer fits.",
+  "hookSub": "This website only says ‘ample parking’, so guests towing a boat or a caravan book elsewhere.",
   "before": {
    "screen": "screens/reedmoor-before.json",
    "title": "Ample for what?",
@@ -139,23 +139,23 @@
    "sub": true
   },
   "money": {
-   "kicker": "A guest towing a boat looks at your homepage",
-   "title": "Who gets the booking?",
+   "kicker": "A guest towing a boat looks at your website",
+   "title": "What do you earn from this guest?",
    "rows": [
     {
-     "label": "Your site, now",
-     "note": "Only says “ample parking”, so they’d have to ring and ask",
-     "value": "Not you"
+     "label": "Your website today",
+     "note": "It only says “ample parking”, so the guest books elsewhere",
+     "value": "$0"
     },
     {
      "label": "Booking.com",
-     "note": "Takes the booking and keeps about $74 of the $495",
-     "value": "Booking.com"
+     "note": "The guest books there, and Booking.com keeps about $74 of the $495",
+     "value": "$421"
     },
     {
-     "label": "Your site, redesigned",
-     "note": "Says boat trailers fit, on the first photo",
-     "value": "You",
+     "label": "Your website, fixed",
+     "note": "It says the boat fits, and the guest books with you",
+     "value": "$495",
      "good": true
     }
    ],
@@ -167,7 +167,11 @@
    "kicker": "No boats near you? Think caravans, trailers, work utes.",
    "headline": "Save this. Check your own website tonight.",
    "sub": "Does your website say what fits in your car park? Follow for one website fix a day."
-  }
+  },
+  "beforeLabel": "The usual website"
  },
- "published": {}
+ "published": {},
+ "sources": [
+  "The sum: 3 nights at $165 is $495; about 15% of $495 is $74, leaving about $421 (a typical rate, not a claim about a real motel). Commission rate: Booking.com says its standard commission is ‘at the global average of around 15 per cent’ (ABC News, 30 May 2026). Card fees apply to direct bookings and are not included."
+ ]
 }

@@ -1,0 +1,116 @@
+{
+ "id": "2026-12-27-parks-enquiry-form-two-days-chat",
+ "format": "scene-video",
+ "account": "parks",
+ "funnel": "middle",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "enquiry-form-wait",
+  "hookShape": "before/after"
+ },
+ "schedule": {
+  "facebook": "2026-12-27T12:00:00+11:00",
+  "youtube": "2026-12-27T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Park and B&B owners: how long does a guest wait for a reply from your website's enquiry form?\n\nA guest fills in the form on Friday night. The reply comes on Sunday. By then they have booked somewhere else. Let guests book on your own website, at any hour.\n\nFree website check: prycedigital.com/audit\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
+  "youtube": {
+   "title": "Park and B&B owners: your enquiry form answers two days late",
+   "description": "Park and B&B owners: how long does a guest wait for a reply from your website's enquiry form?\n\nA guest fills in the form on Friday night. The reply comes on Sunday. By then they have booked somewhere else. Let guests book on your own website, at any hour.\n\nFree website check: prycedigital.com/audit"
+  }
+ },
+ "hooks": [
+  {
+   "text": "A guest fills in your enquiry form. Your reply comes two days later.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "How long does a guest wait for a reply from your enquiry form?",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "‘We couldn’t wait. We booked another place.’",
+   "score": 7
+  },
+  {
+   "text": "Stop making guests send an enquiry. Let them book.",
+   "score": 7
+  },
+  {
+   "text": "Your website can take the booking while you are busy.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "sources": [
+  "A made-up text thread showing a slow enquiry-form reply; the two-day wait matches the ‘Reply: 24 to 48 hours’ line on the example website (screens/thistlewick-before.json). No commission figures."
+ ],
+ "movedFrom": "2026-12-27-cottage-text-78-chat",
+ "data": {
+  "audience": "Park and B&B owners",
+  "scene": "chat",
+  "business": "Tanglefern Cottages",
+  "voice": {
+   "oneTake": true
+  },
+  "chat": {
+   "name": "Tanglefern Cottages",
+   "sub": "A guest texts the owner"
+  },
+  "beats": [
+   {
+    "text": "A guest fills in your enquiry form.",
+    "vo": "[dry] A guest fills in your website's enquiry form.",
+    "msgs": [
+     {
+      "time": "Fri 7:10 pm"
+     },
+     {
+      "from": "me",
+      "text": "Hi, I filled in the enquiry form on your website for 8 to 10 Jan. Is the cottage still available?"
+     },
+     {
+      "seen": "Delivered"
+     }
+    ]
+   },
+   {
+    "text": "Your reply comes two days later.",
+    "vo": "[flat] Your reply comes two days later.",
+    "msgs": [
+     {
+      "time": "Sun 11:52 am"
+     },
+     {
+      "from": "them",
+      "text": "Sorry for the slow reply! Yes, it is available. Would you like to book?"
+     }
+    ]
+   },
+   {
+    "text": "They have already booked elsewhere.",
+    "vo": "[dry] By then, they have already booked elsewhere.",
+    "msgs": [
+     {
+      "from": "me",
+      "text": "Thanks, but we couldn’t wait. We booked another place on Saturday."
+     }
+    ]
+   },
+   {
+    "text": "",
+    "vo": "[warm] Let guests book on your website instead. Free website check: pryce digital dot com, slash audit."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Let guests book on your website",
+   "headline": "prycedigital.com/audit",
+   "sub": "A free website check tells you what to fix first, in plain English."
+  }
+ },
+ "published": {}
+}

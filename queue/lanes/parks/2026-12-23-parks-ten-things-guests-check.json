@@ -13,7 +13,7 @@
   "facebook": "2026-12-23T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Caravan park owners: 10 things guests check on a park website.\n\nBefore they scroll: a nightly price, what you are, what is free, one Book button, a number that rings.\n\nBefore they book: are dogs allowed?, powered or unpowered, how big a van fits, what is in a cabin, office hours.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness"
+  "facebook": "Caravan park owners: 10 things guests check on a park website.\n\nBefore they scroll: a nightly price, what you are, what is available, one Book button, a number that rings.\n\nBefore they book: are dogs allowed?, powered or unpowered, how big a van fits, what is in a cabin, office hours.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness"
  },
  "hooks": [
   {
@@ -41,7 +41,7 @@
  ],
  "alt": [
   "For caravan park owners. 10 things guests check on a park website. Small phones show example websites for a caravan park, cabins, a holiday park and a glamping site.",
-  "Before they scroll. 1, A nightly price: Put it on the page, not in a download. 2, What you are: Caravan park, cabins or both, and the town. 3, What is free: Say if you still have sites for the holidays. 4, One Book button: It should take the booking on your own website. 5, A number that rings: One press on a phone starts the call.",
+  "Before they scroll. 1, A nightly price: Put it on the page, not in a download. 2, What you are: Caravan park, cabins or both, and the town. 3, What is available: Say if you still have sites for the holidays. 4, One Book button: It should take the booking on your own website. 5, A number that rings: One press on a phone starts the call.",
   "Before they book. 6, Are dogs allowed?: Say yes or no, and which cabins. 7, Powered or unpowered: List each site type with its own price. 8, How big a van fits: Give the site length in metres. 9, What is in a cabin: Linen, kitchen, bathroom: say what is included. 10, Office hours: Say when someone answers the phone.",
   "Save this. Check your own website tonight. Follow for more plain park website fixes."
  ],
@@ -83,7 +83,7 @@
       }
      },
      {
-      "name": "What is free",
+      "name": "What is available",
       "why": "Say if you still have sites for the holidays.",
       "visual": {
        "screen": "kelpwater-after",

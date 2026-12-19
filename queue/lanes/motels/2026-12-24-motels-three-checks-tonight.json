@@ -14,15 +14,15 @@
   "youtube": "2026-12-24T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Motel owners: test your own website tonight with 3 checks, on your phone.\n\n1. Can you find your room price?\n2. Does your phone number ring when you press it?\n3. Try to book one of your own rooms, the way a guest would.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
+  "facebook": "Motel owners: test your own website this week with 3 checks, on your phone.\n\n1. Can you find your room price?\n2. Does your phone number ring when you press it?\n3. Try to book one of your own rooms, the way a guest would.\n\nSave this and run the three checks before New Year. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
   "youtube": {
-   "title": "Motel owners: 3 checks to run on your own website tonight",
-   "description": "Motel owners: test your own website tonight with 3 checks, on your phone.\n\n1. Can you find your room price?\n2. Does your phone number ring when you press it?\n3. Try to book one of your own rooms, the way a guest would.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes."
+   "title": "Motel owners: test your own website this week with 3 checks",
+   "description": "Motel owners: test your own website this week with 3 checks, on your phone.\n\n1. Can you find your room price?\n2. Does your phone number ring when you press it?\n3. Try to book one of your own rooms, the way a guest would.\n\nSave this and run the three checks before New Year. Follow Motel Website Fixes for more plain website fixes."
   }
  },
  "hooks": [
   {
-   "text": "Test your own website tonight with 3 checks.",
+   "text": "Test your own website this week with 3 checks.",
    "score": 8,
    "picked": true
   },
@@ -53,17 +53,17 @@
    "oneTake": true
   },
   "lock": {
-   "date": "Thursday 24 December"
+   "date": "Sunday 27 December"
   },
   "beats": [
    {
     "time": "8:40",
-    "text": "Test your own website tonight.",
-    "vo": "[calm] Motel owners: test your own website tonight. Three checks, on your phone.",
+    "text": "Test your own website this week.",
+    "vo": "[calm] Motel owners: test your own website this week. Three checks, on your phone.",
     "notes": [
      {
       "app": "Calendar",
-      "title": "Tonight: check your own website",
+      "title": "This week: check your own website",
       "body": "Open your website on your phone and try 3 things a guest would.",
       "ago": "now"
      }
@@ -98,14 +98,14 @@
    {
     "time": "8:43",
     "text": "",
-    "vo": "[warm] Save this, and run the three checks tonight."
+    "vo": "[warm] Save this, and run the three checks before New Year."
    }
   ],
   "cta": {
    "mode": "save",
    "kicker": "Worth keeping",
    "headline": "Save this.",
-   "sub": "Run the three checks on your own website tonight."
+   "sub": "Run the three checks on your own website before New Year."
   }
  },
  "published": {}

@@ -7,22 +7,22 @@
  "experiment": {
   "breadth": "niche",
   "topic": "first-screen",
-  "hookShape": "list"
+  "hookShape": "question"
  },
  "schedule": {
   "facebook": "2026-12-22T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Caravan park owners: how to keep visitors on your website. Three changes to the first screen.\n\n1. Say what you are first: what, where, and how much a night. Not 'Welcome to'.\n2. Give one next step: one clear Book button.\n3. Stop the page jumping. Pop-up boxes that shove the words down make people leave.\n\nThen check it on your phone, not your computer.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness"
+  "facebook": "Park and B&B owners: do people leave your website without booking a night? Three changes to the top of your website keep them there.\n\n1. Say what you are and where: caravan park, cabins or B&B, the town and the price a night. Not 'Welcome to'.\n2. Give one next step: one clear Book button.\n3. Remove pop-up boxes. A box that covers the page before people can read it makes them leave.\n\nThen check it on your phone, not your computer.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness"
  },
  "hooks": [
   {
-   "text": "How to keep visitors on your website.",
+   "text": "Do people leave your website without booking a night?",
    "score": 8,
    "picked": true
   },
   {
-   "text": "3 changes to the first screen of your park website.",
+   "text": "3 changes to the top of your park or B&B website.",
    "score": 8,
    "runnerUp": true
   },
@@ -31,7 +31,7 @@
    "score": 7
   },
   {
-   "text": "Can a stranger tell what you offer in one look?",
+   "text": "Can a stranger tell what you are in one look?",
    "score": 7
   },
   {
@@ -40,9 +40,9 @@
   }
  ],
  "alt": [
-  "For caravan park owners. People who leave don’t book. How to keep visitors on your website: 3 changes to the first screen of your website.",
-  "Three changes. 1, say what you do first: what you do, where and how much, not ‘Welcome to’. 2, give one next step: one clear button, Book now, or Call. 3, stop the page jumping: pop-up boxes that shove the words down the screen make people leave.",
-  "Then check it, on your phone, not your computer. One look: can you tell what you sell? One button: is there one obvious button to press? No jumps: does anything move or pop up before you can read?",
+  "For park and B&B owners. Do people leave your website without booking a night? 3 changes to the top of your website that keep them there.",
+  "Three changes. 1, say what you are and where: caravan park, cabins or B&B, the town and the price a night, not ‘Welcome to’. 2, give one next step: one clear button, Book now, or Call. 3, remove pop-up boxes: a box that covers the page before people can read it makes them leave.",
+  "Then check it, on your phone, not your computer. One look: can you tell what you are and where? One button: is there one obvious button to press? No pop-ups: does a box cover the page before you can read it?",
   "Try it tonight. Save this. Check your own website tonight. Follow Park and B&B Website Fixes for one website fix a day."
  ],
  "sources": [
@@ -50,13 +50,13 @@
  ],
  "movedFrom": "2026-12-26-how-to-keep-visitors",
  "data": {
-  "audience": "Caravan park owners",
-  "hook": "How to keep visitors on your website.",
+  "audience": "Park and B&B owners",
+  "hook": "Do people leave your website without booking a night?",
   "footer": "Save this. Check yours tonight.",
-  "coverKicker": "People who leave don’t book",
+  "coverKicker": "For your park or B&B website",
   "coverStat": {
    "value": "3",
-   "label": "changes to the first screen of your website."
+   "label": "changes to the top of your website that keep them there."
   },
   "cover": {
    "layout": "number",
@@ -65,24 +65,24 @@
   "slides": [
    {
     "type": "list",
-    "kicker": "So they book, not leave",
+    "kicker": "So people stay and book",
     "title": "Three changes.",
     "size": 84,
     "items": [
      {
-      "title": "Say what you do first",
-      "body": "What you do, where, and how much. Not “Welcome to”."
+      "title": "Say what you are and where",
+      "body": "Caravan park, cabins or B&B, the town and the price a night. Not “Welcome to”."
      },
      {
       "title": "Give one next step",
       "body": "One clear button: Book now, or Call."
      },
      {
-      "title": "Stop the page jumping",
-      "body": "Pop-up boxes that shove the words down the screen make people leave."
+      "title": "Remove pop-up boxes",
+      "body": "A box that covers the page before people can read it makes them leave."
      }
     ],
-    "foot": "Changes to the first screen"
+    "foot": "Changes to the top of your website"
    },
    {
     "type": "list",
@@ -92,15 +92,15 @@
     "items": [
      {
       "title": "One look",
-      "body": "Can you tell what you offer?"
+      "body": "Can you tell what you are and where?"
      },
      {
       "title": "One button",
       "body": "Is there one obvious button to press?"
      },
      {
-      "title": "No jumps",
-      "body": "Does anything move or pop up before you can read?"
+      "title": "No pop-ups",
+      "body": "Does a box cover the page before you can read it?"
      }
     ],
     "foot": "On your phone, not your computer"

@@ -7,22 +7,22 @@
  "experiment": {
   "breadth": "niche",
   "topic": "price-on-the-page",
-  "hookShape": "number"
+  "hookShape": "question"
  },
  "schedule": {
   "facebook": "2026-12-29T12:00:00+11:00",
   "youtube": "2026-12-29T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Park owners: how many steps before a guest sees your price?\n\nOn a typical park website the dates go in first, then a search, then a cabin type, and there is still no price. On the fixed website the price shows first and one step books it.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
+  "facebook": "Park and B&B owners: does your website show the price straight away?\n\nOn a typical park website the guest types in dates first, then searches, then picks a cabin type, and there is still no price. On the fixed website the price shows first and one step books it. Count the steps on yours.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
   "youtube": {
-   "title": "Park owners: how many steps before a guest sees your price?",
-   "description": "Park owners: how many steps before a guest sees your price?\n\nOn a typical park website the dates go in first, then a search, then a cabin type, and there is still no price. On the fixed website the price shows first and one step books it.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes."
+   "title": "Park and B&B owners: does your website show the price straight away?",
+   "description": "Park and B&B owners: does your website show the price straight away?\n\nOn a typical park website the guest types in dates first, then searches, then picks a cabin type, and there is still no price. On the fixed website the price shows first and one step books it. Count the steps on yours.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes."
   }
  },
  "hooks": [
   {
-   "text": "How many steps before a guest sees your price?",
+   "text": "Does your website show the price straight away?",
    "score": 9,
    "picked": true
   },
@@ -32,7 +32,7 @@
    "runnerUp": true
   },
   {
-   "text": "Count the steps to a price on your own website.",
+   "text": "How many steps before a guest sees your price?",
    "score": 8
   },
   {
@@ -47,7 +47,7 @@
  "alt": [],
  "data": {
   "mode": "walk",
-  "audience": "Caravan park owners",
+  "audience": "Park and B&B owners",
   "business": "Marramlea Holiday Park",
   "before": {
    "screen": "screens/marramlea-before.json"
@@ -70,8 +70,8 @@
   "beats": [
    {
     "focus": "both",
-    "text": "How many steps before your price?",
-    "vo": "[curious] Park owners: how many steps before a guest sees your price?",
+    "text": "Does your website show the price?",
+    "vo": "[curious] Does your website show the price straight away?",
     "left": [
      {
       "type": [
@@ -86,8 +86,8 @@
    },
    {
     "focus": "left-big",
-    "text": "The dates go in first.",
-    "vo": "[brisk] Here the dates go in first, then a search.",
+    "text": "Here the guest types dates first.",
+    "vo": "[brisk] Here the guest types in dates first, then presses search.",
     "left": [
      {
       "tap": "engine-button",
@@ -101,8 +101,8 @@
    },
    {
     "focus": "left-big",
-    "text": "3 steps in. Still no price.",
-    "vo": "[dry] Three steps in, and still no price.",
+    "text": "3 steps later, there’s no price.",
+    "vo": "[dry] Three steps later, there's still no price.",
     "left": [
      {
       "lost": true,
@@ -112,8 +112,8 @@
    },
    {
     "focus": "right-big",
-    "text": "The price shows first.",
-    "vo": "[upbeat] On the fixed website, the price shows first. One step books it.",
+    "text": "This website shows the price first.",
+    "vo": "[upbeat] This website is fixed. It shows the price first, and one step books it.",
     "right": [
      {
       "tap": "book",

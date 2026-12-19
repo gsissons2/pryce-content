@@ -7,32 +7,32 @@
  "experiment": {
   "breadth": "niche",
   "topic": "call-button-up-top",
-  "hookShape": "number"
+  "hookShape": "question"
  },
  "schedule": {
   "facebook": "2026-12-25T18:00:00+11:00",
   "youtube": "2026-12-25T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Electricians: count the taps before a customer can reach you.\n\nOn a website with a quote form it is name, email, phone, then send: four taps, and nobody has rung back yet. On a website with a call button, one tap rings the electrician.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
+  "facebook": "Tradies: does one press on your website ring you?\n\nOn a website with a quote form it is name, email, phone, then send: four steps, and nobody has rung back yet. On a website with a call button, one press rings the electrician. Count the steps on yours.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
   "youtube": {
-   "title": "Electricians: count the taps before a customer can reach you",
-   "description": "Electricians: count the taps before a customer can reach you.\n\nOn a website with a quote form it is name, email, phone, then send: four taps, and nobody has rung back yet. On a website with a call button, one tap rings the electrician.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes."
+   "title": "Tradies: does one press on your website ring you?",
+   "description": "Tradies: does one press on your website ring you?\n\nOn a website with a quote form it is name, email, phone, then send: four steps, and nobody has rung back yet. On a website with a call button, one press rings the electrician. Count the steps on yours.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes."
   }
  },
  "hooks": [
   {
-   "text": "Count the taps before a customer can reach you.",
+   "text": "Does one press on your website ring you?",
    "score": 9,
    "picked": true
   },
   {
-   "text": "4 taps, and nobody has rung them back.",
+   "text": "4 steps, and nobody has rung them back.",
    "score": 8,
    "runnerUp": true
   },
   {
-   "text": "How many taps does your website take?",
+   "text": "How many steps does it take to reach you on your website?",
    "score": 8
   },
   {
@@ -40,14 +40,14 @@
    "score": 7
   },
   {
-   "text": "One tap can ring your phone.",
+   "text": "One press can ring your phone.",
    "score": 6
   }
  ],
  "alt": [],
  "data": {
   "mode": "walk",
-  "audience": "Electricians",
+  "audience": "Tradies",
   "business": "Coppervane Electrical",
   "before": {
    "screen": "screens/coppervane-before.json"
@@ -70,8 +70,8 @@
   "beats": [
    {
     "focus": "both",
-    "text": "Count the taps to reach you.",
-    "vo": "[curious] Electricians: count the taps it takes a customer to reach you.",
+    "text": "Does one press ring you?",
+    "vo": "[curious] Tradies: does one press on your website ring you?",
     "left": [
      {
       "type": [
@@ -87,8 +87,8 @@
    },
    {
     "focus": "left-big",
-    "text": "A quote form, then send.",
-    "vo": "[brisk] Here it is a quote form: name, email, phone, then send.",
+    "text": "This website has a quote form.",
+    "vo": "[brisk] This website has a quote form: name, email, phone, then send.",
     "left": [
      {
       "tap": "form",
@@ -102,8 +102,8 @@
    },
    {
     "focus": "left-big",
-    "text": "4 taps. Nobody has rung back.",
-    "vo": "[dry] Four taps, and nobody has rung back yet.",
+    "text": "4 steps, and nobody rings back.",
+    "vo": "[dry] Four steps, and nobody rings back.",
     "left": [
      {
       "lost": true,
@@ -113,8 +113,8 @@
    },
    {
     "focus": "right-big",
-    "text": "One tap rings the electrician.",
-    "vo": "[upbeat] Here, one tap rings the electrician.",
+    "text": "One press rings the electrician.",
+    "vo": "[upbeat] On this website, one press rings the electrician.",
     "right": [
      {
       "tap": "call",
@@ -129,7 +129,7 @@
    {
     "focus": "end",
     "text": "Save this.",
-    "vo": "[warm] Save this, and count the taps on your own website."
+    "vo": "[warm] Save this, and count the steps to reach you on your own website."
    }
   ],
   "sheets": {
@@ -142,19 +142,20 @@
    "right": {
     "kind": "booked",
     "title": "Calling Coppervane Electrical",
-    "sub": "0491 570 156 · one tap from the first screen"
+    "sub": "0491 570 156 · one press from the top of the website"
    }
   },
   "lost": {
    "title": "Rang another electrician",
-   "sub": "4 taps · still waiting for a call back"
+   "sub": "4 steps · still waiting for a call back"
   },
   "cta": {
    "mode": "save",
    "kicker": "Worth keeping",
    "headline": "Save this.",
-   "sub": "Count the taps to reach you on your own website."
-  }
+   "sub": "Count the steps to reach you on your own website."
+  },
+  "counterLabel": "steps"
  },
  "published": {}
 }

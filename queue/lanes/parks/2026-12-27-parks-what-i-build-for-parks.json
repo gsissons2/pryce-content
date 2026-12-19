@@ -7,27 +7,27 @@
  "experiment": {
   "breadth": "niche",
   "topic": "what-pryce-builds",
-  "hookShape": "list"
+  "hookShape": "before/after"
  },
  "schedule": {
   "facebook": "2026-12-27T18:00:00+11:00",
   "youtube": "2026-12-27T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Cabin park owners: Pryce Digital is a one-person web design studio in Melbourne that builds websites for parks, cabins and B&Bs.\n\nEvery first screen gets three things: the answer guests ask for most, the price for their dates, and one button that books it, day or night.\n\nTo start, get a free website check. I open your website on a phone and tell you what to fix first, in plain English.\n\nFree website check: prycedigital.com/audit\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
+  "facebook": "Park and B&B owners: is your website like this?\n\nA typical cabin park website shows no price and never says if the dog can come, so guests have to ring and ask. The rebuilt one answers the question, shows the price for their dates, and takes the booking.\n\nI rebuild websites for small accommodation businesses and trades. Pryce Digital is a one-person web design studio in Melbourne.\n\nStart with a free check: prycedigital.com/audit\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
   "youtube": {
-   "title": "Cabin park owners: what Pryce Digital builds for parks",
-   "description": "Cabin park owners: Pryce Digital is a one-person web design studio in Melbourne that builds websites for parks, cabins and B&Bs.\n\nEvery first screen gets three things: the answer guests ask for most, the price for their dates, and one button that books it, day or night.\n\nTo start, get a free website check. I open your website on a phone and tell you what to fix first, in plain English.\n\nFree website check: prycedigital.com/audit"
+   "title": "Park and B&B owners: is your website like this?",
+   "description": "Park and B&B owners: is your website like this?\n\nA typical cabin park website shows no price and never says if the dog can come, so guests have to ring and ask. The rebuilt one answers the question, shows the price for their dates, and takes the booking.\n\nI rebuild websites for small accommodation businesses and trades. Pryce Digital is a one-person web design studio in Melbourne.\n\nStart with a free check: prycedigital.com/audit"
   }
  },
  "hooks": [
   {
-   "text": "What I build for parks.",
+   "text": "Is your park or B&B website like this?",
    "score": 8,
    "picked": true
   },
   {
-   "text": "3 things on the first screen of every park website I build",
+   "text": "3 things at the top of every park website I build",
    "score": 8,
    "runnerUp": true
   },
@@ -47,55 +47,61 @@
  "alt": [],
  "data": {
   "scene": "kinetic",
-  "audience": "Cabin park owners",
+  "audience": "Park and B&B owners",
   "voice": {
    "oneTake": true
   },
   "phone": {
-   "screen": "tidewhistle-after",
+   "screen": "tidewhistle-before",
    "side": "right"
   },
   "beats": [
    {
-    "text": "What I build for *parks*.",
-    "vo": "[direct] Cabin park owners: Pryce Digital builds park websites. Here is what I build for parks."
+    "text": "Is your website like *this*?",
+    "vo": "[direct] Is your website like this one?",
+    "phone": {
+     "focus": "hero"
+    }
    },
    {
-    "tag": "1",
-    "text": "The answer guests *ask* for.",
-    "vo": "One. The answer guests ask for most.",
+    "tag": "A typical cabin park website",
+    "bg": "amber",
+    "text": "It has no price, and no word about *dogs*.",
+    "vo": "[dry] It shows no price, and has no word about dogs.",
     "phone": {
+     "focus": "engine"
+    }
+   },
+   {
+    "tag": "The same website, rebuilt",
+    "bg": "blue",
+    "text": "It answers the question and shows the *price*.",
+    "vo": "[upbeat] Rebuilt, it answers the dog question and shows the price.",
+    "phone": {
+     "screen": "tidewhistle-after",
      "focus": "dogs"
     }
    },
    {
-    "tag": "2",
-    "bg": "blue",
-    "text": "The price for their *dates*.",
-    "vo": "Two. The price for their dates.",
-    "phone": {
-     "focus": "booking"
-    }
-   },
-   {
-    "tag": "3",
+    "tag": "Pryce Digital",
     "bg": "ink",
-    "text": "One button that *books* it.",
-    "vo": "Three. One button that books it, day or night.",
+    "text": "I rebuild websites for small accommodation businesses and *trades*.",
+    "vo": "At Pryce Digital, I rebuild websites for small accommodation businesses and trades.",
     "phone": {
-     "focus": "booking"
+     "screen": "tidewhistle-after",
+     "focus": "dogs"
     }
    },
    {
     "text": "",
-    "vo": "[warm] Start with a free website check: pryce digital dot com, slash audit."
+    "vo": "[warm] Start with a free check: pryce digital dot com, slash audit."
    }
   ],
   "cta": {
    "mode": "save",
-   "kicker": "To start: a free website check",
+   "kicker": "Pryce Digital",
    "headline": "prycedigital.com/audit",
-   "sub": "I open your website on a phone and tell you what to fix first."
+   "sub": "Start with a free check of your website."
   }
  },
  "published": {}

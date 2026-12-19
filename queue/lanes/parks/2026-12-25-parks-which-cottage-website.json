@@ -14,10 +14,10 @@
   "youtube": "2026-12-25T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Cottage owners: same cottages, two websites. Which would you book?\n\nWebsite one says 'welcome to luxury cottage accommodation'. Website two says three rainforest cottages, each for two, from $260 a night. The second one answers what a guest asks first.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
+  "facebook": "Park and B&B owners: same cottages, two websites. Which would you book?\n\nWebsite one says 'welcome to luxury cottage accommodation'. Website two says three rainforest cottages, each for two, from $260 a night. The second one answers what a guest asks first.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
   "youtube": {
-   "title": "Cottage owners: same cottages, two websites. Which would you book?",
-   "description": "Cottage owners: same cottages, two websites. Which would you book?\n\nWebsite one says 'welcome to luxury cottage accommodation'. Website two says three rainforest cottages, each for two, from $260 a night. The second one answers what a guest asks first.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes."
+   "title": "Park and B&B owners: same cottages, two websites. Which would you book?",
+   "description": "Park and B&B owners: same cottages, two websites. Which would you book?\n\nWebsite one says 'welcome to luxury cottage accommodation'. Website two says three rainforest cottages, each for two, from $260 a night. The second one answers what a guest asks first.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes."
   }
  },
  "hooks": [
@@ -47,7 +47,7 @@
  "alt": [],
  "data": {
   "scene": "kinetic",
-  "audience": "Cottage owners",
+  "audience": "Park and B&B owners",
   "voice": {
    "oneTake": true
   },
@@ -58,7 +58,7 @@
   "beats": [
    {
     "text": "Which would you *book*?",
-    "vo": "[curious] Cottage owners: same cottages, two websites. Which would you book?"
+    "vo": "[curious] Park and B&B owners: same cottages, two websites. Which would you book?"
    },
    {
     "tag": "Website one",

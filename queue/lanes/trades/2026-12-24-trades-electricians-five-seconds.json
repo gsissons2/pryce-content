@@ -14,10 +14,10 @@
   "youtube": "2026-12-24T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Electricians: we timed 137 electricians' websites in Google's lab test. The typical one took 5.6 seconds to open on a phone.\n\nA customer with no power won't wait. They ring the next electrician. Time yours tonight: wifi off, open your website, count.\n\nFree website check: prycedigital.com/audit\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
+  "facebook": "Tradies: we timed 137 electricians' websites with Google's lab test, which opens each website the way a phone on mobile data would. The typical one took 5.6 seconds to open.\n\nA customer with no power won't wait. They ring the next electrician. Time yours tonight: wifi off, open your website, count.\n\nFree website check: prycedigital.com/audit\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
   "youtube": {
-   "title": "Electricians: a typical electrician's website takes 5.6 seconds",
-   "description": "Electricians: we timed 137 electricians' websites in Google's lab test. The typical one took 5.6 seconds to open on a phone.\n\nA customer with no power won't wait. They ring the next electrician. Time yours tonight: wifi off, open your website, count.\n\nFree website check: prycedigital.com/audit"
+   "title": "Tradies: a typical electrician's website takes 5.6 seconds",
+   "description": "Tradies: we timed 137 electricians' websites with Google's lab test, which opens each website the way a phone on mobile data would. The typical one took 5.6 seconds to open.\n\nA customer with no power won't wait. They ring the next electrician. Time yours tonight: wifi off, open your website, count.\n\nFree website check: prycedigital.com/audit"
   }
  },
  "hooks": [
@@ -50,7 +50,7 @@
  ],
  "data": {
   "scene": "kinetic",
-  "audience": "Electricians",
+  "audience": "Tradies",
   "voice": {
    "oneTake": true
   },
@@ -64,7 +64,7 @@
     "tag": "We timed 137 electricians’ websites",
     "bg": "amber",
     "text": "Is yours this *slow*?",
-    "vo": "[curious] Electricians: we timed a hundred and thirty-seven electricians' websites. Is yours this slow?"
+    "vo": "[curious] Tradies: we timed a hundred and thirty-seven electricians' websites. Is yours this slow?"
    },
    {
     "bg": "ink",

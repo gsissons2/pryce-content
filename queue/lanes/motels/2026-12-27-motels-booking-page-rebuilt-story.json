@@ -7,22 +7,22 @@
  "experiment": {
   "breadth": "niche",
   "topic": "booking-steps",
-  "hookShape": "how-it-is-made"
+  "hookShape": "question"
  },
  "schedule": {
   "facebook": "2026-12-27T12:00:00+11:00",
   "youtube": "2026-12-27T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Motel owners: here is how a motel booking page gets rebuilt.\n\nThe usual one starts with six steps and shows no price on the first. The rebuilt one puts the room and the price first on one card, and one button books it with the dates kept.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
+  "facebook": "Motel owners: does booking a room on your website take six steps?\n\nOn a typical motel website it takes six steps, and the first one shows no price. On the rebuilt website the room and the price come first, and one button books the room. Count the steps on yours.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
   "youtube": {
-   "title": "Motel owners: how a motel booking page gets rebuilt",
-   "description": "Motel owners: here is how a motel booking page gets rebuilt.\n\nThe usual one starts with six steps and shows no price on the first. The rebuilt one puts the room and the price first on one card, and one button books it with the dates kept.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes."
+   "title": "Motel owners: does booking a room on your website take six steps?",
+   "description": "Motel owners: does booking a room on your website take six steps?\n\nOn a typical motel website it takes six steps, and the first one shows no price. On the rebuilt website the room and the price come first, and one button books the room. Count the steps on yours.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes."
   }
  },
  "hooks": [
   {
-   "text": "How I rebuild a motel booking page.",
+   "text": "Does booking a room on your website take six steps?",
    "score": 8,
    "picked": true
   },
@@ -40,7 +40,7 @@
    "score": 7
   },
   {
-   "text": "A booking page can fit on one card.",
+   "text": "A room can be booked with one button.",
    "score": 6
   }
  ],
@@ -64,28 +64,28 @@
   "beats": [
    {
     "show": "hook",
-    "text": "How I rebuild a booking page.",
-    "vo": "[direct] Motel owners: here is how I rebuild a motel booking page."
+    "text": "Does booking take six steps?",
+    "vo": "[direct] Does booking on your website take six steps?"
    },
    {
     "show": "before",
     "focus": "steps",
     "tags": "Six steps before a booking",
-    "text": "It starts with six steps.",
-    "vo": "[dry] It starts with six steps, and no price on the first one."
+    "text": "This website takes six steps.",
+    "vo": "[dry] On this website it takes six steps, and the first one shows no price."
    },
    {
     "show": "after",
     "focus": "booking",
     "text": "The room and price come first.",
-    "vo": "[upbeat] The room and price come first, on one card."
+    "vo": "[upbeat] On the rebuilt website, the room and the price come first."
    },
    {
     "show": "after",
     "focus": "booking",
     "tap": "book",
-    "text": "One button books it.",
-    "vo": "Then one button books it, with the dates kept."
+    "text": "One button books the room.",
+    "vo": "Then one button books the room."
    },
    {
     "show": "end",
@@ -99,11 +99,11 @@
   },
   "cover": {
    "bg": "blue",
-   "text": "How a motel booking page gets rebuilt"
+   "text": "Does booking a room on your website take six steps?"
   },
   "transition": "swipe",
   "look": {
-   "before": "A typical motel booking page",
+   "before": "A typical motel website",
    "after": "The same website, rebuilt",
    "bar": "none",
    "barText": "Before / after",

@@ -14,10 +14,10 @@
   "youtube": "2026-12-21T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Roofers: same roofer, two websites. Which one would you ring?\n\nWebsite one says 'servicing all areas'. Website two names the towns, with a call button under them. Customers ring the one that names their town.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
+  "facebook": "Tradies: same roofer, two websites. Which one would you ring?\n\nWebsite one says 'servicing all areas'. Website two names the towns, with a call button under them. Customers ring the one that names their town.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
   "youtube": {
-   "title": "Roofers: same roofer, two websites. Which would you ring?",
-   "description": "Roofers: same roofer, two websites. Which one would you ring?\n\nWebsite one says 'servicing all areas'. Website two names the towns, with a call button under them. Customers ring the one that names their town.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes."
+   "title": "Tradies: same roofer, two websites. Which would you ring?",
+   "description": "Tradies: same roofer, two websites. Which one would you ring?\n\nWebsite one says 'servicing all areas'. Website two names the towns, with a call button under them. Customers ring the one that names their town.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes."
   }
  },
  "hooks": [
@@ -47,7 +47,7 @@
  "alt": [],
  "data": {
   "scene": "kinetic",
-  "audience": "Roofers",
+  "audience": "Tradies",
   "voice": {
    "oneTake": true
   },
@@ -58,7 +58,7 @@
   "beats": [
    {
     "text": "Which one would you *ring*?",
-    "vo": "[curious] Roofers: same roofer, two websites. Which one would you ring?"
+    "vo": "[curious] Tradies: same roofer, two websites. Which one would you ring?"
    },
    {
     "tag": "Website one",

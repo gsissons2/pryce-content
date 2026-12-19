@@ -13,16 +13,16 @@
   "facebook": "2026-12-29T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Motel owners: 6 things I put on every motel website. Pryce Digital is a one-person web design studio in Melbourne that builds websites for motels.\n\nThe first screen: the town and the room, one nightly price, one Book button.\n\nUnder it: every room, priced, the usual questions, a number that rings.\n\nTo start, get a free website check. I open your website on a phone and tell you what to fix first, in plain English.\n\nFree website check: prycedigital.com/audit\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
+  "facebook": "Motel owners: 6 things your motel website may be missing.\n\nAt the top of your website: the town and the room, one nightly price, one Book button.\n\nUnder it: every room, priced, the usual questions, a number that rings.\n\nI rebuild websites for small accommodation businesses and trades. Pryce Digital is a one-person web design studio in Melbourne.\n\nStart with a free check: prycedigital.com/audit\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
  },
  "hooks": [
   {
-   "text": "6 things I put on every motel website",
+   "text": "6 things your motel website may be missing",
    "score": 8,
    "picked": true
   },
   {
-   "text": "What a rebuilt motel website has on its first screen",
+   "text": "What a rebuilt motel website has at the top",
    "score": 8,
    "runnerUp": true
   },
@@ -40,27 +40,27 @@
   }
  ],
  "alt": [
-  "For motel owners. 6 things I put on every motel website. Small phones show example websites for three motels.",
-  "The first screen. 1, The town and the room: A stranger knows where you are and what you have. 2, One nightly price: Shown before anyone has to tap. 3, One Book button: It books the room on your own website.",
+  "For motel owners. 6 things your motel website may be missing. Small phones show example websites for three motels.",
+  "At the top of your website. 1, The town and the room: A stranger knows where you are and what you have. 2, One nightly price: Shown before anyone has to tap. 3, One Book button: It books the room on your own website.",
   "Under it. 4, Every room, priced: Each room with a photo and a price. 5, The usual questions: Parking, check-in and pets, in plain words. 6, A number that rings: One press on a phone starts the call.",
-  "Free website check. I open your website on a phone and tell you what to fix first, in plain English. prycedigital.com/audit"
+  "Start with a free check. I rebuild websites for small accommodation businesses and trades. prycedigital.com/audit"
  ],
  "data": {
   "audience": "Motel owners",
-  "hook": "6 things I put on every motel website",
+  "hook": "6 things your motel website may be missing",
   "footer": "Pryce Digital · websites for motels",
   "cover": {
    "bg": "ink",
    "screens": [
+    "thornquill-before",
     "thornquill-after",
     "wattlecreek-after",
-    "reedmoor-after",
-    "wattlecreek-after-ausday"
+    "reedmoor-after"
    ]
   },
   "groups": [
    {
-    "title": "The first screen",
+    "title": "At the top of your website",
     "items": [
      {
       "name": "The town and the room",
@@ -126,10 +126,10 @@
    }
   ],
   "cta": {
-   "kicker": "How to start",
-   "headline": "Free website check.",
-   "sub": "I open your website on a phone and tell you what to fix first, in plain English.",
-   "label": "Free website check",
+   "kicker": "Pryce Digital",
+   "headline": "Start with a free check.",
+   "sub": "I rebuild websites for small accommodation businesses and trades.",
+   "label": "Free check of your website",
    "url": "prycedigital.com/audit"
   }
  },

@@ -14,10 +14,10 @@
   "youtube": "2026-12-21T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Motel owners: count the taps on your own website before a guest sees a room price.\n\nOn a typical motel website the guest picks dates, then a room, then a rate, and still has no price. On the fixed website the price is on the first screen, with the Book button right under it.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
+  "facebook": "Motel owners: count the taps on your own website before a guest sees a room price.\n\nOn a typical motel website the guest picks dates, then a room, then a rate, and still has no price. On the fixed website the price is at the top of the first page, with the Book button right under it.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
   "youtube": {
    "title": "Motel owners: 3 taps in, your website shows no price",
-   "description": "Motel owners: count the taps on your own website before a guest sees a room price.\n\nOn a typical motel website the guest picks dates, then a room, then a rate, and still has no price. On the fixed website the price is on the first screen, with the Book button right under it.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes."
+   "description": "Motel owners: count the taps on your own website before a guest sees a room price.\n\nOn a typical motel website the guest picks dates, then a room, then a rate, and still has no price. On the fixed website the price is at the top of the first page, with the Book button right under it.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes."
   }
  },
  "hooks": [
@@ -31,7 +31,7 @@
    "score": 8
   },
   {
-   "text": "Booking.com keeps $41.70 when a guest gives up on your website.",
+   "text": "A guest who cannot find your price books another motel.",
    "score": 7
   },
   {
@@ -44,9 +44,6 @@
   }
  ],
  "alt": [],
- "sources": [
-  "About 15% commission on a 2-night, $278 stay is $41.70."
- ],
  "movedFrom": "2026-12-28-walk-motel-taps",
  "data": {
   "mode": "walk",
@@ -63,7 +60,7 @@
    "right": "The same website, fixed"
   },
   "done": {
-   "left": "✕ Gone to Booking.com",
+   "left": "✕ Booked another motel",
    "right": "✓ Booked with you"
   },
   "voice": {
@@ -103,8 +100,8 @@
    },
    {
     "focus": "left-big",
-    "text": "So they book on Booking.com.",
-    "vo": "[dry] So they book on Booking.com, which keeps forty-one dollars seventy.",
+    "text": "So they book another motel.",
+    "vo": "[dry] So they give up, and book another motel that shows its price.",
     "left": [
      {
       "lost": true,
@@ -129,8 +126,8 @@
    },
    {
     "focus": "both",
-    "text": "Count the taps on yours tonight.",
-    "vo": "[warm] Save this, and count the taps on yours tonight."
+    "text": "Count the taps to your price.",
+    "vo": "[warm] Save this, and count the taps to your price tonight."
    }
   ],
   "sheets": {
@@ -147,8 +144,8 @@
    }
   },
   "lost": {
-   "title": "Booked on Booking.com",
-   "sub": "Booking.com keeps $41.70 of this $278 stay"
+   "title": "Booked another motel",
+   "sub": "3 taps · still no price"
   },
   "audience": "Motel owners"
  },

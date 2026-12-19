@@ -13,7 +13,7 @@
   "facebook": "2026-12-28T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Tradies: 6 checks to run on your tradie website tonight. All on your own phone, in about five minutes.\n\nOn your own phone: press your number, turn wifi off, find your suburbs.\n\nThen two more: find your licence, send yourself a quote, read your first line.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner"
+  "facebook": "Tradies: 6 checks to run on your tradie website tonight. All on your own phone, in about five minutes.\n\nOn your own phone: press your number, turn wifi off, find your suburbs.\n\nThen three more: find your licence, fill in your quote form, read your first line.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner"
  },
  "hooks": [
   {
@@ -41,8 +41,8 @@
  ],
  "alt": [
   "For tradies. 6 checks to run on your tradie website tonight. Small phones show example websites for a plumber, an electrician and two roofers.",
-  "On your own phone. 1, Press your number: It should start a call, not just sit there. 2, Turn wifi off: Then open your website and count the seconds. 3, Find your suburbs: Can you see where you work without scrolling?",
-  "Then two more. 4, Find your licence: It should be near the top, in plain text. 5, Send yourself a quote: Fill in your own form and see what arrives. 6, Read your first line: Does it say what you fix, and for whom?",
+  "On your own phone. 1, Press your number: It should start a call, not just sit there. 2, Turn wifi off: Open your website like a customer on the road, and count. 3, Find your suburbs: Can you see where you work without scrolling?",
+  "Then three more. 4, Find your licence: It should be near the top, in plain text. 5, Fill in your quote form: Send it, then see what arrives and when. 6, Read your first line: Does it say what you fix, and for whom?",
   "Save this. Run the checks tonight. Follow for more plain tradie website fixes."
  ],
  "data": {
@@ -72,7 +72,7 @@
      },
      {
       "name": "Turn wifi off",
-      "why": "Then open your website and count the seconds.",
+      "why": "Open your website like a customer on the road, and count.",
       "visual": {
        "icon": "clock"
       }
@@ -88,7 +88,7 @@
     ]
    },
    {
-    "title": "Then two more",
+    "title": "Then three more",
     "items": [
      {
       "name": "Find your licence",
@@ -99,8 +99,8 @@
       }
      },
      {
-      "name": "Send yourself a quote",
-      "why": "Fill in your own form and see what arrives.",
+      "name": "Fill in your quote form",
+      "why": "Send it, then see what arrives and when.",
       "visual": {
        "screen": "southgate-after",
        "focus": "quote-form",

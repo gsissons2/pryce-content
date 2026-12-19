@@ -7,22 +7,22 @@
  "experiment": {
   "breadth": "niche",
   "topic": "commission-sum",
-  "hookShape": "number"
+  "hookShape": "question"
  },
  "schedule": {
   "facebook": "2026-12-24T12:00:00+11:00",
   "youtube": "2026-12-24T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Motel owners: does the Book button on your website send guests to Booking.com?\n\n2 nights at $160 is $320. Booking.com keeps about 15% of that, which is $48. When the guest books on your own website, you keep that money (less card fees).\n\nFree website check: prycedigital.com/audit\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
+  "facebook": "Motel owners: does your website send guests to Booking.com? Press your own Book button and see where it goes.\n\n2 nights at $160 is $320. Booking.com keeps about 15% of that, which is $48. When the guest books on your own website, you keep that money (less card fees).\n\nFree website check: prycedigital.com/audit\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
   "youtube": {
-   "title": "Motel owners: your Book button cost you $48",
-   "description": "Motel owners: does the Book button on your website send guests to Booking.com?\n\n2 nights at $160 is $320. Booking.com keeps about 15% of that, which is $48. When the guest books on your own website, you keep that money (less card fees).\n\nFree website check: prycedigital.com/audit"
+   "title": "Motel owners: does your website send guests to Booking.com?",
+   "description": "Motel owners: does your website send guests to Booking.com? Press your own Book button and see where it goes.\n\n2 nights at $160 is $320. Booking.com keeps about 15% of that, which is $48. When the guest books on your own website, you keep that money (less card fees).\n\nFree website check: prycedigital.com/audit"
   }
  },
  "hooks": [
   {
-   "text": "Your Book button cost you $48.",
+   "text": "Does your website send guests to Booking.com?",
    "score": 9,
    "picked": true
   },
@@ -32,7 +32,7 @@
    "runnerUp": true
   },
   {
-   "text": "Where does $48 of a $320 booking go?",
+   "text": "Your Book button cost you $48 on one booking.",
    "score": 7
   },
   {
@@ -62,21 +62,19 @@
   },
   "beats": [
    {
-    "big": "$48",
-    "tag": "One 2-night booking",
     "bg": "amber",
-    "text": "Your Book button cost you *$48*.",
-    "vo": "[curious] Motel owners: your Book button sends guests to Booking.com. That cost you forty-eight dollars.",
+    "text": "Does your website send guests to *Booking.com*?",
+    "vo": "[curious] Motel owners: does your website send guests to Booking.com?",
     "phone": {
      "focus": "ota"
     }
    },
    {
-    "big": "15%",
+    "big": "$48",
     "tag": "2 nights at $160 is $320",
     "bg": "ink",
-    "text": "Booking.com keeps about *15%*.",
-    "vo": "[dry] Booking.com keeps about fifteen percent of the three hundred and twenty dollars."
+    "text": "Booking.com keeps about 15%, which is *$48*.",
+    "vo": "[dry] Two nights at a hundred and sixty dollars is three hundred and twenty. Booking.com keeps about fifteen percent, which is forty-eight dollars."
    },
    {
     "bg": "blue",

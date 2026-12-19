@@ -7,22 +7,22 @@
  "experiment": {
   "breadth": "niche",
   "topic": "first-screen-words",
-  "hookShape": "how-it-is-made"
+  "hookShape": "question"
  },
  "schedule": {
   "facebook": "2026-12-27T12:00:00+11:00",
   "youtube": "2026-12-27T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Roofers: here is how a roofer's first screen gets rebuilt.\n\nThe old one opens on a slogan, 'quality roofing solutions'. The new one opens on the customer's problem, 'Roof leaking? We'll make it safe', and one button rings you, weekends too.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
+  "facebook": "Tradies: is your website's first line a slogan?\n\nThis roofer's website opens on 'quality roofing solutions'. The rebuilt one opens on the customer's problem, 'Roof leaking? We'll make it safe', and one button rings the roofer, weekends too. What does your first line say?\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
   "youtube": {
-   "title": "Roofers: how a roofer's first screen gets rebuilt",
-   "description": "Roofers: here is how a roofer's first screen gets rebuilt.\n\nThe old one opens on a slogan, 'quality roofing solutions'. The new one opens on the customer's problem, 'Roof leaking? We'll make it safe', and one button rings you, weekends too.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes."
+   "title": "Tradies: is your website's first line a slogan?",
+   "description": "Tradies: is your website's first line a slogan?\n\nThis roofer's website opens on 'quality roofing solutions'. The rebuilt one opens on the customer's problem, 'Roof leaking? We'll make it safe', and one button rings the roofer, weekends too. What does your first line say?\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes."
   }
  },
  "hooks": [
   {
-   "text": "How I rebuild a roofer’s first screen.",
+   "text": "Is your website’s first line a slogan?",
    "score": 8,
    "picked": true
   },
@@ -36,7 +36,7 @@
    "score": 7
   },
   {
-   "text": "Stop opening your website on a slogan.",
+   "text": "Open your website on the customer’s problem.",
    "score": 7
   },
   {
@@ -46,7 +46,7 @@
  ],
  "alt": [],
  "data": {
-  "audience": "Roofers",
+  "audience": "Tradies",
   "business": "Tarrowby Roofing",
   "before": {
    "screen": "screens/tarrowby-before.json"
@@ -64,28 +64,28 @@
   "beats": [
    {
     "show": "hook",
-    "text": "How I rebuild a first screen.",
-    "vo": "[direct] Roofers: here is how I rebuild a roofer's first screen."
+    "text": "Is your first line a slogan?",
+    "vo": "[direct] Tradies: is your website's first line a slogan?"
    },
    {
     "show": "before",
     "focus": "headline",
-    "tags": "A slogan, not a service",
-    "text": "It opens on a slogan.",
-    "vo": "[dry] The old website? It opens on a slogan: quality roofing solutions."
+    "tags": "A slogan, not the job",
+    "text": "This roofer’s website has one.",
+    "vo": "[dry] This roofer's website has one. It says: quality roofing solutions."
    },
    {
     "show": "after",
     "focus": "headline",
     "text": "Roof leaking? We’ll make it safe.",
-    "vo": "[upbeat] The new one opens on the problem. Roof leaking? We'll make it safe."
+    "vo": "[upbeat] The rebuilt one opens on the customer's problem. Roof leaking? We'll make it safe."
    },
    {
     "show": "after",
     "focus": "call",
     "tap": "call",
-    "text": "One button rings you.",
-    "vo": "Then one button rings you, weekends too."
+    "text": "One button rings the roofer.",
+    "vo": "Then one button rings the roofer, weekends too."
    },
    {
     "show": "end",
@@ -99,7 +99,7 @@
   },
   "cover": {
    "bg": "blue",
-   "text": "How a roofer’s first screen gets rebuilt"
+   "text": "Is your website’s first line a slogan?"
   },
   "transition": "swipe",
   "look": {

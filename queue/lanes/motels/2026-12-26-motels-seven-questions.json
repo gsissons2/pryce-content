@@ -13,7 +13,7 @@
   "facebook": "2026-12-26T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Motel owners: 7 questions your motel website should answer. Guests ring to ask them. Your website can answer them first.\n\nBefore they book: how much a night?, is it free my night?, can I book right here?, can I cancel?.\n\nBefore they arrive: will my trailer fit?, when is check-in?, who do I ring?.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
+  "facebook": "Motel owners: 7 questions your motel website should answer. Guests ring to ask them. Your website can answer them first.\n\nBefore they book: how much a night?, is a room available?, can I book right here?, can I cancel?.\n\nBefore they arrive: will my trailer fit?, when is check-in?, who do I ring?.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
  },
  "hooks": [
   {
@@ -41,7 +41,7 @@
  ],
  "alt": [
   "For motel owners. 7 questions your motel website should answer. Small phones show example websites for three motels.",
-  "Before they book. 1, How much a night?: Put one nightly price where nobody has to scroll. 2, Is it free my night?: Show which rooms are free for their dates. 3, Can I book right here?: Let them book on your own website, not somewhere else. 4, Can I cancel?: Say your cancelling rule in one plain line.",
+  "Before they book. 1, How much a night?: Put one nightly price where nobody has to scroll. 2, Is a room available?: Show which rooms are available for their dates. 3, Can I book right here?: Let them book on your own website, not somewhere else. 4, Can I cancel?: Say your cancelling rule in one plain line.",
   "Before they arrive. 5, Will my trailer fit?: Say if a boat, a trailer or a work ute fits. 6, When is check-in?: Give check-in and check-out times, and late arrival. 7, Who do I ring?: A phone number that rings when they press it.",
   "Save this. Answer them on your website. Follow for more plain motel website fixes."
  ],
@@ -71,8 +71,8 @@
       }
      },
      {
-      "name": "Is it free my night?",
-      "why": "Show which rooms are free for their dates.",
+      "name": "Is a room available?",
+      "why": "Show which rooms are available for their dates.",
       "visual": {
        "screen": "wattlecreek-after",
        "focus": "booking",

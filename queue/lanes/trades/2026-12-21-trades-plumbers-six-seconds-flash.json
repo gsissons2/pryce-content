@@ -14,10 +14,10 @@
   "youtube": "2026-12-21T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Plumbers: we timed 147 plumbers' websites in Google's lab test. The typical one took over 6 seconds to open on a phone.\n\nSomeone with a burst pipe does not wait 6 seconds. Time yours tonight: wifi off, open your website, count.\n\nFree website check: prycedigital.com/audit\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
+  "facebook": "Tradies: we timed 147 plumbers' websites with Google's lab test, which opens each website the way a phone on mobile data would. The typical one took over 6 seconds to open.\n\nSomeone with a burst pipe does not wait 6 seconds. Time yours tonight: wifi off, open your website, count.\n\nFree website check: prycedigital.com/audit\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
   "youtube": {
-   "title": "Plumbers: a typical plumber's website takes 6 seconds to open",
-   "description": "Plumbers: we timed 147 plumbers' websites in Google's lab test. The typical one took over 6 seconds to open on a phone.\n\nSomeone with a burst pipe does not wait 6 seconds. Time yours tonight: wifi off, open your website, count.\n\nFree website check: prycedigital.com/audit"
+   "title": "Tradies: a typical plumber's website takes 6 seconds to open",
+   "description": "Tradies: we timed 147 plumbers' websites with Google's lab test, which opens each website the way a phone on mobile data would. The typical one took over 6 seconds to open.\n\nSomeone with a burst pipe does not wait 6 seconds. Time yours tonight: wifi off, open your website, count.\n\nFree website check: prycedigital.com/audit"
   }
  },
  "hooks": [
@@ -50,7 +50,7 @@
  ],
  "movedFrom": "2026-12-21-plumbers-six-seconds",
  "data": {
-  "audience": "Plumbers",
+  "audience": "Tradies",
   "phone": {
    "screen": "southgate-before",
    "side": "right"
@@ -64,10 +64,10 @@
    "hook": "A typical plumber’s website takes 6 seconds to open.",
    "qualifier": "Over",
    "value": "6 sec",
-   "line": "to open on a phone, so time yours tonight.",
-   "source": "Pryce Digital study, 2026. 147 Australian plumbers’ websites in Google’s lab test. The middle one took 6.5 seconds."
+   "line": "to open on a phone. A customer with a burst pipe will not wait.",
+   "source": "Pryce Digital study, 2026. 147 Australian plumbers’ websites in Google’s lab test. The typical one took 6.5 seconds."
   },
-  "vo": "[dry] Plumbers: time your website tonight, because the typical plumber's took over six seconds to open."
+  "vo": "[dry] Tradies: time your website tonight, because the typical plumber's took over six seconds to open."
  },
  "published": {}
 }

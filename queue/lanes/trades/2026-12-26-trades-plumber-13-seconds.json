@@ -14,10 +14,10 @@
   "youtube": "2026-12-26T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Plumbers: how long does your website take to open?\n\nWe timed two real plumbers' websites on a phone in Google's lab test. One took 13 seconds. The other opened in 4.2 seconds, three times faster. Tonight, turn wifi off, open your website and count.\n\nFree website check: prycedigital.com/audit\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
+  "facebook": "Tradies: how long does your website take to open?\n\nWe timed two real plumbers' websites with Google's lab test, which opens each website the way a phone on mobile data would. One took 13 seconds. The other opened in 4.2 seconds, three times faster. Tonight, turn wifi off, the way a customer on the road sees it, then open your website and count.\n\nFree website check: prycedigital.com/audit\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
   "youtube": {
-   "title": "Plumbers: one real plumber's website took 13 seconds to open",
-   "description": "Plumbers: how long does your website take to open?\n\nWe timed two real plumbers' websites on a phone in Google's lab test. One took 13 seconds. The other opened in 4.2 seconds, three times faster. Tonight, turn wifi off, open your website and count.\n\nFree website check: prycedigital.com/audit"
+   "title": "Tradies: one real plumber's website took 13 seconds to open",
+   "description": "Tradies: how long does your website take to open?\n\nWe timed two real plumbers' websites with Google's lab test, which opens each website the way a phone on mobile data would. One took 13 seconds. The other opened in 4.2 seconds, three times faster. Tonight, turn wifi off, the way a customer on the road sees it, then open your website and count.\n\nFree website check: prycedigital.com/audit"
   }
  },
  "hooks": [
@@ -50,7 +50,7 @@
  ],
  "movedFrom": "2026-12-27-plumber-13-seconds",
  "data": {
-  "audience": "Plumbers",
+  "audience": "Tradies",
   "phone": {
    "screen": "southgate-before",
    "side": "right"
@@ -65,7 +65,7 @@
     "tag": "A real plumber’s website, name hidden",
     "bg": "ink",
     "text": "It took 13 *seconds* to open.",
-    "vo": "[firm] Plumbers: how long does your website take to open? For one real plumber's website, it took thirteen seconds."
+    "vo": "[firm] Tradies: how long does your website take to open? For one real plumber's website, it took thirteen seconds."
    },
    {
     "big": "4.2 sec",
@@ -79,9 +79,9 @@
    },
    {
     "bg": "blue",
-    "tag": "Do this tonight",
-    "text": "Turn wifi *off*. Open your website.",
-    "vo": "[brisk] Tonight, turn wifi off, open your website and count."
+    "tag": "Customers are not on your wifi",
+    "text": "Turn wifi *off*, then open your website.",
+    "vo": "[brisk] Tonight, turn wifi off, like a customer on the road. Then open your website and count."
    },
    {
     "text": "",

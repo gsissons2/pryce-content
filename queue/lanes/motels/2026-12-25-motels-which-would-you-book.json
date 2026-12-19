@@ -14,10 +14,10 @@
   "youtube": "2026-12-25T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Motel owners: same motel, two websites. Which would you book?\n\nWebsite one opens on a search form with no price. Website two shows the room, the price and one button. Guests pick the one with the price.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
+  "facebook": "Motel owners: same motel, two websites. Which would you book?\n\nWebsite one opens by asking for dates and shows no price. Website two shows the room, the price and one button. Guests pick the one with the price.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
   "youtube": {
    "title": "Motel owners: same motel, two websites. Which would you book?",
-   "description": "Motel owners: same motel, two websites. Which would you book?\n\nWebsite one opens on a search form with no price. Website two shows the room, the price and one button. Guests pick the one with the price.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes."
+   "description": "Motel owners: same motel, two websites. Which would you book?\n\nWebsite one opens by asking for dates and shows no price. Website two shows the room, the price and one button. Guests pick the one with the price.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes."
   }
  },
  "hooks": [
@@ -27,7 +27,7 @@
    "picked": true
   },
   {
-   "text": "One website opens on a form. One opens on a price.",
+   "text": "One website asks for dates. One shows the price.",
    "score": 8,
    "runnerUp": true
   },
@@ -40,7 +40,7 @@
    "score": 6
   },
   {
-   "text": "A first screen with the room, the price and one button",
+   "text": "The room, the price and one button at the top of your website",
    "score": 6
   }
  ],
@@ -62,8 +62,8 @@
    },
    {
     "tag": "Website one",
-    "text": "A form, with no *price*.",
-    "vo": "[flat] Website one opens on a form, with no price.",
+    "text": "It asks for dates and shows no *price*.",
+    "vo": "[flat] Website one asks for dates, and it shows no price.",
     "phone": {
      "focus": "engine"
     }

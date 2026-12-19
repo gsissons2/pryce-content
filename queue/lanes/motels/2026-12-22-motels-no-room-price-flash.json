@@ -14,10 +14,10 @@
   "youtube": "2026-12-22T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Motel owners: we opened 15 independent motel websites in Gippsland. 13 showed no room price at all.\n\nA guest who can't see a price goes back to Google and books the motel that shows one. Put one nightly price on your first screen.\n\nFree website check: prycedigital.com/audit\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
+  "facebook": "Motel owners: we opened 15 independent motel websites in Gippsland. 13 showed no room price at all.\n\nA guest who can't see a price goes back to Google and books the motel that shows one. Put one nightly price on the first screen of your website.\n\nFree website check: prycedigital.com/audit\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
   "youtube": {
    "title": "Motel owners: 13 of 15 motel websites showed no room price",
-   "description": "Motel owners: we opened 15 independent motel websites in Gippsland. 13 showed no room price at all.\n\nA guest who can't see a price goes back to Google and books the motel that shows one. Put one nightly price on your first screen.\n\nFree website check: prycedigital.com/audit"
+   "description": "Motel owners: we opened 15 independent motel websites in Gippsland. 13 showed no room price at all.\n\nA guest who can't see a price goes back to Google and books the motel that shows one. Put one nightly price on the first screen of your website.\n\nFree website check: prycedigital.com/audit"
   }
  },
  "hooks": [
@@ -57,7 +57,6 @@
    "kicker": "We opened 15 motel websites",
    "hook": "No price on your website? Guests book elsewhere.",
    "value": "13",
-   "share": 87,
    "line": "of the 15 motel websites we opened showed no room price. Check yours tonight.",
    "source": "Pryce Digital check of 15 independent Gippsland motel websites, 9 Dec 2026. 13 showed no price."
   },
