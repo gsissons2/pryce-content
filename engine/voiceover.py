@@ -268,9 +268,13 @@ def cut_take(raw: Path, al: dict, spans, text, tempo, paths):
         path = paths[i]
         if not path.exists():
             # trim the silence at each end; a very short or quiet cut can trim to nothing, so then keep it whole
-            for af in (f"{_TRIM},areverse,{_TRIM},areverse", "anull"):
+            # The cut is made inside the filter chain, before the speed-up. As output options, -ss/-to are
+            # applied after atempo has squeezed the timeline, so with tempo 1.15 every beat after the first
+            # started 15% late (into the next line) and the last one came out nearly empty (found 19 Dec 2026).
+            cut = f"atrim={start:.3f}:{end:.3f},asetpts=PTS-STARTPTS"
+            for af in (f"{cut},{_TRIM},areverse,{_TRIM},areverse", cut):
                 af += f",atempo={tempo}" if tempo != 1.0 else ""
-                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-ss", f"{start:.3f}", "-to", f"{end:.3f}",
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw),
                                 "-af", af, "-c:a", "libmp3lame", "-b:a", "128k", str(path)], check=True)
                 if path.exists() and path.stat().st_size > 2000:
                     break

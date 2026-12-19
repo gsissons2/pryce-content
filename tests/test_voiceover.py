@@ -116,3 +116,25 @@ def test_new_clip_is_shared_and_missing_key_is_an_error(tmp_path, monkeypatch):
     voiceover.synthesize(spec, tmp_path / "a")      # one branch pays for the line...
     voiceover.synthesize(spec, tmp_path / "b")      # ...and another branch's run finds it saved
     assert calls == ["Line one."]
+
+
+def test_one_take_cuts_land_on_their_own_lines(tmp_path):
+    """19 Dec 2026: with the 1.15x speed-up, every cut after the first started 15% late and the last
+    line (the call to action) came out almost empty. Real ffmpeg: three 3 s tones, cut at 3 s and 6 s."""
+    import shutil
+    import pytest
+    if not shutil.which("ffmpeg"):
+        pytest.skip("needs ffmpeg")
+    take = tmp_path / "take.mp3"
+    tones = [f"sine=frequency={f}:duration=3" for f in (300, 500, 700)]
+    cmd = ["ffmpeg", "-y", "-loglevel", "error"]
+    for t in tones:
+        cmd += ["-f", "lavfi", "-i", t]
+    subprocess.run(cmd + ["-filter_complex", "[0][1][2]concat=n=3:v=0:a=1", str(take)], check=True)
+    text = "aaa bbb ccc"
+    al = {"s": [0, 0, 0, 3, 3, 3, 3, 6, 6, 6, 6], "e": []}
+    spans = [(0, 3), (4, 7), (8, 11)]
+    cuts = voiceover.cut_take(take, al, spans, text, 1.15, [tmp_path / f"{i}.mp3" for i in range(3)])
+    assert all(cuts)
+    for c in cuts:
+        assert abs(c["secs"] - 3 / 1.15) < 0.2, [x["secs"] for x in cuts]
