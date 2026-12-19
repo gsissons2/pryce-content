@@ -30,7 +30,14 @@ TIKTOK_AUTO_MUSIC = (os.environ.get("ZERNIO_TIKTOK_AUTO_MUSIC") or "true").lower
 # Graham 9 Dec: TikTok gets drafts in the creator inbox, not direct posts. Every view on the API-posted videos came
 # from his own profile (no For You traffic), so he adds a TikTok sound and posts each one from the app.
 # TikTok allows 5 pending drafts per account per 24 h. Set ZERNIO_TIKTOK_DRAFT=false to go back to direct posting.
-TIKTOK_DRAFT = (os.environ.get("ZERNIO_TIKTOK_DRAFT") or "true").lower() == "true"
+# "photos" (Graham 19 Dec, while he's away to 2 Jan): videos post publicly, photo posts stay drafts, because TikTok
+# is rejecting public photo posts through the API.
+TIKTOK_DRAFT_MODE = (os.environ.get("ZERNIO_TIKTOK_DRAFT") or "true").strip().lower()
+TIKTOK_DRAFT = TIKTOK_DRAFT_MODE == "true"
+
+
+def tiktok_draft(kind: str) -> bool:
+    return TIKTOK_DRAFT_MODE == "true" or (TIKTOK_DRAFT_MODE == "photos" and kind == "carousel")
 MAX_TIKTOK_PHOTOS = 35
 POLL_INTERVAL = 15
 SETTLE_WAIT = 180          # how long to wait for the post URL before recording it as accepted
@@ -216,7 +223,7 @@ def tiktok_body(spec: dict, assets, account_id: str) -> tuple[dict, list[str]]:
         "contentPreviewConfirmed": True,
         "expressConsentGiven": True,
     }
-    if TIKTOK_DRAFT:
+    if tiktok_draft(assets.kind):
         settings["draft"] = True
     if assets.kind == "carousel":
         if len(assets.slides) > MAX_TIKTOK_PHOTOS:
