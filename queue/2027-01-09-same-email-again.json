@@ -1,13 +1,14 @@
 {
  "id": "2027-01-09-same-email-again",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
   "instagram": "2027-01-09T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "B&B owners: which question do guests email you every single week?\n\nIf it is ‘Can we check in late?’, your website isn’t answering it. Put the answer on your homepage tonight, and guests can book instead of emailing.\n\nComment AUDIT and I’ll send you the link for a free check of your homepage on a phone.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
+  "instagram": "B&B owners: which question do guests email you every single week?\n\nIf it is ‘Can we check in late?’, your website isn’t answering it. Put the answer on your homepage tonight, and guests can book instead of emailing.\n\nComment AUDIT and I’ll message you a link to book a free check of your website: I open your homepage on a phone and tell you what I’d fix first, in plain English.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
  },
  "hooks": [
   {
@@ -86,13 +87,13 @@
    {
     "time": "9:15",
     "text": "",
-    "vo": "[warm] Comment AUDIT for a free check of your homepage."
+    "vo": "[warm] Comment AUDIT for a free check of your website."
    }
   ],
   "cta": {
    "word": "AUDIT",
    "kicker": "Which question do you keep answering?",
-   "sub": "Comment AUDIT and I’ll send you the link for a free check of your homepage on a phone."
+   "sub": "Comment the word AUDIT and I’ll message you a link to book a free check of your website."
   },
   "trialReel": true
  },

@@ -1,6 +1,7 @@
 {
  "id": "2027-01-08-motel-price-flash",
  "format": "scene-video",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "variantOf": "2027-01-05-motels-hide-the-price",
@@ -9,10 +10,10 @@
   "youtube": "2027-01-08T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Motel owners: can a guest see your room price on your homepage?\n\n13 of the 15 independent Gippsland motel homepages I opened on 9 Dec showed no price at all. Booking.com always shows one, so that is where guests go to compare.\n\nComment DATES and I’ll send you a free 2-minute video of your homepage on a phone, showing whether a guest can find your price.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #australianbusiness #webdesign",
+  "instagram": "Motel owners: can a guest see your room price on your homepage?\n\n13 of the 15 independent Gippsland motel homepages I opened on 9 Dec showed no price at all. Booking.com always shows one, so that is where guests go to compare.\n\nSave this, and put your nightly rate at the top of your homepage tonight. Follow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #australianbusiness #webdesign",
   "youtube": {
    "title": "What to put on a motel website: 13 of 15 show no price",
-   "description": "On 9 Dec 2026 I opened 15 independent Gippsland motel homepages. 13 showed no price at all. One step for tonight: put your nightly rate at the top of your homepage. Comment DATES and I’ll send you a free 2-minute video of your homepage on a phone, or visit prycedigital.com/audit"
+   "description": "On 9 Dec 2026 I opened 15 independent Gippsland motel homepages. 13 showed no price at all. One step for tonight: put your nightly rate at the top of your homepage. Follow for one website fix a day."
   }
  },
  "hooks": [
@@ -53,11 +54,10 @@
    "kicker": "We checked 15 motel websites",
    "hook": "Can a guest see your room price?",
    "value": "13",
-   "share": 87,
-   "line": "of the 15 motel homepages we opened showed no price at all.",
+   "line": "of 15 motel homepages showed no price, so put yours at the top.",
    "source": "Pryce Digital check of 15 independent Gippsland motel homepages, 9 Dec 2026."
   },
-  "vo": "[dry] Thirteen of the fifteen motel homepages we opened showed no price. Booking.com always shows one.",
+  "vo": "[dry] Thirteen of fifteen motel homepages showed no price. Put yours at the top.",
   "trialReel": true,
   "phone": {
    "screen": "reedmoor-before",

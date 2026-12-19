@@ -1,6 +1,7 @@
 {
  "id": "2027-01-05-australia-day-receipt",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -8,15 +9,15 @@
   "youtube": "2027-01-05T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Motel owners: if the Book button on your website opens Booking.com, Booking.com keeps about 15% of the booking.\n\nOn an Australia Day weekend of 3 nights at $180 ($540), that is $81. If the guest books on your own website instead, you keep it.\n\nComment DATES and I’ll send you a free 2-minute video of your booking page on a phone, showing where your Book button goes.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "instagram": "Motel owners: if the Book button on your website opens Booking.com, Booking.com keeps about 15% of the booking.\n\nOn an Australia Day weekend of 3 nights at $180 ($540), that is $81. If the guest books on your own website instead, you keep it.\n\nComment AUDIT and I’ll message you a link to book a free check of your website: I open your homepage on a phone and tell you what I’d fix first, in plain English.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
   "youtube": {
    "title": "Booking.com commission Australia: a long weekend, itemised",
-   "description": "Motel owners: 3 nights at $180 is $540. Booking.com keeps about 15% in commission, which is $81, and you keep $459. If the guest books on your own website, the $81 stays with you (less card fees). Comment DATES and I’ll send you a free 2-minute video of your booking page on a phone, or visit prycedigital.com/audit"
+   "description": "Motel owners: 3 nights at $180 is $540. If the Book button on your website opens Booking.com, Booking.com keeps about 15% in commission, which is $81, and you are paid $459. If the guest books on your own website, the $81 stays with you (less card fees). Comment AUDIT and I’ll message you a link to book a free check of your website, or visit prycedigital.com/audit"
   }
  },
  "hooks": [
   {
-   "text": "Your website gave Booking.com $81.",
+   "text": "Your Book button costs you $81.",
    "score": 9,
    "picked": true
   },
@@ -26,8 +27,8 @@
    "runnerUp": true
   },
   {
-   "text": "Your Book button opens Booking.com, and that costs you $81.",
-   "score": 8
+   "text": "Where does the Book button on your website go?",
+   "score": 7
   },
   {
    "text": "A $540 long weekend pays you $459 on Booking.com.",
@@ -51,16 +52,16 @@
    "oneTake": true
   },
   "receipt": {
-   "title": "Booking statement",
+   "title": "Booked on Booking.com, not your website",
    "sub": "Queen room · Australia Day weekend, 3 nights"
   },
   "beats": [
    {
-    "text": "Your website gave Booking.com $81.",
-    "vo": "[dry] Your website just gave Booking.com eighty-one dollars.",
+    "text": "Your Book button costs you $81.",
+    "vo": "[dry] The Book button on your website opens Booking.com. That costs you eighty-one dollars.",
     "lines": [
      {
-      "l": "3 nights x $180",
+      "l": "A guest pays for 3 nights at $180",
       "r": "$540.00"
      },
      {
@@ -71,22 +72,22 @@
     ]
    },
    {
-    "text": "Your Book button opens Booking.com.",
-    "vo": "[flat] That’s because your Book button opens Booking.com.",
+    "text": "You are paid $459, not $540.",
+    "vo": "[flat] So you are paid four fifty-nine, not five forty.",
     "lines": [
      {
       "rule": true
      },
      {
-      "l": "You keep",
+      "l": "You are paid",
       "r": "$459.00",
       "big": true
      }
     ]
    },
    {
-    "text": "On your site, you keep $81.",
-    "vo": "[upbeat] If they book on your site, you keep the eighty-one dollars.",
+    "text": "On your website, the $81 stays.",
+    "vo": "[upbeat] Booked on your own website, the eighty-one dollars stays with you.",
     "phone": {
      "screen": "reedmoor-after",
      "focus": "booking"
@@ -96,7 +97,7 @@
       "rule": true
      },
      {
-      "l": "Booked on your own site",
+      "l": "Booked on your own website, you keep",
       "r": "+$81.00",
       "big": true
      }
@@ -104,13 +105,13 @@
    },
    {
     "text": "",
-    "vo": "[warm] Comment DATES and I’ll check where your Book button goes."
+    "vo": "[warm] Comment AUDIT for a free check of your website."
    }
   ],
   "cta": {
-   "word": "DATES",
+   "word": "AUDIT",
    "kicker": "Where does your Book button go?",
-   "sub": "Comment DATES and I’ll send you a free 2-minute video of your booking page on a phone."
+   "sub": "Comment the word AUDIT and I’ll message you a link to book a free check of your website."
   },
   "trialReel": true,
   "phone": {

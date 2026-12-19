@@ -1,6 +1,7 @@
 {
  "id": "2027-01-05-coppervane-blackout-race",
  "format": "race-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -9,11 +10,11 @@
   "tiktok": "2027-01-05T12:45:00+11:00"
  },
  "captions": {
-  "instagram": "Sparkies: when the power is out, nobody fills in a quote form. They ring the electrician they can reach in one tap.\n\nOpen your own website on your phone tonight. Is there a call button at the top, or a form to fill in?\n\nComment AUDIT and I’ll send you the link for a free check of your homepage on a phone.\n\n#electricalcontractor #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
-  "tiktok": "Sparkies: when the power is out, nobody fills in a quote form. They ring the electrician they can reach in one tap. Comment AUDIT for a free check of your homepage. #electricalcontractor #tradiebusiness #webdesign",
+  "instagram": "Sparkies: when the power is out, nobody fills in a quote form. They ring the electrician they can reach in one tap.\n\nOpen your own website on your phone tonight. Is there a call button at the top, or a form to fill in?\n\nComment AUDIT and I’ll message you a link to book a free check of your website: I open your homepage on a phone and tell you what I’d fix first, in plain English.\n\n#electricalcontractor #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "tiktok": "Sparkies: when the power is out, nobody fills in a quote form. They ring the electrician they can reach in one tap. Comment AUDIT for a free check of your website. #electricalcontractor #tradiebusiness #webdesign",
   "youtube": {
    "title": "How to get more leads as an electrician: a form or a call button?",
-   "description": "The same blackout, on two typical electricians’ websites on a phone. One makes the customer fill in a quote form. One starts the call in one tap. One step for tonight: put a call button at the top of your homepage. Free homepage check: prycedigital.com/audit"
+   "description": "The same blackout, on two typical electricians’ websites on a phone. One makes the customer fill in a quote form. One starts the call in one tap. One step for tonight: put a call button at the top of your homepage. Free check of your website: prycedigital.com/audit"
   }
  },
  "hooks": [
@@ -73,22 +74,12 @@
       "tap": "form",
       "at": 0.5
      }
-    ],
-    "right": [
-     {
-      "tap": "call",
-      "at": 1.6
-     },
-     {
-      "sheet": true,
-      "at": 1.85
-     }
     ]
    },
    {
     "focus": "left",
-    "text": "The left site wants a form.",
-    "vo": "[brisk] The left site wants a form: name, email, phone.",
+    "text": "The left website wants a form.",
+    "vo": "[brisk] The website on the left wants a form: name, email, phone.",
     "left": [
      {
       "type": [
@@ -105,12 +96,22 @@
    {
     "focus": "right-big",
     "text": "The right calls in one tap.",
-    "vo": "[upbeat] The right calls you in one tap."
+    "vo": "[upbeat] The right calls you in one tap.",
+    "right": [
+     {
+      "tap": "call",
+      "at": 0.3
+     },
+     {
+      "sheet": true,
+      "at": 0.55
+     }
+    ]
    },
    {
     "focus": "left-big",
-    "text": "The customer rings another sparky.",
-    "vo": "[dry] Still typing on the left, the customer rings another sparky.",
+    "text": "The left one loses the job.",
+    "vo": "[dry] The left one loses the job. The customer rings another sparky.",
     "left": [
      {
       "lost": true,
@@ -121,7 +122,7 @@
    {
     "focus": "end",
     "text": "Comment AUDIT.",
-    "vo": "[warm] Which one is yours? Comment AUDIT for a free check of your website."
+    "vo": "[warm] Which is yours? Comment AUDIT for a free check of your website."
    }
   ],
   "sheets": {
@@ -144,7 +145,7 @@
   "cta": {
    "word": "AUDIT",
    "kicker": "Which website is yours?",
-   "sub": "Comment AUDIT and I’ll send you the link for a free check of your homepage on a phone."
+   "sub": "Comment the word AUDIT and I’ll message you a link to book a free check of your website."
   },
   "trialReel": true
  },

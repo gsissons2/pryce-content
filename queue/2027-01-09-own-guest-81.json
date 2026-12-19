@@ -1,6 +1,7 @@
 {
  "id": "2027-01-09-own-guest-81",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "variantOf": "2027-01-05-australia-day-receipt",
@@ -9,10 +10,10 @@
   "youtube": "2027-01-09T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Motel owners: tap the Book button on your own website tonight. Where does it go?\n\nIf it opens Booking.com, Booking.com keeps about 15% of the booking. On 3 nights at $180 ($540), that is $81 for a guest who was already on your website.\n\nComment DATES and I’ll send you a free 2-minute video of your booking page on a phone.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #australianbusiness",
+  "instagram": "Motel owners: tap the Book button on your own website tonight. Where does it go?\n\nIf it opens Booking.com, Booking.com keeps about 15% of the booking. On 3 nights at $180 ($540), that is $81 for a guest who was already on your website.\n\nComment AUDIT and I’ll message you a link to book a free check of your website: I open your homepage on a phone and tell you what I’d fix first, in plain English.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #australianbusiness",
   "youtube": {
    "title": "How to pay Booking.com less: tap your own Book button",
-   "description": "Motel owners: 3 nights at $180 is $540. Booking.com keeps about 15% in commission, which is $81. One step for tonight: tap the Book button on your own homepage and see where it goes. If it opens Booking.com, you pay that for a guest who was already on your website. Comment DATES and I’ll send you a free 2-minute video of your booking page on a phone, or visit prycedigital.com/audit"
+   "description": "Motel owners: 3 nights at $180 is $540. Booking.com keeps about 15% in commission, which is $81. One step for tonight: tap the Book button on your own homepage and see where it goes. If it opens Booking.com, you pay that for a guest who was already on your website. Comment AUDIT and I’ll message you a link to book a free check of your website, or visit prycedigital.com/audit"
   }
  },
  "hooks": [
@@ -54,7 +55,7 @@
   "beats": [
    {
     "big": "$81",
-    "tag": "On a $540 Australia Day weekend",
+    "tag": "A guest books 3 nights for $540",
     "bg": "amber",
     "text": "is what *Booking.com* keeps.",
     "vo": "[firm] Your website can cost you eighty-one dollars. That is what Booking.com keeps."
@@ -74,19 +75,19 @@
    },
    {
     "bg": "paper",
-    "text": "If it opens Booking.com, *you pay*.",
-    "vo": "[dry] If it opens Booking.com, you pay for your own guest."
+    "text": "Opens Booking.com? You pay the *$81*.",
+    "vo": "[dry] If it opens Booking.com, you pay the eighty-one dollars for your own guest."
    },
    {
     "text": "",
-    "vo": "[warm] Comment DATES and I’ll check yours."
+    "vo": "[warm] Comment AUDIT for a free check of your website."
    }
   ],
   "endBg": "ink",
   "cta": {
-   "word": "DATES",
+   "word": "AUDIT",
    "kicker": "Does your Book button open Booking.com?",
-   "sub": "Comment DATES and I’ll send you a free 2-minute video of your booking page on a phone."
+   "sub": "Comment the word AUDIT and I’ll message you a link to book a free check of your website."
   },
   "trialReel": true,
   "phone": {
