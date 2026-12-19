@@ -124,5 +124,10 @@
   },
   "trialReel": true
  },
- "published": {}
+ "published": {},
+ "experiment": {
+  "breadth": "niche",
+  "topic": "booking-com-keeps-60-of-400",
+  "hookShape": "number"
+ }
 }

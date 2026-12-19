@@ -5,7 +5,7 @@
  "design": 2,
  "experiment": {
   "breadth": "anyone",
-  "topic": "why-some-websites-feel-fast",
+  "topic": "too-many-steps-to-book",
   "hookShape": "question"
  },
  "instagramGrid": false,
@@ -13,12 +13,12 @@
   "instagram": "2026-12-24T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Why do some websites feel faster? Watch two websites book the same motel room. The fast one just asks for less.\n\nFollow for more side by sides.\n\n#webdesign #websitedesign #beforeandafter #websitetips #smallbusinessowner"
+  "instagram": "Ever given up booking a room online? Two websites, same motel, same time of night. Watch which one gets the booking.\n\nOne has six steps and still shows no price at step two. The other shows the price first.\n\nSave this, and count the steps it takes to book or buy on your own website tonight. Follow for more side by sides.\n\n#webdesign #websitedesign #beforeandafter #websitetips #smallbusinessowner"
  },
  "alt": [],
  "hooks": [
   {
-   "text": "Why do some websites feel faster?",
+   "text": "Ever given up booking a room?",
    "structure": "2 motion toward the payoff",
    "score": 8,
    "picked": true
@@ -56,7 +56,6 @@
    "screen": "screens/wattlecreek-after.json"
   },
   "clock": "20:30",
-  "clockSec": 4,
   "labels": {
    "left": "6 steps to book",
    "right": "1 screen to book"
@@ -71,24 +70,19 @@
   "beats": [
    {
     "focus": "both",
-    "text": "Why do some websites feel faster?",
-    "vo": "[curious] Why do some websites feel faster? Watch two book the same room.",
+    "text": "Ever given up booking a room?",
+    "vo": "[curious] Ever given up booking a room on a website? Time these two.",
     "left": [
      {
-      "type": [
-       " ",
-       " "
-      ],
-      "into": "engine",
-      "at": 1.0,
-      "cps": 12
+      "tap": "engine",
+      "at": 1.9
      }
     ]
    },
    {
     "focus": "left-big",
-    "text": "This one has 6 steps.",
-    "vo": "[flat] This one has six steps: dates, room, rate, extras, details, pay.",
+    "text": "This website has 6 steps.",
+    "vo": "[flat] This website has six steps to book.",
     "left": [
      {
       "tap": "engine-button",
@@ -103,7 +97,7 @@
    {
     "focus": "left-big",
     "text": "Step 2, and still no price.",
-    "vo": "[dry] Step two, and still no price.",
+    "vo": "[dry] Step two, and still no price. You give up.",
     "left": [
      {
       "lost": true,
@@ -113,8 +107,8 @@
    },
    {
     "focus": "right-big",
-    "text": "This one shows the price first.",
-    "vo": "[upbeat] This one shows the dates and the price first. One tap books it.",
+    "text": "This website shows the price first.",
+    "vo": "[upbeat] This website shows the price first. One step books it.",
     "right": [
      {
       "tap": "book",
@@ -128,8 +122,8 @@
    },
    {
     "focus": "end",
-    "text": "Fast is fewer steps.",
-    "vo": "[warm] Fast is fewer steps. Follow for more."
+    "text": "Save this.",
+    "vo": "[warm] Save this, and count the steps on your own website."
    }
   ],
   "sheets": {
@@ -150,11 +144,12 @@
    "sub": "Step 2 of 6 · still no price"
   },
   "cta": {
-   "mode": "follow",
-   "kicker": "Fast is fewer steps",
-   "headline": "Follow for more.",
-   "sub": "Side by sides of how websites work."
-  }
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this.",
+   "sub": "Count the steps to book or buy on your own website."
+  },
+  "clockSec": 4
  },
  "published": {}
 }

@@ -81,7 +81,7 @@
      "pride"
     ],
     "tags": [
-     "‘Quality’ on a bought photo",
+     "A bought photo anyone can use",
      "‘We pride ourselves…’"
     ],
     "text": "Quality. Excellence. Pride.",
@@ -96,7 +96,7 @@
     "show": "after",
     "focus": "headline",
     "text": "Show 1 real job instead.",
-    "vo": "[upbeat] Show one real job instead. Bath out, shower in."
+    "vo": "[upbeat] Show one real job instead, with photos."
    },
    {
     "show": "after",
@@ -106,8 +106,8 @@
    },
    {
     "show": "end",
-    "text": "What does yours say?",
-    "vo": "[warm] What does yours say? Save this, and check tonight."
+    "text": "What does your first line say?",
+    "vo": "[warm] What does your first line say? Save this, and check tonight."
    }
   ],
   "closeup": {
@@ -124,7 +124,7 @@
   "look": {
    "before": "A typical homepage",
    "after": "The same website, rebuilt",
-   "hookTag": "Your website",
+   "hookTag": "Business owners",
    "bar": "thin",
    "barText": "Before and after",
    "pill": "paper"

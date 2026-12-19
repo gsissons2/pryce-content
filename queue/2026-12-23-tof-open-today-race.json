@@ -6,7 +6,7 @@
  "experiment": {
   "breadth": "anyone",
   "topic": "open-today-on-first-screen",
-  "hookShape": "which-would-you-pick"
+  "hookShape": "question"
  },
  "instagramGrid": false,
  "schedule": {
@@ -14,16 +14,16 @@
   "youtube": "2026-12-23T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Two websites for the same plumber. Which one tells you they are open today?\n\nSave this and check what your own website says this week. Follow for more side by sides.\n\n#webdesign #websitedesign #beforeandafter #websitetips #smallbusinessowner",
+  "instagram": "It is 7:30 in the morning and you need a plumber. Two websites for the same plumber. Which one tells you they are open today?\n\nSave this, and check your own website says when you are open this week. Follow for more side by sides.\n\n#webdesign #websitedesign #beforeandafter #websitetips #smallbusinessowner",
   "youtube": {
-   "title": "Two websites, same plumber. Which one says they are open?",
-   "description": "One says closed for Christmas, then weekday office hours. The other says open today on the first screen, and one tap rings them.\n\nSave this and check what your own website says this week.\n\n#webdesign #beforeandafter #websitetips"
+   "title": "Is this plumber open today? Two websites, same plumber",
+   "description": "It is 7:30 in the morning and you need a plumber. One website says closed for Christmas, then weekday office hours. The other says open today on the first screen, and one tap rings them.\n\nSave this, and check your own website says when you are open this week.\n\n#webdesign #beforeandafter #websitetips"
   }
  },
  "alt": [],
  "hooks": [
   {
-   "text": "Which one says they are open?",
+   "text": "Is this plumber open at 7:30?",
    "structure": "2 motion toward the payoff",
    "score": 8,
    "picked": true
@@ -63,12 +63,12 @@
   "clock": "07:30",
   "clockSec": 2,
   "labels": {
-   "left": "Website one",
-   "right": "Website two"
+   "left": "Says closed for Christmas",
+   "right": "Says open today"
   },
   "done": {
    "left": "✕ Tried someone else",
-   "right": "✓ Call answered"
+   "right": "✓ Rang the plumber"
   },
   "voice": {
    "oneTake": true
@@ -76,8 +76,8 @@
   "beats": [
    {
     "focus": "both",
-    "text": "Which one says they are open?",
-    "vo": "[curious] Two websites, same plumber. Which one says they are open today?",
+    "text": "Is this plumber open at 7:30?",
+    "vo": "[curious] Two websites, one plumber. Is this plumber open at seven thirty?",
     "left": [
      {
       "tap": "notice",
@@ -87,8 +87,8 @@
    },
    {
     "focus": "left-big",
-    "text": "This one says closed for Christmas.",
-    "vo": "[flat] This one says closed for Christmas, then weekday office hours.",
+    "text": "This website says closed for Christmas.",
+    "vo": "[flat] This website says closed for Christmas.",
     "left": [
      {
       "tap": "notice",
@@ -113,8 +113,8 @@
    },
    {
     "focus": "right-big",
-    "text": "This one says open today.",
-    "vo": "[upbeat] This one says open today. One tap, and it rings.",
+    "text": "This website says open today.",
+    "vo": "[upbeat] This website says open today. One tap rings.",
     "right": [
      {
       "tap": "call",
@@ -128,14 +128,14 @@
    },
    {
     "focus": "end",
-    "text": "Check what yours says today.",
-    "vo": "[warm] Save this, and check what yours says today."
+    "text": "Save this.",
+    "vo": "[warm] Save this, and check yours says when you are open."
    }
   ],
   "sheets": {
    "right": {
     "kind": "booked",
-    "title": "Call answered",
+    "title": "Calling Varrowdale Plumbing",
     "sub": "Varrowdale Plumbing · open today"
    }
   },
@@ -147,7 +147,7 @@
    "mode": "save",
    "kicker": "Worth keeping",
    "headline": "Save this.",
-   "sub": "Check what your own website says today."
+   "sub": "Check your own website says when you are open."
   }
  },
  "published": {}

@@ -14,16 +14,16 @@
   "tiktok": "2026-12-22T19:30:00+11:00"
  },
  "captions": {
-  "instagram": "Same café, two websites. Can you spot 3 changes?\n\nThe first one has photos that slide past, a menu you have to download and a feed that never loads. The second says open now, shows the menu with prices and has one button.\n\nSave this and look at your own website tonight. Follow for more before and afters.\n\n#webdesign #websitedesign #beforeandafter #websitetips #smallbusinessowner",
+  "instagram": "Same café, two websites. Can you spot 3 changes? Swipe to check your answers.\n\nSave this and look at your own website tonight. Does your first screen say if you are open? Follow for more before and afters.\n\n#webdesign #websitedesign #beforeandafter #websitetips #smallbusinessowner",
   "tiktok": "Same café, two websites. Swipe to see what changed. Save it and follow for more before and afters. #webdesign #beforeandafter #websitetips"
  },
  "alt": [
   "Before and after. Same café, two websites. Can you spot 3 changes? Two phones side by side: a café homepage with a big sliding photo, and the same café’s rebuilt homepage with ‘Open now’ at the top.",
   "Look closer: the menu. On the first website it is a download, ‘View our menu (PDF)’. On the second it is on the page, with prices.",
-  "The first website with three things ringed: photos that slide past, a menu that is a download, and a feed that never loads.",
+  "The first website with three things ringed: photos that slide past, a menu that is a download, and a box that never loads.",
   "The second website with three things ringed: open now at the top, one button to order for pickup, and the menu with prices on the page.",
   "It is 1 pm and you are hungry. Which would you pick? The first website, sliding photos and a menu to download: keep looking. The second website, open now, the menu and one button: lunch. Same café, same food, a different website.",
-  "Worth keeping. Save this. Look at your own website tonight. Does your first screen answer the first question? Follow for more before and afters."
+  "Worth keeping. Save this. Look at your own website tonight. Does your first screen say if you are open? Follow for more before and afters."
  ],
  "hooks": [
   {
@@ -84,8 +84,8 @@
      "mark": "menu-pdf"
     },
     {
-     "title": "A feed that never loads",
-     "body": "A grey box where the page should be.",
+     "title": "A box that never loads",
+     "body": "A grey box where photos should be.",
      "mark": "instagram"
     }
    ]
@@ -148,7 +148,7 @@
    "rec": false,
    "kicker": "Worth keeping",
    "headline": "Save this. Look at your own website tonight.",
-   "sub": "Does your first screen answer the first question? Follow for more before and afters."
+   "sub": "Does your first screen say if you are open? Follow for more before and afters."
   }
  },
  "published": {}

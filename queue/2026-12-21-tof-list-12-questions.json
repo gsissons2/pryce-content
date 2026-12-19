@@ -19,10 +19,10 @@
  "alt": [
   "Business owners: 12 questions your website should answer. Small phones show example websites for a café, a plumber, a motel, a pizza restaurant, a roofer, a caravan park and a bathroom builder.",
   "At first glance. 1, what do you do? Say it in one plain line at the top. 2, where are you? Name your suburb, or the areas you travel to. 3, are you open now? Show today’s hours near the top of the page.",
-  "Before they decide. 4, how much is it? Show a price, or a from price, on the page. 5, what do i get? Describe it in plain details, not words like quality. 6, is it any good? Show real photos of your own work or place.",
+  "Before they decide. 4, how much is it? Show a price, or a starting price, on the page. 5, what do i get? Describe it in plain details, not words like quality. 6, is it any good? Show real photos of your own work or place.",
   "The usual worries. 7, can i trust you? Show your licence, your reviews, or how long you have traded. 8, is it right for me? Answer the question people always ring to ask. 9, how soon? Say how fast you reply, deliver or turn up.",
   "When they are ready. 10, what do i do next? One clear button: call, book or order. 11, how do i reach you? A phone number that rings when it is tapped. 12, how do i find you? A map people can tap for directions.",
-  "Worth keeping. Save this, and check your own website tonight. Follow for more plain website tips."
+  "Worth keeping. Save this, and check your own website tonight. Open it on your phone and tick off all 12."
  ],
  "hooks": [
   {
@@ -56,7 +56,7 @@
  "data": {
   "audience": "Business owners",
   "hook": "12 questions your website should answer",
-  "footer": "Save this. Check yours tonight.",
+  "footer": "Follow for more plain website tips.",
   "cover": {
    "bg": "amber",
    "screens": [
@@ -105,7 +105,7 @@
     "items": [
      {
       "name": "How much is it?",
-      "why": "Show a price, or a from price, on the page.",
+      "why": "Show a price, or a starting price, on the page.",
       "visual": {
        "screen": "kelpwater-after",
        "focus": "rates"
@@ -195,7 +195,7 @@
    "mode": "save",
    "kicker": "Worth keeping",
    "headline": "Save this. Check your own website tonight.",
-   "sub": "Follow for more plain website tips."
+   "sub": "Open it on your phone and tick off all 12."
   }
  },
  "published": {}

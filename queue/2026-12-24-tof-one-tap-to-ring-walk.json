@@ -15,17 +15,17 @@
   "tiktok": "2026-12-24T12:45:00+11:00"
  },
  "captions": {
-  "instagram": "Business owners: on your website, does one tap ring you? Count the taps on these two.\n\nSave this and count the taps on your own website tonight. Follow for more plain website tips.\n\n#smallbusinessowner #websitetips #smallbusinesstips #webdesign #australiansmallbusiness",
-  "tiktok": "Business owners: on your website, does one tap ring you? Same pizza shop, two websites: 3 taps and still not ringing, or 1 tap. Save this and count your own tonight. #smallbusinessowner #websitetips #webdesign",
+  "instagram": "Business owners: can customers ring you in one tap from your website? Count the taps on these two.\n\nSave this and count the taps on your own website tonight. Follow for more plain website tips.\n\n#smallbusinessowner #websitetips #smallbusinesstips #webdesign #australiansmallbusiness",
+  "tiktok": "Business owners: can customers ring you in one tap from your website? Same pizza shop, two websites: 3 taps and still no phone call, or 1 tap. Save this and count your own tonight. #smallbusinessowner #websitetips #webdesign",
   "youtube": {
-   "title": "On your website, does one tap ring you?",
-   "description": "Business owners: same pizza shop, two websites. On one the phone number is on another page. On the other the number is the button, and one tap rings.\n\nSave this and count the taps on your own website tonight.\n\n#smallbusinessowner #websitetips #webdesign"
+   "title": "Can customers ring you in one tap from your website?",
+   "description": "Business owners: same pizza shop, two websites. On one the phone number is on another page. On the other, tapping the number rings the shop.\n\nSave this and count the taps on your own website tonight.\n\n#smallbusinessowner #websitetips #webdesign"
   }
  },
  "alt": [],
  "hooks": [
   {
-   "text": "Does 1 tap ring you?",
+   "text": "Can customers ring in 1 tap?",
    "structure": "2 motion toward the payoff",
    "score": 8,
    "picked": true
@@ -67,7 +67,7 @@
   "clock": "18:10",
   "labels": {
    "left": "Number on another page",
-   "right": "Number on a button"
+   "right": "Tap the number to ring"
   },
   "done": {
    "left": "✕ Ordered elsewhere",
@@ -79,8 +79,8 @@
   "beats": [
    {
     "focus": "both",
-    "text": "Does 1 tap ring you?",
-    "vo": "[curious] On your website, does one tap ring you? Count with me.",
+    "text": "Can customers ring in 1 tap?",
+    "vo": "[curious] On your website, can customers ring you in one tap? Count with me.",
     "left": [
      {
       "tap": "menu-photo",
@@ -105,8 +105,8 @@
    },
    {
     "focus": "left-big",
-    "text": "3 taps. Still not ringing.",
-    "vo": "[dry] Three taps. Still not ringing.",
+    "text": "3 taps, and no phone call.",
+    "vo": "[dry] Three taps, and still no phone call.",
     "left": [
      {
       "lost": true,
@@ -116,8 +116,8 @@
    },
    {
     "focus": "right-big",
-    "text": "The number is the button.",
-    "vo": "[upbeat] Here, the number is the button. One tap rings.",
+    "text": "Here, tapping the number rings you.",
+    "vo": "[upbeat] Here, tapping the number rings you. One tap.",
     "right": [
      {
       "tap": "call",
@@ -144,7 +144,7 @@
   },
   "lost": {
    "title": "Ordered elsewhere",
-   "sub": "3 taps · still not ringing"
+   "sub": "3 taps · still no phone call"
   },
   "cta": {
    "mode": "save",

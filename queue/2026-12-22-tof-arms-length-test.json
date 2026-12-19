@@ -67,7 +67,7 @@
     "vo": "Hold your phone at arm’s length."
    },
    {
-    "tag": "1 test",
+    "tag": "Try it",
     "bg": "amber",
     "text": "Can you still *read* it?",
     "vo": "Can you still read it?",
@@ -77,8 +77,8 @@
    },
    {
     "tag": "Too small",
-    "text": "This menu is a *photo*.",
-    "vo": "[dry] This menu is a photo. People have to pinch.",
+    "text": "The words are too *small*.",
+    "vo": "[dry] This menu is a photo of a page. The words are too small.",
     "phone": {
      "focus": "menu-photo"
     }
@@ -86,8 +86,8 @@
    {
     "tag": "Fixed",
     "bg": "blue",
-    "text": "Real words, big enough to *read*.",
-    "vo": "[upbeat] Here it is as real words, big enough to read.",
+    "text": "The menu is big enough to *read*.",
+    "vo": "[upbeat] Here the menu is typed on the page, big enough to read.",
     "phone": {
      "screen": "corrabelle-after",
      "focus": "menu"
