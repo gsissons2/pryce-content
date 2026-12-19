@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-29-kinetic-plumber-number",
+ "format": "scene-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-29T12:30:00+11:00",
+  "youtube": "2026-12-29T12:15:00+11:00",
+  "tiktok": "2026-12-29T12:45:00+11:00"
+ },
+ "captions": {
+  "instagram": "Plumbers: open your website on your phone and tap your own number. Does it ring?\nBurst pipes don’t wait until you’re back on the 11th.\n\nComment PIPE and I’ll check yours on a 2-minute recording.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "tiktok": "Plumbers: open your website on your phone and tap your own number. Does it ring? Comment PIPE #plumbingbusiness #tradiebusiness #smallbusinessowner",
+  "youtube": {
+   "title": "How to get more leads as a plumber: make your number tap-to-call",
+   "description": "Plumbers: open your website on your phone and tap your own number. One tap should call you. If nothing happens, make the number a button at the top of the page. Comment PIPE for a free 2-minute recording of your homepage, or visit prycedigital.com/audit"
+  }
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "Plumbers: 3-second test. Tap your own number.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Plumbers: 5 taps to reach you. Or 1.",
+   "score": 7
+  },
+  {
+   "text": "Burst pipe, New Year’s Eve. Can they call you?",
+   "score": 7
+  },
+  {
+   "text": "If your number isn’t a button, the job’s gone.",
+   "score": 6
+  },
+  {
+   "text": "Tradies: on break till the 11th? Your website isn’t.",
+   "score": 6
+  }
+ ],
+ "data": {
+  "trialReel": true,
+  "scene": "kinetic",
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "tag": "3-second test",
+    "text": "Plumbers: tap your *own* number.",
+    "vo": "[firm] Plumbers: open your website. Tap your own number."
+   },
+   {
+    "big": "1",
+    "text": "One tap should *call* you.",
+    "vo": "[brisk] One tap should call you."
+   },
+   {
+    "bg": "amber",
+    "text": "Nothing happens? That job’s *gone*.",
+    "vo": "[dry] Nothing happens? That job's gone."
+   },
+   {
+    "tag": "Fix it tonight",
+    "bg": "blue",
+    "text": "A *button*. Top of page.",
+    "vo": "[upbeat] Make it a button, top of the page."
+   },
+   {
+    "text": "",
+    "vo": "[warm] Want yours checked? Comment PIPE."
+   }
+  ],
+  "cta": {
+   "word": "PIPE",
+   "kicker": "Does your number ring?",
+   "sub": "I’ll send a 2-minute recording of your homepage on a phone, and the first thing I’d fix."
+  }
+ },
+ "published": {}
+}
