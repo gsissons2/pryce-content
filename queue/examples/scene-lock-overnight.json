@@ -1,0 +1,86 @@
+{
+ "id": "example-scene-lock-overnight",
+ "format": "scene-video",
+ "design": 2,
+ "schedule": {},
+ "captions": {
+  "instagram": "What your phone looks like when guests can book direct at 11 pm.\n\nComment DATES and I’ll send a 2-minute recording of your homepage.\n\n#accommodationmarketing #bnbowner #directbookings",
+  "tiktok": "What your phone looks like when guests can book direct at 11 pm. Comment DATES #accommodationmarketing #bnbowner #directbookings",
+  "youtube": {
+   "title": "How to get more direct bookings while you sleep",
+   "description": "What your phone looks like when guests can book direct at 11 pm.\n\nComment DATES and I’ll send a 2-minute recording of your homepage.\n\n#accommodationmarketing #bnbowner #directbookings\n\nprycedigital.com/audit"
+  }
+ },
+ "alt": [],
+ "data": {
+  "scene": "lock",
+  "voice": {
+   "oneTake": true
+  },
+  "lock": {
+   "date": "Friday 15 January"
+  },
+  "beats": [
+   {
+    "time": "10:41",
+    "text": "Your phone, Friday night.",
+    "vo": "[calm] Your phone, Friday night.",
+    "notes": [
+     {
+      "app": "Bookings",
+      "title": "New booking",
+      "body": "Verandah Room · Sat 16 to Sun 17 Jan · $200, paid"
+     }
+    ]
+   },
+   {
+    "time": "11:58",
+    "text": "While you’re asleep…",
+    "vo": "[soft] While you're asleep...",
+    "notes": [
+     {
+      "app": "Bookings",
+      "title": "New booking",
+      "body": "Garden Room · 2 nights · $360, paid"
+     }
+    ]
+   },
+   {
+    "time": "2:13",
+    "text": "…still booking.",
+    "vo": "[soft] still booking.",
+    "notes": [
+     {
+      "app": "Bookings",
+      "title": "New booking",
+      "body": "Verandah Room · Fri 22 to Sat 23 Jan · $200, paid"
+     }
+    ]
+   },
+   {
+    "time": "6:30",
+    "text": "No forms. Nothing to Booking.com.",
+    "vo": "[warm] No enquiry forms. Nothing to Booking.com.",
+    "notes": [
+     {
+      "app": "Mail",
+      "title": "Overnight summary",
+      "body": "3 direct bookings · $760 · $0 to Booking.com"
+     }
+    ]
+   },
+   {
+    "time": "6:30",
+    "text": "",
+    "vo": "[warm] Want mornings like this? Comment DATES."
+   }
+  ],
+  "cta": {
+   "word": "DATES",
+   "kicker": "Want mornings like this?",
+   "sub": "I’ll send a 2-minute recording of your homepage on a phone, and the first thing I’d fix."
+  }
+ },
+ "published": {},
+ "instagramGrid": false
+}

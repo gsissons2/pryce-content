@@ -1,0 +1,7 @@
+{
+  "_about": "The impressions goal shown at the top of the daily socials report (publish/goal.py). target is views added up across the platforms listed, on posts published from start up to end (Melbourne time). Change any of them here; data/goal-progress.json keeps the daily snapshots.",
+  "target": 1000000,
+  "start": "2026-12-20T00:00:00+11:00",
+  "end": "2027-02-01T00:00:00+11:00",
+  "platforms": ["instagram", "facebook", "tiktok", "youtube"]
+}

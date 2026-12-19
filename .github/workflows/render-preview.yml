@@ -71,6 +71,13 @@ jobs:
         with:
           fetch-depth: 0
 
+      # keep ElevenLabs clips between runs (keyed by text + voice + settings in engine/voiceover.py),
+      # so a re-render of an unchanged line costs no credits (Graham, 17 Dec: stay on ElevenLabs, cut waste)
+      - uses: actions/cache@v4
+        with:
+          path: out/.vo-cache
+          key: vo-cache-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: vo-cache-
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -95,6 +102,8 @@ jobs:
           git diff --name-only --diff-filter=AMR "origin/${BASE_REF}...HEAD" > "$RUNNER_TEMP/changed.txt"
           cat "$RUNNER_TEMP/changed.txt"
           set +e
+          # also runs the grid check (engine/grid.py) and the style rotation check (engine/mix.py);
+          # both only add warnings to the comment and to this run, they never fail it
           python -m publish.preview --pr "$PR" --changed "$RUNNER_TEMP/changed.txt" \
             --comment "$RUNNER_TEMP/preview-comment.md" --media-dir _media \
             --summary "$RUNNER_TEMP/preview-summary.json"

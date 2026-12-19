@@ -74,6 +74,7 @@ def build_section(spec: dict, code: int, log: str, checks, assets: Assets | None
         lines.append("")
     elif note:
         lines += [f"_{note}_", ""]
+    lines += hooks_table(spec)
     lines += ["**Checks**", "", _checks_table(checks)]
     if prepost:
         lines += [prepost_md(prepost)]
@@ -85,6 +86,21 @@ def build_section(spec: dict, code: int, log: str, checks, assets: Assets | None
     if code != 0:
         lines += ["<details><summary>Render log</summary>", "", "```", log.strip()[-1500:], "```", "</details>", ""]
     return "\n".join(lines)
+
+
+def hooks_table(spec: dict) -> list[str]:
+    """The hooks written for this post (spec "hooks", docs/HOOKS.md): the picked one, the runner-up and the rest."""
+    rows = [h for h in spec.get("hooks") or [] if isinstance(h, dict) and h.get("text")]
+    if not rows:
+        return []
+    rows.sort(key=lambda h: (not h.get("picked"), -(h.get("score") or 0)))
+    out = ["**Hooks written** (docs/HOOKS.md: write five, ship the best two)", "", "| hook | score /10 | |", "|---|---|---|"]
+    for i, h in enumerate(rows):
+        second = h.get("runnerUp") or (i == 1 and rows[0].get("picked") and not any(r.get("runnerUp") for r in rows))
+        mark = "picked" if h.get("picked") else "runner-up, ships as a variant" if second else ""
+        text = " ".join(str(h["text"]).split()).replace("|", "\\|")
+        out.append(f"| {text} | {h.get('score', '')} | {mark} |")
+    return out + [""]
 
 
 def prepost_md(r: dict) -> str:
@@ -141,6 +157,26 @@ def grid_preview(specs: list[dict], out: Path, media_root: Path | None, pr, summ
     except Exception as e:  # the grid is a nice-to-have, never block the preview
         lines += [f"Grid not made: {e}", ""]
     lines += [f"- {m}" for m in problems] or ["Cover rotation OK: no neighbours share a layout or background."]
+    return "\n".join(lines) + "\n\n"
+
+
+def mix_preview(specs: list[dict], queue_dir: Path, out: Path, summary: dict) -> str:
+    """Style rotation warnings for these posts against the whole queue (engine/mix.py). Never fails the check."""
+    if not specs:
+        return ""
+    sys.path.insert(0, str(ROOT / "engine"))
+    import mix
+    try:
+        everything = mix.load([str(p) for p in sorted(queue_dir.glob("*.json"))])
+        notes = mix.problems(everything, out, {s["id"] for s in specs})
+    except Exception as e:  # a nice-to-have, never block the preview
+        return f"### Style mix\n\nNot checked: {e}\n\n"
+    summary["mixNotes"] = notes
+    for n in notes:
+        print(f"::warning title=Style mix::{n}")  # shows on the workflow run; a warning, not a failure
+    if not notes and not any(mix.family(s) for s in specs):
+        return ""
+    lines = ["### Style mix", ""] + ([f"- {n}" for n in notes] or ["Video styles rotate OK: no family twice in a day or in the same slot two days running."])
     return "\n".join(lines) + "\n\n"
 
 
@@ -201,6 +237,7 @@ def main(argv: list[str] | None = None) -> int:
         head.append("Merging this PR approves these posts for publishing on their schedule.")
     summary = {"posts": summary_posts}
     grid_md = grid_preview(rendered, Path(args.out), media_root, args.pr, summary)
+    grid_md += mix_preview(rendered, queue_dir, Path(args.out), summary)
     summary_json = json.dumps(summary, indent=2)
     if args.summary:
         Path(args.summary).write_text(summary_json, encoding="utf-8")
