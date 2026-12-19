@@ -12,6 +12,12 @@ no banned opener, and for videos the hook on screen in the first beat and a comm
 The rubric's other points (proof on frame 0, motion in 3 s, an open question, only-us) need eyes: the
 writer scores them in the PR body.
 
+Name the reader first, show the website (Graham, 19 Dec 2026: "the ones that literally go 'motel owners' or
+'tradies' as the first word" are best, and "90% are text on colour"): a small bonus when the post names its
+reader first (data.audience, or the hook's first words are the reader: "Motel owners:", "Tradies:"), and a
+small penalty, "text only: no website on screen", for a video that could show a site on a phone and doesn't
+(kinetic, flash, receipt without data.phone). Both are advisory sizes: neither moves a post across holdBelow.
+
 render.py calls run() after each render and writes out/<id>/prepost.json. publish/preview.py
 shows the score in the PR comment and fails the check (so the batch can't auto-post) when a post
 scores under config/prepost.json "holdBelow". It never blocks the publisher itself.
@@ -72,6 +78,61 @@ def names_reader(text: str, readers: list[str]) -> bool:
     return any(re.search(r"(?<![a-z])" + re.escape(r.lower()) + r"(s|es|'s)?(?![a-z])", low) for r in readers)
 
 
+def opens_with_reader(text: str, readers: list[str]) -> bool:
+    """True when the first words ARE the reader: "Motel owners: ...", "Tradies, ...", "Plumbers: tap your own number."
+    The reader has to lead: "Your motel loses $24" and "Why motels hide the price" don't count."""
+    low = _plain(text).lower().lstrip("\"' ")
+    if not low:
+        return False
+    m = re.match(r"([^:,.?!;]{2,40})[:,]", low)  # "caravan park owners:" - the part before the first colon or comma
+    lead = m.group(1) if m and len(m.group(1).split()) <= 4 else " ".join(low.split()[:2])
+    if re.match(r"(your?|you're|why|how|what|when|if|is|are|do|does|most|some|every|no|this|that|the|a|an|my|our)\b", lead):
+        return False
+    return names_reader(lead, readers)
+
+
+def shows_website(spec: dict) -> bool:
+    """Is one of the invented websites on screen at some point? Story, race and redesign videos are built on
+    two screens; a scene shows one only through data.phone (top level, or on a beat)."""
+    d = spec.get("data", {})
+    if spec.get("format") in ("story-video", "race-video", "redesign-video"):
+        return True
+    phones = [d.get("phone")] + [b.get("phone") for b in d.get("beats") or [] if isinstance(b, dict)]
+    return any(isinstance(p, dict) and p.get("screen") for p in phones)
+
+
+PHONE_SCENES = {"kinetic", "flash", "receipt"}  # the scenes that can take data.phone (engine/kit/scenes.js, flash.js)
+
+
+def check_reader_and_picture(spec: dict, rep: "Report") -> None:
+    d = spec.get("data", {})
+    readers = rep.cfg.get("readers") or READERS
+    fmt = spec.get("format")
+    if fmt in CAROUSELS:
+        hook = d.get("hook") or ""
+        firsts = [hook.get("text", "") if isinstance(hook, dict) else hook]
+    elif fmt == "scene-video" and d.get("scene") == "flash":
+        firsts = [(d.get("flash") or {}).get("hook", "")]
+    else:
+        first = (d.get("beats") or [{}])[0]
+        firsts = [first.get("text", ""), first.get("vo", "")]
+    aud = str(d.get("audience") or "").strip()
+    if aud:
+        rep.bonus("hook.reader_first", 3, f"Names the reader first: \"{aud.rstrip(':')}:\" is on screen from the first frame.")
+    elif any(opens_with_reader(t, readers) for t in firsts):
+        rep.bonus("hook.reader_first", 2, "The hook's first words name the reader. Set data.audience too, so it is a label on the first frame.")
+    else:
+        rep.tip("hook.reader_not_first", "Name the reader first: set data.audience (\"Motel owners\", \"Tradies\") so the first words on screen say who it is for.")
+    if fmt in CAROUSELS or fmt == "stat-video" or shows_website(spec):
+        return
+    scene = d.get("scene") or "kinetic"
+    if fmt == "scene-video" and scene in PHONE_SCENES:
+        rep.fix("visual.text_only", 3, "Text only: no website on screen. Add data.phone ({\"screen\": \"<a screens/ name>\", "
+                "\"side\": \"right\"}) so an invented website is in frame.", 0.0, "visual")
+    else:
+        rep.tip("visual.no_website_scene", f"Text only: no website on screen. The {scene} scene can't show one, so keep these to a small share of the week.")
+
+
 def banned_opener(text: str, banned: list[str]) -> str | None:
     low = _plain(text).lower().lstrip("\"' ")
     for b in banned:
@@ -92,7 +153,7 @@ def check_hook_rubric(rep: "Report", cfg: dict, prefix: str, hook: str, support:
     if not NUMBER.search(_plain(hook) + " " + _plain(number_in)):
         rep.fix(f"{prefix}.no_number", 4, f"{where} has no number or dollar figure. Put one in: a dollar loss, "
                 "a count of taps, a share of sites.", 0.0, "hook")
-    if not names_reader(hook + " " + support, cfg.get("readers") or READERS):
+    if not names_reader(hook + " " + support + " " + getattr(rep, "audience", ""), cfg.get("readers") or READERS):
         rep.fix(f"{prefix}.no_reader", 4, f"Neither {where[0].lower() + where[1:]} nor {support_name} names the reader. "
                 "Say who it is for: motel owners, caravan parks, B&Bs, plumbers.", 0.0, "hook")
 
@@ -115,6 +176,17 @@ class Report:
         self.score = 100
         self.fixes: list[dict] = []
         self.dips: list[tuple[float, float]] = []  # (second, extra drop in %)
+        self.bonuses: list[dict] = []
+
+    def bonus(self, rule: str, pts: int, msg: str):
+        """Points back for something done well. The total never goes over 100 (see run)."""
+        pts = int(round(self.weights.get(rule, pts)))
+        self.score += pts
+        self.bonuses.append({"rule": rule, "pts": pts, "msg": msg})
+
+    def tip(self, rule: str, msg: str):
+        """Advice with no points."""
+        self.fixes.append({"rule": rule, "pts": 0, "at": None, "area": "tip", "msg": msg})
 
     def fix(self, rule: str, pts: int, msg: str, at: float | None = None, area: str = ""):
         """pts is the starting weight; config/prepost.json "weights" (tuned weekly by engine/calibrate.py) wins."""
@@ -343,19 +415,21 @@ def check_layout(checks: list, rep: Report):
 def run(spec: dict, checks: list | None = None, meta: dict | None = None, voice: list | None = None) -> dict:
     cfg = config()
     rep = Report(cfg.get("weights"), cfg)
+    rep.audience = str((spec.get("data") or {}).get("audience") or "")  # the chip on the first frame names the reader too
     curve: list[int] = []
     if spec.get("format") in CAROUSELS:
         check_carousel(spec, rep)
     else:
         dur = check_video(spec, rep, meta, voice)
         curve = retention(rep, dur) if dur else []
+    check_reader_and_picture(spec, rep)
     check_captions_cta(spec, rep, live_keywords())
     check_candidates(spec, rep)
     check_layout(checks or [], rep)
-    score = max(0, rep.score)
+    score = min(100, max(0, rep.score))
     hold = bool(cfg.get("enabled", True)) and score < cfg["holdBelow"] and not spec.get("prepostOverride")
     return {"id": spec.get("id"), "score": score, "holdBelow": cfg["holdBelow"], "hold": hold,
-            "override": spec.get("prepostOverride"),
+            "override": spec.get("prepostOverride"), "bonuses": rep.bonuses,
             "fixes": sorted([f for f in rep.fixes], key=lambda f: (f["at"] is None, f["at"] or 0, -f["pts"])),
             "retention": curve}
 
@@ -378,7 +452,9 @@ def markdown(r: dict) -> str:
         c = r["retention"]
         lines += [f"Rough retention guide, per second: `{sparkline(c)}` about {c[3] if len(c) > 3 else c[-1]}% "
                   f"at 3 s, {c[-1]}% at the end (estimated from these rules, not measured).", ""]
-    fixes = [f for f in r["fixes"] if f["pts"] or f["area"] == "note"]
+    fixes = [f for f in r["fixes"] if f["pts"] or f["area"] in ("note", "tip")]
+    for b in r.get("bonuses") or []:
+        lines.append(f"- done well (+{b['pts']}): {b['msg']}")
     if not fixes:
         lines.append("Nothing to fix.")
     for f in fixes:

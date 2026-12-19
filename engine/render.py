@@ -22,6 +22,12 @@ def load_spec(path: Path) -> dict:
     for side in ("before", "after"):  # inline phone screens
         if isinstance(d.get(side, {}).get("screen"), str):
             d[side]["screen"] = json.loads((ROOT / d[side]["screen"]).read_text())
+    # data.phone (and a beat's own phone): {"screen": "kelpwater-before"} becomes the screen itself, name kept
+    for ph in [d.get("phone")] + [b.get("phone") for b in d.get("beats") or [] if isinstance(b, dict)]:
+        if isinstance(ph, dict) and isinstance(ph.get("screen"), str):
+            name = Path(ph["screen"]).name.removesuffix(".json")
+            ph["name"] = name
+            ph["screen"] = json.loads((ROOT / "screens" / f"{name}.json").read_text())
     return spec
 
 

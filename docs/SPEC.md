@@ -138,6 +138,10 @@ The number flash has no beats (and needs top-level `sources`, like a stat post):
 }
 ```
 
+## `data.audience` and `data.phone`
+
+Every post sets `data.audience` ("Motel owners", "Tradies"): the reader, shown as a label before anything else. Kinetic, flash and receipt videos set `data.phone` (`{"screen": "<screens/ name>", "focus": "<block id or 0..1>", "side": "right"}`) so a website is on screen. Details in docs/FORMATS.md, "Audience label and phone".
+
 ## Rules every spec must follow
 
 - Businesses in redesign posts are fictional. No real business names, logos, phone numbers or addresses. Phone numbers use the ACMA fiction range (0491 570 006, 0491 570 156 to 0491 570 159, 0491 570 110, 0491 570 313, 0491 570 737).

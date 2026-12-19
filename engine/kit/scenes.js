@@ -17,6 +17,12 @@
 //            data.receipt {title, sub}
 //   lock:    {time: "11:02", notes: [{app, title, body, ago?: "now"}]}
 //            data.lock {date: "Friday 15 January"}
+//
+// Any scene: data.audience "Motel owners" puts the reader in a chip at the top from frame 0 (extras.js).
+// kinetic and receipt: data.phone {screen, focus, side} shows an invented website on a phone for the whole
+// video. kinetic takes side right | left | center | below and the words shrink to fit beside or above it;
+// receipt always feeds the phone into the printer above the paper. A beat's own phone {screen?, focus?}
+// cuts to another site or part of the page. chat and lock are already a picture of a phone and take no data.phone.
 (function () {
   const { esc } = window.KIT;
   const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
@@ -112,7 +118,36 @@
   #z .note .t1 i{font-style:normal;font-weight:400;color:#666;font-size:26px}
   #z .note .t2{font-size:30px;line-height:1.25;color:#222;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
   #z .lcap{position:absolute;left:56px;right:56px;top:1310px;height:220px;display:grid;align-items:center}
-  #z .lcap .ck{grid-area:1/1;justify-self:start;background:var(--acc);color:#0B0B0B;font-size:76px;line-height:1.02;padding:22px 34px 28px;border-radius:26px;opacity:0}`;
+  #z .lcap .ck{grid-area:1/1;justify-self:start;background:var(--acc);color:#0B0B0B;font-size:76px;line-height:1.02;padding:22px 34px 28px;border-radius:26px;opacity:0}
+  /* data.audience: the chip is first, everything else moves down to make room */
+  #z .audw{left:84px}
+  #z.hasaud .kin{top:372px}
+  #z.chat .audw{left:40px;top:352px}
+  #z.chat.hasaud .ch-list{top:452px;height:838px}
+  #z.receipt .audw,#z.lock .audw{left:72px}
+  #z.receipt.hasaud .cap{top:284px}
+  #z.lock .audw{left:0;right:0;justify-content:center}
+  #z.lock.hasaud .lk-date{top:356px}
+  #z.lock.hasaud .lk-time{top:402px;font-size:200px}
+  #z.lock.hasaud .lk-list{top:650px;height:630px}
+  /* data.phone: the words keep clear of the phone */
+  #z #sphw{position:absolute;left:0;top:0;width:1080px;height:1920px;z-index:6;pointer-events:none}
+  #z.sp-right .kin{right:524px}
+  #z.sp-left .kin{left:524px}
+  #z.sp-center .kin{bottom:1206px;justify-content:flex-end;gap:22px}
+  #z.sp-below .kin{bottom:1010px;gap:26px}
+  #z.sp-right .kin,#z.sp-left .kin{gap:30px}
+  #z.sp-below #sphw{-webkit-mask-image:linear-gradient(to bottom,#000 1490px,transparent 1630px)}
+  #z.receipt.hasphone #sphw{height:1034px;overflow:hidden}
+  #z.receipt.hasphone .rc{top:1022px;height:518px}`;
+  // where the phone sits for each side: scale, left, top, tilt, how much of the page shows, largest words, largest number
+  const PH = {
+    right: { S: 1, left: 586, top: 500, tilt: -7, visH: 844, px: 120, big: 300 },
+    left: { S: 1, left: 84, top: 500, tilt: 7, visH: 844, px: 120, big: 300 },
+    center: { S: 0.98, left: 339, top: 740, tilt: -4, visH: 844, px: 104, big: 200 },
+    below: { S: 1.1, left: 315, top: 950, tilt: -4, visH: 490, px: 132, big: 260 },
+    above: { S: 1.2, left: 296, top: 590, tilt: 0, visH: 360, still: true },
+  };
 
   const APPS = { "booking.com": ["#003580", "B"], mail: ["#1F8AFF", "✉"], phone: ["#34C759", "✆"], messages: ["#34C759", "…"], bookings: ["#2F6F93", "P"], calendar: ["#FF3B30", "15"], bank: ["#111", "$"], google: ["#4285F4", "G"] };
   const dotted = s => esc(s).replace(/\.$/, '<span class="dot">.</span>');
@@ -120,7 +155,13 @@
   function build(spec) {
     const d = spec.data, sc = d.scene || "kinetic", T = timing(d), duration = T[T.length - 1][1];
     const endIdx = d.beats.findIndex(b => b.end) >= 0 ? d.beats.findIndex(b => b.end) : d.beats.length - 1;
-    const c = d.cta || {};
+    const c = d.cta || {}, K = window.KIT;
+    const aud = K.audHTML(d, sc === "chat" ? "dark" : "light");
+    const canPhone = sc === "kinetic" || sc === "receipt";
+    if (!canPhone && K.hasPhone(d)) (window.__checks || []).push({ level: "warn", msg: `data.phone is ignored in the ${sc} scene (it is already a picture of a phone). Use kinetic, flash or receipt to show a website.` });
+    const side = canPhone && K.hasPhone(d) ? (sc === "receipt" ? "above" : K.sideOf(d, K.SIDES, window.__checks)) : null;
+    const pg = side ? PH[side] : null;
+    const phone = pg ? `<div id="sphw">${K.sidePhoneHTML(d, pg.S).replace('class="sph" id="sph" style="', `class="sph" id="sph" style="left:${pg.left}px;top:${pg.top}px;`)}</div>` : "";
     let body = "", caps = "";
     const capWrap = sc === "chat" ? "bcap" : sc === "lock" ? "lcap" : "cap";
     // top/bottom captions for the scenes with a picture (kinetic is all words)
@@ -164,9 +205,26 @@
       }));
       body = `<div class="lk-date">${esc(lk.date || "")}</div><div class="lk-time" id="lkt">${esc((d.beats[0] || {}).time || "9:41")}</div><div class="lk-list">${notes.join("")}</div>`;
     }
-    const html = `<style>${STYLE}</style><div id="z" class="${sc}"><div class="bgp" id="bgp"></div>${body}${caps}
+    const html = `<style>${STYLE}</style><div id="z" class="${sc}${aud ? " hasaud" : ""}${side ? ` hasphone sp-${side}` : ""}"><div class="bgp" id="bgp"></div>${phone}${body}${caps}${aud ? `<div class="audw" id="audw">${aud}</div>` : ""}
       <div class="endc" id="endc"><div class="pill"><span class="mono">${esc(c.kicker || "Want yours checked?")}</span><span class="w">Comment ${esc(c.word || "AUDIT")}</span></div><p class="sub" data-max-lines="3">${esc(c.sub || "")}</p></div></div>`;
-    return { html, T, duration, sc, endIdx };
+    return { html, T, duration, sc, endIdx, side, pg };
+  }
+  // kinetic words beside a phone or under the audience chip: the largest size at which every beat fits its box
+  function fitKinetic(checks) {
+    const pg = Z.pg || { px: 150, big: 420 };
+    document.querySelectorAll("#z .kin").forEach(k => {
+      const ln = k.querySelector(".ln"), big = k.querySelector(".big"); if (!ln) return;
+      if (Z.pg) ln.dataset.maxLines = 9; // the box, not a line count, is the limit beside a phone
+      let px = pg.px, bp = pg.big;
+      const set = () => { ln.style.fontSize = px + "px"; if (big) big.style.fontSize = Math.round(bp) + "px"; };
+      const over = () => {
+        const kids = [...k.children], first = kids[0], last = kids[kids.length - 1];
+        return last.offsetTop + last.offsetHeight - first.offsetTop > k.clientHeight + 1 || [...ln.children].some(sp => sp.offsetWidth > ln.clientWidth + 1) || (big && big.offsetWidth > k.clientWidth + 1);
+      };
+      if (!Z.pg && !over()) return; // no phone and it already fits: leave the template's own sizes alone
+      set(); while (over() && px > 60) { px -= 4; bp = Math.max(120, bp * 0.95); set(); }
+      if (over()) checks.push({ level: "error", msg: `Beat ${+k.dataset.b + 1}: too many words to fit ${Z.pg ? "with the phone" : "under the audience chip"}: "${ln.textContent.trim().slice(0, 50)}"` });
+    });
   }
 
   function prepare(spec, checks) {
@@ -214,6 +272,9 @@
     Z.caps = [...document.querySelectorAll("#z .cap .ck, #z .bcap .ck, #z .lcap .ck")].map(el => ({ el, i: +el.dataset.b }));
     Z.sfx.push({ at: T[Z.endIdx][0], kind: "whoosh" });
     Z.sfx.sort((a, b) => a.at - b.at);
+    window.KIT.audFit(sc === "chat" ? 990 : 900);
+    if (sc === "kinetic" && (Z.pg || d.audience)) fitKinetic(checks);
+    if (Z.pg) Z.P = window.KIT.sidePhonePrepare(d, Z.pg.S, checks, Z.pg.visH);
   }
 
   function pose(t) {
@@ -234,6 +295,11 @@
         k.style.setProperty("--hlb", hl); k.style.setProperty("--hlc", bg);
       });
       document.querySelector("#z .endc .sub").style.color = BG[d.endBg || "ink"][1];
+      const ac = document.querySelector("#audw .aud"); if (ac) ac.classList.toggle("dark", bg !== BG.ink[0]);
+    }
+    if (Z.P) {
+      window.KIT.sidePhonePose(Z.P, t, Math.min(i, endIdx), T[Math.min(i, endIdx)][0], { tilt: Z.pg.tilt, still: Z.pg.still });
+      const w = document.getElementById("sphw"); w.style.opacity = 1 - endP * 0.88; w.style.filter = endP ? `blur(${endP * 6}px)` : "";
     }
     if (sc === "kinetic") Z.items.forEach(it => {
       if (it.kind === "word") { const p = clamp((t - it.t) / 0.14); it.el.style.opacity = t >= it.t ? 1 : 0; it.el.style.transform = `translateY(${(1 - ease(p)) * 30}px) scale(${1.12 - 0.12 * ease(p)})`; }
@@ -253,7 +319,7 @@
       Z.items.forEach(it => { const a = it.el.querySelector(".amt"); if (!a) return; const raw = a.dataset.v, m = raw.match(/^([^\d]*)([\d,]*\.?\d+)(.*)$/); if (!m) return; const v = parseFloat(m[2].replace(/,/g, "")), dec = (m[2].split(".")[1] || "").length; const p = ease((t - it.t) / 0.45); a.textContent = m[1] + (v * p).toLocaleString("en-AU", { minimumFractionDigits: dec, maximumFractionDigits: dec }) + m[3]; });
       const paper = document.querySelector("#z .rc .paper"); h = paper.offsetHeight;
       // the paper feeds down out of the slot; once it's longer than the window it scrolls up
-      paper.style.transform = `translateY(${Math.min(0, 940 - h)}px)`;
+      paper.style.transform = `translateY(${Math.min(0, (Z.pg ? 478 : 940) - h)}px)`;
     }
     if (sc === "lock") {
       const shown = Z.items.filter(it => t >= it.t);
@@ -302,6 +368,7 @@
       const pad = parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom), n = Math.round((el.getBoundingClientRect().height - pad) / lh), max = +el.dataset.maxLines; el.style.display = disp; el.style.opacity = op;
       if (n > max) checks.push({ level: "error", msg: `Too long for video (${n} lines, max ${max}): "${el.textContent.trim().slice(0, 60)}"` });
     });
+    if (Z.P && Z.sc === "kinetic" && Z.side !== "below") window.KIT.phoneOverlap("#z .kin .ln span, #z .kin .big, #z .kin .tag, #z .aud", checks, "words");
     window.frame(0);
     return { fps: 30, duration: Math.round(b.duration * 30) / 30, coverAt: 0, checks, starts: b.T.map(r => r[0]), sfx: Z.sfx, coverMode: false };
   };

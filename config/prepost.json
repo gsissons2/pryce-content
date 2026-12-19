@@ -1,5 +1,5 @@
 {
-  "_about": "Pre-post check (engine/prepost.py). A post scoring under holdBelow fails the PR preview, so its batch cannot auto-post until it is fixed. A spec can set \"prepostOverride\": \"reason\" to post anyway. enabled false shows scores without holding anything. readers and bannedOpeners feed the hook rules (docs/HOOKS.md): a hook should name one of the readers, and must not start with a banned opener. weights is written by the weekly calibration.",
+  "_about": "Pre-post check (engine/prepost.py). A post scoring under holdBelow fails the PR preview, so its batch cannot auto-post until it is fixed. A spec can set \"prepostOverride\": \"reason\" to post anyway. enabled false shows scores without holding anything. Advisory extras: +3 when data.audience names the reader first (+2 when only the hook's first words do), -3 \"text only: no website on screen\" for a kinetic, flash or receipt video without data.phone; override either under weights (hook.reader_first, visual.text_only). readers and bannedOpeners feed the hook rules (docs/HOOKS.md): a hook should name one of the readers, and must not start with a banned opener. weights is written by the weekly calibration.",
   "enabled": true,
   "holdBelow": 60,
   "readers": [

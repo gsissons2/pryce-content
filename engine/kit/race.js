@@ -155,7 +155,9 @@
   #v .endc .pill{background:var(--acc);color:#0B0B0B;border-radius:28px;padding:30px 44px 34px;display:flex;flex-direction:column;gap:10px;box-shadow:0 30px 80px rgba(0,0,0,.55)}
   #v .endc .pill .mono{font-size:30px;color:#0B0B0B}
   #v .endc .pill .w{font-family:"Big Shoulders",Geist,sans-serif;font-weight:800;text-transform:uppercase;font-size:150px;line-height:.86;white-space:nowrap}
-  #v .endc .sub{font-size:44px;line-height:1.25;color:#D9D5CA;max-width:860px}`;
+  #v .endc .sub{font-size:44px;line-height:1.25;color:#D9D5CA;max-width:860px}
+  #v.hasaud .cap{top:276px}
+  #v.hasaud .cap .ck{font-size:92px}`;
 
   function build(spec) {
     const d = spec.data;
@@ -170,8 +172,9 @@
         ${window.KIT.phone(`p${side}`, screen, S)}
         <div class="thumb" id="th${side}"><i></i><b></b></div></div>`;
     const c = d.cta || {};
-    const html = `<style>${STYLE}</style><div id="v"><div class="bg"></div><div class="glow g" id="gG"></div><div class="glow r" id="gR"></div>
-      <div class="cap">${caps}</div>
+    const aud = window.KIT.audHTML(d, "light");
+    const html = `<style>${STYLE}</style><div id="v"${aud ? ' class="hasaud"' : ""}><div class="bg"></div><div class="glow g" id="gG"></div><div class="glow r" id="gR"></div>
+      ${aud ? `<div class="audw">${aud}</div>` : ""}<div class="cap">${caps}</div>
       <div class="hud">${d.mode === "walk"
         ? `<div class="taps"><div class="tc l" id="tcL"><b>0</b><span>taps</span></div><div class="tc r" id="tcR"><b>0</b><span>taps</span></div></div>`
         : `<div class="clock"><span class="live"></span><span class="tm" id="clk">10:40:00</span><span class="ap">${hh >= 12 ? "PM" : "AM"}</span></div>`}</div>
@@ -337,6 +340,7 @@
     R = { ...b, spec };
     // the "Comment WORD" pill stays inside the 900 px safe width whatever the word
     { const w = document.querySelector("#endc .pill .w"); let px = 150; while (w && px > 80 && w.closest(".pill").offsetWidth > 888) { px -= 4; w.style.fontSize = px + "px"; } }
+    window.KIT.audFit(900);
     R.groups = spec.data.beats.map((bt, i) => bt.focus === "end" ? [] : groupTimes(spec.data, i, b.T[i][0], b.T[i][1]));
     prepare(spec, checks);
     spec.data.beats.forEach((bt, i) => {

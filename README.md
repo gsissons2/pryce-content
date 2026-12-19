@@ -12,6 +12,7 @@ weekly writer (Claude)  ->  PR with next week's specs + previews  ->  Graham mer
 - `data/` the 12,621-site study. The only source for numbers in data posts.
 - `publish/` posting to Instagram, LinkedIn (own apps, free) and TikTok + YouTube (Zernio free tier).
 - `.github/workflows/` render previews on PRs, publish every 15 minutes, token reminders, media cleanup.
+- `engine/clarity.py` the clarity pack for blind audits; `engine/still.py` single frames without a full render.
 - `docs/WRITER.md` the brief the weekly writer follows. `docs/SETUP.md` Graham's one-time setup.
 
 Local setup: `pip install -r requirements.txt && python -m playwright install chromium`, plus ffmpeg.

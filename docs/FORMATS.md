@@ -149,6 +149,25 @@ One number from our own study in 6 to 8 seconds, for Shorts and Reels volume. Fr
 
 Numbers are fact-checked like stat posts (`engine/factcheck.py`): every number in `data.flash` must be in `data/lighthouse-2026.json` or `assets/proof/*/result.json`, and the spec needs top-level `sources`. Respect the caveats in `data/README.md` ("Google's lab test", groups of 80 or more). There is no end card: the call to action goes in the caption.
 
+## Audience label and phone (Graham, 19 Dec 2026)
+
+`data.audience` (any format, optional): who the post is for, two or three words: `"Motel owners"`, `"Tradies"`, `"Caravan park owners"`, `"B&B owners"`. The kit prints it in caps with a colon ("MOTEL OWNERS:") as a chip at the top of the safe frame. It is on screen from frame 0 to the last frame in every video family (kinetic, chat, receipt, lock, flash, race, walk, story, and on the story video's cover) and on slide 1 of both carousels, above the kicker or banner. A spec without it renders as before.
+
+`data.phone` (kinetic, flash and receipt): an invented website on a phone, in frame for the whole video.
+
+```json
+"phone": { "screen": "kelpwater-before", "focus": "rates", "side": "right" }
+```
+
+- `screen`: a file in `screens/` without `.json`.
+- `focus` (optional): a block id in that screen (the `id` of a block, as the story video's `focus` uses): the page pushes in a little and the block gets an amber ring. Or a number from 0 to 1, how far down the page, for the push-in alone. A block id that is not in the screen fails the render.
+- `side`: kinetic takes `"right"` (default), `"left"`, `"center"` (words above a centred phone) and `"below"` (words on top, a larger phone under them, cut off by the bottom of the safe frame). Flash takes `"right"` and `"left"`. Receipt ignores it: the phone always feeds into the printer above the paper.
+- The words shrink to fit the room that is left, and the render fails if they still touch the phone, so shorten the line.
+- A beat can carry its own `"phone": {"screen": "southgate-after", "focus": "call"}` (kinetic and receipt) to cut to another site, or just `{"focus": "quote-form"}` to look at another part of the same page.
+- Chat and lock are already a picture of a phone; `data.phone` there is ignored with a warning.
+
+`python engine/still.py queue/<spec>.json --at 0 mid --out out/stills/` writes single frames (or `--at 1` for a carousel's cover) in a few seconds, without rendering the video.
+
 ## Style families and the rotation check
 A video's style family is its format plus `data.scene` (scene-video) or `data.mode` (race-video): `story-video`, `race-video`, `race-video:walk`, `scene-video:kinetic`, `scene-video:chat`, `scene-video:receipt`, `scene-video:lock`, `scene-video:flash`. `python engine/mix.py queue/*.json --out out/` warns when a family is used twice in one day, sits in the same slot (morning before 11:00, lunch before 16:00, evening before 20:00, night) two days running, or is used more than 5 times in a Monday to Sunday week, and when two specs put the same script, hook or rendered file on one platform. The PR preview shows the same warnings under "Style mix". They never fail a render.
 
