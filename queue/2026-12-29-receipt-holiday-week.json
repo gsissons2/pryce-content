@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-29-receipt-holiday-week",
+ "format": "scene-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-29T07:30:00+11:00",
+  "youtube": "2026-12-29T07:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "Caravan and cabin park owners: how much of this school-holiday week do you keep?\nAbout 15% commission on a 5-night, $1,100 cabin stay is $165.\n\nComment AUDIT and I’ll send you the link for a free homepage review.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "youtube": {
+   "title": "Booking.com commission Australia: a school-holiday week, itemised",
+   "description": "A 5-night school-holiday cabin stay at $220 a night is $1,100. About 15% commission is $165, so you keep $935. Four weeks like that is $660. Comment AUDIT for a free homepage review, or visit prycedigital.com/audit"
+  }
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "Park owners: this booking, you lose $165.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "$15 of every $100 never reaches you.",
+   "score": 8
+  },
+  {
+   "text": "Your cabin earned $1,100. You got $935.",
+   "score": 7
+  },
+  {
+   "text": "Who took $165 from your school-holiday booking?",
+   "score": 7
+  },
+  {
+   "text": "School holidays: your busiest week, minus 15%.",
+   "score": 6
+  }
+ ],
+ "sources": [
+  "About 15% commission on a 5-night, $1,100 stay is $165. Four such weeks: 4 x $165 = $660."
+ ],
+ "data": {
+  "trialReel": true,
+  "scene": "receipt",
+  "voice": {
+   "oneTake": true
+  },
+  "receipt": {
+   "title": "Booking statement",
+   "sub": "Family cabin · Sat 2 to Thu 7 Jan"
+  },
+  "beats": [
+   {
+    "text": "This booking: you lose $165.",
+    "vo": "[dry] Park owners: this booking. You lose one sixty-five.",
+    "lines": [
+     {
+      "l": "5 nights x $220",
+      "r": "$1,100.00"
+     }
+    ]
+   },
+   {
+    "text": "15% to Booking.com.",
+    "vo": "[flat] Fifteen percent to Booking.com.",
+    "lines": [
+     {
+      "l": "Commission 15%",
+      "r": "-$165.00",
+      "red": true
+     }
+    ]
+   },
+   {
+    "text": "You keep $935.",
+    "vo": "[dry] You keep nine thirty-five.",
+    "lines": [
+     {
+      "rule": true
+     },
+     {
+      "l": "You keep",
+      "r": "$935.00",
+      "big": true
+     }
+    ]
+   },
+   {
+    "text": "4 weeks like that: $660.",
+    "vo": "[serious] Four weeks like that? Six sixty, gone.",
+    "lines": [
+     {
+      "rule": true
+     },
+     {
+      "l": "x 4 weeks",
+      "r": "-$660.00",
+      "red": true,
+      "big": true
+     }
+    ]
+   },
+   {
+    "text": "",
+    "vo": "[warm] Want it back? Comment AUDIT."
+   }
+  ],
+  "cta": {
+   "word": "AUDIT",
+   "kicker": "Want to keep more of it?",
+   "sub": "I’ll send you the link for a free homepage review: what I’d change so holiday guests book you direct."
+  }
+ },
+ "published": {}
+}
