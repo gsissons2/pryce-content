@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-27-kinetic-google-matches-website",
+ "format": "scene-video",
+ "design": 2,
+ "funnel": "top",
+ "experiment": {
+  "breadth": "business-owner",
+  "topic": "google-matches-website",
+  "hookShape": "test-yourself"
+ },
+ "schedule": {
+  "instagram": "2026-12-27T07:30:00+11:00",
+  "youtube": "2026-12-27T07:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "Business owners: does Google match your website?\n\nSearch your own business name. The name, the phone number and the suburb on your Google listing should be the same as on your website. Check your opening hours while you are there. If one is different, fix it today.\n\nSave this and search your own name tonight. Follow for more plain website tips.\n\n#smallbusinessowner #websitetips #smallbusinesstips #webdesign",
+  "youtube": {
+   "title": "Does Google match your website? 3 things to check",
+   "description": "Business owners: search your own business name. The name, the phone number and the suburb on your Google listing should be the same as on your website. If one is different, fix it today.\n\nSave this and search your own name tonight.\n\n#smallbusinessowner #websitetips #webdesign"
+  }
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "Does Google match your website?",
+   "structure": "question the owner can answer tonight",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Search your own business name. Check 3 things.",
+   "structure": "4 command",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "3 things Google and your website should both say.",
+   "structure": "1 promise and proof",
+   "score": 7
+  },
+  {
+   "text": "Your website and Google can say the same thing.",
+   "structure": "5 capability",
+   "score": 5
+  },
+  {
+   "text": "This stops people ringing the wrong number.",
+   "structure": "6 outcome",
+   "score": 5
+  }
+ ],
+ "data": {
+  "scene": "kinetic",
+  "trialReel": true,
+  "audience": "Business owners",
+  "voice": {
+   "oneTake": true
+  },
+  "phone": {
+   "screen": "coppervane-after",
+   "side": "right"
+  },
+  "beats": [
+   {
+    "text": "Does Google match your *website*?",
+    "vo": "[direct] Does Google match your website? Search your own business name."
+   },
+   {
+    "tag": "Check 1",
+    "text": "The same *name*.",
+    "vo": "One. Is it the same name?",
+    "phone": {
+     "focus": "head"
+    }
+   },
+   {
+    "tag": "Check 2",
+    "text": "The same phone *number*.",
+    "vo": "Two. The same phone number?",
+    "phone": {
+     "focus": "call"
+    }
+   },
+   {
+    "tag": "Check 3",
+    "text": "The same *suburb*.",
+    "vo": "Three. The same suburb?",
+    "phone": {
+     "focus": "area"
+    }
+   },
+   {
+    "tag": "If one is different",
+    "bg": "blue",
+    "text": "Fix it *today*.",
+    "vo": "[upbeat] If one is different, fix it today."
+   },
+   {
+    "text": "",
+    "vo": "[warm] Save this, and search your name tonight."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this.",
+   "sub": "Search your own business name tonight."
+  }
+ },
+ "published": {},
+ "instagramGrid": false
+}

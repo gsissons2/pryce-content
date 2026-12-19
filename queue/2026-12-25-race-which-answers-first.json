@@ -1,0 +1,159 @@
+{
+ "id": "2026-12-25-race-which-answers-first",
+ "format": "race-video",
+ "design": 2,
+ "funnel": "top",
+ "experiment": {
+  "breadth": "anyone",
+  "topic": "which-answers-first",
+  "hookShape": "which-would-you-pick"
+ },
+ "schedule": {
+  "instagram": "2026-12-25T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Same pizza shop, two websites. Which one answers first?\n\nThe question is simple: is there a gluten-free pizza? One website hides the answer in a photo of the menu. The other says it at the top of the page.\n\nSave this, and follow for more on how good websites are made.\n\n#webdesign #websitedesign #websitetips #beforeandafter #smallbusinessowner"
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "Which website answers first?",
+   "structure": "2 motion toward the payoff",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Same pizza shop, 2 websites. Watch the clock.",
+   "structure": "2 motion toward the payoff",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Why some websites feel fast.",
+   "structure": "6 outcome",
+   "score": 6
+  },
+  {
+   "text": "A good website answers before you ask.",
+   "structure": "5 capability",
+   "score": 6
+  },
+  {
+   "text": "Stop hiding the answer in a photo.",
+   "structure": "4 command",
+   "score": 5
+  }
+ ],
+ "data": {
+  "trialReel": true,
+  "audience": "Anyone with a website",
+  "business": "Corrabelle Pizza",
+  "before": {
+   "screen": "screens/corrabelle-before.json"
+  },
+  "after": {
+   "screen": "screens/corrabelle-after.json"
+  },
+  "clock": "18:40",
+  "clockSec": 4,
+  "labels": {
+   "left": "Website A",
+   "right": "Website B"
+  },
+  "done": {
+   "left": "✕ Still looking",
+   "right": "✓ Answered"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "Which website answers first?",
+    "vo": "[curious] One pizza shop, two websites. Which website answers first?"
+   },
+   {
+    "focus": "both",
+    "text": "Is there a gluten-free pizza?",
+    "vo": "The question: is there a gluten-free pizza?",
+    "left": [
+     {
+      "tap": "menu-photo",
+      "at": 0.5
+     }
+    ],
+    "right": [
+     {
+      "tap": "answer",
+      "at": 1.1
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "The menu is a photo.",
+    "vo": "[dry] On the left, the menu is a photo. No answer.",
+    "left": [
+     {
+      "tap": "order-note",
+      "at": 0.5
+     },
+     {
+      "sheet": true,
+      "at": 0.9
+     },
+     {
+      "lost": true,
+      "at": 2.3
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "The answer is at the top.",
+    "vo": "[upbeat] On the right, the answer is at the top.",
+    "right": [
+     {
+      "tap": "answer",
+      "at": 0.4
+     },
+     {
+      "sheet": true,
+      "at": 0.8
+     }
+    ]
+   },
+   {
+    "focus": "end",
+    "text": "",
+    "vo": "[warm] Good websites answer before you ask. Save this."
+   }
+  ],
+  "sheets": {
+   "left": {
+    "kind": "web",
+    "title": "Contact us",
+    "sub": "For questions about our menu, please call during opening hours.",
+    "button": "OK"
+   },
+   "right": {
+    "kind": "booked",
+    "title": "Question answered",
+    "sub": "Gluten free? Yes, every pizza."
+   }
+  },
+  "lost": {
+   "title": "Still no answer",
+   "sub": "They have to ring and ask"
+  },
+  "cta": {
+   "mode": "save",
+   "kicker": "Good websites answer first",
+   "headline": "Save this.",
+   "sub": "Does your website answer the first question?"
+  }
+ },
+ "published": {},
+ "instagramGrid": false
+}

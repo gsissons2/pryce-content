@@ -1,0 +1,164 @@
+{
+ "id": "2026-12-26-walk-count-the-presses",
+ "format": "race-video",
+ "design": 2,
+ "funnel": "top",
+ "experiment": {
+  "breadth": "anyone",
+  "topic": "count-the-presses",
+  "hookShape": "question"
+ },
+ "schedule": {
+  "instagram": "2026-12-26T07:30:00+11:00",
+  "youtube": "2026-12-26T07:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "Same motel, two websites. How many presses does it take to book a room?\n\nOn the first website you type the dates, press search, and still see no price. On the second, the price is already showing and one press books it.\n\nSave this, then count the presses on your own website.\n\n#webdesign #websitedesign #websitetips #beforeandafter #smallbusinessowner",
+  "youtube": {
+   "title": "How many presses to book a room? Same motel, two websites",
+   "description": "On the first website you type the dates, press search, and still see no price. On the second, the price is already showing and one press books it.\n\nSave this, then count the presses on your own website.\n\n#webdesign #websitetips #beforeandafter"
+  }
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "How many presses to book a room?",
+   "structure": "2 motion toward the payoff",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Same motel, 2 websites. Count the presses.",
+   "structure": "2 motion toward the payoff",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "3 presses and still no price.",
+   "structure": "1 promise and proof",
+   "score": 7
+  },
+  {
+   "text": "One press should be enough to book.",
+   "structure": "5 capability",
+   "score": 6
+  },
+  {
+   "text": "Stop making people type the dates twice.",
+   "structure": "4 command",
+   "score": 5
+  }
+ ],
+ "data": {
+  "trialReel": true,
+  "mode": "walk",
+  "counterLabel": "presses",
+  "audience": "Anyone who books online",
+  "business": "Wattle Creek Motel",
+  "before": {
+   "screen": "screens/wattlecreek-before.json"
+  },
+  "after": {
+   "screen": "screens/wattlecreek-after.json"
+  },
+  "clock": "21:20",
+  "labels": {
+   "left": "First website",
+   "right": "Second website"
+  },
+  "done": {
+   "left": "✕ Still no price",
+   "right": "✓ Booked"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "How many presses to book?",
+    "vo": "[curious] Same motel, two websites. How many presses to book a room?"
+   },
+   {
+    "focus": "left-big",
+    "text": "First website: dates, then search.",
+    "vo": "[brisk] First website: two dates, then search.",
+    "left": [
+     {
+      "type": [
+       "Sat 9 Jan",
+       "Mon 11 Jan"
+      ],
+      "into": "engine",
+      "at": 0.2,
+      "cps": 14
+     },
+     {
+      "tap": "engine-button",
+      "at": 1.9
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "3 presses. Still no price.",
+    "vo": "[dry] Three presses in, and still no price.",
+    "left": [
+     {
+      "sheet": true,
+      "at": 0.1
+     },
+     {
+      "lost": true,
+      "at": 1.5
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "Second website: one press books it.",
+    "vo": "[upbeat] Second website: the price is showing. One press books it.",
+    "right": [
+     {
+      "tap": "book",
+      "at": 1.6
+     },
+     {
+      "sheet": true,
+      "at": 1.9
+     }
+    ]
+   },
+   {
+    "focus": "end",
+    "text": "",
+    "vo": "[warm] Save this, and count the presses on yours."
+   }
+  ],
+  "sheets": {
+   "left": {
+    "kind": "web",
+    "title": "Step 2 of 6: Select your room",
+    "sub": "Room rates are displayed once you have selected your room type.",
+    "button": "CONTINUE"
+   },
+   "right": {
+    "kind": "booked",
+    "title": "Booking confirmed",
+    "sub": "Queen room · Sat 9 to Mon 11 Jan"
+   }
+  },
+  "lost": {
+   "title": "3 presses, no price",
+   "sub": "Four more steps to go"
+  },
+  "cta": {
+   "mode": "save",
+   "kicker": "Try it tonight",
+   "headline": "Save this.",
+   "sub": "Count the presses on your own website."
+  }
+ },
+ "published": {},
+ "instagramGrid": false
+}

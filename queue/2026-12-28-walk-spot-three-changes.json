@@ -1,0 +1,149 @@
+{
+ "id": "2026-12-28-walk-spot-three-changes",
+ "format": "race-video",
+ "design": 2,
+ "funnel": "top",
+ "experiment": {
+  "breadth": "anyone",
+  "topic": "spot-three-changes",
+  "hookShape": "test-yourself"
+ },
+ "schedule": {
+  "instagram": "2026-12-28T07:30:00+11:00",
+  "youtube": "2026-12-28T07:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "One roofer’s website, before and after. Can you spot 3 changes?\n\nThe first line now says what they fix. The photos are of their own jobs. And there is a call button that stays on the screen.\n\nDid you get all three? Follow for more before and afters.\n\n#webdesign #websitedesign #websitetips #beforeandafter #smallbusinessowner",
+  "youtube": {
+   "title": "Can you spot 3 changes? One website, before and after",
+   "description": "One roofer’s website, before and after. The first line now says what they fix. The photos are of their own jobs. And there is a call button that stays on the screen.\n\nFollow for more before and afters.\n\n#webdesign #websitetips #beforeandafter"
+  }
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "Can you spot 3 changes?",
+   "structure": "question",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "One website, before and after. Spot 3 changes.",
+   "structure": "2 motion toward the payoff",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "3 changes that make a website clearer.",
+   "structure": "1 promise and proof",
+   "score": 7
+  },
+  {
+   "text": "Most people miss the third change.",
+   "structure": "6 outcome",
+   "score": 5
+  },
+  {
+   "text": "Look at both websites. What changed?",
+   "structure": "question",
+   "score": 6
+  }
+ ],
+ "data": {
+  "trialReel": true,
+  "mode": "walk",
+  "counterLabel": "spotted",
+  "audience": "Anyone with a website",
+  "business": "Tarrowby Roofing",
+  "before": {
+   "screen": "screens/tarrowby-before.json"
+  },
+  "after": {
+   "screen": "screens/tarrowby-after.json"
+  },
+  "clock": "08:05",
+  "labels": {
+   "left": "Before",
+   "right": "After"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "Can you spot 3 changes?",
+    "vo": "[playful] One roofer’s website, before and after. Can you spot three changes?"
+   },
+   {
+    "focus": "both",
+    "text": "Take a good look.",
+    "vo": "Take a good look at both."
+   },
+   {
+    "focus": "both",
+    "text": "One. The first line.",
+    "vo": "One. The first line now says what they fix.",
+    "left": [
+     {
+      "tap": "headline",
+      "at": 0.3
+     }
+    ],
+    "right": [
+     {
+      "tap": "headline",
+      "at": 0.9
+     }
+    ]
+   },
+   {
+    "focus": "right",
+    "text": "Two. Real photos.",
+    "vo": "Two. Real photos of their own jobs.",
+    "left": [
+     {
+      "tap": "page",
+      "at": 0.3
+     }
+    ],
+    "right": [
+     {
+      "tap": "job-photos",
+      "at": 0.9
+     }
+    ]
+   },
+   {
+    "focus": "both",
+    "text": "Three. A call button.",
+    "vo": "Three. A call button that stays on screen.",
+    "left": [
+     {
+      "tap": "hours",
+      "at": 0.3
+     }
+    ],
+    "right": [
+     {
+      "tap": "call",
+      "at": 0.9
+     }
+    ]
+   },
+   {
+    "focus": "end",
+    "text": "",
+    "vo": "[warm] Did you get all three? Follow for more."
+   }
+  ],
+  "cta": {
+   "mode": "follow",
+   "kicker": "Did you get all three?",
+   "headline": "Follow for more.",
+   "sub": "More before and afters like this one."
+  }
+ },
+ "published": {},
+ "instagramGrid": false
+}

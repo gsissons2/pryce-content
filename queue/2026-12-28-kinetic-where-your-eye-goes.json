@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-28-kinetic-where-your-eye-goes",
+ "format": "scene-video",
+ "design": 2,
+ "funnel": "top",
+ "experiment": {
+  "breadth": "anyone",
+  "topic": "where-your-eye-goes",
+  "hookShape": "how-it-is-made"
+ },
+ "schedule": {
+  "instagram": "2026-12-28T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Look at this website. Where does your eye go first?\n\nThat is not luck. Designers steer your eye with three things: size, colour and space. The biggest words are the answer, only the button is bright, and there is room around each line.\n\nFollow for more on how good websites are made.\n\n#webdesign #websitedesign #websitetips #beforeandafter #smallbusinessowner"
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "Where does your eye go first?",
+   "structure": "question",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "3 tricks that steer your eye on a website.",
+   "structure": "1 promise and proof",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Size, colour, space. Watch your own eye.",
+   "structure": "2 motion toward the payoff",
+   "score": 7
+  },
+  {
+   "text": "This is why good websites feel easy.",
+   "structure": "6 outcome",
+   "score": 6
+  },
+  {
+   "text": "Designers decide what you read first.",
+   "structure": "5 capability",
+   "score": 6
+  }
+ ],
+ "data": {
+  "scene": "kinetic",
+  "trialReel": true,
+  "audience": "How websites are made",
+  "voice": {
+   "oneTake": true
+  },
+  "phone": {
+   "screen": "corrabelle-after",
+   "side": "right"
+  },
+  "beats": [
+   {
+    "text": "Where does your eye go *first*?",
+    "vo": "[curious] Look at this website. Where does your eye go first?"
+   },
+   {
+    "tag": "Trick 1: size",
+    "text": "The biggest words are the *answer*.",
+    "vo": "One, size. The biggest words are the answer.",
+    "phone": {
+     "focus": "answer"
+    }
+   },
+   {
+    "tag": "Trick 2: colour",
+    "bg": "amber",
+    "text": "Only the button is *bright*.",
+    "vo": "Two, colour. Only the button is bright.",
+    "phone": {
+     "focus": "call"
+    }
+   },
+   {
+    "tag": "Trick 3: space",
+    "bg": "ink",
+    "text": "Room around each *line*.",
+    "vo": "Three, space. Room around each line.",
+    "phone": {
+     "focus": "menu"
+    }
+   },
+   {
+    "bg": "blue",
+    "text": "Now you will *see* it.",
+    "vo": "[upbeat] Now you will see it on every good website."
+   },
+   {
+    "text": "",
+    "vo": "[warm] Follow for more like this."
+   }
+  ],
+  "cta": {
+   "mode": "follow",
+   "kicker": "More like this",
+   "headline": "Follow for more.",
+   "sub": "How good websites are made."
+  }
+ },
+ "published": {},
+ "instagramGrid": false
+}

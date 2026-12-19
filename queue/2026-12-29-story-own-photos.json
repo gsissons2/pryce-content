@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-29-story-own-photos",
+ "format": "story-video",
+ "design": 2,
+ "funnel": "top",
+ "experiment": {
+  "breadth": "business-owner",
+  "topic": "own-photos",
+  "hookShape": "before/after"
+ },
+ "schedule": {
+  "instagram": "2026-12-29T07:30:00+11:00",
+  "youtube": "2026-12-29T07:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "Business owners: is the first photo on your website yours?\n\nA stock photo is one anyone can buy, so it could be any business, anywhere. Photos of your own work, even taken on your phone, show people what they will actually get.\n\nSave this and look at your own first photo tonight. Follow for more plain website tips.\n\n#smallbusinessowner #websitetips #smallbusinesstips #webdesign",
+  "youtube": {
+   "title": "Is the first photo on your website yours?",
+   "description": "Business owners: a stock photo is one anyone can buy, so it could be any business, anywhere. Photos of your own work, even taken on your phone, show people what they will actually get.\n\nSave this and look at your own first photo tonight.\n\n#smallbusinessowner #websitetips #webdesign"
+  }
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "Is the first photo yours?",
+   "structure": "question the owner can answer tonight",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Stock photo or your own work? People can tell.",
+   "structure": "question",
+   "score": 7,
+   "runnerUp": true
+  },
+  {
+   "text": "Swap 1 photo on your website tonight.",
+   "structure": "4 command",
+   "score": 7
+  },
+  {
+   "text": "Your phone photos can sell your work.",
+   "structure": "5 capability",
+   "score": 6
+  },
+  {
+   "text": "This photo could be any plumber, anywhere.",
+   "structure": "6 outcome",
+   "score": 6
+  }
+ ],
+ "data": {
+  "trialReel": true,
+  "audience": "Business owners",
+  "business": "Southgate Plumbing",
+  "before": {
+   "screen": "screens/southgate-before.json"
+  },
+  "after": {
+   "screen": "screens/southgate-after.json"
+  },
+  "cta": {
+   "label": "Save this video",
+   "url": "Check your first photo"
+  },
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Is the first photo yours?",
+    "vo": "[curious] Is the first photo on your website yours?"
+   },
+   {
+    "show": "before",
+    "focus": "stock-hero",
+    "tags": "A stock photo",
+    "text": "This one is a stock photo.",
+    "vo": "[dry] This one is a stock photo. Anyone can buy it."
+   },
+   {
+    "show": "before",
+    "focus": "stock-hero",
+    "text": "It could be any plumber.",
+    "vo": "It could be any plumber, anywhere."
+   },
+   {
+    "show": "after",
+    "focus": "job-photos",
+    "tags": "Their own jobs",
+    "text": "Real photos of their own jobs.",
+    "vo": "[upbeat] Same website, rebuilt. Real photos of their own jobs."
+   },
+   {
+    "show": "end",
+    "text": "Your own photos show your work.",
+    "vo": "[warm] Your own photos show your work. Save this."
+   }
+  ],
+  "closeup": {
+   "before": "stock-hero",
+   "after": "job-photos"
+  },
+  "strikeText": "This photo could be anyone’s.",
+  "cover": {
+   "bg": "ink",
+   "pill": "Before and after",
+   "text": "Is the first photo on your website yours?"
+  },
+  "transition": "swipe",
+  "look": {
+   "before": "The usual website",
+   "after": "The same website, rebuilt",
+   "bar": "none",
+   "barText": "Before / after",
+   "pill": "line",
+   "hookTag": "Your website’s first photo"
+  }
+ },
+ "published": {},
+ "instagramGrid": false
+}

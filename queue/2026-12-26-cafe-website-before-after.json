@@ -1,0 +1,165 @@
+{
+ "id": "2026-12-26-cafe-website-before-after",
+ "format": "redesign-carousel",
+ "design": 2,
+ "funnel": "top",
+ "experiment": {
+  "breadth": "anyone",
+  "topic": "cafe-before-after",
+  "hookShape": "before/after"
+ },
+ "schedule": {
+  "instagram": "2026-12-26T19:00:00+11:00",
+  "tiktok": "2026-12-26T19:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "One café website, before and after. 4 changes, and you can see every one.\n\nBefore: photos that slide past, a menu you have to download, a feed that never finishes loading, and the opening hours at the very bottom.\n\nAfter: open now at the top, one button to order, the menu as words on the page, and a map you can tap.\n\nSave this, and follow for more before and afters.\n\n#webdesign #websitedesign #websitetips #beforeandafter #smallbusinessowner",
+  "tiktok": "One café website, before and after. 4 changes: open now at the top, one button, the menu on the page, a map to tap. Save this. #webdesign #websitetips #beforeandafter"
+ },
+ "alt": [
+  "For anyone with a website: 4 changes to this café’s website. Two phones side by side show the same café homepage before and after.",
+  "One change, up close. The menu: a download, or on the page. Before, a strip that says view our menu as a download. After, today’s menu as words with prices.",
+  "Before, with numbered problems: photos that slide past, the menu is a download, a feed still loading, and the opening hours at the very bottom.",
+  "After, with numbered changes: open now at the top, one clear button to order for pickup, the menu as words on the page, and a map to tap.",
+  "Before and after side by side. Before: opening hours at the bottom. After: opening hours at the top.",
+  "Worth keeping. Save this. Check your own website tonight. Open your website on your phone. Can you see the hours without scrolling? Follow for more before and afters."
+ ],
+ "hooks": [
+  {
+   "text": "4 changes to this café’s website",
+   "structure": "1 promise and proof",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Same café. Which website would you order from?",
+   "structure": "question",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "A café website, before and after.",
+   "structure": "6 outcome",
+   "score": 6
+  },
+  {
+   "text": "This café’s website now says it is open.",
+   "structure": "5 capability",
+   "score": 6
+  },
+  {
+   "text": "Stop making people download the menu.",
+   "structure": "4 command",
+   "score": 5
+  }
+ ],
+ "data": {
+  "audience": "Anyone with a website",
+  "business": "Fernleaf Café",
+  "post": "31",
+  "banner": false,
+  "footLabel": "Before and after",
+  "hook": "4 changes to this café’s website",
+  "hookSub": "The same homepage, before and after. Swipe to see each change.",
+  "before": {
+   "screen": "screens/fernleaf-before.json",
+   "title": "Pretty. No answers.",
+   "stat": "Opening hours: at the bottom",
+   "items": [
+    {
+     "title": "Photos that slide past",
+     "body": "They fill the screen before anything useful.",
+     "mark": "slider",
+     "anchor": {
+      "x": 0.77,
+      "y": 0.4
+     }
+    },
+    {
+     "title": "The menu is a download",
+     "body": "A big file to open and pinch on a phone.",
+     "mark": "menu-pdf",
+     "anchor": {
+      "x": 0.89,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "A feed still loading",
+     "body": "Spinning circles where the answers should be.",
+     "mark": "instagram",
+     "anchor": {
+      "x": 0.85,
+      "y": 0.4
+     }
+    },
+    {
+     "title": "Hours at the bottom",
+     "body": "The one thing most people came to check."
+    }
+   ]
+  },
+  "after": {
+   "screen": "screens/fernleaf-after.json",
+   "title": "Answers first.",
+   "stat": "Opening hours: at the top",
+   "items": [
+    {
+     "title": "Open now, at the top",
+     "body": "Today’s hours come before anything else.",
+     "mark": "open-now"
+    },
+    {
+     "title": "One clear button",
+     "body": "Order for pickup. Nothing to hunt for.",
+     "mark": "order",
+     "anchor": {
+      "x": 0.92,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "The menu as words",
+     "body": "Dishes and prices, right on the page.",
+     "mark": "menu",
+     "anchor": {
+      "x": 0.6,
+      "y": 0.08
+     }
+    },
+    {
+     "title": "A map to tap",
+     "body": "Directions without leaving the page.",
+     "mark": "map",
+     "anchor": {
+      "x": 0.5,
+      "y": 0.6
+     }
+    }
+   ]
+  },
+  "closeup": {
+   "before": 1,
+   "after": 2,
+   "kicker": "One change, up close",
+   "title": "The menu: a download, or on the page.",
+   "beforeTitle": "A download.",
+   "afterTitle": "On the page."
+  },
+  "cover": {
+   "layout": "pair",
+   "bg": "ink",
+   "mark": "slider"
+  },
+  "share": "Send this to someone whose menu is a download.",
+  "cta": {
+   "dm": true,
+   "rec": false,
+   "kicker": "Worth keeping",
+   "headline": "Save this. Check your own website tonight.",
+   "sub": "Open your website on your phone. Can you see the hours without scrolling? Follow for more before and afters.",
+   "shareSub": "Open your website on your phone. Can you see the hours without scrolling? Follow for more before and afters."
+  }
+ },
+ "published": {}
+}

@@ -17,7 +17,9 @@ QUEUE = sorted((ROOT / "queue").glob("*.json"))
 
 
 def load(name):
-    return json.loads((ROOT / "queue" / name).read_text())
+    # a spec these tests use as a fixture may since have been parked in queue/paused/ (the publisher never reads it)
+    path = ROOT / "queue" / name
+    return json.loads((path if path.exists() else ROOT / "queue" / "paused" / name).read_text())
 
 
 def kinetic(**data):

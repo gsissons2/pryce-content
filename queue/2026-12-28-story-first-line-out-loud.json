@@ -1,0 +1,121 @@
+{
+ "id": "2026-12-28-story-first-line-out-loud",
+ "format": "story-video",
+ "design": 2,
+ "funnel": "top",
+ "experiment": {
+  "breadth": "business-owner",
+  "topic": "first-line-out-loud",
+  "hookShape": "test-yourself"
+ },
+ "schedule": {
+  "instagram": "2026-12-28T12:30:00+11:00",
+  "tiktok": "2026-12-28T12:45:00+11:00",
+  "youtube": "2026-12-28T18:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "Business owners: read your website’s first line out loud. Does it say what you do?\n\nA lot of websites open with “Welcome to” and the business name again. A stranger still does not know what you sell. Say what it is, and who it is for, in the first line.\n\nSave this and read your own first line tonight. Follow for more plain website tips.\n\n#smallbusinessowner #websitetips #smallbusinesstips #webdesign",
+  "tiktok": "Business owners: read your website’s first line out loud. Does it say what you do? Save this and try it tonight. #smallbusinessowner #websitetips #webdesign",
+  "youtube": {
+   "title": "Read your website’s first line out loud",
+   "description": "Business owners: a lot of websites open with “Welcome to” and the business name again. A stranger still does not know what you sell. Say what it is, and who it is for, in the first line.\n\nSave this and read your own first line tonight.\n\n#smallbusinessowner #websitetips #webdesign"
+  }
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "Read your first line out loud.",
+   "structure": "4 command",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Does your website’s first line say what you do?",
+   "structure": "question the owner can answer tonight",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "1 test for the top of your website.",
+   "structure": "1 promise and proof",
+   "score": 6
+  },
+  {
+   "text": "Stop opening your website with ‘Welcome to’.",
+   "structure": "4 command",
+   "score": 7
+  },
+  {
+   "text": "Your first line can say what you sell.",
+   "structure": "5 capability",
+   "score": 5
+  }
+ ],
+ "data": {
+  "audience": "Business owners",
+  "business": "Tanglefern Cottages",
+  "before": {
+   "screen": "screens/tanglefern-before.json"
+  },
+  "after": {
+   "screen": "screens/tanglefern-after.json"
+  },
+  "cta": {
+   "label": "Save this video",
+   "url": "Read yours tonight"
+  },
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Read your first line out loud.",
+    "vo": "[direct] Read your website’s first line out loud."
+   },
+   {
+    "show": "before",
+    "focus": "welcome",
+    "tags": "First line: Welcome to",
+    "text": "It says welcome.",
+    "vo": "[dry] It says welcome, then the name again."
+   },
+   {
+    "show": "before",
+    "focus": "nestled",
+    "tags": "Next line: nestled in the heart",
+    "text": "It never says what it is.",
+    "vo": "Then, nestled in the heart. It never says what it is."
+   },
+   {
+    "show": "after",
+    "focus": "answer",
+    "text": "Three cottages, each for two.",
+    "vo": "[upbeat] Rewritten. Three rainforest cottages, each for two."
+   },
+   {
+    "show": "end",
+    "text": "Does your first line say what you do?",
+    "vo": "[warm] Does your first line say what you do? Save this."
+   }
+  ],
+  "closeup": {
+   "before": "welcome",
+   "after": "answer"
+  },
+  "strikeText": "This line says nothing.",
+  "cover": {
+   "bg": "amber",
+   "pill": "Try this test",
+   "text": "Read your website’s first line out loud."
+  },
+  "transition": "swipe",
+  "look": {
+   "before": "The usual first line",
+   "after": "The same website, rewritten",
+   "bar": "none",
+   "barText": "Before / after",
+   "pill": "line",
+   "hookTag": "A test for your website"
+  }
+ },
+ "published": {},
+ "instagramGrid": false
+}

@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-27-race-which-button",
+ "format": "race-video",
+ "design": 2,
+ "funnel": "top",
+ "experiment": {
+  "breadth": "anyone",
+  "topic": "which-button",
+  "hookShape": "which-would-you-pick"
+ },
+ "schedule": {
+  "instagram": "2026-12-27T12:30:00+11:00",
+  "youtube": "2026-12-27T12:15:00+11:00",
+  "tiktok": "2026-12-27T12:45:00+11:00"
+ },
+ "captions": {
+  "instagram": "One roofer, two websites. Your roof is leaking. Which button would you press?\n\nButton A says contact us and opens another page. Button B is the phone number, and one press rings the roofer.\n\nSave this, and follow for more on how good websites are made.\n\n#webdesign #websitedesign #websitetips #beforeandafter #smallbusinessowner",
+  "tiktok": "One roofer, two websites, and your roof is leaking. Which button would you press? Follow for more on how good websites are made. #webdesign #websitetips #beforeandafter",
+  "youtube": {
+   "title": "Which button would you press? One roofer, two websites",
+   "description": "Your roof is leaking. Button A says contact us and opens another page. Button B is the phone number, and one press rings the roofer.\n\nFollow for more on how good websites are made.\n\n#webdesign #websitetips #beforeandafter"
+  }
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "Which button would you press?",
+   "structure": "question",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "2 buttons. Only 1 gets you help.",
+   "structure": "1 promise and proof",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "One roofer, 2 websites. Watch the clock.",
+   "structure": "2 motion toward the payoff",
+   "score": 7
+  },
+  {
+   "text": "A good button does the thing.",
+   "structure": "6 outcome",
+   "score": 6
+  },
+  {
+   "text": "Stop sending people to another page.",
+   "structure": "4 command",
+   "score": 5
+  }
+ ],
+ "data": {
+  "trialReel": true,
+  "audience": "Anyone with a website",
+  "business": "Stormwren Roofing",
+  "before": {
+   "screen": "screens/stormwren-before.json"
+  },
+  "after": {
+   "screen": "screens/stormwren-after.json"
+  },
+  "clock": "07:10",
+  "clockSec": 12,
+  "labels": {
+   "left": "Button A",
+   "right": "Button B"
+  },
+  "done": {
+   "left": "✕ Still reading",
+   "right": "✓ Phone is ringing"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "Which button would you press?",
+    "vo": "[curious] One roofer, two websites. Which button would you press?"
+   },
+   {
+    "focus": "both",
+    "text": "Your roof is leaking.",
+    "vo": "Your roof is leaking, and you need help now.",
+    "left": [
+     {
+      "tap": "contact",
+      "at": 1.2
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "Button A opens another page.",
+    "vo": "[dry] Button A says contact us. It opens another page.",
+    "left": [
+     {
+      "sheet": true,
+      "at": 0.2
+     },
+     {
+      "lost": true,
+      "at": 2.2
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "Button B rings the roofer.",
+    "vo": "[upbeat] Button B is the phone number. One press rings the roofer.",
+    "right": [
+     {
+      "tap": "call",
+      "at": 1.5
+     },
+     {
+      "sheet": true,
+      "at": 1.9
+     }
+    ]
+   },
+   {
+    "focus": "end",
+    "text": "",
+    "vo": "[warm] A good button does the thing. Save this."
+   }
+  ],
+  "sheets": {
+   "left": {
+    "kind": "web",
+    "title": "Contact us",
+    "sub": "Please fill in the form below and we will be in touch.",
+    "button": "OPEN THE FORM"
+   },
+   "right": {
+    "kind": "booked",
+    "title": "Calling Stormwren Roofing",
+    "sub": "0491 570 737"
+   }
+  },
+  "lost": {
+   "title": "Still no one to talk to",
+   "sub": "Another page, then a form"
+  },
+  "cta": {
+   "mode": "save",
+   "kicker": "A good button does the thing",
+   "headline": "Save this.",
+   "sub": "What does the main button on your website do?"
+  }
+ },
+ "published": {},
+ "instagramGrid": false
+}
