@@ -20,6 +20,7 @@ from .common import PermanentError, PublishError, SkipForNow, UncertainError, en
 from .http import Http
 
 HOST = "https://graph.instagram.com"
+FB_HOST = "https://graph.facebook.com"
 RUPLOAD = "https://rupload.facebook.com/ig-api-upload"
 API_VERSION = os.environ.get("IG_API_VERSION") or "v27.0"
 MAX_CAROUSEL_ITEMS = 10      # the IG Media reference says children takes up to 10
@@ -31,12 +32,21 @@ UPLOAD_TIMEOUT = 900
 _dry_ids = itertools.count(1)
 
 
+def host_for(token: str | None) -> str:
+    """graph.facebook.com for a Facebook Login (Page) token, else graph.instagram.com.
+    Instagram Login tokens start with IG; Facebook ones with EAA."""
+    forced = os.environ.get("IG_HOST", "").strip()
+    if forced:
+        return forced.rstrip("/")
+    return FB_HOST if (token or "").startswith("EAA") else HOST
+
+
 class Instagram:
     def __init__(self, http: Http, user_id: str | None = None, token: str | None = None):
         self.http = http
         self.user_id = user_id or env("IG_USER_ID", http.dry_run)
         self.token = token or env("IG_ACCESS_TOKEN", http.dry_run)
-        self.base = f"{HOST}/{API_VERSION}"
+        self.base = f"{host_for(self.token)}/{API_VERSION}"
         self.warnings: list[str] = []
 
     def _headers(self) -> dict:
@@ -221,6 +231,8 @@ def refresh_token(http: Http | None = None, token: str | None = None) -> dict:
     Returns {"access_token", "expires_in", "expires_at", "changed"}. Never prints the token."""
     http = http or Http()
     token = token or env("IG_ACCESS_TOKEN", http.dry_run)
+    if host_for(token) == FB_HOST:
+        raise SkipForNow("Instagram goes through the Pryce Digital Page token, which has no IG refresh step")
     r = http.request("GET", f"{HOST}/refresh_access_token",
                      params={"grant_type": "ig_refresh_token", "access_token": token},
                      dry={"access_token": token, "token_type": "bearer", "expires_in": 5183944})

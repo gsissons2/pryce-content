@@ -153,6 +153,17 @@ This repo is public, so the report script never prints senders, subjects or coun
 
 ## J. Facebook Page (about 15 minutes)
 
+**Simplest setup (used since 19 Dec 2026): one secret, `FB_USER_TOKEN`.** The Meta app "Pryce Publisher"
+is authorised for the Pryce Digital Page and @madebypryce only. Make a user token in the Graph API Explorer
+(app Pryce Publisher, permissions: pages_show_list, pages_read_engagement, pages_manage_posts,
+pages_manage_engagement, pages_read_user_content, pages_manage_metadata, business_management,
+instagram_basic, instagram_content_publish, instagram_manage_comments, instagram_manage_insights,
+instagram_manage_messages), open it in the Access Token Debugger, press **Extend Access Token**, and save
+the long-lived token as the `FB_USER_TOKEN` secret. `publish/metaauth.py` then gets the Page token at run time
+and fills FB_PAGE_*, IG_* (Instagram through graph.facebook.com) and SWIPE_* for every workflow. It refuses
+to fill anything unless the token returns Page 1424105964130333 with @madebypryce (17841416529103196) linked.
+The user token lasts about 60 days; the weekly token check warns when it stops working.
+
 Every post that has an Instagram slot also goes to the Pryce Digital Facebook Page at the same time: carousels as a multi-photo post, videos as a Page Reel. Keyword comments there get the same DM as on Instagram.
 
 1. **[Graham]** If there is no Pryce Digital Facebook Page yet: facebook.com, Menu, Page, Create. Name `Pryce Digital`, category Web Designer, then add the logo, prycedigital.com and studio@prycedigital.com. Location just Melbourne.

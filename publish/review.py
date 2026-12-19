@@ -22,7 +22,7 @@ import requests
 
 from .common import PublishError
 from .http import Http
-from . import zernio
+from . import metaauth, zernio
 
 ROOT = Path(__file__).resolve().parent.parent
 LABEL = "weekly-review"
@@ -65,8 +65,8 @@ IG_METRICS = "views,reach,likes,comments,shares,saved"
 
 def ig_metrics_for(http: Http, token: str, media_id: str) -> dict:
     """Instagram's own insights for a post we published direct (no Zernio needed)."""
-    from .instagram import API_VERSION
-    r = http.request("GET", f"{IG_HOST}/{API_VERSION}/{media_id}/insights",
+    from .instagram import API_VERSION, host_for
+    r = http.request("GET", f"{host_for(token)}/{API_VERSION}/{media_id}/insights",
                      params={"metric": IG_METRICS, "access_token": token}, dry={"data": []})
     if r.status_code >= 400:
         return {}
@@ -159,6 +159,7 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--issue", action="store_true")
     ap.add_argument("--calibrate", action="store_true", help="teach the pre-post check from these results (engine/calibrate.py)")
     args = ap.parse_args(argv)
+    metaauth.setup()
     key = os.environ.get("ZERNIO_API_KEY", "")
     ig_token = os.environ.get("IG_ACCESS_TOKEN", "")
     http = Http(dry_run=not key)
