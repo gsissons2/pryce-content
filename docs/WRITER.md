@@ -12,6 +12,7 @@ This is the instruction file for the weekly writing run (a scheduled Claude task
 5a. Read each post's `out/<id>/prepost.json` (the pre-post check). Fix every hook and one-idea point by editing the spec, and get every post to 80 or more. Under 60 the batch is held and won't post. `python engine/prepost.py queue/<spec>.json` checks a spec quickly before rendering.
 6. Look at every rendered slide and the video cover frames yourself. If anything looks wrong (marker on top of text, awkward line break, photo that does not fit the business), fix it.
 7. Check the grid: `python engine/grid.py <last week's final 3 Instagram specs> queue/<new files> --render --out out/grid.jpg`. Look at `out/grid.jpg` and fix every rotation warning by changing `data.cover` (or swapping two posts' days), then re-render those posts. See "Grid variety" below.
+7a. Check the style rotation: `python engine/mix.py queue/*.json --out out/` (the PR preview runs it too and lists the same warnings under "Style mix"). It warns when one video style family (the format plus `data.scene`, or `data.mode` for the booking walk) is used twice in one day, sits in the same slot (morning, lunch, evening, night) two days running, or is used more than 5 times in a Monday to Sunday week, and when two specs put the same script, hook or rendered file on one platform. Fix each by swapping days or slots, or by changing the family; a hook variant (`"variantOf"`, SPEC.md) needs a new opening line and a different family, not the same script again. They are warnings, not failures.
 8. Commit the specs (not `out/`), push the branch, open a PR titled `Posts for week of <date>` (or mark the draft ready). The PR body is a table: date, time, platforms, format, hook. The render-preview workflow adds the images.
 9. Stop. Do not merge.
 
@@ -209,6 +210,8 @@ The kit sets the fonts; the writer's job is to write words that suit them.
 
 ## Formats wanted (build these next, in a Claude Code session)
 
-- `stat-flash`: a 6 to 8 second single-number video for TikTok and Shorts volume.
+Built since this list began (FORMATS.md has each one): the number flash (`scene-video`, `data.scene: "flash"`), the booking walk (`race-video`, `data.mode: "walk"`), the speed race (`race-video`) and the kinetic, chat, receipt and lock scenes (`scene-video`).
+
 - `spot-the-problem`: a before screen shown for 3 seconds with "what's wrong here?", then the answer.
+- `answer-video`: one question an owner would search, answered in 15 seconds with one sum or one step on screen.
 - A `story-video` take on the data posts (one number, a guest or owner reacting to it).

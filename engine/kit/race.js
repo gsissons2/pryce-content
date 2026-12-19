@@ -19,6 +19,9 @@
 //   sheets {left: {kind: "web"|"booked", title, sub, button}, right: {...}}
 //   lost {title, sub}
 //   cta {word, sub}                        end card: "Comment WORD" + one line
+//   mode "walk"                            booking walk: the clock becomes two tap counters, one per phone, that
+//                                          climb with every thumb tap (each typed box is one tap). Run the usual
+//                                          site first ("left-big" beats), then the same booking on the redesign.
 (function () {
   const { esc } = window.KIT;
   const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
@@ -112,6 +115,11 @@
   #v .clock .live{width:18px;height:18px;border-radius:9px;background:#FF5C5C;box-shadow:0 0 18px #FF5C5C}
   #v .clock .tm{font-family:"Martian Mono",monospace;font-weight:800;font-size:58px;letter-spacing:-.02em;font-variant-numeric:tabular-nums;color:#F4F1EA}
   #v .clock .ap{font-family:"Geist Mono",monospace;font-size:30px;color:#8A867D}
+  #v .taps{display:flex;gap:28px;align-items:center}
+  #v .taps .tc{display:flex;align-items:baseline;gap:14px;padding:12px 30px 14px;border-radius:999px;color:#0B0B0B;transform-origin:50% 60%}
+  #v .taps .tc.l{background:var(--warn)}#v .taps .tc.r{background:var(--acc)}
+  #v .taps .tc b{font-family:"Big Shoulders",Geist,sans-serif;font-weight:800;font-size:84px;line-height:.9;font-variant-numeric:tabular-nums;min-width:44px;text-align:right}
+  #v .taps .tc span{font-weight:600;font-size:34px}
   #v .ph{position:absolute;left:0;top:0;width:${BW}px;height:${BH}px;transform-origin:50% 0}
   #v .ph .chip{position:absolute;left:50%;top:-74px;transform:translateX(-50%);white-space:nowrap;font-weight:600;font-size:32px;letter-spacing:-.01em;padding:12px 22px;border-radius:14px;display:flex;gap:12px;align-items:center}
   #v .ph .chip.l{background:var(--warn);color:#0B0B0B}#v .ph .chip.r{background:var(--acc);color:#0B0B0B}
@@ -164,7 +172,9 @@
     const c = d.cta || {};
     const html = `<style>${STYLE}</style><div id="v"><div class="bg"></div><div class="glow g" id="gG"></div><div class="glow r" id="gR"></div>
       <div class="cap">${caps}</div>
-      <div class="hud"><div class="clock"><span class="live"></span><span class="tm" id="clk">10:40:00</span><span class="ap">${hh >= 12 ? "PM" : "AM"}</span></div></div>
+      <div class="hud">${d.mode === "walk"
+        ? `<div class="taps"><div class="tc l" id="tcL"><b>0</b><span>taps</span></div><div class="tc r" id="tcR"><b>0</b><span>taps</span></div></div>`
+        : `<div class="clock"><span class="live"></span><span class="tm" id="clk">10:40:00</span><span class="ap">${hh >= 12 ? "PM" : "AM"}</span></div>`}</div>
       ${phone("L", d.before.screen)}${phone("R", d.after.screen)}
       <div class="stamp" id="stamp"><span class="t1">${esc((d.lost || {}).title || "Booked on Booking.com")}</span><span class="t2">${esc((d.lost || {}).sub || "")}</span></div>
       <div class="endc" id="endc"><div class="pill"><span class="mono">${esc(c.kicker || "Want yours checked?")}</span><span class="w">Comment ${esc(c.word || "AUDIT")}</span></div><p class="sub" data-max-lines="3">${esc(c.sub || "")}</p></div>
@@ -209,7 +219,7 @@
     d.beats.forEach((b, i) => { if (i && b.focus !== d.beats[i - 1].focus && /big|end/.test(b.focus + d.beats[i - 1].focus)) R.sfx.push({ at: R.T[i][0], kind: "whoosh" }); });
     const raceEnd = R.lostAt ?? R.T[R.T.length - 1][0];
     const lost = R.acts.L.find(a => a.k === "lost"); const stop = lost ? lost.t : raceEnd;
-    for (let s = 0.5; s < stop; s += 1) R.sfx.push({ at: s, kind: "tick" });
+    if (d.mode !== "walk") for (let s = 0.5; s < stop; s += 1) R.sfx.push({ at: s, kind: "tick" });
     R.sfx.sort((a, b) => a.at - b.at);
     R.doneAt = { L: (R.acts.L.find(a => a.k === "lost") || {}).t ?? Infinity, R: (R.acts.R.find(a => a.k === "sheet") || {}).t ?? Infinity };
   }
@@ -285,10 +295,19 @@
     // clock: real seconds from the start time; stops once the race is decided
     const endAt = T[T.length - 1][0], cs = Math.floor(R.clock0 + Math.min(t, endAt));
     const h = Math.floor(cs / 3600) % 24, mi = Math.floor(cs / 60) % 60, se = cs % 60;
-    document.getElementById("clk").textContent = `${h > 12 ? h - 12 : h}:${String(mi).padStart(2, "0")}:${String(se).padStart(2, "0")}`;
+    const clk = document.getElementById("clk");
+    if (clk) clk.textContent = `${h > 12 ? h - 12 : h}:${String(mi).padStart(2, "0")}:${String(se).padStart(2, "0")}`;
+    // booking walk: each counter is the number of thumb taps so far on its phone, with a bump on every tap
+    for (const s of ["L", "R"]) {
+      const tc = document.getElementById(`tc${s}`); if (!tc) continue;
+      const done = R.acts[s].filter(a => a.k === "tap" && a.t <= t), last = done.length ? done[done.length - 1].t : -9;
+      tc.querySelector("b").textContent = done.length;
+      tc.style.transform = `scale(${1 + 0.16 * Math.sin(clamp((t - last) / 0.3) * Math.PI)})`;
+      tc.style.opacity = done.length || R.acts[s].length === 0 ? 1 : 0.45;
+    }
     const isEnd = beat.focus === "end", endP = isEnd ? ease((t - T[i][0]) / 0.5) : 0;
     document.querySelector("#v .hud").style.opacity = 1 - endP;
-    document.querySelector("#v .live").style.opacity = Math.floor(t * 2) % 2 ? 0.35 : 1;
+    const live = document.querySelector("#v .live"); if (live) live.style.opacity = Math.floor(t * 2) % 2 ? 0.35 : 1;
     const ec = document.getElementById("endc"); ec.style.opacity = endP; ec.style.transform = `translateY(${(1 - endP) * 40}px) scale(${0.96 + 0.04 * endP})`;
     // glow behind the winner, red behind the loser
     const gG = document.getElementById("gG"), gR = document.getElementById("gR");
@@ -299,7 +318,7 @@
     const st = document.getElementById("stamp"), lost = R.acts.L.find(a => a.k === "lost");
     if (lost && t >= lost.t + 0.15) {
       const p = clamp((t - lost.t - 0.15) / 0.28), s = p < 1 ? 1.6 - 0.6 * ease(p) : 1;
-      st.style.opacity = (p > 0 ? 1 : 0) * (1 - endP);
+      st.style.opacity = (p > 0 ? 1 : 0) * (1 - endP) * (pl.left + pl.width / 2 < 60 ? 0 : 1); // gone while its phone is off screen
       st.style.transform = `translate(-50%,0) translate(${pl.left + pl.width / 2 - 540}px,${pl.top - 330 + 330 * (pl.height / 1000)}px) rotate(-6deg) scale(${s})`;
     } else st.style.opacity = 0;
   }

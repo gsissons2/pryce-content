@@ -5,6 +5,7 @@
 //   "chat"      a text thread plays out (guest and owner), typing dots, read receipts
 //   "receipt"   a receipt prints line by line; amounts count up
 //   "lock"      notifications stack on a phone's lock screen; the clock moves on
+//   "flash"     a 6 to 8 s single-number video; built in flash.js
 // Every beat has a spoken line (vo) and on-screen words lifted from it (text). The end beat
 // (scene: any, beat.end true or last beat) shows "Comment WORD" from data.cta.
 //

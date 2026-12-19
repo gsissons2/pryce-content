@@ -28,12 +28,17 @@ TAG = re.compile(r"\[[^\]]*\]")
 
 
 def family(spec: dict) -> str | None:
-    """The style family of a video: its format, plus the scene for scene-video. None for carousels."""
+    """The style family of a video: its format, plus data.scene (scene-video) or data.mode (race-video).
+    None for carousels."""
     f = spec.get("format", "")
     if f not in VIDEOS:
         return None
-    scene = (spec.get("data") or {}).get("scene") if f == "scene-video" else None
-    return f"{f}:{scene or 'kinetic'}" if f == "scene-video" else f
+    d = spec.get("data") or {}
+    if f == "scene-video":
+        return f"{f}:{d.get('scene') or 'kinetic'}"
+    if f == "race-video" and d.get("mode"):
+        return f"{f}:{d['mode']}"  # the booking walk is its own family
+    return f
 
 
 def _times(spec: dict) -> dict[str, datetime]:
