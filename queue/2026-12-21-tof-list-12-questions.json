@@ -1,0 +1,202 @@
+{
+ "id": "2026-12-21-tof-list-12-questions",
+ "format": "list-carousel",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "business-owner",
+  "topic": "12-questions-website-answers",
+  "hookShape": "list"
+ },
+ "schedule": {
+  "instagram": "2026-12-21T19:00:00+11:00",
+  "tiktok": "2026-12-21T19:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Business owners: 12 questions your website should answer. Save this and check yours on your phone tonight.\n\nAt first glance: What do you do? Where are you? Are you open now?\n\nBefore they decide: How much is it? What do I get? Is it any good?\n\nThe usual worries: Can I trust you? Is it right for me? How soon?\n\nWhen they are ready: What do I do next? How do I reach you? How do I find you?\n\nFollow for more plain website tips.\n\n#smallbusinessowner #websitetips #smallbusinesstips #webdesign #australiansmallbusiness",
+  "tiktok": "Business owners: 12 questions your website should answer. Save it and check yours tonight. #smallbusinessowner #websitetips #webdesign"
+ },
+ "alt": [
+  "Business owners: 12 questions your website should answer. Small phones show example websites for a café, a plumber, a motel, a pizza restaurant, a roofer, a caravan park and a bathroom builder.",
+  "At first glance. 1, what do you do? Say it in one plain line at the top. 2, where are you? Name your suburb, or the areas you travel to. 3, are you open now? Show today’s hours near the top of the page.",
+  "Before they decide. 4, how much is it? Show a price, or a starting price, on the page. 5, what do i get? Describe it in plain details, not words like quality. 6, is it any good? Show real photos of your own work or place.",
+  "The usual worries. 7, can i trust you? Show your licence, your reviews, or how long you have traded. 8, is it right for me? Answer the question people always ring to ask. 9, how soon? Say how fast you reply, deliver or turn up.",
+  "When they are ready. 10, what do i do next? One clear button: call, book or order. 11, how do i reach you? A phone number that rings when it is tapped. 12, how do i find you? A map people can tap for directions.",
+  "Worth keeping. Save this, and check your own website tonight. Open it on your phone and tick off all 12."
+ ],
+ "hooks": [
+  {
+   "text": "12 questions your website should answer",
+   "structure": "1 promise and proof",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "12 things a stranger asks your website",
+   "structure": "2 motion toward the payoff",
+   "score": 7,
+   "runnerUp": true
+  },
+  {
+   "text": "Answer these 12 questions on your website.",
+   "structure": "4 command",
+   "score": 7
+  },
+  {
+   "text": "Your website can answer 12 questions for you.",
+   "structure": "5 capability",
+   "score": 6
+  },
+  {
+   "text": "12 answers that stop people ringing to ask",
+   "structure": "6 outcome",
+   "score": 6
+  }
+ ],
+ "data": {
+  "audience": "Business owners",
+  "hook": "12 questions your website should answer",
+  "footer": "Follow for more plain website tips.",
+  "cover": {
+   "bg": "amber",
+   "screens": [
+    "fernleaf-after",
+    "southgate-after",
+    "wattlecreek-after",
+    "corrabelle-after",
+    "stormwren-after",
+    "kelpwater-after",
+    "brindlow-after",
+    "varrowdale-after"
+   ]
+  },
+  "groups": [
+   {
+    "title": "At first glance",
+    "items": [
+     {
+      "name": "What do you do?",
+      "why": "Say it in one plain line at the top.",
+      "visual": {
+       "screen": "stormwren-after",
+       "focus": "headline"
+      }
+     },
+     {
+      "name": "Where are you?",
+      "why": "Name your suburb, or the areas you travel to.",
+      "visual": {
+       "screen": "stormwren-after",
+       "focus": "area"
+      }
+     },
+     {
+      "name": "Are you open now?",
+      "why": "Show today’s hours near the top of the page.",
+      "visual": {
+       "screen": "fernleaf-after",
+       "focus": "open-now"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Before they decide",
+    "items": [
+     {
+      "name": "How much is it?",
+      "why": "Show a price, or a starting price, on the page.",
+      "visual": {
+       "screen": "kelpwater-after",
+       "focus": "rates"
+      }
+     },
+     {
+      "name": "What do I get?",
+      "why": "Describe it in plain details, not words like quality.",
+      "visual": {
+       "screen": "sallowmere-after",
+       "focus": "inside"
+      }
+     },
+     {
+      "name": "Is it any good?",
+      "why": "Show real photos of your own work or place.",
+      "visual": {
+       "screen": "brindlow-after",
+       "focus": "jobs"
+      }
+     }
+    ]
+   },
+   {
+    "title": "The usual worries",
+    "items": [
+     {
+      "name": "Can I trust you?",
+      "why": "Show your licence, your reviews, or how long you have traded.",
+      "visual": {
+       "icon": "shield"
+      }
+     },
+     {
+      "name": "Is it right for me?",
+      "why": "Answer the question people always ring to ask.",
+      "visual": {
+       "screen": "corrabelle-after",
+       "focus": "answer"
+      }
+     },
+     {
+      "name": "How soon?",
+      "why": "Say how fast you reply, deliver or turn up.",
+      "visual": {
+       "screen": "southgate-after",
+       "focus": "available"
+      }
+     }
+    ]
+   },
+   {
+    "title": "When they are ready",
+    "items": [
+     {
+      "name": "What do I do next?",
+      "why": "One clear button: call, book or order.",
+      "visual": {
+       "screen": "fernleaf-after",
+       "focus": "order"
+      }
+     },
+     {
+      "name": "How do I reach you?",
+      "why": "A phone number that rings when it is tapped.",
+      "visual": {
+       "screen": "varrowdale-after",
+       "focus": "call"
+      }
+     },
+     {
+      "name": "How do I find you?",
+      "why": "A map people can tap for directions.",
+      "visual": {
+       "screen": "fernleaf-after",
+       "focus": "map",
+       "at": [
+        0.5,
+        0.9
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this. Check your own website tonight.",
+   "sub": "Open it on your phone and tick off all 12."
+  }
+ },
+ "published": {}
+}

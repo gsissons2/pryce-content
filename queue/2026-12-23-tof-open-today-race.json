@@ -1,0 +1,154 @@
+{
+ "id": "2026-12-23-tof-open-today-race",
+ "format": "race-video",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "anyone",
+  "topic": "open-today-on-first-screen",
+  "hookShape": "question"
+ },
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-23T07:30:00+11:00",
+  "youtube": "2026-12-23T07:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "It is 7:30 in the morning on 23 December and you need a plumber. Here are the same plumber’s old and new websites.\n\nThe old one only says the office is closed for Christmas. The new one says ‘Open today’ at the top, with this week’s hours underneath.\n\nSave this. Does your website say you are open today? Follow for more plain website tips.\n\n#webdesign #websitedesign #beforeandafter #websitetips #smallbusinessowner",
+  "youtube": {
+   "title": "Does your website say you are open today?",
+   "description": "It is 7:30 in the morning on 23 December and you need a plumber. Here are the same plumber’s old and new websites. The old one only says the office is closed for Christmas, although the plumber is working. The new one says ‘Open today’ at the top, and one tap rings them.\n\nSave this. Does your website say you are open today?\n\n#webdesign #beforeandafter #websitetips"
+  }
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "You need a plumber this morning.",
+   "structure": "2 motion toward the payoff",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Does your website say you are open today?",
+   "structure": "3 a figure to beat",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Say you are open on your first screen.",
+   "structure": "4 command",
+   "score": 7
+  },
+  {
+   "text": "Your website can say open today.",
+   "structure": "5 capability",
+   "score": 6
+  },
+  {
+   "text": "This line tells people you are open.",
+   "structure": "6 outcome",
+   "score": 5
+  }
+ ],
+ "data": {
+  "audience": "Anyone with a website",
+  "business": "Varrowdale Plumbing",
+  "trialReel": true,
+  "before": {
+   "screen": "screens/varrowdale-before.json"
+  },
+  "after": {
+   "screen": "screens/varrowdale-after.json"
+  },
+  "clock": "07:30",
+  "clockSec": 2,
+  "labels": {
+   "left": "The plumber’s old website",
+   "right": "The same plumber’s new website"
+  },
+  "done": {
+   "left": "✕ Tried someone else",
+   "right": "✓ Rang the plumber"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "You need a plumber this morning.",
+    "vo": "[curious] You need a plumber. You check the website this morning, at seven thirty.",
+    "left": [
+     {
+      "tap": "notice",
+      "at": 2.4
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "The old website says ‘office closed’.",
+    "vo": "[flat] The old website says the office is closed for Christmas.",
+    "left": [
+     {
+      "tap": "notice",
+      "at": 0.4
+     },
+     {
+      "tap": "contact",
+      "at": 2.0
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "But the plumber is working today.",
+    "vo": "[dry] But the plumber is working today. You try someone else.",
+    "left": [
+     {
+      "lost": true,
+      "at": 2.0
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "The new website says ‘Open today’.",
+    "vo": "[upbeat] The new website says Open today. One tap rings.",
+    "right": [
+     {
+      "tap": "call",
+      "at": 1.7
+     },
+     {
+      "sheet": true,
+      "at": 1.95
+     }
+    ]
+   },
+   {
+    "focus": "end",
+    "text": "Save this.",
+    "vo": "[warm] Save this. Does your website say you are open today?"
+   }
+  ],
+  "sheets": {
+   "right": {
+    "kind": "booked",
+    "title": "Calling Varrowdale Plumbing",
+    "sub": "Open today · 7am to 5pm"
+   }
+  },
+  "lost": {
+   "title": "Tried someone else",
+   "sub": "Wed 23 Dec · the website did not say ‘open’"
+  },
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this.",
+   "sub": "Does your website say you are open today?"
+  }
+ },
+ "published": {}
+}

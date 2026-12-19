@@ -1,6 +1,7 @@
 {
  "id": "2027-01-10-dogs-welcome-flash",
  "format": "scene-video",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "variantOf": "2027-01-06-dogs-text-570",
@@ -9,10 +10,10 @@
   "youtube": "2027-01-10T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Cabin and caravan park owners: does your homepage say whether dogs can come?\n\n16 of the 33 Gippsland park homepages I opened on 9 Dec never mention dogs. A dog owner who can’t tell books the park that says yes.\n\nComment DOGS and I’ll send you a free 2-minute video of your homepage on a phone.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #webdesign",
+  "instagram": "Cabin and caravan park owners: does your homepage say whether dogs can come?\n\n16 of the 33 Gippsland park homepages I opened on 9 Dec never mention dogs. A dog owner who can’t tell books the park that says yes.\n\nSave this, and put ‘Dogs welcome’ or ‘Sorry, no dogs’ in the first line of your homepage tonight. Follow for one website fix a day.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #webdesign",
   "youtube": {
    "title": "How to get more direct bookings: does your park say dogs OK?",
-   "description": "On 9 Dec 2026 I opened 33 independent Gippsland cabin and caravan park homepages. 16 never mention dogs or pets. One step for tonight: put ‘Dogs welcome’ in the first line of your homepage. Comment DOGS and I’ll send you a free 2-minute video of your homepage on a phone, or visit prycedigital.com/audit"
+   "description": "On 9 Dec 2026 I opened 33 independent Gippsland cabin and caravan park homepages. 16 never mention dogs or pets. One step for tonight: put ‘Dogs welcome’ or ‘Sorry, no dogs’ in the first line of your homepage. Follow for one website fix a day."
   }
  },
  "hooks": [
@@ -53,11 +54,10 @@
    "kicker": "We checked 33 caravan park websites",
    "hook": "Does your website say ‘dogs welcome’?",
    "value": "16",
-   "share": 48,
-   "line": "of the 33 park homepages we opened never mention dogs or pets.",
+   "line": "of 33 park homepages never mention dogs, so say yes or no on yours.",
    "source": "Pryce Digital check of 33 independent Gippsland cabin and caravan park homepages, 9 Dec 2026."
   },
-  "vo": "[dry] Sixteen of the thirty-three park homepages we opened never mention dogs. Does yours?",
+  "vo": "[dry] Sixteen of thirty-three park homepages never mention dogs. Say yes or no on yours.",
   "trialReel": true,
   "phone": {
    "screen": "tidewhistle-before",

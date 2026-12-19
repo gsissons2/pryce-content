@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-25-kinetic-holiday-hours",
+ "format": "scene-video",
+ "design": 2,
+ "funnel": "top",
+ "experiment": {
+  "breadth": "business-owner",
+  "topic": "holiday-hours",
+  "hookShape": "question"
+ },
+ "schedule": {
+  "instagram": "2026-12-25T12:30:00+11:00",
+  "tiktok": "2026-12-25T12:45:00+11:00",
+  "youtube": "2026-12-25T18:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "Business owners: is your website showing your holiday hours?\n\nThis week people check before they drive over or ring. Say at the top of the page if you are open today, then list this week’s hours day by day.\n\nSave this and check the hours on your own website tonight. Follow for more plain website tips.\n\n#smallbusinessowner #websitetips #smallbusinesstips #webdesign",
+  "tiktok": "Business owners: is your website showing your holiday hours? Say if you are open today, at the top. Save this and check yours tonight. #smallbusinessowner #websitetips #webdesign",
+  "youtube": {
+   "title": "Is your website showing your holiday hours?",
+   "description": "Business owners: this week people check before they drive over or ring. Say at the top of the page if you are open today, then list this week’s hours day by day.\n\nSave this and check the hours on your own website tonight.\n\n#smallbusinessowner #websitetips #webdesign"
+  }
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "Is your website showing holiday hours?",
+   "structure": "question the owner can answer tonight",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Open today? Your website should say so first.",
+   "structure": "5 capability",
+   "score": 7,
+   "runnerUp": true
+  },
+  {
+   "text": "Stop leaving last month’s hours on your website.",
+   "structure": "4 command",
+   "score": 7
+  },
+  {
+   "text": "1 line to add to your website this week.",
+   "structure": "1 promise and proof",
+   "score": 6
+  },
+  {
+   "text": "This tells people you are open today.",
+   "structure": "6 outcome",
+   "score": 5
+  }
+ ],
+ "data": {
+  "scene": "kinetic",
+  "audience": "Business owners",
+  "voice": {
+   "oneTake": true
+  },
+  "phone": {
+   "screen": "varrowdale-before",
+   "side": "right"
+  },
+  "beats": [
+   {
+    "text": "Is your website showing holiday *hours*?",
+    "vo": "[direct] Is your website showing your holiday hours?"
+   },
+   {
+    "tag": "Before",
+    "text": "This one shows the *usual* hours.",
+    "vo": "[dry] This one still shows the usual hours, Monday to Friday.",
+    "phone": {
+     "focus": "contact"
+    }
+   },
+   {
+    "tag": "After",
+    "bg": "blue",
+    "text": "The top says open *today*.",
+    "vo": "[upbeat] Here it is, fixed. The top says open today.",
+    "phone": {
+     "screen": "varrowdale-after",
+     "focus": "open"
+    }
+   },
+   {
+    "bg": "ink",
+    "text": "Then this week’s *hours*.",
+    "vo": "Then it lists this week’s hours, day by day.",
+    "phone": {
+     "screen": "varrowdale-after",
+     "focus": "hours"
+    }
+   },
+   {
+    "text": "",
+    "vo": "[warm] Save this, and check your hours tonight."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this.",
+   "sub": "Check the hours on your own website tonight."
+  }
+ },
+ "published": {},
+ "instagramGrid": false
+}

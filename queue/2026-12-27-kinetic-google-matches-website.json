@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-27-kinetic-google-matches-website",
+ "format": "scene-video",
+ "design": 2,
+ "funnel": "top",
+ "experiment": {
+  "breadth": "business-owner",
+  "topic": "google-matches-website",
+  "hookShape": "test-yourself"
+ },
+ "schedule": {
+  "instagram": "2026-12-27T07:30:00+11:00",
+  "youtube": "2026-12-27T07:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "Business owners: search your business name on Google, then check 3 things against your website.\n\nThe name, the phone number and the suburb that Google shows should be the same as on your website. Check your opening hours while you are there. If Google is wrong, sign in to Google and fix what it shows for your business. If your website is wrong, change it there.\n\nSave this and search your own name tonight. Follow for more plain website tips.\n\n#smallbusinessowner #websitetips #smallbusinesstips #webdesign",
+  "youtube": {
+   "title": "Search your business name on Google: 3 things to check",
+   "description": "Business owners: the name, the phone number and the suburb that Google shows should be the same as on your website. Check your opening hours while you are there. If Google is wrong, sign in to Google and fix what it shows for your business. If your website is wrong, change it there.\n\nSave this and search your own name tonight.\n\n#smallbusinessowner #websitetips #webdesign"
+  }
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "Search your business name on Google. Does it match your website?",
+   "structure": "4 command",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "3 things Google and your website should both say.",
+   "structure": "1 promise and proof",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Does Google show the same phone number as your website?",
+   "structure": "question the owner can answer tonight",
+   "score": 7
+  },
+  {
+   "text": "Your website and Google can say the same thing.",
+   "structure": "5 capability",
+   "score": 5
+  },
+  {
+   "text": "This stops people ringing the wrong number.",
+   "structure": "6 outcome",
+   "score": 5
+  }
+ ],
+ "data": {
+  "scene": "kinetic",
+  "trialReel": true,
+  "audience": "Business owners",
+  "voice": {
+   "oneTake": true
+  },
+  "phone": {
+   "screen": "coppervane-after",
+   "side": "right"
+  },
+  "beats": [
+   {
+    "tag": "Search your business name on Google",
+    "text": "Does it match your *website*?",
+    "vo": "[direct] Search your business name on Google. Does it match your website? Check three things."
+   },
+   {
+    "tag": "Check 1",
+    "text": "Is the *name* the same?",
+    "vo": "One. Is the name the same as on your website?",
+    "phone": {
+     "focus": "head"
+    }
+   },
+   {
+    "tag": "Check 2",
+    "text": "Is the phone *number* the same?",
+    "vo": "Two. Is the phone number the same?",
+    "phone": {
+     "focus": "call"
+    }
+   },
+   {
+    "tag": "Check 3",
+    "text": "Is the *suburb* the same?",
+    "vo": "Three. Is the suburb the same?",
+    "phone": {
+     "focus": "area"
+    }
+   },
+   {
+    "tag": "If Google is wrong",
+    "bg": "blue",
+    "text": "Fix what Google *shows*.",
+    "vo": "[upbeat] If Google is wrong, fix what Google shows."
+   },
+   {
+    "text": "",
+    "vo": "[warm] Save this, and search your name tonight."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Google and your website",
+   "headline": "Save this.",
+   "sub": "Search your own business name tonight."
+  }
+ },
+ "published": {},
+ "instagramGrid": false
+}

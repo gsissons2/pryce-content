@@ -1,6 +1,7 @@
 {
  "id": "2027-01-04-tradies-one-in-four",
  "format": "scene-video",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -8,10 +9,10 @@
   "youtube": "2027-01-04T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Tradies: a slow website loses you the job. People with a leak or no power don’t wait for a page to load.\n\nWe tested 2,049 Australian trades websites with Google’s speed test. Nearly 1 in 4 (23.2%) scored under 50 out of 100 for speed on a phone.\n\nComment SPEED and I’ll send you a free 2-minute video of your homepage loading on a phone.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #smallbusinessowner #webdesign",
+  "instagram": "Tradies: a slow website loses you the job. People with a leak or no power don’t wait for a page to load.\n\nWe tested 2,049 Australian trades websites with Google’s free speed test. Nearly 1 in 4 scored under 50 out of 100 for speed on a phone.\n\nSave this, and time your own website on your phone tonight. Follow for one website fix a day.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #smallbusinessowner #webdesign",
   "youtube": {
    "title": "Why is my website so slow? Nearly 1 in 4 tradie websites are",
-   "description": "We tested 2,049 Australian trades websites with Google’s speed test (a lab test on a simulated phone). 23.2% scored under 50 out of 100 for speed on a phone. A slow website loses you the job, because people in a hurry do not wait. Comment SPEED and I’ll send you a free 2-minute video of your homepage loading on a phone, or visit prycedigital.com/audit"
+   "description": "We tested 2,049 Australian trades websites with Google’s free speed test, which loads each website on a test phone. Nearly 1 in 4 scored under 50 out of 100 for speed on a phone. A slow website loses you the job, because people in a hurry do not wait. Time your own website on your phone tonight. Follow for one website fix a day."
   }
  },
  "hooks": [
@@ -54,10 +55,10 @@
    "qualifier": "Nearly",
    "value": "1 in 4",
    "share": 23.2,
-   "line": "tradie websites were slow on phones: under 50 out of 100 in Google’s test.",
-   "source": "Pryce Digital study, 2,049 Australian trades websites, Google’s speed test run in a lab, 2026. Exact figure: 23.2%."
+   "line": "tradie websites we tested were slow on a phone, so time yours tonight.",
+   "source": "Pryce Digital study of 2,049 Australian trades websites, 2026. Slow: under 50 out of 100 in Google’s speed test."
   },
-  "vo": "[dry] Nearly one in four tradie websites were slow on a phone in Google’s speed test.",
+  "vo": "[dry] Nearly one in four tradie websites were slow. Time yours tonight.",
   "trialReel": true,
   "phone": {
    "screen": "southgate-before",

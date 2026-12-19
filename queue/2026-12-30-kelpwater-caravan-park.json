@@ -1,6 +1,7 @@
 {
  "id": "2026-12-30-kelpwater-caravan-park",
  "format": "redesign-carousel",
+ "funnel": "top",
  "design": 2,
  "markStyle": "numbers",
  "schedule": {
@@ -8,16 +9,16 @@
   "tiktok": "2026-12-30T19:30:00+11:00"
  },
  "captions": {
-  "instagram": "Caravan park owners: your January prices are a PDF download.\n\nIt’s school holidays, and parents are booking January on a phone, at night, once the kids are in bed. A typical caravan park homepage hands them a price list PDF to pinch and zoom, a booking form to print, and office hours of 9 to 5. So they book the park down the road that takes a booking online.\n\nOn 9 Dec I checked 33 independent Gippsland cabin and caravan park homepages: 26 show no price on the page.\n\nThe redesign puts January’s prices on the page, says which sites are still available, and books the site with one button. Nothing to download, nothing to print.\n\nAre your January prices still a PDF? Comment AUDIT and I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first, in plain English.\n\n#caravanparkowner #holidayparkowner #tourismbusiness #accommodationmarketing #smallbusinessowner",
-  "tiktok": "Caravan park owners: your January prices are a PDF download. Parents are booking school holidays on a phone tonight. Comment AUDIT for a free check of your website. #caravanparkowner #holidayparkowner #tourismbusiness"
+  "instagram": "Caravan park owners: your January prices are a PDF download.\n\nIt’s school holidays, and parents are booking January on a phone, at night, once the kids are in bed. A typical caravan park homepage hands them a price list PDF to pinch and zoom, a booking form to print, and office hours of 9 to 5. So they book the park down the road that takes a booking online.\n\nOn 9 Dec I checked 33 independent Gippsland cabin and caravan park homepages: 26 show no price on the page.\n\nThe redesign puts January’s prices on the page, says which camp sites are still available, and books one with a single button. Nothing to download, nothing to print.\n\nAre your January prices still a PDF? Save this and try to find a price on your own website tonight. Follow for one website fix a day.\n\n#caravanparkowner #holidayparkowner #tourismbusiness #accommodationmarketing #smallbusinessowner",
+  "tiktok": "Caravan park owners: your January prices are a PDF download. Parents are booking school holidays on a phone tonight. Save this and try to find a price on your own website. #caravanparkowner #holidayparkowner #tourismbusiness"
  },
  "alt": [
   "Website redesign, for caravan park owners. Your January prices are a PDF download. 26 of the 33 caravan park homepages I checked show no price on the page. The usual caravan park homepage and the redesign, angled side by side.",
   "Up close: the usual homepage’s ‘2026/27 Tariff (PDF)’ download button, next to the redesign’s January rates written on the page: powered site $58 a night, unpowered site $44, cabin $165.",
   "The usual homepage with numbered problems: the rates are a PDF download, booking is a form to print and send back, and the office is open 9am to 5pm.",
-  "The redesign: ‘School holidays, sites still free’ on the first photo, January rates on the page, and a powered site for Sat 9 to Sat 16 Jan, 7 nights, $406, booked with one button.",
+  "The redesign: ‘School holidays, camp sites left’ on the first photo, January rates on the page, and a powered site for Sat 9 to Sat 16 Jan, 7 nights, $406, booked with one button.",
   "26 of 33 independent Gippsland cabin and caravan park homepages checked on 9 Dec 2026 show no price. 9 pm, kids in bed, a parent checks January. Who gets the booking? Your site now, a PDF and a form to print: not tonight. The park down the road, books online: them. Your site redesigned, rates on the page and a site booked online: you.",
-  "Are your January prices still a PDF? Comment AUDIT and I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first, in plain English."
+  "Know one? Send this to a park owner whose prices are a PDF. Or save it, and try to find a price on your own website tonight. Follow for one website fix a day."
  ],
  "data": {
   "business": "Kelpwater Caravan Park",
@@ -67,8 +68,8 @@
    "stat": "Prices: on the page",
    "items": [
     {
-     "title": "Sites still available",
-     "body": "The first photo says there are sites left for the school holidays.",
+     "title": "Camp sites left",
+     "body": "The first photo says there are camp sites left for the school holidays.",
      "mark": "holidays",
      "anchor": {
       "x": 1.1,
@@ -85,7 +86,7 @@
      }
     },
     {
-     "title": "Book a site online",
+     "title": "Book a camp site",
      "body": "Dates, price and one button. Nothing to print.",
      "mark": "book",
      "anchor": {
@@ -137,13 +138,13 @@
    }
   },
   "cta": {
-   "dm": true,
-   "rec": false,
-   "kicker": "Are your January prices still a PDF?",
-   "headline": "Comment AUDIT.",
-   "sub": "I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first, in plain English."
+   "kicker": "Know one?",
+   "headline": "Save this. Check your own website tonight.",
+   "sub": "Or save it, and try to find a price on your own website tonight. Follow for one website fix a day.",
+   "shareSub": "Or save it, and try to find a price on your own website tonight. Follow for one website fix a day."
   },
-  "audience": "Caravan park owners"
+  "audience": "Caravan park owners",
+  "share": "Send this to a park owner whose prices are a PDF."
  },
  "published": {}
 }

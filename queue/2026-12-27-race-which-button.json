@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-27-race-which-button",
+ "format": "race-video",
+ "design": 2,
+ "funnel": "top",
+ "experiment": {
+  "breadth": "anyone",
+  "topic": "which-button",
+  "hookShape": "which-would-you-pick"
+ },
+ "schedule": {
+  "instagram": "2026-12-27T12:30:00+11:00",
+  "youtube": "2026-12-27T12:15:00+11:00",
+  "tiktok": "2026-12-27T12:45:00+11:00"
+ },
+ "captions": {
+  "instagram": "Your roof leaks and you need help now. Which button would you tap?\n\nOne roofer, two websites. On the first, the button says contact us and opens a form to fill in. On the second, the button says call, and one tap rings the roofer.\n\nSave this, then tap the biggest button on your own website and see what it does.\n\n#webdesign #websitedesign #websitetips #beforeandafter #smallbusinessowner",
+  "tiktok": "Your roof leaks and you need help now. Which button would you tap? Save this, then tap the biggest button on your own website. #webdesign #websitetips #beforeandafter",
+  "youtube": {
+   "title": "Your roof leaks. Which website helps you faster?",
+   "description": "One roofer, two websites. On the first, the button says contact us and opens a form to fill in. On the second, the button says call, and one tap rings the roofer.\n\nSave this, then tap the biggest button on your own website and see what it does.\n\n#webdesign #websitetips #beforeandafter"
+  }
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "Your roof leaks. Which website helps?",
+   "structure": "question",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "2 buttons. Only 1 gets you help.",
+   "structure": "1 promise and proof",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "One roofer, 2 websites. Watch the clock.",
+   "structure": "2 motion toward the payoff",
+   "score": 7
+  },
+  {
+   "text": "What does the biggest button on your website do?",
+   "structure": "question the owner can answer tonight",
+   "score": 7
+  },
+  {
+   "text": "Stop sending people to a form.",
+   "structure": "4 command",
+   "score": 5
+  }
+ ],
+ "data": {
+  "trialReel": true,
+  "audience": "Anyone with a website",
+  "business": "Stormwren Roofing",
+  "before": {
+   "screen": "screens/stormwren-before.json"
+  },
+  "after": {
+   "screen": "screens/stormwren-after.json"
+  },
+  "clock": "07:10",
+  "clockSec": 12,
+  "labels": {
+   "left": "Button says ‘Contact us’",
+   "right": "Button says ‘Call’"
+  },
+  "done": {
+   "left": "✕ Still filling in a form",
+   "right": "✓ Phone is ringing"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "Your roof leaks. Which website helps?",
+    "vo": "[curious] Your roof leaks. Which website helps you faster?"
+   },
+   {
+    "focus": "both",
+    "text": "Every minute counts.",
+    "vo": "Water is coming in, so every minute counts.",
+    "left": [
+     {
+      "tap": "contact",
+      "at": 1.2
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "‘Contact us’ opens a form.",
+    "vo": "[dry] One button says contact us. It opens a form.",
+    "left": [
+     {
+      "sheet": true,
+      "at": 0.2
+     },
+     {
+      "lost": true,
+      "at": 2.2
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "‘Call’ rings the roofer.",
+    "vo": "[upbeat] The other says call. One tap rings the roofer.",
+    "right": [
+     {
+      "tap": "call",
+      "at": 1.5
+     },
+     {
+      "sheet": true,
+      "at": 1.9
+     }
+    ]
+   },
+   {
+    "focus": "end",
+    "text": "",
+    "vo": "[warm] Save this, and tap the biggest button on your own website."
+   }
+  ],
+  "sheets": {
+   "left": {
+    "kind": "web",
+    "title": "Contact us",
+    "sub": "Please fill in the form below and we will be in touch.",
+    "button": "OPEN THE FORM"
+   },
+   "right": {
+    "kind": "booked",
+    "title": "Calling Stormwren Roofing",
+    "sub": "0491 570 737"
+   }
+  },
+  "lost": {
+   "title": "Still no one to talk to",
+   "sub": "A form to fill in, then a wait"
+  },
+  "cta": {
+   "mode": "save",
+   "kicker": "Check yours tonight",
+   "headline": "Save this.",
+   "sub": "Tap the biggest button on your own website. What does it do?"
+  }
+ },
+ "published": {},
+ "instagramGrid": false
+}

@@ -1,13 +1,14 @@
 {
  "id": "2027-01-03-flash-nine-in-ten",
  "format": "scene-video",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
   "instagram": "2027-01-03T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Motel, B&B and park owners: how long does your website take to open on a phone?\nWe tested 12,621 Australian small-business websites. Nearly 9 in 10 (88.3%) took longer than 2.5 seconds, which is what Google calls good. A guest booking the Australia Day long weekend on a phone won’t wait for a slow page.\n\nComment SPEED and I’ll send you a free 2-minute video of your own website loading on a phone, and the first thing I’d fix.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
+  "instagram": "Motel, B&B and park owners: how long does your website take to open on a phone?\nWe tested 12,621 Australian small-business websites of all kinds. Nearly 9 in 10 (88.3%) took longer than 2.5 seconds, which is what Google calls good. A guest booking the Australia Day long weekend on a phone won’t wait for a slow page.\n\nTime yours tonight: turn off the wifi, open your website on your phone and count the seconds. Follow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
  },
  "alt": [],
  "hooks": [
@@ -48,10 +49,10 @@
    "qualifier": "Nearly",
    "value": "9 in 10",
    "share": 88.3,
-   "line": "websites took longer to open on a phone than Google’s 2.5 second target.",
-   "source": "Pryce Digital study, 12,621 Australian small-business websites, Google’s lab test, 2026. Exact figure: 88.3%."
+   "line": "websites took over 2.5 seconds to open on a phone. Time yours tonight.",
+   "source": "Pryce Digital study, 12,621 Australian websites, Google’s lab test, 2026. Google calls 2.5 seconds good. Exact figure: 88.3%."
   },
-  "vo": "[dry] Nearly nine in ten websites we tested opened slower on a phone than Google's target.",
+  "vo": "[dry] Nearly nine in ten websites we tested took over two and a half seconds to open.",
   "audience": "Accommodation owners",
   "phone": {
    "screen": "reedmoor-before",

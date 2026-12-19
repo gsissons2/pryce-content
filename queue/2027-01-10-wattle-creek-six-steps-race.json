@@ -1,6 +1,7 @@
 {
  "id": "2027-01-10-wattle-creek-six-steps-race",
  "format": "race-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -9,11 +10,11 @@
   "tiktok": "2027-01-10T12:45:00+11:00"
  },
  "captions": {
-  "instagram": "Motel owners: how many steps does it take to book a room on your website?\n\nAustralia Day weekend is being booked now. A guest who is asked for their dates twice gives up and books somewhere else.\n\nComment DATES and I’ll send you a free 2-minute video of your booking page on a phone, with the steps counted.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
-  "tiktok": "Motel owners: how many steps does it take to book a room on your website? The same guest tries two motel websites. Comment DATES for a free 2-minute video of yours. #accommodationmarketing #tourismbusiness #webdesign",
+  "instagram": "Motel owners: how many steps does it take to book a room on your website?\n\nAustralia Day weekend is being booked now. A guest who is asked for their dates twice gives up and books somewhere else.\n\nComment STEPS and I’ll send you a free 2-minute video of your booking page on a phone, showing each step a guest has to take.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "tiktok": "Motel owners: how many steps does it take to book a room on your website? The same guest tries two motel websites. Comment STEPS for a free 2-minute video of yours. #accommodationmarketing #tourismbusiness #webdesign",
   "youtube": {
    "title": "How to get more direct bookings: count your booking steps",
-   "description": "The same guest books the same Australia Day weekend on two typical motel websites on a phone. One takes six steps and asks for the dates twice. One books with a single button. One step for tonight: count the steps on your own booking page. Comment DATES and I’ll send you a free 2-minute video of your booking page on a phone, or visit prycedigital.com/audit"
+   "description": "The same guest books the same Australia Day weekend on two typical motel websites on a phone. One takes six steps and asks for the dates twice. One books with a single button. One step for tonight: count the steps on your own booking page. Comment STEPS and I’ll send you a free 2-minute video of your booking page on a phone, or visit prycedigital.com/audit"
   }
  },
  "hooks": [
@@ -107,8 +108,8 @@
    },
    {
     "focus": "right-big",
-    "text": "The right site is already booked.",
-    "vo": "[upbeat] The right site is already booked."
+    "text": "The right site took the booking.",
+    "vo": "[upbeat] The right site already took the booking."
    },
    {
     "focus": "left-big",
@@ -123,8 +124,8 @@
    },
    {
     "focus": "end",
-    "text": "Comment DATES.",
-    "vo": "[warm] How many steps is yours? Comment DATES for a free check."
+    "text": "Comment STEPS.",
+    "vo": "[warm] How many steps is yours? Comment STEPS for a free check."
    }
   ],
   "sheets": {
@@ -137,7 +138,7 @@
    "right": {
     "kind": "booked",
     "title": "Booking confirmed",
-    "sub": "Queen room · Sat 23 to Tue 26 Jan · $417, booked direct"
+    "sub": "Queen room · Sat 23 to Tue 26 Jan · $417, booked on your website"
    }
   },
   "lost": {
@@ -145,9 +146,9 @@
    "sub": "Stuck on step 2 of 6 · dates asked twice"
   },
   "cta": {
-   "word": "DATES",
+   "word": "STEPS",
    "kicker": "How many steps does your booking take?",
-   "sub": "Comment DATES and I’ll send you a free 2-minute video of your booking page on a phone, with the steps counted."
+   "sub": "Comment the word STEPS and I’ll send you a free 2-minute video of your booking page on a phone."
   },
   "trialReel": true
  },

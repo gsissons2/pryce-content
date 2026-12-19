@@ -1,12 +1,13 @@
 {
  "id": "2027-01-02-brindlow-bathrooms-story",
  "format": "story-video",
+ "funnel": "top",
  "design": 2,
  "schedule": {
   "instagram": "2027-01-02T12:30:00+11:00"
  },
  "captions": {
-  "instagram": "Bathroom renovators: look at your website the way a customer does. Is there a single bathroom you built on it, or a bought photo of a tap?\n\nFree check of your website: link in bio.\n\n#tradiebusiness #smallbusinessowner #webdesign #australianbusiness #plumbingbusiness"
+  "instagram": "Bathroom renovators: is there a bathroom you built on your website, or a bought photo of a tap?\n\nPut a job you finished first. Save this and check your own website tonight. Follow for one website fix a day.\n\n#tradiebusiness #smallbusinessowner #webdesign #australianbusiness #plumbingbusiness"
  },
  "alt": [],
  "data": {
@@ -17,12 +18,15 @@
   "after": {
    "screen": "screens/brindlow-after.json"
   },
-  "cta": "bio",
+  "cta": {
+   "label": "Save this video",
+   "url": "Check yours tonight"
+  },
   "beats": [
    {
     "show": "hook",
     "text": "Does your website show your work?",
-    "vo": "[playful] Does your website show your work? Or a photo anyone can buy?"
+    "vo": "[playful] Does your website show your work, or a bought photo?"
    },
    {
     "show": "before",
@@ -44,8 +48,8 @@
    {
     "show": "after",
     "focus": "headline",
-    "text": "This one shows a finished bathroom.",
-    "vo": "[upbeat] Rebuilt, this one shows a finished bathroom of yours."
+    "text": "Fixed, it shows a finished bathroom.",
+    "vo": "[upbeat] Fixed, it shows a finished bathroom of yours."
    },
    {
     "show": "after",
@@ -56,8 +60,8 @@
    },
    {
     "show": "end",
-    "text": "Want your website checked?",
-    "vo": "[warm] Want your website checked for free? Link in bio."
+    "text": "Is your first photo your own job?",
+    "vo": "[warm] Is your first photo your own job? Save this."
    }
   ],
   "closeup": {
@@ -77,10 +81,11 @@
   },
   "look": {
    "before": "The usual website",
-   "after": "Rebuilt",
+   "after": "The same website, fixed",
    "bar": "none",
-   "barText": "Before / after",
-   "pill": "line"
+   "barText": "Before and after",
+   "pill": "line",
+   "hookTag": "A renovator’s website, before and after"
   },
   "audience": "Bathroom renovators"
  },

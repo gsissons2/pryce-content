@@ -1,0 +1,160 @@
+{
+ "id": "2026-12-26-walk-count-the-presses",
+ "format": "race-video",
+ "design": 2,
+ "funnel": "top",
+ "experiment": {
+  "breadth": "anyone",
+  "topic": "taps-to-a-price",
+  "hookShape": "question"
+ },
+ "schedule": {
+  "instagram": "2026-12-26T07:30:00+11:00",
+  "youtube": "2026-12-26T07:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "One motel’s website, old and new. How many presses until you find a price?\n\nOn the old website you type two dates, press search, and still see no price. On the new website the price is on the first page before you press anything.\n\nSave this, then count the presses to your price or your phone number on your own website.\n\n#webdesign #websitedesign #websitetips #beforeandafter #smallbusinessowner",
+  "youtube": {
+   "title": "How many presses to find a price? One motel website, old and new",
+   "description": "On the motel’s old website you type two dates, press search, and still see no price. On the new website the price is on the first page before you press anything.\n\nSave this, then count the presses to your price or your phone number on your own website.\n\n#webdesign #websitetips #beforeandafter"
+  }
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "How many presses until a price?",
+   "structure": "2 motion toward the payoff",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Same motel, 2 websites. Count the presses.",
+   "structure": "2 motion toward the payoff",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "3 presses and still no price.",
+   "structure": "1 promise and proof",
+   "score": 7
+  },
+  {
+   "text": "Your price can be on the first page.",
+   "structure": "5 capability",
+   "score": 6
+  },
+  {
+   "text": "Stop making people search for your price.",
+   "structure": "4 command",
+   "score": 6
+  }
+ ],
+ "data": {
+  "trialReel": true,
+  "mode": "walk",
+  "counterLabel": "presses",
+  "audience": "Anyone with a website",
+  "business": "Wattle Creek Motel",
+  "before": {
+   "screen": "screens/wattlecreek-before.json"
+  },
+  "after": {
+   "screen": "screens/wattlecreek-after.json"
+  },
+  "clock": "21:20",
+  "labels": {
+   "left": "The motel’s old website",
+   "right": "The same motel’s new website"
+  },
+  "done": {
+   "left": "✕ Still no price",
+   "right": "✓ Price showing"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "How many presses until a price?",
+    "vo": "[curious] One motel’s website, old and new. How many presses until you see a price?"
+   },
+   {
+    "focus": "left-big",
+    "text": "The old website asks for dates.",
+    "vo": "[brisk] The old website asks for two dates, then a search.",
+    "left": [
+     {
+      "type": [
+       "Sat 9 Jan",
+       "Mon 11 Jan"
+      ],
+      "into": "engine",
+      "at": 0.2,
+      "cps": 14
+     },
+     {
+      "tap": "engine-button",
+      "at": 1.9
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "3 presses and still no price.",
+    "vo": "[dry] Three presses in, and still no price.",
+    "left": [
+     {
+      "sheet": true,
+      "at": 0.1
+     },
+     {
+      "lost": true,
+      "at": 1.5
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "The new website shows the price.",
+    "vo": "[upbeat] The new website shows the price on the first page.",
+    "right": [
+     {
+      "sheet": true,
+      "at": 1.7
+     }
+    ]
+   },
+   {
+    "focus": "end",
+    "text": "",
+    "vo": "[warm] Save this, and count the presses on your own website."
+   }
+  ],
+  "sheets": {
+   "left": {
+    "kind": "web",
+    "title": "Select your room",
+    "sub": "Room rates are displayed once you have selected your room type.",
+    "button": "CONTINUE"
+   },
+   "right": {
+    "kind": "booked",
+    "title": "Price found",
+    "sub": "It was on the first page. You pressed nothing."
+   }
+  },
+  "lost": {
+   "title": "3 presses, no price",
+   "sub": "There are more pages to go"
+  },
+  "cta": {
+   "mode": "save",
+   "kicker": "Try it tonight",
+   "headline": "Save this.",
+   "sub": "Count the presses to your price or your phone number."
+  }
+ },
+ "published": {},
+ "instagramGrid": false
+}

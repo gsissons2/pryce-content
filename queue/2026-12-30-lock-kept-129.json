@@ -1,27 +1,29 @@
 {
  "id": "2026-12-30-lock-kept-129",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
   "instagram": "2026-12-30T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Caravan park owners: school-holiday parents book after the kids are in bed. Can your website take a booking at 10 pm?\nTwo bookings made on your own website, $540 and $320, come to $860. If they had come through Booking.com, about 15% of that, $129, would have gone in commission.\n\nComment DATES and send you a free 2-minute video of your own website on a phone, and the first thing I’d fix.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
+  "instagram": "Caravan park owners: school-holiday parents book after the kids are in bed. Can your website take a booking at 10 at night?\nTwo bookings, $540 and $320, come to $860. When they come through Booking.com, about 15% of that, $129, goes in commission. When the guest books on your own website, you keep it.\n\nComment AUDIT and I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
  },
  "alt": [],
  "hooks": [
   {
-   "text": "Two guests book on your website tonight and pay you $860.",
+   "text": "Two guests skip your website tonight, and Booking.com keeps $129.",
    "score": 9,
    "picked": true
   },
   {
-   "text": "Booking.com would have kept $129 of tonight’s two bookings.",
-   "score": 8
+   "text": "Booking.com keeps $129 of tonight’s two bookings.",
+   "score": 8,
+   "runnerUp": true
   },
   {
-   "text": "Can your website take a booking at 10 pm?",
+   "text": "Can your website take a booking at 10 at night?",
    "score": 7
   },
   {
@@ -29,7 +31,7 @@
    "score": 6
   },
   {
-   "text": "This is what a night with no commission looks like.",
+   "text": "This is what one night of commission looks like.",
    "score": 6
   }
  ],
@@ -43,55 +45,60 @@
    "oneTake": true
   },
   "lock": {
-   "date": "Wednesday 30 December"
+   "date": "Wednesday night, 30 December"
   },
   "beats": [
    {
     "time": "9:48",
-    "text": "Two guests book on your website.",
-    "vo": "[calm] Tonight, two guests book on your own website.",
+    "text": "Two guests skip your website tonight.",
+    "vo": "[calm] Two guests skip your website tonight.",
     "notes": [
      {
-      "app": "Bookings",
-      "title": "New booking on your website",
-      "body": "Family cabin · 3 nights · $540, paid"
+      "app": "Booking.com",
+      "title": "New booking through Booking.com",
+      "body": "Family cabin · 3 nights · $540"
      }
     ]
    },
    {
     "time": "10:21",
-    "text": "Together they pay you $860.",
-    "vo": "[soft] Together they pay you eight hundred and sixty dollars.",
+    "text": "They book on Booking.com for $860.",
+    "vo": "[soft] They book on Booking.com instead, for eight hundred and sixty dollars.",
     "notes": [
      {
-      "app": "Bookings",
-      "title": "New booking on your website",
-      "body": "Caravan site with power · 4 nights · $320, paid"
+      "app": "Booking.com",
+      "title": "New booking through Booking.com",
+      "body": "Caravan site with power · 4 nights · $320"
      }
     ]
    },
    {
     "time": "11:05",
-    "text": "Booking.com would have kept $129.",
-    "vo": "[warm] Booking.com would have kept one hundred and twenty-nine of it.",
+    "text": "Booking.com keeps 15%, which is $129.",
+    "vo": "[flat] Booking.com keeps fifteen percent, which is one hundred and twenty-nine dollars.",
     "notes": [
      {
       "app": "Bank",
-      "title": "Tonight: $860, all yours",
-      "body": "Booking.com’s 15% would have been $129"
+      "title": "Booking.com kept $129 as commission",
+      "body": "Two bookings · $860 · 15% is $129"
      }
     ]
+   },
+   {
+    "time": "11:05",
+    "text": "On your website, you keep it.",
+    "vo": "[warm] If they book on your website, you keep it."
    },
    {
     "time": "11:05",
     "text": "",
-    "vo": "[warm] Want nights like this? Comment DATES for a free check of your website."
+    "vo": "[warm] Comment AUDIT for a free check of your website."
    }
   ],
   "cta": {
-   "word": "DATES",
-   "kicker": "Can your website take bookings at night?",
-   "sub": "I’ll send you a free 2-minute video of your own website on a phone, and the first thing I’d fix."
+   "word": "AUDIT",
+   "kicker": "Want a free check of your website?",
+   "sub": "I’ll send you a link to book it. I look at your website on a phone and tell you what to fix first."
   },
   "audience": "Caravan park owners"
  },

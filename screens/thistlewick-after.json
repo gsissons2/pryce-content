@@ -42,7 +42,7 @@
       {
        "type": "chip",
        "id": "free",
-       "text": "2 rooms free for your dates",
+       "text": "2 rooms left for your dates",
        "bg": "#5B4A2E",
        "dot": "#B9E3A0"
       }

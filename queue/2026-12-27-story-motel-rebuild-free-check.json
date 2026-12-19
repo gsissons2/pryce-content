@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-27-story-motel-rebuild-free-check",
+ "format": "story-video",
+ "design": 2,
+ "funnel": "bottom",
+ "experiment": {
+  "breadth": "niche",
+  "topic": "rebuild-offer-motel",
+  "hookShape": "before/after"
+ },
+ "schedule": {
+  "instagram": "2026-12-27T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Motel and B&B owners: is your website like the first one here?\n\nA typical motel website says welcome, then sends guests to Booking.com to book. Rebuilt, it says it is a motel and where, shows the dates and the price first, and takes the booking right there.\n\nI rebuild websites for small accommodation businesses and trades. Start with a free check: prycedigital.com/audit\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "Is your motel website like this one?",
+   "structure": "question the owner can answer tonight",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "One motel website, before and after I rebuilt it.",
+   "structure": "2 motion toward the payoff",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Your Book button can keep guests on your own website.",
+   "structure": "5 capability",
+   "score": 7
+  },
+  {
+   "text": "I rebuild websites for motels and B&Bs.",
+   "structure": "5 capability",
+   "score": 6
+  },
+  {
+   "text": "Stop sending your guests to Booking.com to book.",
+   "structure": "4 command",
+   "score": 6
+  }
+ ],
+ "data": {
+  "trialReel": true,
+  "audience": "Motel and B&B owners",
+  "business": "Thornquill Motel",
+  "before": {
+   "screen": "screens/thornquill-before.json"
+  },
+  "after": {
+   "screen": "screens/thornquill-after.json"
+  },
+  "cta": {
+   "label": "Free check of your website",
+   "url": "prycedigital.com/audit"
+  },
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Is your motel website like this?",
+    "vo": "[curious] Is your motel website like this one?"
+   },
+   {
+    "show": "before",
+    "focus": [
+     "about",
+     "ota"
+    ],
+    "tags": [
+     "It only says welcome",
+     "The button goes to Booking.com"
+    ],
+    "text": "It sends guests to Booking.com.",
+    "vo": "[dry] It says welcome, then it sends guests to Booking.com."
+   },
+   {
+    "show": "after",
+    "focus": "photo-header",
+    "tags": "It says ‘Motel’ and the town",
+    "text": "I rebuilt it.",
+    "vo": "[upbeat] I rebuilt it. Now it says it is a motel."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "tap": "book",
+    "text": "Guests book right here.",
+    "vo": "The price shows first, and guests book right here."
+   },
+   {
+    "show": "after",
+    "focus": "rooms",
+    "text": "I rebuild websites like this one.",
+    "vo": "[warm] I rebuild websites like this one, for small accommodation businesses and trades."
+   },
+   {
+    "show": "end",
+    "text": "Start with a free check.",
+    "vo": "Start with a free check of yours."
+   }
+  ],
+  "closeup": {
+   "before": "ota",
+   "after": "booking"
+  },
+  "strikeText": "This button sends guests away.",
+  "cover": {
+   "bg": "blue",
+   "text": "A motel website, before and after."
+  },
+  "transition": "swipe",
+  "payoff": {
+   "kind": "booked",
+   "title": "Booking confirmed",
+   "sub": "Garden queen · Fri 15 to Sun 17 Jan"
+  },
+  "look": {
+   "before": "A typical motel website",
+   "after": "The same website, rebuilt",
+   "bar": "none",
+   "barText": "Before / after",
+   "pill": "line",
+   "hookTag": "Website rebuild"
+  }
+ },
+ "published": {},
+ "instagramGrid": false
+}

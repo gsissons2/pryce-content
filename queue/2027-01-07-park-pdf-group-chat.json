@@ -1,6 +1,7 @@
 {
  "id": "2027-01-07-park-pdf-group-chat",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "variantOf": "2027-01-04-kelpwater-printer-walk",
@@ -8,7 +9,7 @@
   "instagram": "2027-01-07T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Caravan park owners: can a guest book on your website, or do they have to print a form?\n\nIf your booking form is a PDF to print and post, most guests won’t. They book the park that takes bookings online. Here that was 7 nights at $58, a $406 booking.\n\nComment DATES and I’ll send you a free 2-minute video of your booking page on a phone.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #tourismbusiness #webdesign"
+  "instagram": "Caravan park owners: can a guest book on your website, or do they have to print a form?\n\nIf your booking form has to be printed and posted, most guests won’t. They book the park that takes bookings online. Here that was 7 nights at $58, a $406 booking.\n\nComment AUDIT and I’ll message you a link to book a free check of your website: I open your homepage on a phone and tell you what I’d fix first, in plain English.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #tourismbusiness #webdesign"
  },
  "hooks": [
   {
@@ -51,20 +52,20 @@
   "beats": [
    {
     "text": "Guests can’t book on your website.",
-    "vo": "[dry] Guests can’t book on your website. Your booking form is a PDF.",
+    "vo": "[dry] Guests can’t book on your website. Your booking form has to be printed.",
     "msgs": [
      {
       "time": "Thu 8:42 pm"
      },
      {
       "from": "me",
-      "text": "I tried to book the caravan park online. Their booking form is a PDF you have to print and post!"
+      "text": "I tried to book the caravan park online. You have to print their booking form and post it!"
      }
     ]
    },
    {
-    "text": "They don’t have a printer.",
-    "vo": "[flat] They don’t have a printer. Most people don’t.",
+    "text": "Most guests don’t own a printer.",
+    "vo": "[flat] Most guests don’t own a printer.",
     "msgs": [
      {
       "from": "them",
@@ -84,13 +85,13 @@
    },
    {
     "text": "",
-    "vo": "[warm] Comment DATES for a free check of yours."
+    "vo": "[warm] Comment AUDIT for a free check of your website."
    }
   ],
   "cta": {
-   "word": "DATES",
-   "kicker": "Is your booking form a PDF?",
-   "sub": "Comment DATES and I’ll send you a free 2-minute video of your booking page on a phone."
+   "word": "AUDIT",
+   "kicker": "Do guests have to print your booking form?",
+   "sub": "Comment the word AUDIT and I’ll message you a link to book a free check of your website."
   },
   "trialReel": true
  },

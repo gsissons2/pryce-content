@@ -1,13 +1,14 @@
 {
  "id": "2027-01-05-motels-hide-the-price",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
   "instagram": "2027-01-05T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Motel owners: can a guest see your room price on your homepage without tapping anything?\n\nOn 9 Dec I opened 15 independent Gippsland motel homepages. 13 showed no price. Booking.com always shows one, so that is where guests book.\n\nComment DATES and I’ll send you a free 2-minute video of your homepage on a phone, showing whether a guest can find your price.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
+  "instagram": "Motel owners: can a guest see your room price on your homepage without tapping anything?\n\nOn 9 Dec I opened 15 independent Gippsland motel homepages. 13 showed no price. Booking.com always shows one, so that is where guests book.\n\nComment AUDIT and I’ll message you a link to book a free check of your website: I open your homepage on a phone and tell you what I’d fix first, in plain English.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
  },
  "hooks": [
   {
@@ -68,13 +69,13 @@
    },
    {
     "text": "",
-    "vo": "[warm] Comment DATES for a free check of yours."
+    "vo": "[warm] Can a guest see your price? Comment AUDIT for a free check of your website."
    }
   ],
   "cta": {
-   "word": "DATES",
+   "word": "AUDIT",
    "kicker": "Can a guest see your price?",
-   "sub": "Comment DATES and I’ll send you a free 2-minute video of your homepage on a phone."
+   "sub": "Comment the word AUDIT and I’ll message you a link to book a free check of your website."
   },
   "trialReel": true,
   "phone": {

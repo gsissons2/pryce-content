@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-26-kinetic-seven-things-first",
+ "format": "scene-video",
+ "design": 2,
+ "funnel": "top",
+ "experiment": {
+  "breadth": "business-owner",
+  "topic": "seven-things-first",
+  "hookShape": "list"
+ },
+ "schedule": {
+  "instagram": "2026-12-26T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Business owners: 7 things people look for on your website first.\n\nWhat you do, where you are, if you are open, what it costs, a real photo, a button to book or order, and a phone number to ring. Each one should be easy to find at a glance.\n\nSave this and check your own website tonight. Follow for more plain website tips.\n\n#smallbusinessowner #websitetips #smallbusinesstips #webdesign"
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "7 things people look for on your website.",
+   "structure": "1 promise and proof",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Can a stranger find these 7 things on your website?",
+   "structure": "question",
+   "score": 7,
+   "runnerUp": true
+  },
+  {
+   "text": "7 checks for the top of your website.",
+   "structure": "4 command",
+   "score": 7
+  },
+  {
+   "text": "Your website should answer 7 things at a glance.",
+   "structure": "5 capability",
+   "score": 6
+  },
+  {
+   "text": "The 7 things that make a website easy to use.",
+   "structure": "6 outcome",
+   "score": 5
+  }
+ ],
+ "data": {
+  "scene": "kinetic",
+  "trialReel": true,
+  "audience": "Business owners",
+  "voice": {
+   "oneTake": true
+  },
+  "phone": {
+   "screen": "tarrowby-after",
+   "side": "right"
+  },
+  "beats": [
+   {
+    "big": "7",
+    "text": "things people look for on your *website*.",
+    "vo": "[firm] Seven things people look for first on your website."
+   },
+   {
+    "tag": "1",
+    "text": "What you *do*.",
+    "vo": "One. What you do.",
+    "phone": {
+     "screen": "tarrowby-after",
+     "focus": "headline"
+    }
+   },
+   {
+    "tag": "2",
+    "text": "Where you *are*.",
+    "vo": "Two. Where you are.",
+    "phone": {
+     "screen": "stormwren-after",
+     "focus": "suburbs"
+    }
+   },
+   {
+    "tag": "3",
+    "text": "If you are *open*.",
+    "vo": "Three. If you are open.",
+    "phone": {
+     "screen": "coppervane-after",
+     "focus": "oncall"
+    }
+   },
+   {
+    "tag": "4",
+    "text": "What it *costs*.",
+    "vo": "Four. What it costs.",
+    "phone": {
+     "screen": "kelpwater-after",
+     "focus": "rates"
+    }
+   },
+   {
+    "tag": "5",
+    "text": "A real *photo*.",
+    "vo": "Five. A real photo.",
+    "phone": {
+     "screen": "southgate-after",
+     "focus": "job-photos"
+    }
+   },
+   {
+    "tag": "6",
+    "text": "A button to *book* or order.",
+    "vo": "Six. A button to book or order.",
+    "phone": {
+     "screen": "thornquill-after",
+     "focus": "book"
+    }
+   },
+   {
+    "tag": "7",
+    "text": "A phone number to *ring*.",
+    "vo": "Seven. A phone number to ring.",
+    "phone": {
+     "screen": "corrabelle-after",
+     "focus": "call"
+    }
+   },
+   {
+    "text": "",
+    "vo": "[warm] Save this, and check yours tonight."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this.",
+   "sub": "Check your own website tonight."
+  }
+ },
+ "published": {},
+ "instagramGrid": false
+}
