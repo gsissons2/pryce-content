@@ -34,7 +34,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "config" / "prepost.json"
 KEYWORDS_FILE = ROOT / "config" / "comment-automations.json"
-CAROUSELS = {"redesign-carousel", "stat-carousel"}
+CAROUSELS = {"redesign-carousel", "stat-carousel", "list-carousel"}
 WORDS_PER_SEC = 2.9      # Emma on Eleven v4 at tempo 1.15, measured on Dec 2026 renders; only for estimates
 HOOK_SECS = 3.0
 WEBSITE = re.compile(r"\b(websites?|homepages?|home pages?|sites?|web sites?)\b", re.I)
@@ -365,12 +365,53 @@ def check_carousel(spec: dict, rep: Report):
                       str(stat.get("value") or ""), "The cover hook", "hookSub")
 
 
+MAX_LIST_SLIDES = 10  # publish/instagram.py MAX_CAROUSEL_ITEMS, publish/facebook.py MAX_PHOTOS
+STAT_IN_ITEM = re.compile(r"\d+(\.\d+)?\s?%|\b\d+ (in|of|out of) \d+\b|\$\s?\d")
+
+
+def list_items(d: dict) -> list[dict]:
+    return [it for g in d.get("groups") or [] if isinstance(g, dict) for it in g.get("items") or [] if isinstance(it, dict)]
+
+
+def check_list(spec: dict, rep: Report):
+    """list-carousel (docs/FORMATS.md): the count in the title is the count shown, every item is short enough to
+    scan, no statistics in the items (they are advice, and nothing fact-checks them), and the websites are on screen."""
+    d = spec.get("data", {})
+    groups = [g for g in d.get("groups") or [] if isinstance(g, dict)]
+    items = list_items(d)
+    m = re.match(r"\s*(\d+)\s+\S", str(d.get("hook") or ""))
+    if not m:
+        rep.fix("list.no_count", 10, "The title doesn't start with the count. Write it as \"25 things to fix on your motel website\".", area="hook")
+    elif int(m.group(1)) != len(items):
+        rep.fix("list.count_mismatch", 15, f"The title says {m.group(1)} but the slides show {len(items)} items. They must match.", area="hook")
+    if len(groups) + 2 > MAX_LIST_SLIDES:
+        rep.fix("list.too_many_slides", 15, f"{len(groups) + 2} slides. Instagram and Facebook take {MAX_LIST_SLIDES}: a cover, "
+                f"up to {MAX_LIST_SLIDES - 2} item slides and the last slide.", area="layout")
+    long = [it for it in items if len(_words(it.get("name", ""))) > 5 or len(_words(it.get("why", ""))) > 12]
+    if long:
+        rep.fix("list.item_long", min(9, 3 * len(long)), f"{len(long)} item{'s' if len(long) != 1 else ''} too long to scan "
+                f"(name 5 words, line 12 words at most), first: \"{long[0].get('name', '')}\".", area="one idea")
+    stats = [it for it in items if STAT_IN_ITEM.search(f"{it.get('name', '')} {it.get('why', '')}")]
+    if stats:
+        rep.fix("list.stat_in_item", 6, f"\"{stats[0].get('name', '')}\" carries a statistic or a dollar figure. List items are advice: "
+                "leave numbers to the data posts, where they are fact-checked.", area="one idea")
+    pictured = [g for g in groups if any(isinstance(it.get("visual"), dict) and it["visual"].get("screen") for it in g.get("items") or [] if isinstance(it, dict))]
+    cover = [n for n in (d.get("cover") or {}).get("screens") or [] if isinstance(n, str)]
+    if len(cover) < 4:
+        rep.fix("visual.list_cover", 3, "The cover shows fewer than 4 websites (data.cover.screens). Without them it is text on colour.", area="visual")
+    elif groups and len(pictured) * 2 < len(groups):
+        rep.fix("visual.list_few", 3, f"Only {len(pictured)} of {len(groups)} item slides show a website. Give at least half a visual "
+                "({\"screen\", \"focus\"}).", area="visual")
+
+
 # Shared --------------------------------------------------------------------
 def check_captions_cta(spec: dict, rep: Report, keywords: set[str]):
     caps = spec.get("captions") or {}
     texts = [v if isinstance(v, str) else " ".join(map(str, v.values())) for v in caps.values() if v]
     asked = {w for t in texts for w in COMMENT_WORD.findall(t)}
     cta = spec.get("data", {}).get("cta")
+    if spec.get("format") == "list-carousel" and (cta is None or (isinstance(cta, dict) and not cta.get("headline"))):
+        asked.add("AUDIT")  # the list's own last slide: "Comment AUDIT." (engine/kit/list.js DEFAULT_CTA)
     if isinstance(cta, dict):  # the word a video types on screen at the end, or a carousel's "Comment AUDIT." slide
         if isinstance(cta.get("word"), str) and cta["word"].strip():
             asked.add(cta["word"].strip().upper())
@@ -419,6 +460,8 @@ def run(spec: dict, checks: list | None = None, meta: dict | None = None, voice:
     curve: list[int] = []
     if spec.get("format") in CAROUSELS:
         check_carousel(spec, rep)
+        if spec.get("format") == "list-carousel":
+            check_list(spec, rep)
     else:
         dur = check_video(spec, rep, meta, voice)
         curve = retention(rep, dur) if dur else []

@@ -1,0 +1,146 @@
+{
+ "id": "2027-01-02-best-industries",
+ "format": "stat-carousel",
+ "schedule": {
+  "instagram": "2027-01-02T19:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "Plumbers: the average plumbing website scores 64 out of 100 for speed on a phone. Google calls 90 or more good.\n\nI ran Google’s phone speed test on 12,621 Australian small-business websites, 147 of them plumbers. The average plumbing website scored 64 out of 100. Of the 8 trades where I tested 80 or more websites, plumbers had the most slow ones: 27% scored under 50, which Google rates poor. Half of the plumbing websites took longer than 6 seconds to show their main content on a phone.\n\nWhat does yours score? Comment SPEED and I’ll send you a free 2-minute video of your own website loading on a phone, your speed score, and the first thing I’d fix. If you’d like me to fix it for you, that starts at $990.\n\n#plumbingbusiness #plumbingcontractor #plumbingaustralia #tradiesofaustralia #tradiebusiness"
+ },
+ "alt": [
+  "For plumbers. Plumbing websites average 64 out of 100 for speed. A speed dial with red, amber and green bands, the needle at 64, the average of 147 plumbing websites on Google’s phone speed test. Good is 90 or more.",
+  "Share of each trade’s websites that Google rated poor for speed, 8 trades: plumbers 27% (the most, marked), landscapers 24%, removalists 21%, fencing 20%, air conditioning 20%, pest control 19%, builders 18%, electricians 17%.",
+  "A pipe bursts at 7 am. Your website is still loading. A phone still loading after 6.5 seconds. Half of the 147 plumbing websites we tested took over 6 seconds to show on a phone.",
+  "A real Victorian plumber’s website, tested 9 Dec 2026, name hidden, shown blurred. It is quicker than half the plumbing websites tested and still scores 48 out of 100 on Google’s phone speed test: the first thing appears after 2.2 seconds, the main content after 4.2 seconds.",
+  "What does your website score? Comment SPEED and I’ll send you a free 2-minute video of your own website loading on a phone, your speed score, and the first thing I’d fix."
+ ],
+ "sources": [
+  "Pryce Digital Lighthouse study 2026, 12,621 Australian small-business sites (prycedigital.com/research)",
+  "by_industry_min_n80 mean_performance and n for Builder, Electrician, Pest Control, Carpenter, Landscaper, Fencing, Plumber, Air Conditioning; overall_scores.performance mean (62.0), data/lighthouse-2026.json",
+  "Real Lighthouse 12.8 mobile run, 9 Dec 2026, assets/proof/plumber-a/result.json (site anonymised)"
+ ],
+ "data": {
+  "hook": "Plumbing websites average 64 out of 100 for speed.",
+  "footer": "Google’s lab speed test for phones · 12,621 Australian websites · May to Sep 2026",
+  "slides": [
+   {
+    "type": "bars",
+    "kicker": "Share of each trade’s websites that Google rated poor for speed",
+    "title": "Plumbers had more slow websites than any trade.",
+    "unit": "%",
+    "max": 100,
+    "bars": [
+     {
+      "label": "Plumbers",
+      "value": 27.2,
+      "display": "27%",
+      "highlight": true
+     },
+     {
+      "label": "Landscapers",
+      "value": 23.6,
+      "display": "24%",
+      "highlight": false
+     },
+     {
+      "label": "Removalists",
+      "value": 21.3,
+      "display": "21%",
+      "highlight": false
+     },
+     {
+      "label": "Fencing",
+      "value": 20.3,
+      "display": "20%",
+      "highlight": false
+     },
+     {
+      "label": "Air conditioning",
+      "value": 20.1,
+      "display": "20%",
+      "highlight": false
+     },
+     {
+      "label": "Pest control",
+      "value": 18.9,
+      "display": "19%",
+      "highlight": false
+     },
+     {
+      "label": "Builders",
+      "value": 17.5,
+      "display": "18%",
+      "highlight": false
+     },
+     {
+      "label": "Electricians",
+      "value": 16.8,
+      "display": "17%",
+      "highlight": false
+     }
+    ],
+    "foot": "The 8 trades where we tested 80 or more websites · Google’s lab speed test for phones"
+   },
+   {
+    "type": "loading",
+    "title": "A pipe bursts at 7 am. Your website is still loading.",
+    "body": "Half of the 147 plumbing websites we tested took over 6 seconds to show on a phone. Someone with water on the floor won’t wait.",
+    "button": "Call now",
+    "status": "Still loading after 6.5 seconds"
+   },
+   {
+    "type": "proofcard",
+    "proof": "plumber-a",
+    "kicker": "A real plumber’s website, tested 9 Dec 2026 · name hidden",
+    "title": "It beats half of them. It still scores 48.",
+    "score": 48,
+    "rows": [
+     {
+      "label": "First thing appears after",
+      "value": "2.2 s"
+     },
+     {
+      "label": "Main content appears after",
+      "value": "4.2 s"
+     }
+    ],
+    "body": "One Victorian plumber’s website. It is quicker than half of the plumbing websites I tested, and Google still rates its speed poor. The picture is blurred so nobody can tell whose it is.",
+    "foot": "Google’s lab speed test for phones · 9 Dec 2026"
+   },
+   {
+    "type": "cta",
+    "foot": "Free · no obligation",
+    "cta": {
+     "dm": true,
+     "kicker": "What does your website score?",
+     "headline": "Comment SPEED.",
+     "sub": "I’ll send you a free 2-minute video of your own website loading on a phone, your speed score, and the first thing I’d fix.",
+     "gets": [
+      "Your website, loading on a phone",
+      "Where a customer gives up",
+      "The first thing I’d fix",
+      "Want me to fix it? That starts at $990."
+     ],
+     "gauge": {
+      "value": "?",
+      "needle": 50
+     }
+    }
+   }
+  ],
+  "coverKicker": "We ran Google’s phone speed test on 147 plumbing websites",
+  "cover": {
+   "layout": "number",
+   "bg": "ink"
+  },
+  "coverGauge": {
+   "value": 64,
+   "mark": 90,
+   "markLabel": "Good: 90 or more",
+   "zoom": 1.25
+  },
+  "audience": "Plumbers"
+ },
+ "published": {},
+ "design": 2
+}

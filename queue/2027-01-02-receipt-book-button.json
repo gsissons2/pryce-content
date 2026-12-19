@@ -7,30 +7,30 @@
   "instagram": "2027-01-02T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "B&B owners: the guest found you on your own website. So why did the booking come through Booking.com?\nTap your Book button tonight and see where it goes.\n\nComment DATES and I’ll check yours on a 2-minute recording.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
+  "instagram": "B&B owners: the guest found you on your own website. So why did the booking come through Booking.com?\nIf your Book button opens Booking.com, it keeps about 15%, which is $60 of a 2-night, $400 stay. Tap your Book button tonight and see where it goes.\n\nComment DATES and send you a free 2-minute video of your own website on a phone, and the first thing I’d fix.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
  },
  "alt": [],
  "variantOf": "2026-12-30-kinetic-own-guest",
  "hooks": [
   {
-   "text": "If your Book button opens Booking.com, you pay.",
-   "score": 8,
+   "text": "The Book button on your website opens Booking.com.",
+   "score": 9,
    "picked": true
   },
   {
-   "text": "Found on your site. Booked on Booking.com. $60 gone.",
+   "text": "A guest found you on your own website. Booking.com still kept $60.",
+   "score": 8
+  },
+  {
+   "text": "Booking.com keeps $60 of a $400 stay your own website won.",
    "score": 7
   },
   {
-   "text": "The $60 receipt for a guest you already had.",
+   "text": "Your own website is sending guests to Booking.com.",
    "score": 7
   },
   {
-   "text": "B&B owners: read this receipt before you sleep.",
-   "score": 5
-  },
-  {
-   "text": "Your own website is selling for Booking.com.",
+   "text": "Tap the Book button on your website and see where it goes.",
    "score": 6
   }
  ],
@@ -49,12 +49,12 @@
   },
   "beats": [
    {
-    "text": "Your Book button? You pay 15%.",
-    "vo": "[dry] Your website's Book button? Opens Booking.com, you pay fifteen percent.",
+    "text": "Your Book button opens Booking.com.",
+    "vo": "[dry] Your website's Book button opens Booking.com. That costs you fifteen percent.",
     "lines": [
      {
       "l": "Guest found you on",
-      "r": "Your site"
+      "r": "Your website"
      },
      {
       "l": "Booked through",
@@ -64,8 +64,8 @@
     ]
    },
    {
-    "text": "2 nights. $400.",
-    "vo": "[flat] Two nights. Four hundred dollars.",
+    "text": "The guest pays $400.",
+    "vo": "[flat] The guest pays four hundred dollars for two nights.",
     "lines": [
      {
       "l": "2 nights x $200",
@@ -74,11 +74,11 @@
     ]
    },
    {
-    "text": "$60 is commission.",
-    "vo": "[dry] Sixty of it is commission.",
+    "text": "Booking.com keeps $60 of it.",
+    "vo": "[dry] Booking.com keeps sixty dollars of it as commission.",
     "lines": [
      {
-      "l": "Commission 15%",
+      "l": "Booking.com keeps 15%",
       "r": "-$60.00",
       "red": true
      },
@@ -93,18 +93,23 @@
     ]
    },
    {
-    "text": "A guest already yours.",
-    "vo": "[serious] For a guest already yours."
+    "text": "They were already on your website.",
+    "vo": "[serious] And they were already on your own website."
    },
    {
     "text": "",
-    "vo": "[warm] Want it fixed? Comment DATES."
+    "vo": "[warm] Comment DATES and I'll check where your button goes."
    }
   ],
   "cta": {
    "word": "DATES",
    "kicker": "Where does your Book button go?",
-   "sub": "I’ll send a 2-minute recording of your homepage on a phone, and the first thing I’d fix."
+   "sub": "I’ll send you a free 2-minute video of your own website on a phone, and the first thing I’d fix."
+  },
+  "audience": "B&B owners",
+  "phone": {
+   "screen": "pennycress-before",
+   "focus": "engine"
   }
  },
  "published": {}

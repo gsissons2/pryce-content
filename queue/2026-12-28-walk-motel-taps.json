@@ -7,30 +7,30 @@
   "instagram": "2026-12-28T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Motel owners: how many taps before your website shows a price?\nOn a typical booking engine it’s three, and that’s only step 2 of 6.\n\nComment DATES and I’ll count yours on a 2-minute recording.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
+  "instagram": "Motel owners: can a guest see a room price on your website without hunting for it?\nOn a typical motel booking page it takes three taps and there is still no price, so the guest books on Booking.com instead. Booking.com keeps about 15%, which is $41.70 of a $278 stay.\n\nComment DATES and send you a free 2-minute video of your own website on a phone, with the taps counted.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
  },
  "alt": [],
  "hooks": [
   {
-   "text": "Motel owners: 3 taps. Still no price.",
+   "text": "3 taps in, your website shows no price.",
    "score": 9,
    "picked": true
   },
   {
-   "text": "This 6-step booking form costs you $41.70.",
+   "text": "Your booking form loses the guest at step 2 of 6.",
    "score": 8
   },
   {
-   "text": "I tried to book your motel. I counted the taps.",
+   "text": "Booking.com keeps $41.70 when a guest gives up on your website.",
    "score": 7
   },
   {
-   "text": "How many taps to book your motel room?",
+   "text": "How many taps does it take to see a price on your website?",
    "score": 7
   },
   {
-   "text": "Guests quit your booking form at step 2.",
-   "score": 5
+   "text": "We counted the taps it takes to book a motel room.",
+   "score": 6
   }
  ],
  "sources": [
@@ -48,12 +48,12 @@
   },
   "clock": "21:20",
   "labels": {
-   "left": "The usual website",
-   "right": "Our redesign"
+   "left": "The usual motel website",
+   "right": "The same website, fixed"
   },
   "done": {
    "left": "✕ Gone to Booking.com",
-   "right": "✓ Booked direct"
+   "right": "✓ Booked with you"
   },
   "voice": {
    "oneTake": true
@@ -61,8 +61,8 @@
   "beats": [
    {
     "focus": "both",
-    "text": "3 taps. Still no price.",
-    "vo": "[curious] Motel owners: your website. Three taps. Still no price.",
+    "text": "Your website shows no price.",
+    "vo": "[curious] Three taps in, your website shows no price.",
     "left": [
      {
       "type": [
@@ -77,8 +77,8 @@
    },
    {
     "focus": "left-big",
-    "text": "Dates, search. Step 2 of 6.",
-    "vo": "[brisk] Dates... search... and that's step two of six.",
+    "text": "Booking takes 6 steps.",
+    "vo": "[brisk] The guest picks dates, and booking takes six steps.",
     "left": [
      {
       "tap": "engine-button",
@@ -92,8 +92,8 @@
    },
    {
     "focus": "left-big",
-    "text": "They book on Booking.com.",
-    "vo": "[dry] So they book on Booking.com.",
+    "text": "So they book on Booking.com.",
+    "vo": "[dry] So they book on Booking.com, which keeps forty-one dollars seventy.",
     "left": [
      {
       "lost": true,
@@ -103,8 +103,8 @@
    },
    {
     "focus": "right-big",
-    "text": "1 tap. Booked.",
-    "vo": "[upbeat] Ours: one tap. Booked.",
+    "text": "One tap books the room.",
+    "vo": "[upbeat] The fixed website shows the price. One tap books the room.",
     "right": [
      {
       "tap": "book",
@@ -119,7 +119,7 @@
    {
     "focus": "end",
     "text": "Comment DATES.",
-    "vo": "[warm] Count yours tonight. Comment DATES."
+    "vo": "[warm] Comment DATES for a free video of your website."
    }
   ],
   "sheets": {
@@ -132,18 +132,19 @@
    "right": {
     "kind": "booked",
     "title": "Booking confirmed",
-    "sub": "Queen room · Sat 9 to Mon 11 Jan · $278, booked direct"
+    "sub": "Queen room · Sat 9 to Mon 11 Jan · $278, booked with you"
    }
   },
   "lost": {
    "title": "Booked on Booking.com",
-   "sub": "$278 stay · $41.70 commission"
+   "sub": "Booking.com keeps $41.70 of this $278 stay"
   },
   "cta": {
    "word": "DATES",
-   "kicker": "How many taps is yours?",
-   "sub": "Count the taps to a price on your own site tonight. Or I’ll count them on a 2-minute recording."
-  }
+   "kicker": "How many taps does your website take?",
+   "sub": "I’ll send you a free 2-minute video of your own website on a phone, with the taps counted."
+  },
+  "audience": "Motel owners"
  },
  "published": {}
 }

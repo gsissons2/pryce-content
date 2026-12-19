@@ -9,34 +9,34 @@
   "youtube": "2027-01-09T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Motel owners: tap your own Book button tonight. Where does it go?\n\n3 nights at $180 is $540. At 15%, Booking.com keeps $81. Comment DATES and I’ll check yours.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #australianbusiness",
+  "instagram": "Motel owners: tap the Book button on your own website tonight. Where does it go?\n\nIf it opens Booking.com, Booking.com keeps about 15% of the booking. On 3 nights at $180 ($540), that is $81 for a guest who was already on your website.\n\nComment DATES and I’ll send you a free 2-minute video of your booking page on a phone.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #australianbusiness",
   "youtube": {
-   "title": "How to reduce OTA commission: tap your own Book button",
-   "description": "Motel owners: 3 nights at $180 is $540. At around 15% commission, $81 goes to Booking.com. One step for tonight: tap the Book button on your own homepage and see where it goes. Comment DATES for a free 2-minute recording of your booking page, or visit prycedigital.com/audit"
+   "title": "How to pay Booking.com less: tap your own Book button",
+   "description": "Motel owners: 3 nights at $180 is $540. Booking.com keeps about 15% in commission, which is $81. One step for tonight: tap the Book button on your own homepage and see where it goes. If it opens Booking.com, you pay that for a guest who was already on your website. Comment DATES and I’ll send you a free 2-minute video of your booking page on a phone, or visit prycedigital.com/audit"
   }
  },
  "hooks": [
   {
-   "text": "Motels: paying $81 for your own guest?",
-   "score": 8,
+   "text": "Your website can cost you $81 a weekend.",
+   "score": 9,
    "picked": true
   },
   {
-   "text": "Tap your own Book button. Where does it go?",
+   "text": "Tap your own Book button. Does it open Booking.com?",
    "score": 8,
    "runnerUp": true
   },
   {
-   "text": "Australia Day weekend: $81 of it isn’t yours.",
+   "text": "Booking.com keeps $81 of a $540 long weekend.",
+   "score": 8
+  },
+  {
+   "text": "You pay 15% for a guest who was already on your website.",
    "score": 7
   },
   {
-   "text": "You don’t need to leave Booking.com. Stop feeding it.",
+   "text": "Check where the Book button on your website goes.",
    "score": 6
-  },
-  {
-   "text": "Motel owners: check your Book button.",
-   "score": 4
   }
  ],
  "alt": [],
@@ -46,6 +46,7 @@
   "Card fees apply to direct bookings and are not included"
  ],
  "data": {
+  "audience": "Motel owners",
   "scene": "kinetic",
   "voice": {
    "oneTake": true
@@ -53,36 +54,46 @@
   "beats": [
    {
     "big": "$81",
-    "tag": "Motels · Australia Day weekend",
+    "tag": "On a $540 Australia Day weekend",
     "bg": "amber",
-    "text": "for your *own* guest?",
-    "vo": "[firm] Motel websites. Paying eighty-one dollars for your own guest?"
+    "text": "is what *Booking.com* keeps.",
+    "vo": "[firm] Your website can cost you eighty-one dollars. That is what Booking.com keeps."
    },
    {
     "bg": "ink",
-    "tag": "3 nights x $180 = $540",
+    "tag": "3 nights at $180 is $540",
     "big": "15%",
     "text": "of $540 is *$81*.",
-    "vo": "[flat] Three nights, five forty. Fifteen percent of it is gone."
+    "vo": "[flat] Booking.com keeps about fifteen percent. Fifteen percent of five hundred and forty is eighty-one dollars."
    },
    {
     "bg": "blue",
-    "tag": "Do this tonight",
+    "tag": "Check this tonight",
     "text": "Tap your own *Book* button.",
     "vo": "[brisk] Tonight, tap your own Book button."
    },
    {
+    "bg": "paper",
+    "text": "If it opens Booking.com, *you pay*.",
+    "vo": "[dry] If it opens Booking.com, you pay for your own guest."
+   },
+   {
     "text": "",
-    "vo": "[warm] Opens Booking.com? Comment DATES."
+    "vo": "[warm] Comment DATES and I’ll check yours."
    }
   ],
-  "endBg": "paper",
+  "endBg": "ink",
   "cta": {
    "word": "DATES",
-   "kicker": "Does it open Booking.com?",
-   "sub": "I’ll send a 2-minute recording of your booking page on a phone, and the first thing I’d fix."
+   "kicker": "Does your Book button open Booking.com?",
+   "sub": "Comment DATES and I’ll send you a free 2-minute video of your booking page on a phone."
   },
-  "trialReel": true
+  "trialReel": true,
+  "phone": {
+   "screen": "wattlecreek-before",
+   "side": "right",
+   "focus": "engine"
+  }
  },
  "published": {}
 }

@@ -1,0 +1,91 @@
+{
+ "slug": "2026-12-19-instagram-Df4_cHlyU0H",
+ "url": "https://www.instagram.com/reel/Df4_cHlyU0H/",
+ "sourceUrl": "https://www.instagram.com/reel/Df4_cHlyU0H/",
+ "platform": "instagram",
+ "id": "Df4_cHlyU0H",
+ "kind": "reel",
+ "provider": "yt-dlp",
+ "note": "",
+ "fetchedAt": "2026-12-19T13:43:48Z",
+ "author": "commandtraffic",
+ "authorName": "Command Traffic",
+ "postedAt": "2026-11-18T17:00:24Z",
+ "caption": "Comment BRAND and I’ll send it over. - Literally one of the best hacks.",
+ "counts": {
+  "likes": 3080,
+  "comments": 10812,
+  "views": null,
+  "shares": null,
+  "saves": null
+ },
+ "durationSecs": 16.7,
+ "pace": {
+  "seconds": 16.7,
+  "cuts": 8,
+  "cutsInFirst3s": 1,
+  "avgShotSecs": 1.85,
+  "longestShotSecs": 4.0,
+  "cutTimes": [
+   1.57,
+   5.57,
+   7.6,
+   8.77,
+   9.53,
+   10.37,
+   14.27,
+   15.53
+  ]
+ },
+ "transcript": {
+  "model": "faster-whisper small",
+  "language": "en",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 3.6,
+    "text": "Most people don't know this, but you can have Claude write an article about your business"
+   },
+   {
+    "start": 3.6,
+    "end": 7.9,
+    "text": "and then use this site to post that article on over 200 high authority news sites so your"
+   },
+   {
+    "start": 7.9,
+    "end": 11.5,
+    "text": "brand can look cool as fuck but also drive traffic, but also you'll get to put that"
+   },
+   {
+    "start": 11.5,
+    "end": 14.9,
+    "text": "trust badge on your site that says, as seen on Forbes or whatever."
+   },
+   {
+    "start": 14.9,
+    "end": 16.2,
+    "text": "Comment, brand, and I'll send it over."
+   }
+  ],
+  "note": ""
+ },
+ "sheets": [
+  {
+   "file": "first.jpg",
+   "label": "The frame at 0 s",
+   "url": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/links/2026-12-19-instagram-Df4_cHlyU0H/first.jpg?v=0a014942ca"
+  },
+  {
+   "file": "hook.jpg",
+   "label": "The hook: first 5 s, one frame every 0.5 s",
+   "url": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/links/2026-12-19-instagram-Df4_cHlyU0H/hook.jpg?v=f5502fc941"
+  },
+  {
+   "file": "sheet-1.jpg",
+   "label": "Whole video, one frame every 2.5 s (sheet 1 of 1)",
+   "url": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/links/2026-12-19-instagram-Df4_cHlyU0H/sheet-1.jpg?v=64d85e0404"
+  }
+ ],
+ "issue": 108,
+ "issueUrl": "https://github.com/gsissons2/pryce-content/issues/108"
+}

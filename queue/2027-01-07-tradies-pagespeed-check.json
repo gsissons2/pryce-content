@@ -9,34 +9,34 @@
   "youtube": "2027-01-07T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Tradies: nearly 1 in 4 trades websites scored under 50 out of 100 on Google’s phone speed test. Have you checked yours?\n\nSearch PageSpeed Insights, paste your address, read the Mobile score. Or comment SPEED and I’ll run it.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #australianbusiness #webdesign",
+  "instagram": "Tradies: nearly 1 in 4 trades websites were slow on a phone when we tested them. Here is how to test yours for free.\n\n1. Search Google for PageSpeed Insights. It is Google’s free speed test.\n2. Type in your website address.\n3. Read the score under Mobile. It is out of 100, and under 50 is slow.\n\nOr comment SPEED and I’ll send you a free 2-minute video of your homepage loading on a phone.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #australianbusiness #webdesign",
   "youtube": {
-   "title": "Why is my website so slow? Check your tradie site in 30 seconds",
-   "description": "Nearly 1 in 4 of the 2,049 Australian trades websites we tested (23.2%) scored under 50 out of 100 on Google’s phone speed test. To check yours: search PageSpeed Insights, paste your address and read the Mobile score. Comment SPEED and I’ll run it for you, or visit prycedigital.com/audit"
+   "title": "Why is my website so slow? Test your tradie website for free",
+   "description": "Nearly 1 in 4 of the 2,049 Australian trades websites we tested (23.2%) scored under 50 out of 100 for speed on a phone in Google’s speed test. To test yours: search Google for PageSpeed Insights (Google’s free speed test), type in your website address and read the score under Mobile. Under 50 is slow. Comment SPEED and I’ll send you a free 2-minute video of your homepage loading on a phone, or visit prycedigital.com/audit"
   }
  },
  "hooks": [
   {
-   "text": "Tradies: 1 in 4 websites score under 50.",
+   "text": "Nearly 1 in 4 tradie websites are slow.",
    "score": 8,
    "picked": true
   },
   {
-   "text": "Tradies: check your website’s score in 30 seconds.",
+   "text": "Google has a free speed test for your website.",
    "score": 7,
    "runnerUp": true
   },
   {
-   "text": "Google scores your website out of 100. Seen yours?",
+   "text": "Test how fast your website loads, free, tonight.",
    "score": 7
   },
   {
-   "text": "Under 50? You’re the 1 in 4.",
+   "text": "Under 50 out of 100 means your website is slow.",
    "score": 6
   },
   {
-   "text": "Is your tradie website slow?",
-   "score": 3
+   "text": "A slow website sends your customer to the next tradie.",
+   "score": 6
   }
  ],
  "alt": [],
@@ -44,41 +44,53 @@
   "Pryce Digital study of 12,621 Australian small-business websites, Google Lighthouse mobile lab test, 2026 (data/lighthouse-2026.json): 23.2% of the 2,049 trades-sector sites scored under 50 out of 100 for performance (by_sector, trades, poor_pct)"
  ],
  "data": {
+  "audience": "Tradies",
   "scene": "kinetic",
   "voice": {
    "oneTake": true
   },
   "beats": [
    {
-    "big": "1 in 4",
-    "tag": "2,049 tradie websites tested",
+    "tag": "We tested 2,049 tradie websites on a phone",
     "bg": "amber",
-    "text": "of your websites score *under* 50.",
-    "vo": "[firm] Tradies. Nearly 1 in 4 of your websites score under 50."
+    "text": "Nearly 1 in 4 tradie websites are *slow*.",
+    "vo": "[firm] Nearly one in four tradie websites are slow. Here’s how to test yours."
    },
    {
     "bg": "ink",
-    "tag": "Check yours tonight",
-    "text": "Search *PageSpeed* Insights.",
-    "vo": "[brisk] Tonight, search PageSpeed Insights."
+    "tag": "Search for: PageSpeed Insights",
+    "text": "Google has a free *speed test*.",
+    "vo": "[brisk] Google has a free speed test. Search for PageSpeed Insights."
    },
    {
     "bg": "paper",
-    "text": "Paste your address. Read *Mobile*.",
-    "vo": "[brisk] Paste your address. Read Mobile."
+    "tag": "Then look under Mobile",
+    "text": "Type in your *website* address.",
+    "vo": "[brisk] Type in your website address, then look under Mobile."
+   },
+   {
+    "bg": "amber",
+    "tag": "Your score is out of 100",
+    "text": "Under 50 is *slow*.",
+    "vo": "[flat] Under fifty out of a hundred is slow."
    },
    {
     "text": "",
-    "vo": "[warm] Or comment SPEED."
+    "vo": "[warm] Or comment SPEED and I’ll test it for you."
    }
   ],
   "endBg": "blue",
   "cta": {
    "word": "SPEED",
-   "kicker": "Or I’ll run it for you",
-   "sub": "I’ll time your homepage on a phone and send a 2-minute recording with the first thing I’d fix."
+   "kicker": "Want me to test yours?",
+   "sub": "Comment SPEED and I’ll send you a free 2-minute video of your homepage loading on a phone."
   },
-  "trialReel": true
+  "trialReel": true,
+  "phone": {
+   "screen": "brindlow-before",
+   "side": "right",
+   "focus": "ig"
+  }
  },
  "published": {}
 }

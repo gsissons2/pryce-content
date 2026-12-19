@@ -165,13 +165,15 @@ def test_pack_flash_and_audience_first():
     spec["data"]["audience"] = "Motel owners:"
     spec["data"]["phone"] = {"screen": "reedmoor-before", "side": "left"}
     lines = clarity.shown(spec)
-    assert lines[:3] == ["MOTEL OWNERS:", "[phone showing reedmoor-before website]", "We opened 15 motel homepages"]
+    assert lines[:3] == ["MOTEL OWNERS:", "[phone showing reedmoor-before website]", "We opened 15 motel websites"]
     assert "13" in lines and "[bar filled to 87 in 100]" in lines and "7" not in lines and "87" not in lines
-    assert clarity.spoken(spec) == ["Thirteen of fifteen motel homepages we opened showed no price at all."]
+    assert clarity.spoken(spec) == ["Thirteen of the fifteen motel websites we opened showed no room price at all."]
 
 
 def test_pack_race_story_and_carousels_say_where_the_pictures_are():
-    race = clarity.shown(load("2026-12-29-race-new-years-phone.json"))
+    race = load("2026-12-29-race-new-years-phone.json")
+    race["data"].pop("audience", None)  # the queued spec names its reader now; this line checks the picture note
+    race = clarity.shown(race)
     assert race[0].startswith("[two phones side by side: gullhaven-before website") and "[a running clock, starting 21:02]" in race
     walk = load("2026-12-28-walk-motel-taps.json")
     walk["data"]["audience"] = "Motel owners"
@@ -246,7 +248,10 @@ def test_audience_chip_is_on_frame_0_inside_the_safe_frame(page, tmp_path, name,
 
 def test_no_audience_means_no_chip(page, tmp_path):
     for name in ("2026-12-29-kinetic-plumber-number.json", "2026-12-28-flash-motel-price.json", "2026-12-29-race-new-years-phone.json"):
-        prep(page, load(name), tmp_path)
+        spec = load(name)
+        for b in [spec["data"]] + [b for b in spec["data"].get("beats") or []]:  # the queued specs set both now
+            b.pop("audience", None), b.pop("phone", None)
+        prep(page, spec, tmp_path)
         assert page.evaluate(BOX, "[data-aud]") is None and page.evaluate(BOX, "#sph") is None
 
 

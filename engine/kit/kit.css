@@ -250,3 +250,47 @@ p,h1,h2,span,div{font-kerning:normal}
 .aud.audstat{margin-bottom:-12px}
 .v2 .covcrop.hasaud{margin-top:34px}.v2 .covcrop.hasaud .aud{margin-bottom:20px}
 .v2 .hook2.low.hasaud h1{font-size:92px}
+
+/* ---------- list-carousel (engine/kit/list.js) ---------- */
+.v2.lst .lctop{display:flex;flex-direction:column;gap:30px;margin-top:44px;position:relative;z-index:5}
+.v2.lst .lctitle{display:flex;align-items:stretch;gap:30px;margin:0}
+.v2.lst .lpill{flex:none;display:flex;align-items:center;justify-content:center;font-size:260px;line-height:.8;padding:.04em .14em .1em;border-radius:36px;background:var(--acc);color:#0B0B0B;box-shadow:0 18px 44px rgba(0,0,0,.3);white-space:nowrap}
+.v2.lst.band .lpill,.v2.lst.paper .lpill{background:#0B0B0B;color:#8DC8E8}
+.v2.lst.amber .lpill{background:#0B0B0B;color:#F5B841}
+.v2.lst .lrest{flex:1;min-width:0;align-self:center;font-size:118px;line-height:.93}
+.v2.lst .lcsub{font-size:38px;line-height:1.28;color:var(--soft);max-width:880px;text-wrap:pretty}
+.v2.lst .lwall{position:absolute;left:-150px;top:700px;z-index:2;display:flex;flex-direction:column;gap:34px;transform:rotate(-7deg);transform-origin:62% 0}
+.v2.lst .lwrow{display:flex;gap:44px}
+.v2.lst .lwrow.b{margin-left:-128px}
+.v2.lst .lwall .bezel{--sh:0 22px 44px rgba(0,0,0,.45),0 6px 14px rgba(0,0,0,.35)}
+.v2.lst .lswipe{position:absolute;left:88px;right:88px;bottom:64px;z-index:8;display:flex;align-items:center;justify-content:space-between}
+.v2.lst .ldots{display:flex;gap:10px;padding:16px 20px;border-radius:999px;background:rgba(11,11,11,.82)}
+.v2.lst .ldots i{width:12px;height:12px;border-radius:6px;background:rgba(244,241,234,.38)}
+.v2.lst .ldots i.on{width:34px;background:#F4F1EA}
+.v2.lst .lsw{font:600 34px/1 Geist,system-ui,sans-serif;padding:18px 28px 20px;border-radius:999px;background:#F4F1EA;color:#0B0B0B;box-shadow:0 12px 30px rgba(0,0,0,.4)}
+.v2.lst .lsw b{font-weight:600;margin-left:6px}
+/* item slides */
+.v2.lst .lmid{display:flex;flex-direction:column;align-items:stretch;gap:34px}
+.v2.lst .lhead{display:flex;flex-direction:column;gap:22px}
+.v2.lst .lprog{display:flex;align-items:center;gap:18px}
+.v2.lst .lrange{font-size:44px;line-height:1;padding:10px 18px 12px;border-radius:12px;background:var(--acc);color:#0B0B0B;white-space:nowrap}
+.v2.lst .lof{font:600 30px/1 Geist,system-ui,sans-serif;color:var(--soft);white-space:nowrap}
+.v2.lst .lbar{flex:1;display:flex;gap:8px;margin-left:10px}
+.v2.lst .lbar i{height:8px;border-radius:4px;background:rgba(244,241,234,.16)}
+.v2.lst .lbar i.done{background:rgba(141,200,232,.5)}
+.v2.lst .lbar i.on{background:var(--acc)}
+.v2.lst .lhead h2{font-size:78px;line-height:1}
+.v2.lst .litems{display:flex;flex-direction:column}
+.v2.lst .lit{display:flex;align-items:center;gap:24px;padding:13px 0;border-top:1px solid var(--rule)}
+.v2.lst .lit:last-child{border-bottom:1px solid var(--rule)}
+.v2.lst .ln{flex:none;width:80px;font-size:74px;line-height:.9;color:var(--acc)}
+.v2.lst .lt{flex:1;min-width:0;display:flex;flex-direction:column;gap:8px}
+.v2.lst .lname{font:600 38px/1.15 Geist,system-ui,sans-serif;letter-spacing:-.015em;white-space:nowrap}
+.v2.lst .lwhy{font:400 30px/1.27 Geist,system-ui,sans-serif;color:var(--soft);text-wrap:pretty}
+.v2.lst .lthumb{position:relative;flex:none;width:250px;height:140px;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 0 0 2px rgba(244,241,234,.16),0 14px 30px rgba(0,0,0,.45)}
+.v2.lst .lthumb .inner{position:absolute;left:0;top:0;transform-origin:0 0}
+.v2.lst .lthumb.ico{display:flex;align-items:center;justify-content:center;background:rgba(141,200,232,.1);color:var(--acc);box-shadow:inset 0 0 0 2px rgba(141,200,232,.28)}
+.v2.lst.n3 .lit{padding:26px 0}.v2.lst.n3 .lthumb{width:280px;height:180px}.v2.lst.n3 .lname{font-size:40px}.v2.lst.n3 .lwhy{font-size:33px}
+.v2.lst.n4 .lit{padding:18px 0}.v2.lst.n4 .lthumb{width:270px;height:160px}.v2.lst.n4 .lname{font-size:39px}.v2.lst.n4 .lwhy{font-size:31px}
+.v2.lst.n6 .lit{padding:10px 0;gap:22px}.v2.lst.n6 .lthumb{width:230px;height:118px}.v2.lst.n6 .ln{font-size:64px;width:74px}.v2.lst.n6 .lname{font-size:36px}.v2.lst.n6 .lwhy{font-size:28px}
+.v2.lst.n6 .lhead h2{font-size:72px}.v2.lst.n6 .lmid{gap:26px}

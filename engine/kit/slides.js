@@ -386,7 +386,7 @@
   }
 
   window.FORMATS = FORMATS;
-  window.KIT = { COVER_LAYOUTS, COVER_BGS, phone, placeMarkers, placeCrops, isV2, runChecks, waitImages, checkFonts, esc, CTA, LABEL };
+  window.KIT = { COVER_LAYOUTS, COVER_BGS, phone, placeMarkers, placeCrops, isV2, runChecks, waitImages, checkFonts, esc, CTA, LABEL, head, foot, ctaSlide, dotted, keep };
 
   // ---------- markers ----------
   // markStyle (spec): "numbers" (default), "rings" (a soft outline round each block, no numbers) or "none".
@@ -458,7 +458,7 @@
     });
     const sr = slide.getBoundingClientRect();
     slide.querySelectorAll("h1,h2,p,span").forEach(el => {
-      if (el.closest(".bezel,.crop") || !el.textContent.trim()) return;
+      if (el.closest(".bezel,.crop,.lthumb,.lswipe") || !el.textContent.trim()) return;
       const r = el.getBoundingClientRect();
       if (r.width && (r.right > sr.right - 86 || r.left < sr.left + 86)) checks.push({ level: "error", msg: `Runs past the margin: "${el.textContent.trim().slice(0, 40)}"` });
     });
@@ -508,6 +508,7 @@
       while (h1 && px > 78 && h2.getBoundingClientRect().bottom > 660) { px -= 4; h1.style.fontSize = px + "px"; } }
     placeMarkers(fmt.marks ? fmt.marks(spec.data, params.slide, spec) : {}, checks, spec.markStyle);
     if (fmt.crops) placeCrops(fmt.crops(spec.data, params.slide, spec), spec.data, checks);
+    if (fmt.place) fmt.place(spec.data, params.slide, checks);
     runChecks(stage.querySelector(".slide"), fmt.needsLabel, checks);
     return checks;
   };

@@ -1,0 +1,89 @@
+{
+ "id": "2027-01-02-brindlow-bathrooms-story",
+ "format": "story-video",
+ "design": 2,
+ "schedule": {
+  "instagram": "2027-01-02T12:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Bathroom renovators: look at your website the way a customer does. Is there a single bathroom you built on it, or a bought photo of a tap?\n\nFree check of your website: link in bio.\n\n#tradiebusiness #smallbusinessowner #webdesign #australianbusiness #plumbingbusiness"
+ },
+ "alt": [],
+ "data": {
+  "business": "Brindlow Bathrooms",
+  "before": {
+   "screen": "screens/brindlow-before.json"
+  },
+  "after": {
+   "screen": "screens/brindlow-after.json"
+  },
+  "cta": "bio",
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Does your website show your work?",
+    "vo": "[playful] Does your website show your work? Or a photo anyone can buy?"
+   },
+   {
+    "show": "before",
+    "focus": [
+     "stock-hero",
+     "ig"
+    ],
+    "tags": [
+     "This photo: bought, not your job",
+     "Your real jobs: not showing"
+    ],
+    "tagPos": [
+     "above",
+     null
+    ],
+    "text": "This photo is not your job.",
+    "vo": "[deadpan] This tap photo is not your job. Any renovator can buy it."
+   },
+   {
+    "show": "after",
+    "focus": "headline",
+    "text": "This one shows a finished bathroom.",
+    "vo": "[upbeat] Rebuilt, this one shows a finished bathroom of yours."
+   },
+   {
+    "show": "after",
+    "focus": "quote",
+    "tap": "quote",
+    "text": "Customers send photos for a quote.",
+    "vo": "[pleased] And customers send two photos of their bathroom for a quote."
+   },
+   {
+    "show": "end",
+    "text": "Want your website checked?",
+    "vo": "[warm] Want your website checked for free? Link in bio."
+   }
+  ],
+  "closeup": {
+   "before": "stock-hero",
+   "after": "hero-copy"
+  },
+  "strikeText": "This website loses the job.",
+  "cover": {
+   "bg": "ink",
+   "text": "Is the tap on your homepage one you fitted?"
+  },
+  "transition": "swipe",
+  "payoff": {
+   "kind": "sent",
+   "title": "Photos sent",
+   "sub": "Brindlow Bathrooms will reply with a price range."
+  },
+  "look": {
+   "before": "The usual website",
+   "after": "Rebuilt",
+   "bar": "none",
+   "barText": "Before / after",
+   "pill": "line"
+  },
+  "audience": "Bathroom renovators"
+ },
+ "published": {},
+ "instagramGrid": false
+}

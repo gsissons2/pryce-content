@@ -7,30 +7,30 @@
   "instagram": "2026-12-30T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Park and cabin owners: school-holiday parents book after the kids are in bed. Can your website take the booking at 10 pm?\nTwo direct bookings, $860. At about 15%, that’s $129 of commission you don’t pay.\n\nComment DATES and I’ll send a 2-minute recording of your homepage on a phone.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
+  "instagram": "Caravan park owners: school-holiday parents book after the kids are in bed. Can your website take a booking at 10 pm?\nTwo bookings made on your own website, $540 and $320, come to $860. If they had come through Booking.com, about 15% of that, $129, would have gone in commission.\n\nComment DATES and send you a free 2-minute video of your own website on a phone, and the first thing I’d fix.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
  },
  "alt": [],
  "hooks": [
   {
-   "text": "2 bookings tonight. You keep all $860.",
+   "text": "Two guests book on your website tonight and pay you $860.",
    "score": 9,
    "picked": true
   },
   {
-   "text": "Your phone, 10 pm. $129 you didn’t pay.",
+   "text": "Booking.com would have kept $129 of tonight’s two bookings.",
    "score": 8
   },
   {
-   "text": "What $0 commission looks like at 10 pm.",
+   "text": "Can your website take a booking at 10 pm?",
    "score": 7
   },
   {
-   "text": "Would your website take a booking at 10 pm?",
-   "score": 7
+   "text": "School-holiday parents book after the kids are in bed.",
+   "score": 6
   },
   {
-   "text": "School holidays: guests book after the kids’ bedtime.",
-   "score": 5
+   "text": "This is what a night with no commission looks like.",
+   "score": 6
   }
  ],
  "sources": [
@@ -48,51 +48,52 @@
   "beats": [
    {
     "time": "9:48",
-    "text": "2 bookings. You keep $860.",
-    "vo": "[calm] Two bookings on your website tonight. You keep eight sixty.",
+    "text": "Two guests book on your website.",
+    "vo": "[calm] Tonight, two guests book on your own website.",
     "notes": [
      {
       "app": "Bookings",
-      "title": "New direct booking",
+      "title": "New booking on your website",
       "body": "Family cabin · 3 nights · $540, paid"
      }
     ]
    },
    {
     "time": "10:21",
-    "text": "No commission.",
-    "vo": "[soft] No commission on either.",
+    "text": "Together they pay you $860.",
+    "vo": "[soft] Together they pay you eight hundred and sixty dollars.",
     "notes": [
      {
       "app": "Bookings",
-      "title": "New direct booking",
-      "body": "Powered site · 4 nights · $320, paid"
+      "title": "New booking on your website",
+      "body": "Caravan site with power · 4 nights · $320, paid"
      }
     ]
    },
    {
     "time": "11:05",
-    "text": "That’s $129 you kept.",
-    "vo": "[warm] That's one twenty-nine you kept.",
+    "text": "Booking.com would have kept $129.",
+    "vo": "[warm] Booking.com would have kept one hundred and twenty-nine of it.",
     "notes": [
      {
       "app": "Bank",
-      "title": "Tonight: $860 direct",
-      "body": "15% commission you did not pay: $129"
+      "title": "Tonight: $860, all yours",
+      "body": "Booking.com’s 15% would have been $129"
      }
     ]
    },
    {
     "time": "11:05",
     "text": "",
-    "vo": "[warm] Want nights like this? Comment DATES."
+    "vo": "[warm] Want nights like this? Comment DATES for a free check of your website."
    }
   ],
   "cta": {
    "word": "DATES",
-   "kicker": "Want nights like this?",
-   "sub": "I’ll send a 2-minute recording of your homepage on a phone, and the first thing I’d fix."
-  }
+   "kicker": "Can your website take bookings at night?",
+   "sub": "I’ll send you a free 2-minute video of your own website on a phone, and the first thing I’d fix."
+  },
+  "audience": "Caravan park owners"
  },
  "published": {}
 }

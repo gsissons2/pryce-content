@@ -8,38 +8,38 @@
   "youtube": "2026-12-29T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Caravan and cabin park owners: how much of this school-holiday week do you keep?\nAbout 15% commission on a 5-night, $1,100 cabin stay is $165.\n\nComment AUDIT and I’ll send you the link for a free homepage review.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "instagram": "Caravan park owners: how much of a school-holiday cabin booking do you keep?\nWhen a guest books through Booking.com, it keeps about 15%. On a 5-night cabin stay at $220 a night, that is $165 of $1,100. Four bookings like that cost $660.\n\nComment AUDIT and I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
   "youtube": {
    "title": "Booking.com commission Australia: a school-holiday week, itemised",
-   "description": "A 5-night school-holiday cabin stay at $220 a night is $1,100. About 15% commission is $165, so you keep $935. Four weeks like that is $660. Comment AUDIT for a free homepage review, or visit prycedigital.com/audit"
+   "description": "A 5-night school-holiday cabin stay at $220 a night is $1,100. When the guest books through Booking.com, it keeps about 15%, which is $165, so you keep $935. Four bookings like that cost $660. Comment AUDIT and I’ll send you a link to book a free check of your website, or visit prycedigital.com/audit"
   }
  },
  "alt": [],
  "hooks": [
   {
-   "text": "Park owners: this booking, you lose $165.",
+   "text": "Booking.com keeps $165 of this one cabin booking.",
    "score": 9,
    "picked": true
   },
   {
-   "text": "$15 of every $100 never reaches you.",
+   "text": "Your cabin earned $1,100 and you were paid $935.",
    "score": 8
   },
   {
-   "text": "Your cabin earned $1,100. You got $935.",
+   "text": "Booking.com keeps $15 of every $100 a guest pays you.",
+   "score": 8
+  },
+  {
+   "text": "Four school-holiday bookings cost you $660 in commission.",
    "score": 7
   },
   {
-   "text": "Who took $165 from your school-holiday booking?",
-   "score": 7
-  },
-  {
-   "text": "School holidays: your busiest week, minus 15%.",
+   "text": "How much of a school-holiday booking do you keep?",
    "score": 6
   }
  ],
  "sources": [
-  "About 15% commission on a 5-night, $1,100 stay is $165. Four such weeks: 4 x $165 = $660."
+  "About 15% commission on a 5-night, $1,100 stay is $165. Four such bookings: 4 x $165 = $660."
  ],
  "data": {
   "trialReel": true,
@@ -53,8 +53,8 @@
   },
   "beats": [
    {
-    "text": "This booking: you lose $165.",
-    "vo": "[dry] Park owners: this booking. You lose one sixty-five.",
+    "text": "Booking.com keeps $165 of this booking.",
+    "vo": "[dry] Look at this cabin booking. Booking.com keeps one hundred and sixty-five dollars of it.",
     "lines": [
      {
       "l": "5 nights x $220",
@@ -63,19 +63,19 @@
     ]
    },
    {
-    "text": "15% to Booking.com.",
-    "vo": "[flat] Fifteen percent to Booking.com.",
+    "text": "That is its 15% commission.",
+    "vo": "[flat] That is its fifteen percent commission.",
     "lines": [
      {
-      "l": "Commission 15%",
+      "l": "Booking.com keeps 15%",
       "r": "-$165.00",
       "red": true
      }
     ]
    },
    {
-    "text": "You keep $935.",
-    "vo": "[dry] You keep nine thirty-five.",
+    "text": "You keep $935 of your $1,100.",
+    "vo": "[dry] You keep nine hundred and thirty-five of your eleven hundred.",
     "lines": [
      {
       "rule": true
@@ -88,29 +88,38 @@
     ]
    },
    {
-    "text": "4 weeks like that: $660.",
-    "vo": "[serious] Four weeks like that? Six sixty, gone.",
+    "text": "4 bookings like this cost $660.",
+    "vo": "[serious] Four bookings like this cost you six hundred and sixty dollars.",
     "lines": [
      {
       "rule": true
      },
      {
-      "l": "x 4 weeks",
+      "l": "4 bookings like this",
       "r": "-$660.00",
       "red": true,
       "big": true
      }
-    ]
+    ],
+    "phone": {
+     "screen": "kelpwater-after",
+     "focus": "booking"
+    }
    },
    {
     "text": "",
-    "vo": "[warm] Want it back? Comment AUDIT."
+    "vo": "[warm] Want guests to book on your own website? Comment AUDIT."
    }
   ],
   "cta": {
    "word": "AUDIT",
-   "kicker": "Want to keep more of it?",
-   "sub": "I’ll send you the link for a free homepage review: what I’d change so holiday guests book you direct."
+   "kicker": "Want guests booking on your own website?",
+   "sub": "I’ll send you a link to book a free check of your website: what I’d change so holiday guests book with you, not Booking.com."
+  },
+  "audience": "Caravan park owners",
+  "phone": {
+   "screen": "kelpwater-before",
+   "focus": "rates"
   }
  },
  "published": {}
