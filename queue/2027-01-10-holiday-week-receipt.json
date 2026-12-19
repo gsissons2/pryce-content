@@ -1,0 +1,109 @@
+{
+ "id": "2027-01-10-holiday-week-receipt",
+ "format": "scene-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-10T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Cabin park owners: what does one school-holiday week cost you when it’s booked on Booking.com?\n\n7 nights at $160 is $1,120. At 15%, that’s $168. Comment DATES and I’ll record your booking page.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #australianbusiness"
+ },
+ "hooks": [
+  {
+   "text": "Cabin parks: one school-holiday week costs you $168.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "3 holiday weeks left. $504 says book direct.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "15% of your busiest week is $168.",
+   "score": 7
+  },
+  {
+   "text": "Your cabin’s January, itemised.",
+   "score": 6
+  },
+  {
+   "text": "Is Booking.com worth it in school holidays?",
+   "score": 5
+  }
+ ],
+ "alt": [],
+ "sources": [
+  "Commission rate: Booking.com says its standard commission is ‘at the global average of around 15 per cent’; operators report 12 to 15 per cent (ABC News, 30 May 2026, abc.net.au/news/2026-05-30/booking-com-price-parity-clauses/106727746)",
+  "The sums: 7 nights at $160 is $1,120; 15% of $1,120 is $168, leaving $952; three such weeks is $504 (a typical rate, not a claim about a real park)",
+  "Card fees apply to direct bookings and are not included"
+ ],
+ "data": {
+  "scene": "receipt",
+  "voice": {
+   "oneTake": true
+  },
+  "receipt": {
+   "title": "School holidays",
+   "sub": "Cabin, sleeps 4 · Sat 9 to Sat 16 Jan"
+  },
+  "beats": [
+   {
+    "text": "Your website missed this week: $168.",
+    "vo": "[dry] Cabin parks. Your website missed this week. One sixty-eight, gone.",
+    "lines": [
+     {
+      "l": "7 nights x $160",
+      "r": "$1,120.00"
+     },
+     {
+      "l": "Commission 15%",
+      "r": "-$168.00",
+      "red": true
+     }
+    ]
+   },
+   {
+    "text": "Booking.com took the booking.",
+    "vo": "[flat] Booking.com took the booking.",
+    "lines": [
+     {
+      "rule": true
+     },
+     {
+      "l": "You keep",
+      "r": "$952.00",
+      "big": true
+     }
+    ]
+   },
+   {
+    "text": "3 weeks left: $504.",
+    "vo": "[serious] Three holiday weeks left. Five hundred and four.",
+    "lines": [
+     {
+      "rule": true
+     },
+     {
+      "l": "3 weeks left",
+      "r": "-$504.00",
+      "red": true,
+      "big": true
+     }
+    ]
+   },
+   {
+    "text": "",
+    "vo": "[warm] Keep it. Comment DATES."
+   }
+  ],
+  "cta": {
+   "word": "DATES",
+   "kicker": "Want to keep the $168?",
+   "sub": "I’ll send a 2-minute recording of your booking page on a phone, and the first thing I’d fix."
+  },
+  "trialReel": true
+ },
+ "published": {}
+}

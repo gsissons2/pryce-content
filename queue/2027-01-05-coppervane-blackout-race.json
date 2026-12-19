@@ -1,0 +1,151 @@
+{
+ "id": "2027-01-05-coppervane-blackout-race",
+ "format": "race-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-05T12:30:00+11:00",
+  "youtube": "2027-01-05T12:15:00+11:00",
+  "tiktok": "2027-01-05T12:45:00+11:00"
+ },
+ "captions": {
+  "instagram": "Sparkies: when the power’s out, does your website ask for a form or start a call?\n\nComment AUDIT and I’ll send you the link for a free homepage review.\n\n#electricalcontractor #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "tiktok": "Sparkies: same blackout, two websites. Four boxes to fill, or one tap to call. Which one’s yours? Comment AUDIT #electricalcontractor #tradiebusiness #webdesign",
+  "youtube": {
+   "title": "How to get more leads as an electrician: 4 boxes or 1 tap?",
+   "description": "Same blackout, two typical electricians’ websites on a phone. One asks for a four-box quote form. One starts the call in one tap. One step for tonight: put a tap-to-call button at the top of your homepage. Free homepage review: prycedigital.com/audit"
+  }
+ },
+ "hooks": [
+  {
+   "text": "Sparkies: 4 boxes, or 1 tap?",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "Same blackout, two sparky websites. One gets the call.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Power’s out. Nobody fills in your quote form.",
+   "score": 7
+  },
+  {
+   "text": "Back Monday. Can customers reach you in one tap?",
+   "score": 6
+  },
+  {
+   "text": "Your quote form is losing the urgent jobs.",
+   "score": 5
+  }
+ ],
+ "alt": [],
+ "data": {
+  "business": "Coppervane Electrical",
+  "before": {
+   "screen": "screens/coppervane-before.json"
+  },
+  "after": {
+   "screen": "screens/coppervane-after.json"
+  },
+  "clock": "06:40",
+  "clockSec": 2,
+  "labels": {
+   "left": "4-box quote form",
+   "right": "1 tap to call"
+  },
+  "done": {
+   "left": "✕ Called another sparky",
+   "right": "✓ Call answered"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "Sparkies: 4 boxes, or 1 tap?",
+    "vo": "[urgent] Sparkies. Your website: four boxes, or one tap?",
+    "left": [
+     {
+      "tap": "form",
+      "at": 0.5
+     }
+    ],
+    "right": [
+     {
+      "tap": "call",
+      "at": 1.6
+     },
+     {
+      "sheet": true,
+      "at": 1.85
+     }
+    ]
+   },
+   {
+    "focus": "left",
+    "text": "Name, email, phone…",
+    "vo": "[brisk] This one wants name... email... phone...",
+    "left": [
+     {
+      "type": [
+       "Dana Wells",
+       "dana.wells@gmail.com",
+       "0491 570 110"
+      ],
+      "into": "form",
+      "at": 0.05,
+      "cps": 24
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "Already talking to you.",
+    "vo": "[upbeat] This one’s already talking to you."
+   },
+   {
+    "focus": "left-big",
+    "text": "She rings someone else.",
+    "vo": "[dry] Still typing. She rings someone else.",
+    "left": [
+     {
+      "lost": true,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "focus": "end",
+    "text": "Comment AUDIT.",
+    "vo": "[warm] Which one’s yours? Comment AUDIT."
+   }
+  ],
+  "sheets": {
+   "left": {
+    "kind": "web",
+    "title": "Thank you",
+    "sub": "We will be in touch.",
+    "button": "OK"
+   },
+   "right": {
+    "kind": "booked",
+    "title": "Call answered",
+    "sub": "Power out in Frankston · sparky on the way"
+   }
+  },
+  "lost": {
+   "title": "Called another sparky",
+   "sub": "4 boxes to fill · no call button"
+  },
+  "cta": {
+   "word": "AUDIT",
+   "kicker": "Which one is yours?",
+   "sub": "I’ll send the link for a free homepage review: your site on a phone, and what to fix first."
+  },
+  "trialReel": true
+ },
+ "published": {}
+}
