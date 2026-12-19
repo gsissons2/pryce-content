@@ -117,15 +117,30 @@ def parse(url: str) -> dict | None:
     return None
 
 
+CANONICAL = re.compile(r'''<(?:link[^>]+rel="canonical"[^>]+href|meta[^>]+property="og:url"[^>]+content)="([^"]+)"''', re.I)
+
+
+def page_target(body: str, base: str) -> str:
+    """Where a share page says it lives (its own canonical or og:url address), if that names a post."""
+    for m in CANONICAL.finditer(body or ""):
+        target = urljoin(base, html.unescape(m.group(1)))
+        if parse(target):
+            return target
+    return ""
+
+
 def _location(url: str) -> tuple[int, str]:
     """One anonymous request, redirects not followed: (status, where it points)."""
     try:
         r = requests.get(url, headers={"User-Agent": UA, "Accept-Language": "en"}, timeout=30,
                          allow_redirects=False, stream=True)
+        loc = r.headers.get("Location", "")
+        if r.status_code == 200 and "html" in r.headers.get("Content-Type", ""):
+            loc = page_target(next(r.iter_content(400_000, decode_unicode=False), b"").decode("utf-8", "replace"), url)
+        r.close()
     except requests.RequestException as e:
         raise Declined(f"couldn't open the link ({type(e).__name__})") from None
-    loc = r.headers.get("Location", "")
-    r.close()
+    print(f"share link: HTTP {r.status_code}, {'points to ' + urlsplit(loc).path if loc else 'no address given'}")
     return r.status_code, loc
 
 
@@ -141,7 +156,7 @@ def resolve(url: str, location: Callable[[str], tuple[int, str]] = _location) ->
         if found:
             return {**found, "source": url}
         status, loc = location(current)
-        if status in (301, 302, 303, 307, 308) and loc:
+        if status in (200, 301, 302, 303, 307, 308) and loc:
             nxt = urljoin(current, loc)
             if "/accounts/login" in urlsplit(nxt).path or "/login" == urlsplit(nxt).path.rstrip("/"):
                 # A login page that names the post it would return to still tells us which post it is.
@@ -545,6 +560,13 @@ def _n(v) -> str:
     return f"{int(v):,}" if isinstance(v, (int, float)) and not isinstance(v, bool) else "not shown"
 
 
+def posted(when) -> str:
+    when = str(when or "")
+    if not when:
+        return "date not shown"
+    return when[:10] + (f" {when[11:16]} UTC" if len(when) >= 16 and when[10] == "T" else "")
+
+
 def issue_title(rec: dict) -> str:
     cap = " ".join((rec.get("caption") or "").split())
     head = cap[:60].rstrip() + ("…" if len(cap) > 60 else "")
@@ -557,7 +579,7 @@ def issue_body(rec: dict) -> str:
     dur = rec.get("durationSecs")
     out = [f"**{name}** {rec['kind']} by **@{rec.get('author') or 'unknown'}**"
            + (f" ({rec['authorName']})" if rec.get("authorName") else "")
-           + f", posted {str(rec.get('postedAt') or 'date not shown')[:10]}"
+           + f", posted {posted(rec.get('postedAt'))}"
            + (f", {dur:g} s" if dur else "") + f". [Open the post]({rec['url']})", ""]
     if rec.get("note"):
         out += [f"Graham's note: {rec['note']}", ""]

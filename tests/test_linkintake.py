@@ -95,6 +95,14 @@ class TestResolve(unittest.TestCase):
         self.assertIn("asked for a login", str(e.exception))
         self.assertEqual(seen, [SHARE])  # one try, no going round it
 
+    def test_share_page_that_names_its_post(self):
+        page = '<html><head><meta property="og:url" content="https://www.instagram.com/chase.h.ai/reel/DhHzcfrNRPF/" /></head>'
+        target = linkintake.page_target(page, SHARE)
+        self.assertEqual(linkintake.parse(target)["id"], "DhHzcfrNRPF")
+        self.assertEqual(linkintake.page_target('<link rel="canonical" href="https://www.instagram.com/" />', SHARE), "")
+        self.assertEqual(linkintake.resolve(SHARE, hops({SHARE: (200, target)})[0])["url"],
+                         "https://www.instagram.com/reel/DhHzcfrNRPF/")
+
     def test_rate_limit_and_missing(self):
         with self.assertRaises(linkintake.Declined) as e:
             linkintake.resolve(SHARE, hops({SHARE: (429, "")})[0])
@@ -226,7 +234,7 @@ class TestIssue(unittest.TestCase):
         self.assertIn("`1:02.5` Comment content.", body)
         self.assertIn('<img src="https://raw.githubusercontent.com/gsissons2/pryce-content/media/links/x/sheet-1.jpg?v=2"', body)
         self.assertIn("Graham's note: look at the hook", body)
-        self.assertIn("posted 2026-12-18, 66.4 s", body)
+        self.assertIn("posted 2026-12-18 01:00 UTC, 66.4 s", body)
         self.assertIn("never be re-posted", body)
         self.assertIn("data/links/2026-12-19-instagram-DhHzcfrNRPF.json", body)
 
