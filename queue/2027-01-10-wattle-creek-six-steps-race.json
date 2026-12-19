@@ -1,0 +1,154 @@
+{
+ "id": "2027-01-10-wattle-creek-six-steps-race",
+ "format": "race-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-10T12:30:00+11:00",
+  "youtube": "2027-01-10T12:15:00+11:00",
+  "tiktok": "2027-01-10T12:45:00+11:00"
+ },
+ "captions": {
+  "instagram": "Motel owners: Australia Day weekend is being booked now. Six steps, or one button?\n\nComment DATES and I’ll send a 2-minute recording of your booking page on a phone.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "tiktok": "Motel owners: same guest, same long weekend, two websites. Six steps, or one button? Which is yours? Comment DATES #accommodationmarketing #tourismbusiness #webdesign",
+  "youtube": {
+   "title": "How to get more direct bookings: 6 steps or 1 button?",
+   "description": "Same guest, same Australia Day weekend, two typical motel websites on a phone. One asks for the dates again at step one of six. One books with a single button. One step for tonight: count the steps on your own booking page. Comment DATES for a free 2-minute recording, or visit prycedigital.com/audit"
+  }
+ },
+ "hooks": [
+  {
+   "text": "Motels: 6 steps, or 1 button?",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "Same guest, two motel websites. One’s on step 1 of 6.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Your booking page asks for the dates twice.",
+   "score": 7
+  },
+  {
+   "text": "Six steps to book a $417 long weekend?",
+   "score": 7
+  },
+  {
+   "text": "Australia Day weekend: is your booking page ready?",
+   "score": 5
+  }
+ ],
+ "alt": [],
+ "data": {
+  "business": "Wattle Creek Motel",
+  "before": {
+   "screen": "screens/wattlecreek-before.json"
+  },
+  "after": {
+   "screen": "screens/wattlecreek-after-ausday.json"
+  },
+  "clock": "21:15",
+  "clockSec": 4,
+  "labels": {
+   "left": "6-step booking",
+   "right": "1 button"
+  },
+  "done": {
+   "left": "✕ Booked somewhere else",
+   "right": "✓ Booked direct"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "Motels: 6 steps, or 1 button?",
+    "vo": "[urgent] Motels. Your website: six steps, or one button?",
+    "left": [
+     {
+      "type": [
+       "23/01/2027",
+       "26/01/2027"
+      ],
+      "into": "engine",
+      "at": 0.3,
+      "cps": 22
+     }
+    ],
+    "right": [
+     {
+      "tap": "book",
+      "at": 1.7
+     },
+     {
+      "sheet": true,
+      "at": 1.95
+     }
+    ]
+   },
+   {
+    "focus": "left",
+    "text": "Dates again. Step one of six.",
+    "vo": "[brisk] This one asks the dates again. Step one of six.",
+    "left": [
+     {
+      "tap": "engine-button",
+      "at": 0.3
+     },
+     {
+      "sheet": true,
+      "at": 0.55
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "Booked. Direct.",
+    "vo": "[upbeat] This one’s booked. Direct."
+   },
+   {
+    "focus": "left-big",
+    "text": "She books somewhere else.",
+    "vo": "[sigh] So she books somewhere else.",
+    "left": [
+     {
+      "lost": true,
+      "at": 0.3
+     }
+    ]
+   },
+   {
+    "focus": "end",
+    "text": "Comment DATES.",
+    "vo": "[warm] Comment DATES. I’ll time yours."
+   }
+  ],
+  "sheets": {
+   "left": {
+    "kind": "web",
+    "title": "Step 2 of 6: choose a room",
+    "sub": "Please enter your dates again to see rates.",
+    "button": "Continue"
+   },
+   "right": {
+    "kind": "booked",
+    "title": "Booking confirmed",
+    "sub": "Queen room · Sat 23 to Tue 26 Jan · $417, booked direct"
+   }
+  },
+  "lost": {
+   "title": "Booked somewhere else",
+   "sub": "Step 2 of 6 · dates asked twice"
+  },
+  "cta": {
+   "word": "DATES",
+   "kicker": "Six steps, or one button?",
+   "sub": "I’ll send a 2-minute recording of your booking page on a phone, with the steps counted."
+  },
+  "trialReel": true
+ },
+ "published": {}
+}

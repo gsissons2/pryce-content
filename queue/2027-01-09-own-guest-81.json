@@ -1,0 +1,88 @@
+{
+ "id": "2027-01-09-own-guest-81",
+ "format": "scene-video",
+ "design": 2,
+ "instagramGrid": false,
+ "variantOf": "2027-01-05-australia-day-receipt",
+ "schedule": {
+  "instagram": "2027-01-09T07:30:00+11:00",
+  "youtube": "2027-01-09T07:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "Motel owners: tap your own Book button tonight. Where does it go?\n\n3 nights at $180 is $540. At 15%, Booking.com keeps $81. Comment DATES and I’ll check yours.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #australianbusiness",
+  "youtube": {
+   "title": "How to reduce OTA commission: tap your own Book button",
+   "description": "Motel owners: 3 nights at $180 is $540. At around 15% commission, $81 goes to Booking.com. One step for tonight: tap the Book button on your own homepage and see where it goes. Comment DATES for a free 2-minute recording of your booking page, or visit prycedigital.com/audit"
+  }
+ },
+ "hooks": [
+  {
+   "text": "Motels: paying $81 for your own guest?",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Tap your own Book button. Where does it go?",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Australia Day weekend: $81 of it isn’t yours.",
+   "score": 7
+  },
+  {
+   "text": "You don’t need to leave Booking.com. Stop feeding it.",
+   "score": 6
+  },
+  {
+   "text": "Motel owners: check your Book button.",
+   "score": 4
+  }
+ ],
+ "alt": [],
+ "sources": [
+  "Commission rate: Booking.com says its standard commission is ‘at the global average of around 15 per cent’; operators report 12 to 15 per cent (ABC News, 30 May 2026, abc.net.au/news/2026-05-30/booking-com-price-parity-clauses/106727746)",
+  "The sum: 3 nights at $180 is $540; 15% of $540 is $81 (a typical rate, not a claim about a real motel)",
+  "Card fees apply to direct bookings and are not included"
+ ],
+ "data": {
+  "scene": "kinetic",
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "big": "$81",
+    "tag": "Motels · Australia Day weekend",
+    "bg": "amber",
+    "text": "for your *own* guest?",
+    "vo": "[firm] Motel websites. Paying eighty-one dollars for your own guest?"
+   },
+   {
+    "bg": "ink",
+    "tag": "3 nights x $180 = $540",
+    "big": "15%",
+    "text": "of $540 is *$81*.",
+    "vo": "[flat] Three nights, five forty. Fifteen percent of it is gone."
+   },
+   {
+    "bg": "blue",
+    "tag": "Do this tonight",
+    "text": "Tap your own *Book* button.",
+    "vo": "[brisk] Tonight, tap your own Book button."
+   },
+   {
+    "text": "",
+    "vo": "[warm] Opens Booking.com? Comment DATES."
+   }
+  ],
+  "endBg": "paper",
+  "cta": {
+   "word": "DATES",
+   "kicker": "Does it open Booking.com?",
+   "sub": "I’ll send a 2-minute recording of your booking page on a phone, and the first thing I’d fix."
+  },
+  "trialReel": true
+ },
+ "published": {}
+}

@@ -1,0 +1,113 @@
+{
+ "id": "2027-01-05-australia-day-receipt",
+ "format": "scene-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-05T07:30:00+11:00",
+  "youtube": "2027-01-05T07:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "Motel owners: what does your Australia Day weekend cost when the guest books on Booking.com?\n\n3 nights at $180 is $540. At 15% that’s $81. Comment DATES and I’ll check where your Book button goes.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "youtube": {
+   "title": "Booking.com commission Australia: a long weekend, itemised",
+   "description": "Motel owners: 3 nights at $180 is $540. At around 15% commission, $81 goes to Booking.com and you keep $459. Booked on your own site, the $81 stays (less card fees). Comment DATES for a free 2-minute recording of your booking page, or visit prycedigital.com/audit"
+  }
+ },
+ "hooks": [
+  {
+   "text": "Motel owners: your website’s Australia Day bill is $81.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "Motels: paying $81 for your own guest?",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Where $81 of your long weekend goes.",
+   "score": 7
+  },
+  {
+   "text": "3 nights, $540. You keep $459.",
+   "score": 7
+  },
+  {
+   "text": "Is Booking.com worth it on a long weekend?",
+   "score": 5
+  }
+ ],
+ "alt": [],
+ "sources": [
+  "Commission rate: Booking.com says its standard commission is ‘at the global average of around 15 per cent’; operators report 12 to 15 per cent (ABC News, 30 May 2026, abc.net.au/news/2026-05-30/booking-com-price-parity-clauses/106727746)",
+  "The sum: 3 nights at $180 is $540; 15% of $540 is $81, leaving $459 (a typical rate, not a claim about a real motel)",
+  "Card fees apply to direct bookings and are not included"
+ ],
+ "data": {
+  "scene": "receipt",
+  "voice": {
+   "oneTake": true
+  },
+  "receipt": {
+   "title": "Booking statement",
+   "sub": "Queen room · Sat 23 to Tue 26 Jan"
+  },
+  "beats": [
+   {
+    "text": "Your Australia Day bill: $81.",
+    "vo": "[dry] Motel owners. Your website’s Australia Day bill: eighty-one dollars.",
+    "lines": [
+     {
+      "l": "3 nights x $180",
+      "r": "$540.00"
+     },
+     {
+      "l": "Commission 15%",
+      "r": "-$81.00",
+      "red": true
+     }
+    ]
+   },
+   {
+    "text": "Booked on Booking.com.",
+    "vo": "[flat] They booked on Booking.com.",
+    "lines": [
+     {
+      "rule": true
+     },
+     {
+      "l": "You keep",
+      "r": "$459.00",
+      "big": true
+     }
+    ]
+   },
+   {
+    "text": "On your site, it stays.",
+    "vo": "[upbeat] Booked on your site, it stays.",
+    "lines": [
+     {
+      "rule": true
+     },
+     {
+      "l": "Booked direct",
+      "r": "+$81.00",
+      "big": true
+     }
+    ]
+   },
+   {
+    "text": "",
+    "vo": "[warm] Want yours checked? Comment DATES."
+   }
+  ],
+  "cta": {
+   "word": "DATES",
+   "kicker": "Where does your Book button go?",
+   "sub": "I’ll send a 2-minute recording of your booking page on a phone, and the first thing I’d fix."
+  },
+  "trialReel": true
+ },
+ "published": {}
+}
