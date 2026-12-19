@@ -201,6 +201,35 @@ Carousel examples (the last slide, `data.cta` with `headline`):
 | Comment DOGS. | Does yours say dogs OK? | The recording, and the first line to add |
 | Comment AUDIT. | What does your first line say? | The free review link |
 
+## Build the hook in four steps (from a Reel Graham sent, 19 Dec 2026)
+
+A short-form studio that says it has studied thousands of winning hooks builds each one in four steps (link reader issue 96). Use it to write the five candidates, then score them with the rubric below.
+
+| Step | What it does | Too weak | Right |
+|---|---|---|---|
+| 1. Calibration | Meet the owner at the problem they already know they have. Not a topic (too wide), not a technical detail (too narrow). | "Tips for a better motel website" (wide). "Raise your booking-engine conversion rate" (narrow). | "Guests keep ringing to ask your price." |
+| 2. Paradox | Take away the fix they would reach for, so the answer sounds impossible. | | "Even with your rates page up." |
+| 3. Breadcrumb | Hint where the real answer is, without giving it. | | "Don't look at your rates page. Look at your Book button." |
+| 4. Immersion | Swap plain words for a picture they can see. | "Guests can't find the price." | "It's 9 pm and the phone rings again: 'How much for Saturday?'" |
+
+All four together: "If the phone still rings at 9 pm asking 'how much?', even with a rates page, don't look at your rates. Look at your Book button."
+
+On a cover or frame 0 there is room for steps 1 and 4 only (9 words). Steps 2 and 3 are the hookSub, the second caption or the first spoken line. The post must then pay off the breadcrumb.
+
+## Layer the hook (from a Reel Graham sent, 19 Dec 2026)
+
+A 20 second Reel with 91,000 likes (link reader issue 98) rewrites one hook five times, adding a layer each time. Run every candidate up this ladder and stop at the rung that still reads in one go.
+
+| Layer | Adds | Ours |
+|---|---|---|
+| Plain | the topic | "How to get direct bookings." |
+| Outcome | what the owner gets or stops losing | "How to stop paying 15% on your own guests." |
+| Number | how many | "3 lines on your homepage that stop the 15%." |
+| Proof | why believe it | "We checked 48 homepages. 39 hide the price." |
+| Time | how soon | "One change you can make tonight." |
+
+Proof layers may only use numbers the fact check accepts.
+
 ## Score every hook out of 10
 
 | Point | Marks | Full marks when |
