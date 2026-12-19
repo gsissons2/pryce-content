@@ -23,7 +23,7 @@
   "The usual homepage with numbered problems: Christmas and New Year bookings by phone only, rates on application, and an office open Monday to Friday, 9am to 4pm.",
   "The redesign: ‘New Year’s: 2 apartments left’ on the first photo, a 2-bedroom sea-view apartment for Tue 29 Dec to Fri 1 Jan, 3 nights at $340 a night, $1,020, booked with one button, and the minimum stays listed.",
   "9 pm, a parent wants New Year’s at the beach. Who gets the booking? Your site now, phone bookings only and the office is shut: not you. Booking.com: Booking.com, which keeps about $153 of the $1,020 stay. Your site redesigned, which shows the nights left and the price and books it: you.",
-  "Can someone book yours tonight? Comment AUDIT and I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first, in plain English."
+  "Can someone book yours tonight? Comment AUDIT and I’ll message you a link to ask for your free check. I look at it on a phone and tell you what to fix first, in plain English."
  ],
  "data": {
   "audience": "Holiday apartment owners",
@@ -74,8 +74,8 @@
    "stat": "New Year’s: book online",
    "items": [
     {
-     "title": "What’s still available",
-     "body": "New Year’s, said on the first photo.",
+     "title": "It says what is left",
+     "body": "The first photo says 2 apartments are left for New Year’s.",
      "mark": "nye",
      "anchor": {
       "x": 1.1,
@@ -105,9 +105,9 @@
   "closeup": {
    "before": 0,
    "after": 0,
-   "title": "Call the office, or book?",
-   "beforeTitle": "Phone only.",
-   "afterTitle": "2 apartments left."
+   "title": "Can a guest book tonight?",
+   "beforeTitle": "No, it is phone only.",
+   "afterTitle": "Yes, 2 apartments are left."
   },
   "cover": {
    "layout": "tilt",
@@ -119,7 +119,7 @@
    "title": "Who gets the booking?",
    "rows": [
     {
-     "label": "Your site, now",
+     "label": "Your website today",
      "note": "Phone bookings only, and the office is shut",
      "value": "Not you"
     },
@@ -142,7 +142,7 @@
    "rec": false,
    "kicker": "Can someone book yours tonight?",
    "headline": "Comment AUDIT.",
-   "sub": "I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first, in plain English."
+   "sub": "I’ll message you a link to ask for your free check. I look at it on a phone and tell you what to fix first, in plain English."
   }
  },
  "published": {}

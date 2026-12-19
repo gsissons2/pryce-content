@@ -13,10 +13,10 @@
   "youtube": "2026-12-27T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Business owners: search your business name on Google, then check 3 things against your website.\n\nThe name, the phone number and the suburb on your Google listing should be the same as on your website. Check your opening hours while you are there. If Google is wrong, sign in to Google and edit your listing. If your website is wrong, change it there.\n\nSave this and search your own name tonight. Follow for more plain website tips.\n\n#smallbusinessowner #websitetips #smallbusinesstips #webdesign",
+  "instagram": "Business owners: search your business name on Google, then check 3 things against your website.\n\nThe name, the phone number and the suburb that Google shows should be the same as on your website. Check your opening hours while you are there. If Google is wrong, sign in to Google and fix what it shows for your business. If your website is wrong, change it there.\n\nSave this and search your own name tonight. Follow for more plain website tips.\n\n#smallbusinessowner #websitetips #smallbusinesstips #webdesign",
   "youtube": {
    "title": "Search your business name on Google: 3 things to check",
-   "description": "Business owners: the name, the phone number and the suburb on your Google listing should be the same as on your website. Check your opening hours while you are there. If Google is wrong, sign in to Google and edit your listing. If your website is wrong, change it there.\n\nSave this and search your own name tonight.\n\n#smallbusinessowner #websitetips #webdesign"
+   "description": "Business owners: the name, the phone number and the suburb that Google shows should be the same as on your website. Check your opening hours while you are there. If Google is wrong, sign in to Google and fix what it shows for your business. If your website is wrong, change it there.\n\nSave this and search your own name tonight.\n\n#smallbusinessowner #websitetips #webdesign"
   }
  },
  "alt": [],
@@ -93,8 +93,8 @@
    {
     "tag": "If Google is wrong",
     "bg": "blue",
-    "text": "Edit your Google *listing*.",
-    "vo": "[upbeat] If Google is wrong, edit your Google listing."
+    "text": "Fix what Google *shows*.",
+    "vo": "[upbeat] If Google is wrong, fix what Google shows."
    },
    {
     "text": "",
@@ -103,7 +103,7 @@
   ],
   "cta": {
    "mode": "save",
-   "kicker": "Google against your website",
+   "kicker": "Google and your website",
    "headline": "Save this.",
    "sub": "Search your own business name tonight."
   }

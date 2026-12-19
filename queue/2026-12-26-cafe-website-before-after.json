@@ -18,7 +18,7 @@
  },
  "alt": [
   "For anyone with a website: 4 changes to this café’s website. Two phones side by side show the same café website before and after.",
-  "The biggest change, up close. The menu: a download, or on the page. Before, a strip that says view our menu as a download. After, today’s menu as words with prices.",
+  "The biggest change, up close. Where is the menu? Before, a strip that says view our menu as a download. After, today’s menu as words with prices.",
   "Before, with numbered problems: photos that slide past, the menu is a download, photos still loading, and the opening hours at the very bottom.",
   "After, with numbered changes: open now at the top, one button to order for pickup, the menu as words on the page, and a map to tap.",
   "Before and after side by side. Before: opening hours at the bottom. After: opening hours at the top.",
@@ -142,9 +142,9 @@
    "before": 1,
    "after": 2,
    "kicker": "The biggest change, up close",
-   "title": "The menu: a download, or on the page.",
-   "beforeTitle": "A download.",
-   "afterTitle": "On the page."
+   "title": "Where is the menu?",
+   "beforeTitle": "You have to download it.",
+   "afterTitle": "It is on the page."
   },
   "cover": {
    "layout": "pair",

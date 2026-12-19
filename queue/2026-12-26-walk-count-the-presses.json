@@ -13,28 +13,28 @@
   "youtube": "2026-12-26T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "One motel’s website, before and after. How many taps until you see a price?\n\nBefore, you type two dates, tap search, and still see no price. After, the price is on the first page before you tap anything.\n\nSave this, then count the taps to a price on your own website.\n\n#webdesign #websitedesign #websitetips #beforeandafter #smallbusinessowner",
+  "instagram": "One motel’s website, old and new. How many presses until you find a price?\n\nOn the old website you type two dates, press search, and still see no price. On the new website the price is on the first page before you press anything.\n\nSave this, then count the presses to your price or your phone number on your own website.\n\n#webdesign #websitedesign #websitetips #beforeandafter #smallbusinessowner",
   "youtube": {
-   "title": "How many taps to a price? One website, before and after",
-   "description": "Before, you type two dates, tap search, and still see no price. After, the price is on the first page before you tap anything.\n\nSave this, then count the taps to a price on your own website.\n\n#webdesign #websitetips #beforeandafter"
+   "title": "How many presses to find a price? One motel website, old and new",
+   "description": "On the motel’s old website you type two dates, press search, and still see no price. On the new website the price is on the first page before you press anything.\n\nSave this, then count the presses to your price or your phone number on your own website.\n\n#webdesign #websitetips #beforeandafter"
   }
  },
  "alt": [],
  "hooks": [
   {
-   "text": "How many taps to a price?",
+   "text": "How many presses until a price?",
    "structure": "2 motion toward the payoff",
    "score": 8,
    "picked": true
   },
   {
-   "text": "Same motel, 2 websites. Count the taps.",
+   "text": "Same motel, 2 websites. Count the presses.",
    "structure": "2 motion toward the payoff",
    "score": 8,
    "runnerUp": true
   },
   {
-   "text": "3 taps and still no price.",
+   "text": "3 presses and still no price.",
    "structure": "1 promise and proof",
    "score": 7
   },
@@ -52,7 +52,7 @@
  "data": {
   "trialReel": true,
   "mode": "walk",
-  "counterLabel": "taps",
+  "counterLabel": "presses",
   "audience": "Anyone with a website",
   "business": "Wattle Creek Motel",
   "before": {
@@ -63,8 +63,8 @@
   },
   "clock": "21:20",
   "labels": {
-   "left": "Before",
-   "right": "After"
+   "left": "The motel’s old website",
+   "right": "The same motel’s new website"
   },
   "done": {
    "left": "✕ Still no price",
@@ -76,13 +76,13 @@
   "beats": [
    {
     "focus": "both",
-    "text": "How many taps to a price?",
-    "vo": "[curious] One motel’s website, before and after. How many taps to a price?"
+    "text": "How many presses until a price?",
+    "vo": "[curious] One motel’s website, old and new. How many presses until you see a price?"
    },
    {
     "focus": "left-big",
-    "text": "Before: two dates, then search.",
-    "vo": "[brisk] Before: two dates, then search.",
+    "text": "The old website asks for dates.",
+    "vo": "[brisk] The old website asks for two dates, then a search.",
     "left": [
      {
       "type": [
@@ -101,8 +101,8 @@
    },
    {
     "focus": "left-big",
-    "text": "3 taps and still no price.",
-    "vo": "[dry] Three taps in, and still no price.",
+    "text": "3 presses and still no price.",
+    "vo": "[dry] Three presses in, and still no price.",
     "left": [
      {
       "sheet": true,
@@ -116,8 +116,8 @@
    },
    {
     "focus": "right-big",
-    "text": "After: the price is there.",
-    "vo": "[upbeat] After: the price is there on the first page.",
+    "text": "The new website shows the price.",
+    "vo": "[upbeat] The new website shows the price on the first page.",
     "right": [
      {
       "sheet": true,
@@ -128,7 +128,7 @@
    {
     "focus": "end",
     "text": "",
-    "vo": "[warm] Save this, and count the taps on your own website."
+    "vo": "[warm] Save this, and count the presses on your own website."
    }
   ],
   "sheets": {
@@ -141,18 +141,18 @@
    "right": {
     "kind": "booked",
     "title": "Price found",
-    "sub": "It was on the first page. No taps."
+    "sub": "It was on the first page. You pressed nothing."
    }
   },
   "lost": {
-   "title": "3 taps, no price",
-   "sub": "And more pages to go"
+   "title": "3 presses, no price",
+   "sub": "There are more pages to go"
   },
   "cta": {
    "mode": "save",
    "kicker": "Try it tonight",
    "headline": "Save this.",
-   "sub": "Count the taps to a price on your own website."
+   "sub": "Count the presses to your price or your phone number."
   }
  },
  "published": {},

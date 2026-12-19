@@ -22,8 +22,8 @@
   "Up close: the usual homepage’s ‘Everything you need for a comfortable stay is provided. Please enquire for more details.’ next to the redesign’s list: a queen bed with linen made up, your own bathroom with a hot shower, and power, lights and air con.",
   "The usual homepage with numbered problems: a photo slider where the answer should be, ‘everything you need is provided’ without saying what, and an Enquire Now button instead of a price.",
   "The redesign: ‘A real bed and your own bathroom.’ on the first photo, what every tent has, and a stay for Fri 15 to Sun 17 Jan, 2 nights, $580, booked with one button.",
-  "A guest wonders if there’s a bathroom. When is it answered? Your site now, ‘please enquire’: tomorrow. Booking.com: at once, and it keeps about $87 of the $580 stay. Your site redesigned, ‘your own bathroom’ on the first screen: at once.",
-  "Does your website answer it? Comment AUDIT and I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first, in plain English."
+  "A guest wonders if there’s a bathroom. When is it answered? Your website today, ‘please enquire’: the next day. Booking.com: at once, and it keeps about $87 of the $580 stay. Your site redesigned, ‘your own bathroom’ on the first screen: at once.",
+  "Does your website answer it? Comment AUDIT and I’ll message you a link to ask for your free check. I look at it on a phone and tell you what to fix first, in plain English."
  ],
  "data": {
   "audience": "Glamping owners",
@@ -119,9 +119,9 @@
    "title": "When is it answered?",
    "rows": [
     {
-     "label": "Your site, now",
+     "label": "Your website today",
      "note": "“Please enquire for more details”",
-     "value": "Tomorrow"
+     "value": "Next day"
     },
     {
      "label": "Booking.com",
@@ -142,7 +142,7 @@
    "rec": false,
    "kicker": "Does your website answer it?",
    "headline": "Comment AUDIT.",
-   "sub": "I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first, in plain English."
+   "sub": "I’ll message you a link to ask for your free check. I look at it on a phone and tell you what to fix first, in plain English."
   }
  },
  "published": {}

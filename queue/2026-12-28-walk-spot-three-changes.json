@@ -13,10 +13,10 @@
   "youtube": "2026-12-28T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "One roofer’s website, before and after. Can you spot 3 changes?\n\nThe first line now says what they fix. The photos are of their own jobs. And there is a call button that stays on the screen.\n\nDid you get all three? Save this, and look for the same three on your own website.\n\n#webdesign #websitedesign #websitetips #beforeandafter #smallbusinessowner",
+  "instagram": "One roofer’s website, before and after. Can you spot 3 changes?\n\nThe first line now says what the roofer fixes. The photos are of their own jobs. And there is a call button that stays on the screen.\n\nDid you get all three? Save this, and look for the same three on your own website.\n\n#webdesign #websitedesign #websitetips #beforeandafter #smallbusinessowner",
   "youtube": {
    "title": "Can you spot 3 changes? One website, before and after",
-   "description": "One roofer’s website, before and after. The first line now says what they fix. The photos are of their own jobs. And there is a call button that stays on the screen.\n\nSave this, and look for the same three on your own website.\n\n#webdesign #websitetips #beforeandafter"
+   "description": "One roofer’s website, before and after. The first line now says what the roofer fixes. The photos are of their own jobs. And there is a call button that stays on the screen.\n\nSave this, and look for the same three on your own website.\n\n#webdesign #websitetips #beforeandafter"
   }
  },
  "alt": [],
@@ -52,7 +52,7 @@
  "data": {
   "trialReel": true,
   "mode": "walk",
-  "counterLabel": "spotted",
+  "counterLabel": "changes spotted",
   "audience": "Anyone with a website",
   "business": "Tarrowby Roofing",
   "before": {
@@ -82,8 +82,8 @@
    },
    {
     "focus": "both",
-    "text": "One. It says what they fix.",
-    "vo": "One. Now it says what they fix.",
+    "text": "One. It says what roofers fix.",
+    "vo": "One. Now it says what roofers fix.",
     "left": [
      {
       "tap": "headline",

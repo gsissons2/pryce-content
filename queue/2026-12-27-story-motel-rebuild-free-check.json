@@ -12,7 +12,7 @@
   "instagram": "2026-12-27T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Motel and B&B owners: is your website like the first one here?\n\nA typical motel website says welcome, then sends guests to Booking.com to book. Rebuilt, it says what the place is, shows the dates and the price first, and takes the booking right there.\n\nI rebuild websites for small accommodation businesses and trades. Start with a free check: prycedigital.com/audit\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
+  "instagram": "Motel and B&B owners: is your website like the first one here?\n\nA typical motel website says welcome, then sends guests to Booking.com to book. Rebuilt, it says it is a motel and where, shows the dates and the price first, and takes the booking right there.\n\nI rebuild websites for small accommodation businesses and trades. Start with a free check: prycedigital.com/audit\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
  },
  "alt": [],
  "hooks": [
@@ -80,9 +80,9 @@
    {
     "show": "after",
     "focus": "photo-header",
-    "tags": "It says what the place is",
+    "tags": "It says ‘Motel’ and the town",
     "text": "I rebuilt it.",
-    "vo": "[upbeat] I rebuilt it. Now it says what the place is."
+    "vo": "[upbeat] I rebuilt it. Now it says it is a motel."
    },
    {
     "show": "after",

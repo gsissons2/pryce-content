@@ -70,8 +70,8 @@
    },
    {
     "show": "end",
-    "text": "Does yours say what fits?",
-    "vo": "[warm] Does yours say what fits? Comment AUDIT for a free check."
+    "text": "Does yours say a trailer fits?",
+    "vo": "[warm] Does yours say a trailer fits? Comment AUDIT for a free check."
    }
   ],
   "closeup": {
@@ -86,7 +86,7 @@
   "payoff": {
    "kind": "booked",
    "title": "Booking confirmed",
-   "sub": "Queen room + trailer bay · Fri 8 to Mon 11 Jan · $495, booked direct"
+   "sub": "Queen room + trailer bay · Fri 8 to Mon 11 Jan · $495, booked on the motel’s website"
   },
   "look": {
    "before": "A typical motel website",
