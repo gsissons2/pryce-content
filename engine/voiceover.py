@@ -98,6 +98,10 @@ def synthesize(spec: dict, cache: Path, silent: bool = False):
             raw.unlink()
         words = json.loads(wpath.read_text()) if wpath.exists() else []
         out.append({"path": path, "secs": round(_secs(path), 3), "words": words})
+    # Out of ElevenLabs credits: the publisher (VOICE_QUOTA_FALLBACK=silent) posts the video without a voice
+    # rather than drop it. Never half voiced: a mix of read and unread beats sounds broken. Previews keep the error.
+    if os.environ.get("VOICE_QUOTA_FALLBACK") == "silent" and any("quota_exceeded" in c["msg"] for c in checks):
+        return [], [{"level": "warn", "msg": "ElevenLabs credits ran out: rendered without voiceover (VOICE_QUOTA_FALLBACK=silent)"}]
     if len(out) != len(lines):  # one clip (or None) per beat, always: a mismatch plays lines over the wrong beats
         raise RuntimeError(f"voiceover: {len(out)} clips for {len(lines)} beats")
     return out, checks

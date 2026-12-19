@@ -60,6 +60,8 @@ jobs:
       # story-video voiceover (engine/voiceover.py). The voice can be swapped with the repo variable.
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
       ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
+      # out of voice credits: post the video without a voice rather than fail it (20 Dec 2026)
+      VOICE_QUOTA_FALLBACK: silent
     permissions:
       contents: write   # push the media branch and the queue results
       issues: write
