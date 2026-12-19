@@ -7,30 +7,30 @@
   "instagram": "2027-01-03T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Motel, B&B and park owners: does your homepage show up inside 2.5 seconds on a phone?\nThe Australia Day long weekend is being booked on phones this month.\n\nComment SPEED and I’ll time yours on a 2-minute recording.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
+  "instagram": "Motel, B&B and park owners: how long does your website take to open on a phone?\nWe tested 12,621 Australian small-business websites. Nearly 9 in 10 (88.3%) took longer than 2.5 seconds, which is what Google calls good. A guest booking the Australia Day long weekend on a phone won’t wait for a slow page.\n\nComment SPEED and I’ll send you a free 2-minute video of your own website loading on a phone, and the first thing I’d fix.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
  },
  "alt": [],
  "hooks": [
   {
-   "text": "Google gives your website 2.5 seconds.",
-   "score": 8,
+   "text": "Is your website slow to open on a phone?",
+   "score": 9,
    "picked": true
   },
   {
-   "text": "B&B owners: would your website pass this test?",
+   "text": "Nearly 9 in 10 websites we tested opened too slowly on a phone.",
+   "score": 8
+  },
+  {
+   "text": "A guest booking the long weekend won’t wait for a slow website.",
    "score": 7
   },
   {
-   "text": "Long-weekend guests won’t wait for your website.",
+   "text": "Google’s target is 2.5 seconds. Does your website open that fast?",
    "score": 7
   },
   {
-   "text": "Nearly 9 in 10 websites failed. Is yours one?",
-   "score": 7
-  },
-  {
-   "text": "Your website is slower than you think.",
-   "score": 4
+   "text": "Your website is probably slower than you think.",
+   "score": 5
   }
  ],
  "sources": [
@@ -43,15 +43,20 @@
   "bg": "blue",
   "secs": 7,
   "flash": {
-   "kicker": "For motel, B&B and park owners",
-   "hook": "Google gives your website 2.5 seconds.",
+   "kicker": "We tested 12,621 small-business websites",
+   "hook": "Is your website slow to open on a phone?",
    "qualifier": "Nearly",
    "value": "9 in 10",
    "share": 88.3,
-   "line": "small-business sites took longer than that to show on a phone.",
-   "source": "Pryce Digital study, 12,621 Australian small-business sites, Google’s lab test, 2026. Exact figure: 88.3%."
+   "line": "websites took longer to open on a phone than Google’s 2.5 second target.",
+   "source": "Pryce Digital study, 12,621 Australian small-business websites, Google’s lab test, 2026. Exact figure: 88.3%."
   },
-  "vo": "[dry] Nearly nine in ten small-business websites took longer than that."
+  "vo": "[dry] Nearly nine in ten websites we tested opened slower on a phone than Google's target.",
+  "audience": "Accommodation owners",
+  "phone": {
+   "screen": "reedmoor-before",
+   "side": "right"
+  }
  },
  "published": {}
 }
