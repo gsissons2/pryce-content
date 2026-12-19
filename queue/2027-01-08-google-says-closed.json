@@ -1,13 +1,14 @@
 {
  "id": "2027-01-08-google-says-closed",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
   "instagram": "2027-01-08T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Tradies: Google may still be showing your Christmas hours and telling customers you’re closed.\n\nYou’re back at work on Monday. Tonight, search Google for your own business name and read the opening hours next to it. If they still show your holiday hours, change them in your Google business profile.\n\nWant your website checked too? Comment AUDIT and I’ll send you the link for a free check of your homepage on a phone.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #smallbusinessowner #australianbusiness"
+  "instagram": "Tradies: Google may still be showing your Christmas hours and telling customers you’re closed.\n\nYou’re back at work on Monday. Tonight, search Google for your own business name and read the opening hours next to it. If they still show your holiday hours, sign in to Google with the account you set the listing up with, search your business name again, tap ‘Edit profile’ and change the hours.\n\nWant your website checked too? Comment AUDIT and I’ll message you a link to book a free check of your website: I open your homepage on a phone and tell you what I’d fix first, in plain English.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #smallbusinessowner #australianbusiness"
  },
  "hooks": [
   {
@@ -61,7 +62,7 @@
    },
    {
     "bg": "paper",
-    "tag": "In your Google business profile",
+    "tag": "Signed in to Google? Tap ‘Edit profile’",
     "text": "Holiday hours showing? *Change* them.",
     "vo": "[brisk] Are your holiday hours showing? Change them."
    },
@@ -74,7 +75,7 @@
   "cta": {
    "word": "AUDIT",
    "kicker": "Want your website checked too?",
-   "sub": "Comment AUDIT and I’ll send you the link for a free check of your homepage on a phone."
+   "sub": "Comment the word AUDIT and I’ll message you a link to book a free check of your website."
   },
   "trialReel": true,
   "phone": {

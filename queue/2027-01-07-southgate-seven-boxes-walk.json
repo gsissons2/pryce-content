@@ -1,6 +1,7 @@
 {
  "id": "2027-01-07-southgate-seven-boxes-walk",
  "format": "race-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -9,11 +10,11 @@
   "tiktok": "2027-01-07T12:45:00+11:00"
  },
  "captions": {
-  "instagram": "Plumbers: someone with a burst pipe won’t fill in a long quote form. They ring the plumber they can reach in one tap.\n\nTonight, open your own website on your phone and count the boxes on your quote form.\n\nComment PIPE and I’ll send you a free 2-minute video of your homepage on a phone, with the taps counted.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
-  "tiktok": "Plumbers: someone with a burst pipe won’t fill in a long quote form. We counted the taps on a typical plumber’s website. Comment PIPE for a free 2-minute video of yours. #plumbingbusiness #tradiebusiness #webdesign",
+  "instagram": "Plumbers: someone with a burst pipe won’t fill in a long quote form. They ring a plumber they can reach straight away.\n\nTonight, open your own website on your phone and count the boxes on your quote form.\n\nComment PIPE and I’ll send you a free 2-minute video of your homepage on a phone, showing each step a customer has to take.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "tiktok": "Plumbers: someone with a burst pipe won’t fill in a long quote form. We counted the steps on a typical plumber’s website. Comment PIPE for a free 2-minute video of yours. #plumbingbusiness #tradiebusiness #webdesign",
   "youtube": {
    "title": "How to get more leads as a plumber: count your quote form",
-   "description": "We tried to reach a plumber from a typical plumber’s website on a phone and counted the taps. After five taps the form still had not asked what was wrong. On the rebuilt site, one tap starts the call. One step for tonight: count the boxes on your own quote form. Comment PIPE and I’ll send you a free 2-minute video of your homepage on a phone, or visit prycedigital.com/audit"
+   "description": "We tried to reach a plumber from a typical plumber’s website on a phone and counted the steps. After five presses the form still had not asked what was wrong. On the rebuilt site, one press starts the call. One step for tonight: count the boxes on your own quote form. Comment PIPE and I’ll send you a free 2-minute video of your homepage on a phone, or visit prycedigital.com/audit"
   }
  },
  "hooks": [
@@ -23,7 +24,7 @@
    "picked": true
   },
   {
-   "text": "5 taps into your quote form, the customer gives up.",
+   "text": "5 presses into your quote form, the customer gives up.",
    "score": 8,
    "runnerUp": true
   },
@@ -36,7 +37,7 @@
    "score": 6
   },
   {
-   "text": "One tap should start the call on your website.",
+   "text": "One press should start the call on your website.",
    "score": 6
   }
  ],
@@ -95,8 +96,8 @@
    },
    {
     "focus": "left-big",
-    "text": "5 taps in, they give up.",
-    "vo": "[dry] Five taps in, they give up and ring another plumber.",
+    "text": "5 presses in, they give up.",
+    "vo": "[dry] Five presses in, they give up and ring another plumber.",
     "left": [
      {
       "lost": true,
@@ -106,8 +107,8 @@
    },
    {
     "focus": "right-big",
-    "text": "Rebuilt, one tap starts the call.",
-    "vo": "[upbeat] Rebuilt, one tap starts the call.",
+    "text": "Rebuilt, one press starts the call.",
+    "vo": "[upbeat] Rebuilt, one press starts the call.",
     "right": [
      {
       "tap": "call",
@@ -122,7 +123,7 @@
    {
     "focus": "end",
     "text": "Comment PIPE.",
-    "vo": "[warm] How long is your form? Comment PIPE for a free check."
+    "vo": "[warm] How long is your quote form? Comment PIPE for a free check."
    }
   ],
   "sheets": {
@@ -140,12 +141,12 @@
   },
   "lost": {
    "title": "Rang another plumber",
-   "sub": "5 taps · still not asked what’s wrong"
+   "sub": "5 presses · still not asked what’s wrong"
   },
   "cta": {
    "word": "PIPE",
-   "kicker": "How many taps is your quote form?",
-   "sub": "Comment PIPE and I’ll send you a free 2-minute video of your homepage on a phone, with the taps counted."
+   "kicker": "How long is your quote form?",
+   "sub": "Comment the word PIPE and I’ll send you a free 2-minute video of your homepage on a phone."
   },
   "trialReel": true
  },

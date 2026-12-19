@@ -1,6 +1,7 @@
 {
  "id": "2027-01-07-tradies-pagespeed-check",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "variantOf": "2027-01-04-tradies-one-in-four",
@@ -58,21 +59,21 @@
    },
    {
     "bg": "ink",
-    "tag": "Search for: PageSpeed Insights",
-    "text": "Google has a free *speed test*.",
-    "vo": "[brisk] Google has a free speed test. Search for PageSpeed Insights."
+    "tag": "Step 1: Google’s free speed test",
+    "text": "Search for ‘PageSpeed *Insights*’.",
+    "vo": "[brisk] One. Search for PageSpeed Insights, Google’s free speed test."
    },
    {
     "bg": "paper",
-    "tag": "Then look under Mobile",
+    "tag": "Step 2",
     "text": "Type in your *website* address.",
-    "vo": "[brisk] Type in your website address, then look under Mobile."
+    "vo": "[brisk] Two. Type in your website address."
    },
    {
     "bg": "amber",
-    "tag": "Your score is out of 100",
+    "tag": "Step 3: your Mobile score, out of 100",
     "text": "Under 50 is *slow*.",
-    "vo": "[flat] Under fifty out of a hundred is slow."
+    "vo": "[flat] Three. Read the score under Mobile. Under fifty is slow."
    },
    {
     "text": "",
@@ -83,7 +84,7 @@
   "cta": {
    "word": "SPEED",
    "kicker": "Want me to test yours?",
-   "sub": "Comment SPEED and I’ll send you a free 2-minute video of your homepage loading on a phone."
+   "sub": "Comment the word SPEED and I’ll send you a free 2-minute video of your homepage loading on a phone."
   },
   "trialReel": true,
   "phone": {
