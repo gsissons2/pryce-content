@@ -371,6 +371,46 @@ def stat_slides(d: dict, v2: bool) -> list[list[str]]:
     return slides
 
 
+# engine/kit/list.js DEFAULT_CTA
+LIST_CTA = {"kicker": "Want yours checked?", "headline": "Comment AUDIT.", "sub": "I’ll send you a link for a free homepage review. Plain English, no obligation.",
+            "label": "Or go straight to", "url": "prycedigital.com/audit"}
+
+
+def list_slides(d: dict) -> list[list[str]]:
+    """list-carousel (engine/kit/list.js): the cover, one slide per group, the last slide."""
+    groups = [g for g in d.get("groups") or [] if isinstance(g, dict)]
+    total = sum(len(g.get("items") or []) for g in groups)
+    footer = s(d.get("footer")) or "Save this for later"
+    m = re.match(r"\s*(\d+)\s+(.+)$", s(d.get("hook")))
+    s1: list[str] = []
+    add(s1, audience(d), m.group(1) if m else "", (m.group(2) if m else s(d.get("hook"))).upper(), d.get("hookSub"))
+    names = [screen_name(n) for n in (d.get("cover") or {}).get("screens") or [] if isinstance(n, str)]
+    if names:
+        s1.append(f"[a wall of small phones showing {', '.join(names)} websites]")
+    s1.append("Swipe →")
+    slides, n = [s1], 0
+    for g in groups:
+        items = [it for it in g.get("items") or [] if isinstance(it, dict)]
+        sl = [f"{n + 1} TO {n + len(items)} of {total}"]
+        add(sl, g.get("title"))
+        for it in items:
+            n += 1
+            v = it.get("visual") if isinstance(it.get("visual"), dict) else {}
+            note = f"[small picture: part of the {screen_name(v['screen'])} website]" if v.get("screen") else "[small icon]" if v.get("icon") else ""
+            add(sl, join(f"{n:02d}  " + join(it.get("name"), it.get("why"), sep=": "), note))
+        add(sl, footer)
+        slides.append(sl)
+    c = d.get("cta")
+    c = {**LIST_CTA, **c} if isinstance(c, dict) else CTA.get(c, LIST_CTA)
+    last: list[str] = []
+    add(last, s(c.get("kicker")).upper(), c.get("headline"), c.get("sub"))
+    if c.get("url"):
+        add(last, join(s(c.get("label")).upper(), s(c.get("url")).upper(), sep=" · "))
+    add(last, footer)
+    slides.append(last)
+    return slides
+
+
 # ---- pack -----------------------------------------------------------------
 def shown(spec: dict) -> list[str]:
     """Every line of text that renders, in the order a viewer meets it. Carousels: "Slide n:" headers between."""
@@ -382,8 +422,8 @@ def shown(spec: dict) -> list[str]:
         return race_lines(d)
     if fmt == "story-video":
         return story_lines(d, v2)
-    if fmt in ("redesign-carousel", "stat-carousel"):
-        slides = redesign_slides(d, v2) if fmt == "redesign-carousel" else stat_slides(d, v2)
+    if fmt in ("redesign-carousel", "stat-carousel", "list-carousel"):
+        slides = redesign_slides(d, v2) if fmt == "redesign-carousel" else list_slides(d) if fmt == "list-carousel" else stat_slides(d, v2)
         out: list[str] = []
         for n, sl in enumerate(slides, 1):
             out.append(f"Slide {n}:")

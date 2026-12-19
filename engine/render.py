@@ -12,7 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 KIT = ROOT / "engine" / "kit" / "render.html"
-CAROUSELS = {"redesign-carousel", "stat-carousel"}
+CAROUSELS = {"redesign-carousel", "stat-carousel", "list-carousel"}
 VIDEOS = {"redesign-video", "stat-video", "story-video", "race-video", "scene-video"}
 
 
@@ -28,7 +28,30 @@ def load_spec(path: Path) -> dict:
             name = Path(ph["screen"]).name.removesuffix(".json")
             ph["name"] = name
             ph["screen"] = json.loads((ROOT / "screens" / f"{name}.json").read_text())
+    if spec.get("format") == "list-carousel":
+        # every screen the list names (cover wall, item crops) goes in data.screens; the names stay where they are
+        d["screens"] = {}
+        for name in list_screens(d):
+            f = ROOT / "screens" / f"{name}.json"
+            if f.is_file():  # a wrong name is reported by the kit as a layout error
+                d["screens"][name] = json.loads(f.read_text())
     return spec
+
+
+def list_screens(d: dict) -> list:
+    """Names of the screens a list-carousel shows, in order of first use, without folder or ".json"."""
+    names = [n for n in (d.get("cover") or {}).get("screens") or [] if isinstance(n, str)]
+    for g in d.get("groups") or []:
+        for it in (g.get("items") or []) if isinstance(g, dict) else []:
+            v = it.get("visual") if isinstance(it, dict) else None
+            if isinstance(v, dict) and isinstance(v.get("screen"), str):
+                names.append(v["screen"])
+    out = []
+    for n in names:
+        n = Path(n).name.removesuffix(".json")
+        if n not in out:
+            out.append(n)
+    return out
 
 
 def chrome_kwargs():
@@ -47,6 +70,8 @@ def slide_count(spec):
         return 6 if v2 else 5
     if f == "stat-carousel":
         return len(spec["data"]["slides"]) + (1 if v2 and spec["data"].get("hook") else 0)
+    if f == "list-carousel":  # a cover, one slide per group, the last slide
+        return len(spec["data"].get("groups") or []) + 2
     raise ValueError(f"not a carousel: {f}")
 
 

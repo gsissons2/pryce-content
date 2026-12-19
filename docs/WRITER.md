@@ -40,7 +40,7 @@ Graham asked for far more posts and better ones. Research that night (docs/PLAYB
 
 | Per week | What | Format |
 |---|---|---|
-| 7 | Carousels: 3 redesigns, 2 how-tos, 2 money or data posts | `redesign-carousel`, `stat-carousel` |
+| 7 | Carousels: 3 redesigns, 2 how-tos (one may be a list post), 2 money or data posts | `redesign-carousel`, `stat-carousel`, `list-carousel` |
 | 4 | Story videos, one per redesign plus one spare concept | `story-video` |
 | 17 | Short videos, 6 to 15 s, from at least 4 style families a week | `scene-video` (kinetic, chat, receipt, lock), `race-video`, and new families as they land |
 
@@ -183,6 +183,20 @@ Graham found some redesign posts too hard to follow ("even I got confused readin
 
 Redesign posts stay, but keep them simple too: one problem a stranger understands in one read. No times, date ranges or rules to work out in the hook ("New Year's is phone only, 9 to 4" was too much; "New Year's guests can't book online" is the same idea, said once).
 
+## List posts (Graham, 19 Dec 2026)
+
+Graham sent a carousel that did very well ("100 things to install...") and asked for it as a format: "100 of x to do to your website, 10 of x to get da da da." It is `list-carousel` (docs/FORMATS.md). We copy the structure only: a big count on the cover over a dense wall of pictures, then batches of numbered items, then a comment word. Never the words, look or pictures of anyone else's post.
+
+- **When to use it.** When the idea is "everything on one page" for one kind of owner: "25 things to fix on your motel website", "15 things your website needs to win the call" (tradies), "10 things to check before the school holidays". One reader per list, named in `data.audience`. It takes one of the week's how-to carousel slots; one list a week at most until the numbers say more.
+- **Every item is true advice the owner can act on.** Written for a 55-year-old owner with their phone in their hand: show a price on the first screen, a Book button that books, a phone number that rings when tapped, your own photos, opening hours, the suburbs you go to. If an item needs a developer or a word like "SEO", "CTA" or "above the fold", rewrite it in plain words or drop it. Nothing that is only an opinion about looks.
+- **No made-up numbers.** List items carry no statistics, percentages or dollar figures: nothing fact-checks a list, so numbers stay in the data posts. The only number is the count.
+- **The count in the title equals the items shown.** Count them. The render fails if they differ. Pick the count the content fills honestly: 25 good items beat 40 padded ones. 3 to 6 items a slide (5 reads best), 8 item slides at most.
+- **Plain words, short.** Name: a clear imperative or a thing, 5 words at most ("Keep their dates"). Line: one full sentence or two short ones, 12 words at most, saying why or how ("Never make a guest type the same dates in twice."). Australian spelling, no em dashes.
+- **Group them** under titles a stranger understands ("Your first screen", "Booking", "Questions guests ask"), most important first, so the first item slide already pays off the cover.
+- **Show the websites.** The cover names at least 4 screens of the reader's kind of business. Give most items a `visual` that shows the thing itself (the price on a booking card, the Call button), and an icon where no screen shows it. At least half the item slides must show a website. Look at every crop: a window that shows the wrong part of the page is worse than an icon; move it with `at`.
+- **Caption:** the reader and the title first, then the groups as short lines so it works without swiping, then the ask: "Comment AUDIT, or go to prycedigital.com/audit". Only comment words that are live (config/comment-automations.json). There is no "comment for the full list" download yet, so never promise one.
+- Hooks: write the five as different counts and promises ("25 things to fix", "The 10 things guests look for first") and score them as usual.
+
 ## Data posts
 
 - Every number comes from `data/lighthouse-2026.json`. The render fails if a number is not in it. Put the source line in `sources`.
@@ -229,7 +243,7 @@ The kit sets the fonts; the writer's job is to write words that suit them.
 
 ## Formats wanted (build these next, in a Claude Code session)
 
-Built since this list began (FORMATS.md has each one): the number flash (`scene-video`, `data.scene: "flash"`; the playbook's `stat-flash`), the booking walk (`race-video`, `data.mode: "walk"`; the playbook's `booking-walk`), the speed race (`race-video`) and the kinetic, chat, receipt and lock scenes (`scene-video`).
+Built since this list began (FORMATS.md has each one): the list post (`list-carousel`, "25 things to fix on your motel website"), the number flash (`scene-video`, `data.scene: "flash"`; the playbook's `stat-flash`), the booking walk (`race-video`, `data.mode: "walk"`; the playbook's `booking-walk`), the speed race (`race-video`) and the kinetic, chat, receipt and lock scenes (`scene-video`).
 
 Still to build, ranked by the 19 Dec 2026 research (docs/PLAYBOOK.md):
 - `answer-video`: one question an owner would search ("Is Booking.com worth it for a small motel?"), answered in 15 seconds with one sum or one step on screen.
