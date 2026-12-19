@@ -1,0 +1,125 @@
+{
+ "id": "2027-01-09-marramlea-holiday-park-story",
+ "format": "story-video",
+ "funnel": "top",
+ "design": 2,
+ "schedule": {
+  "instagram": "2027-01-09T12:30:00+11:00",
+  "tiktok": "2027-01-09T12:45:00+11:00",
+  "youtube": "2027-01-09T12:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "Holiday park owners: how many steps does it take before your website shows a guest a price?\n\nCount them tonight. Australia Day weekend is being booked right now, and a guest who can’t see a price books on Booking.com instead.\n\nSave this so you remember. Follow for one website fix a day.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #smallbusinessowner #webdesign",
+  "tiktok": "Holiday park owners: how many steps before your website shows a guest a price? Count them tonight. Save this. #holidayparkowner #caravanparkowner #webdesign",
+  "youtube": {
+   "title": "Holiday parks: how many steps before your website shows a price?",
+   "description": "Booking a cabin for the Australia Day weekend on a typical holiday park website: six steps in and still no price. The rebuilt homepage shows the cabin, the dates and the price first, and books in two steps. Count the steps on your own website tonight. Follow for one website fix a day."
+  }
+ },
+ "hooks": [
+  {
+   "text": "Guests can’t see your cabin price.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "6 steps into your website, guests still see no price.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "How many steps before your website shows a price?",
+   "score": 7
+  },
+  {
+   "text": "A guest who can’t see your price books on Booking.com.",
+   "score": 7
+  },
+  {
+   "text": "Show the cabin and the price first on your homepage.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "audience": "Holiday park owners",
+  "business": "Marramlea Holiday Park",
+  "before": {
+   "screen": "screens/marramlea-before.json"
+  },
+  "after": {
+   "screen": "screens/marramlea-after.json"
+  },
+  "cta": {
+   "label": "Count the steps to your price tonight",
+   "url": "Save this"
+  },
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Guests can’t see your cabin price.",
+    "vo": "[curious] On your website, guests can’t see your cabin price."
+   },
+   {
+    "show": "before",
+    "focus": [
+     "steps",
+     "engine-note"
+    ],
+    "tags": [
+     "Six steps to book",
+     "No price shown yet"
+    ],
+    "text": "Six steps in, no price shows.",
+    "vo": "[deadpan] I tried it. Six steps in, no price shows."
+   },
+   {
+    "show": "before",
+    "focus": "engine-button",
+    "text": "So guests leave, for Booking.com.",
+    "vo": "[sigh] So guests leave, for Booking.com."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "text": "Rebuilt, the price comes up first.",
+    "vo": "[upbeat] Rebuilt, the price comes up first."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "tap": "book",
+    "text": "2 steps, and it’s booked.",
+    "vo": "[pleased] Two steps, and it’s booked for Australia Day."
+   },
+   {
+    "show": "end",
+    "text": "How many steps is yours?",
+    "vo": "[warm] How many steps is yours? Save this."
+   }
+  ],
+  "closeup": {
+   "before": "engine-note",
+   "after": "booking"
+  },
+  "cover": {
+   "bg": "ink",
+   "text": "6 steps into your website, guests see no price."
+  },
+  "transition": "flip",
+  "payoff": {
+   "kind": "booked",
+   "title": "Booking confirmed",
+   "sub": "Cabin, sleeps 4 · Sat 23 to Tue 26 Jan · $540, booked on your website"
+  },
+  "look": {
+   "before": "A typical park website",
+   "after": "The same site, rebuilt",
+   "bar": "thin",
+   "barText": "Before / after",
+   "pill": "line",
+   "hookTag": "A park website, before and after"
+  }
+ },
+ "published": {}
+}

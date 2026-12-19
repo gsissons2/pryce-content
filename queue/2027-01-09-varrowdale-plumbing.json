@@ -1,0 +1,164 @@
+{
+ "id": "2027-01-09-varrowdale-plumbing",
+ "format": "redesign-carousel",
+ "funnel": "top",
+ "design": 2,
+ "markStyle": "numbers",
+ "schedule": {
+  "instagram": "2027-01-09T19:00:00+11:00",
+  "tiktok": "2027-01-09T19:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Plumbers: you’re back on Monday. Does your website know?\n\nFirst week back, someone’s hot water has died over the break. They open a typical plumber’s homepage and the first thing on it is the Christmas notice: closed from 23 December, reopening in the new year. Open or not? It doesn’t say. So they ring the next plumber in the results.\n\nThe redesign says ‘Open today’ at the top, shows this week’s hours and puts a call button under the thumb.\n\nBefore Monday, open your own homepage on your phone and read the first line. Save this so you remember. Follow for one website fix a day.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "tiktok": "Plumbers: you’re back on Monday. Does your website still say closed for Christmas? Read the first line of your own homepage tonight. Save this. #plumbingbusiness #tradiebusiness #webdesign"
+ },
+ "hooks": [
+  {
+   "text": "Your website still says ‘closed’.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Your website still has the Christmas notice up in January.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Customers who read ‘closed’ ring the next plumber.",
+   "score": 7
+  },
+  {
+   "text": "Does your website say you’re open today?",
+   "score": 7
+  },
+  {
+   "text": "Put ‘Open today’ at the top of your homepage.",
+   "score": 6
+  }
+ ],
+ "alt": [
+  "Plumbers: website redesign. Your website still says ‘closed’. The usual plumber homepage with its Christmas closure notice ringed, beside the redesign with ‘Open today’ ringed.",
+  "Up close: the usual homepage’s notice, ‘Our office is closed from Wednesday 23 December and will reopen in the new year’, next to the redesign’s ‘Open today, answering now’.",
+  "The usual homepage with numbered problems: the Christmas closure notice still up in January, a slogan, ‘Your local plumbing experts’, where the hours should be, and office hours with no word on today.",
+  "The redesign: ‘Open today, answering now’, the headline ‘No hot water? We’re open.’, a big call button, this week’s hours and photos of real jobs.",
+  "Monday morning, no hot water. They look at your homepage. Who do they call? Your site now, ‘closed from 23 December’: not you. Your site redesigned, ‘Open today’ and a call button: you.",
+  "Know a plumber like this? Send this to a plumber whose website still says closed. Save this, and read the first line of your own homepage before Monday. Follow for one website fix a day."
+ ],
+ "data": {
+  "audience": "Plumbers",
+  "business": "Varrowdale Plumbing",
+  "post": "33",
+  "banner": false,
+  "bannerSub": "For plumbers",
+  "footLabel": "Website redesign",
+  "hook": "Your website still says ‘closed’.",
+  "hookSub": "You’re back at work on Monday. This homepage still has the Christmas notice up.",
+  "before": {
+   "screen": "screens/varrowdale-before.json",
+   "title": "Closed, it says.",
+   "stat": "First line: closed for Christmas",
+   "items": [
+    {
+     "title": "Still says Christmas",
+     "body": "‘Closed from 23 December.’ It’s January.",
+     "mark": "notice",
+     "anchor": {
+      "x": 0.95,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "A slogan, no hours",
+     "body": "‘Your local plumbing experts.’ Open or not?",
+     "mark": "stock-hero",
+     "anchor": {
+      "x": 0.9,
+      "y": 0.84
+     }
+    },
+    {
+     "title": "Office hours only",
+     "body": "No word on today, or after hours.",
+     "mark": "contact",
+     "anchor": {
+      "x": 0.9,
+      "y": 0.5
+     }
+    }
+   ]
+  },
+  "after": {
+   "screen": "screens/varrowdale-after.json",
+   "title": "Open today.",
+   "stat": "First line: open today",
+   "items": [
+    {
+     "title": "Says you’re open",
+     "body": "‘Open today’, at the top of the page.",
+     "mark": "open",
+     "anchor": {
+      "x": 1.05,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "One big call button",
+     "body": "The number, right under the thumb.",
+     "mark": "call",
+     "anchor": {
+      "x": 1.0,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "This week’s hours",
+     "body": "Weekdays, Saturday and after hours.",
+     "mark": "hours",
+     "anchor": {
+      "x": 0.93,
+      "y": 0.12
+     }
+    }
+   ]
+  },
+  "closeup": {
+   "before": 0,
+   "after": 0,
+   "title": "Open or closed?",
+   "beforeTitle": "Closed, it says.",
+   "afterTitle": "Open today."
+  },
+  "cover": {
+   "layout": "pair",
+   "bg": "paper",
+   "mark": "notice"
+  },
+  "money": {
+   "kicker": "Monday morning, no hot water. They look at your homepage.",
+   "title": "Who do they call?",
+   "rows": [
+    {
+     "label": "Your site, now",
+     "note": "‘Closed from 23 December’",
+     "value": "Not you"
+    },
+    {
+     "label": "Your site, redesigned",
+     "note": "‘Open today’ and a call button",
+     "value": "You",
+     "good": true
+    }
+   ],
+   "foot": "A closed sign sends the call to the next plumber."
+  },
+  "share": "Send this to a plumber whose website still says closed.",
+  "cta": {
+   "kicker": "Know a plumber like this?",
+   "headline": "Send this to a plumber whose website still says closed.",
+   "sub": "Save this, and read the first line of your own homepage before Monday. Follow for one website fix a day.",
+   "shareSub": "Save this, and read the first line of your own homepage before Monday. Follow for one website fix a day."
+  },
+  "shareKicker": "Know a plumber like this?"
+ },
+ "published": {}
+}

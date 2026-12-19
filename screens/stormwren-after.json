@@ -1,0 +1,103 @@
+{
+ "business": "Stormwren Roofing",
+ "state": "after",
+ "theme": {
+  "bg": "#F4F2EE",
+  "ink": "#1E2228",
+  "muted": "#5E6570",
+  "accent": "#B4441A",
+  "line": "#DDD8CF",
+  "display": "Archivo",
+  "box": "#FFFFFF"
+ },
+ "blocks": [
+  {
+   "type": "heroPhoto",
+   "id": "hero",
+   "height": 350,
+   "photo": "cand-au/roof-clay-house.jpg",
+   "pos": "50% 40%",
+   "shade": "linear-gradient(180deg,rgba(10,14,20,.78) 0%,rgba(10,14,20,.30) 26%,rgba(10,14,20,.35) 46%,rgba(10,14,20,.90) 100%)",
+   "blocks": [
+    {
+     "type": "status",
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "header",
+     "id": "head",
+     "height": 58,
+     "logo": "Stormwren Roofing",
+     "logoFont": "Archivo",
+     "logoWeight": 800,
+     "logoSize": 19,
+     "logoLs": -0.01,
+     "color": "#FFFFFF",
+     "sub": "Licensed and insured · Ballarat",
+     "subColor": "rgba(255,255,255,.78)"
+    },
+    {
+     "type": "spacer"
+    },
+    {
+     "type": "group",
+     "id": "hero-copy",
+     "padding": "0 64px 20px 20px",
+     "gap": 12,
+     "blocks": [
+      {
+       "type": "h1",
+       "id": "headline",
+       "text": "Roof repairs in Ballarat.",
+       "size": 36,
+       "weight": 800,
+       "lh": 1.0,
+       "color": "#FFFFFF"
+      },
+      {
+       "type": "para",
+       "id": "suburbs",
+       "text": "We come to Ballarat, Buninyong, Creswick and Sebastopol.",
+       "size": 16,
+       "color": "rgba(255,255,255,.92)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "padding": "16px 20px 0",
+   "gap": 14,
+   "blocks": [
+    {
+     "type": "button",
+     "id": "call",
+     "text": "Call 0491 570 737",
+     "bg": "#B4441A",
+     "height": 56,
+     "size": 17
+    },
+    {
+     "type": "map",
+     "id": "area",
+     "title": "Where we work"
+    },
+    {
+     "type": "jobPhotos",
+     "id": "jobs",
+     "height": 100,
+     "photos": [
+      "trades/roof-gutter.jpg",
+      "trades/roof-tiles-close.jpg",
+      "cand/roof-hands-metal.jpg"
+     ]
+    }
+   ]
+  }
+ ],
+ "browser": {
+  "url": "stormwrenroofing.com.au",
+  "tone": "light"
+ }
+}

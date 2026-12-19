@@ -1,0 +1,118 @@
+{
+ "business": "Thornquill Motel",
+ "state": "after",
+ "theme": {
+  "bg": "#F3EDE2",
+  "ink": "#231F1A",
+  "muted": "#6C655A",
+  "accent": "#5B2A22",
+  "accent2": "#C9602C",
+  "box": "#F8F3EA",
+  "line": "#E3DACA",
+  "display": "'DM Serif Display'"
+ },
+ "blocks": [
+  {
+   "type": "photoOverlay",
+   "id": "photo-header",
+   "height": 244,
+   "photo": "motel/room-garden.jpg",
+   "pos": "center 55%",
+   "shade": "linear-gradient(180deg, rgba(20,16,12,0.62) 0%, rgba(20,16,12,0.05) 42%, rgba(20,16,12,0.70) 100%)",
+   "blocks": [
+    {
+     "type": "status",
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "header",
+     "height": 52,
+     "logo": "Thornquill Motel",
+     "logoFont": "'DM Serif Display'",
+     "logoSize": 23,
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "spacer"
+    },
+    {
+     "type": "group",
+     "padding": "0 20px 8px",
+     "blocks": [
+      {
+       "type": "chip",
+       "id": "direct",
+       "text": "Book direct, right here",
+       "bg": "#5B2A22",
+       "dot": "#FFD27A"
+      }
+     ]
+    },
+    {
+     "type": "caption",
+     "text": "Motel · Echuca · 5 min walk to the port"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "padding": "14px 16px 0",
+   "gap": 14,
+   "blocks": [
+    {
+     "type": "bookingCard",
+     "id": "booking",
+     "dates": [
+      [
+       "CHECK IN",
+       "Fri 15 Jan"
+      ],
+      [
+       "CHECK OUT",
+       "Sun 17 Jan"
+      ]
+     ],
+     "guests": [
+      "GUESTS",
+      "2 adults"
+     ],
+     "room": "Garden queen, 2 nights",
+     "roomSub": "$160 a night · free cancel",
+     "price": "$320",
+     "button": "Book direct",
+     "note": "Booked on this page. No app, no extra fees."
+    },
+    {
+     "type": "group",
+     "padding": "0 4px",
+     "blocks": [
+      {
+       "type": "menuList",
+       "id": "rooms",
+       "title": "Rooms",
+       "link": "All rooms",
+       "items": [
+        [
+         "Garden queen",
+         "from $160"
+        ],
+        [
+         "Twin",
+         "from $150"
+        ],
+        [
+         "Family, sleeps 4",
+         "from $195"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "browser": {
+  "url": "thornquillmotel.com.au",
+  "tone": "light"
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "id": "2027-01-06-varrowdale-plumbing-story",
+ "format": "story-video",
+ "funnel": "top",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-06T12:30:00+11:00",
+  "tiktok": "2027-01-06T12:45:00+11:00",
+  "youtube": "2027-01-06T12:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "Plumbers: does your website still say you’re closed for Christmas?\n\nOpen your own website on your phone before Monday. If the Christmas notice is still at the top, customers think you’re shut and ring another plumber.\n\nSave this so you remember. Follow for one website fix a day.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "tiktok": "Plumbers: does your website still say you’re closed for Christmas? Customers who read ‘closed’ ring another plumber. Check yours before Monday. #plumbingbusiness #tradiebusiness #smallbusinessowner",
+  "youtube": {
+   "title": "Plumbers: does your website still say closed for Christmas?",
+   "description": "A typical plumber’s homepage with the Christmas closure notice still showing in January, rebuilt to say ‘Open today’ at the top with one big call button. Open your own website on your phone before Monday and read the first line. Follow for one website fix a day."
+  }
+ },
+ "hooks": [
+  {
+   "text": "Does your website still say closed?",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Your website still says closed for Christmas, and it’s January.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Customers who read ‘closed’ on your website ring another plumber.",
+   "score": 7
+  },
+  {
+   "text": "Check the first line of your website before Monday.",
+   "score": 6
+  },
+  {
+   "text": "Your website should say ‘Open today’ at the top.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "audience": "Plumbers",
+  "business": "Varrowdale Plumbing",
+  "trialReel": true,
+  "before": {
+   "screen": "screens/varrowdale-before.json"
+  },
+  "after": {
+   "screen": "screens/varrowdale-after.json"
+  },
+  "cta": {
+   "label": "Read your first line before Monday",
+   "url": "Save this"
+  },
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Does your website still say closed?",
+    "vo": "[direct] Does your website still say closed for Christmas?"
+   },
+   {
+    "show": "before",
+    "focus": "notice",
+    "tags": "A Christmas notice, still showing in January",
+    "text": "It says closed, in January.",
+    "vo": "[deadpan] This one still has the Christmas notice up. It says closed, in January."
+   },
+   {
+    "show": "before",
+    "focus": "contact",
+    "tags": "Nothing says you’re open today",
+    "text": "So they call the next one.",
+    "vo": "[dry] Customers think you’re shut. So they call the next one."
+   },
+   {
+    "show": "after",
+    "focus": "open",
+    "text": "Rebuilt, it says: ‘Open today’.",
+    "vo": "[upbeat] Rebuilt, it says open today, at the top."
+   },
+   {
+    "show": "after",
+    "focus": "call",
+    "tap": "call",
+    "text": "One tap, and they call.",
+    "vo": "[pleased] One tap, and they call you."
+   },
+   {
+    "show": "end",
+    "text": "Check yours before Monday.",
+    "vo": "[warm] Check yours before Monday. Save this."
+   }
+  ],
+  "closeup": {
+   "before": "notice",
+   "after": "open"
+  },
+  "cover": {
+   "bg": "blue",
+   "text": "Your website still says closed for Christmas."
+  },
+  "transition": "flip",
+  "payoff": {
+   "kind": "call",
+   "title": "Varrowdale Plumbing",
+   "sub": "calling…"
+  },
+  "look": {
+   "before": "A typical plumber’s site",
+   "after": "The same site, rebuilt",
+   "bar": "thin",
+   "barText": "Website redesign",
+   "pill": "acc",
+   "hookTag": "A plumber’s website, before and after"
+  }
+ },
+ "published": {}
+}

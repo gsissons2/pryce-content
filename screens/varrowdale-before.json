@@ -1,0 +1,148 @@
+{
+ "business": "Varrowdale Plumbing",
+ "state": "before",
+ "theme": {
+  "bg": "#FFFFFF",
+  "ink": "#141414",
+  "muted": "#666666",
+  "accent": "#0C5A8A",
+  "line": "#E3E3E3",
+  "display": "Montserrat"
+ },
+ "blocks": [
+  {
+   "type": "status",
+   "color": "#111111"
+  },
+  {
+   "type": "header",
+   "id": "header",
+   "height": 64,
+   "padX": 16,
+   "border": "#E3E3E3",
+   "burgerColor": "#333333",
+   "logoIcon": "drop",
+   "logoIconColor": "#0C5A8A",
+   "logoParts": [
+    {
+     "text": "VARROWDALE",
+     "w": 700,
+     "size": 18,
+     "fam": "Roboto",
+     "ls": 0.02,
+     "color": "#0C5A8A"
+    },
+    {
+     "text": "PLUMBING & GAS",
+     "w": 400,
+     "size": 9,
+     "fam": "Roboto",
+     "ls": 0.22,
+     "color": "#7A7A7A"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "id": "notice",
+   "bg": "#B3261E",
+   "padding": "14px 56px 15px 20px",
+   "gap": 4,
+   "blocks": [
+    {
+     "type": "para",
+     "text": "Merry Christmas from the team!",
+     "size": 14,
+     "weight": 700,
+     "font": "Montserrat",
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "para",
+     "text": "Our office is closed from Wednesday 23 December and will reopen in the new year.",
+     "size": 13,
+     "font": "'Open Sans'",
+     "color": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "type": "stockHero",
+   "id": "stock-hero",
+   "height": 270,
+   "photo": "cand/plumb-hoodie-tool.jpg",
+   "overlay": "rgba(12,90,138,0.58)",
+   "title": "Your local plumbing experts",
+   "sub": "Residential · Commercial · Gas",
+   "button": "LEARN MORE",
+   "buttonBg": "#F5A623"
+  },
+  {
+   "type": "group",
+   "id": "contact",
+   "padding": "20px 22px 0",
+   "gap": 6,
+   "blocks": [
+    {
+     "type": "h1",
+     "text": "Contact our office",
+     "size": 19,
+     "weight": 700,
+     "font": "Montserrat",
+     "ls": 0
+    },
+    {
+     "type": "para",
+     "text": "Ph: 0491 570 313",
+     "size": 15,
+     "font": "'Open Sans'",
+     "color": "#0C5A8A"
+    },
+    {
+     "type": "para",
+     "text": "Office hours: Monday to Friday, 7am to 4pm",
+     "size": 13.5,
+     "font": "'Open Sans'"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "id": "services",
+   "padding": "40px 22px 0",
+   "gap": 7,
+   "blocks": [
+    {
+     "type": "h1",
+     "text": "Our Services",
+     "size": 19,
+     "weight": 700,
+     "font": "Montserrat",
+     "ls": 0
+    },
+    {
+     "type": "para",
+     "text": "Hot Water Systems · Read more",
+     "size": 13.5,
+     "font": "'Open Sans'"
+    },
+    {
+     "type": "para",
+     "text": "Blocked Drains · Read more",
+     "size": 13.5,
+     "font": "'Open Sans'"
+    },
+    {
+     "type": "para",
+     "text": "Gas Fitting · Read more",
+     "size": 13.5,
+     "font": "'Open Sans'"
+    }
+   ]
+  }
+ ],
+ "browser": {
+  "url": "varrowdaleplumbing.com.au",
+  "tone": "light"
+ }
+}

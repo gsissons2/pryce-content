@@ -1,0 +1,170 @@
+{
+ "id": "2027-01-06-taps-do-nothing",
+ "format": "stat-carousel",
+ "funnel": "top",
+ "design": 2,
+ "schedule": {
+  "instagram": "2027-01-06T19:00:00+11:00",
+  "tiktok": "2027-01-06T19:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Motel and park owners: on a lot of websites, a guest taps Book and nothing happens.\n\nThe page looks finished, but the phone is still busy loading the rest of the website, so the button can’t respond yet. The guest taps again, then leaves.\n\nI tested 12,621 Australian small-business websites with Google’s free speed test, which loads each website on a test phone. 43% of them were slow to respond when a button was pressed.\n\nSlide 7 is a 10-second test you can do on your own website tonight. Slide 8 is the three usual causes.\n\nSave this, and test your own Book button tonight. Follow for one website fix a day.\n\n#smallbusinessowner #australianbusiness #accommodationmarketing #tradiebusiness #webdesign",
+  "tiktok": "Motel and park owners: a guest taps Book on your website and nothing happens. 43% of the 12,621 websites we tested were slow to respond. A 10-second test and the three usual causes are inside. Save this. #accommodationmarketing #smallbusinessowner #webdesign"
+ },
+ "hooks": [
+  {
+   "text": "Guests tap Book on your site and nothing happens.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "On 43% of websites, the Book button is slow to respond.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Your Book button looks ready, but it can’t respond yet.",
+   "score": 7
+  },
+  {
+   "text": "A 10-second test for the Book button on your website.",
+   "score": 7
+  },
+  {
+   "text": "Chat boxes and pop-ups make your Book button wait.",
+   "score": 6
+  }
+ ],
+ "alt": [
+  "Motel and park owners. We tested 12,621 Australian small-business websites. 43%. Guests tap Book on your site and nothing happens. 43% of the websites we tested were slow to respond when a button was pressed.",
+  "What your guest sees. The page appears. They tap Book. Nothing happens.",
+  "A phone with a page that looks finished and a Book now button, with the status ‘Tapped. Still loading.’ It looks ready, but it isn’t. The page is on screen, but the phone is still busy loading the rest of your website, so the button can’t respond yet.",
+  "43% of the 12,621 websites were slow to respond when a button was pressed.",
+  "How quickly websites responded when a button was pressed. 43% were slow. 57% responded quickly.",
+  "Why it happens. Your Book button waits for the extras. Chat boxes, pop-ups and sliding photos load before your Book button. The button only works once they have finished.",
+  "Try it on yours: a 10-second test. 1, turn off the wifi and open your homepage on your phone. 2, tap Book straight away, the moment the page appears. 3, count one second: if nothing has happened, your button is too slow.",
+  "The usual causes. Three things to take off: a ‘Chat with us’ box nobody answers, a pop-up when the page opens, photos that slide past at the top.",
+  "Worth keeping. Save this. Test your Book button tonight. Follow for one website fix a day."
+ ],
+ "sources": [
+  "Pryce Digital Lighthouse study 2026, 12,621 Australian small-business sites (prycedigital.com/research)",
+  "core_web_vitals.lab.tbt_ms: good_le_200ms_pct 57.3 (so 42.7% past Google’s ‘good’ mark for total blocking time, which is how long the page keeps the phone too busy to answer a tap), data/lighthouse-2026.json",
+  "Lab numbers: Google’s lab test on a simulated mid-range phone on a throttled connection, one run per site"
+ ],
+ "data": {
+  "audience": "Motel and park owners",
+  "hook": "Guests tap Book on your site and nothing happens.",
+  "footer": "Google’s free speed test · 12,621 Australian websites · 2026",
+  "coverKicker": "We tested 12,621 Australian small-business websites",
+  "coverStat": {
+   "value": "43%",
+   "label": "of the websites we tested were slow to respond when a button was pressed"
+  },
+  "cover": {
+   "layout": "number",
+   "bg": "blue"
+  },
+  "slides": [
+   {
+    "type": "statement",
+    "kicker": "What your guest sees",
+    "title": "The page appears. They tap Book. Nothing happens.",
+    "size": 92
+   },
+   {
+    "type": "loading",
+    "title": "It looks ready, but it isn’t.",
+    "body": "The page is on screen, but the phone is still busy loading the rest of your website, so the button can’t respond yet.",
+    "button": "Book now",
+    "status": "Tapped · still loading"
+   },
+   {
+    "type": "percent",
+    "kicker": "12,621 websites, tested with Google’s free speed test",
+    "value": "43%",
+    "body": "of websites were slow to respond when a button was pressed."
+   },
+   {
+    "type": "bars",
+    "kicker": "How quickly websites responded when a button was pressed",
+    "title": "43% were slow.",
+    "unit": "%",
+    "max": 100,
+    "bars": [
+     {
+      "label": "Responded quickly",
+      "value": 57.3,
+      "display": "57%"
+     },
+     {
+      "label": "Slow to respond",
+      "value": 42.7,
+      "display": "43%",
+      "highlight": true
+     }
+    ],
+    "foot": "Share of the 12,621 websites we tested"
+   },
+   {
+    "type": "statement",
+    "kicker": "Why it happens",
+    "title": "Your Book button waits for the extras.",
+    "size": 88,
+    "body": "Chat boxes, pop-ups and sliding photos load before your Book button. The button only works once they have finished.",
+    "foot": "The cause, in plain words"
+   },
+   {
+    "type": "list",
+    "kicker": "Try it on yours",
+    "title": "A 10-second test.",
+    "size": 70,
+    "items": [
+     {
+      "title": "Turn off the wifi",
+      "body": "Open your homepage on your phone."
+     },
+     {
+      "title": "Tap Book straight away",
+      "body": "The moment the page appears."
+     },
+     {
+      "title": "Count one second",
+      "body": "Nothing happened? Your button is too slow."
+     }
+    ],
+    "foot": "On your phone, not your computer"
+   },
+   {
+    "type": "list",
+    "kicker": "The usual causes",
+    "title": "Three things to take off.",
+    "size": 76,
+    "items": [
+     {
+      "title": "A ‘Chat with us’ box nobody answers",
+      "body": "It loads before your button works."
+     },
+     {
+      "title": "A pop-up when the page opens",
+      "body": "It loads before your button too."
+     },
+     {
+      "title": "Photos that slide past at the top",
+      "body": "Swap them for one good photo."
+     }
+    ],
+    "foot": "Ask whoever looks after your website"
+   },
+   {
+    "type": "cta",
+    "cta": {
+     "kicker": "Worth keeping",
+     "headline": "Save this. Test your Book button tonight.",
+     "sub": "Follow for one website fix a day."
+    }
+   }
+  ],
+  "hookSub": "They press it again, give up and book somewhere else."
+ },
+ "published": {}
+}

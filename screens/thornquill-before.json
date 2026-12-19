@@ -1,0 +1,181 @@
+{
+ "business": "Thornquill Motel",
+ "state": "before",
+ "theme": {
+  "bg": "#FFFFFF",
+  "ink": "#2A2A2A",
+  "muted": "#6F6F6F",
+  "accent": "#7A1F2B",
+  "line": "#E4E0DA",
+  "display": "Montserrat"
+ },
+ "blocks": [
+  {
+   "type": "status",
+   "color": "#111111"
+  },
+  {
+   "type": "header",
+   "id": "header",
+   "height": 62,
+   "padX": 16,
+   "border": "#E4E0DA",
+   "burgerColor": "#333333",
+   "logoParts": [
+    {
+     "text": "THORNQUILL",
+     "w": 800,
+     "size": 18,
+     "fam": "Montserrat",
+     "ls": 0.08,
+     "color": "#7A1F2B"
+    },
+    {
+     "text": "MOTEL · ECHUCA",
+     "w": 500,
+     "size": 9,
+     "fam": "Montserrat",
+     "ls": 0.22,
+     "color": "#6F6F6F"
+    }
+   ]
+  },
+  {
+   "type": "photoOverlay",
+   "id": "hero",
+   "height": 190,
+   "photo": "motel/room-garden.jpg",
+   "pos": "center 60%",
+   "shade": "rgba(20,14,10,0.34)",
+   "blocks": [
+    {
+     "type": "spacer"
+    },
+    {
+     "type": "group",
+     "padding": "0 22px 18px",
+     "blocks": [
+      {
+       "type": "h1",
+       "text": "Welcome to Thornquill Motel",
+       "size": 21,
+       "weight": 700,
+       "font": "Montserrat",
+       "color": "#FFFFFF",
+       "ls": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "id": "about",
+   "padding": "20px 22px 6px",
+   "gap": 8,
+   "blocks": [
+    {
+     "type": "h1",
+     "text": "Your home away from home",
+     "size": 19,
+     "weight": 700,
+     "font": "Montserrat",
+     "ls": 0
+    },
+    {
+     "type": "para",
+     "text": "Comfortable, affordable rooms a short walk from the river and the historic port.",
+     "size": 13.5,
+     "font": "'Open Sans'"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "id": "ota",
+   "padding": "14px 22px 10px",
+   "gap": 10,
+   "blocks": [
+    {
+     "type": "button",
+     "id": "booknow",
+     "text": "BOOK NOW",
+     "bg": "#7A1F2B",
+     "color": "#FFFFFF",
+     "arrow": false,
+     "height": 48,
+     "radius": 3,
+     "font": "Montserrat",
+     "size": 14
+    },
+    {
+     "type": "para",
+     "id": "leaves",
+     "text": "You will be taken to Booking.com to complete your reservation.",
+     "size": 12.5,
+     "font": "'Open Sans'",
+     "color": "#6F6F6F"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "id": "phone",
+   "padding": "46px 22px 14px",
+   "gap": 4,
+   "blocks": [
+    {
+     "type": "para",
+     "text": "Ph: 0491 570 110",
+     "size": 15,
+     "font": "'Open Sans'",
+     "color": "#7A1F2B"
+    },
+    {
+     "type": "para",
+     "text": "Reception: 8am to 8pm daily",
+     "size": 13.5,
+     "font": "'Open Sans'"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "id": "rooms",
+   "padding": "12px 22px 8px",
+   "gap": 7,
+   "blocks": [
+    {
+     "type": "h1",
+     "text": "Our Rooms",
+     "size": 19,
+     "weight": 700,
+     "font": "Montserrat",
+     "ls": 0
+    },
+    {
+     "type": "para",
+     "text": "Queen Room · View details",
+     "size": 13.5,
+     "font": "'Open Sans'"
+    },
+    {
+     "type": "para",
+     "text": "Twin Room · View details",
+     "size": 13.5,
+     "font": "'Open Sans'"
+    },
+    {
+     "type": "para",
+     "text": "Family Room · View details",
+     "size": 13.5,
+     "font": "'Open Sans'"
+    }
+   ]
+  }
+ ],
+ "browser": {
+  "url": "thornquillmotel.com.au",
+  "tone": "light"
+ }
+}

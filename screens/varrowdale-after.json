@@ -1,0 +1,130 @@
+{
+ "business": "Varrowdale Plumbing",
+ "state": "after",
+ "theme": {
+  "bg": "#F2F3F1",
+  "ink": "#0F1D2A",
+  "muted": "#5A6672",
+  "accent": "#E4572E",
+  "line": "#D9DCD6",
+  "display": "Archivo",
+  "box": "#FFFFFF"
+ },
+ "blocks": [
+  {
+   "type": "heroPhoto",
+   "id": "hero",
+   "height": 370,
+   "photo": "cand/plumb-cabinet.jpg",
+   "pos": "50% 40%",
+   "shade": "linear-gradient(180deg,rgba(6,14,26,.80) 0%,rgba(6,14,26,.35) 26%,rgba(6,14,26,.30) 44%,rgba(6,14,26,.90) 100%)",
+   "blocks": [
+    {
+     "type": "status",
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "header",
+     "id": "head",
+     "height": 58,
+     "logo": "Varrowdale Plumbing",
+     "logoFont": "Archivo",
+     "logoWeight": 800,
+     "logoSize": 19,
+     "logoLs": -0.01,
+     "color": "#FFFFFF",
+     "sub": "Licensed plumbers and gasfitters · Geelong",
+     "subColor": "rgba(255,255,255,.78)"
+    },
+    {
+     "type": "spacer"
+    },
+    {
+     "type": "group",
+     "id": "hero-copy",
+     "padding": "0 20px 20px",
+     "gap": 12,
+     "blocks": [
+      {
+       "type": "chip",
+       "id": "open",
+       "text": "Open today · answering now",
+       "bg": "#E4572E",
+       "dot": "#FFFFFF"
+      },
+      {
+       "type": "h1",
+       "id": "headline",
+       "text": "No hot water? We’re open.",
+       "size": 36,
+       "weight": 800,
+       "lh": 1.0,
+       "color": "#FFFFFF"
+      },
+      {
+       "type": "para",
+       "text": "Hot water, blocked drains and gas across Geelong and the Surf Coast.",
+       "size": 15,
+       "color": "rgba(255,255,255,.88)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "padding": "16px 20px 0",
+   "gap": 14,
+   "blocks": [
+    {
+     "type": "button",
+     "id": "call",
+     "text": "Call 0491 570 313",
+     "bg": "#E4572E",
+     "height": 56,
+     "size": 17
+    },
+    {
+     "type": "group",
+     "padding": "0 2px",
+     "blocks": [
+      {
+       "type": "menuList",
+       "id": "hours",
+       "title": "This week",
+       "link": "",
+       "items": [
+        [
+         "Monday to Friday",
+         "7am to 5pm"
+        ],
+        [
+         "Saturday",
+         "8am to 12pm"
+        ],
+        [
+         "After hours",
+         "Urgent call-outs"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "jobPhotos",
+     "id": "jobs",
+     "height": 100,
+     "photos": [
+      "cand/plumb-heater.jpg",
+      "cand/plumb-valve.jpg",
+      "cand/plumb-wall.jpg"
+     ]
+    }
+   ]
+  }
+ ],
+ "browser": {
+  "url": "varrowdaleplumbing.com.au",
+  "tone": "light"
+ }
+}

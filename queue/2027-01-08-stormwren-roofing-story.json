@@ -1,0 +1,122 @@
+{
+ "id": "2027-01-08-stormwren-roofing-story",
+ "format": "story-video",
+ "funnel": "top",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-08T12:30:00+11:00",
+  "tiktok": "2027-01-08T12:45:00+11:00",
+  "youtube": "2027-01-08T12:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "Roofers: ‘servicing all areas’ doesn’t tell a customer you come to their suburb.\n\nSo they ring the next roofer. Name the suburbs you drive to on your homepage instead.\n\nSave this, and add your suburbs tonight. Follow for one website fix a day.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "tiktok": "Roofers: ‘servicing all areas’ on your website doesn’t tell a customer you come to their suburb. Name your suburbs instead. Save this for tonight. #roofingbusiness #tradiebusiness #smallbusinessowner",
+  "youtube": {
+   "title": "Roofers: why ‘servicing all areas’ loses the local job",
+   "description": "A typical roofer’s homepage that says ‘servicing all areas’, rebuilt to name the suburbs it covers and put a call button under the thumb. One step for tonight: name the suburbs you drive to on your own homepage. Follow for one website fix a day."
+  }
+ },
+ "hooks": [
+  {
+   "text": "‘All areas’ loses you local jobs.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Does your website name a single suburb you work in?",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Your website doesn’t say if you come to Buninyong.",
+   "score": 7
+  },
+  {
+   "text": "Customers ring the roofer whose website names their suburb.",
+   "score": 7
+  },
+  {
+   "text": "Name your suburbs on your homepage tonight.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "audience": "Roofers",
+  "business": "Stormwren Roofing",
+  "trialReel": true,
+  "before": {
+   "screen": "screens/stormwren-before.json"
+  },
+  "after": {
+   "screen": "screens/stormwren-after.json"
+  },
+  "cta": {
+   "label": "Name your suburbs tonight",
+   "url": "Save this"
+  },
+  "beats": [
+   {
+    "show": "hook",
+    "text": "‘All areas’ loses you local jobs.",
+    "vo": "[direct] Your website says ‘all areas’. That loses you local jobs."
+   },
+   {
+    "show": "before",
+    "focus": "areas",
+    "tags": "Which suburbs? It never says",
+    "text": "Do you come to my suburb?",
+    "vo": "[curious] A customer in Buninyong asks: do you come to my suburb?"
+   },
+   {
+    "show": "before",
+    "focus": "areas",
+    "tags": "No suburb is named anywhere",
+    "text": "So they ring the next roofer.",
+    "vo": "[dry] Your website doesn’t say. So they ring the next roofer."
+   },
+   {
+    "show": "after",
+    "focus": "suburbs",
+    "text": "Rebuilt, it names all your suburbs.",
+    "vo": "[upbeat] Rebuilt, it names all your suburbs."
+   },
+   {
+    "show": "after",
+    "focus": "call",
+    "tap": "call",
+    "text": "They tap once to call you.",
+    "vo": "[pleased] They tap once to call you."
+   },
+   {
+    "show": "end",
+    "text": "Does yours name a suburb?",
+    "vo": "[warm] Does yours name a suburb? Save this."
+   }
+  ],
+  "closeup": {
+   "before": "areas",
+   "after": "suburbs"
+  },
+  "cover": {
+   "bg": "paper",
+   "text": "‘Servicing all areas’ loses you the local job."
+  },
+  "transition": "swipe",
+  "payoff": {
+   "kind": "call",
+   "title": "Stormwren Roofing",
+   "sub": "calling…"
+  },
+  "look": {
+   "before": "A typical roofer’s site",
+   "after": "The same site, rebuilt",
+   "bar": "none",
+   "barText": "Homepage rebuild",
+   "pill": "paper",
+   "hookTag": "A roofer’s website, before and after"
+  }
+ },
+ "published": {}
+}

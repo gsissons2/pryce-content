@@ -1,0 +1,116 @@
+{
+ "id": "2027-01-04-thornquill-motel-story",
+ "format": "story-video",
+ "funnel": "top",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-04T12:30:00+11:00",
+  "tiktok": "2027-01-04T12:45:00+11:00",
+  "youtube": "2027-01-04T12:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "Motel owners: where does the Book button on your website go?\n\nIf it opens Booking.com, Booking.com keeps about 15% of the booking. On a 2-night, $320 stay that is $48, for a guest who was already on your website.\n\nSave this, and tap your own Book button tonight. Follow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "tiktok": "Motel owners: if the Book button on your website opens Booking.com, Booking.com keeps about 15% of your own guest’s booking. Tap yours tonight and see where it goes. #accommodationmarketing #tourismbusiness #webdesign",
+  "youtube": {
+   "title": "Motel owners: what a Book button that opens Booking.com costs you",
+   "description": "A typical motel homepage whose Book Now button sends guests to Booking.com, rebuilt to show the price and take the booking on its own page. Booking.com says its standard commission is around 15%, so on a 2-night, $320 stay it keeps about $48. Tap your own Book button tonight and see where it goes. Follow for one website fix a day."
+  }
+ },
+ "hooks": [
+  {
+   "text": "Your Book button costs you $48.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "Your Book button opens Booking.com, and it keeps 15%.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Booking.com keeps $48 of your own guest’s $320 stay.",
+   "score": 8
+  },
+  {
+   "text": "Where does the Book button on your website go?",
+   "score": 7
+  },
+  {
+   "text": "Guests who book on your own page save you $48.",
+   "score": 7
+  }
+ ],
+ "alt": [],
+ "data": {
+  "audience": "Motel owners",
+  "business": "Thornquill Motel",
+  "before": {
+   "screen": "screens/thornquill-before.json"
+  },
+  "after": {
+   "screen": "screens/thornquill-after.json"
+  },
+  "cta": {
+   "label": "Tap your own Book button tonight",
+   "url": "Save this"
+  },
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Your Book button costs you $48.",
+    "vo": "[dry] Your motel website’s Book button costs you forty-eight dollars."
+   },
+   {
+    "show": "before",
+    "focus": "ota",
+    "tap": "booknow",
+    "tags": "This button opens Booking.com",
+    "text": "Tap it, and guests leave.",
+    "vo": "[curious] Tap it, and guests leave for Booking.com, which keeps fifteen percent."
+   },
+   {
+    "show": "before",
+    "focus": "leaves",
+    "tags": "15% of a $320 stay is $48",
+    "text": "That’s $48 of a $320 stay.",
+    "vo": "[flat] That’s forty-eight dollars of a three twenty stay."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "tap": "book",
+    "text": "Rebuilt, guests book on your page.",
+    "vo": "[upbeat] Rebuilt, guests book on your own page, and you keep the forty-eight."
+   },
+   {
+    "show": "end",
+    "text": "Where does your Book button go?",
+    "vo": "[warm] Where does your Book button go? Save this."
+   }
+  ],
+  "closeup": {
+   "before": "ota",
+   "after": "booking"
+  },
+  "cover": {
+   "bg": "amber",
+   "text": "Your Book button opens Booking.com."
+  },
+  "transition": "swipe",
+  "payoff": {
+   "kind": "booked",
+   "title": "Booking confirmed",
+   "sub": "Garden queen · Fri 15 to Sun 17 Jan · $320, booked on your website"
+  },
+  "look": {
+   "before": "A typical motel website",
+   "after": "The same site, rebuilt",
+   "bar": "none",
+   "barText": "Before / after",
+   "pill": "line",
+   "hookTag": "A motel website, before and after"
+  }
+ },
+ "published": {}
+}
