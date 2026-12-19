@@ -7,30 +7,30 @@
   "instagram": "2026-12-31T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Sparkies: if you take call-outs over the break, does your website say so?\nOne line on your first screen: “On call through January.”\n\nComment AUDIT and I’ll send you the link for a free homepage review.\n\n#electricalcontractor #tradiebusiness #smallbusinessowner #australianbusiness #webdesign"
+  "instagram": "Electricians: if you take call-outs over the break, does your website say so?\nA customer whose power has tripped won’t wait two hours for a reply. Put one line at the top of your website: “Open all January.”\n\nComment AUDIT and I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first.\n\n#electricalcontractor #tradiebusiness #smallbusinessowner #australianbusiness #webdesign"
  },
  "alt": [],
  "hooks": [
   {
-   "text": "Sparkies: you’re on call. Does your website say so?",
-   "score": 8,
+   "text": "You’re working this week. Your website doesn’t say so.",
+   "score": 9,
    "picked": true
   },
   {
-   "text": "Power’s out on New Year’s Eve. Who do they text?",
+   "text": "The power is out on New Year’s Eve. Does your website say you’re open?",
+   "score": 8
+  },
+  {
+   "text": "A customer can’t tell from your website that you work in January.",
    "score": 7
   },
   {
-   "text": "Sparkies: ‘closed till the 11th’ just lost a job.",
+   "text": "One line on your website saves this job: ‘Open all January’.",
    "score": 7
   },
   {
-   "text": "One line on your homepage saves this job.",
+   "text": "Do you take call-outs in January? Say so on your website.",
    "score": 6
-  },
-  {
-   "text": "Are you an electrician who works in January?",
-   "score": 5
   }
  ],
  "data": {
@@ -40,13 +40,13 @@
    "oneTake": true
   },
   "chat": {
-   "name": "Local Electrician",
-   "sub": "Text message"
+   "name": "A customer",
+   "sub": "Text message to you"
   },
   "beats": [
    {
-    "text": "On call? Your website doesn’t say.",
-    "vo": "[dry] Sparkies: you're on call. Your website doesn't say so.",
+    "text": "Your website doesn’t say you’re open.",
+    "vo": "[dry] You're open this week. Your website doesn't say so.",
     "msgs": [
      {
       "time": "Thu 31 Dec 4:12 pm"
@@ -58,8 +58,8 @@
     ]
    },
    {
-    "text": "They text the next sparky.",
-    "vo": "[sigh] No reply. They text the next sparky.",
+    "text": "So the customer finds another electrician.",
+    "vo": "[sigh] You miss the text, so the customer finds another electrician.",
     "msgs": [
      {
       "seen": "Delivered"
@@ -74,8 +74,8 @@
     ]
    },
    {
-    "text": "‘Open all January.’ Too late.",
-    "vo": "[dry] Your reply: 'open all January.' Too late.",
+    "text": "Your reply came too late.",
+    "vo": "[dry] Your reply, 'we're open all January', came too late.",
     "msgs": [
      {
       "time": "6:05 pm"
@@ -87,19 +87,20 @@
     ]
    },
    {
-    "text": "‘On call through January.’ Up top.",
-    "vo": "[upbeat] Put 'on call through January' up top."
+    "text": "Put ‘Open all January’ up top.",
+    "vo": "[upbeat] Put 'open all January' up top on your website."
    },
    {
     "text": "",
-    "vo": "[warm] Check yours? Comment AUDIT."
+    "vo": "[warm] Comment AUDIT for a free check of your website."
    }
   ],
   "cta": {
    "word": "AUDIT",
-   "kicker": "Does your site say you’re on call?",
-   "sub": "I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first."
-  }
+   "kicker": "Does your website say you’re open?",
+   "sub": "I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first."
+  },
+  "audience": "Electricians"
  },
  "published": {}
 }

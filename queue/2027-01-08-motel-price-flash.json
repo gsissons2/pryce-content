@@ -9,34 +9,34 @@
   "youtube": "2027-01-08T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Motel owners: can a guest see your price on your homepage?\n\n13 of the 15 independent Gippsland motel homepages I opened on 9 Dec showed none. Comment DATES and I’ll record yours on a phone.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #australianbusiness #webdesign",
+  "instagram": "Motel owners: can a guest see your room price on your homepage?\n\n13 of the 15 independent Gippsland motel homepages I opened on 9 Dec showed no price at all. Booking.com always shows one, so that is where guests go to compare.\n\nComment DATES and I’ll send you a free 2-minute video of your homepage on a phone, showing whether a guest can find your price.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #australianbusiness #webdesign",
   "youtube": {
    "title": "What to put on a motel website: 13 of 15 show no price",
-   "description": "On 9 Dec 2026 I opened 15 independent Gippsland motel homepages. 13 showed no price at all. One step for tonight: put your nightly rate on the first screen. Comment DATES for a free 2-minute recording of your homepage, or visit prycedigital.com/audit"
+   "description": "On 9 Dec 2026 I opened 15 independent Gippsland motel homepages. 13 showed no price at all. One step for tonight: put your nightly rate at the top of your homepage. Comment DATES and I’ll send you a free 2-minute video of your homepage on a phone, or visit prycedigital.com/audit"
   }
  },
  "hooks": [
   {
-   "text": "Motel owners: can a guest see your price?",
+   "text": "Can a guest see your room price?",
    "score": 8,
    "picked": true
   },
   {
-   "text": "Your homepage has photos. Does it have a price?",
-   "score": 7,
+   "text": "13 of 15 motel homepages showed no price at all.",
+   "score": 8,
    "runnerUp": true
   },
   {
-   "text": "87% of the motel homepages we opened: no price.",
+   "text": "Your homepage has photos. Does it show a price?",
    "score": 7
   },
   {
-   "text": "Guests ask one thing first: how much?",
+   "text": "Guests ask one thing first: how much is a room?",
    "score": 6
   },
   {
-   "text": "Is your motel’s price hidden?",
-   "score": 4
+   "text": "Booking.com shows a price. Does your homepage?",
+   "score": 6
   }
  ],
  "alt": [],
@@ -44,20 +44,26 @@
   "Pryce Digital check of independent Gippsland accommodation homepages listed on the regional tourism board’s site, each opened once on 9 Dec 2026, chains left out (assets/proof/scan-gippsland/result.json): 13 of 15 motel homepages showed no price, 87% (n_motels, motels_no_price, motels_no_price_pct)"
  ],
  "data": {
+  "audience": "Motel owners",
   "scene": "flash",
   "tone": "problem",
   "bg": "paper",
   "secs": 7,
   "flash": {
-   "kicker": "15 motel homepages checked",
-   "hook": "Motel owners: can a guest see your price?",
-   "value": "87%",
+   "kicker": "We checked 15 motel websites",
+   "hook": "Can a guest see your room price?",
+   "value": "13",
    "share": 87,
-   "line": "showed no price at all: 13 of the 15 Gippsland motel homepages we opened.",
-   "source": "Pryce Digital check, 15 independent Gippsland motel homepages, 9 Dec 2026."
+   "line": "of the 15 motel homepages we opened showed no price at all.",
+   "source": "Pryce Digital check of 15 independent Gippsland motel homepages, 9 Dec 2026."
   },
-  "vo": "[dry] Thirteen of the fifteen motel homepages we opened showed no price.",
-  "trialReel": true
+  "vo": "[dry] Thirteen of the fifteen motel homepages we opened showed no price. Booking.com always shows one.",
+  "trialReel": true,
+  "phone": {
+   "screen": "reedmoor-before",
+   "side": "left",
+   "focus": "features"
+  }
  },
  "published": {}
 }

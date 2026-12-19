@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-30-tanglefern-cottages-story",
+ "format": "story-video",
+ "design": 2,
+ "schedule": {
+  "instagram": "2026-12-30T12:30:00+11:00",
+  "tiktok": "2026-12-30T12:45:00+11:00",
+  "youtube": "2026-12-30T18:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "Cottage owners: what is the first line on your website? If it is “Welcome to”, a guest has learned nothing about the price or the dates.\n\nFree check of your website: link in bio.\n\n#accommodationmarketing #tourismbusiness #bnbowner #smallbusinessowner #webdesign",
+  "tiktok": "Cottage owners: what is the first line on your website? If it is “Welcome to”, watch this. #accommodationmarketing #tourismbusiness #webdesign",
+  "youtube": {
+   "title": "Holiday cottage owners: stop opening your website with ‘Welcome to’",
+   "description": "A typical holiday cottage website opens with ‘Welcome to’. The rebuilt one opens with what it is, where it is and how much it costs. Free check of your website: prycedigital.com/book"
+  }
+ },
+ "alt": [],
+ "data": {
+  "business": "Tanglefern Cottages",
+  "before": {
+   "screen": "screens/tanglefern-before.json"
+  },
+  "after": {
+   "screen": "screens/tanglefern-after.json"
+  },
+  "cta": "bio",
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Your website opens with ‘Welcome to’.",
+    "vo": "[dry] Your website opens with ‘Welcome to’. Stop doing that."
+   },
+   {
+    "show": "before",
+    "focus": [
+     "welcome",
+     "nestled"
+    ],
+    "tags": [
+     "First line: ‘Welcome to’",
+     "Next: ‘Nestled in the heart of’"
+    ],
+    "text": "Guests spend 5 seconds reading hello.",
+    "vo": "[sigh] Guests spend five seconds reading hello."
+   },
+   {
+    "show": "before",
+    "text": "They see no price or dates.",
+    "vo": "[dry] They see no price or dates, and leave."
+   },
+   {
+    "show": "after",
+    "focus": "answer",
+    "text": "This one opens with the price.",
+    "vo": "[upbeat] Rebuilt, this one opens with the price."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "tap": "book",
+    "text": "They pick dates and book.",
+    "vo": "[pleased] They pick dates and book with you."
+   },
+   {
+    "show": "end",
+    "text": "What is your first line?",
+    "vo": "[warm] What is your website’s first line? Link in bio."
+   }
+  ],
+  "closeup": {
+   "before": "welcome",
+   "after": "answer"
+  },
+  "cover": {
+   "bg": "amber",
+   "text": "Stop opening your homepage with ‘Welcome to’."
+  },
+  "transition": "flip",
+  "payoff": {
+   "kind": "booked",
+   "title": "Booking confirmed",
+   "sub": "Fern Cottage · Fri 5 to Sun 7 Feb · $520, booked with you"
+  },
+  "look": {
+   "before": "The usual homepage",
+   "after": "Rebuilt",
+   "hookTag": "Website redesign · Before → After",
+   "bar": "thin",
+   "barText": "Website redesign",
+   "pill": "acc"
+  },
+  "audience": "Cottage owners"
+ },
+ "published": {},
+ "instagramGrid": false
+}

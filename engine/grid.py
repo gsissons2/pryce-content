@@ -61,6 +61,8 @@ def cover_style(spec: dict, renders: Path | None = None) -> tuple[str, str]:
         return "video", bg or cover.get("bg") or "ink"
     if f == "stat-carousel":
         return ("stat-" + (cover.get("layout") or "number"), cover.get("bg") or "blue") if v2 else ("stat-v1", "ink")
+    if f == "list-carousel":  # one cover: the count in a pill over a wall of phones
+        return "list", cover.get("bg") or "ink"
     if f == "redesign-carousel":
         if not v2:
             return "redesign-v1", "ink"

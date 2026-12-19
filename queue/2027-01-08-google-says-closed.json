@@ -7,34 +7,35 @@
   "instagram": "2027-01-08T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Tradies: you’re back Monday. Does Google know?\n\nSearch your own business name tonight and read the hours. Comment AUDIT and I’ll send you the link for a free homepage review.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #smallbusinessowner #australianbusiness"
+  "instagram": "Tradies: Google may still be showing your Christmas hours and telling customers you’re closed.\n\nYou’re back at work on Monday. Tonight, search Google for your own business name and read the opening hours next to it. If they still show your holiday hours, change them in your Google business profile.\n\nWant your website checked too? Comment AUDIT and I’ll send you the link for a free check of your homepage on a phone.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #smallbusinessowner #australianbusiness"
  },
  "hooks": [
   {
-   "text": "Tradies: your website says open. Google might say closed.",
+   "text": "Google may still say you’re closed.",
    "score": 9,
    "picked": true
   },
   {
-   "text": "Tradies: does Google still say you’re closed?",
+   "text": "Does Google still show your Christmas hours?",
    "score": 8,
    "runnerUp": true
   },
   {
-   "text": "Back Monday. Your Google listing is still on holiday.",
+   "text": "You’re back at work Monday. Does Google know?",
    "score": 7
   },
   {
-   "text": "A 30-second check before you’re back on the tools.",
-   "score": 6
+   "text": "Customers who see ‘closed’ on Google ring someone else.",
+   "score": 7
   },
   {
-   "text": "Customers trust Google’s hours over yours.",
-   "score": 5
+   "text": "Search Google for your own business name tonight.",
+   "score": 6
   }
  ],
  "alt": [],
  "data": {
+  "audience": "Tradies",
   "scene": "kinetic",
   "voice": {
    "oneTake": true
@@ -42,33 +43,45 @@
   "beats": [
    {
     "bg": "blue",
-    "tag": "Tradies · back Monday 11 Jan",
-    "text": "Website: open. Google: *closed?*",
-    "vo": "[dry] Tradies. Your website says open. Google might say closed."
-   },
-   {
-    "bg": "ink",
-    "tag": "30-second check, tonight",
-    "text": "Search your *own* business name.",
-    "vo": "[brisk] Tonight, search your own business name."
+    "tag": "Back at work Monday 11 January?",
+    "text": "Google may still say you’re *closed*.",
+    "vo": "[dry] Your website says open. Google may still say you’re closed."
    },
    {
     "bg": "amber",
-    "text": "Holiday hours still up? *Change* them.",
-    "vo": "[brisk] Holiday hours still up? Change them."
+    "tag": "If your Christmas hours are still showing",
+    "text": "Customers then ring *someone else*.",
+    "vo": "[flat] Customers see closed, then ring someone else."
+   },
+   {
+    "bg": "ink",
+    "tag": "A 30-second check, tonight",
+    "text": "Search Google for your *business name*.",
+    "vo": "[brisk] Tonight, search Google for your business name."
+   },
+   {
+    "bg": "paper",
+    "tag": "In your Google business profile",
+    "text": "Holiday hours showing? *Change* them.",
+    "vo": "[brisk] Are your holiday hours showing? Change them."
    },
    {
     "text": "",
-    "vo": "[warm] Homepage next? Comment AUDIT."
+    "vo": "[warm] Want your website checked too? Comment AUDIT."
    }
   ],
-  "endBg": "paper",
+  "endBg": "blue",
   "cta": {
    "word": "AUDIT",
-   "kicker": "Want your homepage checked too?",
-   "sub": "I’ll send the link for a free homepage review: your site on a phone, and what to fix first."
+   "kicker": "Want your website checked too?",
+   "sub": "Comment AUDIT and I’ll send you the link for a free check of your homepage on a phone."
   },
-  "trialReel": true
+  "trialReel": true,
+  "phone": {
+   "screen": "tarrowby-before",
+   "side": "right",
+   "focus": "hours"
+  }
  },
  "published": {}
 }

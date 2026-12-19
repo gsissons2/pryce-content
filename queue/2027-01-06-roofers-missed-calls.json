@@ -7,34 +7,35 @@
   "instagram": "2027-01-06T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Roofers: you’re back on the roof Monday. Who answers the phone while you’re up there?\n\nComment ROOF and I’ll send a 2-minute recording of your homepage on a phone.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign"
+  "instagram": "Roofers: you can’t answer the phone on a roof. Callers who get no answer ring the next roofer.\n\nA short form on your website (name, suburb, what’s wrong) takes the job down while you’re up there, so you can ring back.\n\nComment ROOF and I’ll send you a free 2-minute video of your homepage on a phone.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign"
  },
  "hooks": [
   {
-   "text": "Roofers: your website gave you 3 missed calls.",
-   "score": 8,
+   "text": "Your website let 3 callers go.",
+   "score": 9,
    "picked": true
   },
   {
-   "text": "Roofers: you can’t answer the phone on a roof.",
-   "score": 7,
+   "text": "You can’t answer the phone on a roof. Your website can.",
+   "score": 8,
    "runnerUp": true
   },
   {
-   "text": "3 missed calls, 0 voicemails, 0 jobs.",
+   "text": "You missed 3 calls on the roof, and they rang another roofer.",
+   "score": 8
+  },
+  {
+   "text": "Who takes the job while you’re on the roof?",
    "score": 7
   },
   {
-   "text": "First day back: who’s answering your phone?",
-   "score": 6
-  },
-  {
-   "text": "Missed calls don’t leave an address. A form does.",
+   "text": "A short form on your website takes the job when you can’t.",
    "score": 6
   }
  ],
  "alt": [],
  "data": {
+  "audience": "Roofers",
   "scene": "lock",
   "voice": {
    "oneTake": true
@@ -45,51 +46,51 @@
   "beats": [
    {
     "time": "7:12",
-    "text": "Your website: 3 missed calls.",
-    "vo": "[dry] Roofers. Your website gave you three missed calls.",
+    "text": "Your website let 3 callers go.",
+    "vo": "[dry] Your website let three callers go. You were up on a roof.",
     "notes": [
      {
       "app": "Phone",
       "title": "Missed call",
-      "body": "0491 570 158 · no voicemail",
+      "body": "0491 570 158 · no message left",
       "ago": "6:48 am"
      },
      {
       "app": "Phone",
       "title": "2 missed calls",
-      "body": "0491 570 737 · no voicemail",
-      "ago": "now"
+      "body": "0491 570 737 · no message left",
+      "ago": "7:10 am"
      }
     ]
    },
    {
-    "time": "9:40",
+    "time": "7:30",
     "text": "They rang the next roofer.",
-    "vo": "[flat] No voicemail. They rang the next roofer."
+    "vo": "[flat] You couldn’t answer, so they rang the next roofer."
    },
    {
-    "time": "9:41",
-    "text": "A three-box form. The job waits.",
-    "vo": "[upbeat] Add a three-box form, and the job waits for you.",
+    "time": "7:31",
+    "text": "A short form takes the job.",
+    "vo": "[upbeat] A short form on your website takes the job down for you.",
     "notes": [
      {
       "app": "Messages",
-      "title": "New job from your website",
-      "body": "Dana · Croydon · tiles lifted in the storm, water in the hallway",
+      "title": "New job from your website form",
+      "body": "Dana in Croydon: tiles lifted in the storm, water in the hallway. Please call back.",
       "ago": "now"
      }
     ]
    },
    {
-    "time": "9:41",
+    "time": "7:31",
     "text": "",
-    "vo": "[warm] Want yours checked? Comment ROOF."
+    "vo": "[warm] Comment ROOF for a free check of your website."
    }
   ],
   "cta": {
    "word": "ROOF",
-   "kicker": "Who answers while you’re on the roof?",
-   "sub": "Tonight: add a three-box form (name, suburb, the job). Or I’ll record your homepage on a phone."
+   "kicker": "Who takes the job while you’re on the roof?",
+   "sub": "Comment ROOF and I’ll send you a free 2-minute video of your homepage on a phone."
   },
   "trialReel": true
  },

@@ -73,6 +73,31 @@ Same `data` for both (see SPEC.md). Carousel: hook, before (numbered problems), 
 | `list` | `kicker`, `title`, `items: [{title, body}]` (up to 3) |
 | `cta` | `cta`: "review" (default), "redesign", or a custom `{kicker, headline, sub, label, url}` |
 
+## list-carousel
+
+"25 things to fix on your motel website" (Graham, 19 Dec 2026: "100 of x to do to your website, 10 of x to get da da da"). A numbered list an owner saves and works through. Design 2 only, 1080×1350, published as images wherever `stat-carousel` goes. Examples: `queue/examples/list-motel-website.json`, `queue/examples/list-tradie-website.json`. Code: `engine/kit/list.js`.
+
+Slides: a cover, one slide per group, the last slide. Instagram and Facebook take 10 slides, so at most 8 groups.
+
+- **Cover.** The `data.audience` chip, the count in a big coloured pill with the rest of the title beside it, and under it a wall of twelve small phones showing the websites named in `data.cover.screens` (real screens from `screens/`, never text on colour), progress dots and a "Swipe" pill. `data.cover.bg`: `ink` (default), `blue`, `paper`, `amber`.
+- **Item slides.** A progress line ("6 to 10 of 25" with a bar, one segment per slide), the group's title in the serif, then 3 to 6 numbered rows. Numbering runs on across the slides. Each row: the number, a short bold name, one plain line, and a small picture on the right.
+- **Last slide.** The blue call-to-action card of the other carousels. Left out, it is "Comment AUDIT." with `prycedigital.com/audit` in the box; `data.cta` takes a preset name (`save`, `comment`, `bio`) or an object (`kicker`, `headline`, `sub`, `label`, `url`).
+
+| Field | What it is |
+|---|---|
+| `data.audience` | The reader, in the chip: "Motel owners", "Tradies" |
+| `data.hook` | The whole title, starting with the count: "25 things to fix on your motel website". The count must equal the number of items on the slides (a layout error and a pre-post fix if not). 9 words at most |
+| `data.hookSub` | Optional line under the title |
+| `data.cover` | `{ "bg": "ink", "screens": ["wattlecreek-after", "reedmoor-after", ...] }`. Name at least 4 screens (they repeat to fill the wall); pick screens of the reader's kind of business |
+| `data.groups` | `[{ "title": "Your first screen", "items": [...] }]`. One slide each, 3 to 6 items. A title that fits one line when the slide has 5 or 6 items (about 22 characters) |
+| item | `{ "name": "Show a price", "why": "Put a nightly rate on the first screen, before any scrolling.", "visual": {...} }`. `name` 5 words at most and one line; `why` 12 words at most and two lines (three when the slide has 3 or 4 items) |
+| item `visual` | Optional. `{ "screen": "wattlecreek-after", "focus": "booking" }` shows that block of that screen in a small window; `"at": [0.5, 0.8]` aims it at a point in the block (x, y from 0 to 1) and `"zoom"` sets the scale (left out, the block's full width shows). Or `{ "icon": "phone" }`: `phone`, `price`, `calendar`, `clock`, `photo`, `pin`, `star`, `search`, `bolt`, `chat`, `check`, `tap`, `lock`, `list`, `words`, `mail`, `car`, `wrench`, `shield`, `map`, `dog`, `bed` |
+| `data.footer` | The small note at the foot of each slide ("Save this. Check yours tonight.") |
+
+Checks: a title that doesn't start with the count, a count that isn't the number of items, more than 10 slides, a slide with fewer than 3 or more than 6 items, a name or line that runs past its lines, a slide that runs into the header or footer, an unknown screen, block or icon are errors. A name over 5 words, a line over 12 words, a cover with fewer than 4 screens and a list where fewer than half the item slides show a website are warnings. `engine/prepost.py` scores the same things and also flags a statistic or dollar figure in an item. `python engine/still.py <spec> --at all` renders every slide in a few seconds.
+
+Write `alt` with one entry per slide. On the grid the cover counts as layout `list`.
+
 ## story-video
 A 9:16 video led by a spoken script. Uses the same `before` and `after` phone screens as a redesign, but the story is told in `data.beats`, one beat per spoken line:
 

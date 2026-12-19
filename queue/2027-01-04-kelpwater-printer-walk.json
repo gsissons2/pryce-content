@@ -7,30 +7,30 @@
   "instagram": "2027-01-04T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Caravan park owners: would a guest need a printer to book your powered site?\n\nSchool holidays have three weeks left. Comment DATES and I’ll send a 2-minute recording of your booking page on a phone.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
+  "instagram": "Caravan park owners: can a guest book a powered site on your website without a printer?\n\nOn a typical park website the booking form is a PDF to print, fill in and post back. A family who wanted 7 nights at $58 a night ($406) books another park instead.\n\nComment DATES and I’ll send you a free 2-minute video of your booking page on a phone, showing where a guest gets stuck.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
  },
  "hooks": [
   {
-   "text": "Caravan parks: your website wants a printer for $406.",
+   "text": "Guests must print your booking form.",
    "score": 9,
    "picked": true
   },
   {
-   "text": "Tried to book your powered site. Got a PDF.",
+   "text": "Your booking form is a PDF, so a $406 week books elsewhere.",
    "score": 8,
    "runnerUp": true
   },
   {
-   "text": "2 taps, 2 PDFs, 0 bookings.",
+   "text": "Can a guest book your powered site without a printer?",
+   "score": 8
+  },
+  {
+   "text": "Your website needs 2 taps and a printer to book a site.",
    "score": 7
   },
   {
-   "text": "Park owners: count the taps to book a site.",
-   "score": 6
-  },
-  {
-   "text": "Your booking form is a PDF. In January.",
-   "score": 6
+   "text": "A guest tried to book a site on your website and got a PDF.",
+   "score": 7
   }
  ],
  "alt": [],
@@ -38,6 +38,7 @@
   "The sum: a powered site at $58 a night for 7 nights is $406 (a typical January rate, not a claim about a real park)"
  ],
  "data": {
+  "audience": "Caravan park owners",
   "mode": "walk",
   "business": "Kelpwater Caravan Park",
   "before": {
@@ -48,12 +49,12 @@
   },
   "clock": "20:48",
   "labels": {
-   "left": "The usual website",
-   "right": "Our redesign"
+   "left": "A typical park website",
+   "right": "The same site, rebuilt"
   },
   "done": {
-   "left": "✕ Still not booked",
-   "right": "✓ Booked direct"
+   "left": "✕ Booking lost",
+   "right": "✓ Booked on your site"
   },
   "voice": {
    "oneTake": true
@@ -61,8 +62,8 @@
   "beats": [
    {
     "focus": "both",
-    "text": "A printer for $406.",
-    "vo": "[dry] Caravan parks. Your website wants a printer for four hundred and six dollars.",
+    "text": "Guests must print your booking form.",
+    "vo": "[dry] On your website, guests must print your booking form.",
     "left": [
      {
       "tap": "pdf",
@@ -72,8 +73,8 @@
    },
    {
     "focus": "left-big",
-    "text": "Two taps. Two PDFs.",
-    "vo": "[brisk] Two taps. Two PDFs. Print it and post it.",
+    "text": "The form says print and post.",
+    "vo": "[brisk] Two taps in, the form says print it and post it back.",
     "left": [
      {
       "tap": "form-pdf",
@@ -82,17 +83,24 @@
      {
       "sheet": true,
       "at": 0.55
-     },
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "So their $406 booking goes elsewhere.",
+    "vo": "[flat] So their four hundred and six dollar booking goes elsewhere.",
+    "left": [
      {
       "lost": true,
-      "at": 1.9
+      "at": 0.4
      }
     ]
    },
    {
     "focus": "right-big",
-    "text": "One tap. Booked.",
-    "vo": "[upbeat] Ours: one tap. Booked.",
+    "text": "Rebuilt, it books in one tap.",
+    "vo": "[upbeat] Rebuilt, it books in one tap.",
     "right": [
      {
       "tap": "book",
@@ -107,7 +115,7 @@
    {
     "focus": "end",
     "text": "Comment DATES.",
-    "vo": "[warm] Is yours a PDF? Comment DATES."
+    "vo": "[warm] Is your booking form a PDF? Comment DATES for a free check."
    }
   ],
   "sheets": {
@@ -124,13 +132,13 @@
    }
   },
   "lost": {
-   "title": "Still not booked",
-   "sub": "2 taps · a form to print and post"
+   "title": "Booking lost",
+   "sub": "7 nights at $58 is $406"
   },
   "cta": {
    "word": "DATES",
    "kicker": "Is your booking form a PDF?",
-   "sub": "I’ll send a 2-minute recording of your booking page on a phone, with the taps counted."
+   "sub": "Comment DATES and I’ll send you a free 2-minute video of your booking page on a phone."
   },
   "trialReel": true
  },
