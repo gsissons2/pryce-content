@@ -18,6 +18,19 @@ Graham on the queued posts: "90% are text on colour. We need more visuals. More 
 - **Show the website.** Every video shows a phone or a screen of an invented site from `screens/`. Story, race and walk videos already do. Kinetic, flash and receipt videos take `data.phone` (`{"screen": "kelpwater-before", "side": "right"}`, docs/FORMATS.md "Audience label and phone"), and without it they are text on colour and are not allowed. Pick a screen for the same kind of business as the reader, and `focus` the block the line is about. Chat and lock videos can't show a site: they count as pure text. At most 1 post in 7 may be pure text (a chat, a lock, or a stat carousel with no picture).
 - **Clarity audit, before a batch is queued.** Build the pack: `python engine/clarity.py queue/<new files> > pack.md` (it prints which number is which file on stderr, keep that to yourself). The pack is only what a viewer sees on screen in order, what the voice says and the caption. Give it, and nothing else, to a fresh reader with no context (a new Claude agent with no access to the repo), told to read as a 55-year-old motel or trade owner who has never heard of us. For each post they answer: who is this for, what is it telling me, what should I do, and give one verdict: CLEAR (got it in one read), SLOW (got it on a second read), UNCLEAR (a guess) or GIBBERISH (no idea). Anything that is not CLEAR is rewritten and audited again by another fresh reader. Put the final verdicts in the PR body.
 
+## Top of funnel posts (Graham, 19 Dec 2026)
+
+Graham on the first batch in the new style: "those ones are great, but they feel mainly MOF and BOF. I think TOF would be like website creation in general." Top of funnel comes first; the rest of the funnel is built on it later. A top of funnel post is for anyone who has a website for their business, and it is worth watching or saving even if they never hire anyone.
+
+- **Broad website topics.** What every small business website needs, signs a website looks old, the same website before and after, what to put on the first screen, how to check your own site on a phone. Not one trade's or one motel's problem, and no commission or lost-booking sums.
+- **Reader label:** `data.audience` "Business owners" (or "Small business owners"). Still the first thing on screen.
+- **Show different kinds of business.** Mix the invented screens: a café (fernleaf), a pizza restaurant (corrabelle), trades and accommodation, so nobody reads it as a motel post.
+- **No pitch.** No offer, no price, no audit or review, nothing about us, no "Comment AUDIT" and no prycedigital.com link in the caption.
+- **End on save or follow.** `data.cta: {"mode": "save", "headline": "Save this.", "sub": "Check your own website tonight."}` in scene videos, race videos and list carousels (docs/FORMATS.md). The last spoken line says the same thing.
+- **No statistics.** Useful or satisfying, not alarming: true, practical, plain. The website is on screen the whole time.
+- **Mark it:** top-level `"funnel": "top"`. The pre-post check then stops asking for a comment word. Everything else still applies: five scored hooks, plain words, Australian spelling, the clarity audit.
+- Examples (never scheduled): `queue/examples/tof-list-small-business-website.json`, `queue/examples/tof-kinetic-website-looks-old.json`.
+
 ## The run, step by step
 
 1. Clone `gsissons2/pryce-content`, create branch `week/<YYYY-MM-DD>` (the Monday the batch starts).

@@ -1,0 +1,117 @@
+{
+ "id": "example-tof-kinetic-website-looks-old",
+ "format": "scene-video",
+ "design": 2,
+ "funnel": "top",
+ "schedule": {},
+ "captions": {
+  "instagram": "Business owners: 3 signs your website looks 10 years old.\n\nPhotos that slide past on their own, prices hidden in a download, and a feed that is still loading. Then the same website, fixed.\n\nSave this and check your own website tonight. Follow for more plain website tips.\n\n#smallbusinessowner #websitetips #smallbusinesstips #webdesign",
+  "tiktok": "Business owners: 3 signs your website looks 10 years old, then the same website fixed. Save this and check yours tonight. #smallbusinessowner #websitetips #webdesign",
+  "youtube": {
+   "title": "3 signs your website looks 10 years old",
+   "description": "Business owners: photos that slide past on their own, prices hidden in a download, and a feed that is still loading. Then the same website, fixed.\n\nSave this and check your own website tonight.\n\n#smallbusinessowner #websitetips #webdesign"
+  }
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "3 signs your website looks old.",
+   "structure": "1 promise and proof",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Same café, two websites. Which would you order from?",
+   "structure": "2 motion toward the payoff",
+   "score": 7,
+   "runnerUp": true
+  },
+  {
+   "text": "Stop making people download your prices.",
+   "structure": "4 command",
+   "score": 6
+  },
+  {
+   "text": "Your website can say you are open.",
+   "structure": "5 capability",
+   "score": 5
+  },
+  {
+   "text": "This makes an old website look new.",
+   "structure": "6 outcome",
+   "score": 5
+  }
+ ],
+ "data": {
+  "scene": "kinetic",
+  "audience": "Business owners",
+  "voice": {
+   "oneTake": true
+  },
+  "phone": {
+   "screen": "fernleaf-before",
+   "side": "right"
+  },
+  "beats": [
+   {
+    "text": "3 signs your website looks *old*.",
+    "vo": "[firm] Three signs your website looks ten years old."
+   },
+   {
+    "tag": "Sign 1",
+    "text": "Photos that *slide* past.",
+    "vo": "One. Photos that slide past on their own.",
+    "phone": {
+     "focus": "slider"
+    }
+   },
+   {
+    "tag": "Sign 2",
+    "text": "Prices in a *download*.",
+    "vo": "Two. Prices hidden in a download.",
+    "phone": {
+     "focus": "menu-pdf"
+    }
+   },
+   {
+    "tag": "Sign 3",
+    "text": "A feed still *loading*.",
+    "vo": "Three. A feed that is still loading.",
+    "phone": {
+     "focus": "instagram"
+    }
+   },
+   {
+    "tag": "Fixed",
+    "bg": "blue",
+    "text": "The same website, *fixed*.",
+    "vo": "[upbeat] Here is the same website, fixed.",
+    "phone": {
+     "screen": "fernleaf-after",
+     "focus": "open-now"
+    }
+   },
+   {
+    "bg": "ink",
+    "text": "Now it shows the *prices*.",
+    "vo": "Now it says open, and shows the prices.",
+    "phone": {
+     "screen": "fernleaf-after",
+     "focus": "menu"
+    }
+   },
+   {
+    "text": "",
+    "vo": "[warm] Save this, and check yours tonight."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this.",
+   "sub": "Check your own website tonight."
+  }
+ },
+ "published": {},
+ "instagramGrid": false
+}
