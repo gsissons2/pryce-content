@@ -1,0 +1,160 @@
+{
+ "id": "2026-12-29-parks-steps-to-a-price-walk",
+ "format": "race-video",
+ "account": "parks",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "price-on-the-page",
+  "hookShape": "number"
+ },
+ "schedule": {
+  "facebook": "2026-12-29T12:00:00+11:00",
+  "youtube": "2026-12-29T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Park owners: how many steps before a guest sees your price?\n\nOn a typical park website the dates go in first, then a search, then a cabin type, and there is still no price. On the fixed website the price shows first and one step books it.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
+  "youtube": {
+   "title": "Park owners: how many steps before a guest sees your price?",
+   "description": "Park owners: how many steps before a guest sees your price?\n\nOn a typical park website the dates go in first, then a search, then a cabin type, and there is still no price. On the fixed website the price shows first and one step books it.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes."
+  }
+ },
+ "hooks": [
+  {
+   "text": "How many steps before a guest sees your price?",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "3 steps in, your park website still shows no price.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Count the steps to a price on your own website.",
+   "score": 8
+  },
+  {
+   "text": "Stop asking for dates before you show a price.",
+   "score": 7
+  },
+  {
+   "text": "A park website that shows the price first",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "mode": "walk",
+  "audience": "Caravan park owners",
+  "business": "Marramlea Holiday Park",
+  "before": {
+   "screen": "screens/marramlea-before.json"
+  },
+  "after": {
+   "screen": "screens/marramlea-after.json"
+  },
+  "clock": "19:30",
+  "labels": {
+   "left": "The usual park website",
+   "right": "The same website, fixed"
+  },
+  "done": {
+   "left": "✕ Booked another park",
+   "right": "✓ Booked with you"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "How many steps before your price?",
+    "vo": "[curious] Park owners: how many steps before a guest sees your price?",
+    "left": [
+     {
+      "type": [
+       "Sat 23 Jan",
+       "Tue 26 Jan"
+      ],
+      "into": "engine",
+      "at": 0.9,
+      "cps": 12
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "The dates go in first.",
+    "vo": "[brisk] Here the dates go in first, then a search.",
+    "left": [
+     {
+      "tap": "engine-button",
+      "at": 0.4
+     },
+     {
+      "sheet": true,
+      "at": 0.65
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "3 steps in. Still no price.",
+    "vo": "[dry] Three steps in, and still no price.",
+    "left": [
+     {
+      "lost": true,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "The price shows first.",
+    "vo": "[upbeat] On the fixed website, the price shows first. One step books it.",
+    "right": [
+     {
+      "tap": "book",
+      "at": 0.6
+     },
+     {
+      "sheet": true,
+      "at": 0.85
+     }
+    ]
+   },
+   {
+    "focus": "end",
+    "text": "Save this.",
+    "vo": "[warm] Save this, and count the steps on yours tonight."
+   }
+  ],
+  "sheets": {
+   "left": {
+    "kind": "web",
+    "title": "Step 2 of 6: Choose a type",
+    "sub": "Rates are displayed once you have selected a site or cabin type.",
+    "button": "CONTINUE"
+   },
+   "right": {
+    "kind": "booked",
+    "title": "Booking confirmed",
+    "sub": "Cabin, sleeps 4 · Sat 23 to Tue 26 Jan · $540, booked with you"
+   }
+  },
+  "lost": {
+   "title": "Booked another park",
+   "sub": "3 steps · still no price"
+  },
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this.",
+   "sub": "Count the steps to a price on your own website."
+  },
+  "counterLabel": "steps"
+ },
+ "published": {}
+}

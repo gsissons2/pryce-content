@@ -1,0 +1,122 @@
+{
+ "id": "2026-12-25-motels-open-faster-how-to",
+ "format": "stat-carousel",
+ "account": "motels",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "website-speed",
+  "hookShape": "list"
+ },
+ "schedule": {
+  "facebook": "2026-12-25T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Motel owners: how to make your website open faster on phones. Three fixes you can do without a new website.\n\n1. Make your photos smaller. Photos straight off a camera are huge.\n2. Use one photo, not a slideshow.\n3. Switch off what nobody uses, like old chat boxes.\n\nThen time it: wifi off, open your website, count the seconds until you can see your rooms. Over 4 seconds is slow.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
+ },
+ "hooks": [
+  {
+   "text": "How to make your website open faster on phones.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "3 fixes for a slow motel website, no new website needed.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Count the seconds until your website shows your rooms.",
+   "score": 7
+  },
+  {
+   "text": "Stop loading five photos when one will do.",
+   "score": 6
+  },
+  {
+   "text": "Your website can open before the guest gives up.",
+   "score": 6
+  }
+ ],
+ "alt": [
+  "For motel owners. A slow website loses guests. How to make your website open faster on phones: 3 fixes you can do without a new website.",
+  "Three fixes. 1, make your photos smaller: photos straight off a camera are huge, so ask your website person to shrink them. 2, use one photo, not a slideshow: one good photo opens faster than five that slide past. 3, switch off what nobody uses: old chat boxes and extras have to open before your page does.",
+  "Time it tonight. Use your phone with the wifi turned off. Open your website and count the seconds until you can see your rooms. Over 4 seconds is slow.",
+  "Try it tonight. Save this. Time your own website tonight. Follow Motel Website Fixes for one website fix a day."
+ ],
+ "sources": [
+  "Pryce Digital Lighthouse study 2026, 12,621 Australian small-business sites (prycedigital.com/research)",
+  "The 4-second line: 4 seconds is Google’s line between ‘needs improvement’ and ‘poor’ for how fast the main part of a page shows"
+ ],
+ "movedFrom": "2026-12-22-how-to-load-faster",
+ "data": {
+  "audience": "Motel owners",
+  "hook": "How to make your website open faster on phones.",
+  "footer": "Save this. Time your website tonight.",
+  "coverKicker": "A slow website loses guests",
+  "coverStat": {
+   "value": "3",
+   "label": "fixes you can do without a new website."
+  },
+  "cover": {
+   "layout": "number",
+   "bg": "blue"
+  },
+  "slides": [
+   {
+    "type": "list",
+    "kicker": "How to open faster",
+    "title": "Three fixes.",
+    "size": 84,
+    "items": [
+     {
+      "title": "Make your photos smaller",
+      "body": "Photos straight off a camera are huge. Ask your website person to shrink them."
+     },
+     {
+      "title": "Use one photo, not a slideshow",
+      "body": "One good photo opens faster than five that slide past."
+     },
+     {
+      "title": "Switch off what nobody uses",
+      "body": "Old chat boxes and extras have to open before your page does."
+     }
+    ],
+    "foot": "No new website needed"
+   },
+   {
+    "type": "list",
+    "kicker": "Then time it",
+    "title": "Time it tonight.",
+    "size": 84,
+    "items": [
+     {
+      "title": "Use your phone",
+      "body": "Turn the wifi off first. That’s how guests on the road see it."
+     },
+     {
+      "title": "Open your website",
+      "body": "Count the seconds until you can see your rooms."
+     },
+     {
+      "title": "Over 4 seconds?",
+      "body": "It’s slow. Start with fix 1."
+     }
+    ],
+    "foot": "Takes a minute"
+   },
+   {
+    "type": "cta",
+    "cta": {
+     "dm": true,
+     "rec": false,
+     "kicker": "Try it tonight",
+     "headline": "Save this. Time your own website tonight.",
+     "sub": "Follow Motel Website Fixes for one website fix a day."
+    }
+   }
+  ]
+ },
+ "published": {}
+}

@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-26-motels-39-of-48-no-price",
+ "format": "scene-video",
+ "account": "motels",
+ "funnel": "middle",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "price-on-first-screen",
+  "hookShape": "number"
+ },
+ "schedule": {
+  "facebook": "2026-12-26T12:00:00+11:00",
+  "youtube": "2026-12-26T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Motel owners: is there a price on your website? We opened 48 independent accommodation websites in Gippsland, motels and parks. 39 showed no price.\n\nSchool holiday guests compare prices before they book. Tonight, hand a mate your phone with your website open and ask them to find your price.\n\nFree website check: prycedigital.com/audit\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
+  "youtube": {
+   "title": "Motel owners: 39 of 48 accommodation websites showed no price",
+   "description": "Motel owners: is there a price on your website? We opened 48 independent accommodation websites in Gippsland, motels and parks. 39 showed no price.\n\nSchool holiday guests compare prices before they book. Tonight, hand a mate your phone with your website open and ask them to find your price.\n\nFree website check: prycedigital.com/audit"
+  }
+ },
+ "hooks": [
+  {
+   "text": "39 of 48 accommodation websites showed no price.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Can a mate find the price on your website?",
+   "score": 7,
+   "runnerUp": true
+  },
+  {
+   "text": "Guests compare prices. 39 of 48 websites showed none.",
+   "score": 7
+  },
+  {
+   "text": "Your website can show a price before they scroll.",
+   "score": 6
+  },
+  {
+   "text": "Stop hiding your nightly price behind an ‘Enquire’ button.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "sources": [
+  "Pryce Digital check of independent Gippsland accommodation homepages listed on the regional tourism board’s site, each opened once on 9 Dec 2026, chains left out (assets/proof/scan-gippsland/result.json): 39 of 48 homepages showed no price (n_all, all_no_price)"
+ ],
+ "movedFrom": "2026-12-23-39-of-48-no-price",
+ "data": {
+  "audience": "Motel owners",
+  "phone": {
+   "screen": "thornquill-before",
+   "side": "right"
+  },
+  "scene": "kinetic",
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "big": "39",
+    "tag": "Accommodation websites, checked 9 December",
+    "bg": "ink",
+    "text": "of 48 websites showed no *price*.",
+    "vo": "[firm] Motel owners: is there a price on your website? Thirty-nine of forty-eight accommodation websites showed no price."
+   },
+   {
+    "bg": "amber",
+    "text": "Guests compare *prices* before they book.",
+    "vo": "[dry] School holiday guests compare prices before they book."
+   },
+   {
+    "bg": "blue",
+    "tag": "Do this tonight",
+    "text": "Hand a mate your *phone*.",
+    "vo": "[brisk] Tonight, hand a mate your phone with your website open."
+   },
+   {
+    "bg": "paper",
+    "text": "Can they find your *price*?",
+    "phone": {
+     "screen": "thornquill-after",
+     "focus": "rooms"
+    },
+    "vo": "[curious] Can they find your price?"
+   },
+   {
+    "text": "",
+    "vo": "[warm] No? Get a free website check at pryce digital dot com, slash audit."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Free website check",
+   "headline": "prycedigital.com/audit",
+   "sub": "It tells you what to fix first, in plain English."
+  }
+ },
+ "published": {}
+}

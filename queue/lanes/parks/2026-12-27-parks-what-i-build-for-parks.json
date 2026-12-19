@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-27-parks-what-i-build-for-parks",
+ "format": "scene-video",
+ "account": "parks",
+ "funnel": "bottom",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "what-pryce-builds",
+  "hookShape": "list"
+ },
+ "schedule": {
+  "facebook": "2026-12-27T18:00:00+11:00",
+  "youtube": "2026-12-27T18:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Cabin park owners: Pryce Digital is a one-person web design studio in Melbourne that builds websites for parks, cabins and B&Bs.\n\nEvery first screen gets three things: the answer guests ask for most, the price for their dates, and one button that books it, day or night.\n\nTo start, get a free website check. I open your website on a phone and tell you what to fix first, in plain English.\n\nFree website check: prycedigital.com/audit\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
+  "youtube": {
+   "title": "Cabin park owners: what Pryce Digital builds for parks",
+   "description": "Cabin park owners: Pryce Digital is a one-person web design studio in Melbourne that builds websites for parks, cabins and B&Bs.\n\nEvery first screen gets three things: the answer guests ask for most, the price for their dates, and one button that books it, day or night.\n\nTo start, get a free website check. I open your website on a phone and tell you what to fix first, in plain English.\n\nFree website check: prycedigital.com/audit"
+  }
+ },
+ "hooks": [
+  {
+   "text": "What I build for parks.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "3 things on the first screen of every park website I build",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "What does a rebuilt park website start with?",
+   "score": 7
+  },
+  {
+   "text": "Stop paying for a website that sends guests to a form.",
+   "score": 6
+  },
+  {
+   "text": "A park website that takes the booking itself",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "scene": "kinetic",
+  "audience": "Cabin park owners",
+  "voice": {
+   "oneTake": true
+  },
+  "phone": {
+   "screen": "tidewhistle-after",
+   "side": "right"
+  },
+  "beats": [
+   {
+    "text": "What I build for *parks*.",
+    "vo": "[direct] Cabin park owners: Pryce Digital builds park websites. Here is what I build for parks."
+   },
+   {
+    "tag": "1",
+    "text": "The answer guests *ask* for.",
+    "vo": "One. The answer guests ask for most.",
+    "phone": {
+     "focus": "dogs"
+    }
+   },
+   {
+    "tag": "2",
+    "bg": "blue",
+    "text": "The price for their *dates*.",
+    "vo": "Two. The price for their dates.",
+    "phone": {
+     "focus": "booking"
+    }
+   },
+   {
+    "tag": "3",
+    "bg": "ink",
+    "text": "One button that *books* it.",
+    "vo": "Three. One button that books it, day or night.",
+    "phone": {
+     "focus": "booking"
+    }
+   },
+   {
+    "text": "",
+    "vo": "[warm] Start with a free website check: pryce digital dot com, slash audit."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "To start: a free website check",
+   "headline": "prycedigital.com/audit",
+   "sub": "I open your website on a phone and tell you what to fix first."
+  }
+ },
+ "published": {}
+}

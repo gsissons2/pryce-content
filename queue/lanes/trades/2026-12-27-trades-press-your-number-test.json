@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-27-trades-press-your-number-test",
+ "format": "scene-video",
+ "account": "trades",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "call-button-up-top",
+  "hookShape": "test-yourself"
+ },
+ "schedule": {
+  "facebook": "2026-12-27T18:00:00+11:00",
+  "youtube": "2026-12-27T18:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Plumbers: a three second test. On your own website, press your phone number.\n\nOne press should start a call to you. If nothing happens, the customer rings another plumber. The fix is to make your number a Call button at the top of the page.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
+  "youtube": {
+   "title": "Plumbers: press the phone number on your own website",
+   "description": "Plumbers: a three second test. On your own website, press your phone number.\n\nOne press should start a call to you. If nothing happens, the customer rings another plumber. The fix is to make your number a Call button at the top of the page.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes."
+  }
+ },
+ "hooks": [
+  {
+   "text": "Press the phone number on your own website. Does it call you?",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "If your phone number can’t be pressed, customers ring another plumber.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "A 3-second test for your website: press your phone number.",
+   "score": 8
+  },
+  {
+   "text": "A customer with a burst pipe needs to call you in one press.",
+   "score": 7
+  },
+  {
+   "text": "Make the phone number on your website a Call button.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "movedFrom": "2026-12-29-kinetic-plumber-number",
+ "data": {
+  "scene": "kinetic",
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "tag": "A 3-second test for your website",
+    "text": "Press your own *phone* number.",
+    "vo": "[firm] A three second test. On your website, press your own phone number."
+   },
+   {
+    "text": "One press should *call* you.",
+    "vo": "[brisk] One press should start a call to you."
+   },
+   {
+    "bg": "amber",
+    "text": "Nothing happens? Customers ring *another* plumber.",
+    "vo": "[dry] If nothing happens, customers ring another plumber."
+   },
+   {
+    "tag": "The fix",
+    "bg": "blue",
+    "text": "Make your number a *Call* button.",
+    "vo": "[upbeat] The fix: make your number a Call button at the top.",
+    "phone": {
+     "screen": "southgate-after",
+     "focus": "call"
+    }
+   },
+   {
+    "text": "",
+    "vo": "[warm] Save this, and press your own number tonight."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this.",
+   "sub": "Press the phone number on your own website tonight."
+  },
+  "audience": "Plumbers",
+  "phone": {
+   "screen": "southgate-before",
+   "side": "right",
+   "focus": "header"
+  }
+ },
+ "published": {}
+}

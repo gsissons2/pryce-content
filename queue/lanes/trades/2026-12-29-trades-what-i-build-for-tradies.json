@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-29-trades-what-i-build-for-tradies",
+ "format": "scene-video",
+ "account": "trades",
+ "funnel": "bottom",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "what-pryce-builds",
+  "hookShape": "list"
+ },
+ "schedule": {
+  "facebook": "2026-12-29T12:00:00+11:00",
+  "youtube": "2026-12-29T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Tradies: Pryce Digital is a one-person web design studio in Melbourne that builds websites for plumbers, electricians, roofers and builders.\n\nEvery first screen gets three things: what you fix and where, a call button that rings you, and photos of your own jobs.\n\nTo start, get a free website check. I open your website on a phone and tell you what to fix first, in plain English.\n\nFree website check: prycedigital.com/audit\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
+  "youtube": {
+   "title": "Tradies: what Pryce Digital builds for tradies",
+   "description": "Tradies: Pryce Digital is a one-person web design studio in Melbourne that builds websites for plumbers, electricians, roofers and builders.\n\nEvery first screen gets three things: what you fix and where, a call button that rings you, and photos of your own jobs.\n\nTo start, get a free website check. I open your website on a phone and tell you what to fix first, in plain English.\n\nFree website check: prycedigital.com/audit"
+  }
+ },
+ "hooks": [
+  {
+   "text": "What I build for tradies.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "3 things on the first screen of every tradie website I build",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "What does a rebuilt tradie website start with?",
+   "score": 7
+  },
+  {
+   "text": "Stop paying for a website with a bought photo on it.",
+   "score": 6
+  },
+  {
+   "text": "A tradie website built to make the phone ring",
+   "score": 7
+  }
+ ],
+ "alt": [],
+ "data": {
+  "scene": "kinetic",
+  "audience": "Tradies",
+  "voice": {
+   "oneTake": true
+  },
+  "phone": {
+   "screen": "southgate-after",
+   "side": "right"
+  },
+  "beats": [
+   {
+    "text": "What I build for *tradies*.",
+    "vo": "[direct] Tradies: Pryce Digital builds tradie websites. Here is what I build for tradies."
+   },
+   {
+    "tag": "1",
+    "text": "What you fix, and *where*.",
+    "vo": "One. What you fix, and where.",
+    "phone": {
+     "focus": "hero"
+    }
+   },
+   {
+    "tag": "2",
+    "bg": "blue",
+    "text": "A call button that *rings* you.",
+    "vo": "Two. A call button that rings you.",
+    "phone": {
+     "focus": "call"
+    }
+   },
+   {
+    "tag": "3",
+    "bg": "ink",
+    "text": "Photos of your own *jobs*.",
+    "vo": "Three. Photos of your own jobs.",
+    "phone": {
+     "focus": "job-photos"
+    }
+   },
+   {
+    "text": "",
+    "vo": "[warm] Start with a free website check: pryce digital dot com, slash audit."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "To start: a free website check",
+   "headline": "prycedigital.com/audit",
+   "sub": "I open your website on a phone and tell you what to fix first."
+  }
+ },
+ "published": {}
+}

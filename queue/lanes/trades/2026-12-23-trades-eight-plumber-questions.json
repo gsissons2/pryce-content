@@ -1,0 +1,153 @@
+{
+ "id": "2026-12-23-trades-eight-plumber-questions",
+ "format": "list-carousel",
+ "account": "trades",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "answer-customer-questions",
+  "hookShape": "question"
+ },
+ "schedule": {
+  "facebook": "2026-12-23T18:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Plumbers: 8 questions before they ring a plumber. Your website can answer all of them before they pick up the phone.\n\nBefore they ring: do you come to me?, are you open now?, can you fix this?, are you licensed?.\n\nBefore they choose you: what will it cost?, how fast can you come?, can I see your work?, how do I reach you?.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner"
+ },
+ "hooks": [
+  {
+   "text": "8 questions before they ring a plumber",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "A customer with no hot water asks 8 things.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Does your website say if you come to their suburb?",
+   "score": 7
+  },
+  {
+   "text": "Stop making customers ring to ask if you are open.",
+   "score": 7
+  },
+  {
+   "text": "Answer 8 questions and the phone rings with jobs.",
+   "score": 6
+  }
+ ],
+ "alt": [
+  "For plumbers. 8 questions before they ring a plumber. Small phones show example websites for two plumbers.",
+  "Before they ring. 1, Do you come to me?: Name the suburbs you work in. 2, Are you open now?: Say today’s hours, and after hours. 3, Can you fix this?: List the jobs you do in plain words. 4, Are you licensed?: Put your licence near the top.",
+  "Before they choose you. 5, What will it cost?: A fixed price, or a call-out fee, said plainly. 6, How fast can you come?: Say it in minutes or hours, if you can. 7, Can I see your work?: Use photos of your own jobs. 8, How do I reach you?: One button that rings your phone.",
+  "Save this. Answer them on your website. Follow for more plain tradie website fixes."
+ ],
+ "data": {
+  "audience": "Plumbers",
+  "hook": "8 questions before they ring a plumber",
+  "footer": "Save this. Answer them on your website.",
+  "cover": {
+   "bg": "blue",
+   "screens": [
+    "southgate-after",
+    "varrowdale-after",
+    "southgate-before",
+    "varrowdale-before"
+   ]
+  },
+  "groups": [
+   {
+    "title": "Before they ring",
+    "items": [
+     {
+      "name": "Do you come to me?",
+      "why": "Name the suburbs you work in.",
+      "visual": {
+       "screen": "southgate-after",
+       "focus": "hero",
+       "at": [
+        0.5,
+        0.75
+       ]
+      }
+     },
+     {
+      "name": "Are you open now?",
+      "why": "Say today’s hours, and after hours.",
+      "visual": {
+       "screen": "varrowdale-after",
+       "focus": "open"
+      }
+     },
+     {
+      "name": "Can you fix this?",
+      "why": "List the jobs you do in plain words.",
+      "visual": {
+       "screen": "varrowdale-after",
+       "focus": "headline"
+      }
+     },
+     {
+      "name": "Are you licensed?",
+      "why": "Put your licence near the top.",
+      "visual": {
+       "screen": "southgate-after",
+       "focus": "header"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Before they choose you",
+    "items": [
+     {
+      "name": "What will it cost?",
+      "why": "A fixed price, or a call-out fee, said plainly.",
+      "visual": {
+       "screen": "southgate-after",
+       "focus": "quote-form",
+       "at": [
+        0.5,
+        0.2
+       ]
+      }
+     },
+     {
+      "name": "How fast can you come?",
+      "why": "Say it in minutes or hours, if you can.",
+      "visual": {
+       "screen": "southgate-after",
+       "focus": "available"
+      }
+     },
+     {
+      "name": "Can I see your work?",
+      "why": "Use photos of your own jobs.",
+      "visual": {
+       "screen": "southgate-after",
+       "focus": "job-photos"
+      }
+     },
+     {
+      "name": "How do I reach you?",
+      "why": "One button that rings your phone.",
+      "visual": {
+       "screen": "varrowdale-after",
+       "focus": "call"
+      }
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this. Answer them on your website.",
+   "sub": "Follow for more plain tradie website fixes."
+  }
+ },
+ "published": {}
+}

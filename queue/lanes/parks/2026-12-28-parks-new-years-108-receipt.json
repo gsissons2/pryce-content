@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-28-parks-new-years-108-receipt",
+ "format": "scene-video",
+ "account": "parks",
+ "funnel": "middle",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "commission-sum",
+  "hookShape": "number"
+ },
+ "schedule": {
+  "facebook": "2026-12-28T18:00:00+11:00",
+  "youtube": "2026-12-28T18:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Cottage owners: is your website losing New Year's bookings?\n\nOn a $720 New Year's stay, Booking.com keeps about 15%, which is $108. You bank $612. Booked on your own website, you keep the $108 (less card fees).\n\nFree website check: prycedigital.com/audit\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
+  "youtube": {
+   "title": "Cottage owners: Booking.com kept $108 of this New Year's stay",
+   "description": "Cottage owners: is your website losing New Year's bookings?\n\nOn a $720 New Year's stay, Booking.com keeps about 15%, which is $108. You bank $612. Booked on your own website, you keep the $108 (less card fees).\n\nFree website check: prycedigital.com/audit"
+  }
+ },
+ "hooks": [
+  {
+   "text": "Booking.com kept $108 of this New Year’s booking.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "You bank $612 of a $720 New Year’s booking.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "When guests book on your own website, you keep all $720.",
+   "score": 7
+  },
+  {
+   "text": "One Book button decides who keeps $108.",
+   "score": 7
+  },
+  {
+   "text": "Stop paying Booking.com $108 for New Year’s.",
+   "score": 7
+  }
+ ],
+ "alt": [],
+ "sources": [
+  "Commission rate: Booking.com says its standard commission is ‘at the global average of around 15 per cent’; operators report 12 to 15 per cent (ABC News, 30 May 2026, abc.net.au/news/2026-05-30/booking-com-price-parity-clauses/106727746)",
+  "The sum: 3 nights at $240 is $720; 15% of $720 is $108, leaving $612 (a typical rate, not a claim about a real cottage)",
+  "Card fees apply to direct bookings and are not included"
+ ],
+ "movedFrom": "2026-12-22-new-years-108-receipt",
+ "data": {
+  "audience": "Cottage owners",
+  "phone": {
+   "screen": "tanglefern-before",
+   "side": "right"
+  },
+  "scene": "receipt",
+  "voice": {
+   "oneTake": true
+  },
+  "receipt": {
+   "title": "Booking statement",
+   "sub": "Garden cottage · Wed 30 Dec to Sat 2 Jan"
+  },
+  "beats": [
+   {
+    "text": "Booking.com kept $108 here.",
+    "vo": "[dry] Cottage owners: is your website losing New Year's bookings? Booking.com kept a hundred and eight dollars here.",
+    "lines": [
+     {
+      "head": "BOOKED ON BOOKING.COM"
+     },
+     {
+      "l": "3 nights x $240",
+      "r": "$720.00"
+     },
+     {
+      "l": "Booking.com fee, 15%",
+      "r": "-$108.00",
+      "red": true
+     }
+    ]
+   },
+   {
+    "text": "You bank $612, not $720.",
+    "vo": "[flat] You bank six hundred and twelve dollars, not seven hundred and twenty.",
+    "lines": [
+     {
+      "rule": true
+     },
+     {
+      "l": "You bank",
+      "r": "$612.00",
+      "big": true
+     }
+    ]
+   },
+   {
+    "text": "On your website, you keep $108.",
+    "phone": {
+     "screen": "tanglefern-after",
+     "focus": "booking"
+    },
+    "vo": "[upbeat] Booked on your own website, you keep the hundred and eight dollars.",
+    "lines": [
+     {
+      "rule": true
+     },
+     {
+      "l": "Booked on your website",
+      "r": "+$108.00",
+      "big": true
+     }
+    ]
+   },
+   {
+    "text": "",
+    "vo": "[warm] Free website check: pryce digital dot com, slash audit."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Free website check",
+   "headline": "prycedigital.com/audit",
+   "sub": "It tells you what to fix first, in plain English."
+  }
+ },
+ "published": {}
+}

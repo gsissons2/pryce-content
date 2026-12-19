@@ -1,0 +1,92 @@
+{
+ "id": "2026-12-22-trades-one-line-before-break",
+ "format": "scene-video",
+ "account": "trades",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "holiday-hours",
+  "hookShape": "number"
+ },
+ "schedule": {
+  "facebook": "2026-12-22T18:00:00+11:00",
+  "youtube": "2026-12-22T18:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Tradies: add one line to your website before you knock off for Christmas.\n\nWrite the day you are back at work. If you are taking emergency call-outs over the break, add your phone number too. It takes two minutes and saves a customer guessing.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
+  "youtube": {
+   "title": "Tradies: add 1 line to your website before you knock off",
+   "description": "Tradies: add one line to your website before you knock off for Christmas.\n\nWrite the day you are back at work. If you are taking emergency call-outs over the break, add your phone number too. It takes two minutes and saves a customer guessing.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes."
+  }
+ },
+ "hooks": [
+  {
+   "text": "Add 1 line to your website before you knock off.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Your website says ‘call now’, but you’re away until 11 January.",
+   "score": 7,
+   "runnerUp": true
+  },
+  {
+   "text": "Does your website say when you’re back at work?",
+   "score": 7
+  },
+  {
+   "text": "Your website can take call-outs while you’re off.",
+   "score": 6
+  },
+  {
+   "text": "Stop letting Christmas callers ring out.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "movedFrom": "2026-12-24-tradies-one-line-before-break",
+ "data": {
+  "audience": "Tradies",
+  "phone": {
+   "screen": "coppervane-before",
+   "side": "right",
+   "focus": "header"
+  },
+  "scene": "kinetic",
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "tag": "Before you knock off for Christmas",
+    "bg": "ink",
+    "text": "Add 1 *line* to your website.",
+    "vo": "[firm] Tradies: add one line to your website before Christmas."
+   },
+   {
+    "bg": "amber",
+    "tag": "Ask your website person to put this at the top",
+    "text": "‘Back at work *Monday* 11 January.’",
+    "vo": "[dry] Write: back at work Monday the eleventh of January."
+   },
+   {
+    "bg": "blue",
+    "tag": "Taking emergency call-outs?",
+    "text": "Add your phone *number* too.",
+    "vo": "[brisk] Taking emergency call-outs? Add your phone number too."
+   },
+   {
+    "text": "",
+    "vo": "[warm] Save this, and add the line tonight."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this.",
+   "sub": "Add the line to your own website tonight."
+  }
+ },
+ "published": {}
+}

@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-25-parks-which-cottage-website",
+ "format": "scene-video",
+ "account": "parks",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "first-screen-words",
+  "hookShape": "which-would-you-pick"
+ },
+ "schedule": {
+  "facebook": "2026-12-25T18:00:00+11:00",
+  "youtube": "2026-12-25T18:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Cottage owners: same cottages, two websites. Which would you book?\n\nWebsite one says 'welcome to luxury cottage accommodation'. Website two says three rainforest cottages, each for two, from $260 a night. The second one answers what a guest asks first.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
+  "youtube": {
+   "title": "Cottage owners: same cottages, two websites. Which would you book?",
+   "description": "Cottage owners: same cottages, two websites. Which would you book?\n\nWebsite one says 'welcome to luxury cottage accommodation'. Website two says three rainforest cottages, each for two, from $260 a night. The second one answers what a guest asks first.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes."
+  }
+ },
+ "hooks": [
+  {
+   "text": "Same cottages, two websites. Which would you book?",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "‘Luxury cottage accommodation’ could be anywhere.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Does your first line say how many cottages and how much?",
+   "score": 7
+  },
+  {
+   "text": "Stop opening your website with ‘Welcome to’.",
+   "score": 7
+  },
+  {
+   "text": "One first line: what it is, who it is for, the price.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "scene": "kinetic",
+  "audience": "Cottage owners",
+  "voice": {
+   "oneTake": true
+  },
+  "phone": {
+   "screen": "tanglefern-before",
+   "side": "right"
+  },
+  "beats": [
+   {
+    "text": "Which would you *book*?",
+    "vo": "[curious] Cottage owners: same cottages, two websites. Which would you book?"
+   },
+   {
+    "tag": "Website one",
+    "text": "‘Luxury cottage *accommodation*.’",
+    "vo": "[flat] Website one says: welcome to luxury cottage accommodation.",
+    "phone": {
+     "focus": "welcome"
+    }
+   },
+   {
+    "tag": "Website two",
+    "bg": "blue",
+    "text": "Three cottages, from *$260* a night.",
+    "vo": "[upbeat] Website two says: three rainforest cottages, from two hundred and sixty a night.",
+    "phone": {
+     "screen": "tanglefern-after",
+     "focus": "answer"
+    }
+   },
+   {
+    "bg": "ink",
+    "text": "It answers what a guest *asks*.",
+    "vo": "It answers what a guest asks first.",
+    "phone": {
+     "screen": "tanglefern-after",
+     "focus": "answer"
+    }
+   },
+   {
+    "text": "",
+    "vo": "[warm] Save this, and read your own first line tonight."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this.",
+   "sub": "Read the first line of your own website tonight."
+  }
+ },
+ "published": {}
+}

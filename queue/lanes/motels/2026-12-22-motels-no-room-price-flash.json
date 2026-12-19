@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-22-motels-no-room-price-flash",
+ "format": "scene-video",
+ "account": "motels",
+ "funnel": "middle",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "price-on-first-screen",
+  "hookShape": "number"
+ },
+ "schedule": {
+  "facebook": "2026-12-22T18:00:00+11:00",
+  "youtube": "2026-12-22T18:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Motel owners: we opened 15 independent motel websites in Gippsland. 13 showed no room price at all.\n\nA guest who can't see a price goes back to Google and books the motel that shows one. Put one nightly price on your first screen.\n\nFree website check: prycedigital.com/audit\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
+  "youtube": {
+   "title": "Motel owners: 13 of 15 motel websites showed no room price",
+   "description": "Motel owners: we opened 15 independent motel websites in Gippsland. 13 showed no room price at all.\n\nA guest who can't see a price goes back to Google and books the motel that shows one. Put one nightly price on your first screen.\n\nFree website check: prycedigital.com/audit"
+  }
+ },
+ "hooks": [
+  {
+   "text": "No price on your website? Guests book elsewhere.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "13 of the 15 motel websites we opened showed no room price.",
+   "score": 8
+  },
+  {
+   "text": "Can a guest see your room price without tapping?",
+   "score": 7
+  },
+  {
+   "text": "A guest who can’t see your price books somewhere else.",
+   "score": 7
+  },
+  {
+   "text": "Does your motel’s website show what a room costs?",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "sources": [
+  "Pryce Digital check of independent Gippsland accommodation homepages listed on the regional tourism board’s site, each opened once on 9 Dec 2026: 13 of 15 motel homepages showed no price, 87% (assets/proof/scan-gippsland/result.json: motels_no_price, n_motels, motels_no_price_pct)"
+ ],
+ "movedFrom": "2026-12-28-flash-motel-price",
+ "data": {
+  "scene": "flash",
+  "tone": "problem",
+  "bg": "ink",
+  "secs": 7,
+  "flash": {
+   "kicker": "We opened 15 motel websites",
+   "hook": "No price on your website? Guests book elsewhere.",
+   "value": "13",
+   "share": 87,
+   "line": "of the 15 motel websites we opened showed no room price. Check yours tonight.",
+   "source": "Pryce Digital check of 15 independent Gippsland motel websites, 9 Dec 2026. 13 showed no price."
+  },
+  "vo": "[dry] Thirteen of the fifteen motel websites we opened showed no room price at all.",
+  "audience": "Motel owners",
+  "phone": {
+   "screen": "wattlecreek-before",
+   "side": "right",
+   "focus": "engine"
+  }
+ },
+ "published": {}
+}

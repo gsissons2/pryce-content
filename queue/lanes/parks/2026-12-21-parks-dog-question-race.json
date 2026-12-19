@@ -1,0 +1,153 @@
+{
+ "id": "2026-12-21-parks-dog-question-race",
+ "format": "race-video",
+ "account": "parks",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "answer-the-dog-question",
+  "hookShape": "which-would-you-pick"
+ },
+ "schedule": {
+  "facebook": "2026-12-21T12:00:00+11:00",
+  "youtube": "2026-12-21T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Park owners: what does your website say about dogs?\n\nTwo websites for the same cabin park, at nine at night. One says phone the office, nine to five. The other says dogs welcome and takes the booking.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
+  "youtube": {
+   "title": "Park owners: is your website silent on dogs?",
+   "description": "Park owners: what does your website say about dogs?\n\nTwo websites for the same cabin park, at nine at night. One says phone the office, nine to five. The other says dogs welcome and takes the booking.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes."
+  }
+ },
+ "hooks": [
+  {
+   "text": "No word about dogs loses bookings.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "This website never mentions dogs, and loses a $380 booking.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "One line on your website can say ‘dogs welcome’.",
+   "score": 7
+  },
+  {
+   "text": "Stop making dog owners ring the office to ask.",
+   "score": 7
+  },
+  {
+   "text": "Does your website say whether the dog can come?",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "sources": [
+  "Pryce Digital check of independent Gippsland accommodation homepages listed on the regional tourism board’s site, each opened once on 9 Dec 2026, chains left out (assets/proof/scan-gippsland/result.json): 16 of 33 cabin and caravan park homepages never mention dogs or pets (n_parks, parks_no_dog)",
+  "The sum: 2 nights at $190 is $380 (a typical rate, not a claim about a real park)"
+ ],
+ "movedFrom": "2026-12-24-park-dog-question-race",
+ "data": {
+  "audience": "Caravan park owners",
+  "business": "Tidewhistle Cabins",
+  "before": {
+   "screen": "screens/tidewhistle-before.json"
+  },
+  "after": {
+   "screen": "screens/tidewhistle-after.json"
+  },
+  "clock": "21:15",
+  "clockSec": 4,
+  "labels": {
+   "left": "Website 1: phone the office",
+   "right": "Website 2: dogs welcome"
+  },
+  "done": {
+   "left": "✕ Booked elsewhere",
+   "right": "✓ Booked direct"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "No word about dogs loses bookings.",
+    "vo": "[urgent] Park owners: is your website silent on dogs? No word about dogs loses bookings.",
+    "left": [
+     {
+      "tap": "engine",
+      "at": 0.7
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "Website one says phone the office.",
+    "vo": "[dry] Website one says phone the office, nine to five.",
+    "left": [
+     {
+      "sheet": true,
+      "at": 0.3
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "So the guest books another park.",
+    "vo": "[flat] It's nine at night, so the guest books another park.",
+    "left": [
+     {
+      "lost": true,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "Website two says dogs welcome.",
+    "vo": "[upbeat] Website two says dogs welcome, and takes the booking.",
+    "right": [
+     {
+      "tap": "dates",
+      "at": 0.3
+     },
+     {
+      "tap": "book",
+      "at": 0.9
+     },
+     {
+      "sheet": true,
+      "at": 1.15
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "What does yours say about dogs?",
+    "vo": "[warm] What does yours say about dogs? Save this, and check tonight."
+   }
+  ],
+  "sheets": {
+   "left": {
+    "kind": "web",
+    "title": "Travelling with a dog?",
+    "sub": "Please phone the office between 9am and 5pm to ask.",
+    "button": "OK"
+   },
+   "right": {
+    "kind": "booked",
+    "title": "Booking confirmed",
+    "sub": "Dog-friendly cabin · Fri 22 to Sun 24 Jan · $380, booked direct"
+   }
+  },
+  "lost": {
+   "title": "Booked somewhere else",
+   "sub": "2 nights · $380 · at a park that says dogs welcome"
+  }
+ },
+ "published": {}
+}

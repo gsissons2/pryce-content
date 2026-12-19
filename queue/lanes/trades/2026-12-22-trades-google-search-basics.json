@@ -1,0 +1,144 @@
+{
+ "id": "2026-12-22-trades-google-search-basics",
+ "format": "stat-carousel",
+ "account": "trades",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "found-on-google",
+  "hookShape": "question"
+ },
+ "schedule": {
+  "facebook": "2026-12-22T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Tradies: can Google tell what your business does and where?\n\nWe tested 12,621 Australian small-business websites. Over 1 in 3 fell short of Google's 'good' mark for the basics it needs to show a business in search.\n\nCheck yours: search your business name and town, read the top line (it should say what you do and where, not just 'Home'), then read the line under it.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner"
+ },
+ "hooks": [
+  {
+   "text": "Can Google tell what your business does and where?",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Over 1 in 3 websites fall short of Google’s basics.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Search your own business name. Read the top line.",
+   "score": 7
+  },
+  {
+   "text": "Stop calling your homepage ‘Home’.",
+   "score": 7
+  },
+  {
+   "text": "Your website can tell Google your trade and your town.",
+   "score": 6
+  }
+ ],
+ "alt": [
+  "For tradies. Can Google tell what your business does and where? We tested 12,621 Australian small-business websites. Over 1 in 3 (34.1%) fell short of Google’s ‘good’ mark for the basics it needs to show a business in search.",
+  "What Google looks for on your website. Can Google tell what you do? Page title: it says what you do and where, not just ‘Home’. Summary: one line that shows under your name in Google. Links: they say where they lead, not ‘click here’. Not hidden: the website isn’t set to hide from Google.",
+  "How the websites we tested did on Google’s check. 34.1% fell short of ‘good’. Good, 90 or more out of 100: 65.9% of websites. Needs work, 50 to 89: 31.9%. Poor, under 50: 2.1%.",
+  "Check yours tonight. Check these three: type your business name and town into Google and find your website in the list; read the top line, which should say what you do and where, not just ‘Home’; read the line under it, which should be one plain sentence about your business.",
+  "Worth keeping. Save this. Check your site tonight. Want a second pair of eyes? Free homepage review, link in bio."
+ ],
+ "sources": [
+  "Pryce Digital Lighthouse study 2026, 12,621 Australian small-business sites (prycedigital.com/research)",
+  "overall_scores.seo: n 12,620, good_pct 65.9 (so 34.1% under 90), needs_improvement_pct 31.9, poor_pct 2.1, data/lighthouse-2026.json"
+ ],
+ "movedFrom": "2026-12-29-search-basics",
+ "data": {
+  "hook": "Can Google tell what your business does and where?",
+  "footer": "Google’s lab test · 12,621 Australian websites · May to Sep 2026",
+  "coverKicker": "We tested 12,621 Australian small-business websites",
+  "coverStat": {
+   "value": "1 in 3",
+   "label": "Over 1 in 3 websites (34.1%) fell short of Google’s ‘good’ mark for the basics it needs to show a business in search"
+  },
+  "cover": {
+   "layout": "number",
+   "bg": "paper"
+  },
+  "slides": [
+   {
+    "type": "statement",
+    "kicker": "What Google looks for on your website",
+    "size": 80,
+    "title": "Can Google tell what you do?",
+    "facts": [
+     {
+      "label": "Page title",
+      "value": "It says what you do and where, not just “Home”."
+     },
+     {
+      "label": "Summary",
+      "value": "One line that shows under your name in Google."
+     },
+     {
+      "label": "Links",
+      "value": "They say where they lead, not “click here”."
+     },
+     {
+      "label": "Not hidden",
+      "value": "The website isn’t set to hide from Google."
+     }
+    ],
+    "foot": "Four of the things Google’s check looks for"
+   },
+   {
+    "type": "bars",
+    "kicker": "How the websites we tested did on Google’s check",
+    "title": "34.1% fell short of ‘good’.",
+    "unit": "%",
+    "max": 100,
+    "bars": [
+     {
+      "label": "Good: 90 or more out of 100",
+      "value": 65.9
+     },
+     {
+      "label": "Needs work: 50 to 89",
+      "value": 31.9,
+      "highlight": true
+     },
+     {
+      "label": "Poor: under 50",
+      "value": 2.1,
+      "highlight": true
+     }
+    ],
+    "foot": "Share of the 12,620 websites that got a mark out of 100"
+   },
+   {
+    "type": "list",
+    "kicker": "Check yours tonight",
+    "title": "Check these three.",
+    "size": 84,
+    "items": [
+     {
+      "title": "Search for yourself",
+      "body": "Type your business name and town into Google. Find your website in the list."
+     },
+     {
+      "title": "Read the top line",
+      "body": "It should say what you do and where, not just “Home”."
+     },
+     {
+      "title": "Read the line under it",
+      "body": "It should be one plain sentence about your business."
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "cta": "save"
+   }
+  ],
+  "audience": "Tradies"
+ },
+ "published": {}
+}

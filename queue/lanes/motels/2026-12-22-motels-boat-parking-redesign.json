@@ -1,0 +1,173 @@
+{
+ "id": "2026-12-22-motels-boat-parking-redesign",
+ "format": "redesign-carousel",
+ "account": "motels",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "answer-the-parking-question",
+  "hookShape": "before/after"
+ },
+ "schedule": {
+  "facebook": "2026-12-22T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Motel owners: your website says 'ample parking'. A guest towing a boat still has to ring and ask if it fits.\n\nSwipe to see a typical motel homepage and the redesign. The redesign says boat and trailer parking on the first photo, answers what boat owners ask, and holds the trailer bay with the room.\n\nNo boats near you? Think caravans, trailers and work utes.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
+ },
+ "hooks": [
+  {
+   "text": "Your website doesn’t say if a boat fits.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "‘Ample parking’ tells a boat owner nothing.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Which motel website says the boat fits?",
+   "score": 7
+  },
+  {
+   "text": "Stop making boat owners ring to ask about parking.",
+   "score": 6
+  },
+  {
+   "text": "Say what fits in your car park, on the first photo.",
+   "score": 6
+  }
+ ],
+ "alt": [
+  "Website redesign, for motel owners. Your website doesn’t say if a boat fits. This homepage only says ‘ample parking’, so guests towing a boat book elsewhere. The usual motel homepage and the redesign, angled side by side.",
+  "Up close: the usual homepage’s feature list, ‘Ample parking, close to all attractions’, next to the redesign’s ‘Boat and trailer parking on site’ on the first photo.",
+  "The usual homepage with numbered problems: ‘ample parking’ that doesn’t say if a boat fits, a heading that could be any motel, and a Book Now button with no word about the trailer.",
+  "The redesign: ‘Boat and trailer parking on site’ on the first photo, trailer bays up to 12 metres, the nearest boat ramp 4 minutes away, and a queen room with a trailer bay, Fri 8 to Mon 11 Jan, 3 nights, $495, booked with one button.",
+  "A guest towing a boat looks at your homepage. Who gets the booking? Your site now, which only says ‘ample parking’: not you. Booking.com: Booking.com, which keeps about $74 of the $495 stay. Your site redesigned, which says boat trailers fit on the first photo: you.",
+  "No boats near you? Think caravans, trailers, work utes. Save this. Check your own website tonight. Does your website say what fits in your car park? Follow for one website fix a day."
+ ],
+ "movedFrom": "2026-12-21-reedmoor-motor-inn",
+ "data": {
+  "audience": "Motel owners",
+  "business": "Reedmoor Motor Inn",
+  "post": "27",
+  "banner": false,
+  "bannerSub": "For motel owners",
+  "footLabel": "Website redesign",
+  "hook": "Your website doesn’t say if a boat fits.",
+  "hookSub": "This homepage only says ‘ample parking’, so guests towing a boat book elsewhere.",
+  "before": {
+   "screen": "screens/reedmoor-before.json",
+   "title": "Ample for what?",
+   "stat": "Boat parking: ring and ask",
+   "items": [
+    {
+     "title": "“Ample parking”",
+     "body": "Fine for a car. A 6-metre boat? It doesn’t say.",
+     "mark": "list",
+     "anchor": {
+      "x": 0.7,
+      "y": 0.18
+     }
+    },
+    {
+     "title": "Could be any motel",
+     "body": "“Your home away from home.” Says nothing.",
+     "mark": "hero",
+     "anchor": {
+      "x": 0.9,
+      "y": 0.75
+     }
+    },
+    {
+     "title": "No boat spot to book",
+     "body": "Book Now never mentions a trailer, so they must ring.",
+     "mark": "book",
+     "anchor": {
+      "x": 0.95,
+      "y": 0.5
+     }
+    }
+   ]
+  },
+  "after": {
+   "screen": "screens/reedmoor-after.json",
+   "title": "Bring the boat.",
+   "stat": "Boat parking: on the first photo",
+   "items": [
+    {
+     "title": "Said on the photo",
+     "body": "Boat and trailer parking, on site.",
+     "mark": "boat",
+     "anchor": {
+      "x": 1.1,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "Boat owners ask this",
+     "body": "Trailer length, the boat ramp, where to clean fish.",
+     "mark": "anglers",
+     "anchor": {
+      "x": 1.0,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "Room and boat spot",
+     "body": "The trailer spot is held with the room.",
+     "mark": "book",
+     "anchor": {
+      "x": 1.09,
+      "y": 0.5
+     }
+    }
+   ]
+  },
+  "closeup": {
+   "before": 0,
+   "after": 0,
+   "title": "Which says the boat fits?",
+   "beforeTitle": "It says ‘ample parking’.",
+   "afterTitle": "It says ‘boat parking on site’."
+  },
+  "cover": {
+   "layout": "pair",
+   "bg": "amber",
+   "mark": "list",
+   "sub": true
+  },
+  "money": {
+   "kicker": "A guest towing a boat looks at your homepage",
+   "title": "Who gets the booking?",
+   "rows": [
+    {
+     "label": "Your site, now",
+     "note": "Only says “ample parking”, so they’d have to ring and ask",
+     "value": "Not you"
+    },
+    {
+     "label": "Booking.com",
+     "note": "Takes the booking and keeps about $74 of the $495",
+     "value": "Booking.com"
+    },
+    {
+     "label": "Your site, redesigned",
+     "note": "Says boat trailers fit, on the first photo",
+     "value": "You",
+     "good": true
+    }
+   ],
+   "foot": "Booking.com keeps about 15%: $74 of a 3-night, $495 stay."
+  },
+  "cta": {
+   "dm": true,
+   "rec": false,
+   "kicker": "No boats near you? Think caravans, trailers, work utes.",
+   "headline": "Save this. Check your own website tonight.",
+   "sub": "Does your website say what fits in your car park? Follow for one website fix a day."
+  }
+ },
+ "published": {}
+}

@@ -30,6 +30,14 @@ A slot whose time passed while the workflow was off (or before you merged) posts
 
 LinkedIn's document or video title is `data.hook`. TikTok photo title is the first sentence of `captions.tiktok` (no hashtags, max 90 characters) and the description is the whole caption.
 
+## Lane accounts
+
+`queue/lanes/<lane>/*.json` with `"account": "<lane>"` post to that lane's own accounts, listed in
+`config/accounts.json` (docs/SETUP.md section L). A lane slot whose account is not connected is skipped quietly
+each run ("waiting: account not connected"): it is not rendered, not voiced, not a failure, and never sent to
+the main account. Main posts can never go to a lane's ids either; both directions are refused in the publishers
+themselves and covered by `tests/test_lanes.py`.
+
 ## No double posts
 
 - A platform listed in `published` is never posted again.
@@ -110,6 +118,7 @@ plain addresses (`prycedigital.com/book`) in specs; never write the tagged form 
   `https://prycedigital.com/go/<where>/<post id>?p=<placement>&to=/book`
 - Typed places (Instagram, TikTok and YouTube Shorts captions, profile links):
   `prycedigital.com/ig`, `/tt`, `/yt`, `/fb`, `/in` (lands on /audit), or `prycedigital.com/ig/book`.
+- Lane accounts add the lane as an account tag: `…/go/fb/<post id>?a=motels` (clickable) and `prycedigital.com/go/yt/motels` (typed).
 - Profile links must be the short form for that platform, e.g. the Instagram bio link is `prycedigital.com/ig`.
 - For anything outside this repo (a letter, an email, a press mention) make the link with
   `python -c "from publish import links; print(links.tracked('letter', 'batch3-017', 'qr'))"`.

@@ -1,0 +1,109 @@
+{
+ "id": "2026-12-23-motels-book-button-story",
+ "format": "story-video",
+ "account": "motels",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "book-button-leaves-website",
+  "hookShape": "question"
+ },
+ "schedule": {
+  "facebook": "2026-12-23T12:00:00+11:00",
+  "youtube": "2026-12-23T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Motel owners: where does the Book button on your website go?\n\nOn a typical motel website it hands the guest to Booking.com. On the rebuilt website the guest books right there on the page.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
+  "youtube": {
+   "title": "Motel owners: where does your Book button go?",
+   "description": "Motel owners: where does the Book button on your website go?\n\nOn a typical motel website it hands the guest to Booking.com. On the rebuilt website the guest books right there on the page.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes."
+  }
+ },
+ "hooks": [
+  {
+   "text": "Where does your Book button go?",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "Your Book button sends guests to Booking.com.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Press your own Book button. Where do you land?",
+   "score": 8
+  },
+  {
+   "text": "Stop sending your own guests to Booking.com.",
+   "score": 7
+  },
+  {
+   "text": "A Book button can book the room on your own website.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "audience": "Motel owners",
+  "business": "Thornquill Motel",
+  "before": {
+   "screen": "screens/thornquill-before.json"
+  },
+  "after": {
+   "screen": "screens/thornquill-after.json"
+  },
+  "cta": {
+   "kicker": "Try it tonight",
+   "headline": "Save this.",
+   "sub": "Press your own Book button tonight.",
+   "label": "Press your own Book button tonight",
+   "url": "Save this"
+  },
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Where does your Book button go?",
+    "vo": "[direct] Motel owners: where does the Book button on your website go?"
+   },
+   {
+    "show": "before",
+    "focus": "ota",
+    "tags": "Book Now: leaves your website",
+    "text": "It sends guests to Booking.com.",
+    "vo": "[dry] On this website, it sends guests away to Booking.com."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "tap": "book",
+    "text": "Here they book on your website.",
+    "vo": "[upbeat] Here they book on your website, without leaving the page."
+   },
+   {
+    "show": "end",
+    "text": "Press your own Book button.",
+    "vo": "[warm] Press your own Book button tonight. Save this."
+   }
+  ],
+  "closeup": {
+   "before": "ota",
+   "after": "booking"
+  },
+  "cover": {
+   "bg": "amber",
+   "text": "Where does your Book button go?"
+  },
+  "transition": "swipe",
+  "look": {
+   "before": "A typical motel website",
+   "after": "The same website, rebuilt",
+   "bar": "none",
+   "barText": "Before / after",
+   "pill": "line",
+   "hookTag": "Your website"
+  }
+ },
+ "published": {}
+}

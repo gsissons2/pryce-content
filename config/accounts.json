@@ -1,0 +1,26 @@
+{
+  "_about": "Lane accounts: extra accounts beside the main Pryce Digital ones, each with its own posts in queue/lanes/<lane>/ (docs/SETUP.md section L, docs/WRITER.md 'Lane accounts'). A spec with \"account\": \"<lane>\" only ever posts to the ids listed here. An empty id means that platform is not connected for the lane yet: its posts wait and nothing is sent anywhere. facebook = the Facebook Page id. instagram = the Instagram account id as the Page's instagram_business_account. youtube and tiktok = the Zernio account ids (Token check prints them). Ids only, never tokens or keys.",
+  "lanes": {
+    "motels": {
+      "name": "Motel Website Fixes",
+      "byline": "by Pryce Digital",
+      "reader": "Motel and motor inn owners",
+      "audience": ["Motel owners", "Motor inn owners"],
+      "targets": {"facebook": "", "instagram": "", "youtube": "", "tiktok": ""}
+    },
+    "parks": {
+      "name": "Park and B&B Website Fixes",
+      "byline": "by Pryce Digital",
+      "reader": "Caravan park, cabin, B&B, cottage and glamping owners",
+      "audience": ["Caravan park owners", "Cabin park owners", "B&B owners", "Cottage owners", "Glamping owners"],
+      "targets": {"facebook": "", "instagram": "", "youtube": "", "tiktok": ""}
+    },
+    "trades": {
+      "name": "Tradie Website Fixes",
+      "byline": "by Pryce Digital",
+      "reader": "Plumbers, electricians, roofers and builders",
+      "audience": ["Tradies", "Plumbers", "Electricians", "Roofers", "Builders"],
+      "targets": {"facebook": "", "instagram": "", "youtube": "", "tiktok": ""}
+    }
+  }
+}

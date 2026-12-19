@@ -1,0 +1,157 @@
+{
+ "id": "2026-12-25-parks-eight-cabin-questions",
+ "format": "list-carousel",
+ "account": "parks",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "answer-guest-questions",
+  "hookShape": "question"
+ },
+ "schedule": {
+  "facebook": "2026-12-25T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Cabin park owners: 8 questions cabin guests ask before they book. Your website can answer them before anyone has to text you.\n\nAbout the cabin: how many does it sleep?, is linen included?, can the dog come?, is there a kitchen?.\n\nAbout the stay: how much a night?, can I book tonight?, where does the boat go?, can I cancel?.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness"
+ },
+ "hooks": [
+  {
+   "text": "8 questions cabin guests ask before they book",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Guests text you the same 8 questions.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Does your website say if the dog can come?",
+   "score": 7
+  },
+  {
+   "text": "Stop answering ‘is linen included?’ by text.",
+   "score": 7
+  },
+  {
+   "text": "Answer 8 questions once, on your website.",
+   "score": 6
+  }
+ ],
+ "alt": [
+  "For cabin park owners. 8 questions cabin guests ask before they book. Small phones show example websites for cabins, a holiday park, a caravan park and cottages.",
+  "About the cabin. 1, How many does it sleep?: Say the beds, not just ‘sleeps 4’. 2, Is linen included?: Say yes, or what to bring. 3, Can the dog come?: Say which cabins take dogs, and the rules. 4, Is there a kitchen?: List what is in it: stove, fridge, kettle.",
+  "About the stay. 5, How much a night?: Show the price for their dates. 6, Can I book tonight?: Take the booking on the page, any hour. 7, Where does the boat go?: Say if a trailer fits beside the cabin. 8, Can I cancel?: Say your cancelling rule in one plain line.",
+  "Save this. Answer them on your website. Follow for more plain park website fixes."
+ ],
+ "data": {
+  "audience": "Cabin park owners",
+  "hook": "8 questions cabin guests ask before they book",
+  "footer": "Save this. Answer them on your website.",
+  "cover": {
+   "bg": "paper",
+   "screens": [
+    "tidewhistle-after",
+    "marramlea-after",
+    "kelpwater-after",
+    "tanglefern-after"
+   ]
+  },
+  "groups": [
+   {
+    "title": "About the cabin",
+    "items": [
+     {
+      "name": "How many does it sleep?",
+      "why": "Say the beds, not just ‘sleeps 4’.",
+      "visual": {
+       "screen": "marramlea-after",
+       "focus": "booking",
+       "at": [
+        0.5,
+        0.6
+       ]
+      }
+     },
+     {
+      "name": "Is linen included?",
+      "why": "Say yes, or what to bring.",
+      "visual": {
+       "icon": "bed"
+      }
+     },
+     {
+      "name": "Can the dog come?",
+      "why": "Say which cabins take dogs, and the rules.",
+      "visual": {
+       "screen": "tidewhistle-after",
+       "focus": "booking",
+       "at": [
+        0.5,
+        0.45
+       ]
+      }
+     },
+     {
+      "name": "Is there a kitchen?",
+      "why": "List what is in it: stove, fridge, kettle.",
+      "visual": {
+       "icon": "list"
+      }
+     }
+    ]
+   },
+   {
+    "title": "About the stay",
+    "items": [
+     {
+      "name": "How much a night?",
+      "why": "Show the price for their dates.",
+      "visual": {
+       "screen": "tidewhistle-after",
+       "focus": "booking",
+       "at": [
+        0.5,
+        0.75
+       ]
+      }
+     },
+     {
+      "name": "Can I book tonight?",
+      "why": "Take the booking on the page, any hour.",
+      "visual": {
+       "screen": "kelpwater-after",
+       "focus": "booking",
+       "at": [
+        0.5,
+        0.85
+       ]
+      }
+     },
+     {
+      "name": "Where does the boat go?",
+      "why": "Say if a trailer fits beside the cabin.",
+      "visual": {
+       "icon": "car"
+      }
+     },
+     {
+      "name": "Can I cancel?",
+      "why": "Say your cancelling rule in one plain line.",
+      "visual": {
+       "icon": "check"
+      }
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this. Answer them on your website.",
+   "sub": "Follow for more plain park website fixes."
+  }
+ },
+ "published": {}
+}

@@ -15,7 +15,7 @@ from __future__ import annotations
 import itertools
 import os
 
-from . import captions, links
+from . import accounts, captions, links
 from .common import PermanentError, PublishError, env
 from .http import Http
 
@@ -32,7 +32,7 @@ _dry_ids = itertools.count(1)
 def facebook_caption(spec: dict) -> tuple[str, list[str]]:
     text = (spec.get("captions") or {}).get("facebook")
     if isinstance(text, str) and text.strip():
-        return links.tag_text(text, "facebook", spec.get("id", "")), []
+        return links.tag_text(text, "facebook", spec.get("id", ""), account=accounts.lane_of(spec)), []
     text, warnings = captions.instagram_caption(spec, platform="facebook")
     return text, [w.replace("instagram:", "facebook:") for w in warnings]
 
@@ -141,7 +141,14 @@ class Facebook:
 
 def publish(http: Http, spec: dict, assets) -> dict:
     caption, warnings = facebook_caption(spec)
-    fb = Facebook(http)
+    account = accounts.account_of(spec)
+    if account == accounts.MAIN:
+        fb = Facebook(http)
+        accounts.refuse_main_target("facebook", fb.page_id)   # the main account never posts to a lane's Page
+    else:
+        from . import metaauth
+        page_id, token = metaauth.lane_page(account, http.dry_run)   # skips; never falls back to the main Page
+        fb = Facebook(http, page_id=page_id, token=token)
     if assets.kind == "carousel":
         alts, w = captions.instagram_alt(spec, len(assets.slides))
         warnings += [x.replace("instagram", "facebook") for x in w]

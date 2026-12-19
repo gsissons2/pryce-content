@@ -1,0 +1,165 @@
+{
+ "id": "2026-12-23-parks-ten-things-guests-check",
+ "format": "list-carousel",
+ "account": "parks",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "what-guests-look-for",
+  "hookShape": "list"
+ },
+ "schedule": {
+  "facebook": "2026-12-23T18:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Caravan park owners: 10 things guests check on a park website.\n\nBefore they scroll: a nightly price, what you are, what is free, one Book button, a number that rings.\n\nBefore they book: are dogs allowed?, powered or unpowered, how big a van fits, what is in a cabin, office hours.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness"
+ },
+ "hooks": [
+  {
+   "text": "10 things guests check on a park website",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "The 5 things a guest wants before they scroll",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Does your park website pass these 10 checks?",
+   "score": 7
+  },
+  {
+   "text": "Stop making guests ring to ask about dogs.",
+   "score": 7
+  },
+  {
+   "text": "A park website that answers 10 things before the phone rings",
+   "score": 6
+  }
+ ],
+ "alt": [
+  "For caravan park owners. 10 things guests check on a park website. Small phones show example websites for a caravan park, cabins, a holiday park and a glamping site.",
+  "Before they scroll. 1, A nightly price: Put it on the page, not in a download. 2, What you are: Caravan park, cabins or both, and the town. 3, What is free: Say if you still have sites for the holidays. 4, One Book button: It should take the booking on your own website. 5, A number that rings: One press on a phone starts the call.",
+  "Before they book. 6, Are dogs allowed?: Say yes or no, and which cabins. 7, Powered or unpowered: List each site type with its own price. 8, How big a van fits: Give the site length in metres. 9, What is in a cabin: Linen, kitchen, bathroom: say what is included. 10, Office hours: Say when someone answers the phone.",
+  "Save this. Check your own website tonight. Follow for more plain park website fixes."
+ ],
+ "data": {
+  "audience": "Caravan park owners",
+  "hook": "10 things guests check on a park website",
+  "footer": "Save this. Check yours tonight.",
+  "cover": {
+   "bg": "blue",
+   "screens": [
+    "kelpwater-after",
+    "tidewhistle-after",
+    "marramlea-after",
+    "sallowmere-after"
+   ]
+  },
+  "groups": [
+   {
+    "title": "Before they scroll",
+    "items": [
+     {
+      "name": "A nightly price",
+      "why": "Put it on the page, not in a download.",
+      "visual": {
+       "screen": "kelpwater-after",
+       "focus": "rates"
+      }
+     },
+     {
+      "name": "What you are",
+      "why": "Caravan park, cabins or both, and the town.",
+      "visual": {
+       "screen": "kelpwater-after",
+       "focus": "photo-header",
+       "at": [
+        0.5,
+        0.8
+       ]
+      }
+     },
+     {
+      "name": "What is free",
+      "why": "Say if you still have sites for the holidays.",
+      "visual": {
+       "screen": "kelpwater-after",
+       "focus": "holidays"
+      }
+     },
+     {
+      "name": "One Book button",
+      "why": "It should take the booking on your own website.",
+      "visual": {
+       "screen": "kelpwater-after",
+       "focus": "booking",
+       "at": [
+        0.5,
+        0.85
+       ]
+      }
+     },
+     {
+      "name": "A number that rings",
+      "why": "One press on a phone starts the call.",
+      "visual": {
+       "icon": "phone"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Before they book",
+    "items": [
+     {
+      "name": "Are dogs allowed?",
+      "why": "Say yes or no, and which cabins.",
+      "visual": {
+       "screen": "tidewhistle-after",
+       "focus": "dogs"
+      }
+     },
+     {
+      "name": "Powered or unpowered",
+      "why": "List each site type with its own price.",
+      "visual": {
+       "screen": "marramlea-after",
+       "focus": "rates"
+      }
+     },
+     {
+      "name": "How big a van fits",
+      "why": "Give the site length in metres.",
+      "visual": {
+       "icon": "car"
+      }
+     },
+     {
+      "name": "What is in a cabin",
+      "why": "Linen, kitchen, bathroom: say what is included.",
+      "visual": {
+       "icon": "bed"
+      }
+     },
+     {
+      "name": "Office hours",
+      "why": "Say when someone answers the phone.",
+      "visual": {
+       "icon": "clock"
+      }
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this. Check your own website tonight.",
+   "sub": "Follow for more plain park website fixes."
+  }
+ },
+ "published": {}
+}

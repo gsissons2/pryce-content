@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-21-motels-three-taps-no-price-walk",
+ "format": "race-video",
+ "account": "motels",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "price-on-first-screen",
+  "hookShape": "number"
+ },
+ "schedule": {
+  "facebook": "2026-12-21T12:00:00+11:00",
+  "youtube": "2026-12-21T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Motel owners: count the taps on your own website before a guest sees a room price.\n\nOn a typical motel website the guest picks dates, then a room, then a rate, and still has no price. On the fixed website the price is on the first screen, with the Book button right under it.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
+  "youtube": {
+   "title": "Motel owners: 3 taps in, your website shows no price",
+   "description": "Motel owners: count the taps on your own website before a guest sees a room price.\n\nOn a typical motel website the guest picks dates, then a room, then a rate, and still has no price. On the fixed website the price is on the first screen, with the Book button right under it.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes."
+  }
+ },
+ "hooks": [
+  {
+   "text": "3 taps in, your website shows no price.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "Your booking form loses the guest at step 2 of 6.",
+   "score": 8
+  },
+  {
+   "text": "Booking.com keeps $41.70 when a guest gives up on your website.",
+   "score": 7
+  },
+  {
+   "text": "How many taps does it take to see a price on your website?",
+   "score": 7
+  },
+  {
+   "text": "We counted the taps it takes to book a motel room.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "sources": [
+  "About 15% commission on a 2-night, $278 stay is $41.70."
+ ],
+ "movedFrom": "2026-12-28-walk-motel-taps",
+ "data": {
+  "mode": "walk",
+  "business": "Wattle Creek Motel",
+  "before": {
+   "screen": "screens/wattlecreek-before.json"
+  },
+  "after": {
+   "screen": "screens/wattlecreek-after.json"
+  },
+  "clock": "21:20",
+  "labels": {
+   "left": "The usual motel website",
+   "right": "The same website, fixed"
+  },
+  "done": {
+   "left": "✕ Gone to Booking.com",
+   "right": "✓ Booked with you"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "Your website shows no price.",
+    "vo": "[curious] Three taps in, your website shows no price.",
+    "left": [
+     {
+      "type": [
+       "Sat 9 Jan",
+       "Mon 11 Jan"
+      ],
+      "into": "engine",
+      "at": 0.7,
+      "cps": 12
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "Booking takes 6 steps.",
+    "vo": "[brisk] The guest picks dates, and booking takes six steps.",
+    "left": [
+     {
+      "tap": "engine-button",
+      "at": 0.35
+     },
+     {
+      "sheet": true,
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "So they book on Booking.com.",
+    "vo": "[dry] So they book on Booking.com, which keeps forty-one dollars seventy.",
+    "left": [
+     {
+      "lost": true,
+      "at": 0.25
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "The fixed website shows the price.",
+    "vo": "[upbeat] The fixed website shows the price first, with the Book button right under it.",
+    "right": [
+     {
+      "tap": "book",
+      "at": 0.55
+     },
+     {
+      "sheet": true,
+      "at": 0.8
+     }
+    ]
+   },
+   {
+    "focus": "both",
+    "text": "Count the taps on yours tonight.",
+    "vo": "[warm] Save this, and count the taps on yours tonight."
+   }
+  ],
+  "sheets": {
+   "left": {
+    "kind": "web",
+    "title": "Step 2 of 6: Select your room",
+    "sub": "Room rates are displayed once you have selected your room type.",
+    "button": "CONTINUE"
+   },
+   "right": {
+    "kind": "booked",
+    "title": "Booking confirmed",
+    "sub": "Queen room · Sat 9 to Mon 11 Jan · $278, booked with you"
+   }
+  },
+  "lost": {
+   "title": "Booked on Booking.com",
+   "sub": "Booking.com keeps $41.70 of this $278 stay"
+  },
+  "audience": "Motel owners"
+ },
+ "published": {}
+}

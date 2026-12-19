@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-28-trades-six-checks-tonight",
+ "format": "list-carousel",
+ "account": "trades",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "check-your-own-website",
+  "hookShape": "test-yourself"
+ },
+ "schedule": {
+  "facebook": "2026-12-28T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Tradies: 6 checks to run on your tradie website tonight. All on your own phone, in about five minutes.\n\nOn your own phone: press your number, turn wifi off, find your suburbs.\n\nThen two more: find your licence, send yourself a quote, read your first line.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner"
+ },
+ "hooks": [
+  {
+   "text": "6 checks to run on your tradie website tonight",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Press the phone number on your own website. Does it ring?",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Can you pass these 6 checks on your own phone?",
+   "score": 8
+  },
+  {
+   "text": "Stop guessing if your website works. Test it.",
+   "score": 6
+  },
+  {
+   "text": "6 checks, 5 minutes, your own phone",
+   "score": 7
+  }
+ ],
+ "alt": [
+  "For tradies. 6 checks to run on your tradie website tonight. Small phones show example websites for a plumber, an electrician and two roofers.",
+  "On your own phone. 1, Press your number: It should start a call, not just sit there. 2, Turn wifi off: Then open your website and count the seconds. 3, Find your suburbs: Can you see where you work without scrolling?",
+  "Then two more. 4, Find your licence: It should be near the top, in plain text. 5, Send yourself a quote: Fill in your own form and see what arrives. 6, Read your first line: Does it say what you fix, and for whom?",
+  "Save this. Run the checks tonight. Follow for more plain tradie website fixes."
+ ],
+ "data": {
+  "audience": "Tradies",
+  "hook": "6 checks to run on your tradie website tonight",
+  "footer": "Save this. Run the checks tonight.",
+  "cover": {
+   "bg": "paper",
+   "screens": [
+    "southgate-after",
+    "coppervane-after",
+    "stormwren-after",
+    "tarrowby-after"
+   ]
+  },
+  "groups": [
+   {
+    "title": "On your own phone",
+    "items": [
+     {
+      "name": "Press your number",
+      "why": "It should start a call, not just sit there.",
+      "visual": {
+       "screen": "southgate-after",
+       "focus": "call"
+      }
+     },
+     {
+      "name": "Turn wifi off",
+      "why": "Then open your website and count the seconds.",
+      "visual": {
+       "icon": "clock"
+      }
+     },
+     {
+      "name": "Find your suburbs",
+      "why": "Can you see where you work without scrolling?",
+      "visual": {
+       "screen": "stormwren-after",
+       "focus": "suburbs"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Then two more",
+    "items": [
+     {
+      "name": "Find your licence",
+      "why": "It should be near the top, in plain text.",
+      "visual": {
+       "screen": "coppervane-after",
+       "focus": "head"
+      }
+     },
+     {
+      "name": "Send yourself a quote",
+      "why": "Fill in your own form and see what arrives.",
+      "visual": {
+       "screen": "southgate-after",
+       "focus": "quote-form",
+       "at": [
+        0.5,
+        0.3
+       ]
+      }
+     },
+     {
+      "name": "Read your first line",
+      "why": "Does it say what you fix, and for whom?",
+      "visual": {
+       "screen": "tarrowby-after",
+       "focus": "headline"
+      }
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this. Run the checks tonight.",
+   "sub": "Follow for more plain tradie website fixes."
+  }
+ },
+ "published": {}
+}

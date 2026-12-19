@@ -31,6 +31,21 @@ Graham on the first batch in the new style: "those ones are great, but they feel
 - **Mark it:** top-level `"funnel": "top"`. The pre-post check then stops asking for a comment word. Everything else still applies: five scored hooks, plain words, Australian spelling, the clarity audit.
 - Examples (never scheduled): `queue/examples/tof-list-small-business-website.json`, `queue/examples/tof-kinetic-website-looks-old.json`.
 
+## Lane accounts (Graham, 20 Dec 2026)
+
+Three lane accounts run beside the main one, each for one kind of reader (`config/accounts.json`):
+`motels` (motel and motor inn owners), `parks` (caravan parks, cabins, B&Bs, cottages, glamping) and `trades`
+(plumbers, electricians, roofers, builders). Specs go in `queue/lanes/<lane>/` with top-level `"account": "<lane>"`.
+
+- **Unique posts only.** A lane post is never a copy of a post on the main account or on another lane: its own id, its own script. A post *moved* from the main queue keeps its old id in `"movedFrom"` and the publisher will not post it while the original is still in the main queue.
+- **Each lane speaks only to its reader.** `data.audience` names them ("Motel owners", "Cabin park owners", "Roofers"), the screens are that kind of business, and the words are theirs (guests and rooms; customers and jobs).
+- **A range, on purpose.** Graham: "the entire point is that we have a large range, and can see what works", wide "in terms of the different levels of the funnel and nicheness". Per lane aim for about 60% `"funnel": "top"` (useful, ends on save or follow, no pitch), 30% `"middle"` (a named problem and what it costs) and 10% `"bottom"` (what Pryce builds and how to start). Vary the hook shape and the format as well.
+- **Middle and bottom end on the address, not a comment word.** Lanes have no comment replies yet, so the last card and the caption say `Free website check: prycedigital.com/audit`. Never "Comment AUDIT" on a lane. No prices or timelines (Words).
+- **Mark the experiment** so the results can be read back: `"experiment": {"breadth": "niche", "topic": "<slug>", "hookShape": "question"}`. Hook shapes: `question`, `list`, `test-yourself`, `before/after`, `which-would-you-pick`, `how-it-is-made`, `number`.
+- **Timing:** two posts a day per lane, 12:00 and 18:00 Melbourne. Videos go to `facebook` and `youtube`; every third post is a carousel on `facebook` only. Add `instagram` and `tiktok` slots only once that lane has those accounts.
+- The daily mix and grid checks run per account (`python engine/mix.py queue/lanes/motels/*.json`). A lane never counts against the main account's rotation.
+- Until a lane's account is connected (docs/SETUP.md section L) its posts wait; PR previews show them as stills, not voiced.
+
 ## The run, step by step
 
 1. Clone `gsissons2/pryce-content`, create branch `week/<YYYY-MM-DD>` (the Monday the batch starts).

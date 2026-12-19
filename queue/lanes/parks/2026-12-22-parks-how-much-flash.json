@@ -1,0 +1,72 @@
+{
+ "id": "2026-12-22-parks-how-much-flash",
+ "format": "scene-video",
+ "account": "parks",
+ "funnel": "middle",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "price-on-first-screen",
+  "hookShape": "question"
+ },
+ "schedule": {
+  "facebook": "2026-12-22T18:00:00+11:00",
+  "youtube": "2026-12-22T18:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Park owners: why do guests keep asking you 'how much?'\n\nWe opened 33 independent park websites in Gippsland. 26 showed no price. Every one of those guests has to text or ring, then wait for an answer. Put one nightly price on your website, at the top.\n\nFree website check: prycedigital.com/audit\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
+  "youtube": {
+   "title": "Park owners: why do guests keep asking 'how much?'",
+   "description": "Park owners: why do guests keep asking you 'how much?'\n\nWe opened 33 independent park websites in Gippsland. 26 showed no price. Every one of those guests has to text or ring, then wait for an answer. Put one nightly price on your website, at the top.\n\nFree website check: prycedigital.com/audit"
+  }
+ },
+ "hooks": [
+  {
+   "text": "Why do guests keep asking you ‘how much?’",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "26 of 33 park websites make the guest ask the price.",
+   "score": 7,
+   "runnerUp": true
+  },
+  {
+   "text": "Your website could answer ‘how much?’ for you.",
+   "score": 6
+  },
+  {
+   "text": "Your website can show one nightly price.",
+   "score": 6
+  },
+  {
+   "text": "Stop answering ‘how much?’ by text message.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "sources": [
+  "Pryce Digital check of independent Gippsland accommodation homepages listed on the regional tourism board’s site, each opened once on 9 Dec 2026, chains left out (assets/proof/scan-gippsland/result.json): 26 of 33 cabin and caravan park homepages showed no price (n_parks, parks_no_price)"
+ ],
+ "movedFrom": "2026-12-26-parks-how-much-flash",
+ "data": {
+  "audience": "Caravan park owners",
+  "phone": {
+   "screen": "kelpwater-before",
+   "side": "right"
+  },
+  "scene": "flash",
+  "tone": "problem",
+  "bg": "paper",
+  "secs": 7,
+  "flash": {
+   "kicker": "We opened 33 park websites",
+   "hook": "Why do guests keep asking you ‘how much?’",
+   "value": "26",
+   "line": "of 33 park websites we opened showed no price, so put one on yours.",
+   "source": "Pryce Digital check of 33 independent Gippsland park homepages, 9 Dec 2026. 26 showed no price."
+  },
+  "vo": "[dry] Twenty-six of the thirty-three park websites we opened showed no price, so put one on yours."
+ },
+ "published": {}
+}

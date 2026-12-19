@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-24-trades-phone-number-story",
+ "format": "story-video",
+ "account": "trades",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "call-button-up-top",
+  "hookShape": "question"
+ },
+ "schedule": {
+  "facebook": "2026-12-24T18:00:00+11:00",
+  "youtube": "2026-12-24T18:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Electricians: on your website, where is your phone number?\n\nOn a typical electrician's website it is at the very bottom of the page. Put a call button up top, where a customer with the power out can press it.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
+  "youtube": {
+   "title": "Electricians: where is the phone number on your website?",
+   "description": "Electricians: on your website, where is your phone number?\n\nOn a typical electrician's website it is at the very bottom of the page. Put a call button up top, where a customer with the power out can press it.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes."
+  }
+ },
+ "hooks": [
+  {
+   "text": "Where is the phone number on your website?",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Power out? One press should call you.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "This electrician’s phone number is at the bottom of the page.",
+   "score": 7
+  },
+  {
+   "text": "Stop hiding your phone number under a quote form.",
+   "score": 7
+  },
+  {
+   "text": "Put a call button at the top of your website.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "movedFrom": "2026-12-25-coppervane-electrical-story",
+ "data": {
+  "audience": "Electricians",
+  "business": "Coppervane Electrical",
+  "before": {
+   "screen": "screens/coppervane-before.json"
+  },
+  "after": {
+   "screen": "screens/coppervane-after.json"
+  },
+  "cta": {
+   "kicker": "Try it tonight",
+   "headline": "Save this.",
+   "sub": "Check your own website tonight.",
+   "label": "Check your own website tonight",
+   "url": "Save this"
+  },
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Where is your phone number?",
+    "vo": "[direct] Electricians: on your website, where is your phone number?"
+   },
+   {
+    "show": "before",
+    "focus": "header",
+    "tags": "Phone number: at the very bottom",
+    "text": "It’s at the very bottom.",
+    "vo": "[dry] On this website, it's at the very bottom of the page."
+   },
+   {
+    "show": "after",
+    "focus": "call",
+    "tap": "call",
+    "text": "Put a call button up top.",
+    "vo": "[upbeat] Put a call button up top, where a customer can press it."
+   },
+   {
+    "show": "end",
+    "text": "Power out? One press calls you.",
+    "vo": "[warm] Power out? One press calls you. Save this."
+   }
+  ],
+  "closeup": {
+   "before": "header",
+   "after": "call"
+  },
+  "cover": {
+   "bg": "amber",
+   "text": "Where is the phone number on your website?"
+  },
+  "transition": "swipe",
+  "payoff": {
+   "kind": "call",
+   "title": "Coppervane Electrical",
+   "sub": "calling…"
+  },
+  "look": {
+   "before": "A typical electrician’s website",
+   "after": "The same website, rebuilt",
+   "bar": "none",
+   "barText": "Before / after",
+   "pill": "line",
+   "hookTag": "Your website"
+  }
+ },
+ "published": {}
+}

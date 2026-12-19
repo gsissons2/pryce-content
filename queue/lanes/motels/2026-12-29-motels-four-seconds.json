@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-29-motels-four-seconds",
+ "format": "scene-video",
+ "account": "motels",
+ "funnel": "middle",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "website-speed",
+  "hookShape": "question"
+ },
+ "schedule": {
+  "facebook": "2026-12-29T12:00:00+11:00",
+  "youtube": "2026-12-29T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Motel owners: does your website open in 4 seconds on a phone?\n\nWe tested 12,621 Australian small-business websites in Google's lab test. Nearly 3 in 4 (74.3%) took over 4 seconds. A guest on the road goes back to Google and books another motel.\n\nFree website check: prycedigital.com/audit\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
+  "youtube": {
+   "title": "Motel owners: does your website open in 4 seconds?",
+   "description": "Motel owners: does your website open in 4 seconds on a phone?\n\nWe tested 12,621 Australian small-business websites in Google's lab test. Nearly 3 in 4 (74.3%) took over 4 seconds. A guest on the road goes back to Google and books another motel.\n\nFree website check: prycedigital.com/audit"
+  }
+ },
+ "hooks": [
+  {
+   "text": "Does your website open in 4 seconds?",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Nearly 3 in 4 websites took over 4 seconds to open.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Count to 4. Is your motel website open yet?",
+   "score": 8
+  },
+  {
+   "text": "Stop losing guests before your website has opened.",
+   "score": 6
+  },
+  {
+   "text": "A website that opens before the guest goes back to Google",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "sources": [
+  "Pryce Digital study of 12,621 Australian small-business websites, Google Lighthouse mobile lab test, 2026 (data/lighthouse-2026.json): 74.3% took over 4 seconds to show their main content (page_weight, lcp_gt_4s_pct)",
+  "The 4-second line: 4 seconds is Google’s line between ‘needs improvement’ and ‘poor’ for how fast the main part of a page shows"
+ ],
+ "data": {
+  "scene": "kinetic",
+  "audience": "Motel owners",
+  "voice": {
+   "oneTake": true
+  },
+  "phone": {
+   "screen": "reedmoor-before",
+   "side": "right"
+  },
+  "beats": [
+   {
+    "big": "4 sec",
+    "tag": "On a phone",
+    "bg": "amber",
+    "text": "Does your website open in 4 *seconds*?",
+    "vo": "[curious] Motel owners: does your website open in four seconds on a phone?"
+   },
+   {
+    "big": "3 in 4",
+    "tag": "We tested 12,621 websites",
+    "bg": "ink",
+    "text": "Nearly 3 in 4 were *slower*.",
+    "vo": "[dry] We tested over twelve thousand small-business websites. Nearly three in four were slower."
+   },
+   {
+    "bg": "blue",
+    "text": "A guest on the road goes *back*.",
+    "vo": "A guest on the road goes back to Google, and books another motel."
+   },
+   {
+    "text": "",
+    "vo": "[warm] Free website check: pryce digital dot com, slash audit."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Free website check",
+   "headline": "prycedigital.com/audit",
+   "sub": "It tells you what to fix first, in plain English."
+  }
+ },
+ "published": {}
+}

@@ -16,6 +16,9 @@ What "views" means on each platform:
 - TikTok and YouTube: `views` from Zernio's analytics (its Analytics add-on). TikTok inbox drafts have
   no numbers until they are posted from the app, so they are not counted.
 
+Lane accounts (publish/accounts.py): posts in queue/lanes/<lane>/ count in the total like any other post,
+each read with its own lane's token, and a "By account" line splits the total when a lane has posted.
+
 A platform whose numbers can't be read shows "no data", never 0. A post that was read on an earlier day
 keeps its last reading until it can be read again.
 
@@ -32,7 +35,8 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from .common import PublishError
+from . import accounts
+from .common import PublishError, SkipForNow
 from .http import Http
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -89,7 +93,8 @@ def window_posts(specs: list[dict], cfg: dict) -> list[dict]:
             at = _t(entry["at"])
             if cfg["start"] <= at < cfg["end"]:
                 rows.append({"key": f"{spec.get('id', '?')}/{platform}", "id": spec.get("id", "?"), "platform": platform,
-                             "post_id": str(entry["id"]), "at": at, "spec": spec})
+                             "post_id": str(entry["id"]), "at": at, "spec": spec,
+                             "account": accounts.lane_of(spec) or accounts.MAIN})
     return rows
 
 
@@ -149,8 +154,25 @@ def fetch(http: Http, rows: list[dict], known: dict, today: date) -> tuple[dict,
         if not have:
             why[p] = what
 
+    def lane_token(row: dict) -> str:
+        try:
+            return (metaauth.lane_page(row["account"]) if row["platform"] == "facebook"
+                    else metaauth.lane_instagram(row["account"]))[1]
+        except SkipForNow:
+            return ""
+
     def one(row: dict):
         p = row["platform"]
+        lane = row.get("account", accounts.MAIN) != accounts.MAIN
+        if lane and p in ("instagram", "facebook"):
+            # a lane's post is read with that lane's own Page token, never the main account's
+            token = lane_token(row)
+            if not token:
+                return row["key"], None
+            try:
+                return row["key"], (ig_views if p == "instagram" else fb_views)(http, token, row["post_id"])
+            except Exception:
+                return row["key"], None
         if p in why:
             return row["key"], None
         age = (today - row["at"].astimezone(MEL).date()).days
@@ -219,13 +241,18 @@ def tally(cfg: dict, rows: list[dict], read: dict, why: dict, history: dict, now
             e = by_spec.setdefault(r["id"], {"id": r["id"], "views": 0, "spec": r["spec"], "at": r["at"]})
             e["views"] += known[r["key"]]["views"]
             e["at"] = min(e["at"], r["at"])
+    by_account: dict[str, dict] = {}
+    for r in rows:
+        a = by_account.setdefault(r.get("account", accounts.MAIN), {"posts": 0, "views": 0})
+        a["posts"] += 1
+        a["views"] += known[r["key"]]["views"] if r["key"] in known else 0
     fams: dict[str, list[int]] = {}
     for e in by_spec.values():
         fams.setdefault(family(e["spec"]), []).append(e["views"])
     return {"target": cfg["target"], "today": today, "end_day": end_day, "total": total, "per": per,
             "days_left": days_left, "needed": needed, "avg": avg, "avg_days": (today - base[0]).days if base else 0,
             "gain": None if prev is None else total - prev[1], "gain_since": prev[0] if prev else None,
-            "projected": projected, "verdict": verdict, "known": known,
+            "projected": projected, "verdict": verdict, "known": known, "accounts": by_account,
             "top": sorted(by_spec.values(), key=lambda e: -e["views"])[:3],
             "families": sorted(((f, sum(v) / len(v), len(v)) for f, v in fams.items()), key=lambda x: -x[1])}
 
@@ -235,6 +262,8 @@ def record(history: dict, st: dict) -> dict:
     day = {"date": st["today"].isoformat(), "total": st["total"],
            "views": {p: v["views"] for p, v in st["per"].items()},
            "posts": {p: v["posts"] for p, v in st["per"].items()}}
+    if any(a != accounts.MAIN for a in st.get("accounts") or {}):
+        day["accounts"] = {a: v["views"] for a, v in st["accounts"].items()}
     days = [d for d in history["days"] if d.get("date") != day["date"]] + [day]
     return {"days": sorted(days, key=lambda d: d["date"]), "posts": st["known"]}
 
@@ -317,6 +346,13 @@ def lines(st: dict) -> list[str]:
                 s += f", last read {_day(date.fromisoformat(v['last']))}"
         split.append(s)
     out.append("Split: " + "; ".join(split) + ".")
+    acc = st.get("accounts") or {}
+    if any(a != accounts.MAIN for a in acc):   # only once a lane account has posted
+        order = [a for a in [accounts.MAIN] + accounts.lanes() if a in acc] + \
+            sorted(a for a in acc if a != accounts.MAIN and a not in accounts.lanes())
+        out.append("By account: " + "; ".join(
+            f"{accounts.name_of(a)} {_n(acc[a]['views'])} from {acc[a]['posts']} post{'s' if acc[a]['posts'] != 1 else ''}"
+            for a in order) + ".")
     if st["top"]:
         out.append("Top posts:")
         for i, e in enumerate(st["top"], 1):

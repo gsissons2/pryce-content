@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-28-parks-seven-photos",
+ "format": "list-carousel",
+ "account": "parks",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "photos-of-the-park",
+  "hookShape": "number"
+ },
+ "schedule": {
+  "facebook": "2026-12-28T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Caravan park owners: 7 photos every park website needs. You can take all of them on your phone this week.\n\nWhere they sleep: a van on a site, inside a cabin, the bathroom, the view.\n\nAround the park: the amenities block, the camp kitchen, the way in.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness"
+ },
+ "hooks": [
+  {
+   "text": "7 photos every park website needs",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Guests look for the bathroom photo first.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Which of these 7 photos is missing from your website?",
+   "score": 7
+  },
+  {
+   "text": "Stop using photos from years ago.",
+   "score": 6
+  },
+  {
+   "text": "7 photos you can take on your phone this week",
+   "score": 7
+  }
+ ],
+ "alt": [
+  "For caravan park owners. 7 photos every park website needs. Small phones show example websites for a caravan park, cabins, a glamping site and a holiday park.",
+  "Where they sleep. 1, A van on a site: Guests want to see how much room there is. 2, Inside a cabin: The bed and the kitchen, with the lights on. 3, The bathroom: Clean and bright. Guests always look for it. 4, The view: What they see from the door in the morning.",
+  "Around the park. 5, The amenities block: Showers and laundry, taken this year. 6, The camp kitchen: Show the barbecues and the tables. 7, The way in: The entrance, so they know it when they arrive.",
+  "Save this. Take them this week. Follow for more plain park website fixes."
+ ],
+ "data": {
+  "audience": "Caravan park owners",
+  "hook": "7 photos every park website needs",
+  "footer": "Save this. Take them this week.",
+  "cover": {
+   "bg": "ink",
+   "screens": [
+    "kelpwater-after",
+    "tidewhistle-after",
+    "sallowmere-after",
+    "marramlea-after"
+   ]
+  },
+  "groups": [
+   {
+    "title": "Where they sleep",
+    "items": [
+     {
+      "name": "A van on a site",
+      "why": "Guests want to see how much room there is.",
+      "visual": {
+       "screen": "kelpwater-after",
+       "focus": "photo-header",
+       "at": [
+        0.5,
+        0.4
+       ]
+      }
+     },
+     {
+      "name": "Inside a cabin",
+      "why": "The bed and the kitchen, with the lights on.",
+      "visual": {
+       "screen": "tidewhistle-after",
+       "focus": "cabins"
+      }
+     },
+     {
+      "name": "The bathroom",
+      "why": "Clean and bright. Guests always look for it.",
+      "visual": {
+       "icon": "photo"
+      }
+     },
+     {
+      "name": "The view",
+      "why": "What they see from the door in the morning.",
+      "visual": {
+       "screen": "sallowmere-after",
+       "focus": "hero",
+       "at": [
+        0.5,
+        0.35
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "title": "Around the park",
+    "items": [
+     {
+      "name": "The amenities block",
+      "why": "Showers and laundry, taken this year.",
+      "visual": {
+       "icon": "photo"
+      }
+     },
+     {
+      "name": "The camp kitchen",
+      "why": "Show the barbecues and the tables.",
+      "visual": {
+       "icon": "photo"
+      }
+     },
+     {
+      "name": "The way in",
+      "why": "The entrance, so they know it when they arrive.",
+      "visual": {
+       "icon": "map"
+      }
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this. Take them this week.",
+   "sub": "Follow for more plain park website fixes."
+  }
+ },
+ "published": {}
+}

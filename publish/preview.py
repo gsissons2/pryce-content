@@ -5,15 +5,23 @@
 Previews go to _media/previews/pr-<n>/<id>/ (the workflow pushes the branch) and the comment links
 them through raw.githubusercontent.com, so PRs never deploy Pages.
 Exit code 1 if any render check failed (the workflow still posts the comment first).
+
+Lane accounts (publish/accounts.py): a changed spec in queue/lanes/<lane>/ whose lane has no
+connected platform for its schedule is NOT rendered and so never voiced (voice credits): it gets
+stills (engine/still.py), the layout checks and the pre-post score instead. Once the lane is
+connected its specs render like any other. Style mix is checked per account.
 """
 from __future__ import annotations
 
 import argparse
 import json
+import os
 import shutil
+import subprocess
 import sys
 from pathlib import Path
 
+from . import accounts
 from . import captions
 from . import media
 from .common import Assets, PublishError, kind_of
@@ -37,6 +45,100 @@ def specs_to_render(changed: list[str], queue_dir: Path) -> list[Path]:
             if p not in picked and any(f'"{s}"' in text for s in screens):
                 picked.append(p)
     return picked
+
+
+def lane_specs(changed: list[str], queue_dir: Path) -> list[Path]:
+    """Changed queue/lanes/<lane>/*.json files."""
+    picked = []
+    for c in (c.strip() for c in changed):
+        p = ROOT / c
+        if c.endswith(".json") and p.is_file() and accounts.folder_lane(p, queue_dir) and p not in picked:
+            picked.append(p)
+    return picked
+
+
+def lane_ready(path: Path, spec: dict, queue_dir: Path) -> bool:
+    """True when this lane spec is in the right place and its lane is connected for a platform it is scheduled on."""
+    if accounts.placement_problem(path, spec, queue_dir):
+        return False
+    lane = accounts.lane_of(spec)
+    return bool(lane) and any(accounts.target(lane, p) for p in (spec.get("schedule") or {}))
+
+
+def lane_stills(path: Path, spec: dict, out: Path, runner=subprocess.run) -> tuple[int, list[Path], list[dict], str]:
+    """Stills of a lane draft: no voice, no video. (exit code, files, layout checks, log)."""
+    at = ["all"] if spec.get("format") in accounts_carousels() else ["0", "mid", "end"]
+    try:
+        proc = runner([sys.executable, "engine/still.py", os.path.relpath(path, ROOT), "--at", *at, "--out", str(out)],
+                      cwd=ROOT, capture_output=True, text=True, timeout=300)
+    except (OSError, subprocess.TimeoutExpired) as e:
+        return 1, [], [], f"stills could not run: {type(e).__name__}: {e}"
+    log = (proc.stdout or "") + (proc.stderr or "")
+    files, checks = [], []
+    for line in (proc.stdout or "").splitlines():
+        t = line.strip()
+        if t.endswith(".jpg") and Path(t).is_file():
+            files.append(Path(t))
+        elif t.startswith(("error:", "warn:")):
+            level, msg = t.split(":", 1)
+            checks.append({"level": level, "msg": msg.strip()})
+    code = proc.returncode or (1 if any(c["level"] == "error" for c in checks) else 0)
+    return code, files, checks, log[-1500:]
+
+
+def accounts_carousels() -> set[str]:
+    from .common import CAROUSEL_FORMATS
+    return CAROUSEL_FORMATS
+
+
+def lane_section(path: Path, spec: dict, queue_dir: Path, out: Path, media_root: Path | None, pr,
+                 runner=subprocess.run) -> tuple[str, bool]:
+    """The PR comment section for a lane draft that is not connected yet. (markdown, failed)."""
+    sid = spec.get("id", path.stem)
+    problem = accounts.placement_problem(path, spec, queue_dir)
+    if problem:
+        return f"### FAIL `{sid}` (lane draft)\n\n{path.name} {problem}. It will not be posted anywhere.\n", True
+    lane = accounts.lane_of(spec)
+    code, files, checks, log = lane_stills(path, spec, out / "lane-stills", runner)
+    sys.path.insert(0, str(ROOT / "engine"))
+    import prepost
+    try:
+        pp = prepost.run(spec)
+    except Exception:
+        pp = None
+    failed = code != 0 or bool(pp and pp.get("hold"))
+    status = "FAIL" if code != 0 else "HOLD" if pp and pp.get("hold") else "DRAFT"
+    lines = [f"### {status} `{sid}` ({spec.get('format', '?')}, {accounts.name_of(lane)})", "",
+             f"_{accounts.WAITING}: stills only, not voiced._", ""]
+    sched = spec.get("schedule") or {}
+    if sched:
+        lines += ["Schedule: " + ", ".join(f"{p} {t}" for p, t in sched.items()), ""]
+    if files and media_root is not None:
+        media.stage_files(files, media_root / "lanes" / sid)
+        urls = [media.url_for(f"previews/pr-{pr}/lanes/{sid}/{f.name}", f.read_bytes(), media.RAW_BASE) for f in files]
+        lines += [" ".join(f'<a href="{u}"><img src="{u}" width="160"></a>' for u in urls), ""]
+    lines += hooks_table(spec)
+    lines += ["**Checks**", "", _checks_table(checks)]
+    if pp:
+        lines += [prepost.markdown(pp)]
+    if code != 0:
+        lines += ["<details><summary>Stills log</summary>", "", "```", log.strip(), "```", "</details>", ""]
+    return "\n".join(lines), failed
+
+
+def lane_mix(specs: list[dict], queue_dir: Path, out: Path) -> str:
+    """Style rotation per lane account: a lane's posts are only ever compared with that lane's posts."""
+    sys.path.insert(0, str(ROOT / "engine"))
+    import mix
+    lines = []
+    for lane in sorted({accounts.lane_of(s) for s in specs} - {None}):
+        try:
+            everything = mix.load([str(p) for p in sorted((queue_dir / accounts.LANES_DIR / lane).glob("*.json"))])
+            notes = mix.problems(everything, out, {s["id"] for s in specs if accounts.lane_of(s) == lane})
+        except Exception as e:
+            notes = [f"not checked: {e}"]
+        lines += [f"- {accounts.name_of(lane)}: {n}" for n in notes] or [f"- {accounts.name_of(lane)}: video styles rotate OK."]
+    return "### Style mix, lane accounts\n\n" + "\n".join(lines) + "\n\n" if lines else ""
 
 
 def _checks_table(checks) -> str:
@@ -192,7 +294,19 @@ def main(argv: list[str] | None = None) -> int:
     args = ap.parse_args(argv)
 
     queue_dir = Path(args.queue).resolve()
-    paths = specs_to_render(Path(args.changed).read_text(encoding="utf-8").splitlines(), queue_dir)
+    changed = Path(args.changed).read_text(encoding="utf-8").splitlines()
+    paths = specs_to_render(changed, queue_dir)
+    # lane specs: rendered (and voiced) only once their lane is connected; until then stills only
+    lane_paths, drafts = lane_specs(changed, queue_dir), []
+    for lp in lane_paths:
+        try:
+            lspec = json.loads(lp.read_text(encoding="utf-8"))
+        except ValueError:
+            lspec = {}
+        if lane_ready(lp, lspec, queue_dir):
+            paths.append(lp)
+        else:
+            drafts.append(lp)
     sections, failed = [], False
     summary_posts, rendered = [], []
     media_root = None
@@ -229,15 +343,33 @@ def main(argv: list[str] | None = None) -> int:
         summary_posts.append(summary_entry(spec, code, assets, urls, pp))
         rendered.append(spec)
 
+    lane_md, draft_specs = [], []
+    for lp in drafts:
+        try:
+            lspec = json.loads(lp.read_text(encoding="utf-8"))
+        except ValueError:
+            lspec = {}
+        md, bad = lane_section(lp, lspec, queue_dir, Path(args.out), media_root, args.pr)
+        failed |= bad
+        lane_md.append(md)
+        draft_specs.append(lspec)
+
     head = [MARKER, "## Render preview", ""]
-    if not paths:
+    if drafts:
+        head.append(f"{len(drafts)} lane draft(s) shown as stills only: their accounts are not connected "
+                    "(config/accounts.json), so nothing was voiced and nothing will post.")
+    if not paths and drafts:
+        head.append("Lane draft checks FAILED, fix before merging." if failed else "Lane draft checks passed.")
+    elif not paths:
         head.append("No post specs changed in this PR, nothing to render.")
     else:
         head.append(f"{len(paths)} spec(s) rendered. {'Some checks FAILED, fix before merging.' if failed else 'All checks passed.'}")
         head.append("Merging this PR approves these posts for publishing on their schedule.")
     summary = {"posts": summary_posts}
-    grid_md = grid_preview(rendered, Path(args.out), media_root, args.pr, summary)
-    grid_md += mix_preview(rendered, queue_dir, Path(args.out), summary)
+    main_rendered = [x for x in rendered if not accounts.lane_of(x) and "account" not in x]
+    grid_md = grid_preview(main_rendered, Path(args.out), media_root, args.pr, summary)
+    grid_md += mix_preview(main_rendered, queue_dir, Path(args.out), summary)
+    grid_md += lane_mix([x for x in rendered if accounts.lane_of(x)] + draft_specs, queue_dir, Path(args.out))
     summary_json = json.dumps(summary, indent=2)
     if args.summary:
         Path(args.summary).write_text(summary_json, encoding="utf-8")
@@ -245,7 +377,8 @@ def main(argv: list[str] | None = None) -> int:
         # Kept on the media branch so the Telegram bot can resend the full batch on /pending.
         media_root.mkdir(parents=True, exist_ok=True)
         (media_root / "summary.json").write_text(summary_json, encoding="utf-8")
-    Path(args.comment).write_text("\n".join(head) + "\n\n" + grid_md + "\n---\n\n".join(sections), encoding="utf-8")
+    Path(args.comment).write_text("\n".join(head) + "\n\n" + grid_md + "\n---\n\n".join(sections + lane_md),
+                                  encoding="utf-8")
     return 1 if failed else 0
 
 

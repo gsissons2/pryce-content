@@ -1,4 +1,4 @@
-"""Publish every due platform slot in queue/*.json.
+"""Publish every due platform slot in queue/*.json and queue/lanes/<lane>/*.json.
 
     python -m publish.run --check                    list due slots (no network, standard library only)
     python -m publish.run --stage-media _media       render due specs into the media branch checkout
@@ -10,6 +10,10 @@ A slot is due when its schedule time is <= now, it is not in `published`, and it
 fewer than 3 times (and was not given up). After each platform succeeds the spec JSON is
 written straight away, so a crash later in the run can never cause a double post.
 See docs/PUBLISHING.md.
+
+Lane accounts (publish/accounts.py): a spec with "account": "<lane>" only posts to the ids
+config/accounts.json lists for that lane. Without an id for a platform its slot WAITS: it is not
+due, not rendered, not a failure, and is never sent to the main account.
 """
 from __future__ import annotations
 
@@ -23,6 +27,7 @@ import sys
 from datetime import datetime, timedelta
 from pathlib import Path
 
+from . import accounts
 from .common import (MAX_FAILURES, MAX_LATE_HOURS, MIRRORS, PLATFORMS, Assets, PermanentError, PublishError, SkipForNow, UncertainError,
                      iso, kind_of, now_utc, parse_time)
 
@@ -51,7 +56,9 @@ def get_publisher(platform: str):
 # Spec state ----------------------------------------------------------------
 def load_specs(queue_dir: Path) -> list[tuple[Path, dict]]:
     specs = []
-    for path in sorted(Path(queue_dir).glob("*.json")):
+    seen: set[str] = set()
+    # queue/*.json is the main account; queue/lanes/<lane>/*.json the lanes. Nothing else (examples, paused) is read.
+    for path in sorted(Path(queue_dir).glob("*.json")) + accounts.lane_files(Path(queue_dir)):
         try:
             spec = json.loads(path.read_text(encoding="utf-8"))
         except (OSError, json.JSONDecodeError) as e:
@@ -60,6 +67,18 @@ def load_specs(queue_dir: Path) -> list[tuple[Path, dict]]:
         if not isinstance(spec, dict) or not spec.get("id"):
             print(f"! {path.name}: no id, skipped", file=sys.stderr)
             continue
+        if "account" in spec or accounts.folder_lane(path, Path(queue_dir)):
+            # a lane spec: its folder and its "account" must agree, and its id must be its own
+            problem = accounts.placement_problem(path, spec, Path(queue_dir))
+            if not problem and spec["id"] in seen:
+                problem = "has the same id as another spec"
+            if not problem and spec.get("movedFrom") in seen:
+                # a post moved to a lane is unique to it: while the original is still queued for main, main keeps it
+                problem = f"was moved from {spec['movedFrom']}, which is still in the main queue"
+            if problem:
+                print(f"! {path.name}: {problem}; not posted anywhere", file=sys.stderr)
+                continue
+        seen.add(spec["id"])
         specs.append((path, spec))
     return specs
 
@@ -97,8 +116,12 @@ def schedule_of(spec: dict) -> dict:
     return sched
 
 
-def due_slots(specs: list[tuple[Path, dict]], now: datetime, only: str | None = None) -> list[tuple]:
+def due_slots(specs: list[tuple[Path, dict]], now: datetime, only: str | None = None,
+              waiting: list | None = None) -> list[tuple]:
     """(path, spec, platform, when) for every slot to try now, oldest first.
+
+    A lane post whose lane has no id for the platform is never due. Inside its posting window it is
+    added to `waiting` as {"id", "platform", "account", "reason"} so the run can say it is waiting.
 
     A slot more than MAX_LATE in the past is dropped with a note, never posted late. This covers
     a platform that was not configured yet, a long Actions outage, or a post merged after its time.
@@ -120,6 +143,15 @@ def due_slots(specs: list[tuple[Path, dict]], now: datetime, only: str | None = 
                 print(f"! {spec['id']} {platform}: bad schedule time ({e}), skipped", file=sys.stderr)
                 continue
             if when <= now:
+                try:
+                    reason = accounts.waiting_reason(spec, platform)
+                except PermanentError as e:   # an account that is not in the config: post it nowhere
+                    reason = str(e)
+                if reason:
+                    if waiting is not None and now - when <= MAX_LATE:
+                        waiting.append({"id": spec["id"], "platform": platform, "reason": reason,
+                                        "account": spec.get("account")})
+                    continue
                 if now - when > MAX_LATE:
                     print(f"- {spec['id']} {platform}: missed its slot ({when_raw}) by more than "
                           f"{MAX_LATE_HOURS} h, not posting late", file=sys.stderr)
@@ -285,7 +317,10 @@ def run(queue_dir: Path, out_dir: Path, now: datetime, dry_run: bool = False, on
         http=None, media_host_factory=None, runner=subprocess.run, media_dir: Path | None = None) -> dict:
     summary = {"now": iso(now), "dry_run": dry_run, "published": [], "failed": [], "gave_up": [], "skipped": [],
                "warnings": []}
-    due = due_slots(load_specs(queue_dir), now, only)
+    waiting: list = []
+    due = due_slots(load_specs(queue_dir), now, only, waiting)
+    summary["skipped"] += waiting
+    report_waiting(waiting)
     if not due:
         print(f"Nothing due at {iso(now)}.")
         return summary
@@ -360,6 +395,9 @@ def run(queue_dir: Path, out_dir: Path, now: datetime, dry_run: bool = False, on
             if platform in blocked:
                 continue
             try:
+                reason = accounts.waiting_reason(spec, platform)   # checked again right before the send
+                if reason:
+                    raise SkipForNow(reason)
                 result = get_publisher(platform)(http, spec, assets)
             except SkipForNow as e:
                 print(f"   {platform}: skipped, {e}")
@@ -387,6 +425,16 @@ def run(queue_dir: Path, out_dir: Path, now: datetime, dry_run: bool = False, on
     return summary
 
 
+def report_waiting(waiting: list) -> None:
+    """One quiet line per lane account that has posts waiting on a connection."""
+    by: dict[str, list] = {}
+    for w in waiting:
+        by.setdefault(str(w.get("account")), []).append(w)
+    for account, rows in by.items():
+        platforms = sorted({r["platform"] for r in rows})
+        print(f"{accounts.WAITING}: {account} ({', '.join(platforms)}), {len(rows)} slot(s). Nothing sent.")
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="python -m publish.run", description=__doc__.split("\n\n")[0])
     ap.add_argument("--dry-run", action="store_true", help="print the HTTP requests, send nothing, write nothing")
@@ -402,9 +450,11 @@ def main(argv: list[str] | None = None) -> int:
     now = parse_time(args.now) if args.now else now_utc()
 
     if args.check:
-        due = due_slots(load_specs(Path(args.queue)), now, args.only)
+        waiting: list = []
+        due = due_slots(load_specs(Path(args.queue)), now, args.only, waiting)
         for _, spec, platform, when in due:
             print(f"due: {spec['id']} {platform} ({iso(when)})")
+        report_waiting(waiting)
         if not due:
             print(f"Nothing due at {iso(now)}.")
         gh_output(due="true" if due else "false")

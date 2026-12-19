@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-21-trades-which-roofer-would-you-ring",
+ "format": "scene-video",
+ "account": "trades",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "name-your-towns",
+  "hookShape": "which-would-you-pick"
+ },
+ "schedule": {
+  "facebook": "2026-12-21T12:00:00+11:00",
+  "youtube": "2026-12-21T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Roofers: same roofer, two websites. Which one would you ring?\n\nWebsite one says 'servicing all areas'. Website two names the towns, with a call button under them. Customers ring the one that names their town.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
+  "youtube": {
+   "title": "Roofers: same roofer, two websites. Which would you ring?",
+   "description": "Roofers: same roofer, two websites. Which one would you ring?\n\nWebsite one says 'servicing all areas'. Website two names the towns, with a call button under them. Customers ring the one that names their town.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes."
+  }
+ },
+ "hooks": [
+  {
+   "text": "Same roofer, two websites. Which one would you ring?",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "‘Servicing all areas’ tells a customer nothing.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Does your website name the towns you work in?",
+   "score": 7
+  },
+  {
+   "text": "Stop writing ‘servicing all areas’.",
+   "score": 7
+  },
+  {
+   "text": "Name four towns and the right customers ring.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "scene": "kinetic",
+  "audience": "Roofers",
+  "voice": {
+   "oneTake": true
+  },
+  "phone": {
+   "screen": "stormwren-before",
+   "side": "right"
+  },
+  "beats": [
+   {
+    "text": "Which one would you *ring*?",
+    "vo": "[curious] Roofers: same roofer, two websites. Which one would you ring?"
+   },
+   {
+    "tag": "Website one",
+    "text": "‘Servicing all *areas*.’",
+    "vo": "[flat] Website one says: servicing all areas.",
+    "phone": {
+     "focus": "areas"
+    }
+   },
+   {
+    "bg": "blue",
+    "text": "Website two names the *towns*.",
+    "vo": "[upbeat] Website two names the towns, with a call button under them.",
+    "phone": {
+     "screen": "stormwren-after",
+     "focus": "suburbs"
+    }
+   },
+   {
+    "bg": "ink",
+    "text": "Customers ring the *second* one.",
+    "vo": "Customers ring the second one, because it names their town.",
+    "phone": {
+     "screen": "stormwren-after",
+     "focus": "call"
+    }
+   },
+   {
+    "text": "",
+    "vo": "[warm] Save this, and name your towns on yours."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this.",
+   "sub": "Name the towns you work in on your own website."
+  }
+ },
+ "published": {}
+}

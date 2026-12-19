@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-27-motels-booking-page-rebuilt-story",
+ "format": "story-video",
+ "account": "motels",
+ "funnel": "top",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "booking-steps",
+  "hookShape": "how-it-is-made"
+ },
+ "schedule": {
+  "facebook": "2026-12-27T12:00:00+11:00",
+  "youtube": "2026-12-27T12:00:00+11:00"
+ },
+ "captions": {
+  "facebook": "Motel owners: here is how a motel booking page gets rebuilt.\n\nThe usual one starts with six steps and shows no price on the first. The rebuilt one puts the room and the price first on one card, and one button books it with the dates kept.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
+  "youtube": {
+   "title": "Motel owners: how a motel booking page gets rebuilt",
+   "description": "Motel owners: here is how a motel booking page gets rebuilt.\n\nThe usual one starts with six steps and shows no price on the first. The rebuilt one puts the room and the price first on one card, and one button books it with the dates kept.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes."
+  }
+ },
+ "hooks": [
+  {
+   "text": "How I rebuild a motel booking page.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Six steps to book a room becomes one button.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "How many steps does your booking page take?",
+   "score": 7
+  },
+  {
+   "text": "Stop hiding your price behind step three.",
+   "score": 7
+  },
+  {
+   "text": "A booking page can fit on one card.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "audience": "Motel owners",
+  "business": "Wattle Creek Motel",
+  "before": {
+   "screen": "screens/wattlecreek-before.json"
+  },
+  "after": {
+   "screen": "screens/wattlecreek-after.json"
+  },
+  "cta": {
+   "kicker": "Try it tonight",
+   "headline": "Save this.",
+   "sub": "Count the booking steps on your own website.",
+   "label": "Count the booking steps on your own website",
+   "url": "Save this"
+  },
+  "beats": [
+   {
+    "show": "hook",
+    "text": "How I rebuild a booking page.",
+    "vo": "[direct] Motel owners: here is how I rebuild a motel booking page."
+   },
+   {
+    "show": "before",
+    "focus": "steps",
+    "tags": "Six steps before a booking",
+    "text": "It starts with six steps.",
+    "vo": "[dry] It starts with six steps, and no price on the first one."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "text": "The room and price come first.",
+    "vo": "[upbeat] The room and price come first, on one card."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "tap": "book",
+    "text": "One button books it.",
+    "vo": "Then one button books it, with the dates kept."
+   },
+   {
+    "show": "end",
+    "text": "Count the steps on yours.",
+    "vo": "[warm] Count the steps on yours tonight. Save this."
+   }
+  ],
+  "closeup": {
+   "before": "steps",
+   "after": "booking"
+  },
+  "cover": {
+   "bg": "blue",
+   "text": "How a motel booking page gets rebuilt"
+  },
+  "transition": "swipe",
+  "look": {
+   "before": "A typical motel booking page",
+   "after": "The same website, rebuilt",
+   "bar": "none",
+   "barText": "Before / after",
+   "pill": "line",
+   "hookTag": "Your website"
+  }
+ },
+ "published": {}
+}
