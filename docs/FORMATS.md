@@ -2,7 +2,7 @@
 
 ## Design 2 (December 2026): use it for every new spec
 
-Put `"design": 2` at the top level of every new carousel and story-video spec. Specs without it render in the old yellow look, so posts already approved don't change. Design 2 uses the brand blue (Pantone 2905 C, `#8DC8E8`), amber for problems, and full blue slides for the moments that matter. Never mix design 1 and design 2 posts in the same week.
+Put `"design": 2` at the top level of every new carousel and story-video spec. Since 20 Dec 2026 a spec without it also renders as design 2 with the brand blue: the old yellow look is retired (docs/BRAND.md). Design 2 uses the brand blue (Pantone 2905 C, `#8DC8E8`), amber for problems, and full blue slides for the moments that matter. Never mix design 1 and design 2 posts in the same week.
 
 ### Covers: vary them (Graham, 8 Dec 2026)
 
