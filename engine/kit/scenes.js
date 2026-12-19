@@ -76,7 +76,7 @@
   #z .ch-top{position:absolute;left:0;right:0;top:0;height:330px;background:rgba(246,246,246,.96);border-bottom:1px solid #ddd;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:26px;gap:10px;z-index:5;font-family:-apple-system,Inter,sans-serif}
   #z .ch-top .av{width:110px;height:110px;border-radius:55px;background:linear-gradient(#a9b0bb,#868d98);color:#fff;font-size:46px;font-weight:600;display:flex;align-items:center;justify-content:center}
   #z .ch-top .nm{font-size:34px;font-weight:600;color:#111}
-  #z .ch-top .sb{font-size:24px;color:#8a8a8e}
+  #z .ch-top .sb{display:block;width:auto;height:auto;padding:0;font-size:24px;color:#8a8a8e}
   #z .ch-list{position:absolute;left:0;right:0;top:330px;height:960px;overflow:hidden;font-family:-apple-system,Inter,sans-serif}
   #z .ch-in{position:absolute;left:0;right:0;bottom:0;padding:0 40px 30px;display:flex;flex-direction:column;gap:14px}
   #z .bub{max-width:740px;padding:22px 30px;border-radius:40px;font-size:40px;line-height:1.28;opacity:0;transform-origin:var(--o) 100%}
@@ -178,8 +178,8 @@
         const i = +k.dataset.b, [a, b] = T[i];
         const spans = [...k.querySelectorAll(".ln span")];
         const ts = wordTimes(d, i, a, b, spans.map(s => s.textContent));
-        spans.forEach((s, j) => Z.items.push({ el: s, t: i === 0 ? 0 : ts[j], kind: "word" })); // the hook is whole on frame 0
-        const big = k.querySelector(".big"); if (big) Z.items.push({ el: big, t: i === 0 ? 0 : a + 0.02, kind: "big" });
+        spans.forEach((s, j) => Z.items.push({ el: s, t: i === 0 ? -1 : ts[j], kind: "word" })); // the hook is whole and still on frame 0
+        const big = k.querySelector(".big"); if (big) Z.items.push({ el: big, t: i === 0 ? -1 : a + 0.02, kind: "big" });
         Z.sfx.push({ at: a, kind: i === 0 ? "hit" : "whoosh" });
       });
     }
@@ -284,6 +284,8 @@
     await window.KIT.checkFonts(checks); await window.KIT.waitImages(checks);
     await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
     Z = { ...b, spec };
+    // the "Comment WORD" pill stays inside the 900 px safe width whatever the word
+    { const w = document.querySelector("#endc .pill .w"); let px = 150; while (w && px > 80 && w.closest(".pill").offsetWidth > 888) { px -= 4; w.style.fontSize = px + "px"; } }
     prepare(spec, checks);
     spec.data.beats.forEach((bt, i) => {
       if (!bt.vo) checks.push({ level: "error", msg: `Beat ${i + 1}: no spoken line (vo)` });

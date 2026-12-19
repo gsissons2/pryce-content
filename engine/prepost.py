@@ -25,7 +25,7 @@ KEYWORDS_FILE = ROOT / "config" / "comment-automations.json"
 CAROUSELS = {"redesign-carousel", "stat-carousel"}
 WORDS_PER_SEC = 2.9      # Emma on Eleven v4 at tempo 1.15, measured on Dec 2026 renders; only for estimates
 HOOK_SECS = 3.0
-WEBSITE = re.compile(r"\b(website|homepage|home page|site|web site)\b", re.I)
+WEBSITE = re.compile(r"\b(websites?|homepages?|home pages?|sites?|web sites?)\b", re.I)
 HOOKY = re.compile(r"(\?|\$|\d|\byou\b|\byour\b|\byou're\b|\bstop\b|\bnever\b|\bevery\b)", re.I)
 TAG = re.compile(r"\[[^\]]*\]")
 COMMENT_WORD = re.compile(r"\bComment\s+([A-Z]{3,})\b")
@@ -89,8 +89,42 @@ def _timeline(spec: dict, meta: dict | None, voice: list | None):
     return rows, duration, bool(voice and any(voice))
 
 
+def check_flash(spec: dict, rep: Report, meta: dict | None) -> float:
+    """A number flash (scene-video, data.scene "flash"): the whole hook and the number are on frame 0,
+    so the check is on the words, not on timing."""
+    d = spec.get("data", {})
+    f = d.get("flash") or {}
+    hook, value = str(f.get("hook") or ""), str(f.get("value") or "")
+    if not hook:
+        rep.fix("hook.no_hook", 15, "No hook (data.flash.hook).", 0.0, "hook")
+    else:
+        if len(_words(hook)) > 9:
+            rep.fix("hook.long", 8, f"The hook is {len(_words(hook))} words. Keep it to 9 or fewer: it is read in one glance.", 0.0, "hook")
+        if not HOOKY.search(hook):
+            rep.fix("hook.no_pull", 7, "The hook has no number, question or \"you/your\". Lead with the owner's loss.", 0.0, "hook")
+        if not WEBSITE.search(hook + " " + str(f.get("kicker") or "")):
+            rep.fix("hook.no_website", 6, "Neither the hook nor the kicker says website or homepage.", 0.0, "hook")
+    if not value:
+        rep.fix("flash.no_number", 15, "No big number (data.flash.value).", 0.0, "hook")
+    if not f.get("line"):
+        rep.fix("flash.no_line", 6, "No supporting line (data.flash.line): say what the number is a share of.", 0.9, "one idea")
+    elif len(_words(f["line"])) > 14 or _sentences(f["line"]) > 1:
+        rep.fix("idea.screen_line", 3, "The supporting line is long. One sentence, 14 words at most.", 0.9, "one idea")
+    if not f.get("source") or not spec.get("sources"):
+        rep.fix("flash.no_source", 10, "No source on screen (data.flash.source) or in \"sources\".", area="one idea")
+    n = len(_words(d.get("vo", "")))
+    if n > 18 or _sentences(d.get("vo", "")) > 1:
+        rep.fix("idea.spoken_line", 3, f"The spoken line is {n} words. One short sentence.", 0.5, "one idea")
+    dur = (meta or {}).get("duration") or float(d.get("secs") or 7)
+    if dur > 8.05:
+        rep.fix("pace.flash_long", 8, f"{dur:.1f} s long. A number flash is 6 to 8 s: cut the spoken line.", dur, "pacing")
+    return dur
+
+
 def check_video(spec: dict, rep: Report, meta: dict | None, voice: list | None):
     d = spec.get("data", {})
+    if spec.get("format") == "scene-video" and d.get("scene") == "flash":
+        return check_flash(spec, rep, meta)
     beats = d.get("beats") or []
     if not beats:
         rep.fix("video.no_beats", 10, "No beats to check: only story-style videos with data.beats get a full check", area="hook")
@@ -104,8 +138,9 @@ def check_video(spec: dict, rep: Report, meta: dict | None, voice: list | None):
         rep.fix("hook.voice_late", 10, f"The voice starts at {vo0:.1f} s. Start talking within the first second.", vo0, "hook")
     said_site = next((t for w, t in (w for r in rows for w in r[3]) if WEBSITE.search(w)), None)
     if said_site is None or said_site > HOOK_SECS:
-        on_screen = WEBSITE.search(first.get("text", "")) or (d.get("coverOpen") is not False and WEBSITE.search(
-            json.dumps(d.get("cover", {})) + " Website redesign"))
+        # a design 2 story video opens on the "Website redesign" banner; the other families only have their words
+        banner = " Website redesign" if spec.get("format") == "story-video" and d.get("coverOpen") is not False else ""
+        on_screen = WEBSITE.search(first.get("text", "")) or WEBSITE.search(json.dumps(d.get("cover", {})) + banner)
         if not on_screen:
             rep.fix("hook.no_website", 10, "Nobody says or shows \"website\" in the first 3 s. Put it in the first spoken line.",
                     said_site or 0.0, "hook")
@@ -142,7 +177,8 @@ def check_video(spec: dict, rep: Report, meta: dict | None, voice: list | None):
             rep.fix("pace.dead_air", 4, f"{gap:.1f} s of silence after beat {i + 1}. Trim it or start the next line sooner.", rows[i][2], "pacing")
             rep.dips.append((rows[i][2], 6))
         held = (rows[i + 1][0] if i + 1 < len(rows) else dur) - rows[i][0]
-        if held > 4.0 and pace < 20 and not beats[i].get("focus") and not beats[i].get("tap"):
+        moving = any(beats[i].get(k) for k in ("focus", "tap", "msgs", "lines", "notes", "left", "right", "big", "walk"))
+        if held > 4.0 and pace < 20 and not moving:
             pace += 3
             rep.fix("pace.long_hold", 3, f"Beat {i + 1} holds one picture for {held:.1f} s. Add a focus move or a tap.", rows[i][0], "pacing")
             rep.dips.append((rows[i][0] + 3, 5))

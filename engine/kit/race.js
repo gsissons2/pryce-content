@@ -316,6 +316,8 @@
     await window.KIT.waitImages(checks);
     await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
     R = { ...b, spec };
+    // the "Comment WORD" pill stays inside the 900 px safe width whatever the word
+    { const w = document.querySelector("#endc .pill .w"); let px = 150; while (w && px > 80 && w.closest(".pill").offsetWidth > 888) { px -= 4; w.style.fontSize = px + "px"; } }
     R.groups = spec.data.beats.map((bt, i) => bt.focus === "end" ? [] : groupTimes(spec.data, i, b.T[i][0], b.T[i][1]));
     prepare(spec, checks);
     spec.data.beats.forEach((bt, i) => {

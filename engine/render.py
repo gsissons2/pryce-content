@@ -163,9 +163,15 @@ def make_sfx(kind, path):
 def render_video(spec, outdir: Path, page, silent=False, ctx=None):
     # Deterministic: window.renderVideo(spec) prepares, window.frame(t) draws time t.
     voice, vchecks = [], []
+    d = spec["data"]
+    if spec["format"] == "scene-video" and d.get("scene") == "flash":
+        # a number flash has one optional spoken sentence (data.vo); the voice code works on beats
+        d["beats"] = [{"text": (d.get("flash") or {}).get("hook", ""), "vo": d.get("vo") or ""}]
     if spec["format"] in ("story-video", "race-video", "scene-video"):
         from voiceover import synthesize
         voice, vchecks = synthesize(spec, ROOT / "out" / ".vo-cache", silent=silent)
+        if voice and not any(voice):
+            voice = []  # no spoken line at all (a number flash without data.vo)
         if voice:
             spec["data"]["voDurations"] = [v["secs"] if v else None for v in voice]
             spec["data"]["voWords"] = [v.get("words") if v else None for v in voice]
