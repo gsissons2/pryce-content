@@ -230,6 +230,10 @@ A 20 second Reel with 91,000 likes (link reader issue 98) rewrites one hook five
 
 Proof layers may only use numbers the fact check accepts.
 
+## After the hook: the story loop check (videos)
+
+The hook opens a question; the rest of the script must keep one open until the last line. Every new video script from the week of 11 January 2027 goes through docs/WRITER.md, "Story loop check (videos)", before the clarity audit.
+
 ## Score every hook out of 10
 
 | Point | Marks | Full marks when |

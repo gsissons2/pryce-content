@@ -18,6 +18,49 @@ Graham on the queued posts: "90% are text on colour. We need more visuals. More 
 - **Show the website.** Every video shows a phone or a screen of an invented site from `screens/`. Story, race and walk videos already do. Kinetic, flash and receipt videos take `data.phone` (`{"screen": "kelpwater-before", "side": "right"}`, docs/FORMATS.md "Audience label and phone"), and without it they are text on colour and are not allowed. Pick a screen for the same kind of business as the reader, and `focus` the block the line is about. Chat and lock videos can't show a site: they count as pure text. At most 1 post in 7 may be pure text (a chat, a lock, or a stat carousel with no picture).
 - **Clarity audit, before a batch is queued.** Build the pack: `python engine/clarity.py queue/<new files> > pack.md` (it prints which number is which file on stderr, keep that to yourself). The pack is only what a viewer sees on screen in order, what the voice says and the caption. Give it, and nothing else, to a fresh reader with no context (a new Claude agent with no access to the repo), told to read as a 55-year-old motel or trade owner who has never heard of us. For each post they answer: who is this for, what is it telling me, what should I do, and give one verdict: CLEAR (got it in one read), SLOW (got it on a second read), UNCLEAR (a guess) or GIBBERISH (no idea). Anything that is not CLEAR is rewritten and audited again by another fresh reader. Put the final verdicts in the PR body.
 
+## Story loop check (videos) (Graham, Dec 2026)
+
+From a Reel Graham sent, approved for every NEW video script from the week of 11 January 2027 (`story-video`, `scene-video`, `race-video`). Scripts already in the queue are not rewritten for it. The idea: people do not skip boring videos, they skip finished ones. So a script keeps one question open from the first second to the last. It is a way of asking "what is the viewer still waiting for?" at every line, not a template of steps.
+
+Four parts:
+
+| Part | What it is | Ours |
+|---|---|---|
+| 1. Stakes | Someone to root for, something at risk and a clock, clear in the first 3 seconds. | "It's nine at night. Your website says ring the office." |
+| 2. The big question | One clear question, planted in the first seconds, that the viewer cannot answer yet. | "Can that guest still book tonight?" |
+| 3. The head fake | Set up the answer they expect, then turn to the real one, before the midpoint. | They expect a phone call. "But the office shut at four." |
+| 4. The re-hook | Each time a question is answered, the same line or the next one opens another. Nothing is fully resolved until the last line. | "So they book on Booking.com. What did that cost you?" |
+
+A **skip point** is a line where the viewer has nothing left to wait for:
+
+- the big question is already answered and no new one is open;
+- the line repeats what the screen already showed (a label, a tag, a receipt line, the sheet that just popped up);
+- it is setup with no risk attached;
+- two lines in a row end resolved;
+- more than one line follows the payoff.
+
+The check, after the script is written and before the clarity audit:
+
+1. Write the big question in one sentence. The spec has no free notes field and this check does not add one: put the sentence in the PR body, beside that post's hooks table.
+2. Walk the beats line by line, spoken line and on-screen text together, and mark every skip point.
+3. Rewrite each one, then walk it again. Most fixes move words, they do not add them: hold the number back one line, end the line on the question the next line answers, merge two closed lines into one.
+
+What a rewrite may not do:
+
+- Change a fact or a number. Every figure, sum and source stays exactly as the fact check passed it.
+- Hide the subject. The first on-screen line still says what the video is about and who it is for (`data.audience`, then a full plain sentence). Withholding the ANSWER is fine, hiding the SUBJECT is not: "Motel owners: a guest paid $400 for this weekend. How much reached you?" keeps the reader, the website and a number on frame 0 and still leaves the answer open.
+- Break the plain-sentence rules. Full sentences with a verb, no shorthand, on-screen text lifted from the spoken line, 6 words at most a beat, and no extra length (the 20.5 second warning still applies).
+- Leave a loop open. Every question the script plants is answered by the end, and the video still ends on one thing to do.
+
+Where it meets the older rules:
+
+- "Money lines first" and "the hook and its number on frame 0" stay. The number can be the stake (the $400 weekend) while the answer (what Booking.com kept) waits one line.
+- "Show the result early, then explain" stays for redesigns: the redesign can be on screen from the start as long as the viewer still does not know what changed or whether theirs does the same.
+- Story videos already need one turn ("so", "but", "same guest, our version"). From 11 January it lands before the midpoint.
+- Top of funnel how-tos have no money at risk. Their stake is the viewer's own website: a test with a result they do not know yet ("Count how many yours shows.").
+
+It does not replace the hook rules (`docs/HOOKS.md`), the fact check or the blind clarity audit. A script passes all four.
+
 ## Top of funnel posts (Graham, 19 Dec 2026)
 
 Graham on the first batch in the new style: "those ones are great, but they feel mainly MOF and BOF. I think TOF would be like website creation in general." Top of funnel comes first; the rest of the funnel is built on it later. A top of funnel post is for anyone who has a website for their business, and it is worth watching or saving even if they never hire anyone.
@@ -53,6 +96,7 @@ Three lane accounts run beside the main one, each for one kind of reader (`confi
 3. Read the open `weekly-review` issue (results and "Remix these winners") and the open `swipe-file` issue (Reels from web design studios and website builders that beat their own average). If there's no swipe-file issue, web search for 3 recent short-form videos from web design studios or website builders that clearly beat their account's usual numbers, and use those. Weight next week's mix toward what worked, never drop a format entirely on one bad week. Also read every open `swipe-link` issue (links Graham sent, read by the link reader, docs/LINKS.md): note each one's hook structure, pace and ending from its transcript and frame sheets, borrow structure only, say in the PR body what you used, and close it once used. See "Remix and swipe" below.
 4. Write the specs for the week (mix below) into `queue/`.
 4a. Hooks first (`docs/HOOKS.md`, "Write five, ship the best two"). For every post write five hooks from different structures and score each out of 10 with the rubric. The best (8 or more) is the post's hook. Put all five in the spec's `hooks` list with `"picked": true` on the best and `"runnerUp": true` on the second (SPEC.md `hooks`), and in the PR body as a table per post: hook, structure, score, with the chosen one and the runner-up marked. The week's five highest-scoring runner-ups each ship as a `variantOf` edit at least 3 days after the first, with a different first picture and style family (Daily mix allows 5 variants a week); the other runner-ups stay in the table for next week.
+4b. Story loop check, new video scripts from the week of 11 January 2027 ("Story loop check (videos)" above). For each video write the big question in one sentence, walk the beats, rewrite every skip point, and put the big question in the PR body beside that post's hooks table.
 5. If you need new photos, get them first (see Photos below). Then run `python engine/render.py queue/<new files> --out out/`. Fix every error and every warning by editing the spec, never the templates. Re-render until clean.
 5a. Read each post's `out/<id>/prepost.json` (the pre-post check). Fix every hook and one-idea point by editing the spec, and get every post to 80 or more. Under 60 the batch is held and won't post. `python engine/prepost.py queue/<spec>.json` checks a spec quickly before rendering.
 5b. Run the clarity audit ("Name the reader, show the website, check it reads" above) on the new specs. Rewrite and re-audit until every post is CLEAR.
