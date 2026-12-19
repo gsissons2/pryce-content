@@ -100,6 +100,13 @@ class TestResolve(unittest.TestCase):
         target = linkintake.page_target(page, SHARE)
         self.assertEqual(linkintake.parse(target)["id"], "DhHzcfrNRPF")
         self.assertEqual(linkintake.page_target('<link rel="canonical" href="https://www.instagram.com/" />', SHARE), "")
+        self.assertEqual(linkintake.page_target('x "url":"https:\\/\\/www.instagram.com\\/reel\\/DhHzcfrNRPF\\/" y', SHARE),
+                         "https://www.instagram.com/reel/DhHzcfrNRPF/")
+        two = "instagram.com/reel/AAAAAAA/ instagram.com/p/BBBBBBB/"
+        self.assertEqual(linkintake.page_target(two, SHARE), "")
+        with self.assertRaises(linkintake.Declined) as e:
+            linkintake.resolve(SHARE, hops({SHARE: (200, "")})[0])
+        self.assertIn("Copy link", str(e.exception))
         self.assertEqual(linkintake.resolve(SHARE, hops({SHARE: (200, target)})[0])["url"],
                          "https://www.instagram.com/reel/DhHzcfrNRPF/")
 

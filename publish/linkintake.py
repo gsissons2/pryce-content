@@ -120,12 +120,19 @@ def parse(url: str) -> dict | None:
 CANONICAL = re.compile(r'''<(?:link[^>]+rel="canonical"[^>]+href|meta[^>]+property="og:url"[^>]+content)="([^"]+)"''', re.I)
 
 
+POST_PATH = re.compile(r"instagram\.com\\*/(reels?|p)\\*/([A-Za-z0-9_-]{5,})")
+
+
 def page_target(body: str, base: str) -> str:
-    """Where a share page says it lives (its own canonical or og:url address), if that names a post."""
+    """Where a share page says it lives: its canonical or og:url address, or the one post it names."""
     for m in CANONICAL.finditer(body or ""):
         target = urljoin(base, html.unescape(m.group(1)))
         if parse(target):
             return target
+    named = {(("p" if m.group(1) == "p" else "reel"), m.group(2)) for m in POST_PATH.finditer(body or "")}
+    if len(named) == 1:  # only when the page names exactly one post; two would be a guess
+        kind, code = named.pop()
+        return f"https://www.instagram.com/{kind}/{code}/"
     return ""
 
 
@@ -136,7 +143,16 @@ def _location(url: str) -> tuple[int, str]:
                          allow_redirects=False, stream=True)
         loc = r.headers.get("Location", "")
         if r.status_code == 200 and "html" in r.headers.get("Content-Type", ""):
-            loc = page_target(next(r.iter_content(400_000, decode_unicode=False), b"").decode("utf-8", "replace"), url)
+            body = b""
+            for chunk in r.iter_content(65536):
+                body += chunk
+                if len(body) > 1_500_000:
+                    break
+            text = body.decode("utf-8", "replace")
+            loc = page_target(text, url)
+            title = re.search(r"<title[^>]*>([^<]{0,80})", text)
+            print(f"share page: {len(body)} bytes, title {title.group(1).strip() if title else 'none'!r}, "
+                  f"{len(set(POST_PATH.findall(text)))} post address(es), login form: {'loginForm' in text or '/accounts/login' in text}")
         r.close()
     except requests.RequestException as e:
         raise Declined(f"couldn't open the link ({type(e).__name__})") from None
@@ -173,6 +189,9 @@ def resolve(url: str, location: Callable[[str], tuple[int, str]] = _location) ->
         if status >= 400:
             raise Declined(f"{name} answered HTTP {status} for this link. It may be deleted, private or mistyped")
         break
+    if "/share/" in urlsplit(url).path:
+        raise Declined(f"{name} didn't say which post this share link points to without a login. "
+                       "Open it in the app, tap the three dots, Copy link, and send that link instead")
     raise Declined("this link doesn't point to a single post (a profile, search or audio page?). "
                    "Send the link to one Reel, post, Short or TikTok")
 

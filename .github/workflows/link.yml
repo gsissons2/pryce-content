@@ -38,9 +38,6 @@ jobs:
       matrix:
         url:
           - https://www.instagram.com/share/GpsPNiCDq
-          - https://www.instagram.com/reels/DhHzcfrNRPF/
-          - https://www.youtube.com/shorts/WFMqJhwcZ0Y
-          - https://www.tiktok.com/@alipinedacreates/video/7330363782834752774
     env:
       LINK_URL: ${{ inputs.url || matrix.url }}
       LINK_NOTE: ${{ inputs.note }}
