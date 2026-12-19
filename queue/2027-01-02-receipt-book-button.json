@@ -1,13 +1,14 @@
 {
  "id": "2027-01-02-receipt-book-button",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
   "instagram": "2027-01-02T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "B&B owners: the guest found you on your own website. So why did the booking come through Booking.com?\nIf your Book button opens Booking.com, it keeps about 15%, which is $60 of a 2-night, $400 stay. Tap your Book button tonight and see where it goes.\n\nComment DATES and send you a free 2-minute video of your own website on a phone, and the first thing I’d fix.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
+  "instagram": "B&B owners: the guest found you on your own website. So why did the booking come through Booking.com?\nIf your Book button opens Booking.com, it keeps about 15%, which is $60 of a 2-night, $400 stay. Press your Book button tonight and see where it goes.\n\nComment AUDIT and I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
  },
  "alt": [],
  "variantOf": "2026-12-30-kinetic-own-guest",
@@ -44,7 +45,7 @@
    "oneTake": true
   },
   "receipt": {
-   "title": "Booking statement",
+   "title": "One weekend booking",
    "sub": "Garden Room · Fri 8 to Sun 10 Jan"
   },
   "beats": [
@@ -53,7 +54,7 @@
     "vo": "[dry] Your website's Book button opens Booking.com. That costs you fifteen percent.",
     "lines": [
      {
-      "l": "Guest found you on",
+      "l": "The guest was on",
       "r": "Your website"
      },
      {
@@ -98,13 +99,13 @@
    },
    {
     "text": "",
-    "vo": "[warm] Comment DATES and I'll check where your button goes."
+    "vo": "[warm] Comment AUDIT for a free check of your website."
    }
   ],
   "cta": {
-   "word": "DATES",
-   "kicker": "Where does your Book button go?",
-   "sub": "I’ll send you a free 2-minute video of your own website on a phone, and the first thing I’d fix."
+   "word": "AUDIT",
+   "kicker": "Want a free check of your website?",
+   "sub": "I’ll send you a link to book it. I look at your website on a phone and tell you what to fix first."
   },
   "audience": "B&B owners",
   "phone": {

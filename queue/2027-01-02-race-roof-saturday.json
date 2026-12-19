@@ -1,6 +1,7 @@
 {
  "id": "2027-01-02-race-roof-saturday",
  "format": "race-video",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -8,10 +9,10 @@
   "youtube": "2027-01-02T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Roofers: it’s 7:10 on a Saturday morning and a customer’s ceiling is dripping.\nCan they tap a Call button on your website, or does it show a quote form and office hours of Monday to Friday?\n\nComment ROOF and send you a free 2-minute video of your own website on a phone, and the first thing I’d fix.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "instagram": "Roofers: it’s 7:10 on a Saturday morning and a customer’s ceiling is dripping.\nCan they tap a Call button on your website, or does it show a quote form and office hours of Monday to Friday?\n\nSave this and try calling yourself from your own website tonight. Follow for one website fix a day.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
   "youtube": {
    "title": "How to get more roofing leads: can a customer call you in 5 seconds?",
-   "description": "Saturday, 7:10 am, a leaking roof. One roofer’s website shows office hours and a quote form. The other has a Call button and says it does weekend call-outs. Open your website on a phone and see how fast you can tap Call. Comment ROOF for a free 2-minute video of your own website on a phone, or visit prycedigital.com/audit"
+   "description": "Saturday, 7:10 am, a leaking roof. One roofer’s website shows office hours and a quote form. The other has a Call button and says it does weekend call-outs. Open your website on a phone and see how fast you can tap Call. Save this and try it tonight."
   }
  },
  "alt": [],
@@ -50,8 +51,8 @@
   "clock": "07:10",
   "clockSec": 2,
   "labels": {
-   "left": "Quote form only",
-   "right": "Call button up top"
+   "left": "The usual website",
+   "right": "The same website, fixed"
   },
   "done": {
    "left": "✕ Called someone else",
@@ -64,33 +65,18 @@
    {
     "focus": "both",
     "text": "Can customers call from your website?",
-    "vo": "[urgent] Can customers call you from your website? It's seven am Saturday and a roof is leaking.",
+    "vo": "[urgent] Can customers call you from your website? It’s seven on Saturday morning and a roof is leaking.",
     "left": [
      {
       "tap": "button",
       "at": 1.6
      }
-    ],
-    "right": [
-     {
-      "tap": "call",
-      "at": 1.2
-     },
-     {
-      "sheet": true,
-      "at": 1.45
-     }
     ]
    },
    {
-    "focus": "right-big",
-    "text": "Here one tap starts the call.",
-    "vo": "[upbeat] Here one tap starts the call."
-   },
-   {
     "focus": "left-big",
-    "text": "This website says ‘Monday to Friday’.",
-    "vo": "[dry] This website has a quote form and says Monday to Friday.",
+    "text": "The usual website wants a form.",
+    "vo": "[dry] The usual website wants a form filled in, and the office opens Monday.",
     "left": [
      {
       "sheet": true,
@@ -110,9 +96,24 @@
     ]
    },
    {
-    "focus": "end",
-    "text": "Comment ROOF.",
-    "vo": "[warm] Comment ROOF and I'll check yours for free."
+    "focus": "right-big",
+    "text": "Fixed, one tap starts the call.",
+    "vo": "[upbeat] On the same website, fixed, one tap starts the call.",
+    "right": [
+     {
+      "tap": "call",
+      "at": 0.5
+     },
+     {
+      "sheet": true,
+      "at": 0.75
+     }
+    ]
+   },
+   {
+    "focus": "both",
+    "text": "Try calling yourself from your website.",
+    "vo": "[warm] Tonight, try calling yourself from your website. Save this."
    }
   ],
   "sheets": {
@@ -131,11 +132,6 @@
   "lost": {
    "title": "Called the next roofer",
    "sub": "It is Saturday 7:10 am and the office opens Monday"
-  },
-  "cta": {
-   "word": "ROOF",
-   "kicker": "How fast can a customer call you?",
-   "sub": "I’ll send you a free 2-minute video of your own website on a phone, and the first thing I’d fix."
   },
   "audience": "Roofers"
  },

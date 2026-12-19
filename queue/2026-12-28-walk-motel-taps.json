@@ -1,13 +1,19 @@
 {
  "id": "2026-12-28-walk-motel-taps",
  "format": "race-video",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
-  "instagram": "2026-12-28T20:30:00+11:00"
+  "instagram": "2026-12-28T07:30:00+11:00",
+  "youtube": "2026-12-28T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Motel owners: can a guest see a room price on your website without hunting for it?\nOn a typical motel booking page it takes three taps and there is still no price, so the guest books on Booking.com instead. Booking.com keeps about 15%, which is $41.70 of a $278 stay.\n\nComment DATES and send you a free 2-minute video of your own website on a phone, with the taps counted.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
+  "instagram": "Motel owners: can a guest see a room price on your website without hunting for it?\nOn a typical motel booking page it takes three taps and there is still no price, so the guest books on Booking.com instead. Booking.com keeps about 15%, which is $41.70 of a $278 stay.\n\nSave this and count the taps to a price on your own website tonight. Follow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "youtube": {
+   "title": "What to put on a motel website: show the price first",
+   "description": "On a typical motel booking page it takes three taps and there is still no room price, so the guest books on Booking.com instead, and Booking.com keeps about 15%, which is $41.70 of a $278 stay. The same website, fixed, shows the price on the first screen. Save this and count the taps to a price on your own website tonight."
+  }
  },
  "alt": [],
  "hooks": [
@@ -66,8 +72,8 @@
     "left": [
      {
       "type": [
-       " ",
-       " "
+       "Sat 9 Jan",
+       "Mon 11 Jan"
       ],
       "into": "engine",
       "at": 0.7,
@@ -103,8 +109,8 @@
    },
    {
     "focus": "right-big",
-    "text": "One tap books the room.",
-    "vo": "[upbeat] The fixed website shows the price. One tap books the room.",
+    "text": "The fixed website shows the price.",
+    "vo": "[upbeat] The fixed website shows the price first, with the Book button right under it.",
     "right": [
      {
       "tap": "book",
@@ -117,9 +123,9 @@
     ]
    },
    {
-    "focus": "end",
-    "text": "Comment DATES.",
-    "vo": "[warm] Comment DATES for a free video of your website."
+    "focus": "both",
+    "text": "Count the taps on yours tonight.",
+    "vo": "[warm] Save this, and count the taps on yours tonight."
    }
   ],
   "sheets": {
@@ -138,11 +144,6 @@
   "lost": {
    "title": "Booked on Booking.com",
    "sub": "Booking.com keeps $41.70 of this $278 stay"
-  },
-  "cta": {
-   "word": "DATES",
-   "kicker": "How many taps does your website take?",
-   "sub": "I’ll send you a free 2-minute video of your own website on a phone, with the taps counted."
   },
   "audience": "Motel owners"
  },

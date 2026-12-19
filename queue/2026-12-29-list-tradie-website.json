@@ -1,0 +1,220 @@
+{
+ "id": "2026-12-29-list-tradie-website",
+ "format": "list-carousel",
+ "funnel": "top",
+ "design": 2,
+ "schedule": {
+  "instagram": "2026-12-29T19:00:00+11:00",
+  "tiktok": "2026-12-29T19:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Tradies: 15 things your website needs to win the call. Save this and check yours on your phone tonight.\n\nThe first screen: name the job you fix, a number that rings when tapped, your suburbs, when you can come, and a Call button that stays in reach.\n\nProof you are real: your own job photos, your licence, your reviews, what you promise, a rough price.\n\nEasy to reach: a short form, a way to send a photo, when you will reply, what to do after hours, and the same details as your Google listing.\n\nFollow for one website fix a day.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #smallbusinessowner #webdesign",
+  "tiktok": "Tradies: 15 things your website needs to win the call. Save it and check yours on your phone tonight. #tradiebusiness #smallbusinessowner #webdesign"
+ },
+ "alt": [
+  "Tradies: 15 things your website needs to win the call. Small phones show example trade websites.",
+  "The first screen. 1, name the job you fix: Blocked drain, no hot water. Their problem, in their words. 2, a number that rings: Tapping it on a phone should start the call. 3, list your suburbs: People want a tradie near them. Say where you go. 4, say when you can come: Today, this week, weekends. Tell them before they have to ask. 5, keep the button in reach: The Call button should stay on screen while they scroll.",
+  "Proof you are real. 6, show your own jobs: Photos of work you did, not stock pictures. 7, say you are licensed: Licensed and insured, said plainly near the top. 8, point to your reviews: Link to your Google reviews so people can read them. 9, say what you promise: A fixed price before you start, a warranty, when you charge. 10, give a rough price: Even a from price or a price range saves a phone call.",
+  "Easy to reach. 11, keep the form short: Name, number and what is wrong. That is enough to ring back. 12, let them send a photo: A picture of the leak tells you more than a paragraph. 13, say when you will reply: Within the hour, or by tomorrow morning. Then do it. 14, cover after hours: Say what to do when it can’t wait until morning. 15, match your google listing: Same name, number and hours as your Google profile.",
+  "Worth keeping. Save this. Check yours tonight. Open your website on your phone and go down the list. Follow for one website fix a day."
+ ],
+ "hooks": [
+  {
+   "text": "15 things your website needs to win the call",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "The 5 things a customer looks for on your first screen",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "15 things to check on your website before the phones get busy",
+   "score": 7
+  },
+  {
+   "text": "10 things on your website that prove you are a real tradie",
+   "score": 7
+  },
+  {
+   "text": "Everything a tradie’s website needs, on one page",
+   "score": 6
+  }
+ ],
+ "data": {
+  "audience": "Tradies",
+  "hook": "15 things your website needs to win the call",
+  "footer": "Save this. Check yours tonight.",
+  "cover": {
+   "bg": "amber",
+   "screens": [
+    "southgate-after",
+    "tarrowby-after",
+    "coppervane-after",
+    "brindlow-after"
+   ]
+  },
+  "groups": [
+   {
+    "title": "The first screen",
+    "items": [
+     {
+      "name": "Name the job you fix",
+      "why": "Blocked drain, no hot water. Their problem, in their words.",
+      "visual": {
+       "screen": "southgate-after",
+       "focus": "hero",
+       "at": [
+        0.5,
+        0.75
+       ]
+      }
+     },
+     {
+      "name": "A number that rings",
+      "why": "Tapping it on a phone should start the call.",
+      "visual": {
+       "screen": "southgate-after",
+       "focus": "call"
+      }
+     },
+     {
+      "name": "List your suburbs",
+      "why": "People want a tradie near them. Say where you go.",
+      "visual": {
+       "screen": "coppervane-after",
+       "focus": "area"
+      }
+     },
+     {
+      "name": "Say when you can come",
+      "why": "Today, this week, weekends. Tell them before they have to ask.",
+      "visual": {
+       "screen": "coppervane-after",
+       "focus": "hero",
+       "at": [
+        0.5,
+        0.62
+       ]
+      }
+     },
+     {
+      "name": "Keep the button in reach",
+      "why": "The Call button should stay on screen while they scroll.",
+      "visual": {
+       "screen": "tarrowby-after",
+       "focus": "call"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Proof you are real",
+    "items": [
+     {
+      "name": "Show your own jobs",
+      "why": "Photos of work you did, not stock pictures.",
+      "visual": {
+       "screen": "southgate-after",
+       "focus": "job-photos"
+      }
+     },
+     {
+      "name": "Say you are licensed",
+      "why": "Licensed and insured, said plainly near the top.",
+      "visual": {
+       "screen": "southgate-after",
+       "focus": "header"
+      }
+     },
+     {
+      "name": "Point to your reviews",
+      "why": "Link to your Google reviews so people can read them.",
+      "visual": {
+       "icon": "star"
+      }
+     },
+     {
+      "name": "Say what you promise",
+      "why": "A fixed price before you start, a warranty, when you charge.",
+      "visual": {
+       "screen": "tarrowby-after",
+       "focus": "job-photos",
+       "at": [
+        0.5,
+        -0.25
+       ]
+      }
+     },
+     {
+      "name": "Give a rough price",
+      "why": "Even a from price or a price range saves a phone call.",
+      "visual": {
+       "screen": "brindlow-after",
+       "focus": "quote",
+       "at": [
+        0.5,
+        0.1
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "title": "Easy to reach",
+    "items": [
+     {
+      "name": "Keep the form short",
+      "why": "Name, number and what is wrong. That is enough to ring back.",
+      "visual": {
+       "icon": "list"
+      }
+     },
+     {
+      "name": "Let them send a photo",
+      "why": "A picture of the leak tells you more than a paragraph.",
+      "visual": {
+       "screen": "brindlow-after",
+       "focus": "quote",
+       "at": [
+        0.5,
+        0.75
+       ]
+      }
+     },
+     {
+      "name": "Say when you will reply",
+      "why": "Within the hour, or by tomorrow morning. Then do it.",
+      "visual": {
+       "icon": "clock"
+      }
+     },
+     {
+      "name": "Cover after hours",
+      "why": "Say what to do when it can’t wait until morning.",
+      "visual": {
+       "screen": "tarrowby-after",
+       "focus": "weekend"
+      }
+     },
+     {
+      "name": "Match your Google listing",
+      "why": "Same name, number and hours as your Google profile.",
+      "visual": {
+       "icon": "search"
+      }
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "kicker": "Worth keeping",
+   "headline": "Save this. Check yours tonight.",
+   "sub": "Open your website on your phone and go down the list. Follow for one website fix a day.",
+   "label": "",
+   "url": ""
+  }
+ },
+ "published": {}
+}

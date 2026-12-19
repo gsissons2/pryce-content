@@ -1,6 +1,7 @@
 {
  "id": "2027-01-01-flash-trades-one-in-four",
  "format": "scene-video",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -8,10 +9,10 @@
   "youtube": "2027-01-01T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Tradies: is your website quick enough on a customer’s phone?\nWe ran Google’s speed test on 2,049 Australian trade websites. Nearly 1 in 4 (23.2%) were rated poor for speed on a phone. A customer in a hurry won’t wait for a slow page.\n\nComment SPEED and I’ll send you a free 2-minute video of your own website loading on a phone, and the first thing I’d fix.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #smallbusinessowner #webdesign",
+  "instagram": "Tradies: is your website quick enough on a customer’s phone?\nWe ran Google’s speed test on 2,049 Australian trade websites. Nearly 1 in 4 (23.2%) scored under 50 out of 100 for speed on a phone, which Google rates poor. A customer in a hurry won’t wait for a slow page.\n\nTime yours tonight: turn off the wifi, open your website on your phone and count the seconds. Follow for one website fix a day.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #smallbusinessowner #webdesign",
   "youtube": {
    "title": "Do tradies need a fast website? 1 in 4 trade websites rated poor",
-   "description": "We ran Google’s lab speed test on 2,049 Australian trade websites. 23.2% were rated poor for speed on a phone. Comment SPEED for a free 2-minute video of your own website loading on a phone, or visit prycedigital.com/audit"
+   "description": "We ran Google’s lab speed test on 2,049 Australian trade websites. 23.2% scored under 50 out of 100 for speed on a phone, which Google rates poor. Time yours tonight: turn off the wifi, open your website on your phone and count the seconds."
   }
  },
  "alt": [],
@@ -53,10 +54,10 @@
    "qualifier": "Nearly",
    "value": "1 in 4",
    "share": 23.2,
-   "line": "trade websites we tested were rated poor for speed on a phone.",
-   "source": "Pryce Digital study, 2,049 Australian trade websites, Google’s lab speed test, 2026. Exact figure: 23.2% rated poor."
+   "line": "trade websites were too slow on a phone, by Google’s test. Time yours tonight.",
+   "source": "Pryce Digital study, 2,049 Australian trade websites, Google’s lab test, 2026. 23.2% scored under 50 out of 100."
   },
-  "vo": "[dry] Nearly one in four trade websites we tested were rated poor for speed on a phone.",
+  "vo": "[dry] Nearly one in four trade websites we tested were too slow on a phone, by Google’s test.",
   "audience": "Tradies",
   "phone": {
    "screen": "coppervane-before",

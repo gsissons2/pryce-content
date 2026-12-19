@@ -1,6 +1,7 @@
 {
  "id": "2026-12-31-chat-sparky-closed",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -41,19 +42,19 @@
   },
   "chat": {
    "name": "A customer",
-   "sub": "Text message to you"
+   "sub": "Texting you, the electrician"
   },
   "beats": [
    {
     "text": "Your website doesn’t say you’re open.",
-    "vo": "[dry] You're open this week. Your website doesn't say so.",
+    "vo": "[dry] Your website doesn’t say you’re open. So a customer has to text and ask.",
     "msgs": [
      {
       "time": "Thu 31 Dec 4:12 pm"
      },
      {
-      "from": "me",
-      "text": "Hi, our power’s tripped and we’ve got 12 coming at 7. Are you working today?"
+      "from": "them",
+      "text": "Hi, our power’s tripped and we’ve got 12 coming at 7. Your website doesn’t say. Are you working today?"
      }
     ]
    },
@@ -62,13 +63,10 @@
     "vo": "[sigh] You miss the text, so the customer finds another electrician.",
     "msgs": [
      {
-      "seen": "Delivered"
-     },
-     {
       "time": "4:31 pm"
      },
      {
-      "from": "me",
+      "from": "them",
       "text": "All good, found someone who’s open."
      }
     ]
@@ -81,8 +79,11 @@
       "time": "6:05 pm"
      },
      {
-      "from": "them",
+      "from": "me",
       "text": "Sorry, just saw this! Yes, we’re open all January."
+     },
+     {
+      "seen": "Delivered"
      }
     ]
    },
@@ -97,8 +98,8 @@
   ],
   "cta": {
    "word": "AUDIT",
-   "kicker": "Does your website say you’re open?",
-   "sub": "I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first."
+   "kicker": "Want a free check of your website?",
+   "sub": "I’ll send you a link to book it. I look at your website on a phone and tell you what to fix first."
   },
   "audience": "Electricians"
  },
