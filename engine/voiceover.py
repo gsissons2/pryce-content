@@ -6,8 +6,14 @@ re-rendering an unchanged spec costs nothing. Neighbouring lines are sent as con
 
 Settings (env): ELEVENLABS_API_KEY (secret), ELEVENLABS_VOICE_ID (optional, default below),
 ELEVENLABS_MODEL (optional). A spec's data.voice overrides the voice and delivery for that video.
+
+Saved voice (env VO_SHARED, a folder): clips are looked up there before the API is called, and every
+clip the API makes is copied there. The workflows point it at a checkout of the `voice` branch, so a
+line is paid for once, whichever PR or run voiced it first (19 Dec 2026: previews re-voiced every
+rewrite on every push and used the whole month's credits in a night). engine/prevoice.py fills the
+same folder with takes made ahead of time, so a render needs no API call at all for those.
 """
-import hashlib, json, os, subprocess
+import hashlib, json, os, shutil, subprocess
 from pathlib import Path
 
 API = "https://api.elevenlabs.io/v1/text-to-speech/{voice}"
@@ -19,6 +25,82 @@ DEFAULT_MODEL = "eleven_v4"
 DEFAULT_TEMPO = 1.15  # v4 has no speed setting; the finished clip is sped up, pitch kept
 # Plain delivery, not an ad read, but quick: Graham found 1.0 and 1.15 too slow. 1.2 is the API maximum.
 SETTINGS = {"stability": 0.0, "similarity_boost": 0.75, "style": 0.15, "use_speaker_boost": True, "speed": 1.2}
+
+
+def _shared():
+    d = os.environ.get("VO_SHARED")
+    return Path(d) if d else None
+
+
+def _pull(cache: Path, *names) -> bool:
+    """Copy a clip's files from the saved voice into the working cache. True if all are now there."""
+    sh = _shared()
+    if sh and not all((cache / n).exists() for n in names) and all((sh / n).exists() for n in names):
+        cache.mkdir(parents=True, exist_ok=True)
+        for n in names:
+            shutil.copyfile(sh / n, cache / n)
+    return all((cache / n).exists() for n in names)
+
+
+def _share(cache: Path, *names):
+    """Copy a clip the API just made into the saved voice, so no other run pays for it again."""
+    sh = _shared()
+    if not sh:
+        return
+    sh.mkdir(parents=True, exist_ok=True)
+    for n in names:
+        if (cache / n).exists():
+            shutil.copyfile(cache / n, sh / n)
+
+
+def delivery(spec: dict):
+    """(voice, model, settings, tempo, tagged) for a spec, from the defaults, the env and data.voice."""
+    # A spec can try another voice or delivery: "voice": {"id", "speed", "stability", "style"}.
+    over = spec.get("data", {}).get("voice") or {}
+    voice = over.get("id") or os.environ.get("ELEVENLABS_VOICE_ID") or DEFAULT_VOICE
+    model = over.get("model") or os.environ.get("ELEVENLABS_MODEL") or DEFAULT_MODEL
+    settings = {**SETTINGS, **{k: over[k] for k in ("speed", "stability", "style", "similarity_boost") if k in over}}
+    # v3/v4 models take [audio tags] for delivery but only stability and similarity; they have no
+    # speed control, so "tempo" speeds the finished clip up instead (pitch kept).
+    tagged = model.startswith(("eleven_v3", "eleven_v4"))
+    if tagged:
+        settings = {k: settings[k] for k in ("stability", "similarity_boost")}
+    elif "stability" not in over:
+        settings["stability"] = 0.5  # v2 models get muddy at 0
+    tempo = float(over.get("tempo", DEFAULT_TEMPO if tagged else 1.0))
+    return voice, model, settings, tempo, tagged
+
+
+def line_body(lines, i, model, settings, tagged):
+    return {"text": lines[i], "model_id": model, "voice_settings": settings,
+            "previous_text": None if tagged else " ".join(l for l in lines[:i] if l)[-600:] or None,
+            "next_text": None if tagged else " ".join(l for l in lines[i + 1:] if l)[:600] or None}
+
+
+def line_key(voice, body, tempo):
+    return hashlib.sha256(json.dumps([voice, body, tempo, "ts"], sort_keys=True).encode()).hexdigest()[:20]
+
+
+def take_script(lines):
+    """The whole script as one text, and each line's (first spoken character, end) in it."""
+    import re
+    text, spans = "", []
+    for l in lines:
+        if not l:
+            spans.append(None)
+            continue
+        if text:
+            text += " "
+        # start on the first spoken character, after any leading [audio tags]
+        lead = re.match(r"(\s*\[[^\]]*\]\s*)*", l).end()
+        spans.append((len(text) + lead, len(text) + len(l)))
+        text += l
+    return text, spans
+
+
+def take_key(voice, text, model, settings, tempo):
+    body = {"text": text, "model_id": model, "voice_settings": settings}
+    return hashlib.sha256(json.dumps([voice, body, tempo, "onetake"], sort_keys=True).encode()).hexdigest()[:20]
 
 
 def _secs(path: Path) -> float:
@@ -33,22 +115,8 @@ def synthesize(spec: dict, cache: Path, silent: bool = False):
     key = os.environ.get("ELEVENLABS_API_KEY")
     if silent:
         return [], [{"level": "warn", "msg": "Rendered without voiceover (--silent)"}]
-    if not key:
-        return [], [{"level": "error", "msg": "No ELEVENLABS_API_KEY, so no voiceover. Add the secret, or render with --silent for a local preview"}]
-    import requests
-    # A spec can try another voice or delivery: "voice": {"id", "speed", "stability", "style"}.
     over = spec.get("data", {}).get("voice") or {}
-    voice = over.get("id") or os.environ.get("ELEVENLABS_VOICE_ID") or DEFAULT_VOICE
-    model = over.get("model") or os.environ.get("ELEVENLABS_MODEL") or DEFAULT_MODEL
-    settings = {**SETTINGS, **{k: over[k] for k in ("speed", "stability", "style", "similarity_boost") if k in over}}
-    # v3/v4 models take [audio tags] for delivery but only stability and similarity; they have no
-    # speed control, so "tempo" speeds the finished clip up instead (pitch kept).
-    tagged = model.startswith(("eleven_v3", "eleven_v4"))
-    if tagged:
-        settings = {k: settings[k] for k in ("stability", "similarity_boost")}
-    elif "stability" not in over:
-        settings["stability"] = 0.5  # v2 models get muddy at 0
-    tempo = float(over.get("tempo", DEFAULT_TEMPO if tagged else 1.0))
+    voice, model, settings, tempo, tagged = delivery(spec)
     cache.mkdir(parents=True, exist_ok=True)
     lines = [(b.get("vo") or "").strip() for b in beats]
     out, checks = [], []
@@ -70,12 +138,19 @@ def synthesize(spec: dict, cache: Path, silent: bool = False):
         if took[i]:
             out.append(took[i])
             continue
-        body = {"text": text, "model_id": model, "voice_settings": settings,
-                "previous_text": None if tagged else " ".join(l for l in lines[:i] if l)[-600:] or None,
-                "next_text": None if tagged else " ".join(l for l in lines[i + 1:] if l)[:600] or None}
-        h = hashlib.sha256(json.dumps([voice, body, tempo, "ts"], sort_keys=True).encode()).hexdigest()[:20]
+        body = line_body(lines, i, model, settings, tagged)
+        h = line_key(voice, body, tempo)
         path, wpath = cache / f"{h}.mp3", cache / f"{h}.words.json"
         if not path.exists():
+            _pull(cache, path.name, wpath.name)
+        if not path.exists() and not key:
+            # the key is only needed for a line that is not in the saved voice
+            checks.append({"level": "error", "msg": f"Voiceover beat {i + 1}: not in the saved voice and no ELEVENLABS_API_KEY. "
+                                                    "Add the secret, or render with --silent for a local preview"})
+            out.append(None)
+            continue
+        if not path.exists():
+            import requests
             # with timestamps, so the on-screen words can appear as they're said
             r = requests.post(API.format(voice=voice) + "/with-timestamps", params={"output_format": "mp3_44100_128"},
                               headers={"xi-api-key": key},
@@ -96,6 +171,7 @@ def synthesize(spec: dict, cache: Path, silent: bool = False):
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af",
                             f"{trim},areverse,{trim},areverse" + (f",atempo={tempo}" if tempo != 1.0 else ""), "-c:a", "libmp3lame", "-b:a", "128k", str(path)], check=True)
             raw.unlink()
+            _share(cache, path.name, wpath.name)
         words = json.loads(wpath.read_text()) if wpath.exists() else []
         out.append({"path": path, "secs": round(_secs(path), 3), "words": words})
     if len(out) != len(lines):  # one clip (or None) per beat, always: a mismatch plays lines over the wrong beats
@@ -148,22 +224,15 @@ _TRIM = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.03"
 
 def _one_take(lines, voice, model, settings, tempo, key, cache: Path):
     """Whole script in one request (with timestamps), split into one clip per beat."""
-    import base64, re, requests
-    text, spans = "", []
-    for l in lines:
-        if not l:
-            spans.append(None)
-            continue
-        if text:
-            text += " "
-        # start on the first spoken character, after any leading [audio tags]
-        lead = re.match(r"(\s*\[[^\]]*\]\s*)*", l).end()
-        spans.append((len(text) + lead, len(text) + len(l)))
-        text += l
+    import base64
+    text, spans = take_script(lines)
     body = {"text": text, "model_id": model, "voice_settings": settings}
-    h = hashlib.sha256(json.dumps([voice, body, tempo, "onetake"], sort_keys=True).encode()).hexdigest()[:20]
+    h = take_key(voice, text, model, settings, tempo)
     raw, meta = cache / f"{h}.take.mp3", cache / f"{h}.take.json"
-    if not (raw.exists() and meta.exists()):
+    if not _pull(cache, raw.name, meta.name):
+        if not key:
+            raise RuntimeError("not in the saved voice and no ELEVENLABS_API_KEY")
+        import requests
         r = requests.post(API.format(voice=voice) + "/with-timestamps", params={"output_format": "mp3_44100_128"},
                           headers={"xi-api-key": key}, json=body, timeout=180)
         if r.status_code != 200:
@@ -176,7 +245,13 @@ def _one_take(lines, voice, model, settings, tempo, key, cache: Path):
             raise RuntimeError("timestamps don't line up with the script")
         raw.write_bytes(base64.b64decode(j["audio_base64"]))
         meta.write_text(json.dumps({"s": al["character_start_times_seconds"], "e": al["character_end_times_seconds"]}))
+        _share(cache, raw.name, meta.name)
     al = json.loads(meta.read_text())
+    return cut_take(raw, al, spans, text, tempo, [cache / f"{h}.b{i}.mp3" for i in range(len(spans))])
+
+
+def cut_take(raw: Path, al: dict, spans, text, tempo, paths):
+    """Cut one recording of the whole script into a clip per beat, at `paths`."""
     total = _secs(raw)
     real = [sp for sp in spans if sp]
     out = []
@@ -190,12 +265,16 @@ def _one_take(lines, voice, model, settings, tempo, key, cache: Path):
         if not (0 <= start < end <= total + 0.05):
             out.append(None)  # cut out of range: read this beat on its own
             continue
-        path = cache / f"{h}.b{i}.mp3"
+        path = paths[i]
         if not path.exists():
             # trim the silence at each end; a very short or quiet cut can trim to nothing, so then keep it whole
-            for af in (f"{_TRIM},areverse,{_TRIM},areverse", "anull"):
+            # The cut is made inside the filter chain, before the speed-up. As output options, -ss/-to are
+            # applied after atempo has squeezed the timeline, so with tempo 1.15 every beat after the first
+            # started 15% late (into the next line) and the last one came out nearly empty (found 19 Dec 2026).
+            cut = f"atrim={start:.3f}:{end:.3f},asetpts=PTS-STARTPTS"
+            for af in (f"{cut},{_TRIM},areverse,{_TRIM},areverse", cut):
                 af += f",atempo={tempo}" if tempo != 1.0 else ""
-                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-ss", f"{start:.3f}", "-to", f"{end:.3f}",
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw),
                                 "-af", af, "-c:a", "libmp3lame", "-b:a", "128k", str(path)], check=True)
                 if path.exists() and path.stat().st_size > 2000:
                     break

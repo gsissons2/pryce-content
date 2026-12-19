@@ -66,18 +66,12 @@ jobs:
       BASE_REF: ${{ github.base_ref }}
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
       ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
+      VO_SHARED: ${{ github.workspace }}/_voice
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
-      # keep ElevenLabs clips between runs (keyed by text + voice + settings in engine/voiceover.py),
-      # so a re-render of an unchanged line costs no credits (Graham, 17 Dec: stay on ElevenLabs, cut waste)
-      - uses: actions/cache@v4
-        with:
-          path: out/.vo-cache
-          key: vo-cache-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: vo-cache-
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -96,6 +90,13 @@ jobs:
       - name: Check out the media branch
         run: python -m publish.media checkout _media
 
+      # Saved voice, on the `voice` branch: every clip ElevenLabs has made, by text + voice + settings
+      # (engine/voiceover.py), plus takes made ahead of time (engine/prevoice.py). One store for every PR
+      # and for main, so a line is voiced once. The Actions cache it replaces was per branch: each PR
+      # paid again for lines another branch had already voiced (19 Dec: 40,000 credits in one night).
+      - name: Check out the saved voice
+        run: python -m publish.media checkout _voice --branch voice
+
       - name: Render and check
         id: preview
         run: |
@@ -113,6 +114,11 @@ jobs:
         if: always()
         run: |
           python -m publish.media push _media -m "previews: PR #$PR"
+
+      - name: Save new voice clips
+        if: always()
+        run: |
+          python -m publish.media push _voice --branch voice -m "voice: PR #$PR"
 
       - name: Post or update the PR comment
         if: always()
