@@ -1,0 +1,92 @@
+{
+ "id": "2027-01-06-varrowdale-plumbing-story",
+ "format": "story-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-06T12:30:00+11:00",
+  "tiktok": "2027-01-06T12:45:00+11:00",
+  "youtube": "2027-01-06T12:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "Plumbers: five-second test before you’re back on the tools.\n\nOpen your own website on your phone. Does the first line say you’re open? Comment PIPE and I’ll send you a free 2-minute screen recording of your homepage on a phone.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "tiktok": "Plumbers: five-second test. Open your own website. Does the first line say you’re open, or closed for Christmas? #plumbingbusiness #tradiebusiness #smallbusinessowner",
+  "youtube": {
+   "title": "Plumbers: does your website still say closed for Christmas?",
+   "description": "A typical plumber’s homepage with the Christmas closure notice still up in January, rebuilt to say ‘Open today’ at the top with one big call button. Free homepage review: prycedigital.com/book"
+  }
+ },
+ "alt": [],
+ "data": {
+  "business": "Varrowdale Plumbing",
+  "trialReel": true,
+  "before": {
+   "screen": "screens/varrowdale-before.json"
+  },
+  "after": {
+   "screen": "screens/varrowdale-after.json"
+  },
+  "cta": "bio",
+  "beats": [
+   {
+    "show": "hook",
+    "text": "5-second test. Your website: open?",
+    "vo": "[direct] Plumbers, five-second test. Does your website say you’re open?"
+   },
+   {
+    "show": "before",
+    "focus": "notice",
+    "tags": "Still up in January",
+    "text": "Still says closed for Christmas.",
+    "vo": "[deadpan] This one still says closed for Christmas."
+   },
+   {
+    "show": "before",
+    "focus": "contact",
+    "tags": "Office hours only",
+    "text": "First job goes elsewhere.",
+    "vo": "[dry] So the first job goes elsewhere."
+   },
+   {
+    "show": "after",
+    "focus": "open",
+    "text": "Open today. Up top.",
+    "vo": "[upbeat] Ours says open today, up top."
+   },
+   {
+    "show": "after",
+    "focus": "call",
+    "tap": "call",
+    "text": "One tap. They’re calling you.",
+    "vo": "[pleased] One tap, and they’re calling you."
+   },
+   {
+    "show": "end",
+    "text": "Check yours before Monday.",
+    "vo": "[warm] Check yours before Monday. Link in bio."
+   }
+  ],
+  "closeup": {
+   "before": "notice",
+   "after": "open"
+  },
+  "cover": {
+   "bg": "blue",
+   "text": "Plumbers: your website still says closed for Christmas."
+  },
+  "transition": "flip",
+  "payoff": {
+   "kind": "call",
+   "title": "Varrowdale Plumbing",
+   "sub": "calling…"
+  },
+  "look": {
+   "before": "Before",
+   "after": "After",
+   "bar": "thin",
+   "barText": "Website redesign",
+   "pill": "acc"
+  }
+ },
+ "published": {}
+}

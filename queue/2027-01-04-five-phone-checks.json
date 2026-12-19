@@ -1,0 +1,118 @@
+{
+ "id": "2027-01-04-five-phone-checks",
+ "format": "stat-carousel",
+ "design": 2,
+ "schedule": {
+  "instagram": "2027-01-04T19:00:00+11:00",
+  "tiktok": "2027-01-04T19:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "How to check your own website on your phone, in five minutes.\n\nFive checks, and you don’t need to know anything about websites.\n\n1. Turn off the wifi and open your homepage. Still waiting after a slow count of 4?\n2. Find the price without tapping anything.\n3. Tap your phone number. Does it start a call?\n4. Tap Book or Quote. Does it stay on your site?\n5. Read the first line. Does it say what you do and where?\n\nEvery ‘no’ is a spot where a guest or a customer gives up. It’s school holidays and people are booking on their phones tonight.\n\nSend this to whoever runs your website. Or comment AUDIT and I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English.\n\n#smallbusinessowner #australianbusiness #accommodationmarketing #tradiebusiness #webdesign",
+  "tiktok": "5 checks to run on your own website, on your phone, tonight. Send this to whoever runs your website. Comment AUDIT for a free homepage review. #smallbusinessowner #australianbusiness #webdesign"
+ },
+ "alt": [
+  "How to, in plain English. How to check your website on your phone. 5 checks you can do tonight. Send this to whoever runs your website.",
+  "Check 1 of 5. Turn off the wifi. Open your homepage on mobile data, the way a guest or customer does. Still waiting after a slow count of 4? So are they.",
+  "Check 2 of 5. Find the price. Don’t tap anything. Is there a price, or a ‘from $’, on the first screen? If you can’t find it, they can’t.",
+  "Check 3 of 5. Tap your number. Does your phone start the call? If you have to copy the number and paste it, most people won’t.",
+  "Check 4 of 5. Tap Book or Quote. Does it stay on your site? Count the boxes you’d have to fill in before anything happens.",
+  "Check 5 of 5. Read the first line. Does it say what you do and where? Or is it ‘Welcome to our website’?",
+  "Your score. Every ‘no’ is a customer lost. No price: they compare someone who shows one. No tap to call: they ring the next result. Book leaves your site: someone else takes a cut.",
+  "Know who runs your website? Send them this. Or comment AUDIT and I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English."
+ ],
+ "sources": [
+  "No study numbers in this post. The five checks are things an owner can do on their own phone; the counts (5 checks, a count of 4) are instructions, not statistics."
+ ],
+ "data": {
+  "hook": "How to check your website on your phone.",
+  "footer": "Five checks · your own phone · five minutes",
+  "coverKicker": "How to, in plain English",
+  "coverStat": {
+   "value": "5",
+   "label": "checks you can do tonight. Send this to whoever runs your website."
+  },
+  "cover": {
+   "layout": "type",
+   "bg": "ink"
+  },
+  "slides": [
+   {
+    "type": "bignum",
+    "kicker": "Check 1 of 5 · on your own phone",
+    "value": "1",
+    "unit": "Turn off the wifi.",
+    "body": "Open your homepage on mobile data, the way a guest or customer does. Still waiting after a slow count of 4? So are they.",
+    "foot": "Send this to whoever runs your website"
+   },
+   {
+    "type": "bignum",
+    "kicker": "Check 2 of 5 · on your own phone",
+    "value": "2",
+    "unit": "Find the price.",
+    "body": "Don’t tap anything. Is there a price, or a ‘from $’, on the first screen? If you can’t find it, they can’t.",
+    "foot": "Send this to whoever runs your website"
+   },
+   {
+    "type": "bignum",
+    "kicker": "Check 3 of 5 · on your own phone",
+    "value": "3",
+    "unit": "Tap your number.",
+    "body": "Does your phone start the call? If you have to copy the number and paste it, most people won’t.",
+    "foot": "Send this to whoever runs your website"
+   },
+   {
+    "type": "bignum",
+    "kicker": "Check 4 of 5 · on your own phone",
+    "value": "4",
+    "unit": "Tap Book or Quote.",
+    "body": "Does it stay on your site? Count the boxes you’d have to fill in before anything happens.",
+    "foot": "Send this to whoever runs your website"
+   },
+   {
+    "type": "bignum",
+    "kicker": "Check 5 of 5 · on your own phone",
+    "value": "5",
+    "unit": "Read the first line.",
+    "body": "Does it say what you do and where? Or is it ‘Welcome to our website’?",
+    "foot": "Send this to whoever runs your website"
+   },
+   {
+    "type": "statement",
+    "kicker": "Your score",
+    "title": "Every ‘no’ is a customer lost.",
+    "size": 84,
+    "facts": [
+     {
+      "label": "No price",
+      "value": "They compare someone who shows one."
+     },
+     {
+      "label": "No tap to call",
+      "value": "They ring the next result."
+     },
+     {
+      "label": "Book leaves your site",
+      "value": "Someone else takes a cut."
+     },
+     {
+      "label": "‘Welcome to’",
+      "value": "They still don’t know what you do."
+     }
+    ],
+    "foot": "Five checks · your own phone"
+   },
+   {
+    "type": "cta",
+    "foot": "Free · no obligation",
+    "cta": {
+     "dm": true,
+     "rec": false,
+     "kicker": "Know who runs your website?",
+     "headline": "Send them this.",
+     "sub": "Or comment AUDIT and I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English."
+    }
+   }
+  ]
+ },
+ "published": {}
+}

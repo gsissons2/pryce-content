@@ -1,0 +1,141 @@
+{
+ "id": "2027-01-07-thornquill-motel",
+ "format": "redesign-carousel",
+ "design": 2,
+ "markStyle": "rings",
+ "schedule": {
+  "instagram": "2027-01-07T19:00:00+11:00",
+  "tiktok": "2027-01-07T19:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Motel owners: if your Book button opens Booking.com, you’re paying commission on your own guest.\n\nA guest searches your motel by name and lands on your homepage. A typical motel homepage has a Book Now button that sends them to Booking.com to finish. They were already yours. Booking.com says its standard commission is around 15%, so on a 2-night, $320 stay that’s $48.\n\nThe redesign shows the dates and the price on your own page, and the button books it right there.\n\nWhere does your Book button go? Comment DATES and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "tiktok": "Motel owners: if your Book button opens Booking.com, you pay commission on your own guest. Comment DATES for a free 2-min screen recording of your homepage. #accommodationmarketing #tourismbusiness #webdesign"
+ },
+ "alt": [
+  "Website redesign, for motel owners. Your Book button opens Booking.com. Motels: guests on your homepage book through the app. You pay 15% for your own guest. A phone showing the usual motel homepage, angled, its Book Now button ringed.",
+  "Up close: the usual homepage’s Book Now button, which opens Booking.com, next to the redesign’s Book direct button.",
+  "The usual homepage with its problems ringed: a Book Now button that leaves the site, the line ‘You will be taken to Booking.com to complete your reservation’, and three rooms listed with no price.",
+  "The redesign: ‘Book direct, right here’ on the first photo, a garden queen room for Fri 15 to Sun 17 Jan, 2 nights at $160 a night, $320, and a Book direct button.",
+  "A guest finds your homepage and taps Book. Who keeps the $48? Your site now, where Book Now opens Booking.com: not you. Your site redesigned, with dates, price and Book on your own page: you. About 15% commission on a 2-night, $320 stay is $48.",
+  "Where does your Book button go? Comment DATES and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free."
+ ],
+ "data": {
+  "business": "Thornquill Motel",
+  "post": "32",
+  "banner": false,
+  "bannerSub": "For motel owners",
+  "footLabel": "Website redesign",
+  "hook": "Your Book button opens Booking.com.",
+  "hookSub": "Motels: guests on your homepage book through the app. You pay 15% for your own guest.",
+  "before": {
+   "screen": "screens/thornquill-before.json",
+   "title": "Books somewhere else.",
+   "stat": "Commission on $320: $48",
+   "items": [
+    {
+     "title": "Book leaves your site",
+     "body": "It opens Booking.com. They book there.",
+     "mark": "booknow",
+     "anchor": {
+      "x": 0.97,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "It even says so",
+     "body": "‘You will be taken to Booking.com.’",
+     "mark": "leaves",
+     "anchor": {
+      "x": 0.9,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "No price on the page",
+     "body": "Three rooms listed. Not one rate.",
+     "mark": "rooms",
+     "anchor": {
+      "x": 0.9,
+      "y": 0.5
+     }
+    }
+   ]
+  },
+  "after": {
+   "screen": "screens/thornquill-after.json",
+   "title": "Booked right here.",
+   "stat": "Commission on $320: $0",
+   "items": [
+    {
+     "title": "Books on your page",
+     "body": "One button. No app in the middle.",
+     "mark": "book",
+     "anchor": {
+      "x": 1.09,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "The price, up front",
+     "body": "$160 a night, before they tap.",
+     "mark": "rate",
+     "anchor": {
+      "x": 0.6,
+      "y": 0.95
+     }
+    },
+    {
+     "title": "Says ‘book direct’",
+     "body": "On the first photo they see.",
+     "mark": "direct",
+     "anchor": {
+      "x": 1.1,
+      "y": 0.5
+     }
+    }
+   ]
+  },
+  "closeup": {
+   "before": 0,
+   "after": 0,
+   "title": "Where does Book go?",
+   "beforeTitle": "To Booking.com.",
+   "afterTitle": "Books right here."
+  },
+  "cover": {
+   "layout": "tilt",
+   "bg": "amber",
+   "mark": "booknow"
+  },
+  "money": {
+   "kicker": "A guest finds your homepage and taps Book.",
+   "title": "Who keeps the $48?",
+   "rows": [
+    {
+     "label": "Your site, now",
+     "note": "Book Now opens Booking.com",
+     "value": "Not you"
+    },
+    {
+     "label": "Your site, redesigned",
+     "note": "Dates, price and Book on your own page",
+     "value": "You",
+     "good": true
+    }
+   ],
+   "foot": "About 15% commission on a 2-night, $320 stay is $48."
+  },
+  "cta": {
+   "dm": true,
+   "kicker": "Where does your Book button go?",
+   "headline": "Comment DATES.",
+   "sub": "I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free.",
+   "gets": [
+    "Your homepage, recorded on a phone",
+    "Where a guest gives up",
+    "The first thing I’d fix"
+   ]
+  }
+ },
+ "published": {}
+}

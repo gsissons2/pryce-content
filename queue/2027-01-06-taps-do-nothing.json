@@ -1,0 +1,141 @@
+{
+ "id": "2027-01-06-taps-do-nothing",
+ "format": "stat-carousel",
+ "design": 2,
+ "schedule": {
+  "instagram": "2027-01-06T19:00:00+11:00",
+  "tiktok": "2027-01-06T19:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Your Book button can look ready and still ignore the tap.\n\nI ran Google’s lab test on 12,621 Australian small-business websites. One part of it measures how long a page stays too busy to answer a tap while it finishes loading. 42.7% of sites stayed busy longer than Google’s mark for ‘good’. 17.6% landed in Google’s ‘poor’ band.\n\nTo a guest it looks like this: the page is there, they tap Book, nothing happens, they tap again, they leave.\n\nDon’t miss slide 7: a 10-second thumb test you can run on your own site tonight. Slide 8 is the three usual causes.\n\nSave this for when you’re next on your phone. Want me to run it for you? Comment SPEED and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free.\n\n#smallbusinessowner #australianbusiness #accommodationmarketing #tradiebusiness #webdesign",
+  "tiktok": "4 in 10 small-business sites keep the phone too busy to answer a tap. Don’t miss slide 7, the 10-second thumb test. Save this, or comment SPEED for a free screen recording of yours. #smallbusinessowner #australianbusiness #webdesign"
+ },
+ "alt": [
+  "From our study of 12,621 Australian small-business websites. 43%. Your Book button looks ready. It isn’t. 42.7% of sites stayed too busy to answer a tap for longer than Google’s mark.",
+  "What a guest sees. The page shows. They tap Book. Nothing happens.",
+  "A phone with a page that looks finished and a Book now button, with the status ‘Tapped. Still busy.’ It only looks ready. The page is on screen, but the phone is still working through everything the site loads behind it.",
+  "42.7% of the 12,621 sites kept the phone busy longer than Google’s mark for ‘good’.",
+  "How busy the phone stayed, Google’s lab test. Over 1 in 6 rated poor. Good: 57.3% of sites. Past Google’s mark: 42.7%. Rated poor, part of that 42.7%: 17.6%.",
+  "Why it happens. The tap waits in a queue. Chat bubbles, pop-ups, sliders and trackers all load after the page shows. Your button answers when they finish.",
+  "The 10-second thumb test. 1, use mobile data: wifi off, open your homepage. 2, tap the moment it shows: your Book or Call button, straight away. 3, count ‘one thousand’: if nothing has happened by then, you’ve found it.",
+  "The usual causes. Switch these three off: a chat bubble nobody answers, a pop-up on arrival, a photo slider at the top.",
+  "Worth keeping. Save this. Check your site tonight. Want a second pair of eyes? Free homepage review, link in bio."
+ ],
+ "sources": [
+  "Pryce Digital Lighthouse study 2026, 12,621 Australian small-business sites (prycedigital.com/research)",
+  "core_web_vitals.lab.tbt_ms: good_le_200ms_pct 57.3 (so 42.7% past Google’s ‘good’ mark for total blocking time), poor_gt_600ms_pct 17.6, data/lighthouse-2026.json",
+  "Lab numbers: a simulated mid-range phone on a throttled connection, one run per site"
+ ],
+ "data": {
+  "hook": "Your Book button looks ready. It isn’t.",
+  "footer": "Google’s lab test · 12,621 AU sites · May–Sep 2026",
+  "coverKicker": "From our study of 12,621 Australian small-business websites",
+  "coverStat": {
+   "value": "43%",
+   "label": "42.7% of sites stayed too busy to answer a tap, past Google’s mark"
+  },
+  "cover": {
+   "layout": "number",
+   "bg": "blue"
+  },
+  "slides": [
+   {
+    "type": "statement",
+    "kicker": "What a guest sees",
+    "title": "The page shows. They tap Book. Nothing happens.",
+    "size": 92
+   },
+   {
+    "type": "loading",
+    "title": "It only looks ready.",
+    "body": "The page is on screen, but the phone is still working through everything the site loads behind it.",
+    "button": "Book now",
+    "status": "Tapped · still busy"
+   },
+   {
+    "type": "percent",
+    "kicker": "Google’s lab test, 12,621 sites",
+    "value": "42.7%",
+    "body": "of sites kept the phone busy longer than Google’s mark for ‘good’."
+   },
+   {
+    "type": "bars",
+    "kicker": "How busy the phone stayed · Google’s lab test",
+    "title": "Over 1 in 6 rated poor.",
+    "unit": "%",
+    "max": 100,
+    "bars": [
+     {
+      "label": "Good",
+      "value": 57.3
+     },
+     {
+      "label": "Past Google’s mark",
+      "value": 42.7,
+      "highlight": true
+     },
+     {
+      "label": "Rated poor",
+      "value": 17.6
+     }
+    ],
+    "foot": "Share of 12,621 sites · poor is part of the 42.7%"
+   },
+   {
+    "type": "statement",
+    "kicker": "Why it happens",
+    "title": "The tap waits in a queue.",
+    "size": 92,
+    "body": "Chat bubbles, pop-ups, sliders and trackers all load after the page shows. Your button answers when they finish.",
+    "foot": "In plain English"
+   },
+   {
+    "type": "list",
+    "kicker": "Try it on yours",
+    "title": "A 10-second thumb test.",
+    "size": 70,
+    "items": [
+     {
+      "title": "Use mobile data",
+      "body": "Wifi off. Open your homepage."
+     },
+     {
+      "title": "Tap the moment it shows",
+      "body": "Your Book or Call button, straight away."
+     },
+     {
+      "title": "Count ‘one thousand’",
+      "body": "Nothing yet? You’ve found it."
+     }
+    ],
+    "foot": "On your phone, not your computer"
+   },
+   {
+    "type": "list",
+    "kicker": "The usual causes",
+    "title": "Switch these three off.",
+    "size": 76,
+    "items": [
+     {
+      "title": "A chat bubble nobody answers",
+      "body": "It loads before your button works."
+     },
+     {
+      "title": "A pop-up on arrival",
+      "body": "It jumps the queue ahead of the tap."
+     },
+     {
+      "title": "A photo slider up top",
+      "body": "One good photo does the same job."
+     }
+    ],
+    "foot": "Ask whoever runs your website"
+   },
+   {
+    "type": "cta",
+    "cta": "save"
+   }
+  ]
+ },
+ "published": {}
+}

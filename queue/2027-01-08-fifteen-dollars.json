@@ -1,0 +1,156 @@
+{
+ "id": "2027-01-08-fifteen-dollars",
+ "format": "stat-carousel",
+ "design": 2,
+ "schedule": {
+  "instagram": "2027-01-08T19:00:00+11:00",
+  "tiktok": "2027-01-08T19:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Motel and park owners: $15 of every $100 room booked on Booking.com never reaches you.\n\nThe sum is short. Booking.com says its standard commission is around 15%. A $100 night pays you $85. Two nights, $30 gone. Six nights, $90.\n\nThat’s the price of being found by a stranger, and sometimes it’s worth it. The part that hurts is slide 5: the guest who searched your name, landed on your own homepage, and still booked through the app because your Book button sent them there or your page showed no price.\n\nSlides 6 and 7 are three fixes and three checks for tonight.\n\nSave this, then tap your own Book button and see where it goes. Want me to look? Comment DATES and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "tiktok": "A $100 room on Booking.com pays you $85. Here’s the sum, and how to keep the $15 when the guest was already yours. Save this, or comment DATES for a free screen recording of your homepage. #accommodationmarketing #tourismbusiness #webdesign"
+ },
+ "alt": [
+  "The sum, worked out. $15 of every $100 never reaches you. $15 is the commission on a $100 night booked on Booking.com, at 15%.",
+  "Same room, same guest, same night. A $100 room on Booking.com pays you $85.",
+  "One night, two ways. Booked on Booking.com: $100 minus $15 commission is $85. Booked on your own site: $100, less card fees. Commission: 15%. Difference: $15 a night.",
+  "It adds up by the night. 1 night: $15. 2 nights: $30. 4 nights: $60. 6 nights: $90. Commission at 15% on a $100 room.",
+  "The part that hurts. They searched your name. A guest who types your name into Google was already yours. If your Book button sends them to the app, you pay 15% for your own guest.",
+  "Keep the $15. Three fixes. 1, show a price: a ‘from $’ on the first screen. 2, book on your own page: dates, price and one button. 3, say ‘book direct’ where they’ll see it.",
+  "Check yours tonight. Three checks. 1, search your own name on your phone: who comes first? 2, tap your Book button: does it stay on your site? 3, count the taps to a price.",
+  "Worth keeping. Save this. Check your site tonight. Want a second pair of eyes? Free homepage review, link in bio."
+ ],
+ "sources": [
+  "Commission rate: Booking.com says its standard commission is ‘at the global average of around 15 per cent’; operators report 12 to 15 per cent (ABC News, 30 May 2026, abc.net.au/news/2026-05-30/booking-com-price-parity-clauses/106727746)",
+  "The sums: 15% of $100 is $15, leaving $85; $15 a night is $30 over 2 nights, $60 over 4 and $90 over 6",
+  "Card fees apply to direct bookings and are not included"
+ ],
+ "data": {
+  "hook": "$15 of every $100 never reaches you.",
+  "footer": "Around 15% commission · ABC News, 30 May 2026",
+  "coverKicker": "The sum, worked out",
+  "coverStat": {
+   "value": "$15",
+   "label": "commission on a $100 night booked on Booking.com, at 15%"
+  },
+  "cover": {
+   "layout": "type",
+   "bg": "paper"
+  },
+  "slides": [
+   {
+    "type": "statement",
+    "kicker": "Same room, same guest, same night",
+    "title": "A $100 room on Booking.com pays you $85.",
+    "size": 92
+   },
+   {
+    "type": "statement",
+    "kicker": "One night, two ways",
+    "title": "Where the $15 goes.",
+    "size": 88,
+    "facts": [
+     {
+      "label": "Booked on Booking.com",
+      "value": "$100 − $15 commission = $85"
+     },
+     {
+      "label": "Booked on your own site",
+      "value": "$100, less card fees"
+     },
+     {
+      "label": "Commission",
+      "value": "15%"
+     },
+     {
+      "label": "Difference",
+      "value": "$15 a night"
+     }
+    ]
+   },
+   {
+    "type": "bars",
+    "kicker": "Commission at 15% on a $100 room",
+    "title": "It adds up by the night.",
+    "max": 100,
+    "bars": [
+     {
+      "label": "1 night",
+      "value": 15,
+      "display": "$15"
+     },
+     {
+      "label": "2 nights",
+      "value": 30,
+      "display": "$30"
+     },
+     {
+      "label": "4 nights",
+      "value": 60,
+      "display": "$60"
+     },
+     {
+      "label": "6 nights",
+      "value": 90,
+      "display": "$90",
+      "highlight": true
+     }
+    ]
+   },
+   {
+    "type": "statement",
+    "kicker": "The part that hurts",
+    "title": "They searched your name.",
+    "size": 92,
+    "body": "A guest who types your name into Google was already yours. If your Book button sends them to the app, you pay 15% for your own guest."
+   },
+   {
+    "type": "list",
+    "kicker": "Keep the $15",
+    "title": "Three fixes.",
+    "size": 84,
+    "items": [
+     {
+      "title": "Show a price",
+      "body": "A ‘from $’ on the first screen."
+     },
+     {
+      "title": "Book on your own page",
+      "body": "Dates, price and one button."
+     },
+     {
+      "title": "Say ‘book direct’",
+      "body": "On the first photo they see."
+     }
+    ],
+    "foot": "Things we build into every booking homepage"
+   },
+   {
+    "type": "list",
+    "kicker": "Check yours tonight",
+    "title": "Three checks.",
+    "size": 84,
+    "items": [
+     {
+      "title": "Search your own name",
+      "body": "On your phone. Who comes first?"
+     },
+     {
+      "title": "Tap your Book button",
+      "body": "Does it stay on your site?"
+     },
+     {
+      "title": "Count the taps",
+      "body": "How many before you see a price?"
+     }
+    ],
+    "foot": "On your phone, not your computer"
+   },
+   {
+    "type": "cta",
+    "cta": "save"
+   }
+  ]
+ },
+ "published": {}
+}
