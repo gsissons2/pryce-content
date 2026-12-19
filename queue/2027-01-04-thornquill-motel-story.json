@@ -1,6 +1,7 @@
 {
  "id": "2027-01-04-thornquill-motel-story",
  "format": "story-video",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -9,11 +10,11 @@
   "youtube": "2027-01-04T12:15:00+11:00"
  },
  "captions": {
-  "instagram": "Motel owners: where does the Book button on your website go?\n\nIf it opens Booking.com, Booking.com keeps about 15% of the booking. On a 2-night, $320 stay that is $48, for a guest who was already on your website.\n\nComment DATES and I’ll send you a free 2-minute video of your homepage on a phone.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
-  "tiktok": "Motel owners: if the Book button on your website opens Booking.com, Booking.com keeps about 15% of your own guest’s booking. Comment DATES for a free 2-minute video of your homepage. #accommodationmarketing #tourismbusiness #webdesign",
+  "instagram": "Motel owners: where does the Book button on your website go?\n\nIf it opens Booking.com, Booking.com keeps about 15% of the booking. On a 2-night, $320 stay that is $48, for a guest who was already on your website.\n\nSave this, and tap your own Book button tonight. Follow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "tiktok": "Motel owners: if the Book button on your website opens Booking.com, Booking.com keeps about 15% of your own guest’s booking. Tap yours tonight and see where it goes. #accommodationmarketing #tourismbusiness #webdesign",
   "youtube": {
    "title": "Motel owners: what a Book button that opens Booking.com costs you",
-   "description": "A typical motel homepage whose Book Now button sends guests to Booking.com, rebuilt to show the price and take the booking on its own page. Booking.com says its standard commission is around 15%, so on a 2-night, $320 stay it keeps about $48. Free homepage check: prycedigital.com/book"
+   "description": "A typical motel homepage whose Book Now button sends guests to Booking.com, rebuilt to show the price and take the booking on its own page. Booking.com says its standard commission is around 15%, so on a 2-night, $320 stay it keeps about $48. Tap your own Book button tonight and see where it goes. Follow for one website fix a day."
   }
  },
  "hooks": [
@@ -51,8 +52,8 @@
    "screen": "screens/thornquill-after.json"
   },
   "cta": {
-   "label": "Free 2-minute video of your homepage",
-   "url": "Comment DATES"
+   "label": "Tap your own Book button tonight",
+   "url": "Save this"
   },
   "beats": [
    {
@@ -85,7 +86,7 @@
    {
     "show": "end",
     "text": "Where does your Book button go?",
-    "vo": "[warm] Where does your Book button go? Comment DATES."
+    "vo": "[warm] Where does your Book button go? Save this."
    }
   ],
   "closeup": {
@@ -100,14 +101,15 @@
   "payoff": {
    "kind": "booked",
    "title": "Booking confirmed",
-   "sub": "Garden queen · Fri 15 to Sun 17 Jan · $320, booked direct"
+   "sub": "Garden queen · Fri 15 to Sun 17 Jan · $320, booked on your website"
   },
   "look": {
    "before": "A typical motel website",
    "after": "The same site, rebuilt",
    "bar": "none",
    "barText": "Before / after",
-   "pill": "line"
+   "pill": "line",
+   "hookTag": "A motel website, before and after"
   }
  },
  "published": {}

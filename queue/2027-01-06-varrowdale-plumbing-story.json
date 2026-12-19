@@ -1,6 +1,7 @@
 {
  "id": "2027-01-06-varrowdale-plumbing-story",
  "format": "story-video",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -9,11 +10,11 @@
   "youtube": "2027-01-06T12:15:00+11:00"
  },
  "captions": {
-  "instagram": "Plumbers: does your website still say you’re closed for Christmas?\n\nOpen your own website on your phone before Monday. If the Christmas notice is still at the top, customers think you’re shut and ring another plumber.\n\nComment PIPE and I’ll send you a free 2-minute video of your homepage on a phone.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
-  "tiktok": "Plumbers: does your website still say you’re closed for Christmas? Customers who read ‘closed’ ring another plumber. Comment PIPE for a free 2-minute video of your homepage. #plumbingbusiness #tradiebusiness #smallbusinessowner",
+  "instagram": "Plumbers: does your website still say you’re closed for Christmas?\n\nOpen your own website on your phone before Monday. If the Christmas notice is still at the top, customers think you’re shut and ring another plumber.\n\nSave this so you remember. Follow for one website fix a day.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "tiktok": "Plumbers: does your website still say you’re closed for Christmas? Customers who read ‘closed’ ring another plumber. Check yours before Monday. #plumbingbusiness #tradiebusiness #smallbusinessowner",
   "youtube": {
    "title": "Plumbers: does your website still say closed for Christmas?",
-   "description": "A typical plumber’s homepage with the Christmas closure notice still showing in January, rebuilt to say ‘Open today’ at the top with one big call button. Free homepage check: prycedigital.com/book"
+   "description": "A typical plumber’s homepage with the Christmas closure notice still showing in January, rebuilt to say ‘Open today’ at the top with one big call button. Open your own website on your phone before Monday and read the first line. Follow for one website fix a day."
   }
  },
  "hooks": [
@@ -52,8 +53,8 @@
    "screen": "screens/varrowdale-after.json"
   },
   "cta": {
-   "label": "Free 2-minute video of your homepage",
-   "url": "Comment PIPE"
+   "label": "Read your first line before Monday",
+   "url": "Save this"
   },
   "beats": [
    {
@@ -91,7 +92,7 @@
    {
     "show": "end",
     "text": "Check yours before Monday.",
-    "vo": "[warm] Check yours before Monday. Comment PIPE."
+    "vo": "[warm] Check yours before Monday. Save this."
    }
   ],
   "closeup": {
@@ -113,7 +114,8 @@
    "after": "The same site, rebuilt",
    "bar": "thin",
    "barText": "Website redesign",
-   "pill": "acc"
+   "pill": "acc",
+   "hookTag": "A plumber’s website, before and after"
   }
  },
  "published": {}

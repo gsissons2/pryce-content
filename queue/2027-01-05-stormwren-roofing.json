@@ -1,6 +1,7 @@
 {
  "id": "2027-01-05-stormwren-roofing",
  "format": "redesign-carousel",
+ "funnel": "top",
  "design": 2,
  "markStyle": "numbers",
  "schedule": {
@@ -8,8 +9,8 @@
   "tiktok": "2027-01-05T19:30:00+11:00"
  },
  "captions": {
-  "instagram": "Roofers: ‘servicing all areas’ loses the local job.\n\nSomeone in Buninyong has a leak after last night’s storm. They open two roofers’ homepages. A typical roofer’s homepage says ‘Quality roofing you can trust’ and ‘Servicing all areas’. Do you come to Buninyong? It never says. So they ring the roofer who names their suburb.\n\nThe redesign says ‘Roof repairs in Ballarat’, lists the suburbs you drive to, and puts a call button under the thumb.\n\nDoes your homepage name a single suburb? Comment ROOF and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
-  "tiktok": "Roofers: ‘servicing all areas’ loses the local job. Name the suburbs you drive to. Comment ROOF for a free 2-min screen recording of your homepage. #roofingbusiness #tradiebusiness #smallbusinessowner"
+  "instagram": "Roofers: ‘servicing all areas’ loses the local job.\n\nSomeone in Buninyong has a leak after last night’s storm. They open two roofers’ homepages. A typical roofer’s homepage says ‘Quality roofing you can trust’ and ‘Servicing all areas’. Do you come to Buninyong? It never says. So they ring the roofer who names their suburb.\n\nThe redesign says ‘Roof repairs in Ballarat’, lists the suburbs you drive to, and puts a call button under the thumb.\n\nDoes your homepage name a single suburb? Save this, and add your suburbs tonight. Follow for one website fix a day.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "tiktok": "Roofers: ‘servicing all areas’ doesn’t tell a customer you come to their suburb. Name the suburbs you drive to on your homepage. Save this. #roofingbusiness #tradiebusiness #webdesign"
  },
  "hooks": [
   {
@@ -41,7 +42,7 @@
   "The usual homepage with numbered problems: ‘Servicing all areas’ with no suburb named, a slogan that doesn’t say what you do, and a Contact us button with no number to tap.",
   "The redesign: ‘Roof repairs in Ballarat’, the suburbs listed, a big call button, a map of where the roofer works and photos of real jobs.",
   "A leak in Buninyong, two roofers’ homepages open. Who gets the call? Your site now, ‘Servicing all areas’: maybe not you. Your site redesigned, Buninyong named and a call button: you.",
-  "Does yours name a suburb? Comment ROOF and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free."
+  "Know a roofer like this? Send this to a roofer whose website says ‘all areas’. Save this, and name your suburbs on your own homepage tonight. Follow for one website fix a day."
  ],
  "data": {
   "audience": "Roofers",
@@ -67,7 +68,7 @@
      }
     },
     {
-     "title": "Doesn’t say what you do",
+     "title": "Never says what you do",
      "body": "Repairs? Gutters? Re-roofs? It’s only a slogan.",
      "mark": "headline",
      "anchor": {
@@ -151,16 +152,13 @@
    "foot": "People ring the roofer who names their suburb."
   },
   "cta": {
-   "dm": true,
-   "kicker": "Does yours name a suburb?",
-   "headline": "Comment ROOF.",
-   "sub": "I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free.",
-   "gets": [
-    "Your homepage, recorded on a phone",
-    "Where a customer gives up",
-    "The first thing I’d fix"
-   ]
-  }
+   "kicker": "Know a roofer like this?",
+   "headline": "Send this to a roofer whose website says ‘all areas’.",
+   "sub": "Save this, and name your suburbs on your own homepage tonight. Follow for one website fix a day.",
+   "shareSub": "Save this, and name your suburbs on your own homepage tonight. Follow for one website fix a day."
+  },
+  "share": "Send this to a roofer whose website says ‘all areas’.",
+  "shareKicker": "Know a roofer like this?"
  },
  "published": {}
 }

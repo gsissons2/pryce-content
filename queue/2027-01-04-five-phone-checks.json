@@ -1,14 +1,15 @@
 {
  "id": "2027-01-04-five-phone-checks",
  "format": "stat-carousel",
+ "funnel": "top",
  "design": 2,
  "schedule": {
   "instagram": "2027-01-04T19:00:00+11:00",
   "tiktok": "2027-01-04T19:30:00+11:00"
  },
  "captions": {
-  "instagram": "How to check your own website on your phone, in five minutes.\n\nFive checks, and you don’t need to know anything about websites.\n\n1. Turn off the wifi and open your homepage. Still waiting after a slow count of 4?\n2. Find the price without tapping anything.\n3. Tap your phone number. Does it start a call?\n4. Tap Book or Quote. Does it stay on your site?\n5. Read the first line. Does it say what you do and where?\n\nEvery ‘no’ is a spot where a guest or a customer gives up. It’s school holidays and people are booking on their phones tonight.\n\nSend this to whoever runs your website. Or comment AUDIT and I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English.\n\n#smallbusinessowner #australianbusiness #accommodationmarketing #tradiebusiness #webdesign",
-  "tiktok": "5 checks to run on your own website, on your phone, tonight. Send this to whoever runs your website. Comment AUDIT for a free homepage review. #smallbusinessowner #australianbusiness #webdesign"
+  "instagram": "How to check your own website on your phone, in five minutes.\n\nFive checks, and you don’t need to know anything about websites.\n\n1. Turn off the wifi and open your website on your phone. Still waiting after a slow count of 4?\n2. Find the price without tapping anything.\n3. Tap your phone number. Does it start a call?\n4. Tap Book or Quote. Does it stay on your site?\n5. Read the first line. Does it say what you do and where?\n\nEvery ‘no’ is a spot where a guest or a customer gives up. It’s school holidays and people are booking on their phones tonight.\n\nSend this to whoever runs your website, and save it for tonight. Follow for one website fix a day.\n\n#smallbusinessowner #australianbusiness #accommodationmarketing #tradiebusiness #webdesign",
+  "tiktok": "How to check your own website on your phone in five minutes: five checks you can do tonight. Save this and send it to whoever runs your website. #smallbusinessowner #australianbusiness #webdesign"
  },
  "hooks": [
   {
@@ -36,13 +37,13 @@
  ],
  "alt": [
   "How to, in plain English. How to check your website on your phone. 5 checks you can do tonight. Send this to whoever runs your website.",
-  "Check 1 of 5. Turn off the wifi. Open your homepage on mobile data, the way a guest or customer does. Still waiting after a slow count of 4? So are they.",
+  "Check 1 of 5. Turn off the wifi. Open your website on your phone without wifi, the way a guest or customer does. Still waiting after a slow count of 4? So are they.",
   "Check 2 of 5. Find the price. Don’t tap anything. Is there a price, or a ‘from $’, on the first screen? If you can’t find it, they can’t.",
   "Check 3 of 5. Tap your number. Does your phone start the call? If you have to copy the number and paste it, most people won’t.",
   "Check 4 of 5. Tap Book or Quote. Does it stay on your site? Count the boxes you’d have to fill in before anything happens.",
   "Check 5 of 5. Read the first line. Does it say what you do and where? Or is it ‘Welcome to our website’?",
-  "What each ‘no’ costs you. Every ‘no’ is a customer lost. No price: they book with someone who shows one. No tap to call: they ring the next business. Book leaves your site: Booking.com takes a cut. ‘Welcome to’: they still don’t know what you do.",
-  "Know who runs your website? Send them this. Or comment AUDIT and I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English."
+  "What each ‘no’ costs you. Every ‘no’ is a customer lost. If no price shows, people book with someone who shows one. If your number won’t call, people ring the next business. If Book opens Booking.com, Booking.com keeps part of the booking. If it only says ‘Welcome’, people still don’t know what you do.",
+  "Know who runs your website? Send them this. Then save it and run the five checks on your own website tonight. Follow for one website fix a day."
  ],
  "sources": [
   "No study numbers in this post. The five checks are things an owner can do on their own phone; the counts (5 checks, a count of 4) are instructions, not statistics."
@@ -66,7 +67,7 @@
     "kicker": "Check 1 of 5 · on your own phone",
     "value": "1",
     "unit": "Turn off the wifi.",
-    "body": "Open your homepage on mobile data, the way a guest or customer does. Still waiting after a slow count of 4? So are they.",
+    "body": "Open your website on your phone without wifi, the way a guest or customer does. Still waiting after a slow count of 4? So are they.",
     "foot": "Send this to whoever runs your website"
    },
    {
@@ -104,33 +105,31 @@
     "size": 84,
     "facts": [
      {
-      "label": "No price",
-      "value": "They book with someone who shows one."
+      "label": "If no price shows",
+      "value": "People book with someone who shows one."
      },
      {
-      "label": "No tap to call",
-      "value": "They ring the next business."
+      "label": "If your number won’t call",
+      "value": "People ring the next business."
      },
      {
-      "label": "Book leaves your site",
-      "value": "Booking.com takes a cut."
+      "label": "If Book opens Booking.com",
+      "value": "Booking.com keeps part of the booking."
      },
      {
-      "label": "‘Welcome to’",
-      "value": "They still don’t know what you do."
+      "label": "If it only says ‘Welcome’",
+      "value": "People still don’t know what you do."
      }
     ],
     "foot": "Five checks · your own phone"
    },
    {
     "type": "cta",
-    "foot": "Free · no obligation",
+    "foot": "Five checks · your own phone · five minutes",
     "cta": {
-     "dm": true,
-     "rec": false,
      "kicker": "Know who runs your website?",
      "headline": "Send them this.",
-     "sub": "Or comment AUDIT and I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English."
+     "sub": "Then save it and run the five checks on your own website tonight. Follow for one website fix a day."
     }
    }
   ]

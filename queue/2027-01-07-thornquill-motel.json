@@ -1,6 +1,7 @@
 {
  "id": "2027-01-07-thornquill-motel",
  "format": "redesign-carousel",
+ "funnel": "top",
  "design": 2,
  "markStyle": "rings",
  "schedule": {
@@ -8,8 +9,8 @@
   "tiktok": "2027-01-07T19:30:00+11:00"
  },
  "captions": {
-  "instagram": "Motel owners: if your Book button opens Booking.com, you’re paying commission on your own guest.\n\nA guest searches your motel by name and lands on your homepage. A typical motel homepage has a Book Now button that sends them to Booking.com to finish. They were already yours. Booking.com says its standard commission is around 15%, so on a 2-night, $320 stay that’s $48.\n\nThe redesign shows the dates and the price on your own page, and the button books it right there.\n\nWhere does your Book button go? Comment DATES and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
-  "tiktok": "Motel owners: if your Book button opens Booking.com, you pay commission on your own guest. Comment DATES for a free 2-min screen recording of your homepage. #accommodationmarketing #tourismbusiness #webdesign"
+  "instagram": "Motel owners: if your Book button opens Booking.com, you’re paying commission on your own guest.\n\nA guest searches your motel by name and lands on your homepage. A typical motel homepage has a Book Now button that sends them to Booking.com to finish. They were already yours. Booking.com says its standard commission is around 15%, so on a 2-night, $320 stay that’s $48.\n\nThe redesign shows the dates and the price on your own page, and the button books it right there.\n\nWhere does your Book button go? Save this, and tap yours tonight. Follow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "tiktok": "Motel owners: if your Book button opens Booking.com, it keeps about 15% of your own guest’s booking. Tap yours tonight and see where it goes. Save this. #accommodationmarketing #tourismbusiness #webdesign"
  },
  "hooks": [
   {
@@ -41,7 +42,7 @@
   "The usual homepage with its problems ringed: a Book Now button that leaves the site, the line ‘You will be taken to Booking.com to complete your reservation’, and three rooms listed with no price.",
   "The redesign: ‘Book direct, right here’ on the first photo, a garden queen room for Fri 15 to Sun 17 Jan, 2 nights at $160 a night, $320, and a Book direct button.",
   "A guest finds your homepage and taps Book. Who keeps the $48? Your site now, where Book Now opens Booking.com: not you. Your site redesigned, with dates, price and Book on your own page: you. About 15% commission on a 2-night, $320 stay is $48.",
-  "Where does your Book button go? Comment DATES and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free."
+  "Know a motel owner like this? Send this to a motel owner who lists on Booking.com. Save this, and tap your own Book button tonight to see where it goes. Follow for one website fix a day."
  ],
  "data": {
   "audience": "Motel owners",
@@ -54,11 +55,11 @@
   "hookSub": "Guests already on your homepage get sent to Booking.com, and it keeps about 15%.",
   "before": {
    "screen": "screens/thornquill-before.json",
-   "title": "Guests book somewhere else.",
+   "title": "Book sends guests away.",
    "stat": "Commission on $320: $48",
    "items": [
     {
-     "title": "Book leaves your site",
+     "title": "Book opens another site",
      "body": "It opens Booking.com. They book there.",
      "mark": "booknow",
      "anchor": {
@@ -110,8 +111,8 @@
      }
     },
     {
-     "title": "Says ‘book direct’",
-     "body": "On the first photo they see.",
+     "title": "Says ‘book right here’",
+     "body": "In words, on the first photo.",
      "mark": "direct",
      "anchor": {
       "x": 1.1,
@@ -151,16 +152,13 @@
    "foot": "About 15% commission on a 2-night, $320 stay is $48."
   },
   "cta": {
-   "dm": true,
-   "kicker": "Where does your Book button go?",
-   "headline": "Comment DATES.",
-   "sub": "I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free.",
-   "gets": [
-    "Your homepage, recorded on a phone",
-    "Where a guest gives up",
-    "The first thing I’d fix"
-   ]
-  }
+   "kicker": "Know a motel owner like this?",
+   "headline": "Send this to a motel owner who lists on Booking.com.",
+   "sub": "Save this, and tap your own Book button tonight to see where it goes. Follow for one website fix a day.",
+   "shareSub": "Save this, and tap your own Book button tonight to see where it goes. Follow for one website fix a day."
+  },
+  "share": "Send this to a motel owner who lists on Booking.com.",
+  "shareKicker": "Know a motel owner like this?"
  },
  "published": {}
 }

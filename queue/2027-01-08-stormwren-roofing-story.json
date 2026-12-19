@@ -1,6 +1,7 @@
 {
  "id": "2027-01-08-stormwren-roofing-story",
  "format": "story-video",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -9,11 +10,11 @@
   "youtube": "2027-01-08T12:15:00+11:00"
  },
  "captions": {
-  "instagram": "Roofers: ‘servicing all areas’ doesn’t tell a customer you come to their suburb.\n\nSo they ring the next roofer. Name the suburbs you drive to on your homepage instead.\n\nComment ROOF and I’ll send you a free 2-minute video of your homepage on a phone.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
-  "tiktok": "Roofers: ‘servicing all areas’ on your website doesn’t tell a customer you come to their suburb. Name your suburbs instead. Comment ROOF for a free 2-minute video of your homepage. #roofingbusiness #tradiebusiness #smallbusinessowner",
+  "instagram": "Roofers: ‘servicing all areas’ doesn’t tell a customer you come to their suburb.\n\nSo they ring the next roofer. Name the suburbs you drive to on your homepage instead.\n\nSave this, and add your suburbs tonight. Follow for one website fix a day.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "tiktok": "Roofers: ‘servicing all areas’ on your website doesn’t tell a customer you come to their suburb. Name your suburbs instead. Save this for tonight. #roofingbusiness #tradiebusiness #smallbusinessowner",
   "youtube": {
    "title": "Roofers: why ‘servicing all areas’ loses the local job",
-   "description": "A typical roofer’s homepage that says ‘servicing all areas’, rebuilt to name the suburbs it covers and put a call button under the thumb. Free homepage check: prycedigital.com/book"
+   "description": "A typical roofer’s homepage that says ‘servicing all areas’, rebuilt to name the suburbs it covers and put a call button under the thumb. One step for tonight: name the suburbs you drive to on your own homepage. Follow for one website fix a day."
   }
  },
  "hooks": [
@@ -52,8 +53,8 @@
    "screen": "screens/stormwren-after.json"
   },
   "cta": {
-   "label": "Free 2-minute video of your homepage",
-   "url": "Comment ROOF"
+   "label": "Name your suburbs tonight",
+   "url": "Save this"
   },
   "beats": [
    {
@@ -91,7 +92,7 @@
    {
     "show": "end",
     "text": "Does yours name a suburb?",
-    "vo": "[warm] Does yours name a suburb? Comment ROOF."
+    "vo": "[warm] Does yours name a suburb? Save this."
    }
   ],
   "closeup": {
@@ -113,7 +114,8 @@
    "after": "The same site, rebuilt",
    "bar": "none",
    "barText": "Homepage rebuild",
-   "pill": "paper"
+   "pill": "paper",
+   "hookTag": "A roofer’s website, before and after"
   }
  },
  "published": {}
