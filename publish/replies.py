@@ -27,12 +27,13 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from . import facebook, instagram, metaauth
+from . import facebook, instagram, links, metaauth
 from .common import PublishError, parse_time
 from .comments import CONFIG, sets
 from .http import Http
 
 WINDOW = timedelta(days=7)
+QUEUE = Path(__file__).resolve().parent.parent / "queue"
 
 
 def keyword_set(text: str, cfg: dict, platform: str) -> dict | None:
@@ -47,6 +48,33 @@ def keyword_set(text: str, cfg: dict, platform: str) -> dict | None:
     return None
 
 
+def campaigns(queue: Path) -> dict[str, str]:
+    """Platform post id -> our post id (the queue file's id), so a reply's link names the post it answers."""
+    out: dict[str, str] = {}
+    for path in sorted(queue.glob("*.json")):
+        try:
+            spec = json.loads(path.read_text(encoding="utf-8"))
+        except ValueError:
+            continue
+        for entry in (spec.get("published") or {}).values():
+            if isinstance(entry, dict):
+                for key in ("id", "platform_id"):
+                    if entry.get(key):
+                        out[str(entry[key])] = spec.get("id", "")
+    return out
+
+
+def tagged(reply: dict, platform: str, campaign: str, placement: str) -> dict:
+    """The reply with every prycedigital.com link tagged: which platform, which post, DM or comment."""
+    def tag(text):
+        return links.tag_text(text, platform, campaign, placement, clickable=True)
+    out = dict(reply)
+    if out.get("dmMessage"):
+        out["dmMessage"] = tag(out["dmMessage"])
+    out["buttons"] = [dict(b, url=tag(b["url"])) if b.get("url") else b for b in reply.get("buttons") or []]
+    return out
+
+
 def dm_text(reply: dict) -> str:
     text = reply["dmMessage"].rstrip()
     for b in reply.get("buttons") or []:
@@ -56,8 +84,8 @@ def dm_text(reply: dict) -> str:
 
 
 def public_with_link(reply: dict) -> str:
-    links = [b["url"] for b in reply.get("buttons") or [] if b.get("url")]
-    return "Thanks! " + (f"Here it is: {links[0]}" if links else "We'll be in touch.")
+    urls = [b["url"] for b in reply.get("buttons") or [] if b.get("url")]
+    return "Thanks! " + (f"Here it is: {urls[0]}" if urls else "We'll be in touch.")
 
 
 def _ts(value: str | None) -> datetime | None:
@@ -155,11 +183,13 @@ class Facebook(Platform):
         self._req("POST", f"{self.base}/{comment_id}/comments", "Facebook public reply", body={"message": text})
 
 
-def answer(platform: Platform, cfg: dict, now: datetime, out=print) -> int:
+def answer(platform: Platform, cfg: dict, now: datetime, out=print, posts: dict[str, str] | None = None) -> int:
     """Reply to every unanswered keyword comment on this platform. Returns how many were answered."""
     since = now - WINDOW
     done = 0
+    posts = campaigns(QUEUE) if posts is None else posts
     for post_id in platform.posts(since):
+        campaign = posts.get(str(post_id)) or "keyword-reply"
         for c in platform.comments(post_id):
             if c["mine"] or (c["at"] and c["at"] < since):
                 continue
@@ -168,11 +198,11 @@ def answer(platform: Platform, cfg: dict, now: datetime, out=print) -> int:
                 continue
             public = reply.get("commentReply") or "Sent you a DM 👋"
             try:
-                platform.private_reply(c["id"], dm_text(reply))
+                platform.private_reply(c["id"], dm_text(tagged(reply, platform.name, campaign, "dm")))
             except PublishError as e:
                 out(f"{platform.name}: private reply to comment {c['id']} refused ({str(e)[:160]}); "
                     "putting the link in the public reply instead")
-                public = public_with_link(reply)
+                public = public_with_link(tagged(reply, platform.name, campaign, "comment"))
             platform.public_reply(c["id"], public)
             out(f"{platform.name}: answered comment {c['id']} on post {post_id}")
             done += 1
