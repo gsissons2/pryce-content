@@ -174,6 +174,9 @@ def build(s: dict, totals: dict, followers: dict, notes: list[str], now: datetim
         lines.append("Went out (last 24 h): " + ", ".join(f"{NAMES.get(p, p)} {n}" for p, n in counts.items()))
         for r in s["posted"]:
             tag = " (draft in TikTok inbox)" if is_draft(r["entry"]) else ""
+            trial = r["entry"].get("trial")  # written by publish/instagram.py when the spec asked for a Trial Reel
+            if trial:
+                tag += " (Trial Reel refused, posted off the grid)" if trial == "refused" else " (Trial Reel)"
             url = r["entry"].get("url") or ""
             lines.append(f"- {NAMES.get(r['platform'], r['platform'])}: {r['id'][11:]}{tag} {url}".rstrip())
     else:
