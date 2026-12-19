@@ -2,16 +2,18 @@
 
     python -m publish.inbox_report --hours 4
 
-Reads the mailbox over IMAP (read-only unless autofile is on), then sends one Telegram message:
-what is sitting in the inbox (those are the emails that need a reply), what is marked
-"Action needed", and what arrived since the last report and where it was filed.
+Reads the mailbox over IMAP (read-only unless autofile is on), sorts it, then sends one Telegram
+message in three parts (Graham, 19 Dec 2026): "Needs you" (rare, each with the reason), "Done for
+you" (what Claude dealt with, replies saved as drafts, never sent) and what was filed.
 
 With "autofile": true in config/inbox-rules.json, new inbox mail that matches a rule gets that
-rule's Gmail label and leaves the inbox. Nothing is ever deleted: filing only adds a label and
-removes the Inbox label.
+rule's Gmail label and leaves the inbox. Mail no rule knows goes to publish/inbox_triage.py:
+machine mail (bounces, no-reply senders, mailing lists) is filed; with ANTHROPIC_API_KEY set,
+Claude sorts the rest into file / handle / needs Graham. Nothing is ever deleted or sent: filing
+only adds a label and removes the Inbox label.
 
 Secrets: GMAIL_USER, GMAIL_APP_PASSWORD (a Google app password), TELEGRAM_BOT_TOKEN,
-TELEGRAM_CHAT_ID. Without them it does nothing and exits 0.
+TELEGRAM_CHAT_ID. Without them it does nothing and exits 0. ANTHROPIC_API_KEY is optional.
 
 This repo is public, so nothing about any email (sender, subject, counts) is ever printed to
 the workflow log. Everything goes to Telegram only.
@@ -30,6 +32,8 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from publish import inbox_triage as triage_mod
+from publish.inbox_triage import NEEDS_GRAHAM
 from publish.telegram import Bot, TelegramError
 
 RULES_PATH = Path(__file__).resolve().parent.parent / "config" / "inbox-rules.json"
@@ -74,24 +78,52 @@ def line(msg: dict) -> str:
     return f"• {short(name, 28)}: {short(msg['subject'] or '(no subject)', 60)}"
 
 
-def build_report(inbox: list[dict], recent: list[dict], keep_label: str, hours: float, filed_now: dict[str, int]) -> str:
-    """inbox / recent: one dict per conversation with name, addr, subject, labels, guess."""
-    action = [m for m in inbox if keep_label in m["labels"]]
-    reply = [m for m in inbox if keep_label not in m["labels"] and m["guess"] is None]
-    unfiled = [m for m in inbox if keep_label not in m["labels"] and m["guess"] is not None]
+def build_report(inbox: list[dict], recent: list[dict], keep_label: str, hours: float,
+                 filed_now: dict[str, int], triage: dict | None = None) -> str:
+    """inbox / recent: one dict per conversation with name, addr, subject, labels, guess.
+
+    triage (from triage_inbox): "graham" = emails flagged this run, with a reason; "handled" =
+    emails Claude dealt with this run; "signups" = sign-up/verification emails filed; "ai" = whether
+    Claude sorted the unknown ones."""
+    triage = triage or {}
+    reasons = {m["thread"]: m["reason"] for m in triage.get("graham", []) if m.get("thread")}
+    needs_you = [m for m in inbox if NEEDS_GRAHAM in m["labels"]]
+    action = [m for m in inbox if keep_label in m["labels"] and NEEDS_GRAHAM not in m["labels"]]
+    kept = (keep_label, NEEDS_GRAHAM)
+    unsorted = [m for m in inbox if not any(k in m["labels"] for k in kept) and m["guess"] is None]
+    unfiled = [m for m in inbox if not any(k in m["labels"] for k in kept) and m["guess"] is not None]
 
     out = ["Pryce inbox report", ""]
-    if reply:
-        out.append(f"Needs a reply: {len(reply)}")
-        out += [line(m) for m in reply[:SHOW]]
-        if len(reply) > SHOW:
-            out.append(f"  and {len(reply) - SHOW} more")
+    if needs_you:
+        out.append(f"Needs you: {len(needs_you)}")
+        for m in needs_you[:SHOW]:
+            why = reasons.get(m.get("thread"))
+            out.append(line(m) + (f"\n   Why: {why}" if why else " (flagged earlier)"))
     else:
-        out.append("Needs a reply: nothing. Inbox is clear.")
+        out.append("Needs you: nothing.")
     out.append("")
     if action:
         out.append(f"Action needed (bills, failures): {len(action)}")
         out += [line(m) for m in action[:SHOW]]
+        out.append("")
+
+    handled = triage.get("handled", [])
+    if handled:
+        out.append(f"Done for you: {len(handled)}")
+        for m in handled[:SHOW]:
+            extra = " Reply drafted (in Drafts, not sent)." if m.get("drafted") else ""
+            out.append(line(m) + f"\n   {m['reason']}{extra}")
+        out.append("")
+    if triage.get("signups"):
+        out.append(f"Sign-up and verification emails filed: {triage['signups']}")
+        out.append("")
+
+    if unsorted:
+        note = "" if triage.get("ai") else " (only an AI key can sort these, so they wait here)"
+        out.append(f"Not sorted yet: {len(unsorted)}{note}")
+        out += [line(m) for m in unsorted[:SHOW]]
+        if len(unsorted) > SHOW:
+            out.append(f"  and {len(unsorted) - SHOW} more")
         out.append("")
     if unfiled:
         out.append(f"Waiting to be filed: {len(unfiled)}")
@@ -142,7 +174,7 @@ def fetch(conn: imaplib.IMAP4, criteria: str, rules: list[dict]) -> list[dict]:
     msgs: dict[str, dict] = {}
     for i in range(0, len(uids), 200):
         chunk = b",".join(uids[i:i + 200]).decode()
-        _, rows = conn.uid("FETCH", chunk, "(X-GM-THRID X-GM-LABELS INTERNALDATE BODY.PEEK[HEADER.FIELDS (FROM SUBJECT)])")
+        _, rows = conn.uid("FETCH", chunk, "(X-GM-THRID X-GM-LABELS INTERNALDATE BODY.PEEK[HEADER.FIELDS (FROM SUBJECT LIST-UNSUBSCRIBE PRECEDENCE AUTO-SUBMITTED MESSAGE-ID REFERENCES)])")
         for row in rows or []:
             if not isinstance(row, tuple):
                 continue
@@ -154,9 +186,10 @@ def fetch(conn: imaplib.IMAP4, criteria: str, rules: list[dict]) -> list[dict]:
             uid = re.search(r"UID (\d+)", head)
             when = imaplib.Internaldate2tuple(row[0])
             ts = datetime(*when[:6]).timestamp() if when else 0
+            headers = {k: decode(hdr.get(k)) for k in ("list-unsubscribe", "precedence", "auto-submitted", "message-id", "references")}
             msg = {"uid": uid.group(1) if uid else "", "thread": thrid.group(1) if thrid else head,
                    "name": name, "addr": addr, "subject": subject, "labels": parse_labels(head),
-                   "ts": ts, "guess": classify(f"{name} {addr}", subject, rules)}
+                   "ts": ts, "guess": classify(f"{name} {addr}", subject, rules), "headers": headers}
             old = msgs.get(msg["thread"])
             if old is None or msg["ts"] >= old["ts"]:
                 if old:
@@ -167,18 +200,83 @@ def fetch(conn: imaplib.IMAP4, criteria: str, rules: list[dict]) -> list[dict]:
     return sorted(msgs.values(), key=lambda m: -m["ts"])
 
 
+def file_away(conn: imaplib.IMAP4, m: dict, label: str, done: dict[str, int]) -> None:
+    """Add a label and take the conversation out of the inbox. Never deletes anything."""
+    uids = ",".join(m.get("uids", [m["uid"]]))
+    conn.uid("STORE", uids, "+X-GM-LABELS", f"({_quote(label)})")
+    conn.uid("STORE", uids, "-X-GM-LABELS", "(\\Inbox)")
+    done[label] = done.get(label, 0) + 1
+    m["filed"] = True
+
+
 def autofile(conn: imaplib.IMAP4, inbox: list[dict], keep_label: str) -> dict[str, int]:
     """Label and archive inbox conversations that match a rule. Never deletes anything."""
     done: dict[str, int] = {}
     for m in inbox:
-        if m["guess"] is None or keep_label in m["labels"]:
+        if m["guess"] is None or keep_label in m["labels"] or NEEDS_GRAHAM in m["labels"]:
             continue
-        uids = ",".join(m.get("uids", [m["uid"]]))
-        conn.uid("STORE", uids, "+X-GM-LABELS", f"({_quote(m['guess'])})")
-        conn.uid("STORE", uids, "-X-GM-LABELS", "(\\Inbox)")
-        done[m["guess"]] = done.get(m["guess"], 0) + 1
-        m["filed"] = True
+        file_away(conn, m, m["guess"], done)
     return done
+
+
+def special_folder(conn: imaplib.IMAP4, flag: str, default: str) -> str:
+    _, rows = conn.list()
+    for row in rows or []:
+        text = row.decode("utf-8", "replace")
+        if flag in text:
+            return text.rsplit(' "/" ', 1)[1].strip().strip('"')
+    return default
+
+
+def triage_inbox(conn: imaplib.IMAP4, user: str, inbox: list[dict], keep_label: str,
+                 done: dict[str, int], use_ai: bool) -> dict:
+    """Sort inbox emails no rule knows: machine mail by heuristics, the rest by Claude (if set up).
+
+    Only ever adds labels, archives, and saves reply drafts. Never sends or deletes."""
+    result: dict = {"graham": [], "handled": [], "signups": 0, "ai": use_ai}
+    todo = [m for m in inbox if not m.get("filed") and m["guess"] is None
+            and keep_label not in m["labels"] and NEEDS_GRAHAM not in m["labels"]]
+    client = triage_mod._client() if use_ai and todo else None
+    asked = 0
+    for m in todo:
+        label = triage_mod.heuristics(m["addr"], m.get("headers", {}))
+        if label:
+            if triage_mod.is_signup(m["subject"]):
+                result["signups"] += 1
+            file_away(conn, m, label, done)
+            continue
+        if client is None or asked >= triage_mod.MAX_AI:
+            continue
+        asked += 1
+        _, rows = conn.uid("FETCH", m["uid"], "(BODY.PEEK[])")
+        raw = next((r[1] for r in rows or [] if isinstance(r, tuple)), b"")
+        try:
+            d = triage_mod.ask_claude(client, f"{m['name']} <{m['addr']}>", m["subject"], triage_mod.body_text(raw))
+        except Exception as e:  # an API problem leaves the email in the inbox for the next run
+            print(f"::warning::Claude triage failed ({type(e).__name__}).")
+            d = None
+        if d is None:
+            continue
+        if d["bucket"] == "graham":
+            uids = ",".join(m.get("uids", [m["uid"]]))
+            conn.uid("STORE", uids, "+X-GM-LABELS", f"({_quote(NEEDS_GRAHAM)})")
+            m["labels"].append(NEEDS_GRAHAM)
+            result["graham"].append({**m, "reason": d["reason"]})
+            continue
+        if d["bucket"] == "handle":
+            drafted = False
+            if d["draft"] and m["addr"]:
+                h = m.get("headers", {})
+                msg = triage_mod.draft_message(user, m["addr"], m["subject"], h.get("message-id", ""),
+                                               h.get("references", ""), d["draft"])
+                drafts = special_folder(conn, "\\Drafts", "[Gmail]/Drafts")
+                conn.append(_quote(drafts), "(\\Draft)", imaplib.Time2Internaldate(datetime.now(timezone.utc)), msg)
+                drafted = True
+            result["handled"].append({**m, "reason": d["reason"], "drafted": drafted})
+        elif triage_mod.is_signup(m["subject"]):
+            result["signups"] += 1
+        file_away(conn, m, d["label"], done)
+    return result
 
 
 def run(user: str, password: str, hours: float, config: dict) -> str:
@@ -188,11 +286,14 @@ def run(user: str, password: str, hours: float, config: dict) -> str:
         conn.login(user, password)
         conn.select(_quote(all_mail_folder(conn)), readonly=not config.get("autofile"))
         inbox = fetch(conn, "X-GM-RAW \"in:inbox\"", rules)
-        filed = autofile(conn, inbox, keep) if config.get("autofile") else {}
+        filed, triage = {}, None
+        if config.get("autofile"):
+            filed = autofile(conn, inbox, keep)
+            triage = triage_inbox(conn, user, inbox, keep, filed, triage_mod.ai_enabled())
         inbox = [m for m in inbox if not m.get("filed")]
         since = datetime.now(timezone.utc) - timedelta(hours=hours)
         recent = fetch(conn, f"X-GM-RAW \"after:{int(since.timestamp())} -in:sent -in:drafts -in:chats\"", rules)
-        return build_report(inbox, recent, keep, hours, filed)
+        return build_report(inbox, recent, keep, hours, filed, triage)
     finally:
         try:
             conn.logout()

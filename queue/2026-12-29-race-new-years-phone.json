@@ -1,0 +1,146 @@
+{
+ "id": "2026-12-29-race-new-years-phone",
+ "format": "race-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-29T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Holiday apartment owners: it’s 9 pm and a guest wants New Year’s. What does your website tell them to do?\n\nComment DATES and I’ll send a 2-minute recording of your homepage on a phone.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "9 pm. Your website says ‘ring the office’.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "$153 gone, because your office shut at 4.",
+   "score": 8
+  },
+  {
+   "text": "New Year’s guests can’t book you tonight.",
+   "score": 7
+  },
+  {
+   "text": "Apartment owners: who answers your phone at 9 pm?",
+   "score": 7
+  },
+  {
+   "text": "Same guest, two websites, one New Year’s booking.",
+   "score": 6
+  }
+ ],
+ "sources": [
+  "About 15% commission on a 3-night, $1,020 stay is $153."
+ ],
+ "data": {
+  "trialReel": true,
+  "business": "Gullhaven Apartments",
+  "before": {
+   "screen": "screens/gullhaven-before.json"
+  },
+  "after": {
+   "screen": "screens/gullhaven-after.json"
+  },
+  "clock": "21:02",
+  "clockSec": 7,
+  "labels": {
+   "left": "Phone bookings only",
+   "right": "Book online"
+  },
+  "done": {
+   "left": "✕ Gone to Booking.com",
+   "right": "✓ Booked direct"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "9 pm. ‘Ring the office.’",
+    "vo": "[urgent] Nine pm. Your website says ring the office.",
+    "left": [
+     {
+      "tap": "phone",
+      "at": 1.5
+     }
+    ],
+    "right": [
+     {
+      "tap": "dates",
+      "at": 1.1
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "Office hours: 9 to 4.",
+    "vo": "[dry] Office hours: nine to four.",
+    "left": [
+     {
+      "sheet": true,
+      "at": 0.2
+     }
+    ],
+    "right": [
+     {
+      "tap": "book",
+      "at": 0.5
+     },
+     {
+      "sheet": true,
+      "at": 0.75
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "$153 to Booking.com.",
+    "vo": "[sigh] So they book on Booking.com. One fifty-three to them.",
+    "left": [
+     {
+      "lost": true,
+      "at": 0.25
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "Same guest. Booked direct.",
+    "vo": "[upbeat] Our redesign? Same guest. Booked direct."
+   },
+   {
+    "focus": "end",
+    "text": "Comment DATES.",
+    "vo": "[warm] Which one's yours? Comment DATES."
+   }
+  ],
+  "sheets": {
+   "left": {
+    "kind": "web",
+    "title": "The office is closed",
+    "sub": "Phone bookings: Monday to Friday, 9am to 4pm. Please call back during office hours.",
+    "button": "OK"
+   },
+   "right": {
+    "kind": "booked",
+    "title": "Booking confirmed",
+    "sub": "2-bedroom, sea view · Tue 29 Dec to Fri 1 Jan · $1,020, booked direct"
+   }
+  },
+  "lost": {
+   "title": "Booked on Booking.com",
+   "sub": "$1,020 stay · $153 commission"
+  },
+  "cta": {
+   "word": "DATES",
+   "kicker": "Which one is yours?",
+   "sub": "I’ll send a 2-minute recording of your homepage on a phone, and the first thing I’d fix."
+  }
+ },
+ "published": {}
+}

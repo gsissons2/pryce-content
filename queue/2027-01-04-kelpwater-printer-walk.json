@@ -1,0 +1,138 @@
+{
+ "id": "2027-01-04-kelpwater-printer-walk",
+ "format": "race-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-04T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Caravan park owners: would a guest need a printer to book your powered site?\n\nSchool holidays have three weeks left. Comment DATES and I’ll send a 2-minute recording of your booking page on a phone.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
+ },
+ "hooks": [
+  {
+   "text": "Caravan parks: your website wants a printer for $406.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "Tried to book your powered site. Got a PDF.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "2 taps, 2 PDFs, 0 bookings.",
+   "score": 7
+  },
+  {
+   "text": "Park owners: count the taps to book a site.",
+   "score": 6
+  },
+  {
+   "text": "Your booking form is a PDF. In January.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "sources": [
+  "The sum: a powered site at $58 a night for 7 nights is $406 (a typical January rate, not a claim about a real park)"
+ ],
+ "data": {
+  "mode": "walk",
+  "business": "Kelpwater Caravan Park",
+  "before": {
+   "screen": "screens/kelpwater-before.json"
+  },
+  "after": {
+   "screen": "screens/kelpwater-after.json"
+  },
+  "clock": "20:48",
+  "labels": {
+   "left": "The usual website",
+   "right": "Our redesign"
+  },
+  "done": {
+   "left": "✕ Still not booked",
+   "right": "✓ Booked direct"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "A printer for $406.",
+    "vo": "[dry] Caravan parks. Your website wants a printer for four hundred and six dollars.",
+    "left": [
+     {
+      "tap": "pdf",
+      "at": 1.6
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "Two taps. Two PDFs.",
+    "vo": "[brisk] Two taps. Two PDFs. Print it and post it.",
+    "left": [
+     {
+      "tap": "form-pdf",
+      "at": 0.3
+     },
+     {
+      "sheet": true,
+      "at": 0.55
+     },
+     {
+      "lost": true,
+      "at": 1.9
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "One tap. Booked.",
+    "vo": "[upbeat] Ours: one tap. Booked.",
+    "right": [
+     {
+      "tap": "book",
+      "at": 0.45
+     },
+     {
+      "sheet": true,
+      "at": 0.7
+     }
+    ]
+   },
+   {
+    "focus": "end",
+    "text": "Comment DATES.",
+    "vo": "[warm] Is yours a PDF? Comment DATES."
+   }
+  ],
+  "sheets": {
+   "left": {
+    "kind": "web",
+    "title": "Booking_Form.pdf",
+    "sub": "Print, fill in and return by email or post to confirm your booking.",
+    "button": "Download"
+   },
+   "right": {
+    "kind": "booked",
+    "title": "Booking confirmed",
+    "sub": "Powered site · Sat 9 to Sat 16 Jan · $406, booked direct"
+   }
+  },
+  "lost": {
+   "title": "Still not booked",
+   "sub": "2 taps · a form to print and post"
+  },
+  "cta": {
+   "word": "DATES",
+   "kicker": "Is your booking form a PDF?",
+   "sub": "I’ll send a 2-minute recording of your booking page on a phone, with the taps counted."
+  },
+  "trialReel": true
+ },
+ "published": {}
+}

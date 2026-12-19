@@ -1,0 +1,195 @@
+{
+ "slug": "2026-12-19-instagram-DgYEUW0TlgO",
+ "url": "https://www.instagram.com/reel/DgYEUW0TlgO/",
+ "sourceUrl": "https://www.instagram.com/reel/DgYEUW0TlgO/",
+ "platform": "instagram",
+ "id": "DgYEUW0TlgO",
+ "kind": "reel",
+ "provider": "yt-dlp",
+ "note": "",
+ "fetchedAt": "2026-12-19T11:27:21Z",
+ "author": "realskytan",
+ "authorName": "Sky Tan",
+ "postedAt": "2026-11-30T18:39:55Z",
+ "caption": "Hey what’s up 🙋 I'm Sky and 3 years ago I got OBSESSED with 1 question:\n\nWhat makes some reels get 200 views and some reels 2,000,000 views?\n\nAnd I tried everything under the sun 😩\n- Posting at peak times\n- Stealing viral hooks\n- Spamming hashtags\n- 🤐and maybe a dance here and there\nLiterally everything…\n\nAnd over the last 3 years I learned none of that mattered 😂But I DID learn the #1 factor to a 🏆Winning Personal Brand, after:\n- Over 8,000 videos for your favourite experts (DAMN that’s a lot)\n- 1 billion views\n- 1m followers\n- and 7 figures in revenue\n\nThe WINNING formula is….. good Topics + viral Formats + disciplined Testing\n\nSo I changed everything in my business to optimize for this\n\nAnd today I run ClipCut now, a Done-For-You Content team behind your favorite experts (think dog trainers, finance coaches) where we… strategize, research, script, sometimes film ✈️, edit, post, track and adapt content to win\n\nBut a billion views later…. I’m still the same person, scrolling reels at 2am, trying to figure out why a specific hook was so freakin’ good . 😂 Send help. 😁\n\nBut we’re just getting started\n\nI post about winning tactics and strategies I and the best creators use\n\nComment \"CONTENT\" on any of my reels to 1) get my best free sauce OR 2) see how we can work together\n\nIf that's your thing, follow me 🤝",
+ "counts": {
+  "likes": 751,
+  "comments": 189,
+  "views": null,
+  "shares": null,
+  "saves": null
+ },
+ "durationSecs": 61.5,
+ "pace": {
+  "seconds": 61.5,
+  "cuts": 2,
+  "cutsInFirst3s": 0,
+  "avgShotSecs": 20.5,
+  "longestShotSecs": 37.98,
+  "cutTimes": [
+   21.65,
+   23.52
+  ]
+ },
+ "transcript": {
+  "model": "faster-whisper small",
+  "language": "en",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 3.3,
+    "text": "So data shows this is the best way to write an unskippable hook."
+   },
+   {
+    "start": 3.3,
+    "end": 7.3,
+    "text": "After clotting through thousands of winning hooks, we compressed it into just four steps."
+   },
+   {
+    "start": 7.3,
+    "end": 8.5,
+    "text": "Step one is calibration."
+   },
+   {
+    "start": 8.5,
+    "end": 9.8,
+    "text": "Meet people where they're at."
+   },
+   {
+    "start": 9.8,
+    "end": 13.5,
+    "text": "Tips to sleep better is zoomed way too far out because it's a topic that nobody really"
+   },
+   {
+    "start": 13.5,
+    "end": 15.2,
+    "text": "feels any emotion towards."
+   },
+   {
+    "start": 15.2,
+    "end": 18.4,
+    "text": "How to increase your deep sleep percentage is zoomed in way too far because now you're"
+   },
+   {
+    "start": 18.4,
+    "end": 20.2,
+    "text": "only talking to like 100 people."
+   },
+   {
+    "start": 20.2,
+    "end": 21.8,
+    "text": "What you want is the problem they already have."
+   },
+   {
+    "start": 21.8,
+    "end": 23.7,
+    "text": "Like if you can't fall asleep at night."
+   },
+   {
+    "start": 23.7,
+    "end": 26.7,
+    "text": "Step two is the paradox where you make the solution sound impossible."
+   },
+   {
+    "start": 26.7,
+    "end": 28.7,
+    "text": "You take away the fixes they normally reach for."
+   },
+   {
+    "start": 28.9,
+    "end": 31.6,
+    "text": "Now it's like even after melatonin, don't look at your bedtime routine."
+   },
+   {
+    "start": 31.6,
+    "end": 34.3,
+    "text": "So now your audience is thinking, okay, so like how do I actually even fix this?"
+   },
+   {
+    "start": 34.3,
+    "end": 35.8,
+    "text": "So step three is the breadcrumb."
+   },
+   {
+    "start": 35.8,
+    "end": 39.9,
+    "text": "Where you hint at what that impossible solution just might be without giving away."
+   },
+   {
+    "start": 39.9,
+    "end": 42.4,
+    "text": "So you end off this hook with, okay, look at your morning routine."
+   },
+   {
+    "start": 42.4,
+    "end": 45.9,
+    "text": "Step four is immersion where you swap the playing words for power words."
+   },
+   {
+    "start": 45.9,
+    "end": 48.8,
+    "text": "We can actually visualize instead of saying can't fall asleep at night."
+   },
+   {
+    "start": 48.8,
+    "end": 50.6,
+    "text": "It becomes lying awake at 3 a.m."
+   },
+   {
+    "start": 50.6,
+    "end": 52.6,
+    "text": "And all four together will give you this."
+   },
+   {
+    "start": 52.6,
+    "end": 53.9,
+    "text": "If you're lying awake at 3 a.m."
+   },
+   {
+    "start": 53.9,
+    "end": 56.6,
+    "text": "Even after melatonin, don't look at your bedtime routine."
+   },
+   {
+    "start": 56.6,
+    "end": 57.9,
+    "text": "Look at your morning routine."
+   },
+   {
+    "start": 57.9,
+    "end": 59.7,
+    "text": "Now if you just wait five seconds for this to loop,"
+   },
+   {
+    "start": 59.7,
+    "end": 61.5,
+    "text": "you're going to be able to see my hook in action."
+   }
+  ],
+  "note": ""
+ },
+ "sheets": [
+  {
+   "file": "first.jpg",
+   "label": "The frame at 0 s",
+   "url": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/links/2026-12-19-instagram-DgYEUW0TlgO/first.jpg?v=84d9cd5be4"
+  },
+  {
+   "file": "hook.jpg",
+   "label": "The hook: first 5 s, one frame every 0.5 s",
+   "url": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/links/2026-12-19-instagram-DgYEUW0TlgO/hook.jpg?v=8311e6ecfd"
+  },
+  {
+   "file": "sheet-1.jpg",
+   "label": "Whole video, one frame every 2.5 s (sheet 1 of 2)",
+   "url": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/links/2026-12-19-instagram-DgYEUW0TlgO/sheet-1.jpg?v=f9b4ade93d"
+  },
+  {
+   "file": "sheet-2.jpg",
+   "label": "Whole video, one frame every 2.5 s (sheet 2 of 2)",
+   "url": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/links/2026-12-19-instagram-DgYEUW0TlgO/sheet-2.jpg?v=9e08b385f0"
+  }
+ ],
+ "issue": 96,
+ "issueUrl": "https://github.com/gsissons2/pryce-content/issues/96"
+}

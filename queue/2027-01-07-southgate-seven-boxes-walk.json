@@ -1,0 +1,152 @@
+{
+ "id": "2027-01-07-southgate-seven-boxes-walk",
+ "format": "race-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-07T12:30:00+11:00",
+  "youtube": "2027-01-07T12:15:00+11:00",
+  "tiktok": "2027-01-07T12:45:00+11:00"
+ },
+ "captions": {
+  "instagram": "Plumbers: how many boxes does your quote form have before it asks what’s wrong?\n\nCount them tonight. Comment PIPE and I’ll send a 2-minute recording of your homepage on a phone.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "tiktok": "Plumbers: your website asks 7 things before the leak. We counted the taps. How many is yours? Comment PIPE #plumbingbusiness #tradiebusiness #webdesign",
+  "youtube": {
+   "title": "How to get more leads as a plumber: count your quote form",
+   "description": "We tried to get a plumber from a typical plumber’s website on a phone and counted the taps: five, and the form still hadn’t asked what was wrong. On the redesign it takes one. One step for tonight: count the boxes on your own quote form. Comment PIPE for a free 2-minute recording, or visit prycedigital.com/audit"
+  }
+ },
+ "hooks": [
+  {
+   "text": "Plumbers: your website asks 7 things before the leak.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "Plumbers: 5 taps in, still no ‘what’s wrong?’",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Burst pipe. Your website wants my postcode.",
+   "score": 8
+  },
+  {
+   "text": "Count the boxes on your quote form.",
+   "score": 6
+  },
+  {
+   "text": "Is your quote form losing jobs?",
+   "score": 4
+  }
+ ],
+ "alt": [],
+ "data": {
+  "mode": "walk",
+  "business": "Southgate Plumbing",
+  "before": {
+   "screen": "screens/southgate-before.json"
+  },
+  "after": {
+   "screen": "screens/southgate-after.json"
+  },
+  "clock": "06:52",
+  "labels": {
+   "left": "The usual website",
+   "right": "Our redesign"
+  },
+  "done": {
+   "left": "✕ Rang another plumber",
+   "right": "✓ Call answered"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "7 things before the leak.",
+    "vo": "[dry] Plumbers. Your website asks seven things before the leak.",
+    "left": [
+     {
+      "tap": "quote-form",
+      "at": 1.2
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "Name, email, phone, street…",
+    "vo": "[brisk] First name... last name... email... phone... street...",
+    "left": [
+     {
+      "type": [
+       "Sam",
+       "Lee",
+       "sam@lee.com.au",
+       "0491 570 110"
+      ],
+      "into": "quote-form",
+      "at": 0.05,
+      "cps": 30
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "Five taps. They ring someone else.",
+    "vo": "[dry] Five taps. They ring someone else.",
+    "left": [
+     {
+      "lost": true,
+      "at": 0.4
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "One tap. Talking.",
+    "vo": "[upbeat] Ours: one tap. Talking.",
+    "right": [
+     {
+      "tap": "call",
+      "at": 0.4
+     },
+     {
+      "sheet": true,
+      "at": 0.65
+     }
+    ]
+   },
+   {
+    "focus": "end",
+    "text": "Comment PIPE.",
+    "vo": "[warm] Count yours. Comment PIPE."
+   }
+  ],
+  "sheets": {
+   "left": {
+    "kind": "web",
+    "title": "Thank you",
+    "sub": "A member of our team will contact you within 2–3 business days.",
+    "button": "OK"
+   },
+   "right": {
+    "kind": "booked",
+    "title": "Call answered",
+    "sub": "Blocked drain · plumber on the way"
+   }
+  },
+  "lost": {
+   "title": "Rang another plumber",
+   "sub": "5 taps · never asked what’s wrong"
+  },
+  "cta": {
+   "word": "PIPE",
+   "kicker": "How many taps is yours?",
+   "sub": "I’ll send a 2-minute recording of your homepage on a phone, with the taps counted."
+  },
+  "trialReel": true
+ },
+ "published": {}
+}

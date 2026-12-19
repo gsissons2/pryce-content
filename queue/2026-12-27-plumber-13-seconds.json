@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-27-plumber-13-seconds",
+ "format": "scene-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-27T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Plumbers: have you ever timed your own website on mobile data?\n\nTwo real plumber homepages, same test: 4.2 seconds and 13. Comment SPEED and I’ll time yours.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign"
+ },
+ "variantOf": "2026-12-21-plumbers-six-seconds",
+ "hooks": [
+  {
+   "text": "Plumbers: one real website took 13 seconds. Time yours.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Two plumber homepages. 4.2 seconds against 13.",
+   "score": 7,
+   "runnerUp": true
+  },
+  {
+   "text": "Wifi off. Open your site. Count the seconds.",
+   "score": 7
+  },
+  {
+   "text": "Your website can show up in 4 seconds.",
+   "score": 6
+  },
+  {
+   "text": "Stop testing your website on the office wifi.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "sources": [
+  "Two real plumber homepages, names hidden, one Google Lighthouse mobile lab run each on 9 Dec 2026 (assets/proof/plumber-a/result.json, assets/proof/plumber-b/result.json): main content shown at 4.2 seconds and 13.0 seconds"
+ ],
+ "data": {
+  "scene": "kinetic",
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "big": "13 s",
+    "tag": "Real homepage · name hidden",
+    "bg": "ink",
+    "text": "One real website. Time *yours.*",
+    "vo": "[firm] Plumbers: one real website took thirteen seconds. Time yours."
+   },
+   {
+    "big": "4.2 s",
+    "tag": "Another one · same test",
+    "bg": "amber",
+    "text": "Three times *faster*.",
+    "vo": "[dry] Another took four point two. Three times faster."
+   },
+   {
+    "bg": "blue",
+    "tag": "Do this tonight",
+    "text": "Wifi *off*. Open your site.",
+    "vo": "[brisk] Tonight: wifi off. Open your site. Count."
+   },
+   {
+    "text": "",
+    "vo": "[warm] Or I'll time it. Comment SPEED."
+   }
+  ],
+  "cta": {
+   "word": "SPEED",
+   "kicker": "How many seconds is yours?",
+   "sub": "I’ll send your homepage’s time on Google’s test, and the first thing I’d fix."
+  },
+  "trialReel": true
+ },
+ "published": {}
+}

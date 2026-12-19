@@ -1,0 +1,97 @@
+{
+ "id": "2027-01-06-roofers-missed-calls",
+ "format": "scene-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-06T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Roofers: you’re back on the roof Monday. Who answers the phone while you’re up there?\n\nComment ROOF and I’ll send a 2-minute recording of your homepage on a phone.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign"
+ },
+ "hooks": [
+  {
+   "text": "Roofers: your website gave you 3 missed calls.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Roofers: you can’t answer the phone on a roof.",
+   "score": 7,
+   "runnerUp": true
+  },
+  {
+   "text": "3 missed calls, 0 voicemails, 0 jobs.",
+   "score": 7
+  },
+  {
+   "text": "First day back: who’s answering your phone?",
+   "score": 6
+  },
+  {
+   "text": "Missed calls don’t leave an address. A form does.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "scene": "lock",
+  "voice": {
+   "oneTake": true
+  },
+  "lock": {
+   "date": "Monday 11 January"
+  },
+  "beats": [
+   {
+    "time": "7:12",
+    "text": "Your website: 3 missed calls.",
+    "vo": "[dry] Roofers. Your website gave you three missed calls.",
+    "notes": [
+     {
+      "app": "Phone",
+      "title": "Missed call",
+      "body": "0491 570 158 · no voicemail",
+      "ago": "6:48 am"
+     },
+     {
+      "app": "Phone",
+      "title": "2 missed calls",
+      "body": "0491 570 737 · no voicemail",
+      "ago": "now"
+     }
+    ]
+   },
+   {
+    "time": "9:40",
+    "text": "They rang the next roofer.",
+    "vo": "[flat] No voicemail. They rang the next roofer."
+   },
+   {
+    "time": "9:41",
+    "text": "A three-box form. The job waits.",
+    "vo": "[upbeat] Add a three-box form, and the job waits for you.",
+    "notes": [
+     {
+      "app": "Messages",
+      "title": "New job from your website",
+      "body": "Dana · Croydon · tiles lifted in the storm, water in the hallway",
+      "ago": "now"
+     }
+    ]
+   },
+   {
+    "time": "9:41",
+    "text": "",
+    "vo": "[warm] Want yours checked? Comment ROOF."
+   }
+  ],
+  "cta": {
+   "word": "ROOF",
+   "kicker": "Who answers while you’re on the roof?",
+   "sub": "Tonight: add a three-box form (name, suburb, the job). Or I’ll record your homepage on a phone."
+  },
+  "trialReel": true
+ },
+ "published": {}
+}

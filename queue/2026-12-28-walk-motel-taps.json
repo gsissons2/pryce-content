@@ -1,0 +1,149 @@
+{
+ "id": "2026-12-28-walk-motel-taps",
+ "format": "race-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-28T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Motel owners: how many taps before your website shows a price?\nOn a typical booking engine it’s three, and that’s only step 2 of 6.\n\nComment DATES and I’ll count yours on a 2-minute recording.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "Motel owners: 3 taps. Still no price.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "This 6-step booking form costs you $41.70.",
+   "score": 8
+  },
+  {
+   "text": "I tried to book your motel. I counted the taps.",
+   "score": 7
+  },
+  {
+   "text": "How many taps to book your motel room?",
+   "score": 7
+  },
+  {
+   "text": "Guests quit your booking form at step 2.",
+   "score": 5
+  }
+ ],
+ "sources": [
+  "About 15% commission on a 2-night, $278 stay is $41.70."
+ ],
+ "data": {
+  "trialReel": true,
+  "mode": "walk",
+  "business": "Wattle Creek Motel",
+  "before": {
+   "screen": "screens/wattlecreek-before.json"
+  },
+  "after": {
+   "screen": "screens/wattlecreek-after.json"
+  },
+  "clock": "21:20",
+  "labels": {
+   "left": "The usual website",
+   "right": "Our redesign"
+  },
+  "done": {
+   "left": "✕ Gone to Booking.com",
+   "right": "✓ Booked direct"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "3 taps. Still no price.",
+    "vo": "[curious] Motel owners: your website. Three taps. Still no price.",
+    "left": [
+     {
+      "type": [
+       " ",
+       " "
+      ],
+      "into": "engine",
+      "at": 0.7,
+      "cps": 12
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "Dates, search. Step 2 of 6.",
+    "vo": "[brisk] Dates... search... and that's step two of six.",
+    "left": [
+     {
+      "tap": "engine-button",
+      "at": 0.35
+     },
+     {
+      "sheet": true,
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "They book on Booking.com.",
+    "vo": "[dry] So they book on Booking.com.",
+    "left": [
+     {
+      "lost": true,
+      "at": 0.25
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "1 tap. Booked.",
+    "vo": "[upbeat] Ours: one tap. Booked.",
+    "right": [
+     {
+      "tap": "book",
+      "at": 0.55
+     },
+     {
+      "sheet": true,
+      "at": 0.8
+     }
+    ]
+   },
+   {
+    "focus": "end",
+    "text": "Comment DATES.",
+    "vo": "[warm] Count yours tonight. Comment DATES."
+   }
+  ],
+  "sheets": {
+   "left": {
+    "kind": "web",
+    "title": "Step 2 of 6: Select your room",
+    "sub": "Room rates are displayed once you have selected your room type.",
+    "button": "CONTINUE"
+   },
+   "right": {
+    "kind": "booked",
+    "title": "Booking confirmed",
+    "sub": "Queen room · Sat 9 to Mon 11 Jan · $278, booked direct"
+   }
+  },
+  "lost": {
+   "title": "Booked on Booking.com",
+   "sub": "$278 stay · $41.70 commission"
+  },
+  "cta": {
+   "word": "DATES",
+   "kicker": "How many taps is yours?",
+   "sub": "Count the taps to a price on your own site tonight. Or I’ll count them on a 2-minute recording."
+  }
+ },
+ "published": {}
+}

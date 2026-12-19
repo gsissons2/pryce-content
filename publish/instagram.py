@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import itertools
 import os
+import re
 from datetime import timedelta
 
 from . import captions
@@ -168,6 +169,27 @@ class Instagram:
                   cover_url: str | None = None, mode: str = "resumable", share_to_feed: bool = True,
                   trial: str | None = None) -> dict:
         self.ensure_quota()
+        kw = dict(video_path=video_path, video_url=video_url, cover_url=cover_url, mode=mode)
+        if not trial:
+            return self._reel_once(caption, share_to_feed=share_to_feed, trial=None, **kw)
+        try:
+            result = self._reel_once(caption, share_to_feed=share_to_feed, trial=trial, **kw)
+        except UncertainError:
+            raise  # the publish call may have gone through: never post a second copy
+        except PublishError as e:
+            if not trial_refused(e):
+                raise
+            # Instagram said no to the trial itself (reported: under 1,000 followers), so nothing is live.
+            # Post it once as a normal Reel that stays off the profile grid, which reaches the same people.
+            self.warnings.append("instagram: Trial Reel refused, posted as a normal Reel off the grid")
+            print(f"   instagram: Trial Reel refused ({str(e)[:160]}); posting once as a normal Reel, off the grid")
+            result = self._reel_once(caption, share_to_feed=False, trial=None, **kw)
+            result["trial"] = "refused"
+            return result
+        result["trial"] = "on"
+        return result
+
+    def _reel_once(self, caption: str, *, video_path, video_url, cover_url, mode, share_to_feed, trial) -> dict:
         body = {"media_type": "REELS", "caption": caption, "share_to_feed": bool(share_to_feed)}
         if trial:
             # Trial Reel: shown to non-followers first. SS_PERFORMANCE lets Instagram share it with
@@ -183,8 +205,8 @@ class Instagram:
             except UncertainError:
                 raise
             except PublishError as e:
-                if not video_url:
-                    raise
+                if not video_url or (trial and trial_refused(e)):
+                    raise  # a refused trial fails the same way by URL; post_reel retries without it
                 self.warnings.append(f"instagram: resumable upload failed ({str(e)[:200]}), used video_url instead")
                 print(f"   instagram: resumable upload failed, falling back to video_url: {e}")
         if cid is None:
@@ -194,6 +216,15 @@ class Instagram:
         self.wait_ready(cid, VIDEO_TIMEOUT, "reel")
         mid = self.publish_container(cid)
         return {"id": mid, "url": self.permalink(mid)}
+
+
+TRIAL_REFUSED = re.compile(r"trial", re.I)
+
+
+def trial_refused(error: Exception) -> bool:
+    """True when Instagram's own error names the trial (trial_params, "trial reels"): the account can't
+    post Trial Reels. Any other error (codec, quota, network) is not a reason to post differently."""
+    return not isinstance(error, UncertainError) and bool(TRIAL_REFUSED.search(str(error)))
 
 
 def trial_strategy(spec: dict) -> str | None:

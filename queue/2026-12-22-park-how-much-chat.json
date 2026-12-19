@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-22-park-how-much-chat",
+ "format": "scene-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-22T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Park owners: can a guest find your nightly price without texting you?\n\n26 of the 33 Gippsland park homepages I opened showed no price. Comment DATES and I’ll record yours.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
+ },
+ "hooks": [
+  {
+   "text": "Park owners: 26 of 33 websites show no price.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Park owners: guests keep asking ‘how much?’ Why?",
+   "score": 7,
+   "runnerUp": true
+  },
+  {
+   "text": "Your homepage can answer ‘how much?’ in 1 line.",
+   "score": 7
+  },
+  {
+   "text": "‘How much is a site?’ Your website won’t say.",
+   "score": 7
+  },
+  {
+   "text": "Stop making guests text you for the price.",
+   "score": 7
+  }
+ ],
+ "alt": [],
+ "sources": [
+  "Pryce Digital check of independent Gippsland accommodation homepages listed on the regional tourism board’s site, each opened once on 9 Dec 2026, chains left out (assets/proof/scan-gippsland/result.json): 26 of 33 cabin and caravan park homepages showed no price (n_parks, parks_no_price)"
+ ],
+ "data": {
+  "scene": "chat",
+  "business": "Kelpwater Caravan Park",
+  "voice": {
+   "oneTake": true
+  },
+  "chat": {
+   "name": "Kelpwater Caravan Park",
+   "sub": "Booking enquiry"
+  },
+  "beats": [
+   {
+    "text": "26 of 33 parks. No price.",
+    "vo": "[dry] Park owners: your website. Twenty-six of thirty-three parks. No price.",
+    "msgs": [
+     {
+      "time": "Tue 8:47 pm"
+     },
+     {
+      "from": "me",
+      "text": "Hi, how much is a powered site from 27 Dec to 2 Jan? Couldn’t find a price on your website."
+     },
+     {
+      "seen": "Delivered"
+     }
+    ]
+   },
+   {
+    "text": "So the guest has to ask.",
+    "vo": "[flat] So the guest has to ask. Then wait.",
+    "msgs": [
+     {
+      "time": "Tue 9:20 pm"
+     },
+     {
+      "from": "me",
+      "text": "No stress, found a park with prices online. Booked there."
+     }
+    ]
+   },
+   {
+    "text": "Put one price up top.",
+    "vo": "[brisk] Tonight: put one price up top.",
+    "msgs": [
+     {
+      "time": "Wed 7:58 am"
+     },
+     {
+      "from": "them",
+      "text": "Morning! Powered sites are $58 a night. Still keen?"
+     }
+    ]
+   },
+   {
+    "text": "",
+    "vo": "[warm] Does yours show one? Comment DATES."
+   }
+  ],
+  "cta": {
+   "word": "DATES",
+   "kicker": "Can a guest find your price?",
+   "sub": "Tonight: put one nightly price on your first screen. Or I’ll send a 2-minute recording of yours on a phone."
+  },
+  "trialReel": true
+ },
+ "published": {}
+}

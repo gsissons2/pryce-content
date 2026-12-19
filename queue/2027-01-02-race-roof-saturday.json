@@ -1,0 +1,142 @@
+{
+ "id": "2027-01-02-race-roof-saturday",
+ "format": "race-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-02T07:30:00+11:00",
+  "youtube": "2027-01-02T07:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "Roofers: it’s 7:10 on a Saturday and a ceiling is dripping.\nHow many seconds until that customer can tap Call on your website?\n\nComment ROOF and I’ll time yours on a 2-minute recording.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "youtube": {
+   "title": "How to get more roofing leads: can a customer call you in 5 seconds?",
+   "description": "Saturday, 7:10 am, a leaking roof. One roofer’s website shows office hours and a quote form. The other has a Call button and says weekend call-outs. Open your site on a phone and count the seconds until you can tap Call. Comment ROOF for a free 2-minute recording of your homepage, or visit prycedigital.com/audit"
+  }
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "Roofers: how many seconds to call you?",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "Leaking roof, 7 am Saturday. Your office opens Monday.",
+   "score": 8
+  },
+  {
+   "text": "Roofers: Saturday’s leak can’t reach you.",
+   "score": 7
+  },
+  {
+   "text": "Your quote form can’t stop a leak.",
+   "score": 7
+  },
+  {
+   "text": "Same leak, two roofers’ websites.",
+   "score": 6
+  }
+ ],
+ "data": {
+  "trialReel": true,
+  "business": "Tarrowby Roofing",
+  "before": {
+   "screen": "screens/tarrowby-before.json"
+  },
+  "after": {
+   "screen": "screens/tarrowby-after.json"
+  },
+  "clock": "07:10",
+  "clockSec": 2,
+  "labels": {
+   "left": "Quote form",
+   "right": "Call button"
+  },
+  "done": {
+   "left": "✕ Called someone else",
+   "right": "✓ On the phone"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "How many seconds to call you?",
+    "vo": "[urgent] Roofers: your website. How many seconds to call you?",
+    "left": [
+     {
+      "tap": "button",
+      "at": 1.6
+     }
+    ],
+    "right": [
+     {
+      "tap": "call",
+      "at": 1.2
+     },
+     {
+      "sheet": true,
+      "at": 1.45
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "1 tap. Ringing.",
+    "vo": "[upbeat] This one: one tap. Ringing."
+   },
+   {
+    "focus": "left-big",
+    "text": "‘Office hours: Monday to Friday.’",
+    "vo": "[dry] This one says... office hours: Monday to Friday.",
+    "left": [
+     {
+      "sheet": true,
+      "at": 0.3
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "They call the next roofer.",
+    "vo": "[flat] So they call the next roofer.",
+    "left": [
+     {
+      "lost": true,
+      "at": 0.25
+     }
+    ]
+   },
+   {
+    "focus": "end",
+    "text": "Comment ROOF.",
+    "vo": "[warm] Time yours tonight. Comment ROOF."
+   }
+  ],
+  "sheets": {
+   "left": {
+    "kind": "web",
+    "title": "Request a free quote",
+    "sub": "Our office hours are Monday to Friday, 8am to 4pm. We will reply on the next business day.",
+    "button": "OK"
+   },
+   "right": {
+    "kind": "booked",
+    "title": "Calling Tarrowby Roofing",
+    "sub": "0491 570 158 · weekend call-outs, Sat and Sun"
+   }
+  },
+  "lost": {
+   "title": "Called the next roofer",
+   "sub": "Saturday 7:10 am · office opens Monday"
+  },
+  "cta": {
+   "word": "ROOF",
+   "kicker": "How many seconds is yours?",
+   "sub": "Open your site on a phone and count the seconds to the Call button. Or I’ll record it for you."
+  }
+ },
+ "published": {}
+}

@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-27-cottage-text-78-chat",
+ "format": "scene-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-27T12:30:00+11:00",
+  "youtube": "2026-12-27T12:15:00+11:00",
+  "tiktok": "2026-12-27T12:45:00+11:00"
+ },
+ "captions": {
+  "instagram": "Cottage owners: has a guest ever told you they booked through Booking.com because it was quicker than your website?\n\n15% of a $520 stay is $78. Comment DATES and I’ll record your booking page.\n\n#accommodationmarketing #tourismbusiness #bnbowner #guesthouseowner #smallbusinessowner",
+  "tiktok": "Cottage owners: ‘booked through Booking.com, it was quicker than your site.’ That text costs $78 on a $520 stay. Is yours quicker? Comment DATES #accommodationmarketing #bnbowner #webdesign",
+  "youtube": {
+   "title": "How to reduce OTA commission: the $78 text every owner gets",
+   "description": "Cottage owners: a guest finds your website, hits an enquiry form, and books on Booking.com because it is quicker. On a $520 stay, around 15% commission is $78. One step for today: try to book your own cottage on your phone and count the taps. Comment DATES for a free 2-minute recording, or visit prycedigital.com/audit"
+  }
+ },
+ "hooks": [
+  {
+   "text": "Cottage owners: this text just cost you $78.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "$78 left your $520 booking. Here’s where.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "‘It was quicker than your site.’ $78 gone.",
+   "score": 8
+  },
+  {
+   "text": "Your website can be quicker than Booking.com.",
+   "score": 6
+  },
+  {
+   "text": "Stop making guests enquire. Let them pay.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "sources": [
+  "Commission rate: Booking.com says its standard commission is ‘at the global average of around 15 per cent’; operators report 12 to 15 per cent (ABC News, 30 May 2026, abc.net.au/news/2026-05-30/booking-com-price-parity-clauses/106727746)",
+  "The sum: 2 nights at $260 is $520; 15% of $520 is $78 (a typical rate, not a claim about a real cottage)",
+  "Card fees apply to direct bookings and are not included"
+ ],
+ "data": {
+  "scene": "chat",
+  "business": "Tanglefern Cottages",
+  "voice": {
+   "oneTake": true
+  },
+  "chat": {
+   "name": "Tanglefern Cottages",
+   "sub": "Guest message"
+  },
+  "beats": [
+   {
+    "text": "This text cost you $78.",
+    "vo": "[dry] Cottage owners: your website. This text just cost you seventy-eight dollars.",
+    "msgs": [
+     {
+      "time": "Sun 11:52 am"
+     },
+     {
+      "from": "me",
+      "text": "Hi! Just booked the cottage for 8 to 10 Jan. Went through Booking.com, it was quicker than your site."
+     },
+     {
+      "seen": "Delivered"
+     }
+    ]
+   },
+   {
+    "text": "Two nights, $520. 15% gone.",
+    "vo": "[flat] Two nights, five twenty. Fifteen percent gone.",
+    "msgs": [
+     {
+      "from": "them",
+      "text": "Lovely, see you on the 8th!"
+     }
+    ]
+   },
+   {
+    "text": "They were already on your site.",
+    "vo": "[sigh] And they were already on your site.",
+    "msgs": [
+     {
+      "time": "Sun 11:55 am"
+     },
+     {
+      "from": "me",
+      "text": "Your site only had an enquiry form, so I went where I could pay."
+     }
+    ]
+   },
+   {
+    "text": "",
+    "vo": "[warm] Is yours quicker? Comment DATES."
+   }
+  ],
+  "cta": {
+   "word": "DATES",
+   "kicker": "Is your site the quicker one?",
+   "sub": "I’ll send a 2-minute recording of your booking page on a phone, with the taps counted."
+  },
+  "trialReel": true
+ },
+ "published": {}
+}

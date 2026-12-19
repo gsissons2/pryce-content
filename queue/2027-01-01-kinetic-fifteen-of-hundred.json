@@ -1,0 +1,83 @@
+{
+ "id": "2027-01-01-kinetic-fifteen-of-hundred",
+ "format": "scene-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-01T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Cabin and caravan park owners: how many of last month’s bookings came through Booking.com?\nCount them tonight. At about 15%, a 5-night, $1,100 cabin week costs you $165.\n\nComment AUDIT and I’ll send you the link for a free homepage review.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
+ },
+ "alt": [],
+ "variantOf": "2026-12-29-receipt-holiday-week",
+ "hooks": [
+  {
+   "text": "$15 of every $100 never reaches you.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "Park owners: count last month’s Booking.com bookings.",
+   "score": 7
+  },
+  {
+   "text": "15% sounds small. $165 a week doesn’t.",
+   "score": 7
+  },
+  {
+   "text": "Where $165 of your school-holiday week went.",
+   "score": 7
+  },
+  {
+   "text": "Booking.com is your most expensive staff member.",
+   "score": 5
+  }
+ ],
+ "sources": [
+  "About 15% commission is $15 of every $100 booked. On a 5-night, $1,100 stay it is $165."
+ ],
+ "data": {
+  "trialReel": true,
+  "scene": "kinetic",
+  "voice": {
+   "oneTake": true
+  },
+  "endBg": "ink",
+  "beats": [
+   {
+    "bg": "amber",
+    "big": "$15",
+    "text": "of every $100 never reaches *you*.",
+    "vo": "[flat] Fifteen dollars of every hundred. It never reaches you."
+   },
+   {
+    "bg": "ink",
+    "text": "Every Booking.com booking: *15%*.",
+    "vo": "[dry] Every Booking.com booking. Fifteen percent."
+   },
+   {
+    "bg": "blue",
+    "big": "$165",
+    "text": "One school-holiday week: *gone*.",
+    "vo": "[serious] One school-holiday cabin week: one sixty-five, gone."
+   },
+   {
+    "bg": "paper",
+    "tag": "Tonight",
+    "text": "Count last month’s Booking.com *bookings*.",
+    "vo": "[brisk] Tonight: count last month's Booking.com bookings."
+   },
+   {
+    "text": "",
+    "vo": "[warm] Want them direct? Comment AUDIT."
+   }
+  ],
+  "cta": {
+   "word": "AUDIT",
+   "kicker": "Want more of them direct?",
+   "sub": "I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first."
+  }
+ },
+ "published": {}
+}

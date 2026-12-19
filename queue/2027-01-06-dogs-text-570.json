@@ -1,0 +1,112 @@
+{
+ "id": "2027-01-06-dogs-text-570",
+ "format": "scene-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-06T07:30:00+11:00",
+  "youtube": "2027-01-06T07:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "Cabin park owners: does your homepage say whether the dog can come?\n\n16 of the 33 Gippsland park homepages I opened never mention dogs. Comment DOGS and I’ll record yours.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "youtube": {
+   "title": "How to get more direct bookings: say ‘dogs welcome’ up top",
+   "description": "Cabin and caravan park owners: 16 of the 33 independent Gippsland park homepages I opened on 9 Dec 2026 never mention dogs or pets. A guest who has to ask often books the park that says yes. One step for tonight: put ‘Dogs welcome’ in your first line. Comment DOGS for a free 2-minute recording of your homepage, or visit prycedigital.com/audit"
+  }
+ },
+ "hooks": [
+  {
+   "text": "Park owners: your website just lost you $570.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "Park owners: does your website say ‘dogs welcome’?",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "‘Can we bring the dog?’ Your website should answer.",
+   "score": 8
+  },
+  {
+   "text": "16 of 33 park websites never mention dogs.",
+   "score": 8
+  },
+  {
+   "text": "One unanswered text. Three nights gone.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "sources": [
+  "Pryce Digital check of independent Gippsland accommodation homepages listed on the regional tourism board’s site, each opened once on 9 Dec 2026, chains left out (assets/proof/scan-gippsland/result.json): 16 of 33 cabin and caravan park homepages never mention dogs or pets (n_parks, parks_no_dog)",
+  "The sum: 3 nights at $190 is $570 (a typical rate, not a claim about a real park)"
+ ],
+ "data": {
+  "scene": "chat",
+  "business": "Tidewhistle Cabins",
+  "voice": {
+   "oneTake": true
+  },
+  "chat": {
+   "name": "Tidewhistle Cabins",
+   "sub": "Booking enquiry"
+  },
+  "beats": [
+   {
+    "text": "Your website lost you $570.",
+    "vo": "[dry] Park owners. Your website just lost you five hundred and seventy dollars.",
+    "msgs": [
+     {
+      "time": "Wed 9:14 pm"
+     },
+     {
+      "from": "me",
+      "text": "Hi! Can we bring our dog? Sat 23 to Tue 26 Jan, 3 nights."
+     },
+     {
+      "seen": "Delivered"
+     }
+    ]
+   },
+   {
+    "text": "It never says dogs.",
+    "vo": "[flat] It never says if dogs can come.",
+    "msgs": [
+     {
+      "time": "Wed 9:52 pm"
+     },
+     {
+      "from": "me",
+      "text": "All good, found a park that says dogs welcome. Booked!"
+     }
+    ]
+   },
+   {
+    "text": "3 nights at $190. Gone.",
+    "vo": "[sigh] Three nights at one ninety. Gone.",
+    "msgs": [
+     {
+      "time": "Thu 8:05 am"
+     },
+     {
+      "from": "them",
+      "text": "Hi! Yes, dogs are welcome in six cabins, $190 a night."
+     }
+    ]
+   },
+   {
+    "text": "",
+    "vo": "[warm] Does yours say it? Comment DOGS."
+   }
+  ],
+  "cta": {
+   "word": "DOGS",
+   "kicker": "Does your homepage say it?",
+   "sub": "Tonight: put ‘Dogs welcome’ in your first line. Or I’ll send a 2-minute recording of yours on a phone."
+  },
+  "trialReel": true
+ },
+ "published": {}
+}
