@@ -14,10 +14,10 @@
   "youtube": "2026-12-21T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Business owners: your website needs one main button.\n\nFor a plumber it is Call. For a motel it is Book. For a café it is Order. Pick the one thing you want people to do and make that button the biggest thing on the page.\n\nSave this and count the buttons on your own website tonight. Follow for more plain website tips.\n\n#smallbusinessowner #websitetips #smallbusinesstips #webdesign #australiansmallbusiness",
+  "instagram": "Business owners: your website needs one main button.\n\nA button is the thing people tap, like ‘Call now’ or ‘Book’. For a plumber it is Call. For a motel it is Book. For a café it is Order. Pick the one thing you want people to do and make that button the biggest thing on the page.\n\nSave this and look at your own website tonight. If your first page has more than one big button, pick the one that matters most. Follow for more plain website tips.\n\n#smallbusinessowner #websitetips #smallbusinesstips #webdesign #australiansmallbusiness",
   "youtube": {
    "title": "Your website needs one main button",
-   "description": "Business owners: for a plumber it is Call, for a motel it is Book, for a café it is Order. Pick the one thing you want people to do and make that button the biggest thing on the page.\n\nSave this and count the buttons on your own website tonight.\n\n#smallbusinessowner #websitetips #webdesign"
+   "description": "Business owners: a button is the thing people tap on your website, like ‘Call now’ or ‘Book’. For a plumber it is Call, for a motel it is Book, for a café it is Order. Pick the one thing you want people to do and make that button the biggest thing on the page.\n\nSave this. If your first page has more than one big button, pick the one that matters most.\n\n#smallbusinessowner #websitetips #webdesign"
   }
  },
  "alt": [],
@@ -29,7 +29,7 @@
    "picked": true
   },
   {
-   "text": "Count the buttons on your website. You need 1.",
+   "text": "Does your website have more than 1 big button?",
    "structure": "2 motion toward the payoff",
    "score": 7,
    "runnerUp": true
@@ -67,6 +67,16 @@
     "vo": "[firm] Your website needs one main button."
    },
    {
+    "tag": "Like ‘Call now’ or ‘Book’",
+    "bg": "amber",
+    "text": "A button is what people *tap*.",
+    "vo": "A button is what people tap, like Call now.",
+    "phone": {
+     "screen": "southgate-after",
+     "focus": "call"
+    }
+   },
+   {
     "tag": "A plumber",
     "text": "For a plumber, it is *Call*.",
     "vo": "For a plumber, it is Call.",
@@ -96,8 +106,8 @@
    {
     "tag": "Your website",
     "bg": "blue",
-    "text": "Make that button the *biggest*.",
-    "vo": "[upbeat] Pick the one thing you want people to do. Make that button the biggest.",
+    "text": "Make that one the *biggest*.",
+    "vo": "[upbeat] Pick the one that matters most. Make it the biggest.",
     "phone": {
      "screen": "southgate-after",
      "focus": "call"
@@ -105,14 +115,14 @@
    },
    {
     "text": "",
-    "vo": "[warm] Save this, and count your own buttons tonight."
+    "vo": "[warm] Save this, and check yours tonight."
    }
   ],
   "cta": {
    "mode": "save",
    "kicker": "Worth keeping",
    "headline": "Save this.",
-   "sub": "Count the buttons on your own website tonight."
+   "sub": "If your first page has more than one big button, pick the one that matters most."
   }
  },
  "published": {}

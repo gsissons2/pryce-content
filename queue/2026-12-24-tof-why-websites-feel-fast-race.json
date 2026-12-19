@@ -13,7 +13,7 @@
   "instagram": "2026-12-24T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Ever given up booking a room online? Two websites, same motel, same time of night. Watch which one gets the booking.\n\nOne has six steps and still shows no price at step two. The other shows the price first.\n\nSave this, and count the steps it takes to book or buy on your own website tonight. Follow for more side by sides.\n\n#webdesign #websitedesign #beforeandafter #websitetips #smallbusinessowner"
+  "instagram": "Ever given up booking a room online? Two websites, same motel, same time of night. Watch which one gets the booking.\n\nOne has six steps and still shows no price at step two. The other shows the price first.\n\nSave this, and count the steps it takes to book or buy on your own website tonight. Follow for more plain website tips.\n\n#webdesign #websitedesign #beforeandafter #websitetips #smallbusinessowner"
  },
  "alt": [],
  "hooks": [
@@ -71,7 +71,7 @@
    {
     "focus": "both",
     "text": "Ever given up booking a room?",
-    "vo": "[curious] Ever given up booking a room on a website? Time these two.",
+    "vo": "[curious] Ever given up booking a room on a website? Watch these two.",
     "left": [
      {
       "tap": "engine",
@@ -141,7 +141,7 @@
   },
   "lost": {
    "title": "Gave up",
-   "sub": "Step 2 of 6 · still no price"
+   "sub": "8:30 pm · step 2 of 6 · still no price"
   },
   "cta": {
    "mode": "save",

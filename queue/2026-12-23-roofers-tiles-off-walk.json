@@ -13,7 +13,7 @@
   "instagram": "2026-12-23T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "A storm lifts tiles this week. When a customer presses the phone number on your website, does it ring you?\n\nOn a typical roofer’s website pressing the number does nothing, so the customer ends up on a quote form with a reply the next business day. By then they have rung the next roofer. Comment AUDIT for a free check of your website. I’ll send you the link, and it tells you what to fix first, in plain English.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign"
+  "instagram": "A storm lifts tiles this week. When a customer presses the phone number on your website, does it ring you?\n\nOn a typical roofer’s website pressing the number does nothing, so the customer ends up on a quote form with a reply the next business day. By then they have rung the next roofer. Comment AUDIT for a free check of your website. I’ll message you a link to ask for it, and the check tells you what to fix first, in plain English.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign"
  },
  "hooks": [
   {
@@ -95,8 +95,8 @@
    },
    {
     "focus": "left-big",
-    "text": "The reply comes next business day.",
-    "vo": "[dry] The reply comes the next business day.",
+    "text": "3 presses, and still no call.",
+    "vo": "[dry] Three presses, and still no call. The reply comes the next business day.",
     "left": [
      {
       "lost": true,
@@ -140,14 +140,15 @@
   },
   "lost": {
    "title": "Rang the next roofer",
-   "sub": "Quote form · reply next business day"
+   "sub": "3 presses · reply next business day"
   },
   "trialReel": true,
   "cta": {
    "word": "AUDIT",
    "kicker": "For a free check of your website:",
-   "sub": "Comment AUDIT and I’ll send you the link. It says what to fix first, in plain English."
-  }
+   "sub": "Comment AUDIT and I’ll message you a link to ask for your free check. It tells you what to fix first, in plain English."
+  },
+  "counterLabel": "presses"
  },
  "published": {}
 }

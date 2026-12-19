@@ -77,8 +77,8 @@
    },
    {
     "tag": "Too small",
-    "text": "The words are too *small*.",
-    "vo": "[dry] This menu is a photo of a page. The words are too small.",
+    "text": "This pizza menu is too *small*.",
+    "vo": "[dry] This pizza menu is a photo of a page. The words are too small.",
     "phone": {
      "focus": "menu-photo"
     }
@@ -86,8 +86,8 @@
    {
     "tag": "Fixed",
     "bg": "blue",
-    "text": "The menu is big enough to *read*.",
-    "vo": "[upbeat] Here the menu is typed on the page, big enough to read.",
+    "text": "This menu is easy to *read*.",
+    "vo": "[upbeat] This menu is typed out and easy to read.",
     "phone": {
      "screen": "corrabelle-after",
      "focus": "menu"
