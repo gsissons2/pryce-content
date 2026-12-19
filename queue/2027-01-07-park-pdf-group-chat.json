@@ -1,0 +1,97 @@
+{
+ "id": "2027-01-07-park-pdf-group-chat",
+ "format": "scene-video",
+ "design": 2,
+ "instagramGrid": false,
+ "variantOf": "2027-01-04-kelpwater-printer-walk",
+ "schedule": {
+  "instagram": "2027-01-07T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Caravan park owners: what do guests text each other about your booking form?\n\nIf it’s a PDF: Comment DATES and I’ll send a 2-minute recording of your booking page on a phone.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #tourismbusiness #webdesign"
+ },
+ "hooks": [
+  {
+   "text": "Tried to book your powered site. Got a PDF.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Park owners: read the text your guest just sent.",
+   "score": 7,
+   "runnerUp": true
+  },
+  {
+   "text": "‘Who has a printer?’ There goes $406.",
+   "score": 8
+  },
+  {
+   "text": "Your guests screenshot your booking form.",
+   "score": 5
+  },
+  {
+   "text": "The park down the road books online.",
+   "score": 5
+  }
+ ],
+ "alt": [],
+ "sources": [
+  "The sum: a powered site at $58 a night for 7 nights is $406 (a typical January rate, not a claim about a real park)"
+ ],
+ "data": {
+  "scene": "chat",
+  "voice": {
+   "oneTake": true
+  },
+  "chat": {
+   "name": "Jess",
+   "sub": "School holidays plan"
+  },
+  "beats": [
+   {
+    "text": "A guest tried your website.",
+    "vo": "[dry] Park owners. A guest tried your website. Got a PDF.",
+    "msgs": [
+     {
+      "time": "Thu 8:42 pm"
+     },
+     {
+      "from": "me",
+      "text": "Tried to book the caravan park. The booking form is a PDF you print and post."
+     }
+    ]
+   },
+   {
+    "text": "‘Who has a printer?’",
+    "vo": "[flat] Her mate asks: who has a printer?",
+    "msgs": [
+     {
+      "from": "them",
+      "text": "Who has a printer?? The park down the road books online."
+     }
+    ]
+   },
+   {
+    "text": "$406. Down the road.",
+    "vo": "[sigh] So four hundred and six dollars goes down the road.",
+    "msgs": [
+     {
+      "from": "me",
+      "text": "Done. Booked that one. 7 nights at $58, $406."
+     }
+    ]
+   },
+   {
+    "text": "",
+    "vo": "[warm] Still a PDF? Comment DATES."
+   }
+  ],
+  "cta": {
+   "word": "DATES",
+   "kicker": "Is your booking form still a PDF?",
+   "sub": "I’ll send a 2-minute recording of your booking page on a phone, and the first thing I’d fix."
+  },
+  "trialReel": true
+ },
+ "published": {}
+}

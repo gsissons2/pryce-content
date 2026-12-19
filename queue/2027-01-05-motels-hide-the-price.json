@@ -1,0 +1,77 @@
+{
+ "id": "2027-01-05-motels-hide-the-price",
+ "format": "scene-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-05T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Motel owners: can a guest see your price without tapping anything?\n\nOn 9 Dec I opened 15 independent Gippsland motel homepages. 13 showed no price. Comment DATES and I’ll record yours.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
+ },
+ "hooks": [
+  {
+   "text": "13 of 15 motel homepages hide the price.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "Motel owners: can a guest see your price?",
+   "score": 7,
+   "runnerUp": true
+  },
+  {
+   "text": "No price on your homepage? Booking.com has one.",
+   "score": 8
+  },
+  {
+   "text": "New year, same homepage, still no price.",
+   "score": 6
+  },
+  {
+   "text": "Your motel’s price is a secret. Why?",
+   "score": 5
+  }
+ ],
+ "alt": [],
+ "sources": [
+  "Pryce Digital check of independent Gippsland accommodation homepages listed on the regional tourism board’s site, each opened once on 9 Dec 2026, chains left out (assets/proof/scan-gippsland/result.json): 13 of 15 motel homepages showed no price (n_motels, motels_no_price)"
+ ],
+ "data": {
+  "scene": "kinetic",
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "big": "13",
+    "tag": "Gippsland motels · checked 9 Dec",
+    "bg": "ink",
+    "text": "of 15 homepages *hide* the price.",
+    "vo": "[firm] 13 of 15 motel homepages hide the price. Is yours one?"
+   },
+   {
+    "bg": "amber",
+    "text": "Booking.com shows *one*.",
+    "vo": "[dry] Booking.com shows one. Guests book there."
+   },
+   {
+    "bg": "blue",
+    "tag": "Do this tonight",
+    "text": "Yours. *First* screen.",
+    "vo": "[brisk] Put yours on the first screen. Tonight."
+   },
+   {
+    "text": "",
+    "vo": "[warm] Want yours checked? Comment DATES."
+   }
+  ],
+  "cta": {
+   "word": "DATES",
+   "kicker": "Can a guest see your price?",
+   "sub": "I’ll send a 2-minute recording of your homepage on a phone, and the first thing I’d fix."
+  },
+  "trialReel": true
+ },
+ "published": {}
+}

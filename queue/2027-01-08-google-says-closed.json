@@ -1,0 +1,74 @@
+{
+ "id": "2027-01-08-google-says-closed",
+ "format": "scene-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-08T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Tradies: you’re back Monday. Does Google know?\n\nSearch your own business name tonight and read the hours. Comment AUDIT and I’ll send you the link for a free homepage review.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #smallbusinessowner #australianbusiness"
+ },
+ "hooks": [
+  {
+   "text": "Tradies: your website says open. Google might say closed.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "Tradies: does Google still say you’re closed?",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Back Monday. Your Google listing is still on holiday.",
+   "score": 7
+  },
+  {
+   "text": "A 30-second check before you’re back on the tools.",
+   "score": 6
+  },
+  {
+   "text": "Customers trust Google’s hours over yours.",
+   "score": 5
+  }
+ ],
+ "alt": [],
+ "data": {
+  "scene": "kinetic",
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "bg": "blue",
+    "tag": "Tradies · back Monday 11 Jan",
+    "text": "Website: open. Google: *closed?*",
+    "vo": "[dry] Tradies. Your website says open. Google might say closed."
+   },
+   {
+    "bg": "ink",
+    "tag": "30-second check, tonight",
+    "text": "Search your *own* business name.",
+    "vo": "[brisk] Tonight, search your own business name."
+   },
+   {
+    "bg": "amber",
+    "text": "Holiday hours still up? *Change* them.",
+    "vo": "[brisk] Holiday hours still up? Change them."
+   },
+   {
+    "text": "",
+    "vo": "[warm] Homepage next? Comment AUDIT."
+   }
+  ],
+  "endBg": "paper",
+  "cta": {
+   "word": "AUDIT",
+   "kicker": "Want your homepage checked too?",
+   "sub": "I’ll send the link for a free homepage review: your site on a phone, and what to fix first."
+  },
+  "trialReel": true
+ },
+ "published": {}
+}
