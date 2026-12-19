@@ -1,0 +1,125 @@
+{
+ "business": "Stormwren Roofing",
+ "state": "before",
+ "theme": {
+  "bg": "#FFFFFF",
+  "ink": "#222222",
+  "muted": "#666666",
+  "accent": "#1F5E8C",
+  "line": "#E5E5E5",
+  "display": "Montserrat"
+ },
+ "blocks": [
+  {
+   "type": "photoOverlay",
+   "id": "page",
+   "height": 844,
+   "photo": "trades/roof-dark-tiles.jpg",
+   "shade": "rgba(10,14,20,0.56)",
+   "blocks": [
+    {
+     "type": "status",
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "header",
+     "id": "header",
+     "height": 70,
+     "padX": 16,
+     "burgerColor": "#FFFFFF",
+     "logoParts": [
+      {
+       "text": "STORMWREN",
+       "w": 800,
+       "size": 18,
+       "fam": "Montserrat",
+       "ls": 0.08,
+       "color": "#FFFFFF"
+      },
+      {
+       "text": "ROOFING PTY LTD",
+       "w": 400,
+       "size": 9,
+       "fam": "Montserrat",
+       "ls": 0.24,
+       "color": "rgba(255,255,255,0.7)"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "padding": "70px 28px 0",
+     "gap": 12,
+     "blocks": [
+      {
+       "type": "h1",
+       "id": "headline",
+       "text": "QUALITY ROOFING YOU CAN TRUST",
+       "size": 26,
+       "weight": 800,
+       "font": "Montserrat",
+       "ls": 0.01,
+       "color": "#FFFFFF"
+      },
+      {
+       "type": "para",
+       "id": "areas",
+       "text": "Servicing all areas",
+       "size": 17,
+       "font": "'Open Sans'",
+       "color": "rgba(255,255,255,0.92)"
+      }
+     ]
+    },
+    {
+     "type": "group",
+     "padding": "44px 28px 0",
+     "blocks": [
+      {
+       "type": "button",
+       "id": "contact",
+       "text": "CONTACT US",
+       "bg": "#1F5E8C",
+       "color": "#FFFFFF",
+       "arrow": false,
+       "height": 46,
+       "radius": 3,
+       "font": "Montserrat",
+       "size": 13
+      }
+     ]
+    },
+    {
+     "type": "spacer"
+    },
+    {
+     "type": "group",
+     "id": "about",
+     "bg": "rgba(0,0,0,0.6)",
+     "padding": "18px 28px 84px",
+     "gap": 4,
+     "blocks": [
+      {
+       "type": "para",
+       "text": "ABOUT US",
+       "size": 11,
+       "font": "Montserrat",
+       "color": "rgba(255,255,255,0.6)"
+      },
+      {
+       "type": "para",
+       "text": "Over 15 years of experience in all aspects of roofing.",
+       "size": 14,
+       "font": "'Open Sans'",
+       "color": "rgba(255,255,255,0.9)"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "browser": {
+  "url": "stormwrenroofing.com.au",
+  "tone": "light"
+ }
+}

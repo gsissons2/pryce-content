@@ -1,0 +1,84 @@
+{
+ "id": "2027-01-10-how-to-get-more-calls",
+ "format": "stat-carousel",
+ "design": 2,
+ "schedule": {
+  "instagram": "2027-01-10T19:00:00+11:00",
+  "tiktok": "2027-01-10T19:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "How to get more calls from your website. Three changes to your homepage before the phones start again on Monday.\n\n1. Put your number at the top, and make it tappable. One tap should start the call.\n2. Say you’re open. Today’s hours, or ‘back Monday 11 Jan’. Take the Christmas notice down.\n3. Name your suburbs and your jobs. ‘Hot water in Geelong’, not ‘quality service, all areas’.\n\nThen pick up your own phone and check it.\n\nSave this for tonight. Want a second pair of eyes? Free homepage review, link in bio.\n\n#tradiebusiness #smallbusinessowner #australianbusiness #plumbingbusiness #webdesign",
+  "tiktok": "How to get more calls from your website: number at the top and tappable, say you’re open, name your suburbs. Save this before Monday. #tradiebusiness #smallbusinessowner #webdesign"
+ },
+ "alt": [
+  "How to, in plain English. 3. How to get more calls from your website. 3 changes to your homepage before the phones start again on Monday.",
+  "Three changes. 1, number at the top: big, and one tap starts the call. 2, say you’re open: today’s hours, or the day you’re back. 3, name suburbs and jobs: ‘Hot water in Geelong’, not ‘all areas’.",
+  "Then check it, on your own phone. 1, tap your number: does the call start? 2, read the first line: open or closed? 3, find your suburb: is it on the first screen?",
+  "Worth keeping. Save this. Check your site tonight. Want a second pair of eyes? Free homepage review, link in bio."
+ ],
+ "sources": [
+  "No study numbers in this post. The count of 3 is the number of steps."
+ ],
+ "data": {
+  "hook": "How to get more calls from your website.",
+  "footer": "Three changes · your homepage · tonight",
+  "coverKicker": "How to, in plain English",
+  "coverStat": {
+   "value": "3",
+   "label": "changes to your homepage before the phones start again on Monday."
+  },
+  "cover": {
+   "layout": "number",
+   "bg": "blue"
+  },
+  "slides": [
+   {
+    "type": "list",
+    "kicker": "How to get the call",
+    "title": "Three changes.",
+    "size": 84,
+    "items": [
+     {
+      "title": "Number at the top",
+      "body": "Big, and one tap starts the call."
+     },
+     {
+      "title": "Say you’re open",
+      "body": "Today’s hours, or the day you’re back."
+     },
+     {
+      "title": "Name suburbs and jobs",
+      "body": "‘Hot water in Geelong’, not ‘all areas’."
+     }
+    ],
+    "foot": "Changes to the first screen"
+   },
+   {
+    "type": "list",
+    "kicker": "Then check",
+    "title": "Then check it.",
+    "size": 84,
+    "items": [
+     {
+      "title": "Tap your number",
+      "body": "Does the call start?"
+     },
+     {
+      "title": "Read the first line",
+      "body": "Does it say open, or closed?"
+     },
+     {
+      "title": "Find your suburb",
+      "body": "Is it on the first screen?"
+     }
+    ],
+    "foot": "On your phone, not your computer"
+   },
+   {
+    "type": "cta",
+    "cta": "save"
+   }
+  ]
+ },
+ "published": {}
+}

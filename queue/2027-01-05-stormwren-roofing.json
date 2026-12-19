@@ -1,0 +1,141 @@
+{
+ "id": "2027-01-05-stormwren-roofing",
+ "format": "redesign-carousel",
+ "design": 2,
+ "markStyle": "numbers",
+ "schedule": {
+  "instagram": "2027-01-05T19:00:00+11:00",
+  "tiktok": "2027-01-05T19:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Roofers: ‘servicing all areas’ loses the local job.\n\nSomeone in Buninyong has a leak after last night’s storm. They open two roofers’ homepages. A typical roofer’s homepage says ‘Quality roofing you can trust’ and ‘Servicing all areas’. Do you come to Buninyong? It never says. So they ring the roofer who names their suburb.\n\nThe redesign says ‘Roof repairs in Ballarat’, lists the suburbs you drive to, and puts a call button under the thumb.\n\nDoes your homepage name a single suburb? Comment ROOF and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "tiktok": "Roofers: ‘servicing all areas’ loses the local job. Name the suburbs you drive to. Comment ROOF for a free 2-min screen recording of your homepage. #roofingbusiness #tradiebusiness #smallbusinessowner"
+ },
+ "alt": [
+  "Website redesign, for roofers. Roofers: your ‘all areas’ line loses local jobs. They want to know you come to their suburb. This homepage won’t say. A big crop of the usual roofer homepage: ‘Servicing all areas’.",
+  "Up close: the usual homepage’s ‘Servicing all areas’ next to the redesign’s ‘We come to Ballarat, Buninyong, Creswick and Sebastopol.’",
+  "The usual homepage with numbered problems: ‘Servicing all areas’ with no suburb named, the slogan ‘Quality roofing you can trust’, and a Contact us button with no number to tap.",
+  "The redesign: ‘Roof repairs in Ballarat’, the suburbs listed, a big call button, a map of where the roofer works and photos of real jobs.",
+  "A leak in Buninyong, two roofers’ homepages open. Who gets the call? Your site now, ‘Servicing all areas’: not sure you come. Your site redesigned, Buninyong named and a call button: you.",
+  "Does yours name a suburb? Comment ROOF and I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free."
+ ],
+ "data": {
+  "business": "Stormwren Roofing",
+  "post": "31",
+  "banner": false,
+  "bannerSub": "For roofers",
+  "footLabel": "Website redesign",
+  "hook": "Roofers: your ‘all areas’ line loses local jobs.",
+  "hookSub": "Roofers: they want to know you come to their suburb. This homepage won’t say.",
+  "before": {
+   "screen": "screens/stormwren-before.json",
+   "title": "Which areas?",
+   "stat": "Suburbs named: none",
+   "items": [
+    {
+     "title": "‘Servicing all areas’",
+     "body": "Which areas? It never names a suburb.",
+     "mark": "areas",
+     "anchor": {
+      "x": 0.62,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "A slogan, not a job",
+     "body": "Repairs? Gutters? Re-roofs? It doesn’t say.",
+     "mark": "headline",
+     "anchor": {
+      "x": 0.97,
+      "y": 0.3
+     }
+    },
+    {
+     "title": "‘Contact us’",
+     "body": "A form page. No number to tap.",
+     "mark": "contact",
+     "anchor": {
+      "x": 0.97,
+      "y": 0.5
+     }
+    }
+   ]
+  },
+  "after": {
+   "screen": "screens/stormwren-after.json",
+   "title": "Your suburb, named.",
+   "stat": "Suburbs named: four",
+   "items": [
+    {
+     "title": "Names the suburbs",
+     "body": "Ballarat, Buninyong, Creswick, Sebastopol.",
+     "mark": "suburbs",
+     "anchor": {
+      "x": 1.1,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "Says the job",
+     "body": "‘Roof repairs’, in the first line.",
+     "mark": "headline",
+     "anchor": {
+      "x": 1.1,
+      "y": 0.4
+     }
+    },
+    {
+     "title": "One big call button",
+     "body": "The number, right under the thumb.",
+     "mark": "call",
+     "anchor": {
+      "x": 1.0,
+      "y": 0.5
+     }
+    }
+   ]
+  },
+  "closeup": {
+   "before": 0,
+   "after": 0,
+   "title": "Do you come to me?",
+   "beforeTitle": "All areas.",
+   "afterTitle": "Your suburb, named."
+  },
+  "cover": {
+   "layout": "crop",
+   "bg": "amber",
+   "mark": "areas"
+  },
+  "money": {
+   "kicker": "A leak in Buninyong. Two roofers’ homepages open.",
+   "title": "Who gets the call?",
+   "rows": [
+    {
+     "label": "Your site, now",
+     "note": "‘Servicing all areas’",
+     "value": "Not sure"
+    },
+    {
+     "label": "Your site, redesigned",
+     "note": "Buninyong, named, and a call button",
+     "value": "You",
+     "good": true
+    }
+   ],
+   "foot": "People ring the roofer who names their suburb."
+  },
+  "cta": {
+   "dm": true,
+   "kicker": "Does yours name a suburb?",
+   "headline": "Comment ROOF.",
+   "sub": "I’ll send you a 2-minute screen recording of your homepage on a phone, and the first thing I’d fix. Free.",
+   "gets": [
+    "Your homepage, recorded on a phone",
+    "Where a customer gives up",
+    "The first thing I’d fix"
+   ]
+  }
+ },
+ "published": {}
+}

@@ -1,0 +1,95 @@
+{
+ "id": "2027-01-09-marramlea-holiday-park-story",
+ "format": "story-video",
+ "design": 2,
+ "schedule": {
+  "instagram": "2027-01-09T12:30:00+11:00",
+  "tiktok": "2027-01-09T12:45:00+11:00",
+  "youtube": "2027-01-09T12:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "Holiday park owners: how many taps before your website shows a price?\n\nCount them tonight. Australia Day weekend is being booked right now. Comment DATES and I’ll send you a free 2-minute screen recording of your homepage on a phone.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #smallbusinessowner #webdesign",
+  "tiktok": "Holiday park owners: how many taps before your website shows a price? Count them tonight. #holidayparkowner #caravanparkowner #webdesign",
+  "youtube": {
+   "title": "Holiday parks: how many taps before your website shows a price?",
+   "description": "Booking a cabin for the Australia Day weekend on a typical holiday park website: six taps in and still no price. The rebuilt homepage shows the cabin, the dates and the price first, and books in two taps. Free homepage review: prycedigital.com/book"
+  }
+ },
+ "alt": [],
+ "data": {
+  "business": "Marramlea Holiday Park",
+  "before": {
+   "screen": "screens/marramlea-before.json"
+  },
+  "after": {
+   "screen": "screens/marramlea-after.json"
+  },
+  "cta": "bio",
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Booking a cabin on your website.",
+    "vo": "[curious] I tried booking a cabin on your website."
+   },
+   {
+    "show": "before",
+    "focus": [
+     "steps",
+     "engine-note"
+    ],
+    "tags": [
+     "Six steps to book",
+     "Rates: not shown yet"
+    ],
+    "text": "6 taps in. Still no price.",
+    "vo": "[deadpan] Six taps in... and still no price."
+   },
+   {
+    "show": "before",
+    "focus": "engine-button",
+    "text": "So I’d use Booking.com.",
+    "vo": "[sigh] So I’d use Booking.com."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "text": "The cabin and the price first.",
+    "vo": "[upbeat] Ours shows the cabin and the price first."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "tap": "book",
+    "text": "2 taps. Booked for Australia Day.",
+    "vo": "[pleased] Two taps. Booked for Australia Day."
+   },
+   {
+    "show": "end",
+    "text": "How many taps is yours?",
+    "vo": "[warm] How many taps is yours? Link in bio."
+   }
+  ],
+  "closeup": {
+   "before": "engine-note",
+   "after": "booking"
+  },
+  "cover": {
+   "bg": "ink",
+   "text": "Holiday parks: 6 taps in, still no price."
+  },
+  "transition": "flip",
+  "payoff": {
+   "kind": "booked",
+   "title": "Booking confirmed",
+   "sub": "Cabin, sleeps 4 · Sat 23 to Tue 26 Jan · $540, booked direct"
+  },
+  "look": {
+   "before": "The usual homepage",
+   "after": "Our redesign",
+   "bar": "thin",
+   "barText": "Before / after",
+   "pill": "line"
+  }
+ },
+ "published": {}
+}
