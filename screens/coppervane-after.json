@@ -1,0 +1,109 @@
+{
+ "business": "Coppervane Electrical",
+ "state": "after",
+ "theme": {
+  "bg": "#F2F1EC",
+  "ink": "#1A1F24",
+  "muted": "#5E656B",
+  "accent": "#B4570F",
+  "line": "#DAD7CE",
+  "display": "Archivo",
+  "box": "#FFFFFF"
+ },
+ "blocks": [
+  {
+   "type": "heroPhoto",
+   "id": "hero",
+   "height": 360,
+   "photo": "trades/elec-breakers-a.jpg",
+   "pos": "50% 45%",
+   "shade": "linear-gradient(180deg,rgba(10,12,14,.82) 0%,rgba(10,12,14,.40) 26%,rgba(10,12,14,.30) 46%,rgba(10,12,14,.90) 100%)",
+   "blocks": [
+    {
+     "type": "status",
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "header",
+     "id": "head",
+     "height": 58,
+     "logo": "Coppervane Electrical",
+     "logoFont": "Archivo",
+     "logoWeight": 800,
+     "logoSize": 19,
+     "logoLs": -0.01,
+     "color": "#FFFFFF",
+     "sub": "Licensed electricians · Frankston",
+     "subColor": "rgba(255,255,255,.78)"
+    },
+    {
+     "type": "spacer"
+    },
+    {
+     "type": "group",
+     "id": "hero-copy",
+     "padding": "0 20px 20px",
+     "gap": 12,
+     "blocks": [
+      {
+       "type": "chip",
+       "id": "oncall",
+       "text": "On call today · 7 days",
+       "bg": "#B4570F",
+       "dot": "#FFFFFF"
+      },
+      {
+       "type": "h1",
+       "id": "headline",
+       "text": "Power out? We pick up.",
+       "size": 36,
+       "weight": 800,
+       "lh": 1.0,
+       "color": "#FFFFFF"
+      },
+      {
+       "type": "para",
+       "text": "Faults, switchboards and safety switches across Frankston and the Peninsula.",
+       "size": 15,
+       "color": "rgba(255,255,255,.88)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "padding": "16px 20px 0",
+   "gap": 14,
+   "blocks": [
+    {
+     "type": "button",
+     "id": "call",
+     "text": "Call 0491 570 156",
+     "bg": "#B4570F",
+     "height": 56,
+     "size": 17
+    },
+    {
+     "type": "jobPhotos",
+     "id": "jobs",
+     "height": 100,
+     "photos": [
+      "trades/elec-breakers-b.jpg",
+      "trades/elec-kitchen-pendants.jpg",
+      "trades/elec-switchbox.jpg"
+     ]
+    },
+    {
+     "type": "map",
+     "id": "area",
+     "title": "Frankston and the Peninsula"
+    }
+   ]
+  }
+ ],
+ "browser": {
+  "url": "coppervaneelectrical.com.au",
+  "tone": "light"
+ }
+}

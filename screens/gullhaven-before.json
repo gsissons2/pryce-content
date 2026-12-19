@@ -1,0 +1,137 @@
+{
+ "business": "Gullhaven Apartments",
+ "state": "before",
+ "theme": {
+  "bg": "#FFFFFF",
+  "ink": "#1F2A33",
+  "muted": "#6A747C",
+  "accent": "#0E7C9B",
+  "line": "#E1E6EA",
+  "display": "Montserrat"
+ },
+ "blocks": [
+  {
+   "type": "status",
+   "color": "#111111"
+  },
+  {
+   "type": "header",
+   "id": "header",
+   "height": 62,
+   "padX": 16,
+   "border": "#E1E6EA",
+   "burgerColor": "#333333",
+   "logoParts": [
+    {
+     "text": "GULLHAVEN",
+     "w": 800,
+     "size": 18,
+     "fam": "Montserrat",
+     "ls": 0.08,
+     "color": "#0E7C9B"
+    },
+    {
+     "text": "HOLIDAY APARTMENTS · COWES",
+     "w": 500,
+     "size": 9,
+     "fam": "Montserrat",
+     "ls": 0.18,
+     "color": "#6A747C"
+    }
+   ]
+  },
+  {
+   "type": "photoOverlay",
+   "id": "hero",
+   "height": 200,
+   "photo": "motel/apt-arched-coastal.jpg",
+   "pos": "center 60%",
+   "shade": "rgba(10,30,45,0.30)",
+   "blocks": [
+    {
+     "type": "spacer"
+    },
+    {
+     "type": "group",
+     "padding": "0 22px 18px",
+     "blocks": [
+      {
+       "type": "h1",
+       "text": "Your Phillip Island getaway",
+       "size": 22,
+       "weight": 700,
+       "font": "Montserrat",
+       "color": "#FFFFFF",
+       "ls": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "id": "avail",
+   "padding": "22px 44px 14px 22px",
+   "gap": 8,
+   "blocks": [
+    {
+     "type": "h1",
+     "text": "Availability",
+     "size": 20,
+     "weight": 700,
+     "font": "Montserrat",
+     "ls": 0
+    },
+    {
+     "type": "para",
+     "id": "call",
+     "text": "Christmas and New Year bookings are by phone only. Please call during office hours.",
+     "size": 13.5,
+     "font": "'Open Sans'"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "id": "min",
+   "padding": "0 22px 14px",
+   "blocks": [
+    {
+     "type": "para",
+     "text": "Minimum stays apply over peak periods. Rates on application.",
+     "size": 13.5,
+     "font": "'Open Sans'",
+     "color": "#1F2A33"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "id": "phone",
+   "padding": "0 22px 0",
+   "gap": 4,
+   "blocks": [
+    {
+     "type": "para",
+     "text": "Ph: 0491 570 157",
+     "size": 15,
+     "font": "'Open Sans'",
+     "color": "#0E7C9B"
+    },
+    {
+     "type": "para",
+     "text": "Office: Mon to Fri, 9am to 4pm",
+     "size": 13.5,
+     "font": "'Open Sans'"
+    }
+   ]
+  }
+ ],
+ "browser": {
+  "url": "gullhaven.com.au",
+  "tone": "light"
+ },
+ "clutter": [
+  "cookie"
+ ]
+}

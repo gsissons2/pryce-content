@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-22-how-to-load-faster",
+ "format": "stat-carousel",
+ "design": 2,
+ "schedule": {
+  "instagram": "2026-12-22T19:00:00+11:00",
+  "tiktok": "2026-12-22T19:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "How to make your website load faster on a phone. Three fixes, no new website needed.\n\n1. Shrink your photos. Save them at the size a phone shows, not straight off the camera.\n2. Lose the slider. One good photo loads faster than five you have to wait for.\n3. Switch off what nobody uses. Old chat pop-ups, feeds and plug-ins all load before your page does.\n\nThen test it: open your homepage on your phone, on mobile data, and count. If it takes over 4 seconds to show what you sell, it’s slow.\n\nSave this for later. Want me to look at yours? Comment SPEED and I’ll send you a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free.\n\n#smallbusinessowner #australianbusiness #tradiebusiness #accommodationmarketing #webdesign",
+  "tiktok": "How to make your website load faster on a phone. Shrink your photos, lose the slider, switch off what nobody uses. Comment SPEED. #smallbusinessowner #australianbusiness #webdesign"
+ },
+ "alt": [
+  "How to, in plain English. How to make your website load faster on a phone. 3 fixes, no new website. Only 12.8% of 12,621 small-business sites score ‘good’ for speed on Google’s phone test.",
+  "Three fixes. 1, shrink your photos: save them at the size a phone shows, not straight off the camera. 2, lose the slider: one good photo loads faster than five. 3, switch off what nobody uses: old chat pop-ups, feeds and plug-ins load before your page does.",
+  "Test it tonight. Open your homepage on your phone, on mobile data, not wifi. Count until you can see what you sell. Over 4 seconds is slow.",
+  "Want me to look at yours? Comment SPEED and I’ll send you a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free."
+ ],
+ "sources": [
+  "Pryce Digital Lighthouse study 2026, 12,621 Australian small-business sites (prycedigital.com/research)",
+  "overall_scores.performance.good_pct 12.8, data/lighthouse-2026.json"
+ ],
+ "data": {
+  "hook": "How to make your website load faster on a phone.",
+  "footer": "Google’s lab test · 12,621 AU sites · May–Sep 2026",
+  "coverKicker": "How to, in plain English",
+  "coverStat": {
+   "value": "3",
+   "label": "fixes, no new website. Only 12.8% of the 12,621 small-business sites we tested score ‘good’ for speed."
+  },
+  "cover": {
+   "layout": "number",
+   "bg": "blue"
+  },
+  "slides": [
+   {
+    "type": "list",
+    "kicker": "How to load faster",
+    "title": "Three fixes.",
+    "size": 84,
+    "items": [
+     {
+      "title": "Shrink your photos",
+      "body": "Save them at the size a phone shows, not straight off the camera."
+     },
+     {
+      "title": "Lose the slider",
+      "body": "One good photo loads faster than five you wait for."
+     },
+     {
+      "title": "Switch off what nobody uses",
+      "body": "Old chat pop-ups, feeds and plug-ins load before your page does."
+     }
+    ],
+    "foot": "No new website needed"
+   },
+   {
+    "type": "list",
+    "kicker": "Then test it",
+    "title": "Test it tonight.",
+    "size": 84,
+    "items": [
+     {
+      "title": "Use your phone",
+      "body": "On mobile data, not wifi. That’s how customers see it."
+     },
+     {
+      "title": "Open your homepage",
+      "body": "Count until you can see what you sell."
+     },
+     {
+      "title": "Over 4 seconds?",
+      "body": "It’s slow. Start with fix 1."
+     }
+    ],
+    "foot": "Takes a minute"
+   },
+   {
+    "type": "cta",
+    "foot": "Free · no obligation",
+    "cta": {
+     "dm": true,
+     "kicker": "Want me to look at yours?",
+     "headline": "Comment SPEED.",
+     "sub": "I’ll send you a 2-minute recording of your site loading on a phone, and the first thing I’d fix. Free.",
+     "gets": [
+      "Your site, loading on a phone",
+      "Where a customer gives up",
+      "The first thing I’d fix"
+     ],
+     "gauge": {
+      "value": "?",
+      "needle": 50
+     }
+    }
+   }
+  ]
+ },
+ "published": {}
+}

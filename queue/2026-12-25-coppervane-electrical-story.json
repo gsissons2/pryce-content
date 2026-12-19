@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-25-coppervane-electrical-story",
+ "format": "story-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-25T12:30:00+11:00",
+  "tiktok": "2026-12-25T12:45:00+11:00",
+  "youtube": "2026-12-25T18:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "Electricians: power’s out, someone has your homepage open. How many taps to your number?\n\n#electricalcontractor #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "tiktok": "Electricians: power’s out and your homepage is open. How many taps to your number? #electricalcontractor #tradiebusiness #smallbusinessowner",
+  "youtube": {
+   "title": "Electricians: one website change that gets more calls",
+   "description": "A typical electrician’s homepage with the phone number in the footer, rebuilt with a big call button at the top. Free homepage review: prycedigital.com/book"
+  }
+ },
+ "alt": [],
+ "data": {
+  "business": "Coppervane Electrical",
+  "before": {
+   "screen": "screens/coppervane-before.json"
+  },
+  "after": {
+   "screen": "screens/coppervane-after.json"
+  },
+  "cta": "bio",
+  "beats": [
+   {
+    "show": "hook",
+    "text": "One change. More calls.",
+    "vo": "[direct] Electricians: one change to your website. More calls."
+   },
+   {
+    "show": "before",
+    "focus": "header",
+    "tags": "Phone number: in the footer",
+    "text": "Your number’s in the footer.",
+    "vo": "[dry] Your number’s down in the footer."
+   },
+   {
+    "show": "after",
+    "focus": "call",
+    "tap": "call",
+    "text": "Under their thumb.",
+    "vo": "[upbeat] Put it under their thumb."
+   },
+   {
+    "show": "end",
+    "text": "Power out? They call you.",
+    "vo": "[warm] Power out? They call you. Link in bio."
+   }
+  ],
+  "closeup": {
+   "before": "header",
+   "after": "call"
+  },
+  "cover": {
+   "bg": "amber",
+   "text": "Electricians: one change to your website. More calls."
+  },
+  "transition": "swipe",
+  "payoff": {
+   "kind": "call",
+   "title": "Coppervane Electrical",
+   "sub": "calling…"
+  },
+  "look": {
+   "before": "Before",
+   "after": "After",
+   "bar": "none",
+   "barText": "Before / after",
+   "pill": "line"
+  }
+ },
+ "published": {}
+}

@@ -1,0 +1,109 @@
+{
+ "business": "Sallowmere Glamping",
+ "state": "before",
+ "theme": {
+  "bg": "#FFFFFF",
+  "ink": "#2E2A24",
+  "muted": "#77706A",
+  "accent": "#8A6A3B",
+  "line": "#E6E1DA",
+  "display": "'Playfair Display'"
+ },
+ "blocks": [
+  {
+   "type": "photoOverlay",
+   "id": "slider",
+   "height": 430,
+   "photo": "motel/glamp-dome-night.jpg",
+   "pos": "center",
+   "shade": "rgba(20,16,10,0.38)",
+   "blocks": [
+    {
+     "type": "status",
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "header",
+     "height": 56,
+     "logo": "Sallowmere",
+     "logoFont": "'Playfair Display'",
+     "logoItalic": true,
+     "logoSize": 24,
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "spacer"
+    },
+    {
+     "type": "sliderCaption",
+     "id": "welcome",
+     "kicker": "WELCOME TO",
+     "title": "Sallowmere",
+     "tag": "Glamping under the stars"
+    },
+    {
+     "type": "spacer"
+    },
+    {
+     "type": "sliderControls",
+     "id": "controls",
+     "dots": 4,
+     "active": 0
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "id": "tents",
+   "padding": "24px 24px 0",
+   "gap": 10,
+   "blocks": [
+    {
+     "type": "h1",
+     "text": "Our Tents",
+     "size": 24,
+     "weight": 400,
+     "font": "'Playfair Display'",
+     "ls": 0
+    },
+    {
+     "type": "group",
+     "id": "unique",
+     "padding": "0 34px 0 0",
+     "blocks": [
+      {
+       "type": "para",
+       "text": "Our luxury tents offer a unique experience close to nature. Everything you need for a comfortable stay is provided. Please enquire for more details.",
+       "size": 14,
+       "font": "'Open Sans'"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "id": "enquire",
+   "padding": "16px 24px 0",
+   "blocks": [
+    {
+     "type": "button",
+     "text": "ENQUIRE NOW",
+     "bg": "#8A6A3B",
+     "height": 48,
+     "radius": 2,
+     "size": 14,
+     "font": "Montserrat",
+     "arrow": false
+    }
+   ]
+  }
+ ],
+ "browser": {
+  "url": "sallowmere.com.au",
+  "tone": "light"
+ },
+ "clutter": [
+  "cookie"
+ ]
+}

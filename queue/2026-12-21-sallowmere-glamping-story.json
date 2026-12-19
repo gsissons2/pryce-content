@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-21-sallowmere-glamping-story",
+ "format": "story-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-21T12:30:00+11:00",
+  "tiktok": "2026-12-21T12:45:00+11:00",
+  "youtube": "2026-12-21T18:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "Glamping owners: what do guests email you before they book? If it’s “is there a toilet?”, your homepage should have said.\n\n#accommodationmarketing #tourismbusiness #holidayparkowner #smallbusinessowner #webdesign",
+  "tiktok": "Glamping owners: what do guests email you before they book? Your homepage should answer it. #accommodationmarketing #tourismbusiness #webdesign",
+  "youtube": {
+   "title": "Glamping owners: the email your homepage should answer",
+   "description": "A typical glamping homepage that says ‘everything you need is provided’, rebuilt to say a real bed and your own bathroom on the first screen. Free homepage review: prycedigital.com/book"
+  }
+ },
+ "alt": [],
+ "data": {
+  "business": "Sallowmere Glamping",
+  "before": {
+   "screen": "screens/sallowmere-before.json"
+  },
+  "after": {
+   "screen": "screens/sallowmere-after.json"
+  },
+  "cta": "bio",
+  "beats": [
+   {
+    "show": "hook",
+    "text": "This email. ‘Is there a toilet?’",
+    "vo": "[weary] Glamping owners get this email: ‘Is there a toilet?’"
+   },
+   {
+    "show": "before",
+    "focus": [
+     "unique",
+     "enquire"
+    ],
+    "tags": [
+     "‘Everything you need’",
+     "Then: Enquire Now"
+    ],
+    "tagPos": [
+     "above",
+     null
+    ],
+    "text": "Your website: ‘everything’s provided.’",
+    "vo": "[dry] Your website says ‘everything’s provided’."
+   },
+   {
+    "show": "before",
+    "text": "Most don’t email. They book elsewhere.",
+    "vo": "[sigh] Most don’t email. They book elsewhere."
+   },
+   {
+    "show": "after",
+    "focus": "answer",
+    "text": "Real bed. Own bathroom.",
+    "vo": "[upbeat] Ours says real bed, own bathroom."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "tap": "book",
+    "text": "Dates. Price. Booked.",
+    "vo": "[pleased] Dates, price, booked."
+   },
+   {
+    "show": "end",
+    "text": "What do guests email you?",
+    "vo": "[warm] What do guests email you? Link in bio."
+   }
+  ],
+  "closeup": {
+   "before": "unique",
+   "after": "inside"
+  },
+  "cover": {
+   "bg": "ink",
+   "text": "Glamping owners: guests keep emailing ‘is there a toilet?’"
+  },
+  "transition": "swipe",
+  "payoff": {
+   "kind": "booked",
+   "title": "Booking confirmed",
+   "sub": "Ridge Dome · Fri 15 to Sun 17 Jan · $580, booked direct"
+  },
+  "look": {
+   "before": "The usual homepage",
+   "after": "Our redesign",
+   "hookTag": "Website redesign",
+   "bar": "thin",
+   "barText": "Website redesign",
+   "pill": "paper"
+  }
+ },
+ "published": {}
+}

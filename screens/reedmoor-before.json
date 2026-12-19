@@ -1,0 +1,127 @@
+{
+ "business": "Reedmoor Motor Inn",
+ "state": "before",
+ "theme": {
+  "bg": "#FFFFFF",
+  "ink": "#2A2A2A",
+  "muted": "#707070",
+  "accent": "#2C5E8C",
+  "line": "#E2E2E2",
+  "display": "'Playfair Display'"
+ },
+ "blocks": [
+  {
+   "type": "photoOverlay",
+   "id": "hero",
+   "height": 250,
+   "photo": "cand/motel-sign-trees.jpg",
+   "pos": "center 50%",
+   "shade": "rgba(16,22,30,0.36)",
+   "blocks": [
+    {
+     "type": "status",
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "header",
+     "height": 56,
+     "logo": "Reedmoor Motor Inn",
+     "logoFont": "'Playfair Display'",
+     "logoSize": 22,
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "spacer"
+    },
+    {
+     "type": "group",
+     "padding": "0 24px 20px",
+     "gap": 6,
+     "blocks": [
+      {
+       "type": "h1",
+       "text": "Your home away from home",
+       "size": 25,
+       "weight": 400,
+       "font": "'Playfair Display'",
+       "color": "#FFFFFF",
+       "ls": 0
+      },
+      {
+       "type": "para",
+       "text": "Lakes Entrance, Victoria",
+       "size": 14,
+       "font": "'Open Sans'",
+       "color": "rgba(255,255,255,.88)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "id": "features",
+   "padding": "22px 22px 0",
+   "gap": 10,
+   "blocks": [
+    {
+     "type": "h1",
+     "text": "Motel Features",
+     "size": 20,
+     "weight": 700,
+     "font": "Montserrat",
+     "color": "#2C5E8C",
+     "ls": 0
+    },
+    {
+     "type": "menuList",
+     "id": "list",
+     "title": "",
+     "link": "",
+     "items": [
+      [
+       "Ample parking",
+       "✓"
+      ],
+      [
+       "Close to all attractions",
+       "✓"
+      ],
+      [
+       "Modern, comfortable rooms",
+       "✓"
+      ],
+      [
+       "Free Wi-Fi",
+       "✓"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "id": "book",
+   "padding": "14px 22px 0",
+   "blocks": [
+    {
+     "type": "button",
+     "text": "BOOK NOW",
+     "bg": "#2C5E8C",
+     "height": 48,
+     "radius": 2,
+     "size": 14,
+     "font": "Montserrat",
+     "arrow": false
+    }
+   ]
+  }
+ ],
+ "browser": {
+  "url": "reedmoormotorinn.com.au",
+  "tone": "light"
+ },
+ "clutter": [
+  "cookie"
+ ]
+}
