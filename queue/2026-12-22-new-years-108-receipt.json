@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-22-new-years-108-receipt",
+ "format": "scene-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-22T07:30:00+11:00",
+  "youtube": "2026-12-22T07:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "Cottage owners: what does New Year’s Eve cost you when the guest books on Booking.com?\n\n3 nights at $240 is $720. At 15% that’s $108. Comment AUDIT for a free homepage review.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #bnbowner #smallbusinessowner",
+  "youtube": {
+   "title": "Is Booking.com worth it? A New Year’s Eve booking, itemised",
+   "description": "Cottage owners: 3 nights over New Year’s at $240 is $720. At around 15% commission, $108 goes to Booking.com and you bank $612. Booked on your own site, the $108 stays (less card fees). Free homepage review: comment AUDIT, or visit prycedigital.com/audit"
+  }
+ },
+ "hooks": [
+  {
+   "text": "Cottage owners: New Year’s Eve, itemised. $108 missing.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "3 nights of New Year’s. $612 lands, not $720.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Your website can keep all $720 of New Year’s.",
+   "score": 7
+  },
+  {
+   "text": "One Book button decides where $108 goes.",
+   "score": 7
+  },
+  {
+   "text": "Stop tipping Booking.com $108 for New Year’s.",
+   "score": 7
+  }
+ ],
+ "alt": [],
+ "sources": [
+  "Commission rate: Booking.com says its standard commission is ‘at the global average of around 15 per cent’; operators report 12 to 15 per cent (ABC News, 30 May 2026, abc.net.au/news/2026-05-30/booking-com-price-parity-clauses/106727746)",
+  "The sum: 3 nights at $240 is $720; 15% of $720 is $108, leaving $612 (a typical rate, not a claim about a real cottage)",
+  "Card fees apply to direct bookings and are not included"
+ ],
+ "data": {
+  "scene": "receipt",
+  "voice": {
+   "oneTake": true
+  },
+  "receipt": {
+   "title": "Booking statement",
+   "sub": "Garden cottage · Wed 30 Dec to Sat 2 Jan"
+  },
+  "beats": [
+   {
+    "text": "New Year’s Eve. $108 missing.",
+    "vo": "[dry] Cottage owners: your website. New Year's Eve. One hundred and eight missing.",
+    "lines": [
+     {
+      "l": "3 nights x $240",
+      "r": "$720.00"
+     },
+     {
+      "l": "Commission 15%",
+      "r": "-$108.00",
+      "red": true
+     }
+    ]
+   },
+   {
+    "text": "Booking.com kept it.",
+    "vo": "[flat] Booking.com kept it.",
+    "lines": [
+     {
+      "rule": true
+     },
+     {
+      "l": "You bank",
+      "r": "$612.00",
+      "big": true
+     }
+    ]
+   },
+   {
+    "text": "Your own site keeps it.",
+    "vo": "[upbeat] A booking on your own site keeps it.",
+    "lines": [
+     {
+      "rule": true
+     },
+     {
+      "l": "On your site",
+      "r": "+$108.00",
+      "big": true
+     }
+    ]
+   },
+   {
+    "text": "",
+    "vo": "[warm] Want the leak found? Comment AUDIT."
+   }
+  ],
+  "cta": {
+   "word": "AUDIT",
+   "kicker": "Where does yours leak?",
+   "sub": "I’ll send the link for a free homepage review: your site on a phone, and what to fix first."
+  },
+  "trialReel": true
+ },
+ "published": {}
+}
