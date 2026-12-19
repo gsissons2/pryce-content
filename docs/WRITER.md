@@ -15,35 +15,36 @@ This is the instruction file for the weekly writing run (a scheduled Claude task
 8. Commit the specs (not `out/`), push the branch, open a PR titled `Posts for week of <date>` (or mark the draft ready). The PR body is a table: date, time, platforms, format, hook. The render-preview workflow adds the images.
 9. Stop. Do not merge.
 
-## Weekly mix (start here, adjust with data)
+## Daily mix (Graham, 19 Dec 2026: "multiple posts every day")
 
-| Per week | What | Becomes |
+Graham asked for far more posts and better ones. Research that night (docs/PLAYBOOK.md) says volume helps only when every post is its own piece of work: the platforms hide copies and penalise accounts that look mass-produced. So the mix is 4 posts a day on Instagram and Facebook, 2 Shorts a day on YouTube and 1 video a day on TikTok, from one account per platform.
+
+| Per week | What | Format |
 |---|---|---|
-| 4 | Redesigns (invented business) | 4 `redesign-carousel` + 4 `story-video` |
-| 3 | 2 simple how-tos + 1 data post from the study | 3 `stat-carousel` (no video) |
+| 7 | Carousels: 3 redesigns, 2 how-tos, 2 money or data posts | `redesign-carousel`, `stat-carousel` |
+| 4 | Story videos, one per redesign plus one spare concept | `story-video` |
+| 17 | Short videos, 6 to 15 s, from at least 4 style families a week | `scene-video` (kinetic, chat, receipt, lock), `race-video`, and new families as they land |
 
-That is 7 carousels and 4 videos a week. Videos are `story-video` only (Graham, 7 Dec 2026): do not write `redesign-video` or `stat-video` any more, they are too fast to read and have no voice. Put the 4 videos on Mon, Wed, Fri, Sat. Daily slots (Melbourne time):
+That is 28 posts a week. Daily slots (Melbourne time):
 
-| Platform | Carousels | Videos |
-|---|---|---|
-| Instagram | 1 a day, 19:00 | 12:30 on video days (Reel) |
-| TikTok | 1 a day, 19:30 (photo post) | 12:45 on video days |
-| YouTube | none | 18:00 on video days (Short) |
-| LinkedIn | paused, schedule nothing | paused, schedule nothing |
+| Slot | Instagram + Facebook | YouTube | TikTok |
+|---|---|---|---|
+| Morning video | 07:30 Reel, off grid | 07:15 Short | none |
+| Lunch video | 12:30 Reel, off grid (on grid for at most 2 story videos a week) | 12:15 Short | 12:45 |
+| Evening carousel | 19:00, on grid | none | 19:30 photo post (lands as a draft) |
+| Night video | 20:30 Reel, off grid | none | none |
 
-Never post the carousel and the video of the same business on the same day (it reads as auto-posted). Keep them at least 2 days apart, and on the Instagram grid at least 6 posts apart. At most 1 video in any 3 grid posts. Four videos in a week of 11 can't meet that across the week boundary, so the Friday video's Instagram Reel stays off the profile grid (`"instagramGrid": false`; it still goes to the Reels tab, TikTok and YouTube). The pattern that meets every rule, with redesigns A, B, C, D and stats S:
+Rules for volume:
+- **Never the same file twice on one platform.** Instagram, Facebook and TikTok only recommend the first copy. The same video on Instagram, YouTube and TikTok is fine.
+- **Hook variants are new edits, not re-uploads.** An idea may come back once, at least 3 days later, with a different opening line, a different first picture and a different style family. Tag it `"variantOf": "<first id>"`. At most 5 variants a week. A new caption on the same video does not count.
+- **No style family more than once a day, and never two days running in the same slot.** No single style more than 5 times a week. YouTube and TikTok both act against channels where only the text changes between videos.
+- **Every short video carries one real thing:** a number from `data/` or `assets/proof/`, a commission sum worked out on screen, or one how-to step an owner can do tonight. No video that is only an opinion.
+- **Off-grid Reels are how we test.** `"instagramGrid": false` on every short video. Set `data.trialReel: true` as well: if Instagram refuses a Trial Reel (it wants 1,000 followers), the publisher posts it as a normal off-grid Reel.
+- Videos that go to Instagram keep the grid rules below only when they are on the grid.
+- TikTok stays at one video a day until its videos reach people outside the profile (docs/PLAYBOOK.md, "TikTok").
+- Facebook mirrors every Instagram slot. LinkedIn takes the evening carousel as a PDF at 08:15 the next weekday once the company page key exists; until then schedule nothing there.
 
-| Day | 12:30 video | 19:00 carousel |
-|---|---|---|
-| Mon | A | D |
-| Tue | | S |
-| Wed | B | C |
-| Thu | | S |
-| Fri | C (`"instagramGrid": false`) | A |
-| Sat | D | S |
-| Sun | | B |
-
-LinkedIn is paused (Graham, 7 Dec 2026) until posting moves to the Pryce Digital company page: no `linkedin` key in any schedule or captions. When it returns, it caps at 5 posts a week (more cuts reach). Raise video volume only when a new video format is added (see "Formats wanted" below), not by repeating the same video.
+Never post the carousel and the video of the same business on the same day. Keep them at least 2 days apart, and on the Instagram grid at least 6 posts apart. At most 1 video in any 3 grid posts.
 
 ## Grid variety (Graham, 8 Dec 2026)
 
@@ -82,7 +83,7 @@ From published retention studies and what designer accounts that grow do (source
 
 - **Remix winners.** Each winner in the weekly review gets 2 or 3 new specs next week, from its three remix lines: same angle with a new hook, same hook in the other format, same idea for another accommodation or trade. Tag each `"remixOf": "<winner id>"`. Remixes count toward the weekly mix; they don't add to it. Never repost the winner itself.
 - **Swipe file.** Our niche is web design studios and website builders; our audience is still accommodation and trades owners. Watch the top 5 Reels in the issue (its pace column is measured from the video). For each, note the hook's structure (a number, a time, a quote, an opinion, a question), how fast it gets to the point and how it ends. Use 2 of those structures, rewritten for our owners, in this batch's hooks and name them in the PR body ("Hook structure from the swipe file: price-first number"). Copy structure only, never their words, footage, music or look. Close the issue.
-- **Trial reels.** Set `data.trialReel: true` on 2 of the week's Reels (the ones with the newest hook structure), so Instagram tries them on non-followers first.
+- **Trial reels.** Every off-grid short video sets `data.trialReel: true` (see Daily mix).
 
 ## Weekly review and hook test
 
@@ -209,6 +210,9 @@ The kit sets the fonts; the writer's job is to write words that suit them.
 
 ## Formats wanted (build these next, in a Claude Code session)
 
-- `stat-flash`: a 6 to 8 second single-number video for TikTok and Shorts volume.
-- `spot-the-problem`: a before screen shown for 3 seconds with "what's wrong here?", then the answer.
-- A `story-video` take on the data posts (one number, a guest or owner reacting to it).
+Ranked by the 19 Dec 2026 research (docs/PLAYBOOK.md):
+- `stat-flash`: a 6 to 8 second single-number video from our own survey or study.
+- `booking-walk`: a guest tries to book on a typical phone site with a tap counter, then the same booking on ours.
+- `answer-video`: one question an owner would search ("Is Booking.com worth it for a small motel?"), answered in 15 seconds with one sum or one step on screen.
+- `spot-the-problem`: a before screen for 3 seconds with "what's wrong here?", then the answer.
+- `checklist-carousel`: five checks an owner can do on their own phone, written to be sent to whoever runs their website.
