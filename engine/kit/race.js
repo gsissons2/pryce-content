@@ -18,7 +18,9 @@
 //       {lost: true}                       left: phone greys out, red stamp (data.lost)
 //   sheets {left: {kind: "web"|"booked", title, sub, button}, right: {...}}
 //   lost {title, sub}
-//   cta {word, sub}                        end card: "Comment WORD" + one line
+//   cta {word, sub}                        end card: "Comment WORD" + one line; or {mode: "save", headline, sub}
+//                                          for a free line with no "Comment" (extras.js endCta)
+//   counterLabel                           walk only: the word beside each counter (default "taps")
 //   mode "walk"                            booking walk: the clock becomes two tap counters, one per phone, that
 //                                          climb with every thumb tap (each typed box is one tap). Run the usual
 //                                          site first ("left-big" beats), then the same booking on the redesign.
@@ -171,16 +173,16 @@
         <span class="chip ${side === "L" ? "l" : "r"}"><span class="up">${esc(side === "L" ? lab.left || "The usual website" : lab.right || "Our redesign")}</span><span class="dn">${esc(side === "L" ? done.left || "✕ Lost to Booking.com" : done.right || "✓ Booked direct")}</span></span>
         ${window.KIT.phone(`p${side}`, screen, S)}
         <div class="thumb" id="th${side}"><i></i><b></b></div></div>`;
-    const c = d.cta || {};
     const aud = window.KIT.audHTML(d, "light");
+    const tapWord = esc(d.counterLabel || "taps");
     const html = `<style>${STYLE}</style><div id="v"${aud ? ' class="hasaud"' : ""}><div class="bg"></div><div class="glow g" id="gG"></div><div class="glow r" id="gR"></div>
       ${aud ? `<div class="audw">${aud}</div>` : ""}<div class="cap">${caps}</div>
       <div class="hud">${d.mode === "walk"
-        ? `<div class="taps"><div class="tc l" id="tcL"><b>0</b><span>taps</span></div><div class="tc r" id="tcR"><b>0</b><span>taps</span></div></div>`
+        ? `<div class="taps"><div class="tc l" id="tcL"><b>0</b><span>${tapWord}</span></div><div class="tc r" id="tcR"><b>0</b><span>${tapWord}</span></div></div>`
         : `<div class="clock"><span class="live"></span><span class="tm" id="clk">10:40:00</span><span class="ap">${hh >= 12 ? "PM" : "AM"}</span></div>`}</div>
       ${phone("L", d.before.screen)}${phone("R", d.after.screen)}
       <div class="stamp" id="stamp"><span class="t1">${esc((d.lost || {}).title || "Booked on Booking.com")}</span><span class="t2">${esc((d.lost || {}).sub || "")}</span></div>
-      <div class="endc" id="endc"><div class="pill"><span class="mono">${esc(c.kicker || "Want yours checked?")}</span><span class="w">Comment ${esc(c.word || "AUDIT")}</span></div><p class="sub" data-max-lines="3">${esc(c.sub || "")}</p></div>
+      ${window.KIT.endCardHTML(d.cta)}
       </div>`;
     return { html, T, duration, clock0: hh * 3600 + mm * 60 + (d.clockSec || 0) };
   }
@@ -339,7 +341,7 @@
     await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
     R = { ...b, spec };
     // the "Comment WORD" pill stays inside the 900 px safe width whatever the word
-    { const w = document.querySelector("#endc .pill .w"); let px = 150; while (w && px > 80 && w.closest(".pill").offsetWidth > 888) { px -= 4; w.style.fontSize = px + "px"; } }
+    window.KIT.endFit(checks);
     window.KIT.audFit(900);
     R.groups = spec.data.beats.map((bt, i) => bt.focus === "end" ? [] : groupTimes(spec.data, i, b.T[i][0], b.T[i][1]));
     prepare(spec, checks);

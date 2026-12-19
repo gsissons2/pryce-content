@@ -1,0 +1,262 @@
+{
+ "id": "example-tof-list-small-business-website",
+ "format": "list-carousel",
+ "design": 2,
+ "funnel": "top",
+ "schedule": {},
+ "captions": {
+  "instagram": "Business owners: 20 things every small business website needs. Save this and check yours on your phone tonight.\n\nThe first screen: say what you do, say where you are, show you are open, one main button, a number that rings.\n\nAnswer the first questions: show a price, list what you sell, answer the usual question, show how to find you, say when you reply.\n\nProof you are real: use your own photos, show your reviews, show your licence, say exactly what they get, keep it up to date.\n\nEasy on a phone: check it on your phone, make it load fast, words big enough to read, keep the form short, match your google listing.\n\nFollow for more plain website tips.\n\n#smallbusinessowner #smallbusinesstips #websitetips #webdesign #australiansmallbusiness",
+  "tiktok": "Business owners: 20 things every small business website needs. Save it and check yours tonight. #smallbusinessowner #websitetips #webdesign"
+ },
+ "alt": [
+  "Business owners: 20 things every small business website needs. Small phones show example websites for a café, a plumber, a motel, a pizza restaurant, an electrician and a caravan park.",
+  "The first screen. 1, say what you do: A stranger should know what you sell in one glance. 2, say where you are: Name your suburb, or the areas you cover. 3, show you are open: Put today’s hours near the top, not at the bottom. 4, one main button: Call, book or order. Pick the one that matters most. 5, a number that rings: Tapping it on a phone should start the call.",
+  "Answer the first questions. 6, show a price: Even a from price saves people having to ask. 7, list what you sell: Your menu, rooms or services, as words on the page. 8, answer the usual question: The thing people always ring to ask. Answer it up top. 9, show how to find you: A map people can tap to get directions. 10, say when you reply: Tell people how soon they will hear back from you.",
+  "Proof you are real. 11, use your own photos: Real photos of your work beat stock pictures. 12, show your reviews: Link to your Google reviews so people can read them. 13, show your licence: If your work needs a licence, say you have one. 14, say exactly what they get: Plain details beat words like lovely and quality. 15, keep it up to date: Old dates and old prices make you look closed.",
+  "Easy on a phone. 16, check it on your phone: That is where your customers will see it. 17, make it load fast: Huge photos slow a page down. Keep them small. 18, words big enough to read: Nobody should have to pinch and zoom. 19, keep the form short: Name, number and what they need. That is enough. 20, match your google listing: Same name, number and hours as your Google profile.",
+  "Worth keeping. Save this, and check your own website tonight. Follow for more plain website tips."
+ ],
+ "hooks": [
+  {
+   "text": "20 things every small business website needs",
+   "structure": "1 promise and proof",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "20 checks for your website. Do them on your phone tonight.",
+   "structure": "4 command",
+   "score": 7,
+   "runnerUp": true
+  },
+  {
+   "text": "Your website should answer these 20 things.",
+   "structure": "5 capability",
+   "score": 6
+  },
+  {
+   "text": "20 things customers look for on your website",
+   "structure": "6 outcome",
+   "score": 6
+  },
+  {
+   "text": "The 20 things a good small business website has",
+   "structure": "1 promise and proof",
+   "score": 5
+  }
+ ],
+ "data": {
+  "audience": "Business owners",
+  "hook": "20 things every small business website needs",
+  "footer": "Save this. Check yours tonight.",
+  "cover": {
+   "bg": "blue",
+   "screens": [
+    "fernleaf-after",
+    "southgate-after",
+    "wattlecreek-after",
+    "corrabelle-after",
+    "coppervane-after",
+    "kelpwater-after"
+   ]
+  },
+  "groups": [
+   {
+    "title": "The first screen",
+    "items": [
+     {
+      "name": "Say what you do",
+      "why": "A stranger should know what you sell in one glance.",
+      "visual": {
+       "screen": "tarrowby-after",
+       "focus": "headline"
+      }
+     },
+     {
+      "name": "Say where you are",
+      "why": "Name your suburb, or the areas you cover.",
+      "visual": {
+       "screen": "coppervane-after",
+       "focus": "area"
+      }
+     },
+     {
+      "name": "Show you are open",
+      "why": "Put today’s hours near the top, not at the bottom.",
+      "visual": {
+       "screen": "fernleaf-after",
+       "focus": "open-now"
+      }
+     },
+     {
+      "name": "One main button",
+      "why": "Call, book or order. Pick the one that matters most.",
+      "visual": {
+       "screen": "fernleaf-after",
+       "focus": "order"
+      }
+     },
+     {
+      "name": "A number that rings",
+      "why": "Tapping it on a phone should start the call.",
+      "visual": {
+       "screen": "southgate-after",
+       "focus": "call"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Answer the first questions",
+    "items": [
+     {
+      "name": "Show a price",
+      "why": "Even a from price saves people having to ask.",
+      "visual": {
+       "screen": "wattlecreek-after",
+       "focus": "booking",
+       "at": [
+        0.5,
+        0.72
+       ]
+      }
+     },
+     {
+      "name": "List what you sell",
+      "why": "Your menu, rooms or services, as words on the page.",
+      "visual": {
+       "screen": "fernleaf-after",
+       "focus": "menu"
+      }
+     },
+     {
+      "name": "Answer the usual question",
+      "why": "The thing people always ring to ask. Answer it up top.",
+      "visual": {
+       "screen": "corrabelle-after",
+       "focus": "answer"
+      }
+     },
+     {
+      "name": "Show how to find you",
+      "why": "A map people can tap to get directions.",
+      "visual": {
+       "screen": "fernleaf-after",
+       "focus": "map",
+       "at": [
+        0.5,
+        0.9
+       ]
+      }
+     },
+     {
+      "name": "Say when you reply",
+      "why": "Tell people how soon they will hear back from you.",
+      "visual": {
+       "icon": "clock"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Proof you are real",
+    "items": [
+     {
+      "name": "Use your own photos",
+      "why": "Real photos of your work beat stock pictures.",
+      "visual": {
+       "screen": "coppervane-after",
+       "focus": "jobs"
+      }
+     },
+     {
+      "name": "Show your reviews",
+      "why": "Link to your Google reviews so people can read them.",
+      "visual": {
+       "icon": "star"
+      }
+     },
+     {
+      "name": "Show your licence",
+      "why": "If your work needs a licence, say you have one.",
+      "visual": {
+       "screen": "southgate-after",
+       "focus": "header",
+       "zoom": 1.25,
+       "at": [
+        0.3,
+        0.5
+       ]
+      }
+     },
+     {
+      "name": "Say exactly what they get",
+      "why": "Plain details beat words like lovely and quality.",
+      "visual": {
+       "screen": "sallowmere-after",
+       "focus": "inside"
+      }
+     },
+     {
+      "name": "Keep it up to date",
+      "why": "Old dates and old prices make you look closed.",
+      "visual": {
+       "screen": "kelpwater-after",
+       "focus": "rates"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Easy on a phone",
+    "items": [
+     {
+      "name": "Check it on your phone",
+      "why": "That is where your customers will see it.",
+      "visual": {
+       "screen": "corrabelle-after",
+       "focus": "photo-header"
+      }
+     },
+     {
+      "name": "Make it load fast",
+      "why": "Huge photos slow a page down. Keep them small.",
+      "visual": {
+       "icon": "bolt"
+      }
+     },
+     {
+      "name": "Words big enough to read",
+      "why": "Nobody should have to pinch and zoom.",
+      "visual": {
+       "screen": "coppervane-after",
+       "focus": "headline"
+      }
+     },
+     {
+      "name": "Keep the form short",
+      "why": "Name, number and what they need. That is enough.",
+      "visual": {
+       "screen": "brindlow-after",
+       "focus": "quote"
+      }
+     },
+     {
+      "name": "Match your Google listing",
+      "why": "Same name, number and hours as your Google profile.",
+      "visual": {
+       "icon": "search"
+      }
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this. Check your own website tonight.",
+   "sub": "Follow for more plain website tips."
+  }
+ },
+ "published": {}
+}

@@ -31,13 +31,13 @@ Rotation rules (checked by `python engine/grid.py <specs> --render`, and shown i
 - `"instagramGrid": false` on a story-video keeps its Reel off the profile grid (Reels tab only); the grid check then ignores it.
 - `"data": {"trialReel": true}` posts the Reel as an Instagram Trial Reel (shown to non-followers first; Instagram shares it with followers if it performs, `SS_PERFORMANCE`). `"MANUAL"` leaves sharing to us. Trial Reels never appear on the grid.
 
-Design 2 story videos get a designed Reel cover (`cover.jpg`, used as the Instagram cover): a solid band (`data.cover.bg`, default ink) with a big "Website redesign" pill and the hook beat's line (or `data.cover.text`), over a dimmed screenshot of the `closeup.before` block, ringed in amber. The logo and header stay hidden under the band.
+Design 2 story videos get a designed Reel cover (`cover.jpg`, used as the Instagram cover): a solid band (`data.cover.bg`, default ink) with a big "Website redesign" pill and the hook beat's line (or `data.cover.text`), over a dimmed screenshot of the `closeup.before` block, ringed in amber. The logo and header stay hidden under the band. `data.cover.pill` replaces the words in the pill (default "Website redesign"); the small tag over the opening hook and the top bar are `data.look.hookTag` and `data.look.barText`.
 
 Stat covers: `data.coverStat.value` is the result, short and whole ("0", "2 in 3"), never the sample size or a decimal; the render warns otherwise.
 
 `redesign-carousel` with design 2 has **6 slides**, so it needs 6 `alt` texts:
 1. Cover: a full-width "Website redesign · Before → After" banner, the owner-facing `hook` (45 characters at most, 3 lines at 78 px), `hookSub` (the customer moment, 2 lines; the `pair` and `type` layouts leave it out, so the hook must work alone), and the layout and background from `data.cover` (above).
-2. Up close: the before and after blocks from `data.closeup`, magnified, as a pull quote. `data.closeup: { "before": <index of a before item>, "after": <index of the after item that fixes it>, "title": "headline" }` (indexes count from 0, the item must have a `mark`). Pick the pair where the difference is obvious at a glance. Required: without it the render warns.
+2. Up close: the before and after blocks from `data.closeup`, magnified, as a pull quote. `data.closeup: { "before": <index of a before item>, "after": <index of the after item that fixes it>, "title": "headline" }` (indexes count from 0, the item must have a `mark`). Pick the pair where the difference is obvious at a glance. Required: without it the render warns. `closeup.kicker` replaces the small "Up close" label.
 3. Old site: phone with amber numbered markers and the problems.
 4. Redesign: phone with blue numbered markers and the fixes.
 5. Side by side with the two stats.
@@ -81,7 +81,7 @@ Slides: a cover, one slide per group, the last slide. Instagram and Facebook tak
 
 - **Cover.** The `data.audience` chip, the count in a big coloured pill with the rest of the title beside it, and under it a wall of twelve small phones showing the websites named in `data.cover.screens` (real screens from `screens/`, never text on colour), progress dots and a "Swipe" pill. `data.cover.bg`: `ink` (default), `blue`, `paper`, `amber`.
 - **Item slides.** A progress line ("6 to 10 of 25" with a bar, one segment per slide), the group's title in the serif, then 3 to 6 numbered rows. Numbering runs on across the slides. Each row: the number, a short bold name, one plain line, and a small picture on the right.
-- **Last slide.** The blue call-to-action card of the other carousels. Left out, it is "Comment AUDIT." with `prycedigital.com/audit` in the box; `data.cta` takes a preset name (`save`, `comment`, `bio`) or an object (`kicker`, `headline`, `sub`, `label`, `url`).
+- **Last slide.** The blue call-to-action card of the other carousels. Left out, it is "Comment AUDIT." with `prycedigital.com/audit` in the box; `data.cta` takes a preset name (`save`, `comment`, `bio`) or an object (`kicker`, `headline`, `sub`, `label`, `url`). With `"mode": "save"` or `"follow"` (`{mode, kicker, headline, sub}`) the slide is that line alone: no comment word and no link box unless you give a `url`. Defaults: "Worth keeping / Save this." and "More like this / Follow for more."
 
 | Field | What it is |
 |---|---|
@@ -126,7 +126,7 @@ Timing comes from the voice: each beat lasts as long as its spoken line (plus a 
 | `beats` | One per spoken line: `{text, vo, focus, left: [action], right: [action]}`. |
 | `sheets` `{left, right}` | What slides up on a `sheet` action: `{kind: "web", title, sub, button}` (a website pop-up) or `{kind: "booked", title, sub}` (a confirmation with a green tick). |
 | `lost` `{title, sub}` | The red stamp on the left phone for a `lost` action. |
-| `cta` `{word, kicker, sub}` | The end card: a "Comment WORD" pill with a small line above and one sentence under. The word must be live in `config/comment-automations.json`. |
+| `cta` `{word, kicker, sub}` | The end card: a "Comment WORD" pill with a small line above and one sentence under. The word must be live in `config/comment-automations.json`. Or a free line instead, with no "Comment": `{"mode": "save", "headline": "Save this.", "sub": "Check your own website tonight."}` (`mode` is `save` or `follow`, `kicker` optional; the same fields in scene videos and list carousels). The card only shows on a beat with `"focus": "end"`. |
 | `voice` | As story-video; `{"oneTake": true}` reads the script in one go. |
 | `mode` | `"walk"` makes it a booking walk (below). Leave out for the race. |
 
@@ -140,10 +140,10 @@ Actions, each with `at` (seconds from the start of its beat):
 
 Rules: every beat needs `vo`; on-screen `text` is lifted from the spoken line, 6 words at most (the end beat's text is not shown); 15 to 20 seconds. Sounds (taps, keys, a ding, a thud, a clock tick) are made by the renderer, nothing to set. The Instagram cover is a frame of the video, so keep these Reels off the grid (`"instagramGrid": false`). Phone numbers typed on screen come from the ACMA fiction range.
 
-**Booking walk** (`"mode": "walk"`): the clock is replaced by two tap counters, one per phone, that climb with every thumb tap (each typed box counts as one tap; a `sheet` or `lost` does not). Run the usual site first on `left-big` beats, then the same booking on the redesign on a `right-big` beat, and say the counts out loud ("Five taps. No booking." then "Two taps. Booked."). Count the taps in your own actions so the spoken numbers match the counters; look at the render to be sure. The rotation check counts it as its own family (`race-video:walk`).
+**Booking walk** (`"mode": "walk"`): the clock is replaced by two tap counters, one per phone, that climb with every thumb tap (each typed box counts as one tap; a `sheet` or `lost` does not). Run the usual site first on `left-big` beats, then the same booking on the redesign on a `right-big` beat, and say the counts out loud ("Five taps. No booking." then "Two taps. Booked."). Count the taps in your own actions so the spoken numbers match the counters; look at the render to be sure. The rotation check counts it as its own family (`race-video:walk`). `data.counterLabel` changes the word beside each counter (default "taps", for example "presses" or "steps").
 
 ## scene-video
-Short videos that need no phone screens, so they can be made in volume. One format, several style families, picked by `data.scene`. Design 2 only. Every beat has a spoken line (`vo`) and on-screen words lifted from it (`text`); the last beat (or the one with `"end": true`) is the end card, a "Comment WORD" pill from `data.cta` `{word, kicker, sub}`, and its `text` stays empty. `data.voice` as story-video. Aim for 8 to 15 seconds; the render warns past 21. Keep these Reels off the grid (`"instagramGrid": false`): the cover is a frame of the video.
+Short videos that need no phone screens, so they can be made in volume. One format, several style families, picked by `data.scene`. Design 2 only. Every beat has a spoken line (`vo`) and on-screen words lifted from it (`text`); the last beat (or the one with `"end": true`) is the end card, a "Comment WORD" pill from `data.cta` `{word, kicker, sub}`, and its `text` stays empty. `data.voice` as story-video. Aim for 8 to 15 seconds; the render warns past 21. Keep these Reels off the grid (`"instagramGrid": false`): the cover is a frame of the video. For a free end line with no "Comment" (top of funnel posts), set `"cta": {"mode": "save", "headline": "Save this.", "sub": "Check your own website tonight."}`; `mode` is `save` or `follow`, `kicker` is optional, and a long `headline` wraps to at most 3 lines.
 
 | `data.scene` | What it is | Extra fields |
 |---|---|---|

@@ -75,11 +75,21 @@ def cta_of(d: dict, default="review") -> dict:
     return c if isinstance(c, dict) else CTA.get(c or default, CTA[default])
 
 
+# engine/kit/extras.js END_FREE: the end cards that are a free line, not "Comment WORD"
+END_FREE = {"save": {"kicker": "Worth keeping", "headline": "Save this."}, "follow": {"kicker": "More like this", "headline": "Follow for more."}}
+
+
 def comment_card(d: dict) -> list[str]:
-    """The end card of scene and race videos: a pill with a small line and "Comment WORD", then one sentence."""
-    c = d.get("cta") if isinstance(d.get("cta"), dict) else {}
+    """The end card of scene and race videos (engine/kit/extras.js endCta): a pill with a small line and
+    "Comment WORD", or a free line when cta.mode is save or follow, then one sentence."""
+    c = d.get("cta")
+    c = ({"mode": c} if c in END_FREE else {}) if isinstance(c, str) else c if isinstance(c, dict) else {}
     out: list[str] = []
-    add(out, c.get("kicker") or "Want yours checked?", f"COMMENT {s(c.get('word')) or 'AUDIT'}", c.get("sub"))
+    if c.get("mode") in END_FREE or (not c.get("mode") and not c.get("word") and c.get("headline")):
+        base = END_FREE.get(c.get("mode")) or END_FREE["save"]
+        add(out, c.get("kicker") or base["kicker"], s(c.get("headline") or base["headline"]).upper(), c.get("sub"))
+    else:
+        add(out, c.get("kicker") or "Want yours checked?", f"COMMENT {s(c.get('word')) or 'AUDIT'}", c.get("sub"))
     return out
 
 
@@ -149,7 +159,8 @@ def race_lines(d: dict) -> list[str]:
     add(out, audience(d))
     out.append(f"[two phones side by side: {screen_name((d.get('before') or {}).get('screen'))} website labelled \"{s(left)}\", "
                f"{screen_name((d.get('after') or {}).get('screen'))} website labelled \"{s(right)}\"]")
-    out.append("[a tap counter above each phone]" if d.get("mode") == "walk" else f"[a running clock, starting {s(d.get('clock') or '10:40')}]")
+    out.append(f"[a counter above each phone, counting {s(d.get('counterLabel')) or 'taps'}]" if d.get("counterLabel") and d.get("mode") == "walk"
+               else "[a tap counter above each phone]" if d.get("mode") == "walk" else f"[a running clock, starting {s(d.get('clock') or '10:40')}]")
     sheets = d.get("sheets") or {}
     for b in d.get("beats") or []:
         if b.get("focus") == "end":
@@ -170,7 +181,8 @@ def race_lines(d: dict) -> list[str]:
                     lost = d.get("lost") or {}
                     add(out, join("[red stamp]", s(lost.get("title") or "Booked on Booking.com").upper(), lost.get("sub"), sep=" · "))
                     add(out, join("[label turns red]", done.get("left") or "✕ Lost to Booking.com"))
-    return out + comment_card(d)
+    # the end card only renders on a beat with focus "end"; a race without one ends on the phones
+    return out + (comment_card(d) if any(b.get("focus") == "end" for b in d.get("beats") or []) else [])
 
 
 # ---- story-video ----------------------------------------------------------
@@ -264,7 +276,7 @@ def redesign_slides(d: dict, v2: bool) -> list[list[str]]:
     cu = d.get("closeup") or {}
     b_it, a_it = _pick(before.get("items") or [], cu.get("before")), _pick(after.get("items") or [], cu.get("after"))
     s2: list[str] = []
-    add(s2, "UP CLOSE", cu.get("title") or "The change that matters most",
+    add(s2, s(cu.get("kicker") or "Up close").upper(), cu.get("title") or "The change that matters most",
         join(f"[close-up of the {bn} website, labelled \"{s(bl)}\"]", cu.get("beforeTitle") or b_it.get("title")),
         join(f"[close-up of the {an} website, labelled \"Redesign\"]", cu.get("afterTitle") or a_it.get("title")))
     slides.append(s2)
@@ -327,6 +339,7 @@ def stat_slide(sl: dict) -> list[str]:
         add(out, sl.get("title"))
         for f in sl.get("facts") or []:
             add(out, join(f.get("value"), f.get("label"), sep=": "))
+        add(out, sl.get("body"))
     elif t == "list":
         add(out, sl.get("title"))
         for n, it in enumerate(sl.get("items") or [], 1):
@@ -401,7 +414,10 @@ def list_slides(d: dict) -> list[list[str]]:
         add(sl, footer)
         slides.append(sl)
     c = d.get("cta")
-    c = {**LIST_CTA, **c} if isinstance(c, dict) else CTA.get(c, LIST_CTA)
+    if isinstance(c, dict) and c.get("mode") in END_FREE:  # a free last slide: no comment word, no link box unless given
+        c = {**END_FREE[c["mode"]], "sub": "", **c}
+    else:
+        c = {**LIST_CTA, **c} if isinstance(c, dict) else CTA.get(c, LIST_CTA)
     last: list[str] = []
     add(last, s(c.get("kicker")).upper(), c.get("headline"), c.get("sub"))
     if c.get("url"):
