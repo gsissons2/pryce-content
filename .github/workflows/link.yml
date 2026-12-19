@@ -1,0 +1,77 @@
+name: Link reader
+run-name: "Link reader: ${{ inputs.url }} ${{ inputs.source }}"
+
+# Graham sends a link to a public Reel, post, Short or TikTok. This fetches what a logged-out visitor
+# sees, transcribes it, draws low-res contact sheets and opens a "swipe-link" issue a Claude session
+# reads (publish/linkintake.py, docs/LINKS.md). Started by the Telegram bot (telegram-poll.yml) or by
+# a Claude session:
+#   gh api -X POST repos/gsissons2/pryce-content/actions/workflows/link.yml/dispatches -f ref=main -f 'inputs[url]=...'
+# It never logs in to a platform. If one declines, the run fails with the reason and says so on Telegram.
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: Link to one public Instagram, TikTok or YouTube post
+        required: true
+        type: string
+      note:
+        description: Why it was sent, what to look at (optional)
+        required: false
+        type: string
+      source:
+        description: Filled in by the Telegram bot (tg-<message id>-<n>); leave empty
+        required: false
+        type: string
+
+permissions:
+  contents: write   # sheets to the media branch, data/links/*.json to this branch
+  issues: write     # the swipe-link issue
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      LINK_URL: ${{ inputs.url }}
+      LINK_NOTE: ${{ inputs.note }}
+      LINK_SOURCE: ${{ inputs.source }}
+      WHISPER_MODEL: small
+      WHISPER_CACHE: ${{ github.workspace }}/.whisper
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Speech model (cached)
+        uses: actions/cache@v4
+        with:
+          path: .whisper
+          key: faster-whisper-small-v1
+      - name: Install
+        run: |
+          pip install -q requests pillow faster-whisper
+          pip install -q -U yt-dlp
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Check out the media branch
+        run: python -m publish.media checkout _media
+      - name: Read the link
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m publish.linkintake "$LINK_URL" --note "$LINK_NOTE" --source "$LINK_SOURCE" --media-dir _media --issue
+      - name: Save the write-up (text only, never the video)
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/links
+          if git diff --cached --quiet; then echo "Nothing to save."; exit 0; fi
+          git commit -q -m "Link reader: write-up [skip ci]"
+          for i in 1 2 3 4 5; do
+            if git pull -q --rebase origin "$BRANCH" && git push -q origin "HEAD:$BRANCH"; then echo "Pushed."; exit 0; fi
+            sleep $((i * 5))
+          done
+          echo "::warning::could not push the write-up; it is still in the issue"

@@ -1,0 +1,89 @@
+{
+ "id": "2027-01-03-kinetic-five-second-test",
+ "format": "scene-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-03T07:30:00+11:00",
+  "youtube": "2027-01-03T07:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "Motel owners: open your site on your phone and count to five. Did you see a price?\nOf 15 independent motel homepages we opened on 9 Dec, 13 showed none.\n\nComment AUDIT and I’ll send you the link for a free homepage review.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "youtube": {
+   "title": "What to put on a motel website: the 5-second price test",
+   "description": "Open your motel’s website on a phone and count to five. No price yet? We opened 15 independent Gippsland motel homepages on 9 Dec 2026 and 13 showed no price at all. Comment AUDIT for a free homepage review, or visit prycedigital.com/audit"
+  }
+ },
+ "alt": [],
+ "variantOf": "2026-12-28-flash-motel-price",
+ "hooks": [
+  {
+   "text": "5-second test: does your motel site show a price?",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Motel owners: count to five on your own homepage.",
+   "score": 7
+  },
+  {
+   "text": "5, 3, 1: your price still isn’t on screen.",
+   "score": 7
+  },
+  {
+   "text": "13 of 15 motels failed this 5-second test.",
+   "score": 7
+  },
+  {
+   "text": "No price in five seconds, no booking.",
+   "score": 6
+  }
+ ],
+ "sources": [
+  "Pryce Digital check of independent Gippsland accommodation homepages, each opened once on 9 Dec 2026: 13 of 15 motel homepages showed no price (assets/proof/scan-gippsland/result.json: motels_no_price, n_motels)"
+ ],
+ "data": {
+  "trialReel": true,
+  "scene": "kinetic",
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "bg": "blue",
+    "tag": "Motel owners · 5-second test",
+    "big": "5",
+    "text": "Does your site show a *price*?",
+    "vo": "[brisk] Motel owners, five seconds. Does your site show a price?"
+   },
+   {
+    "bg": "ink",
+    "big": "3",
+    "text": "Open it on your *phone*.",
+    "vo": "[brisk] Open it on your phone."
+   },
+   {
+    "bg": "amber",
+    "big": "1",
+    "text": "No price? They’ve *gone*.",
+    "vo": "[dry] No price? They've gone."
+   },
+   {
+    "bg": "ink",
+    "tag": "15 motel homepages, opened 9 Dec",
+    "text": "13 of 15 showed *none*.",
+    "vo": "[flat] Thirteen of fifteen we opened showed none."
+   },
+   {
+    "text": "",
+    "vo": "[warm] Want yours checked? Comment AUDIT."
+   }
+  ],
+  "cta": {
+   "word": "AUDIT",
+   "kicker": "Does yours show a price?",
+   "sub": "I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first."
+  }
+ },
+ "published": {}
+}

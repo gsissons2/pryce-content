@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-26-where-did-126-go",
+ "format": "scene-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-26T07:30:00+11:00",
+  "youtube": "2026-12-26T07:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "Park owners: how many of this week’s guests came through Booking.com?\n\n4 nights at $210 is $840. At 15%, $126 of it isn’t yours. Comment AUDIT for a free homepage review.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "youtube": {
+   "title": "Booking.com commission Australia: where $126 of Boxing Day went",
+   "description": "Park owners: 4 nights from Boxing Day at $210 is $840. At around 15% commission, $126 goes to Booking.com. One step for today: count how many of this week’s guests came through Booking.com. Free homepage review: comment AUDIT, or visit prycedigital.com/audit"
+  }
+ },
+ "variantOf": "2026-12-21-boxing-day-126-lock",
+ "hooks": [
+  {
+   "text": "Parks: where did $126 of Boxing Day go?",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "4 nights, $840. Booking.com’s cut: $126.",
+   "score": 7,
+   "runnerUp": true
+  },
+  {
+   "text": "Stop paying $126 a booking in your busiest week.",
+   "score": 7
+  },
+  {
+   "text": "Count this week’s Booking.com bookings. Then multiply.",
+   "score": 6
+  },
+  {
+   "text": "Your website can keep Boxing Day’s 15%.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "sources": [
+  "Commission rate: Booking.com says its standard commission is ‘at the global average of around 15 per cent’; operators report 12 to 15 per cent (ABC News, 30 May 2026, abc.net.au/news/2026-05-30/booking-com-price-parity-clauses/106727746)",
+  "The sum: 4 nights at $210 is $840; 15% of $840 is $126 (a typical rate, not a claim about a real park)",
+  "Card fees apply to direct bookings and are not included"
+ ],
+ "data": {
+  "scene": "kinetic",
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "big": "$126",
+    "bg": "amber",
+    "text": "of Boxing Day. *Where?*",
+    "vo": "[curious] Park owners: your website. One twenty-six of Boxing Day. Where did it go?"
+   },
+   {
+    "big": "15%",
+    "bg": "ink",
+    "text": "of $840. *Booking.com.*",
+    "vo": "[dry] Fifteen percent of eight forty. Booking.com."
+   },
+   {
+    "bg": "blue",
+    "tag": "Do this today",
+    "text": "Count this week’s *Booking.com* guests.",
+    "vo": "[brisk] Today: count this week's Booking.com guests."
+   },
+   {
+    "text": "",
+    "vo": "[warm] Too many? Comment AUDIT."
+   }
+  ],
+  "cta": {
+   "word": "AUDIT",
+   "kicker": "How many came through Booking.com?",
+   "sub": "I’ll send the link for a free homepage review: your site on a phone, and what to fix first."
+  },
+  "trialReel": true
+ },
+ "published": {}
+}

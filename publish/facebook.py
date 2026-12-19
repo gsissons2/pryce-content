@@ -15,7 +15,7 @@ from __future__ import annotations
 import itertools
 import os
 
-from . import captions
+from . import captions, links
 from .common import PermanentError, PublishError, env
 from .http import Http
 
@@ -32,8 +32,8 @@ _dry_ids = itertools.count(1)
 def facebook_caption(spec: dict) -> tuple[str, list[str]]:
     text = (spec.get("captions") or {}).get("facebook")
     if isinstance(text, str) and text.strip():
-        return text, []
-    text, warnings = captions.instagram_caption(spec)
+        return links.tag_text(text, "facebook", spec.get("id", "")), []
+    text, warnings = captions.instagram_caption(spec, platform="facebook")
     return text, [w.replace("instagram:", "facebook:") for w in warnings]
 
 

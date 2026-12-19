@@ -11,7 +11,7 @@ PLATFORMS = ("instagram", "tiktok", "youtube", "linkedin", "facebook")
 # Facebook mirrors Instagram unless FB_MIRROR_INSTAGRAM=off (Graham, 18 Dec 2026: "we should post on facebook").
 MIRRORS = {"facebook": "instagram"}
 CAROUSEL_FORMATS = {"redesign-carousel", "stat-carousel"}
-VIDEO_FORMATS = {"redesign-video", "stat-video", "story-video"}
+VIDEO_FORMATS = {"redesign-video", "stat-video", "story-video", "race-video", "scene-video"}
 MAX_FAILURES = 3
 # A slot more than this late is dropped, not posted late (a backlog must never all go out at once).
 MAX_LATE_HOURS = 6

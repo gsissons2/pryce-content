@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-21-boxing-day-126-lock",
+ "format": "scene-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-21T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Park owners: your Boxing Day cabin just booked. Did it book on your website, or on Booking.com?\n\n4 nights at $210 is $840. At 15% that’s $126. Comment DATES and I’ll record your homepage.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
+ },
+ "hooks": [
+  {
+   "text": "Park owners: Boxing Day booked. $126 isn’t yours.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "Parks: where did $126 of Boxing Day go?",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "A price on your first screen keeps the $126.",
+   "score": 7
+  },
+  {
+   "text": "Stop paying 15% on your busiest week.",
+   "score": 7
+  },
+  {
+   "text": "Your website can take the Boxing Day booking itself.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "sources": [
+  "Commission rate: Booking.com says its standard commission is ‘at the global average of around 15 per cent’; operators report 12 to 15 per cent (ABC News, 30 May 2026, abc.net.au/news/2026-05-30/booking-com-price-parity-clauses/106727746)",
+  "The sum: 4 nights at $210 is $840; 15% of $840 is $126, leaving $714 (a typical rate, not a claim about a real park)",
+  "Card fees apply to direct bookings and are not included"
+ ],
+ "data": {
+  "scene": "lock",
+  "voice": {
+   "oneTake": true
+  },
+  "lock": {
+   "date": "Monday 21 December"
+  },
+  "beats": [
+   {
+    "time": "9:12",
+    "text": "Boxing Day booked. $126 gone.",
+    "vo": "[dry] Park owners: your website. Boxing Day booked. One twenty-six gone.",
+    "notes": [
+     {
+      "app": "Booking.com",
+      "title": "New booking",
+      "body": "Lake cabin · Sat 26 to Wed 30 Dec · 4 nights · $840",
+      "ago": "now"
+     }
+    ]
+   },
+   {
+    "time": "9:12",
+    "text": "No price. So, Booking.com.",
+    "vo": "[flat] They saw your site first. No price. So, Booking.com.",
+    "notes": [
+     {
+      "app": "Booking.com",
+      "title": "Commission on this booking",
+      "body": "15% of $840 · $126.00 · you receive $714.00",
+      "ago": "now"
+     }
+    ]
+   },
+   {
+    "time": "9:13",
+    "text": "Booked direct, you keep it.",
+    "vo": "[upbeat] Booked direct, you keep it.",
+    "notes": [
+     {
+      "app": "Bookings",
+      "title": "The same stay, booked direct",
+      "body": "Lake cabin · 4 nights · $840 · $0 commission",
+      "ago": "now"
+     }
+    ]
+   },
+   {
+    "time": "9:13",
+    "text": "",
+    "vo": "[warm] Want yours checked? Comment DATES."
+   }
+  ],
+  "cta": {
+   "word": "DATES",
+   "kicker": "Where did your Boxing Day book?",
+   "sub": "I’ll send a 2-minute recording of your homepage on a phone, and the first thing I’d fix."
+  },
+  "trialReel": true
+ },
+ "published": {}
+}

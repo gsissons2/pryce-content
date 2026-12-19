@@ -1,0 +1,167 @@
+{
+ "id": "2026-12-20-bnb-five-taps-walk",
+ "format": "race-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-20T12:30:00+11:00",
+  "youtube": "2026-12-20T12:15:00+11:00",
+  "tiktok": "2026-12-20T12:45:00+11:00"
+ },
+ "captions": {
+  "instagram": "B&B owners: how many taps does your website take before a guest has a booking?\n\nSchool holidays have started and guests are booking January tonight. Comment DATES and I’ll count the taps on yours.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "tiktok": "B&B owners: 5 taps on a typical website and still no booking. 2 on the redesign. How many is yours? Comment DATES #bnbowner #accommodationmarketing #webdesign",
+  "youtube": {
+   "title": "How to get more direct bookings: count your B&B’s taps",
+   "description": "B&B owners: we tried to book a typical B&B website on a phone and counted the taps. Five, and still no booking, just a reply in 24 to 48 hours. On the redesign it takes two. A $400 weekend that goes to Booking.com instead costs about $60 in commission (around 15%). One step for tonight: count the taps on your own site. Comment DATES for a free 2-minute recording, or visit prycedigital.com/audit"
+  }
+ },
+ "hooks": [
+  {
+   "text": "B&B owners: 5 taps on your website. No booking.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "B&B owners: $60 of your $400 weekend is gone.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Your B&B’s website can book in 2 taps.",
+   "score": 7
+  },
+  {
+   "text": "This button books your room in 2 taps.",
+   "score": 7
+  },
+  {
+   "text": "Stop making guests fill in a form to book.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "sources": [
+  "Commission rate: Booking.com says its standard commission is ‘at the global average of around 15 per cent’; operators report 12 to 15 per cent (ABC News, 30 May 2026, abc.net.au/news/2026-05-30/booking-com-price-parity-clauses/106727746)",
+  "The sum: 2 nights at $200 is $400; 15% of $400 is $60 (a typical rate, not a claim about a real B&B)"
+ ],
+ "data": {
+  "mode": "walk",
+  "business": "Thistlewick Homestead",
+  "before": {
+   "screen": "screens/thistlewick-before.json"
+  },
+  "after": {
+   "screen": "screens/thistlewick-after.json"
+  },
+  "clock": "20:45",
+  "labels": {
+   "left": "The usual website",
+   "right": "Our redesign"
+  },
+  "done": {
+   "left": "✕ Gone to Booking.com",
+   "right": "✓ Booked direct"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "5 taps. No booking.",
+    "vo": "[curious] B&B owners: your website. Five taps. No booking.",
+    "left": [
+     {
+      "tap": "form",
+      "at": 0.7
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "Name, email, phone. Send.",
+    "vo": "[brisk] It wants a name... an email... a phone... then send.",
+    "left": [
+     {
+      "type": [
+       "Jo Tran",
+       "jo@tran.com.au",
+       "0491 570 157"
+      ],
+      "into": "form",
+      "at": 0.15,
+      "cps": 26
+     },
+     {
+      "tap": "form",
+      "at": 3.0
+     },
+     {
+      "sheet": true,
+      "at": 3.25
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "Five taps. Reply in two days.",
+    "vo": "[dry] Five taps. A reply in two days.",
+    "left": [
+     {
+      "lost": true,
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "Two taps. Booked.",
+    "vo": "[upbeat] Our redesign: dates... book. Two taps. Booked.",
+    "right": [
+     {
+      "tap": "dates",
+      "at": 0.5
+     },
+     {
+      "tap": "book",
+      "at": 1.3
+     },
+     {
+      "sheet": true,
+      "at": 1.55
+     }
+    ]
+   },
+   {
+    "focus": "end",
+    "text": "Comment DATES.",
+    "vo": "[warm] How many is yours? Comment DATES."
+   }
+  ],
+  "sheets": {
+   "left": {
+    "kind": "web",
+    "title": "Thank you for your enquiry",
+    "sub": "We will check availability and reply within 24 to 48 hours.",
+    "button": "OK"
+   },
+   "right": {
+    "kind": "booked",
+    "title": "Booking confirmed",
+    "sub": "Verandah Room · Fri 15 to Sun 17 Jan · $400, booked direct"
+   }
+  },
+  "lost": {
+   "title": "Booked on Booking.com",
+   "sub": "$400 stay · $60 commission"
+  },
+  "cta": {
+   "word": "DATES",
+   "kicker": "How many taps is yours?",
+   "sub": "I’ll send a 2-minute recording of your homepage on a phone, with the taps counted."
+  },
+  "trialReel": true
+ },
+ "published": {}
+}

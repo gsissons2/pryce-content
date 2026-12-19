@@ -90,6 +90,89 @@ A 9:16 video led by a spoken script. Uses the same `before` and `after` phone sc
 
 Timing comes from the voice: each beat lasts as long as its spoken line (plus a short pause) and never less than the on-screen line takes to read (0.6 s + 3 words a second). The voiceover is made by ElevenLabs at render time (`engine/voiceover.py`, secret `ELEVENLABS_API_KEY`, optional variable `ELEVENLABS_VOICE_ID`): Emma on Eleven v4, sped up 1.15x. A spec can override with `data.voice` (`id`, `model`, `stability`, `tempo`). Without the key the render fails; `--silent` renders a local preview with estimated timing. Example: `queue/examples/tidewhistle-story.json`.
 
+## race-video
+"Same guest, two websites." Two phones side by side run the same booking at the same moment: the usual site on the left (amber chip), the redesign on the right (blue chip). A live clock ticks above them, a thumb taps and types on both, and the camera moves between them as the voice tells the story. It uses the same `screens/*.json` as a redesign. Design 2 only. Examples: `queue/examples/race-thistlewick.json`, `queue/examples/walk-thistlewick.json`.
+
+| `data` field | what |
+|---|---|
+| `before.screen`, `after.screen` | The usual site (left) and the redesign (right). |
+| `clock`, `clockSec` | Time of day on the clock and both status bars ("22:40"), and the starting seconds. |
+| `labels` `{left, right}` | The chips over the phones. `done` `{left, right}`: the chips once each side has finished ("✕ Gone to Booking.com", "✓ Booked direct"). |
+| `beats` | One per spoken line: `{text, vo, focus, left: [action], right: [action]}`. |
+| `sheets` `{left, right}` | What slides up on a `sheet` action: `{kind: "web", title, sub, button}` (a website pop-up) or `{kind: "booked", title, sub}` (a confirmation with a green tick). |
+| `lost` `{title, sub}` | The red stamp on the left phone for a `lost` action. |
+| `cta` `{word, kicker, sub}` | The end card: a "Comment WORD" pill with a small line above and one sentence under. The word must be live in `config/comment-automations.json`. |
+| `voice` | As story-video; `{"oneTake": true}` reads the script in one go. |
+| `mode` | `"walk"` makes it a booking walk (below). Leave out for the race. |
+
+`focus` per beat: `both` (side by side), `left` or `right` (one a little bigger, the other dimmed), `left-big` or `right-big` (one phone fills the frame), `end` (both small under the end card; use it on the last beat).
+
+Actions, each with `at` (seconds from the start of its beat):
+- `{"tap": "<block id>"}`: the thumb taps that block.
+- `{"type": ["Sarah Mills", "..."], "into": "<block id>", "cps": 15}`: taps each input box in the block in turn and types into it (the block needs at least as many boxes as strings; `cps` is characters a second).
+- `{"sheet": true}`: that side's sheet slides up. On the right it marks the booking as done (green chip and glow).
+- `{"lost": true}`: left only. The phone greys out and the red stamp lands.
+
+Rules: every beat needs `vo`; on-screen `text` is lifted from the spoken line, 6 words at most (the end beat's text is not shown); 15 to 20 seconds. Sounds (taps, keys, a ding, a thud, a clock tick) are made by the renderer, nothing to set. The Instagram cover is a frame of the video, so keep these Reels off the grid (`"instagramGrid": false`). Phone numbers typed on screen come from the ACMA fiction range.
+
+**Booking walk** (`"mode": "walk"`): the clock is replaced by two tap counters, one per phone, that climb with every thumb tap (each typed box counts as one tap; a `sheet` or `lost` does not). Run the usual site first on `left-big` beats, then the same booking on the redesign on a `right-big` beat, and say the counts out loud ("Five taps. No booking." then "Two taps. Booked."). Count the taps in your own actions so the spoken numbers match the counters; look at the render to be sure. The rotation check counts it as its own family (`race-video:walk`).
+
+## scene-video
+Short videos that need no phone screens, so they can be made in volume. One format, several style families, picked by `data.scene`. Design 2 only. Every beat has a spoken line (`vo`) and on-screen words lifted from it (`text`); the last beat (or the one with `"end": true`) is the end card, a "Comment WORD" pill from `data.cta` `{word, kicker, sub}`, and its `text` stays empty. `data.voice` as story-video. Aim for 8 to 15 seconds; the render warns past 21. Keep these Reels off the grid (`"instagramGrid": false`): the cover is a frame of the video.
+
+| `data.scene` | What it is | Extra fields |
+|---|---|---|
+| `kinetic` (default) | Big words land as they are said; the background colour cuts on every beat. The hook is whole on frame 0. | Per beat: `text` (put `*stars*` round one word to highlight it), `big` (a huge figure above the line, "15%"), `tag` (a small label above), `bg` (`ink`, `blue`, `amber`, `paper`; default cycles). `data.endBg` for the end card. |
+| `chat` | A text thread plays out between a guest (blue, right) and the owner (grey, left), with typing dots and time stamps. | `data.chat` `{name, sub}` (the header). Per beat `msgs`: a list of `{from: "me"\|"them", text}`, `{time: "Fri 10:41 pm"}` or `{seen: "Delivered"}`. |
+| `receipt` | A receipt prints line by line and the amounts count up. For money sums. | `data.receipt` `{title, sub}`. Per beat `lines`: a list of `{l, r, red, big}` (label, amount, red for money lost, big for totals), `{rule: true}` or `{head: "TAX INVOICE"}`. |
+| `lock` | Notifications stack on a phone's lock screen while the clock moves on. | `data.lock` `{date}`. Per beat `time` ("11:58") and `notes`: a list of `{app, title, body, ago}`; `app` is one of Bookings, Mail, Phone, Messages, Calendar, Bank, Google, Booking.com. |
+| `flash` | A 6 to 8 second number flash (below). No beats. | `data.flash`, `data.vo`, `data.tone`, `data.bg`, `data.secs`. |
+
+Every scene video carries one real thing (a number from `data/`, a commission sum worked out on screen, or one step an owner can do tonight). Dollar sums must add up on screen and be typical, not a claim about a real business. Examples: `queue/examples/scene-kinetic-welcome.json`, `scene-chat-enquiry.json`, `scene-receipt-commission.json`, `scene-lock-overnight.json`.
+
+### Number flash (`"scene": "flash"`)
+One number from our own study in 6 to 8 seconds, for Shorts and Reels volume. Frame 0 already shows the whole hook, the big number and the source line: no build-up and no count-up. The supporting line lands at 0.9 s and leaves half a second before the end, so the last frame is the first frame and the video loops without a seam. All text sits inside the centred 900 by 1400 safe box (x 90 to 990, y 260 to 1660); the render fails if any of it leaves the box or overlaps. Example: `queue/examples/flash-four-seconds.json`.
+
+| field | what |
+|---|---|
+| `data.flash.hook` | The owner-facing line in Big Shoulders caps: 9 words at most, 3 lines at most, with "you/your", a number or a question. Say website or homepage here or in the kicker. Required. |
+| `data.flash.value` | The big number, short and whole: "3 in 4", "0", "11 s". Never a decimal or the sample size. Required. |
+| `data.flash.qualifier` | Optional small word above the number when the rounding needs it: "Nearly", "Over". |
+| `data.flash.line` | One sentence that says what the number is a share of (Gloock serif, 3 lines at most, about 14 words). Required. |
+| `data.flash.source` | The source line, on screen the whole time (2 lines at most). Put the exact figure here ("Exact figure: 74.3%."). Required. |
+| `data.flash.kicker` | Optional small pill on top, default "From our study". |
+| `data.flash.share` | Optional, 0 to 100: a 20-segment bar under the number filled to that share. |
+| `data.tone` | `problem` (amber number, the default) or `fix` (blue number). |
+| `data.bg` | `ink` (default), `blue`, `paper` or `amber`. |
+| `data.vo` | Optional: one short spoken sentence (about 15 words). The video stretches to fit it, and the render fails past 8 seconds. Without it the video has only its three sound effects. |
+| `data.secs` | Optional length, 6 to 8, default 7. |
+
+Numbers are fact-checked like stat posts (`engine/factcheck.py`): every number in `data.flash` must be in `data/lighthouse-2026.json` or `assets/proof/*/result.json`, and the spec needs top-level `sources`. Respect the caveats in `data/README.md` ("Google's lab test", groups of 80 or more). There is no end card: the call to action goes in the caption.
+
+## Audience label and phone (Graham, 19 Dec 2026)
+
+`data.audience` (any format, optional): who the post is for, two or three words: `"Motel owners"`, `"Tradies"`, `"Caravan park owners"`, `"B&B owners"`. The kit prints it in caps with a colon ("MOTEL OWNERS:") as a chip at the top of the safe frame. It is on screen from frame 0 to the last frame in every video family (kinetic, chat, receipt, lock, flash, race, walk, story, and on the story video's cover) and on slide 1 of both carousels, above the kicker or banner. A spec without it renders as before.
+
+`data.phone` (kinetic, flash and receipt): an invented website on a phone, in frame for the whole video.
+
+```json
+"phone": { "screen": "kelpwater-before", "focus": "rates", "side": "right" }
+```
+
+- `screen`: a file in `screens/` without `.json`.
+- `focus` (optional): a block id in that screen (the `id` of a block, as the story video's `focus` uses): the page pushes in a little and the block gets an amber ring. Or a number from 0 to 1, how far down the page, for the push-in alone. A block id that is not in the screen fails the render.
+- `side`: kinetic takes `"right"` (default), `"left"`, `"center"` (words above a centred phone) and `"below"` (words on top, a larger phone under them, cut off by the bottom of the safe frame). Flash takes `"right"` and `"left"`. Receipt ignores it: the phone always feeds into the printer above the paper.
+- The words shrink to fit the room that is left, and the render fails if they still touch the phone, so shorten the line.
+- A beat can carry its own `"phone": {"screen": "southgate-after", "focus": "call"}` (kinetic and receipt) to cut to another site, or just `{"focus": "quote-form"}` to look at another part of the same page.
+- Chat and lock are already a picture of a phone; `data.phone` there is ignored with a warning.
+
+`python engine/still.py queue/<spec>.json --at 0 mid --out out/stills/` writes single frames (or `--at 1` for a carousel's cover) in a few seconds, without rendering the video.
+
+## Style families and the rotation check
+A video's style family is its format plus `data.scene` (scene-video) or `data.mode` (race-video): `story-video`, `race-video`, `race-video:walk`, `scene-video:kinetic`, `scene-video:chat`, `scene-video:receipt`, `scene-video:lock`, `scene-video:flash`. `python engine/mix.py queue/*.json --out out/` warns when a family is used twice in one day, sits in the same slot (morning before 11:00, lunch before 16:00, evening before 20:00, night) two days running, or is used more than 5 times in a Monday to Sunday week, and when two specs put the same script, hook or rendered file on one platform. The PR preview shows the same warnings under "Style mix". They never fail a render.
+
+Trial Reels: `"data": {"trialReel": true}` on any video asks Instagram for a Trial Reel. If Instagram refuses the trial (accounts under about 1,000 followers), the publisher posts it once as a normal Reel off the grid and records `"trial": "refused"` in `published.instagram`.
+
 ## Realism (design 2, Dec 2026)
 
 Graham, 8 Dec: the posts looked AI-made. What the kit does about it now:

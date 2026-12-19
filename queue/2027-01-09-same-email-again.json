@@ -1,0 +1,99 @@
+{
+ "id": "2027-01-09-same-email-again",
+ "format": "scene-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-09T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "B&B owners: which question do you answer by email every single week?\n\nPut that answer on your homepage tonight. Comment AUDIT and I’ll send you the link for a free homepage review.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
+ },
+ "hooks": [
+  {
+   "text": "B&B owners: your website sends you this email. Again.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "B&B owners: the same question, twice tonight.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Stop answering ‘what time is check-in?’",
+   "score": 7
+  },
+  {
+   "text": "Two emails tonight. Your homepage could answer both.",
+   "score": 7
+  },
+  {
+   "text": "Your inbox is your homepage’s to-do list.",
+   "score": 5
+  }
+ ],
+ "alt": [],
+ "data": {
+  "scene": "lock",
+  "voice": {
+   "oneTake": true
+  },
+  "lock": {
+   "date": "Saturday 9 January"
+  },
+  "beats": [
+   {
+    "time": "8:14",
+    "text": "Your website sends this email.",
+    "vo": "[dry] B&B owners. Your website sends you this email.",
+    "notes": [
+     {
+      "app": "Mail",
+      "title": "Booking question",
+      "body": "Hi, can we check in after 9 pm on Sat 23 Jan?",
+      "ago": "now"
+     }
+    ]
+   },
+   {
+    "time": "9:02",
+    "text": "And again. Same question.",
+    "vo": "[flat] And again. Same question.",
+    "notes": [
+     {
+      "app": "Mail",
+      "title": "Late arrival?",
+      "body": "Is late check-in OK? We’re driving up after work.",
+      "ago": "now"
+     }
+    ]
+   },
+   {
+    "time": "9:03",
+    "text": "Put the answer on your homepage.",
+    "vo": "[brisk] Tonight, put the answer on your homepage.",
+    "notes": [
+     {
+      "app": "Bookings",
+      "title": "New booking",
+      "body": "Garden Room · Sat 23 to Tue 26 Jan · late check-in, paid",
+      "ago": "now"
+     }
+    ]
+   },
+   {
+    "time": "9:03",
+    "text": "",
+    "vo": "[warm] Which question’s yours? Comment AUDIT."
+   }
+  ],
+  "cta": {
+   "word": "AUDIT",
+   "kicker": "Which question is yours?",
+   "sub": "I’ll send the link for a free homepage review: your site on a phone, and what to fix first."
+  },
+  "trialReel": true
+ },
+ "published": {}
+}

@@ -71,12 +71,14 @@
   function coverV2(d, total) {
     const cv = coverOf(d), bgc = cv.bg === "blue" ? "band" : cv.bg === "ink" ? "" : cv.bg;
     // strict audit round 7: data.banner false drops the "Website redesign" pill so the reader (in the hook) leads the cover
-    const hook = (extra, sub = true) => `<div class="hook2 ${extra}">${d.banner === false ? "" : `<div class="rbanner"><span class="is it">Website redesign</span><span class="mono">${esc(d.bannerSub || "How we’d fix it")}</span></div>`}<h1 class="bs" data-max-lines="${extra === "big" || d.banner === false ? 4 : 3}">${keep(d.hook)}</h1>${sub && d.hookSub ? `<p class="sub" data-max-lines="2">${esc(d.hookSub)}</p>` : ""}</div>`;
+    // data.audience: the reader named in a chip above everything else on the cover (extras.js)
+    const aud = window.KIT.audHTML(d, cv.bg === "paper" ? "dark" : "light");
+    const hook = (extra, sub = true) => `<div class="hook2 ${extra}${aud ? " hasaud" : ""}">${aud}${d.banner === false ? "" : `<div class="rbanner"><span class="is it">Website redesign</span><span class="mono">${esc(d.bannerSub || "How we’d fix it")}</span></div>`}<h1 class="bs" data-max-lines="${extra === "big" || d.banner === false ? 4 : 3}">${keep(d.hook)}</h1>${sub && d.hookSub ? `<p class="sub" data-max-lines="2">${esc(d.hookSub)}</p>` : ""}</div>`;
     const open = `<div class="${cls(`start cover-${cv.layout} ${bgc}`.trim())}">${head(1, total)}`;
     if (cv.layout === "pair") return open + hook(cv.sub ? "withsub" : "", !!cv.sub) +
       `<div class="pair"><div class="p b"><span class="chip b">${esc(d.beforeLabel || "The usual homepage")}</span>${phone("ph0", d.before.screen, 1.12)}</div><div class="p a"><span class="chip a">Redesign</span>${phone("ph1", d.after.screen, 1.12)}</div></div></div>`;
     if (cv.layout === "crop") return open +
-      `<div class="covcrop"><span class="chip b">${esc(d.beforeLabel || "The usual homepage")}</span><div class="crop" id="cvc" style="--tone:var(--warn)"></div></div>` + hook("low") + `</div>`;
+      `<div class="covcrop${aud ? " hasaud" : ""}">${aud}<span class="chip b">${esc(d.beforeLabel || "The usual homepage")}</span><div class="crop" id="cvc" style="--tone:var(--warn)"></div></div>` + hook("low").replace(aud || "\u0000", "") + `</div>`;
     if (cv.layout === "type") return open + hook("big", false) +
       `<div class="covph peek"><span class="chip b">${esc(d.beforeLabel || "The usual homepage")}</span>${phone("ph0", d.before.screen, 1.3)}</div></div>`;
     return open + hook("") + `<div class="covph${cv.layout === "tilt" ? " tilt" : ""}"><span class="chip b">${esc(d.beforeLabel || "The usual homepage")}</span>${phone("ph0", d.before.screen, cv.layout === "tilt" ? 2.05 : 2)}</div></div>`;
@@ -158,7 +160,7 @@
   function placeCrops(cropMap, d, checks, budget = 560) {
     if (cropMap.__cover) {
       const cv = cropMap.__cover;
-      if (cv.layout === "crop") { placeCrops({ cvc: { screen: "before", mark: cv.mark } }, d, checks, 430); return; }
+      if (cv.layout === "crop") { placeCrops({ cvc: { screen: "before", mark: cv.mark } }, d, checks, d.audience ? 390 : 430); return; }
       placeCover(cv.mark, checks);
       if (cv.layout === "pair") placeCover(cv.amark, checks, "ph1", "acc");
       // Cover phones are posed in 3D: render.py photographs the flat screen, renders a real phone at this pose
@@ -346,12 +348,12 @@
     if (!["number", "type"].includes(clayout)) (window.__checks || []).push({ level: "error", msg: `Unknown stat cover layout "${clayout}" (use number or type)` });
     // type: the question huge, the study's number as a strip at the foot of the slide
     if (off && i === 1 && clayout === "type") return `<div class="${cls(`${cbg === "blue" ? "band" : cbg === "ink" ? "" : cbg} stype`)}">${head(1, total)}
-      <div style="display:flex;flex-direction:column;gap:40px;margin-top:110px"><span class="kick mono" style="font-size:26px">${esc(d.coverKicker || "From our study")}</span>
+      <div style="display:flex;flex-direction:column;gap:40px;margin-top:${d.audience ? 60 : 110}px">${window.KIT.audHTML(d, cbg === "paper" ? "dark" : "light", "audstat")}<span class="kick mono" style="font-size:26px">${esc(d.coverKicker || "From our study")}</span>
       <h1 class="bs" data-max-lines="5" style="font-size:${bsPx(Math.min(hookPx(d.hook) + 16, 132))}px;line-height:.92;letter-spacing:-.05em">${keep(d.hook)}</h1></div>
       ${d.coverStat ? `<div class="sstrip"><span class="bs" data-max-lines="1">${esc(d.coverStat.value)}</span><span class="mono" data-max-lines="2">${esc(d.coverStat.label || "")}</span></div>` : ""}
       ${foot(d.footer || "", "Swipe →")}</div>`;
     if (off && i === 1) return `<div class="${cls(cbg === "blue" ? "band" : cbg === "ink" ? "" : cbg)}">${head(1, total)}
-      <div style="display:flex;flex-direction:column;gap:44px"><span class="kick mono" style="font-size:26px">${esc(d.coverKicker || "From our study")}</span>
+      <div style="display:flex;flex-direction:column;gap:44px">${window.KIT.audHTML(d, cbg === "paper" ? "dark" : "light", "audstat")}<span class="kick mono" style="font-size:26px">${esc(d.coverKicker || "From our study")}</span>
       ${d.coverGauge ? gaugeSvg(d.coverGauge) : ""}
       ${d.coverStat ? `<div style="display:flex;flex-direction:column;gap:40px"><span class="bs" data-max-lines="1" style="font-size:${big(d.coverStat.value, 230)}px;line-height:.85;letter-spacing:-.05em;white-space:nowrap">${esc(d.coverStat.value)}</span><span class="mono" data-max-lines="2" style="font-size:26px;letter-spacing:.12em;line-height:1.3;color:var(--soft)">${esc(d.coverStat.label || "")}</span></div>` : ""}
       <h1 class="bs" data-max-lines="5" style="font-size:${bsPx(d.coverStat || d.coverGauge ? Math.min(hookPx(d.hook), 84) : hookPx(d.hook))}px;line-height:.92;letter-spacing:-.05em">${keep(d.hook)}</h1>
@@ -500,6 +502,10 @@
     await waitImages(checks);
     // second pass so layout settles with real fonts
     await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+    if (window.KIT.audFit) window.KIT.audFit(900);
+    // a cover with the audience chip: the hook gives way a little so the chip never pushes it onto the phones
+    { const h2 = stage.querySelector(".hook2.hasaud:not(.low):not(.big)"), h1 = h2 && h2.querySelector("h1"); let px = 106;
+      while (h1 && px > 78 && h2.getBoundingClientRect().bottom > 660) { px -= 4; h1.style.fontSize = px + "px"; } }
     placeMarkers(fmt.marks ? fmt.marks(spec.data, params.slide, spec) : {}, checks, spec.markStyle);
     if (fmt.crops) placeCrops(fmt.crops(spec.data, params.slide, spec), spec.data, checks);
     runChecks(stage.querySelector(".slide"), fmt.needsLabel, checks);

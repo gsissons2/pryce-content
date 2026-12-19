@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-30-kinetic-own-guest",
+ "format": "scene-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-30T07:30:00+11:00",
+  "youtube": "2026-12-30T07:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "Motel and B&B owners: where does your Book button go? Tap it tonight.\nIf it opens Booking.com, you pay about 15% for a guest who was already on your site.\n\nComment DATES and I’ll check yours on a 2-minute recording.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "youtube": {
+   "title": "How to reduce OTA commission: check where your Book button goes",
+   "description": "Tap your own Book button tonight. If it opens Booking.com, you pay about 15% for a guest who was already on your website: $60 on a 2-night, $400 stay. Comment DATES for a free 2-minute recording of your homepage, or visit prycedigital.com/audit"
+  }
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "Don’t pay 15% for your own guest.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "If your Book button opens Booking.com, you pay.",
+   "score": 8
+  },
+  {
+   "text": "$60 gone, and the guest was already yours.",
+   "score": 7
+  },
+  {
+   "text": "This button costs B&Bs $60 a weekend.",
+   "score": 7
+  },
+  {
+   "text": "You don’t need to leave Booking.com. Stop feeding it.",
+   "score": 6
+  }
+ ],
+ "sources": [
+  "About 15% commission on a 2-night, $400 stay is $60."
+ ],
+ "data": {
+  "trialReel": true,
+  "scene": "kinetic",
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "big": "15%",
+    "text": "Don’t pay for your *own* guest.",
+    "vo": "[firm] Don't pay fifteen percent for your own guest."
+   },
+   {
+    "bg": "blue",
+    "tag": "Tonight",
+    "text": "Tap your *Book* button.",
+    "vo": "[brisk] Tap your website's Book button tonight."
+   },
+   {
+    "bg": "amber",
+    "text": "Opens Booking.com, you *pay*.",
+    "vo": "[dry] If it opens Booking.com, you pay."
+   },
+   {
+    "bg": "ink",
+    "big": "$60",
+    "text": "$400 weekend. $60 *gone*.",
+    "vo": "[flat] Four hundred dollar weekend. Sixty dollars, gone."
+   },
+   {
+    "text": "",
+    "vo": "[warm] Want yours checked? Comment DATES."
+   }
+  ],
+  "cta": {
+   "word": "DATES",
+   "kicker": "Where does your Book button go?",
+   "sub": "I’ll send a 2-minute recording of your homepage on a phone, and the first thing I’d fix."
+  }
+ },
+ "published": {}
+}

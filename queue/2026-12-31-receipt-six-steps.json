@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-31-receipt-six-steps",
+ "format": "scene-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-31T12:30:00+11:00",
+  "youtube": "2026-12-31T12:15:00+11:00",
+  "tiktok": "2026-12-31T12:45:00+11:00"
+ },
+ "captions": {
+  "instagram": "Motel owners: how many steps does your booking form have?\nEvery guest who quits and books on Booking.com instead costs about 15%: $41.70 on a 2-night, $278 stay.\n\nComment DATES and I’ll count your steps on a 2-minute recording.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "tiktok": "Motel owners: how many steps is your booking form? Every guest who quits it costs you about 15%. Comment DATES #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "youtube": {
+   "title": "Is Booking.com worth it for a small motel? One stay, itemised",
+   "description": "A guest quits a six-step booking form and books the same motel room on Booking.com. On a 2-night, $278 stay, about 15% commission is $41.70, so the motel keeps $236.30. Ten of those a month is $417. Comment DATES for a free 2-minute recording of your homepage, or visit prycedigital.com/audit"
+  }
+ },
+ "alt": [],
+ "variantOf": "2026-12-28-walk-motel-taps",
+ "hooks": [
+  {
+   "text": "Your 6-step booking form costs you $41.70.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Motel owners: step 2 of 6 is where they quit.",
+   "score": 7
+  },
+  {
+   "text": "$417 a month, lost at step 2.",
+   "score": 7
+  },
+  {
+   "text": "Your $278 stay, itemised.",
+   "score": 6
+  },
+  {
+   "text": "Six steps is five too many.",
+   "score": 5
+  }
+ ],
+ "sources": [
+  "About 15% commission on a 2-night, $278 stay is $41.70. Ten such stays: 10 x $41.70 = $417."
+ ],
+ "data": {
+  "trialReel": true,
+  "scene": "receipt",
+  "voice": {
+   "oneTake": true
+  },
+  "receipt": {
+   "title": "Booking statement",
+   "sub": "Queen room · Sat 9 to Mon 11 Jan"
+  },
+  "beats": [
+   {
+    "text": "Your 6-step form costs $41.70.",
+    "vo": "[dry] Your website's six-step booking form? It costs forty-one seventy.",
+    "lines": [
+     {
+      "l": "2 nights x $139",
+      "r": "$278.00"
+     }
+    ]
+   },
+   {
+    "text": "They quit at step 2.",
+    "vo": "[flat] They quit at step two. Booking.com took the booking.",
+    "lines": [
+     {
+      "l": "Commission 15%",
+      "r": "-$41.70",
+      "red": true
+     }
+    ]
+   },
+   {
+    "text": "You keep $236.30.",
+    "vo": "[dry] You keep two thirty-six.",
+    "lines": [
+     {
+      "rule": true
+     },
+     {
+      "l": "You keep",
+      "r": "$236.30",
+      "big": true
+     }
+    ]
+   },
+   {
+    "text": "10 a month: $417.",
+    "vo": "[serious] Ten a month? Four seventeen.",
+    "lines": [
+     {
+      "rule": true
+     },
+     {
+      "l": "x 10 a month",
+      "r": "-$417.00",
+      "red": true,
+      "big": true
+     }
+    ]
+   },
+   {
+    "text": "",
+    "vo": "[warm] Want it shorter? Comment DATES."
+   }
+  ],
+  "cta": {
+   "word": "DATES",
+   "kicker": "How many steps is yours?",
+   "sub": "I’ll send a 2-minute recording of your homepage on a phone, with the steps to book counted."
+  }
+ },
+ "published": {}
+}

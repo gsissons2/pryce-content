@@ -1,0 +1,202 @@
+{
+ "slug": "2026-12-19-instagram-DhHzcfrNRPF",
+ "url": "https://www.instagram.com/reel/DhHzcfrNRPF/",
+ "sourceUrl": "https://www.instagram.com/reels/DhHzcfrNRPF/",
+ "platform": "instagram",
+ "id": "DhHzcfrNRPF",
+ "kind": "reel",
+ "provider": "yt-dlp",
+ "note": "",
+ "fetchedAt": "2026-12-19T10:38:56Z",
+ "author": "chase.h.ai",
+ "authorName": "Chase AI",
+ "postedAt": "2026-12-19T07:35:42Z",
+ "caption": "Comment CONTENT and I’ll DM you how to get my full AI content workflow 👇\n\nHere’s how I make content for 600,000+ followers across YouTube, TikTok and Instagram.\n\nEvery morning, my AI agents find videos getting way more views than usual for the creators who posted them. They look for topics that keep showing up and send me a ranked list of ideas.\n\nI pick one. My script agent gives me three hooks and an outline. Then I hit record.\n\nMy team cuts that one recording five different ways and tests each edit as an Instagram Trial Reel. After 24 hours, my analytics agent picks the winner.\n\nThat’s the edit I share on my main feed. My agents also turn it into posts for X and LinkedIn.",
+ "counts": {
+  "likes": 16,
+  "comments": 35,
+  "views": null,
+  "shares": null,
+  "saves": null
+ },
+ "durationSecs": 66.5,
+ "pace": {
+  "seconds": 66.5,
+  "cuts": 4,
+  "cutsInFirst3s": 0,
+  "avgShotSecs": 13.29,
+  "longestShotSecs": 30.72,
+  "cutTimes": [
+   15.53,
+   19.13,
+   32.17,
+   35.73
+  ]
+ },
+ "transcript": {
+  "model": "faster-whisper small",
+  "language": "en",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 3.0,
+    "text": "This is the AI workflow that got me over 600,000 followers."
+   },
+   {
+    "start": 3.0,
+    "end": 7.2,
+    "text": "Every morning, my AI agent scans all of social media looking for outliers,"
+   },
+   {
+    "start": 7.2,
+    "end": 9.7,
+    "text": "videos that do well above a channel's average."
+   },
+   {
+    "start": 9.7,
+    "end": 12.2,
+    "text": "My strategy agent that looks at all the outlier topics"
+   },
+   {
+    "start": 12.2,
+    "end": 14.6,
+    "text": "and gives me a ranked list of what I should focus on."
+   },
+   {
+    "start": 14.6,
+    "end": 17.3,
+    "text": "Once I pick a topic, I then hand it over to my script agent."
+   },
+   {
+    "start": 17.3,
+    "end": 19.1,
+    "text": "It gives me three potential hooks"
+   },
+   {
+    "start": 19.1,
+    "end": 21.4,
+    "text": "alongside an outline of what the video should cover."
+   },
+   {
+    "start": 21.4,
+    "end": 23.0,
+    "text": "From there, I record my content."
+   },
+   {
+    "start": 23.0,
+    "end": 26.5,
+    "text": "And once I finish recording, I hand it to my cloud video editing agent."
+   },
+   {
+    "start": 26.5,
+    "end": 29.5,
+    "text": "It cuts out my mistakes, it adds graphics, it syncs the captions,"
+   },
+   {
+    "start": 29.5,
+    "end": 32.2,
+    "text": "and if it's short form, it doesn't just create one version."
+   },
+   {
+    "start": 32.2,
+    "end": 35.7,
+    "text": "It creates five versions of that video that eventually go to trial reels."
+   },
+   {
+    "start": 35.7,
+    "end": 37.7,
+    "text": "And that's all handled by my publishing agent."
+   },
+   {
+    "start": 37.7,
+    "end": 39.2,
+    "text": "It pushes all these to trial reels"
+   },
+   {
+    "start": 39.2,
+    "end": 41.5,
+    "text": "and does the captions as well as the many chat automations."
+   },
+   {
+    "start": 41.5,
+    "end": 44.3,
+    "text": "After 24 hours, my analytics agent comes in"
+   },
+   {
+    "start": 44.3,
+    "end": 46.9,
+    "text": "and takes a look at all five trial reels and determines a winner."
+   },
+   {
+    "start": 46.9,
+    "end": 48.9,
+    "text": "The winner gets pushed to the main feed"
+   },
+   {
+    "start": 48.9,
+    "end": 51.6,
+    "text": "and then gets distributed across all of social media."
+   },
+   {
+    "start": 51.6,
+    "end": 53.6,
+    "text": "Lastly, I use a cross posting skill"
+   },
+   {
+    "start": 53.6,
+    "end": 55.2,
+    "text": "which takes that short form content"
+   },
+   {
+    "start": 55.2,
+    "end": 58.6,
+    "text": "and turns it into written content for both X and LinkedIn."
+   },
+   {
+    "start": 58.6,
+    "end": 61.4,
+    "text": "All the results from that video get logged into a database"
+   },
+   {
+    "start": 61.4,
+    "end": 62.7,
+    "text": "so I can track everything."
+   },
+   {
+    "start": 62.7,
+    "end": 65.0,
+    "text": "Now, if you want to get your hands on this exact workflow,"
+   },
+   {
+    "start": 65.0,
+    "end": 66.3,
+    "text": "just check the description below."
+   }
+  ],
+  "note": ""
+ },
+ "sheets": [
+  {
+   "file": "first.jpg",
+   "label": "The frame at 0 s",
+   "url": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/links/2026-12-19-instagram-DhHzcfrNRPF/first.jpg?v=4dce616260"
+  },
+  {
+   "file": "hook.jpg",
+   "label": "The hook: first 5 s, one frame every 0.5 s",
+   "url": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/links/2026-12-19-instagram-DhHzcfrNRPF/hook.jpg?v=477b0fdefd"
+  },
+  {
+   "file": "sheet-1.jpg",
+   "label": "Whole video, one frame every 2.5 s (sheet 1 of 2)",
+   "url": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/links/2026-12-19-instagram-DhHzcfrNRPF/sheet-1.jpg?v=8fadf2449a"
+  },
+  {
+   "file": "sheet-2.jpg",
+   "label": "Whole video, one frame every 2.5 s (sheet 2 of 2)",
+   "url": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/links/2026-12-19-instagram-DhHzcfrNRPF/sheet-2.jpg?v=9ac590cb33"
+  }
+ ],
+ "issue": 90,
+ "issueUrl": "https://github.com/gsissons2/pryce-content/issues/90"
+}

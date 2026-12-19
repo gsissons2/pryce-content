@@ -19,12 +19,13 @@ concurrency:
   cancel-in-progress: false
 
 permissions:
-  contents: read
+  contents: write   # the 9am run commits data/goal-progress.json, the impressions goal's daily snapshot (publish/goal.py)
+  id-token: write   # the socials report signs in to prycedigital.com's visit numbers with it (publish/funnel.py)
 
 jobs:
   report:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - name: Is a report due?
         id: due
@@ -65,10 +66,44 @@ jobs:
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          # Optional. With it, Claude sorts the emails no rule knows (publish/inbox_triage.py).
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
-          pip install -q requests
+          pip install -q requests anthropic
           python -m publish.inbox_report --hours 4
           date > .inbox-report-sent
+
+      # Graham 19 Dec: a daily socials report (posts out, failures, what's queued, views and
+      # interactions) with the 9am inbox report, and with every manual run.
+      - name: Send the socials report (9am)
+        if: steps.due.outputs.slot != '' && steps.sent.outputs.cache-hit != 'true' && (endsWith(steps.due.outputs.slot, '-9') || startsWith(steps.due.outputs.slot, 'manual-'))
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FB_USER_TOKEN: ${{ secrets.FB_USER_TOKEN }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_MIRROR_INSTAGRAM: ${{ vars.FB_MIRROR_INSTAGRAM }}
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+        run: python -m publish.social_report
+
+      # The impressions goal (publish/goal.py): one snapshot a day, committed like the weekly calibration.
+      - name: Save the goal snapshot
+        if: steps.due.outputs.slot != '' && steps.sent.outputs.cache-hit != 'true' && (endsWith(steps.due.outputs.slot, '-9') || startsWith(steps.due.outputs.slot, 'manual-'))
+        continue-on-error: true
+        run: |
+          git add data/goal-progress.json 2>/dev/null || { echo "No goal snapshot."; exit 0; }
+          if git diff --cached --quiet; then echo "No change to the goal snapshot."; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Goal: daily impressions snapshot [skip ci]"
+          for i in 1 2 3; do
+            if git pull -q --rebase --autostash origin main && git push -q origin HEAD:main; then echo "Pushed."; exit 0; fi
+            sleep 5
+          done
+          echo "::warning::could not push the goal snapshot"
 
       - name: Remember it was sent
         if: steps.due.outputs.slot != '' && steps.sent.outputs.cache-hit != 'true'

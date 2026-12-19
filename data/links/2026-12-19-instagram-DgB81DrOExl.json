@@ -1,0 +1,87 @@
+{
+ "slug": "2026-12-19-instagram-DgB81DrOExl",
+ "url": "https://www.instagram.com/reel/DgB81DrOExl/",
+ "sourceUrl": "https://www.instagram.com/reel/DgB81DrOExl/",
+ "platform": "instagram",
+ "id": "DgB81DrOExl",
+ "kind": "reel",
+ "provider": "yt-dlp",
+ "note": "",
+ "fetchedAt": "2026-12-19T11:57:44Z",
+ "author": "robertmckeaveney",
+ "authorName": "Robert McKeaveney",
+ "postedAt": "2026-11-22T04:30:05Z",
+ "caption": "Good hook = adding layers to strengthen question🙏\n#brandowner #advice #contentcreation #hook #hooks",
+ "counts": {
+  "likes": 91137,
+  "comments": 570,
+  "views": null,
+  "shares": null,
+  "saves": null
+ },
+ "durationSecs": 20.3,
+ "pace": {
+  "seconds": 20.3,
+  "cuts": 0,
+  "cutsInFirst3s": 0,
+  "avgShotSecs": 20.29,
+  "longestShotSecs": 20.29,
+  "cutTimes": []
+ },
+ "transcript": {
+  "model": "faster-whisper small",
+  "language": "en",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 2.9,
+    "text": "How to make a good hook. This is the best way to make a good hook."
+   },
+   {
+    "start": 2.9,
+    "end": 5.9,
+    "text": "This is the best way to make a hook people never scroll past."
+   },
+   {
+    "start": 5.9,
+    "end": 9.4,
+    "text": "These are the three best ways to make a hook people never scroll past."
+   },
+   {
+    "start": 9.4,
+    "end": 14.2,
+    "text": "I tested 30 hooks and these are the three things that make a hook impossible to scroll past."
+   },
+   {
+    "start": 14.2,
+    "end": 17.8,
+    "text": "There's one thing you can do in the next two seconds to make better hooks."
+   },
+   {
+    "start": 17.8,
+    "end": 20.0,
+    "text": "And that's following the best marketer in the world."
+   }
+  ],
+  "note": ""
+ },
+ "sheets": [
+  {
+   "file": "first.jpg",
+   "label": "The frame at 0 s",
+   "url": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/links/2026-12-19-instagram-DgB81DrOExl/first.jpg?v=b38a6b7cca"
+  },
+  {
+   "file": "hook.jpg",
+   "label": "The hook: first 5 s, one frame every 0.5 s",
+   "url": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/links/2026-12-19-instagram-DgB81DrOExl/hook.jpg?v=c626ea8b9c"
+  },
+  {
+   "file": "sheet-1.jpg",
+   "label": "Whole video, one frame every 2.5 s (sheet 1 of 1)",
+   "url": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/links/2026-12-19-instagram-DgB81DrOExl/sheet-1.jpg?v=dd88993faf"
+  }
+ ],
+ "issue": 98,
+ "issueUrl": "https://github.com/gsissons2/pryce-content/issues/98"
+}

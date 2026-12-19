@@ -74,6 +74,13 @@ jobs:
           ref: main
           fetch-depth: 0
 
+      # keep ElevenLabs clips between runs (keyed by text + voice + settings in engine/voiceover.py),
+      # so a re-render of an unchanged line costs no credits (Graham, 17 Dec: stay on ElevenLabs, cut waste)
+      - uses: actions/cache@v4
+        with:
+          path: out/.vo-cache
+          key: vo-cache-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: vo-cache-
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -136,6 +143,9 @@ jobs:
           ZERNIO_TIKTOK_USERNAME: ${{ vars.ZERNIO_TIKTOK_USERNAME }}
           ZERNIO_YOUTUBE_USERNAME: ${{ vars.ZERNIO_YOUTUBE_USERNAME }}
           ZERNIO_TIKTOK_PRIVACY: ${{ vars.ZERNIO_TIKTOK_PRIVACY }}
+          # Graham 19 Dec: TikTok videos post publicly while he's away; photo posts stay inbox drafts
+          # (TikTok rejects public API photo posts). "true" = everything as drafts, "false" = everything public.
+          ZERNIO_TIKTOK_DRAFT: photos
         run: |
           args=(--summary "$RUNNER_TEMP/publish-summary.json")
           if [ "$DRY_RUN" = "true" ]; then args+=(--dry-run); else args+=(--media-dir _media); fi

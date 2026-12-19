@@ -7,7 +7,9 @@ Two commands, both run in GitHub Actions:
         their cover plus a link), then one message with Approve and Hold buttons.
 
     python -m publish.telegram poll
-        Reads button taps and messages sent to the bot since the last run. Approve merges the PR
+        Reads button taps and messages sent to the bot since the last run. A message from Graham
+        holding an Instagram, TikTok or YouTube link starts the Link reader workflow once per link
+        (publish/linkintake.py, docs/LINKS.md) instead of being saved as feedback. Approve merges the PR
         (merge = approval, exactly as before). Hold labels the PR "on-hold" so it waits for Approve.
         "/pending" lists open batches. Then auto-approves: a batch whose render checks passed at
         least AUTO_APPROVE_HOURS ago (default 24, "off" disables) and that isn't on hold is merged,
@@ -30,6 +32,8 @@ from pathlib import Path
 from typing import Any, Callable
 
 import requests
+
+from . import linkintake
 
 API = "https://api.telegram.org"
 GITHUB = "https://api.github.com"
@@ -149,6 +153,21 @@ class GitHub:
 
     def comment(self, n: int, body: str) -> None:
         self.s.post(f"{GITHUB}/repos/{self.repo}/issues/{n}/comments", json={"body": body}, timeout=30)
+
+    def link_keys(self) -> set[str]:
+        """Keys (tg-<message id>-<n>) of Link reader runs already started, read from the run titles."""
+        r = self.s.get(f"{GITHUB}/repos/{self.repo}/actions/workflows/{linkintake.WORKFLOW}/runs?per_page=100", timeout=30)
+        if r.status_code != 200:
+            return set()
+        return {w for run in r.json().get("workflow_runs", []) for w in str(run.get("display_title", "")).split()
+                if w.startswith("tg-")}
+
+    def dispatch_link(self, url: str, key: str, note: str = "") -> None:
+        ref = os.environ.get("LINK_REF") or "main"
+        r = self.s.post(f"{GITHUB}/repos/{self.repo}/actions/workflows/{linkintake.WORKFLOW}/dispatches", timeout=30,
+                        json={"ref": ref, "inputs": {"url": url, "note": note[:500], "source": key}})
+        if r.status_code >= 300:
+            raise TelegramError(f"GitHub didn't start the Link reader: HTTP {r.status_code}")
 
 
 # ---------------------------------------------------------------- notify
@@ -353,6 +372,10 @@ def handle(update: dict, bot: Bot, gh: GitHub, chat_id: str) -> None:
         text = raw.lower()
         if from_chat != chat_id:
             return
+        links = linkintake.find_links(raw or msg.get("caption") or "")
+        if links:
+            read_links(bot, gh, chat_id, msg, links)
+            return
         if raw and not raw.startswith("/"):
             save_feedback(bot, gh, chat_id, msg, raw)
             return
@@ -368,6 +391,36 @@ def handle(update: dict, bot: Bot, gh: GitHub, chat_id: str) -> None:
                     bot.call("sendMessage", {"chat_id": chat_id, "text": (
                         f"Batch #{p['number']} ({p['title']}) has no previews yet. They're probably still "
                         "rendering, so try /pending again in a few minutes.")})
+
+
+def read_links(bot: Bot, gh: GitHub, chat_id: str, msg: dict, links: list[str]) -> None:
+    """Start the Link reader once for each link in Graham's message. The key (Telegram message id plus
+    the link's position) is in each run's title, so a message read twice never starts a second run."""
+    text = msg.get("text") or msg.get("caption") or ""
+    note = text
+    for url in links:
+        note = note.replace(url, " ")
+    note = " ".join(note.split())
+    try:
+        seen = gh.link_keys()
+    except requests.RequestException:
+        seen = set()
+    started, failed = 0, ""
+    for k, url in enumerate(links):
+        key = f"tg-{msg.get('message_id', 0)}-{k}"
+        if key in seen:
+            continue
+        try:
+            gh.dispatch_link(url, key, note)
+            started += 1
+        except (TelegramError, requests.RequestException) as e:
+            failed = str(e) if isinstance(e, TelegramError) else type(e).__name__
+    if failed:
+        bot.call("sendMessage", {"chat_id": chat_id, "text": f"Couldn't start reading that link ({failed}). Send it again later."})
+    elif started:
+        bot.call("sendMessage", {"chat_id": chat_id, "text": (
+            "Reading it now. I'll say when it's saved (a few minutes)." if started == 1
+            else f"Reading {started} links now. I'll say when each is saved (a few minutes).")})
 
 
 def _post_id(msg: dict) -> str:

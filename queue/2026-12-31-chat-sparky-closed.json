@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-31-chat-sparky-closed",
+ "format": "scene-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-31T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Sparkies: if you take call-outs over the break, does your website say so?\nOne line on your first screen: “On call through January.”\n\nComment AUDIT and I’ll send you the link for a free homepage review.\n\n#electricalcontractor #tradiebusiness #smallbusinessowner #australianbusiness #webdesign"
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "Sparkies: you’re on call. Does your website say so?",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Power’s out on New Year’s Eve. Who do they text?",
+   "score": 7
+  },
+  {
+   "text": "Sparkies: ‘closed till the 11th’ just lost a job.",
+   "score": 7
+  },
+  {
+   "text": "One line on your homepage saves this job.",
+   "score": 6
+  },
+  {
+   "text": "Are you an electrician who works in January?",
+   "score": 5
+  }
+ ],
+ "data": {
+  "trialReel": true,
+  "scene": "chat",
+  "voice": {
+   "oneTake": true
+  },
+  "chat": {
+   "name": "Local Electrician",
+   "sub": "Text message"
+  },
+  "beats": [
+   {
+    "text": "On call? Your website doesn’t say.",
+    "vo": "[dry] Sparkies: you're on call. Your website doesn't say so.",
+    "msgs": [
+     {
+      "time": "Thu 31 Dec 4:12 pm"
+     },
+     {
+      "from": "me",
+      "text": "Hi, our power’s tripped and we’ve got 12 coming at 7. Are you working today?"
+     }
+    ]
+   },
+   {
+    "text": "They text the next sparky.",
+    "vo": "[sigh] No reply. They text the next sparky.",
+    "msgs": [
+     {
+      "seen": "Delivered"
+     },
+     {
+      "time": "4:31 pm"
+     },
+     {
+      "from": "me",
+      "text": "All good, found someone who’s open."
+     }
+    ]
+   },
+   {
+    "text": "‘Open all January.’ Too late.",
+    "vo": "[dry] Your reply: 'open all January.' Too late.",
+    "msgs": [
+     {
+      "time": "6:05 pm"
+     },
+     {
+      "from": "them",
+      "text": "Sorry, just saw this! Yes, we’re open all January."
+     }
+    ]
+   },
+   {
+    "text": "‘On call through January.’ Up top.",
+    "vo": "[upbeat] Put 'on call through January' up top."
+   },
+   {
+    "text": "",
+    "vo": "[warm] Check yours? Comment AUDIT."
+   }
+  ],
+  "cta": {
+   "word": "AUDIT",
+   "kicker": "Does your site say you’re on call?",
+   "sub": "I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first."
+  }
+ },
+ "published": {}
+}

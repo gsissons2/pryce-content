@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-25-quiet-hour-three-checks",
+ "format": "scene-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-25T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Owners: got a quiet hour tonight? Open your own website on your phone and try three things.\n\nFind a price. Tap your number. Book yourself. Merry Christmas. If one stumps you, comment AUDIT.\n\n#smallbusinessowner #accommodationmarketing #tourismbusiness #australianbusiness #webdesign"
+ },
+ "hooks": [
+  {
+   "text": "Owners: 1 quiet hour. 3 checks on your website.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Christmas night test: can you book your own room?",
+   "score": 7,
+   "runnerUp": true
+  },
+  {
+   "text": "This 3-check list finds what guests trip on.",
+   "score": 6
+  },
+  {
+   "text": "Your phone can check your website in 3 taps.",
+   "score": 6
+  },
+  {
+   "text": "Stop guessing. Open your own website tonight.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "scene": "lock",
+  "voice": {
+   "oneTake": true
+  },
+  "lock": {
+   "date": "Friday 25 December"
+  },
+  "beats": [
+   {
+    "time": "8:40",
+    "text": "A quiet hour. 3 checks.",
+    "vo": "[calm] Owners: your website. A quiet hour, three checks.",
+    "notes": [
+     {
+      "app": "Calendar",
+      "title": "Tonight, on the couch",
+      "body": "Open your own website on your phone. 3 checks.",
+      "ago": "now"
+     }
+    ]
+   },
+   {
+    "time": "8:41",
+    "text": "Find your price. Tap your number.",
+    "vo": "[soft] Find your price. Tap your number.",
+    "notes": [
+     {
+      "app": "Calendar",
+      "title": "Checks 1 and 2",
+      "body": "Is there a price? Does your number ring when you tap it?",
+      "ago": "now"
+     }
+    ]
+   },
+   {
+    "time": "8:43",
+    "text": "Then try to book yourself.",
+    "vo": "[soft] Then try to book yourself.",
+    "notes": [
+     {
+      "app": "Calendar",
+      "title": "Check 3",
+      "body": "Book your own room. Count the taps.",
+      "ago": "now"
+     }
+    ]
+   },
+   {
+    "time": "8:43",
+    "text": "",
+    "vo": "[warm] Stuck on one? Comment AUDIT. Merry Christmas."
+   }
+  ],
+  "cta": {
+   "word": "AUDIT",
+   "kicker": "Merry Christmas.",
+   "sub": "No rush. If one of the three stumps you, comment AUDIT and I’ll send the link for a free homepage review."
+  },
+  "trialReel": true
+ },
+ "published": {}
+}

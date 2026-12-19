@@ -1,0 +1,50 @@
+{
+ "id": "example-walk-thistlewick",
+ "format": "race-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {},
+ "captions": {
+  "instagram": "B&B owners: we counted the taps to book a typical B&B website.\n\nFive taps and still no booking. On the redesign, two taps and it's booked.\n\nHow many taps is yours? Comment DATES and I'll count them on a 2-minute recording.\n\n#bnbowner #accommodationmarketing #smallbusinessowner #webdesign #tourismbusiness",
+  "tiktok": "We counted the taps to book a typical B&B website. Five, and still no booking. How many is yours? Comment DATES #bnbowner #accommodationmarketing #webdesign",
+  "youtube": {
+   "title": "How to get more direct bookings: count the taps on your B&B website",
+   "description": "We tried to book a room on a typical B&B website on a phone and counted the taps: five, and still no booking. The same booking on the redesign takes two. Free homepage review: prycedigital.com/book"
+  }
+ },
+ "alt": [],
+ "data": {
+  "mode": "walk",
+  "business": "Thistlewick Homestead",
+  "before": {"screen": "screens/thistlewick-before.json"},
+  "after": {"screen": "screens/thistlewick-after.json"},
+  "clock": "21:10",
+  "labels": {"left": "The usual website", "right": "Our redesign"},
+  "done": {"left": "✕ Still not booked", "right": "✓ Booked direct"},
+  "voice": {"oneTake": true},
+  "beats": [
+   {"focus": "both", "text": "We counted every tap.",
+    "vo": "[curious] We tried to book a typical B&B website. And counted every tap."},
+   {"focus": "left-big", "text": "Name. Email. Phone.",
+    "vo": "[brisk] It opens a form. Name... email... phone... send.",
+    "left": [{"tap": "form", "at": 0.25},
+             {"type": ["Sarah Mills", "sarah.mills@gmail.com", "0491 570 156"], "into": "form", "at": 0.7, "cps": 22},
+             {"tap": "form", "at": 4.1}, {"sheet": true, "at": 4.35}]},
+   {"focus": "left-big", "text": "Five taps. No booking.",
+    "vo": "[dry] Five taps. No booking... just a reply in 24 to 48 hours.",
+    "left": [{"lost": true, "at": 0.5}]},
+   {"focus": "right-big", "text": "Two taps. Booked.",
+    "vo": "[upbeat] Same room on our redesign. Dates... book. Two taps. Booked.",
+    "right": [{"tap": "dates", "at": 0.7}, {"tap": "book", "at": 1.6}, {"sheet": true, "at": 1.85}]},
+   {"focus": "end", "text": "Comment DATES.",
+    "vo": "[warm] How many taps is your website? Comment DATES, and I'll count them."}
+  ],
+  "sheets": {
+   "left": {"kind": "web", "title": "Thank you for your enquiry", "sub": "We will check availability and reply within 24 to 48 hours.", "button": "OK"},
+   "right": {"kind": "booked", "title": "Booking confirmed", "sub": "Verandah Room · Fri 15 to Sun 17 Jan · $400, booked direct"}
+  },
+  "lost": {"title": "Still not booked", "sub": "5 taps · reply in 24 to 48 hours"},
+  "cta": {"word": "DATES", "kicker": "How many taps is yours?", "sub": "I’ll send a 2-minute recording of your homepage on a phone, with the taps counted."}
+ },
+ "published": {}
+}
