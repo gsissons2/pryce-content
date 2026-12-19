@@ -90,5 +90,12 @@
    "pill": "line"
   }
  },
- "published": {}
+ "published": {
+  "tiktok": {
+   "id": "6b25e34b40f5b9c4fc3378b9",
+   "url": null,
+   "at": "2026-12-19T01:52:45Z",
+   "platform_id": "v_inbox_url~v2.7720825909502330898"
+  }
+ }
 }
