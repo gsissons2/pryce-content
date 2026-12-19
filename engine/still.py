@@ -4,7 +4,8 @@
     python engine/still.py queue/<spec>.json --at 0 mid --out out/stills/
 
 Videos: one JPEG per time in --at (seconds, or "mid" for the middle, "end" for the last frame), timed
-from word counts as a --silent render is. Carousels: --at is the slide number (default 1).
+from word counts as a --silent render is. Carousels: --at is the slide number (default 1), or "all" for
+every slide (a list-carousel has a cover, one slide per group and a last slide).
 Writes out/stills/<id>-t<seconds>.jpg or <id>-slide-<n>.jpg and prints every layout error and warning.
 """
 import argparse, sys
@@ -33,7 +34,8 @@ def main():
             page.goto(render.KIT.as_uri())
             checks = []
             if carousel:
-                for n in [int(a) for a in (args.at or []) if a.isdigit() and int(a) >= 1] or [1]:
+                every = list(range(1, render.slide_count(spec) + 1)) if "all" in (args.at or []) else []
+                for n in every or [int(a) for a in (args.at or []) if a.isdigit() and int(a) >= 1] or [1]:
                     checks += page.evaluate("([s, p]) => window.boot(s, p)", [spec, {"slide": n}])
                     render.pose_phones(page, checks)
                     fn = out / f"{spec['id']}-slide-{n}.jpg"

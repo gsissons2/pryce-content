@@ -1,0 +1,315 @@
+{
+ "id": "example-list-motel-website",
+ "format": "list-carousel",
+ "design": 2,
+ "schedule": {},
+ "captions": {
+  "instagram": "Motel owners: 25 things to fix on your motel website. Save this and work through it with your phone in your hand.\n\nYour first screen: show a price, say what you are, use your own photo, one clear Book button, lose the slider.\n\nPrices and rooms: list every room type, say what the price covers, no PDF rate sheets, show your busy weeks, state the minimum stay.\n\nBooking: a Book button that books, keep their dates, cut the steps, show the total early, confirm it on the spot.\n\nThe rest is on the slides: the questions guests ask, then your phone number and Google.\n\nWant me to check yours? Comment AUDIT, or go to prycedigital.com/audit. Free, plain English, no obligation.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "tiktok": "Motel owners: 25 things to fix on your motel website. Save it and check yours tonight. Comment AUDIT or go to prycedigital.com/audit. #accommodationmarketing #smallbusinessowner #webdesign"
+ },
+ "alt": [
+  "Motel owners: 25 things to fix on your motel website. Small phones show example motel and holiday park websites.",
+  "Your first screen. 1, show a price: Put a nightly rate on the first screen, before any scrolling. 2, say what you are: Motel, town and one handy thing about you, in a single line. 3, use your own photo: A real room of yours beats any stock picture. 4, one clear book button: One big button, not three links that say different things. 5, lose the photo slider: People wait for it to load, then scroll straight past it.",
+  "Prices and rooms. 6, list every room type: A name, a photo and a from price for each one. 7, say what the price covers: Parking, wifi, breakfast. Say it right beside the rate. 8, no pdf rate sheets: Nobody opens a file on a phone. Put rates on the page. 9, show your busy weeks: School holidays and long weekends: say what is still free. 10, state the minimum stay: If a long weekend is three nights, say so up front.",
+  "Booking. 11, a book button that books: It should start the booking, not open a contact form. 12, keep their dates: Never make a guest type the same dates in twice. 13, cut the steps: Count the taps from homepage to booked. Then take some out. 14, show the total early: Nobody likes a price that only turns up at the last step. 15, confirm it on the spot: Say it is booked straight away, not that you will call back.",
+  "Questions guests ask. 16, answer the dog question: Dogs welcome or not. Say it where people look first. 17, say where they park: At the door? Room for a trailer or a boat? 18, be clear about steps: Guests who can’t do stairs need to know before they book. 19, give check-in times: And say what happens if they arrive late at night. 20, show how to cancel: Put it in plain words, right under the Book button.",
+  "Phone and Google. 21, a number you can tap: On a phone, tapping it should start the call. 22, link your address: One tap should open directions in their maps app. 23, match your google listing: Same name, phone number and hours as your Google profile. 24, test it on your phone: Use mobile data, not wifi. That is how guests see it. 25, keep the dates current: Last winter’s special on the homepage says nobody is home.",
+  "Want yours checked? Comment AUDIT and I’ll send you a link for a free homepage review. Or go straight to prycedigital.com/audit."
+ ],
+ "data": {
+  "audience": "Motel owners",
+  "hook": "25 things to fix on your motel website",
+  "footer": "Save this. Check yours tonight.",
+  "cover": {
+   "bg": "ink",
+   "screens": [
+    "wattlecreek-after",
+    "reedmoor-after",
+    "kelpwater-after",
+    "pennycress-after",
+    "gullhaven-after",
+    "tidewhistle-after",
+    "thistlewick-after",
+    "tanglefern-after",
+    "sallowmere-after"
+   ]
+  },
+  "groups": [
+   {
+    "title": "Your first screen",
+    "items": [
+     {
+      "name": "Show a price",
+      "why": "Put a nightly rate on the first screen, before any scrolling.",
+      "visual": {
+       "screen": "wattlecreek-after",
+       "focus": "booking",
+       "at": [
+        0.5,
+        0.62
+       ]
+      }
+     },
+     {
+      "name": "Say what you are",
+      "why": "Motel, town and one handy thing about you, in a single line.",
+      "visual": {
+       "screen": "wattlecreek-after",
+       "focus": "photo-header",
+       "at": [
+        0.5,
+        0.8
+       ]
+      }
+     },
+     {
+      "name": "Use your own photo",
+      "why": "A real room of yours beats any stock picture.",
+      "visual": {
+       "screen": "pennycress-after",
+       "focus": "photo-header",
+       "at": [
+        0.5,
+        0.45
+       ]
+      }
+     },
+     {
+      "name": "One clear Book button",
+      "why": "One big button, not three links that say different things.",
+      "visual": {
+       "screen": "reedmoor-after",
+       "focus": "booking",
+       "at": [
+        0.5,
+        0.9
+       ]
+      }
+     },
+     {
+      "name": "Lose the photo slider",
+      "why": "People wait for it to load, then scroll straight past it.",
+      "visual": {
+       "screen": "tanglefern-before",
+       "focus": "slider"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Prices and rooms",
+    "items": [
+     {
+      "name": "List every room type",
+      "why": "A name, a photo and a from price for each one.",
+      "visual": {
+       "screen": "wattlecreek-after",
+       "focus": "rooms"
+      }
+     },
+     {
+      "name": "Say what the price covers",
+      "why": "Parking, wifi, breakfast. Say it right beside the rate.",
+      "visual": {
+       "screen": "reedmoor-after",
+       "focus": "booking",
+       "at": [
+        0.5,
+        0.62
+       ]
+      }
+     },
+     {
+      "name": "No PDF rate sheets",
+      "why": "Nobody opens a file on a phone. Put rates on the page.",
+      "visual": {
+       "screen": "kelpwater-before",
+       "focus": "pdf"
+      }
+     },
+     {
+      "name": "Show your busy weeks",
+      "why": "School holidays and long weekends: say what is still free.",
+      "visual": {
+       "screen": "kelpwater-after",
+       "focus": "photo-header",
+       "at": [
+        0.5,
+        0.82
+       ]
+      }
+     },
+     {
+      "name": "State the minimum stay",
+      "why": "If a long weekend is three nights, say so up front.",
+      "visual": {
+       "screen": "gullhaven-after",
+       "focus": "peak"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Booking",
+    "items": [
+     {
+      "name": "A Book button that books",
+      "why": "It should start the booking, not open a contact form.",
+      "visual": {
+       "screen": "tidewhistle-after",
+       "focus": "booking",
+       "at": [
+        0.5,
+        0.78
+       ]
+      }
+     },
+     {
+      "name": "Keep their dates",
+      "why": "Never make a guest type the same dates in twice.",
+      "visual": {
+       "screen": "wattlecreek-after",
+       "focus": "booking",
+       "at": [
+        0.5,
+        0.12
+       ]
+      }
+     },
+     {
+      "name": "Cut the steps",
+      "why": "Count the taps from homepage to booked. Then take some out.",
+      "visual": {
+       "screen": "wattlecreek-before",
+       "focus": "steps"
+      }
+     },
+     {
+      "name": "Show the total early",
+      "why": "Nobody likes a price that only turns up at the last step.",
+      "visual": {
+       "screen": "gullhaven-after",
+       "focus": "booking",
+       "at": [
+        0.5,
+        0.6
+       ]
+      }
+     },
+     {
+      "name": "Confirm it on the spot",
+      "why": "Say it is booked straight away, not that you will call back.",
+      "visual": {
+       "screen": "kelpwater-after",
+       "focus": "booking",
+       "at": [
+        0.5,
+        0.95
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "title": "Questions guests ask",
+    "items": [
+     {
+      "name": "Answer the dog question",
+      "why": "Dogs welcome or not. Say it where people look first.",
+      "visual": {
+       "screen": "tidewhistle-after",
+       "focus": "photo-header",
+       "at": [
+        0.5,
+        0.8
+       ]
+      }
+     },
+     {
+      "name": "Say where they park",
+      "why": "At the door? Room for a trailer or a boat?",
+      "visual": {
+       "screen": "reedmoor-after",
+       "focus": "boat"
+      }
+     },
+     {
+      "name": "Be clear about steps",
+      "why": "Guests who can’t do stairs need to know before they book.",
+      "visual": {
+       "screen": "pennycress-after",
+       "focus": "access"
+      }
+     },
+     {
+      "name": "Give check-in times",
+      "why": "And say what happens if they arrive late at night.",
+      "visual": {
+       "icon": "clock"
+      }
+     },
+     {
+      "name": "Show how to cancel",
+      "why": "Put it in plain words, right under the Book button.",
+      "visual": {
+       "screen": "tanglefern-after",
+       "focus": "booking",
+       "at": [
+        0.5,
+        0.95
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "title": "Phone and Google",
+    "items": [
+     {
+      "name": "A number you can tap",
+      "why": "On a phone, tapping it should start the call.",
+      "visual": {
+       "icon": "phone"
+      }
+     },
+     {
+      "name": "Link your address",
+      "why": "One tap should open directions in their maps app.",
+      "visual": {
+       "icon": "pin"
+      }
+     },
+     {
+      "name": "Match your Google listing",
+      "why": "Same name, phone number and hours as your Google profile.",
+      "visual": {
+       "icon": "search"
+      }
+     },
+     {
+      "name": "Test it on your phone",
+      "why": "Use mobile data, not wifi. That is how guests see it.",
+      "visual": {
+       "icon": "bolt"
+      }
+     },
+     {
+      "name": "Keep the dates current",
+      "why": "Last winter’s special on the homepage says nobody is home.",
+      "visual": {
+       "icon": "calendar"
+      }
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "kicker": "Want yours checked?",
+   "headline": "Comment AUDIT.",
+   "sub": "I’ll send you a link for a free homepage review. Plain English, no obligation.",
+   "label": "Or go straight to",
+   "url": "prycedigital.com/audit"
+  }
+ },
+ "published": {}
+}

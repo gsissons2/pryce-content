@@ -43,6 +43,7 @@ Merging a spec into `main` is the approval. The publisher only ever posts specs 
 |---|---|---|
 | `redesign-carousel` | `slide-01.jpg` to `slide-05.jpg`, or to `slide-06.jpg` with `"design": 2` (1080×1350), `carousel.pdf` | instagram, tiktok (photo post), linkedin (PDF) |
 | `stat-carousel` | `slide-NN.jpg` (1080×1350), `carousel.pdf` | instagram, tiktok, linkedin |
+| `list-carousel` | `slide-NN.jpg` (1080×1350, a cover, one slide per group, a last slide: 10 at most), `carousel.pdf` | instagram, facebook, tiktok, linkedin |
 | `redesign-video` | `video.mp4` (1080×1920, H.264, AAC silent track), `cover.jpg` | instagram (Reel), tiktok, youtube (Short), linkedin |
 | `stat-video` | `video.mp4`, `cover.jpg` | instagram, tiktok, youtube, linkedin |
 | `story-video` | `video.mp4` (with voice), `cover.jpg` | instagram (Reel), facebook, tiktok, youtube (Short) |
@@ -79,6 +80,29 @@ Phone screens live in `screens/*.json` and are built from the block kit in `engi
 ## `stat-carousel` and `stat-video` data
 
 See `docs/FORMATS.md`. Every number on a stat post must appear in `sources`.
+
+## `list-carousel` data
+
+A numbered list: "25 things to fix on your motel website". Full field list in `docs/FORMATS.md` ("list-carousel"), rules for the words in `docs/WRITER.md` ("List posts"). Examples: `queue/examples/list-motel-website.json`, `queue/examples/list-tradie-website.json`.
+
+```json
+"data": {
+  "audience": "Motel owners",
+  "hook": "25 things to fix on your motel website",
+  "footer": "Save this. Check yours tonight.",
+  "cover": { "bg": "ink", "screens": ["wattlecreek-after", "reedmoor-after", "kelpwater-after", "pennycress-after"] },
+  "groups": [
+    { "title": "Your first screen", "items": [
+      { "name": "Show a price", "why": "Put a nightly rate on the first screen, before any scrolling.",
+        "visual": { "screen": "wattlecreek-after", "focus": "booking", "at": [0.5, 0.62] } },
+      { "name": "A number you can tap", "why": "On a phone, tapping it should start the call.", "visual": { "icon": "phone" } }
+    ] }
+  ],
+  "cta": { "headline": "Comment AUDIT.", "url": "prycedigital.com/audit" }
+}
+```
+
+`hook` starts with the count and the count equals the items shown. 3 to 6 items a group, 8 groups at most. Screens are named without folder or `.json`; `focus` is a block id in that screen. `cta` can be left out.
 
 ## `race-video` data
 
