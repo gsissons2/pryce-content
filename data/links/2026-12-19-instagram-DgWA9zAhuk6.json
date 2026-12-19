@@ -1,0 +1,189 @@
+{
+ "slug": "2026-12-19-instagram-DgWA9zAhuk6",
+ "url": "https://www.instagram.com/reel/DgWA9zAhuk6/",
+ "sourceUrl": "https://www.instagram.com/reel/DgWA9zAhuk6/",
+ "platform": "instagram",
+ "id": "DgWA9zAhuk6",
+ "kind": "reel",
+ "provider": "yt-dlp",
+ "note": "",
+ "fetchedAt": "2026-12-19T21:42:45Z",
+ "author": "borja.obeso",
+ "authorName": "Borja Obeso",
+ "postedAt": "2026-11-29T23:31:27Z",
+ "caption": "Why is AI so bad at writing content, despite all the YouTube videos and viral hooks you've fed it?\n\nBecause all Claude takes from those videos is the steps. Bold claim, numbered list, CTA. It copies the steps and misses the thinking behind them.\n\nThe fix is to stop giving Claude steps and teach it how to think. This is called the story loop. People don't skip boring videos. They skip finished ones. So you keep one question open from the first second to the last:\n\n1. The stakes: someone to root for, something at risk, a clock.\n2. The big question: one clear question in the first seconds.\n3. The head fake: set up A, snap to B.\n4. The re-hook: open a new loop as one closes.\n\nI put all of it in one skill. Paste any script and Claude flags where people might skip, then rewrites those lines. Use it while you script, or ask Claude to audit the videos you already posted.\n\nComment SKILL and I'll send you the story loop skill, the guide to set it up, and the Pozy plugin.\n\n#claudeai #storytelling #contentcreation #scriptwriting",
+ "counts": {
+  "likes": 856,
+  "comments": 2860,
+  "views": null,
+  "shares": null,
+  "saves": null
+ },
+ "durationSecs": 41.0,
+ "pace": {
+  "seconds": 41.0,
+  "cuts": 1,
+  "cutsInFirst3s": 0,
+  "avgShotSecs": 20.5,
+  "longestShotSecs": 33.7,
+  "cutTimes": [
+   33.7
+  ]
+ },
+ "transcript": {
+  "model": "faster-whisper small",
+  "language": "en",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 2.2,
+    "text": "Why is AI so bad at writing content?"
+   },
+   {
+    "start": 2.2,
+    "end": 3.7,
+    "text": "Despite all of the YouTube videos"
+   },
+   {
+    "start": 3.7,
+    "end": 5.1,
+    "text": "and viral hooks that you've fed it,"
+   },
+   {
+    "start": 5.1,
+    "end": 7.6,
+    "text": "because all Claude takes from those videos is the steps."
+   },
+   {
+    "start": 7.6,
+    "end": 8.8,
+    "text": "Step one, bold claim."
+   },
+   {
+    "start": 8.8,
+    "end": 10.2,
+    "text": "Step two, numbered list."
+   },
+   {
+    "start": 10.2,
+    "end": 11.4,
+    "text": "Step three, CTA."
+   },
+   {
+    "start": 11.4,
+    "end": 14.0,
+    "text": "It copies the steps and misses the thinking behind them."
+   },
+   {
+    "start": 14.0,
+    "end": 16.1,
+    "text": "The fix is to stop giving Claude steps"
+   },
+   {
+    "start": 16.1,
+    "end": 17.4,
+    "text": "and teach it how to think."
+   },
+   {
+    "start": 17.4,
+    "end": 18.8,
+    "text": "This is called the story loop."
+   },
+   {
+    "start": 18.8,
+    "end": 20.4,
+    "text": "People don't skip boring videos."
+   },
+   {
+    "start": 20.4,
+    "end": 21.6,
+    "text": "They skip finished ones."
+   },
+   {
+    "start": 21.6,
+    "end": 22.8,
+    "text": "So you keep one question open"
+   },
+   {
+    "start": 22.8,
+    "end": 24.3,
+    "text": "from the first second to the last."
+   },
+   {
+    "start": 24.3,
+    "end": 26.3,
+    "text": "The stakes, the big question, the head fake,"
+   },
+   {
+    "start": 26.3,
+    "end": 27.2,
+    "text": "and the re-hook."
+   },
+   {
+    "start": 27.2,
+    "end": 28.6,
+    "text": "I put all of it in one skill."
+   },
+   {
+    "start": 28.6,
+    "end": 30.3,
+    "text": "Paste any script and Claude shows you"
+   },
+   {
+    "start": 30.3,
+    "end": 31.2,
+    "text": "where people will skip."
+   },
+   {
+    "start": 31.2,
+    "end": 32.6,
+    "text": "Then re-writes those lines."
+   },
+   {
+    "start": 32.6,
+    "end": 33.6,
+    "text": "Use it while you script"
+   },
+   {
+    "start": 33.6,
+    "end": 36.1,
+    "text": "or ask Claude to audit the videos you already posted."
+   },
+   {
+    "start": 36.1,
+    "end": 38.3,
+    "text": "Comment skill and I'll send you the story loop skill."
+   },
+   {
+    "start": 38.3,
+    "end": 40.5,
+    "text": "The guide to set it up and the posi plugin."
+   }
+  ],
+  "note": ""
+ },
+ "sheets": [
+  {
+   "file": "first.jpg",
+   "label": "The frame at 0 s",
+   "url": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/links/2026-12-19-instagram-DgWA9zAhuk6/first.jpg?v=b74529d3f2"
+  },
+  {
+   "file": "hook.jpg",
+   "label": "The hook: first 5 s, one frame every 0.5 s",
+   "url": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/links/2026-12-19-instagram-DgWA9zAhuk6/hook.jpg?v=459dad4c5a"
+  },
+  {
+   "file": "sheet-1.jpg",
+   "label": "Whole video, one frame every 2.5 s (sheet 1 of 2)",
+   "url": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/links/2026-12-19-instagram-DgWA9zAhuk6/sheet-1.jpg?v=9f91392ef9"
+  },
+  {
+   "file": "sheet-2.jpg",
+   "label": "Whole video, one frame every 2.5 s (sheet 2 of 2)",
+   "url": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/links/2026-12-19-instagram-DgWA9zAhuk6/sheet-2.jpg?v=8890c69ec5"
+  }
+ ],
+ "issue": 120,
+ "issueUrl": "https://github.com/gsissons2/pryce-content/issues/120"
+}
