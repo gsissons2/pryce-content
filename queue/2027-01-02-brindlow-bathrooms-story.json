@@ -1,0 +1,88 @@
+{
+ "id": "2027-01-02-brindlow-bathrooms-story",
+ "format": "story-video",
+ "design": 2,
+ "schedule": {
+  "instagram": "2027-01-02T12:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Bathroom renovators: read your homepage the way a customer does. Is there a single bathroom you built on it?\n\n#tradiebusiness #smallbusinessowner #webdesign #australianbusiness #plumbingbusiness"
+ },
+ "alt": [],
+ "data": {
+  "business": "Brindlow Bathrooms",
+  "before": {
+   "screen": "screens/brindlow-before.json"
+  },
+  "after": {
+   "screen": "screens/brindlow-after.json"
+  },
+  "cta": "bio",
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Read your website like a customer.",
+    "vo": "[playful] Renovators: let’s read your website like a customer."
+   },
+   {
+    "show": "before",
+    "focus": [
+     "stock-hero",
+     "ig"
+    ],
+    "tags": [
+     "Photo: stock, not your job",
+     "Real jobs: still loading"
+    ],
+    "tagPos": [
+     "above",
+     null
+    ],
+    "text": "Stock photo. Real jobs? Still loading.",
+    "vo": "[deadpan] ‘Quality workmanship’, over a stock photo. Real jobs? Still loading."
+   },
+   {
+    "show": "after",
+    "focus": "headline",
+    "text": "A bathroom you finished.",
+    "vo": "[upbeat] Ours opens on a bathroom you finished."
+   },
+   {
+    "show": "after",
+    "focus": "quote",
+    "tap": "quote",
+    "text": "Two photos. Quote’s started.",
+    "vo": "[pleased] Two photos, quote’s started."
+   },
+   {
+    "show": "end",
+    "text": "Want yours read out?",
+    "vo": "[warm] Want yours read out? Link in bio."
+   }
+  ],
+  "closeup": {
+   "before": "stock-hero",
+   "after": "hero-copy"
+  },
+  "strikeText": "This version loses the job.",
+  "cover": {
+   "bg": "ink",
+   "text": "Renovators: whose tap is on your homepage?"
+  },
+  "transition": "swipe",
+  "payoff": {
+   "kind": "sent",
+   "title": "Photos sent",
+   "sub": "Brindlow Bathrooms will reply with a price range."
+  },
+  "look": {
+   "before": "Read aloud",
+   "after": "Our redesign",
+   "bar": "none",
+   "barText": "Before / after",
+   "pill": "line"
+  }
+ },
+ "published": {},
+ "instagramGrid": false
+}
