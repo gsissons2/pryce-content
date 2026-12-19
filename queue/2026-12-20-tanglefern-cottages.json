@@ -1,6 +1,7 @@
 {
  "id": "2026-12-20-tanglefern-cottages",
  "format": "redesign-carousel",
+ "funnel": "top",
  "design": 2,
  "markStyle": "rings",
  "schedule": {
@@ -8,28 +9,29 @@
   "tiktok": "2026-12-20T19:30:00+11:00"
  },
  "captions": {
-  "instagram": "Cottage owners: stop opening your website with “Welcome to”.\n\nA guest gives a homepage a few seconds to answer three things: what is it, where is it, how much. A typical holiday cottage homepage spends them on “Welcome to”, a photo slider and a paragraph that starts “Nestled in the heart of”. No price, no dates. So they go back to Booking.com, where all three are in the first line of the listing. On a 2-night, $520 stay, about 15% commission is $78.\n\nThe redesign opens with the answer: three rainforest cottages, each for two, in Beech Forest, from $260 a night. Then dates and a button to book.\n\nWhat does your first line say? Comment AUDIT and I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English.\n\n#accommodationmarketing #tourismbusiness #bnbowner #smallbusinessowner #webdesign",
-  "tiktok": "Cottage owners: stop opening your website with “Welcome to”. Guests want what, where and how much. Comment AUDIT for a free homepage review. #accommodationmarketing #tourismbusiness #webdesign"
+  "instagram": "Stop opening your cottage website with “Welcome to”.\n\nA guest gives a homepage a few seconds to answer three things: what is it, where is it, how much. A typical holiday cottage homepage spends them on “Welcome to”, a photo slider and a paragraph that starts “Nestled in the heart of”. No price, no dates. So they go back to Booking.com, where all three are in the first line of the listing. On a 2-night, $520 stay, Booking.com keeps about 15%, which is $78.\n\nThe redesign opens with the answer: three rainforest cottages, each for two, in Beech Forest, from $260 a night. Then dates and a button to book.\n\nSave this and read the first line of your own website tonight. Follow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #bnbowner #smallbusinessowner #webdesign",
+  "tiktok": "Cottage owners: stop opening your website with “Welcome to”. Guests want to know what it is, where it is and how much. Read your own first line tonight. Follow for one website fix a day. #accommodationmarketing #tourismbusiness #webdesign"
  },
  "alt": [
-  "Website redesign, for holiday cottage owners. Drop the ‘Welcome to’. In big type, with a phone showing the usual cottage homepage peeking in.",
+  "Website redesign, for holiday cottage owners. Don’t open your website with ‘Welcome to’. Guests want what it is, where it is and the price. In big type, with a phone showing the usual cottage homepage peeking in.",
   "Up close: the usual homepage’s first words, ‘Welcome to Tanglefern, luxury cottage accommodation’, next to the redesign’s first words, ‘Three rainforest cottages, each for two. From $260 a night.’",
   "The usual homepage with its problems ringed: ‘Welcome to’ as the first line, a five-photo slider, and an About Us paragraph that begins ‘Nestled in the heart of’.",
   "The redesign: what it is, where and how much in the first screen (three rainforest cottages for two, Beech Forest, from $260 a night), then the dates and price (Fern Cottage, Fri 5 to Sun 7 Feb, $520) and one button to book.",
-  "First screen, a few seconds. What do guests learn? Your site now, ‘Welcome to’ and a photo slider: nothing. Booking.com, what, where and the price in the listing: all three. Your site redesigned, cottages for two, Beech Forest, from $260: all three. About 15% commission on a 2-night, $520 stay is $78.",
-  "What does your first line say? Comment AUDIT and I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English."
+  "The first screen a guest sees. Is there a price? Your site now, ‘Welcome to’ and a photo slider: no. Booking.com, what, where and the price in the listing: yes. Your site redesigned, cottages for two, Beech Forest, from $260: yes. About 15% commission on a 2-night, $520 stay is $78.",
+  "What does your first line say? Save this. Check your own website tonight. Read the first line of your homepage. Does it say what, where and the price? Follow for one website fix a day."
  ],
  "data": {
+  "audience": "Cottage owners",
   "business": "Tanglefern Cottages",
   "post": "26",
   "banner": false,
   "bannerSub": "For holiday cottage owners",
   "footLabel": "Website redesign",
-  "hook": "Cottage owners: drop the ‘Welcome to’.",
-  "hookSub": "Guests want what, where and how much. This homepage says hello.",
+  "hook": "Don’t open your website with ‘Welcome to’.",
+  "hookSub": "Guests want what it is, where it is and the price. This homepage’s ‘Welcome to’ says none of that.",
   "before": {
    "screen": "screens/tanglefern-before.json",
-   "title": "Hello. And?",
+   "title": "It says hello. Then what?",
    "stat": "First line: “Welcome to”",
    "items": [
     {
@@ -98,7 +100,7 @@
   "closeup": {
    "before": 0,
    "after": 0,
-   "title": "Hello, or an answer?",
+   "title": "Say the price, not hello.",
    "beforeTitle": "Says hello.",
    "afterTitle": "Says what, where, price."
   },
@@ -108,34 +110,34 @@
    "mark": "welcome"
   },
   "money": {
-   "kicker": "First screen, a few seconds",
-   "title": "What do guests learn?",
+   "kicker": "The first screen a guest sees",
+   "title": "Is there a price?",
    "rows": [
     {
      "label": "Your site, now",
      "note": "“Welcome to” and a photo slider",
-     "value": "Nothing"
+     "value": "No"
     },
     {
      "label": "Booking.com",
      "note": "What, where and the price in the listing",
-     "value": "All 3"
+     "value": "Yes"
     },
     {
      "label": "Your site, redesigned",
      "note": "Cottages for two, Beech Forest, from $260",
-     "value": "All 3",
+     "value": "Yes",
      "good": true
     }
    ],
-   "foot": "About 15% commission on a 2-night, $520 stay is $78."
+   "foot": "Booking.com keeps about 15%: $78 of a 2-night, $520 stay."
   },
   "cta": {
    "dm": true,
    "rec": false,
    "kicker": "What does your first line say?",
-   "headline": "Comment AUDIT.",
-   "sub": "I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English."
+   "headline": "Save this. Check your own website tonight.",
+   "sub": "Read the first line of your homepage. Does it say what, where and the price? Follow for one website fix a day."
   }
  },
  "published": {}

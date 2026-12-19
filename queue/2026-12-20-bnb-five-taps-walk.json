@@ -1,6 +1,7 @@
 {
  "id": "2026-12-20-bnb-five-taps-walk",
  "format": "race-video",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -9,34 +10,34 @@
   "tiktok": "2026-12-20T12:45:00+11:00"
  },
  "captions": {
-  "instagram": "B&B owners: how many taps does your website take before a guest has a booking?\n\nSchool holidays have started and guests are booking January tonight. Comment DATES and I’ll count the taps on yours.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
-  "tiktok": "B&B owners: 5 taps on a typical website and still no booking. 2 on the redesign. How many is yours? Comment DATES #bnbowner #accommodationmarketing #webdesign",
+  "instagram": "How many times does a guest have to tap on your website before they have a booking?\n\nOn a typical B&B website it takes 5 taps just to send an enquiry form, and the reply can take two days. On the rebuilt one, 2 taps book the room. Open your own website on your phone tonight and count the taps it takes to book.\n\nSave this so you remember. Follow for one website fix a day.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "tiktok": "B&B owners: on a typical B&B website a guest taps 5 times and still has no booking. On the rebuilt one, 2 taps book the room. Count the taps on yours tonight. Follow for one website fix a day. #bnbowner #accommodationmarketing #webdesign",
   "youtube": {
-   "title": "How to get more direct bookings: count your B&B’s taps",
-   "description": "B&B owners: we tried to book a typical B&B website on a phone and counted the taps. Five, and still no booking, just a reply in 24 to 48 hours. On the redesign it takes two. A $400 weekend that goes to Booking.com instead costs about $60 in commission (around 15%). One step for tonight: count the taps on your own site. Comment DATES for a free 2-minute recording, or visit prycedigital.com/audit"
+   "title": "B&B owners: count the taps it takes to book on your website",
+   "description": "B&B owners: we tried to book a room on a typical B&B website on a phone and counted the taps. Five taps, and still no booking, just a promise of a reply in 24 to 48 hours. On the rebuilt website, two taps book the room. When the guest gives up and books on Booking.com instead, Booking.com keeps about 15%: $60 of a $400 weekend. One step for tonight: open your own website on your phone and count the taps it takes to book. Save this, and follow for one website fix a day."
   }
  },
  "hooks": [
   {
-   "text": "B&B owners: 5 taps on your website. No booking.",
+   "text": "5 taps and guests can’t book.",
    "score": 9,
    "picked": true
   },
   {
-   "text": "B&B owners: $60 of your $400 weekend is gone.",
+   "text": "Booking.com keeps $60 of a $400 weekend when guests can’t book on your website.",
    "score": 8,
    "runnerUp": true
   },
   {
-   "text": "Your B&B’s website can book in 2 taps.",
+   "text": "Count the taps it takes to book a room on your website.",
+   "score": 8
+  },
+  {
+   "text": "Two taps can book a room on a B&B’s website.",
    "score": 7
   },
   {
-   "text": "This button books your room in 2 taps.",
-   "score": 7
-  },
-  {
-   "text": "Stop making guests fill in a form to book.",
+   "text": "Stop making guests fill in a form to book a room.",
    "score": 6
   }
  ],
@@ -46,6 +47,7 @@
   "The sum: 2 nights at $200 is $400; 15% of $400 is $60 (a typical rate, not a claim about a real B&B)"
  ],
  "data": {
+  "audience": "B&B owners",
   "mode": "walk",
   "business": "Thistlewick Homestead",
   "before": {
@@ -56,8 +58,8 @@
   },
   "clock": "20:45",
   "labels": {
-   "left": "The usual website",
-   "right": "Our redesign"
+   "left": "A typical B&B website",
+   "right": "The same B&B, rebuilt"
   },
   "done": {
    "left": "✕ Gone to Booking.com",
@@ -69,8 +71,8 @@
   "beats": [
    {
     "focus": "both",
-    "text": "5 taps. No booking.",
-    "vo": "[curious] B&B owners: your website. Five taps. No booking.",
+    "text": "5 taps and guests can’t book.",
+    "vo": "[curious] B&B owners: count the taps. On this typical website, it's five taps and guests can't book.",
     "left": [
      {
       "tap": "form",
@@ -80,8 +82,8 @@
    },
    {
     "focus": "left-big",
-    "text": "Name, email, phone. Send.",
-    "vo": "[brisk] It wants a name... an email... a phone... then send.",
+    "text": "It asks for name, email, phone.",
+    "vo": "[brisk] It asks for a name... an email... a phone number.",
     "left": [
      {
       "type": [
@@ -105,8 +107,8 @@
    },
    {
     "focus": "left-big",
-    "text": "Five taps. Reply in two days.",
-    "vo": "[dry] Five taps. A reply in two days.",
+    "text": "The reply can take two days.",
+    "vo": "[dry] Then the reply can take two days.",
     "left": [
      {
       "lost": true,
@@ -116,8 +118,8 @@
    },
    {
     "focus": "right-big",
-    "text": "Two taps. Booked.",
-    "vo": "[upbeat] Our redesign: dates... book. Two taps. Booked.",
+    "text": "2 taps book the room.",
+    "vo": "[upbeat] On the rebuilt website, two taps book the room.",
     "right": [
      {
       "tap": "dates",
@@ -134,9 +136,9 @@
     ]
    },
    {
-    "focus": "end",
-    "text": "Comment DATES.",
-    "vo": "[warm] How many is yours? Comment DATES."
+    "focus": "right-big",
+    "text": "Count the taps on yours tonight.",
+    "vo": "[warm] Save this, and count the taps on yours tonight."
    }
   ],
   "sheets": {
@@ -154,12 +156,7 @@
   },
   "lost": {
    "title": "Booked on Booking.com",
-   "sub": "$400 stay · $60 commission"
-  },
-  "cta": {
-   "word": "DATES",
-   "kicker": "How many taps is yours?",
-   "sub": "I’ll send a 2-minute recording of your homepage on a phone, with the taps counted."
+   "sub": "$400 stay · Booking.com keeps $60"
   },
   "trialReel": true
  },

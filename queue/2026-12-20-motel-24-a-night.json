@@ -1,36 +1,37 @@
 {
  "id": "2026-12-20-motel-24-a-night",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
   "instagram": "2026-12-20T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Motel owners: when you Google your own motel, who comes up first, you or Booking.com?\n\nAt about 15%, $24 of a $160 room goes with it. Comment AUDIT for a free homepage review.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
+  "instagram": "Booking.com keeps about 15% of every room it books for your motel.\n\nOn a $160 room that is $24. When the same guest books on your own website, you keep that $24. Comment AUDIT for a free check of your website. I’ll send you the link, and it tells you what to fix first, in plain English.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
  },
  "hooks": [
   {
-   "text": "Motel owners: $24 of every $160 room. Gone.",
+   "text": "Booking.com keeps $24 of every $160 room.",
    "score": 9,
    "picked": true
   },
   {
-   "text": "Motels: $136 lands. Your room was $160.",
+   "text": "You get $136 for a $160 room booked on Booking.com.",
    "score": 8,
    "runnerUp": true
   },
   {
-   "text": "Your website can keep the whole $160.",
+   "text": "When guests book on your own website, you keep the whole $160.",
    "score": 7
   },
   {
-   "text": "Google your own motel. Who’s on top?",
+   "text": "Search Google for your own motel. Who comes up first?",
    "score": 7
   },
   {
-   "text": "Stop sending your own guests to Booking.com.",
-   "score": 6
+   "text": "Stop paying 15% for guests who already found your motel.",
+   "score": 7
   }
  ],
  "alt": [],
@@ -40,6 +41,11 @@
   "Card fees apply to direct bookings and are not included"
  ],
  "data": {
+  "audience": "Motel owners",
+  "phone": {
+   "screen": "reedmoor-before",
+   "side": "right"
+  },
   "scene": "kinetic",
   "voice": {
    "oneTake": true
@@ -48,30 +54,36 @@
    {
     "big": "$24",
     "bg": "ink",
-    "text": "of every $160 room. *Gone.*",
-    "vo": "[flat] Motel owners: your website. Twenty-four dollars of every one sixty room. Gone."
+    "text": "Booking.com keeps *$24*.",
+    "vo": "[flat] Motel owners: is your website sending guests to Booking.com? On every one-sixty room, Booking.com keeps twenty-four dollars.",
+    "tag": "On every $160 room"
    },
    {
     "big": "15%",
     "bg": "amber",
-    "text": "goes to *Booking.com*.",
-    "vo": "[dry] About fifteen percent goes to Booking.com."
+    "text": "Booking.com charges you a *15%* fee.",
+    "vo": "[dry] That is because Booking.com charges you a fifteen percent fee on each booking.",
+    "tag": "Booked on Booking.com, not on your website"
    },
    {
     "bg": "blue",
-    "tag": "Do this tonight",
-    "text": "Google your *own* motel.",
-    "vo": "[brisk] Tonight: Google your own motel. Who's on top?"
+    "tag": "Booked on your own website",
+    "text": "You keep the *$24*.",
+    "phone": {
+     "screen": "reedmoor-after",
+     "focus": "booking"
+    },
+    "vo": "[brisk] Booked on your own website, you keep the twenty-four dollars."
    },
    {
     "text": "",
-    "vo": "[warm] Not you? Comment AUDIT."
+    "vo": "[warm] Comment AUDIT for a free check of your website."
    }
   ],
   "cta": {
    "word": "AUDIT",
-   "kicker": "Who’s on top: you, or them?",
-   "sub": "I’ll send the link for a free homepage review: your site on a phone, and what to fix first."
+   "kicker": "For a free check of your website:",
+   "sub": "Comment AUDIT and I’ll send you the link. It says what to fix first, in plain English."
   },
   "trialReel": true
  },

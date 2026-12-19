@@ -1,6 +1,7 @@
 {
  "id": "2026-12-25-coppervane-electrical-story",
  "format": "story-video",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -9,15 +10,16 @@
   "youtube": "2026-12-25T18:00:00+11:00"
  },
  "captions": {
-  "instagram": "Electricians: power’s out, someone has your homepage open. How many taps to your number?\n\n#electricalcontractor #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
-  "tiktok": "Electricians: power’s out and your homepage is open. How many taps to your number? #electricalcontractor #tradiebusiness #smallbusinessowner",
+  "instagram": "The power’s out and someone has your website open on their phone. Where is your phone number?\n\nOn a typical electrician’s website it’s at the very bottom of the page. Put a call button at the top. Save this and check your own website on your phone tonight. Follow for one website fix a day.\n\n#electricalcontractor #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "tiktok": "Electricians: the power’s out and your website is open on their phone. Where is your phone number? Check yours tonight. Follow for one website fix a day. #electricalcontractor #tradiebusiness #smallbusinessowner",
   "youtube": {
-   "title": "Electricians: one website change that gets more calls",
-   "description": "A typical electrician’s homepage with the phone number in the footer, rebuilt with a big call button at the top. Free homepage review: prycedigital.com/book"
+   "title": "Electricians: where is the phone number on your website?",
+   "description": "A typical electrician’s website has the phone number at the very bottom of the page. The rebuilt website has a big call button at the top. One step for tonight: open your own website on your phone and see how far you scroll before you find your number. Save this, and follow for one website fix a day."
   }
  },
  "alt": [],
  "data": {
+  "audience": "Electricians",
   "business": "Coppervane Electrical",
   "before": {
    "screen": "screens/coppervane-before.json"
@@ -25,31 +27,37 @@
   "after": {
    "screen": "screens/coppervane-after.json"
   },
-  "cta": "bio",
+  "cta": {
+   "kicker": "Try it tonight",
+   "headline": "Save this.",
+   "sub": "Check your own website tonight.",
+   "label": "Check your own website tonight",
+   "url": "Save this"
+  },
   "beats": [
    {
     "show": "hook",
-    "text": "One change. More calls.",
-    "vo": "[direct] Electricians: one change to your website. More calls."
+    "text": "Where is your phone number?",
+    "vo": "[direct] Electricians: on your website, where is your phone number?"
    },
    {
     "show": "before",
     "focus": "header",
-    "tags": "Phone number: in the footer",
-    "text": "Your number’s in the footer.",
-    "vo": "[dry] Your number’s down in the footer."
+    "tags": "Phone number: at the very bottom",
+    "text": "It’s at the very bottom.",
+    "vo": "[dry] On this website, it's at the very bottom of the page."
    },
    {
     "show": "after",
     "focus": "call",
     "tap": "call",
-    "text": "Under their thumb.",
-    "vo": "[upbeat] Put it under their thumb."
+    "text": "Put a call button up top.",
+    "vo": "[upbeat] Put a call button up top, where a customer can press it."
    },
    {
     "show": "end",
-    "text": "Power out? They call you.",
-    "vo": "[warm] Power out? They call you. Link in bio."
+    "text": "Power out? One press calls you.",
+    "vo": "[warm] Power out? One press calls you. Save this."
    }
   ],
   "closeup": {
@@ -58,7 +66,7 @@
   },
   "cover": {
    "bg": "amber",
-   "text": "Electricians: one change to your website. More calls."
+   "text": "Where is the phone number on your website?"
   },
   "transition": "swipe",
   "payoff": {
@@ -67,11 +75,12 @@
    "sub": "calling…"
   },
   "look": {
-   "before": "Before",
-   "after": "After",
+   "before": "A typical electrician’s website",
+   "after": "The same website, rebuilt",
    "bar": "none",
    "barText": "Before / after",
-   "pill": "line"
+   "pill": "line",
+   "hookTag": "Your website"
   }
  },
  "published": {}

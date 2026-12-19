@@ -1,6 +1,7 @@
 {
  "id": "2026-12-22-burst-pipe-three-days-race",
  "format": "race-video",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -9,31 +10,31 @@
   "tiktok": "2026-12-22T12:45:00+11:00"
  },
  "captions": {
-  "instagram": "Plumbers: a pipe bursts three days before Christmas. Does your website start a call, or take a message?\n\nComment PIPE and I’ll record your homepage on a phone.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
-  "tiktok": "Plumbers: same burst pipe, two websites. One starts a call. One says 2 to 3 business days. Which is yours? Comment PIPE #plumbingbusiness #tradiebusiness #webdesign",
+  "instagram": "A pipe bursts three days before Christmas. Can the customer ring you from your website with one press?\n\nOr does it ask them to fill in a quote form and wait? Open your own website on your phone tonight and try to ring yourself from it.\n\nSave this so you remember. Follow for one website fix a day.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "tiktok": "Plumbers: same burst pipe, two websites. One rings the plumber with one press. The other has a quote form that promises a reply in 2 to 3 business days. Try ringing yourself from your own website tonight. Follow for one website fix a day. #plumbingbusiness #tradiebusiness #webdesign",
   "youtube": {
-   "title": "How to get more leads as a plumber: the burst pipe test",
-   "description": "Same burst pipe, two typical plumbers’ websites on a phone. One starts the call in one tap. One has a seven-box quote form and a reply in 2 to 3 business days. One step for tonight: time how long it takes to ring yourself from your own homepage. Comment PIPE for a free 2-minute recording, or visit prycedigital.com/audit"
+   "title": "Plumbers: can a burst-pipe customer ring you from your website?",
+   "description": "Same burst pipe, two typical plumbers’ websites on a phone. One rings the plumber with one press. The other has a seven-box quote form and promises a reply in 2 to 3 business days. One step for tonight: open your own website on your phone and time how long it takes to ring yourself from it. Save this, and follow for one website fix a day."
   }
  },
  "hooks": [
   {
-   "text": "Plumbers: burst pipe. Your website says 3 business days.",
-   "score": 8,
+   "text": "Quote forms lose burst pipe jobs.",
+   "score": 9,
    "picked": true
   },
   {
-   "text": "Plumbers: a reply after Christmas won’t stop a leak.",
-   "score": 7,
+   "text": "This website’s quote form takes 3 business days to reply. The pipe burst today.",
+   "score": 8,
    "runnerUp": true
   },
   {
-   "text": "Plumbers: your homepage can start the call itself.",
+   "text": "One press on your website can ring you.",
    "score": 7
   },
   {
-   "text": "Same burst pipe, two plumber websites, one phone call.",
-   "score": 6
+   "text": "A burst pipe can’t wait for a reply after Christmas.",
+   "score": 7
   },
   {
    "text": "Stop sending emergencies to a quote form.",
@@ -42,6 +43,7 @@
  ],
  "alt": [],
  "data": {
+  "audience": "Plumbers",
   "business": "Southgate Plumbing",
   "before": {
    "screen": "screens/southgate-before.json"
@@ -52,8 +54,8 @@
   "clock": "19:40",
   "clockSec": 3,
   "labels": {
-   "left": "Quote form",
-   "right": "Call button"
+   "left": "Website with a quote form",
+   "right": "Website with a call button"
   },
   "done": {
    "left": "✕ Rang another plumber",
@@ -65,29 +67,19 @@
   "beats": [
    {
     "focus": "both",
-    "text": "Burst pipe. Three business days?",
-    "vo": "[urgent] Plumbers: burst pipe. Your website says up to three business days.",
+    "text": "Quote forms lose burst pipe jobs.",
+    "vo": "[urgent] Plumbers: website quote forms lose burst pipe jobs. Watch two websites.",
     "left": [
      {
       "tap": "quote-form",
       "at": 0.6
      }
-    ],
-    "right": [
-     {
-      "tap": "call",
-      "at": 1.5
-     },
-     {
-      "sheet": true,
-      "at": 1.75
-     }
     ]
    },
    {
-    "focus": "left",
-    "text": "Still typing their email.",
-    "vo": "[brisk] This one: still typing their email.",
+    "focus": "left-big",
+    "text": "The reply takes 3 business days.",
+    "vo": "[brisk] This customer fills in the form. The reply takes three business days.",
     "left": [
      {
       "type": [
@@ -98,29 +90,43 @@
       "into": "quote-form",
       "at": 0.05,
       "cps": 22
+     },
+     {
+      "sheet": true,
+      "at": 3.3
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "So they ring another plumber.",
+    "vo": "[dry] So they ring another plumber.",
+    "left": [
+     {
+      "lost": true,
+      "at": 0.5
      }
     ]
    },
    {
     "focus": "right-big",
-    "text": "One tap. You’re talking.",
-    "vo": "[upbeat] Our redesign: one tap. You're talking."
-   },
-   {
-    "focus": "left-big",
-    "text": "Three days? That’s after Christmas.",
-    "vo": "[dry] Three business days? That's after Christmas.",
-    "left": [
+    "text": "One press rings the plumber.",
+    "vo": "[upbeat] On the other website, one press rings the plumber.",
+    "right": [
      {
-      "lost": true,
-      "at": 0.6
+      "tap": "call",
+      "at": 0.5
+     },
+     {
+      "sheet": true,
+      "at": 0.8
      }
     ]
    },
    {
-    "focus": "end",
-    "text": "Comment PIPE.",
-    "vo": "[warm] Which one's yours? Comment PIPE."
+    "focus": "right-big",
+    "text": "Ring yourself from your website tonight.",
+    "vo": "[warm] Save this, and ring yourself from your website tonight."
    }
   ],
   "sheets": {
@@ -139,11 +145,6 @@
   "lost": {
    "title": "Rang another plumber",
    "sub": "Tue 22 Dec · reply due after Christmas"
-  },
-  "cta": {
-   "word": "PIPE",
-   "kicker": "Which one is yours?",
-   "sub": "Tonight: time how long it takes to ring yourself from your own homepage. Or I’ll record it for you."
   },
   "trialReel": true
  },

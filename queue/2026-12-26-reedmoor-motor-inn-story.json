@@ -1,6 +1,7 @@
 {
  "id": "2026-12-26-reedmoor-motor-inn-story",
  "format": "story-video",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -9,15 +10,16 @@
   "youtube": "2026-12-26T18:00:00+11:00"
  },
  "captions": {
-  "instagram": "Motel owners: read your homepage like the guest towing a boat. Does it say where the trailer goes?\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
-  "tiktok": "Motel owners: read your homepage like the guest towing a boat. Does it say where the trailer goes? #accommodationmarketing #tourismbusiness #webdesign",
+  "instagram": "Read your motel’s website the way a guest towing a boat would. Does it say where the trailer goes?\n\n‘Ample parking’ doesn’t tell them a boat trailer fits, so they don’t book. No boats near you? The same goes for caravans, trailers and work utes. Save this and check what your own website says tonight. Follow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "tiktok": "Motel owners: read your website the way a guest towing a boat would. Does it say where the trailer goes? Check yours tonight. Follow for one website fix a day. #accommodationmarketing #tourismbusiness #webdesign",
   "youtube": {
-   "title": "Motel owners: ‘ample parking’ won’t book the guest with a boat",
-   "description": "A typical motel homepage that says ‘ample parking’, rebuilt to say boat and trailer parking on site and book the room with a trailer bay. Free homepage review: prycedigital.com/book"
+   "title": "Motel owners: does your website say a boat trailer fits?",
+   "description": "A typical motel website only says ‘ample parking’, so a guest towing a boat can’t tell if the trailer fits. The rebuilt website says boat and trailer parking on site, and books the room with a trailer spot. One step for tonight: read what your own website says about parking. Save this, and follow for one website fix a day."
   }
  },
  "alt": [],
  "data": {
+  "audience": "Motel owners",
   "business": "Reedmoor Motor Inn",
   "before": {
    "screen": "screens/reedmoor-before.json"
@@ -25,43 +27,49 @@
   "after": {
    "screen": "screens/reedmoor-after.json"
   },
-  "cta": "bio",
+  "cta": {
+   "kicker": "Try it tonight",
+   "headline": "Save this.",
+   "sub": "Check your own website tonight.",
+   "label": "Check your own website tonight",
+   "url": "Save this"
+  },
   "beats": [
    {
     "show": "hook",
-    "text": "Your motel’s website. Towing a boat.",
-    "vo": "[playful] Read your motel’s website like a guest towing a boat."
+    "text": "Does your website mention boat parking?",
+    "vo": "[playful] Motel owners: does your website mention boat parking?"
    },
    {
     "show": "before",
     "focus": "list",
-    "tags": "‘Ample parking’",
-    "text": "‘Ample parking.’ For a 6-metre boat?",
-    "vo": "[deadpan] ‘Ample parking.’ For a six-metre boat?"
+    "tags": "It only says ‘ample parking’",
+    "text": "It only says ‘ample parking’.",
+    "vo": "[deadpan] It only says ‘ample parking’. For a six-metre boat?"
    },
    {
     "show": "before",
     "focus": "book",
-    "text": "No idea. No booking.",
-    "vo": "[dry] No idea. No booking."
+    "text": "They can’t tell, so they leave.",
+    "vo": "[dry] They can't tell, so they leave."
    },
    {
     "show": "after",
     "focus": "boat",
-    "text": "Trailer parking, on site.",
-    "vo": "[upbeat] Ours says trailer parking, on site."
+    "text": "The rebuilt website says trailer parking.",
+    "vo": "[upbeat] The rebuilt website says trailer parking, on site."
    },
    {
     "show": "after",
     "focus": "booking",
     "tap": "book",
-    "text": "Room and bay, booked.",
-    "vo": "[pleased] Room and bay, booked."
+    "text": "They book the room and parking.",
+    "vo": "[pleased] So they book the room and the trailer parking."
    },
    {
     "show": "end",
-    "text": "Which guest does yours forget?",
-    "vo": "[warm] Which guest does yours forget? Link in bio."
+    "text": "Does yours say what fits?",
+    "vo": "[warm] Does yours say what fits? Save this."
    }
   ],
   "closeup": {
@@ -70,7 +78,7 @@
   },
   "cover": {
    "bg": "ink",
-   "text": "Motel owners: ‘ample parking’ won’t book the boat crowd."
+   "text": "Does your website say a boat trailer fits?"
   },
   "transition": "swipe",
   "payoff": {
@@ -79,11 +87,12 @@
    "sub": "Queen room + trailer bay · Fri 8 to Mon 11 Jan · $495, booked direct"
   },
   "look": {
-   "before": "Read aloud",
-   "after": "Our redesign",
+   "before": "A typical motel website",
+   "after": "The same motel, rebuilt",
    "bar": "none",
    "barText": "Before / after",
-   "pill": "line"
+   "pill": "line",
+   "hookTag": "Your website"
   }
  },
  "published": {}

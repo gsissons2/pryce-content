@@ -180,13 +180,14 @@ def test_pack_race_story_and_carousels_say_where_the_pictures_are():
     w = clarity.shown(walk)
     assert w[0] == "MOTEL OWNERS:" and "[a tap counter above each phone]" in w
     story = clarity.shown(load("2026-12-26-reedmoor-motor-inn-story.json"))
-    assert story[0] == "[phone showing reedmoor-before website, later reedmoor-after website]"
+    assert "[phone showing reedmoor-before website, later reedmoor-after website]" in story[:2]  # after the reader label, if set
     car = load("2026-12-27-gullhaven-apartments.json")
     car["data"]["audience"] = "Apartment owners"
     c = clarity.shown(car)
     assert c[:2] == ["Slide 1:", "APARTMENT OWNERS:"] and c.count("Slide 6:") == 1 and any("gullhaven-before website" in t for t in c)
     stat = load("2026-12-22-how-to-load-faster.json")
     stat["data"]["audience"] = "Tradies"
+    stat["data"]["coverKicker"] = "How to, in plain English"  # the queued spec's kicker is reworded now; this line checks the order
     st = clarity.shown(stat)
     assert st[:3] == ["Slide 1:", "TRADIES:", "HOW TO, IN PLAIN ENGLISH"]
 

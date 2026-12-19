@@ -1,32 +1,33 @@
 {
  "id": "2026-12-27-plumber-13-seconds",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
   "instagram": "2026-12-27T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Plumbers: have you ever timed your own website on mobile data?\n\nTwo real plumber homepages, same test: 4.2 seconds and 13. Comment SPEED and I’ll time yours.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign"
+  "instagram": "Have you timed how long your own website takes to open on a phone?\n\nWe timed two real plumbers’ websites the same way. One opened in 4.2 seconds, the other took 13. Comment SPEED and I’ll send you a free 2-minute video of your own website opening on a phone.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign"
  },
  "variantOf": "2026-12-21-plumbers-six-seconds",
  "hooks": [
   {
-   "text": "Plumbers: one real website took 13 seconds. Time yours.",
+   "text": "One real plumber’s website took 13 seconds to open.",
    "score": 8,
    "picked": true
   },
   {
-   "text": "Two plumber homepages. 4.2 seconds against 13.",
+   "text": "Two plumbers’ websites: one opened in 4.2 seconds, one took 13.",
    "score": 7,
    "runnerUp": true
   },
   {
-   "text": "Wifi off. Open your site. Count the seconds.",
+   "text": "Turn your wifi off, open your website and count the seconds.",
    "score": 7
   },
   {
-   "text": "Your website can show up in 4 seconds.",
+   "text": "Your website can open in 4 seconds.",
    "score": 6
   },
   {
@@ -39,40 +40,48 @@
   "Two real plumber homepages, names hidden, one Google Lighthouse mobile lab run each on 9 Dec 2026 (assets/proof/plumber-a/result.json, assets/proof/plumber-b/result.json): main content shown at 4.2 seconds and 13.0 seconds"
  ],
  "data": {
+  "audience": "Plumbers",
+  "phone": {
+   "screen": "southgate-before",
+   "side": "right"
+  },
   "scene": "kinetic",
   "voice": {
    "oneTake": true
   },
   "beats": [
    {
-    "big": "13 s",
-    "tag": "Real homepage · name hidden",
+    "big": "13 sec",
+    "tag": "A real plumber’s website, name hidden",
     "bg": "ink",
-    "text": "One real website. Time *yours.*",
-    "vo": "[firm] Plumbers: one real website took thirteen seconds. Time yours."
+    "text": "It took 13 *seconds* to open.",
+    "vo": "[firm] Plumbers: how long does your website take to open? For one real plumber's website, it took thirteen seconds."
    },
    {
-    "big": "4.2 s",
-    "tag": "Another one · same test",
+    "big": "4.2 sec",
+    "tag": "Another plumber’s website, timed the same way",
     "bg": "amber",
-    "text": "Three times *faster*.",
-    "vo": "[dry] Another took four point two. Three times faster."
+    "text": "That is 3 times *faster*.",
+    "phone": {
+     "screen": "southgate-after"
+    },
+    "vo": "[dry] Another plumber's website opened in four point two seconds. That is three times faster."
    },
    {
     "bg": "blue",
     "tag": "Do this tonight",
-    "text": "Wifi *off*. Open your site.",
-    "vo": "[brisk] Tonight: wifi off. Open your site. Count."
+    "text": "Turn wifi *off*. Open your website.",
+    "vo": "[brisk] Tonight, turn wifi off, open your website and count."
    },
    {
     "text": "",
-    "vo": "[warm] Or I'll time it. Comment SPEED."
+    "vo": "[warm] Or comment SPEED and I'll time yours for you, free."
    }
   ],
   "cta": {
    "word": "SPEED",
-   "kicker": "How many seconds is yours?",
-   "sub": "I’ll send your homepage’s time on Google’s test, and the first thing I’d fix."
+   "kicker": "To have your website timed, free:",
+   "sub": "Comment SPEED and I’ll send you a free 2-minute video of your website opening on a phone, and the first thing I’d fix."
   },
   "trialReel": true
  },

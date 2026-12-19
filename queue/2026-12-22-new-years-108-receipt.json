@@ -1,6 +1,7 @@
 {
  "id": "2026-12-22-new-years-108-receipt",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -8,33 +9,33 @@
   "youtube": "2026-12-22T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Cottage owners: what does New Year’s Eve cost you when the guest books on Booking.com?\n\n3 nights at $240 is $720. At 15% that’s $108. Comment AUDIT for a free homepage review.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #bnbowner #smallbusinessowner",
+  "instagram": "What does a New Year’s booking pay you when the guest books on Booking.com instead of on your own website?\n\n3 nights at $240 is $720. Booking.com keeps about 15%, which is $108, and you bank $612. When the guest books on your own website, you keep the $108. Comment AUDIT for a free check of your website. I’ll send you the link, and it tells you what to fix first, in plain English.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #bnbowner #smallbusinessowner",
   "youtube": {
-   "title": "Is Booking.com worth it? A New Year’s Eve booking, itemised",
-   "description": "Cottage owners: 3 nights over New Year’s at $240 is $720. At around 15% commission, $108 goes to Booking.com and you bank $612. Booked on your own site, the $108 stays (less card fees). Free homepage review: comment AUDIT, or visit prycedigital.com/audit"
+   "title": "Cottage owners: what Booking.com keeps of a New Year’s booking",
+   "description": "Cottage owners: 3 nights over New Year’s at $240 is $720. Booking.com keeps about 15%, which is $108, and you bank $612. When the guest books on your own website, you keep the $108 (less card fees). Comment AUDIT for a free check of your website, or visit prycedigital.com/audit"
   }
  },
  "hooks": [
   {
-   "text": "Cottage owners: New Year’s Eve, itemised. $108 missing.",
+   "text": "Booking.com kept $108 of this New Year’s booking.",
    "score": 9,
    "picked": true
   },
   {
-   "text": "3 nights of New Year’s. $612 lands, not $720.",
+   "text": "You bank $612 of a $720 New Year’s booking.",
    "score": 8,
    "runnerUp": true
   },
   {
-   "text": "Your website can keep all $720 of New Year’s.",
+   "text": "When guests book on your own website, you keep all $720.",
    "score": 7
   },
   {
-   "text": "One Book button decides where $108 goes.",
+   "text": "One Book button decides who keeps $108.",
    "score": 7
   },
   {
-   "text": "Stop tipping Booking.com $108 for New Year’s.",
+   "text": "Stop paying Booking.com $108 for New Year’s.",
    "score": 7
   }
  ],
@@ -45,6 +46,11 @@
   "Card fees apply to direct bookings and are not included"
  ],
  "data": {
+  "audience": "Cottage owners",
+  "phone": {
+   "screen": "tanglefern-before",
+   "side": "right"
+  },
   "scene": "receipt",
   "voice": {
    "oneTake": true
@@ -55,23 +61,26 @@
   },
   "beats": [
    {
-    "text": "New Year’s Eve. $108 missing.",
-    "vo": "[dry] Cottage owners: your website. New Year's Eve. One hundred and eight missing.",
+    "text": "Booking.com kept $108 here.",
+    "vo": "[dry] Cottage owners: is your website losing New Year's bookings? Booking.com kept a hundred and eight dollars here.",
     "lines": [
+     {
+      "head": "BOOKED ON BOOKING.COM"
+     },
      {
       "l": "3 nights x $240",
       "r": "$720.00"
      },
      {
-      "l": "Commission 15%",
+      "l": "Booking.com fee, 15%",
       "r": "-$108.00",
       "red": true
      }
     ]
    },
    {
-    "text": "Booking.com kept it.",
-    "vo": "[flat] Booking.com kept it.",
+    "text": "You bank $612, not $720.",
+    "vo": "[flat] You bank six hundred and twelve dollars, not seven hundred and twenty.",
     "lines": [
      {
       "rule": true
@@ -84,14 +93,18 @@
     ]
    },
    {
-    "text": "Your own site keeps it.",
-    "vo": "[upbeat] A booking on your own site keeps it.",
+    "text": "On your website, you keep $108.",
+    "phone": {
+     "screen": "tanglefern-after",
+     "focus": "booking"
+    },
+    "vo": "[upbeat] Booked on your own website, you keep the hundred and eight dollars.",
     "lines": [
      {
       "rule": true
      },
      {
-      "l": "On your site",
+      "l": "Booked on your website",
       "r": "+$108.00",
       "big": true
      }
@@ -99,13 +112,13 @@
    },
    {
     "text": "",
-    "vo": "[warm] Want the leak found? Comment AUDIT."
+    "vo": "[warm] Comment AUDIT for a free check of your website."
    }
   ],
   "cta": {
    "word": "AUDIT",
-   "kicker": "Where does yours leak?",
-   "sub": "I’ll send the link for a free homepage review: your site on a phone, and what to fix first."
+   "kicker": "For a free check of your website:",
+   "sub": "Comment AUDIT and I’ll send you the link. It says what to fix first, in plain English."
   },
   "trialReel": true
  },

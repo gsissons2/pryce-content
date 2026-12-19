@@ -1,35 +1,36 @@
 {
  "id": "2026-12-22-park-how-much-chat",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
   "instagram": "2026-12-22T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Park owners: can a guest find your nightly price without texting you?\n\n26 of the 33 Gippsland park homepages I opened showed no price. Comment DATES and I’ll record yours.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
+  "instagram": "Can a guest find your nightly price on your website without having to text you?\n\nWe opened 33 independent Gippsland caravan park websites. 26 showed no price on the first page. Comment AUDIT for a free check of your website. I’ll send you the link, and it tells you what to fix first, in plain English.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
  },
  "hooks": [
   {
-   "text": "Park owners: 26 of 33 websites show no price.",
+   "text": "26 of 33 park websites showed no price.",
    "score": 8,
    "picked": true
   },
   {
-   "text": "Park owners: guests keep asking ‘how much?’ Why?",
+   "text": "Guests keep texting you ‘how much?’ Your website won’t say.",
    "score": 7,
    "runnerUp": true
   },
   {
-   "text": "Your homepage can answer ‘how much?’ in 1 line.",
+   "text": "One line on your website can answer ‘how much?’",
    "score": 7
   },
   {
-   "text": "‘How much is a site?’ Your website won’t say.",
+   "text": "‘How much is a site?’ Your website doesn’t say.",
    "score": 7
   },
   {
-   "text": "Stop making guests text you for the price.",
+   "text": "Stop making guests text you to ask the price.",
    "score": 7
   }
  ],
@@ -38,6 +39,7 @@
   "Pryce Digital check of independent Gippsland accommodation homepages listed on the regional tourism board’s site, each opened once on 9 Dec 2026, chains left out (assets/proof/scan-gippsland/result.json): 26 of 33 cabin and caravan park homepages showed no price (n_parks, parks_no_price)"
  ],
  "data": {
+  "audience": "Caravan park owners",
   "scene": "chat",
   "business": "Kelpwater Caravan Park",
   "voice": {
@@ -45,19 +47,19 @@
   },
   "chat": {
    "name": "Kelpwater Caravan Park",
-   "sub": "Booking enquiry"
+   "sub": "Text from a guest"
   },
   "beats": [
    {
-    "text": "26 of 33 parks. No price.",
-    "vo": "[dry] Park owners: your website. Twenty-six of thirty-three parks. No price.",
+    "text": "26 of 33 park websites showed no price.",
+    "vo": "[dry] Park owners: does your website show a price? Twenty-six of thirty-three park websites we checked showed no price.",
     "msgs": [
      {
       "time": "Tue 8:47 pm"
      },
      {
       "from": "me",
-      "text": "Hi, how much is a powered site from 27 Dec to 2 Jan? Couldn’t find a price on your website."
+      "text": "Hi, how much is a powered site from 27 Dec to 2 Jan? I couldn’t find a price on your website."
      },
      {
       "seen": "Delivered"
@@ -65,21 +67,21 @@
     ]
    },
    {
-    "text": "So the guest has to ask.",
-    "vo": "[flat] So the guest has to ask. Then wait.",
+    "text": "The guest has to text you.",
+    "vo": "[flat] So the guest has to text you and wait for an answer.",
     "msgs": [
      {
       "time": "Tue 9:20 pm"
      },
      {
       "from": "me",
-      "text": "No stress, found a park with prices online. Booked there."
+      "text": "No stress, I found another park with prices on its website. I’ve booked there."
      }
     ]
    },
    {
-    "text": "Put one price up top.",
-    "vo": "[brisk] Tonight: put one price up top.",
+    "text": "Put one price on your website.",
+    "vo": "[brisk] Tonight, put one nightly price on your website, at the top.",
     "msgs": [
      {
       "time": "Wed 7:58 am"
@@ -92,13 +94,13 @@
    },
    {
     "text": "",
-    "vo": "[warm] Does yours show one? Comment DATES."
+    "vo": "[warm] Comment AUDIT for a free check of your website."
    }
   ],
   "cta": {
-   "word": "DATES",
-   "kicker": "Can a guest find your price?",
-   "sub": "Tonight: put one nightly price on your first screen. Or I’ll send a 2-minute recording of yours on a phone."
+   "word": "AUDIT",
+   "kicker": "For a free check of your website:",
+   "sub": "Comment AUDIT and I’ll send you the link. It says what to fix first, in plain English."
   },
   "trialReel": true
  },

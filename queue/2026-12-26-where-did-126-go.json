@@ -1,6 +1,7 @@
 {
  "id": "2026-12-26-where-did-126-go",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -8,34 +9,34 @@
   "youtube": "2026-12-26T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Park owners: how many of this week’s guests came through Booking.com?\n\n4 nights at $210 is $840. At 15%, $126 of it isn’t yours. Comment AUDIT for a free homepage review.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "instagram": "How many of your Boxing Day guests booked on Booking.com instead of on your own website?\n\n4 nights at $210 is $840. Booking.com keeps about 15% of that, which is $126. When the guest books on your own website, you keep that money. Comment AUDIT for a free check of your website. I’ll send you the link, and it tells you what to fix first, in plain English.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
   "youtube": {
-   "title": "Booking.com commission Australia: where $126 of Boxing Day went",
-   "description": "Park owners: 4 nights from Boxing Day at $210 is $840. At around 15% commission, $126 goes to Booking.com. One step for today: count how many of this week’s guests came through Booking.com. Free homepage review: comment AUDIT, or visit prycedigital.com/audit"
+   "title": "Park owners: what Booking.com keeps of a Boxing Day booking",
+   "description": "Park owners: 4 nights from Boxing Day at $210 is $840. Booking.com keeps about 15% of that, which is $126. When the guest books on your own website, you keep that money (less card fees). Comment AUDIT for a free check of your website, or visit prycedigital.com/audit"
   }
  },
  "variantOf": "2026-12-21-boxing-day-126-lock",
  "hooks": [
   {
-   "text": "Parks: where did $126 of Boxing Day go?",
+   "text": "Booking.com kept $126 of this Boxing Day booking.",
    "score": 8,
    "picked": true
   },
   {
-   "text": "4 nights, $840. Booking.com’s cut: $126.",
+   "text": "4 nights came to $840. Booking.com kept $126 of it.",
    "score": 7,
    "runnerUp": true
   },
   {
-   "text": "Stop paying $126 a booking in your busiest week.",
+   "text": "Stop paying Booking.com $126 a booking in your busiest week.",
    "score": 7
   },
   {
-   "text": "Count this week’s Booking.com bookings. Then multiply.",
+   "text": "Did your Boxing Day guests book on your own website?",
    "score": 6
   },
   {
-   "text": "Your website can keep Boxing Day’s 15%.",
+   "text": "When guests book on your own website, you keep the 15%.",
    "score": 6
   }
  ],
@@ -46,6 +47,11 @@
   "Card fees apply to direct bookings and are not included"
  ],
  "data": {
+  "audience": "Caravan park owners",
+  "phone": {
+   "screen": "kelpwater-before",
+   "side": "right"
+  },
   "scene": "kinetic",
   "voice": {
    "oneTake": true
@@ -53,31 +59,37 @@
   "beats": [
    {
     "big": "$126",
+    "tag": "One 4-night Boxing Day booking",
     "bg": "amber",
-    "text": "of Boxing Day. *Where?*",
-    "vo": "[curious] Park owners: your website. One twenty-six of Boxing Day. Where did it go?"
+    "text": "Booking.com kept *$126* of this booking.",
+    "vo": "[curious] Did Boxing Day guests book on your website? Booking.com kept a hundred and twenty-six dollars of this booking."
    },
    {
     "big": "15%",
+    "tag": "4 nights at $210 is $840",
     "bg": "ink",
-    "text": "of $840. *Booking.com.*",
-    "vo": "[dry] Fifteen percent of eight forty. Booking.com."
+    "text": "Booking.com’s fee is *15%*.",
+    "vo": "[dry] Four nights at two hundred and ten dollars is eight hundred and forty. Booking.com's fee is fifteen percent."
    },
    {
     "bg": "blue",
-    "tag": "Do this today",
-    "text": "Count this week’s *Booking.com* guests.",
-    "vo": "[brisk] Today: count this week's Booking.com guests."
+    "tag": "When they book on your website",
+    "text": "You keep that *money*.",
+    "phone": {
+     "screen": "kelpwater-after",
+     "focus": "booking"
+    },
+    "vo": "[brisk] Booked on your own website, you keep that money."
    },
    {
     "text": "",
-    "vo": "[warm] Too many? Comment AUDIT."
+    "vo": "[warm] Comment AUDIT for a free check of your website."
    }
   ],
   "cta": {
    "word": "AUDIT",
-   "kicker": "How many came through Booking.com?",
-   "sub": "I’ll send the link for a free homepage review: your site on a phone, and what to fix first."
+   "kicker": "For a free check of your website:",
+   "sub": "Comment AUDIT and I’ll send you the link. It says what to fix first, in plain English."
   },
   "trialReel": true
  },

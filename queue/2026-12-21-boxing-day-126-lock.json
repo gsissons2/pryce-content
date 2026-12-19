@@ -1,35 +1,36 @@
 {
  "id": "2026-12-21-boxing-day-126-lock",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
   "instagram": "2026-12-21T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Park owners: your Boxing Day cabin just booked. Did it book on your website, or on Booking.com?\n\n4 nights at $210 is $840. At 15% that’s $126. Comment DATES and I’ll record your homepage.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
+  "instagram": "A cabin at your park is booked for Boxing Day. Was it booked on your own website, or on Booking.com?\n\n4 nights at $210 is $840. Booking.com keeps about 15% of that, which is $126. A guest who sees no price on your website often goes there to book. Comment AUDIT for a free check of your website. I’ll send you the link, and it tells you what to fix first, in plain English.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
  },
  "hooks": [
   {
-   "text": "Park owners: Boxing Day booked. $126 isn’t yours.",
+   "text": "No price on your website cost you $126.",
    "score": 9,
    "picked": true
   },
   {
-   "text": "Parks: where did $126 of Boxing Day go?",
+   "text": "Booking.com kept $126 of this Boxing Day booking.",
    "score": 8,
    "runnerUp": true
   },
   {
-   "text": "A price on your first screen keeps the $126.",
+   "text": "A price on your website keeps $126 of a Boxing Day booking with you.",
    "score": 7
   },
   {
-   "text": "Stop paying 15% on your busiest week.",
+   "text": "Stop paying Booking.com 15% in your busiest week.",
    "score": 7
   },
   {
-   "text": "Your website can take the Boxing Day booking itself.",
+   "text": "Your own website can take the Boxing Day booking.",
    "score": 6
   }
  ],
@@ -40,6 +41,7 @@
   "Card fees apply to direct bookings and are not included"
  ],
  "data": {
+  "audience": "Caravan park owners",
   "scene": "lock",
   "voice": {
    "oneTake": true
@@ -50,12 +52,12 @@
   "beats": [
    {
     "time": "9:12",
-    "text": "Boxing Day booked. $126 gone.",
-    "vo": "[dry] Park owners: your website. Boxing Day booked. One twenty-six gone.",
+    "text": "No price on your website cost you $126.",
+    "vo": "[dry] Park owners: no price on your website? That cost you a hundred and twenty-six dollars.",
     "notes": [
      {
       "app": "Booking.com",
-      "title": "New booking",
+      "title": "New booking for Boxing Day",
       "body": "Lake cabin · Sat 26 to Wed 30 Dec · 4 nights · $840",
       "ago": "now"
      }
@@ -63,26 +65,26 @@
    },
    {
     "time": "9:12",
-    "text": "No price. So, Booking.com.",
-    "vo": "[flat] They saw your site first. No price. So, Booking.com.",
+    "text": "Booking.com keeps 15% of the booking.",
+    "vo": "[flat] The guest booked Boxing Day on Booking.com instead, and Booking.com keeps fifteen percent of the booking.",
     "notes": [
      {
       "app": "Booking.com",
-      "title": "Commission on this booking",
-      "body": "15% of $840 · $126.00 · you receive $714.00",
+      "title": "Booking.com’s fee on this booking",
+      "body": "15% of $840 is $126.00. You receive $714.00.",
       "ago": "now"
      }
     ]
    },
    {
     "time": "9:13",
-    "text": "Booked direct, you keep it.",
-    "vo": "[upbeat] Booked direct, you keep it.",
+    "text": "On your website, you keep $126.",
+    "vo": "[upbeat] Booked on your own website, you keep the hundred and twenty-six dollars.",
     "notes": [
      {
       "app": "Bookings",
-      "title": "The same stay, booked direct",
-      "body": "Lake cabin · 4 nights · $840 · $0 commission",
+      "title": "The same stay, booked on your website",
+      "body": "Lake cabin · 4 nights · $840 · no Booking.com fee",
       "ago": "now"
      }
     ]
@@ -90,13 +92,13 @@
    {
     "time": "9:13",
     "text": "",
-    "vo": "[warm] Want yours checked? Comment DATES."
+    "vo": "[warm] Comment AUDIT for a free check of your website."
    }
   ],
   "cta": {
-   "word": "DATES",
-   "kicker": "Where did your Boxing Day book?",
-   "sub": "I’ll send a 2-minute recording of your homepage on a phone, and the first thing I’d fix."
+   "word": "AUDIT",
+   "kicker": "For a free check of your website:",
+   "sub": "Comment AUDIT and I’ll send you the link. It says what to fix first, in plain English."
   },
   "trialReel": true
  },

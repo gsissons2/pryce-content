@@ -1,27 +1,28 @@
 {
  "id": "2026-12-24-tradies-one-line-before-break",
  "format": "scene-video",
+ "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
   "instagram": "2026-12-24T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Tradies: you’ve knocked off. Does your website know?\n\nOne line tonight: when you’re back, and a number for emergencies if you’re doing call-outs. Comment AUDIT for a free homepage review.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #smallbusinessowner #australianbusiness"
+  "instagram": "Before you knock off for Christmas: does your website tell customers when you’re back?\n\nAsk whoever looks after your website to add one line at the top tonight: the day you’re back at work, and your phone number if you’re taking emergency call-outs. Comment AUDIT for a free check of your website. I’ll send you the link, and it tells you what to fix first, in plain English.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #smallbusinessowner #australianbusiness"
  },
  "hooks": [
   {
-   "text": "Tradies: add 1 line before you knock off.",
+   "text": "Add 1 line to your website before you knock off.",
    "score": 8,
    "picked": true
   },
   {
-   "text": "Tradies: your website says ‘call now’. You’re away.",
+   "text": "Your website says ‘call now’, but you’re away until 11 January.",
    "score": 7,
    "runnerUp": true
   },
   {
-   "text": "Closed till 11 January? Your homepage doesn’t know.",
+   "text": "Does your website say when you’re back at work?",
    "score": 7
   },
   {
@@ -35,39 +36,44 @@
  ],
  "alt": [],
  "data": {
+  "audience": "Tradies",
+  "phone": {
+   "screen": "coppervane-before",
+   "side": "right",
+   "focus": "header"
+  },
   "scene": "kinetic",
   "voice": {
    "oneTake": true
   },
   "beats": [
    {
-    "big": "1 line",
-    "tag": "Tradies · before you knock off",
+    "tag": "Before you knock off for Christmas",
     "bg": "ink",
-    "text": "on your website. *Tonight.*",
-    "vo": "[firm] Tradies: one line on your website. Tonight, before you knock off."
+    "text": "Add 1 *line* to your website.",
+    "vo": "[firm] Tradies: add one line to your website before Christmas."
    },
    {
     "bg": "amber",
-    "tag": "Top of your homepage",
-    "text": "Back Monday 11 *January.*",
-    "vo": "[dry] Back Monday, eleventh of January."
+    "tag": "Ask your website person to put this at the top",
+    "text": "‘Back at work *Monday* 11 January.’",
+    "vo": "[dry] Write: back at work Monday the eleventh of January."
    },
    {
     "bg": "blue",
-    "tag": "Doing call-outs?",
-    "text": "Say so. Add your *number*.",
-    "vo": "[brisk] Doing call-outs? Say so. Add your number."
+    "tag": "Taking emergency call-outs?",
+    "text": "Add your phone *number* too.",
+    "vo": "[brisk] Taking emergency call-outs? Add your phone number too."
    },
    {
     "text": "",
-    "vo": "[warm] Want it checked? Comment AUDIT."
+    "vo": "[warm] Comment AUDIT for a free check of your website."
    }
   ],
   "cta": {
    "word": "AUDIT",
-   "kicker": "Does your website know you’re off?",
-   "sub": "Tonight: one line at the top with the day you’re back. I’ll send the link for a free homepage review."
+   "kicker": "For a free check of your website:",
+   "sub": "Comment AUDIT and I’ll send you the link. It says what to fix first, in plain English."
   },
   "trialReel": true
  },

@@ -1,6 +1,7 @@
 {
  "id": "2026-12-25-sallowmere-glamping",
  "format": "redesign-carousel",
+ "funnel": "top",
  "design": 2,
  "markStyle": "numbers",
  "schedule": {
@@ -8,25 +9,26 @@
   "tiktok": "2026-12-25T19:30:00+11:00"
  },
  "captions": {
-  "instagram": "Glamping owners: if guests have to email “is there a toilet?”, your homepage is losing bookings.\n\nEvery glamping inbox gets the same three questions: is it a real bed, is there a bathroom, is there power. A typical glamping homepage answers none of them. It has a photo slider, “Welcome to”, “everything you need is provided” and an Enquire Now button. Half the people with the question never send it. They book the place that answered it, often on Booking.com. On a 2-night, $580 stay, about 15% commission is $87.\n\nThe redesign answers it on the first screen: a real bed and your own bathroom. Then a short list of what’s in every dome, the price for their dates, and a button to book.\n\nWhat do guests email you before they book? Comment AUDIT and I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English.\n\n#accommodationmarketing #tourismbusiness #holidayparkowner #smallbusinessowner #webdesign",
-  "tiktok": "Glamping owners: if guests email “is there a toilet?”, your homepage didn’t say. Answer it up top. Comment AUDIT for a free homepage review. #accommodationmarketing #tourismbusiness #webdesign"
+  "instagram": "Glamping owners: if guests have to email “is there a toilet?”, your homepage is losing bookings.\n\nEvery glamping inbox gets the same three questions: is it a real bed, is there a bathroom, is there power. A typical glamping homepage answers none of them. It has a photo slider, “Welcome to”, “everything you need is provided” and an Enquire Now button. Many people with the question never send it. They book the place that answered it, often on Booking.com. On a 2-night, $580 stay, Booking.com keeps about 15%, which is $87.\n\nThe redesign answers it on the first screen: a real bed and your own bathroom. Then a short list of what every tent has, the price for their dates, and a button to book.\n\nSave this and write down the question guests ask you most. Does your website answer it? Follow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #holidayparkowner #smallbusinessowner #webdesign",
+  "tiktok": "Glamping owners: if guests email “is there a toilet?”, your homepage didn’t say. Answer it up top. Check yours tonight. Follow for one website fix a day. #accommodationmarketing #tourismbusiness #webdesign"
  },
  "alt": [
   "Website redesign, for glamping owners. Guests email: ‘Is there a toilet?’ This homepage says ‘everything you need is provided’. A phone showing the usual glamping homepage, its ‘Our Tents’ paragraph ringed.",
-  "Up close: the usual homepage’s ‘Everything you need for a comfortable stay is provided. Please enquire for more details.’ next to the redesign’s list: in every dome, a queen bed with linen made up, your own bathroom with a hot shower, and power, lights and air con.",
+  "Up close: the usual homepage’s ‘Everything you need for a comfortable stay is provided. Please enquire for more details.’ next to the redesign’s list: a queen bed with linen made up, your own bathroom with a hot shower, and power, lights and air con.",
   "The usual homepage with numbered problems: a photo slider where the answer should be, ‘everything you need is provided’ without saying what, and an Enquire Now button instead of a price.",
-  "The redesign: ‘A real bed and your own bathroom.’ on the first photo, what’s in every dome, and the Ridge Dome for Fri 15 to Sun 17 Jan, 2 nights, $580, booked with one button.",
-  "A guest wonders if there’s a bathroom. Who answers first? Your site now, ‘please enquire’: maybe tomorrow. Booking.com, an amenities list: now, and about $87 of a $580 stay. Your site redesigned, ‘your own bathroom’ on the first screen: now, booked direct.",
-  "What do guests email you before they book? Comment AUDIT and I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English."
+  "The redesign: ‘A real bed and your own bathroom.’ on the first photo, what every tent has, and a stay for Fri 15 to Sun 17 Jan, 2 nights, $580, booked with one button.",
+  "A guest wonders if there’s a bathroom. When is it answered? Your site now, ‘please enquire’: tomorrow. Booking.com: at once, and it keeps about $87 of the $580 stay. Your site redesigned, ‘your own bathroom’ on the first screen: at once.",
+  "What do guests email you? Save this. Check your own website tonight. Write down the question guests ask you most. Does your website answer it? Follow for one website fix a day."
  ],
  "data": {
+  "audience": "Glamping owners",
   "business": "Sallowmere Glamping",
   "post": "29",
   "banner": false,
   "bannerSub": "For glamping owners",
   "footLabel": "Website redesign",
-  "hook": "Glamping owners: guests keep emailing ‘is there a toilet?’",
-  "hookSub": "Glamping: guests want a bed, a bathroom, power. This homepage says ‘please enquire’.",
+  "hook": "Guests keep emailing ‘is there a toilet?’",
+  "hookSub": "Guests want a bed, a bathroom and power. This homepage only says ‘please enquire’.",
   "before": {
    "screen": "screens/sallowmere-before.json",
    "title": "Please enquire.",
@@ -43,7 +45,7 @@
     },
     {
      "title": "“Everything you need”",
-     "body": "Provided, apparently. A toilet? A bed?",
+     "body": "It doesn’t say if there’s a toilet or a bed.",
      "mark": "unique",
      "anchor": {
       "x": 1.0,
@@ -76,8 +78,8 @@
      }
     },
     {
-     "title": "What’s in every dome",
-     "body": "Bed, bathroom, power. Three ticks.",
+     "title": "What every tent has",
+     "body": "Bed, bathroom and power, each with a tick.",
      "mark": "inside",
      "anchor": {
       "x": 0.62,
@@ -98,9 +100,9 @@
   "closeup": {
    "before": 1,
    "after": 1,
-   "title": "Ask, or know?",
-   "beforeTitle": "Please enquire.",
-   "afterTitle": "In every dome."
+   "title": "Is there a bathroom?",
+   "beforeTitle": "It doesn’t say.",
+   "afterTitle": "Yes, your own."
   },
   "cover": {
    "layout": "phone",
@@ -109,7 +111,7 @@
   },
   "money": {
    "kicker": "A guest wonders if there’s a bathroom",
-   "title": "Who answers first?",
+   "title": "When is it answered?",
    "rows": [
     {
      "label": "Your site, now",
@@ -118,24 +120,24 @@
     },
     {
      "label": "Booking.com",
-     "note": "Keeps about $87 of a $580 stay",
-     "value": "Now"
+     "note": "Answers it, and keeps about $87 of the $580",
+     "value": "At once"
     },
     {
      "label": "Your site, redesigned",
      "note": "“Your own bathroom” on the first screen",
-     "value": "Now",
+     "value": "At once",
      "good": true
     }
    ],
-   "foot": "About 15% commission on a 2-night, $580 stay is $87."
+   "foot": "Booking.com keeps about 15%: $87 of a 2-night, $580 stay."
   },
   "cta": {
    "dm": true,
    "rec": false,
    "kicker": "What do guests email you?",
-   "headline": "Comment AUDIT.",
-   "sub": "I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English."
+   "headline": "Save this. Check your own website tonight.",
+   "sub": "Write down the question guests ask you most. Does your website answer it? Follow for one website fix a day."
   }
  },
  "published": {}

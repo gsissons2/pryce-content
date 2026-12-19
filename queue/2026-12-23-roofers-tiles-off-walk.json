@@ -1,40 +1,42 @@
 {
  "id": "2026-12-23-roofers-tiles-off-walk",
  "format": "race-video",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
   "instagram": "2026-12-23T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Roofers: a storm lifts tiles this week. Can a customer tap the phone number on your website?\n\nComment ROOF and I’ll record yours on a phone.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign"
+  "instagram": "A storm lifts tiles this week. When a customer presses the phone number on your website, does it ring you?\n\nOn a typical roofer’s website pressing the number does nothing, so the customer ends up on a quote form with a reply the next business day. Open your own website on your phone tonight and press your number.\n\nSave this so you remember. Follow for one website fix a day.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign"
  },
  "hooks": [
   {
-   "text": "Roofers: tiles off. Your website: 3 taps, no call.",
-   "score": 8,
+   "text": "Pressing this phone number does nothing.",
+   "score": 9,
    "picked": true
   },
   {
-   "text": "Roofers: can a customer tap your phone number?",
-   "score": 7,
+   "text": "Press the phone number on your website. Does it ring?",
+   "score": 8,
    "runnerUp": true
   },
   {
-   "text": "Your website can ring you in 1 tap.",
+   "text": "One press on your website can ring you.",
    "score": 7
   },
   {
-   "text": "Storm season: your quote form replies next business day.",
+   "text": "In storm season, this quote form replies next business day.",
    "score": 6
   },
   {
-   "text": "Stop hiding your number in the header.",
+   "text": "Stop making storm customers fill in a quote form.",
    "score": 6
   }
  ],
  "alt": [],
  "data": {
+  "audience": "Roofers",
   "mode": "walk",
   "business": "Tarrowby Roofing",
   "before": {
@@ -45,8 +47,8 @@
   },
   "clock": "18:20",
   "labels": {
-   "left": "The usual website",
-   "right": "Our redesign"
+   "left": "A typical roofer’s website",
+   "right": "The same roofer, rebuilt"
   },
   "done": {
    "left": "✕ Rang the next roofer",
@@ -58,8 +60,8 @@
   "beats": [
    {
     "focus": "both",
-    "text": "Tiles off. 3 taps, no call.",
-    "vo": "[dry] Roofers: tiles off in the storm. Your website: three taps, no call.",
+    "text": "Pressing this phone number does nothing.",
+    "vo": "[dry] Roofers: press the phone number on your website. On this one, pressing the phone number does nothing.",
     "left": [
      {
       "tap": "header",
@@ -69,8 +71,8 @@
    },
    {
     "focus": "left-big",
-    "text": "The number won’t tap.",
-    "vo": "[flat] The number won't tap. So: free quote.",
+    "text": "So customers fill in a form.",
+    "vo": "[flat] So storm customers fill in a form instead.",
     "left": [
      {
       "tap": "header",
@@ -88,8 +90,8 @@
    },
    {
     "focus": "left-big",
-    "text": "Three taps. Next business day.",
-    "vo": "[dry] Three taps. A reply... next business day.",
+    "text": "The reply comes next business day.",
+    "vo": "[dry] The reply comes the next business day.",
     "left": [
      {
       "lost": true,
@@ -99,8 +101,8 @@
    },
    {
     "focus": "right-big",
-    "text": "One tap. You pick up.",
-    "vo": "[upbeat] Our redesign: one tap. You pick up.",
+    "text": "One press rings you.",
+    "vo": "[upbeat] On the rebuilt website, one press rings you.",
     "right": [
      {
       "tap": "call",
@@ -113,9 +115,9 @@
     ]
    },
    {
-    "focus": "end",
-    "text": "Comment ROOF.",
-    "vo": "[warm] Count yours tonight. Comment ROOF."
+    "focus": "right-big",
+    "text": "Press your own number tonight.",
+    "vo": "[warm] Save this, and press your own number tonight."
    }
   ],
   "sheets": {
@@ -128,17 +130,12 @@
    "right": {
     "kind": "booked",
     "title": "Calling Tarrowby Roofing",
-    "sub": "0491 570 158 · storm call-outs, make-safe tonight"
+    "sub": "0491 570 158 · storm call-outs answered tonight"
    }
   },
   "lost": {
    "title": "Rang the next roofer",
-   "sub": "3 taps · reply next business day"
-  },
-  "cta": {
-   "word": "ROOF",
-   "kicker": "How many taps is yours?",
-   "sub": "Tonight: open your site on a phone and tap your own number. Or I’ll record it, with the taps counted."
+   "sub": "Quote form · reply next business day"
   },
   "trialReel": true
  },

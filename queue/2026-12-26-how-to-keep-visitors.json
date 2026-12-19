@@ -1,32 +1,33 @@
 {
  "id": "2026-12-26-how-to-keep-visitors",
  "format": "stat-carousel",
+ "funnel": "top",
  "design": 2,
  "schedule": {
   "instagram": "2026-12-26T19:00:00+11:00",
   "tiktok": "2026-12-26T19:30:00+11:00"
  },
  "captions": {
-  "instagram": "How to keep people on your website longer. Three changes to your homepage.\n\n1. Say what you do first. Your first line answers what, where and how much. Not “Welcome to”.\n2. Give one next step. One clear button: Book, Call or Get a quote. Not five.\n3. Stop the page jumping. Pop-ups and banners that push the page around make people leave. Over 1 in 5 small-business sites we tested jump while they load.\n\nThen read your homepage on your phone like a stranger would.\n\nSave this. Want a second pair of eyes? Comment AUDIT and I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English.\n\n#smallbusinessowner #australianbusiness #tradiebusiness #accommodationmarketing #webdesign",
-  "tiktok": "How to keep people on your website longer. Say what you do first, give one next step, stop the page jumping. Comment AUDIT. #smallbusinessowner #australianbusiness #webdesign"
+  "instagram": "How to keep visitors on your website until they ring or book. Three changes to the first screen.\n\n1. Say what you do first. Your first line answers what, where and how much. Not “Welcome to”.\n2. Give one next step. One clear button: Book, Call or Get a quote. Not five.\n3. Stop the page jumping. Pop-up boxes that shove the words down the screen make people leave.\n\nThen read your website on your phone like a stranger would.\n\nSave this and check your own website tonight. Follow for one website fix a day.\n\n#smallbusinessowner #australianbusiness #tradiebusiness #accommodationmarketing #webdesign",
+  "tiktok": "How to keep visitors on your website: say what you do first, give one clear button, stop the page jumping. Save this and check yours tonight. Follow for one website fix a day. #smallbusinessowner #australianbusiness #webdesign"
  },
  "alt": [
-  "How to, in plain English. How to keep people on your website longer. 3 changes to your homepage. Over 1 in 5 of 12,621 small-business sites we tested jump around while they load.",
-  "Three changes. 1, say what you do first: what, where and how much, not ‘Welcome to’. 2, one next step: one clear button, Book, Call or Get a quote. 3, stop the page jumping: pop-ups and banners that push the page make people leave.",
-  "Then check it. Read it like a stranger, on your phone: can you tell what you sell in one look? Is there one obvious thing to tap? Does anything jump or pop up before you can read?",
-  "Want a second pair of eyes? Comment AUDIT and I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English."
+  "For tradies and motel owners. People who leave don’t ring or book. How to keep visitors on your website: 3 changes to the first screen of your website.",
+  "Three changes. 1, say what you do first: what you do, where and how much, not ‘Welcome to’. 2, give one next step: one clear button, Book, Call or Get a quote. 3, stop the page jumping: pop-up boxes that shove the words down the screen make people leave.",
+  "Then check it, on your phone, not your computer. One look: can you tell what you sell? One button: is there one obvious button to press? No jumps: does anything move or pop up before you can read?",
+  "Try it tonight. Save this. Check your own website tonight. Follow Pryce Digital for one website fix a day."
  ],
  "sources": [
-  "Pryce Digital Lighthouse study 2026, 12,621 Australian small-business sites (prycedigital.com/research)",
-  "core_web_vitals.lab.cls.pass_le_0_1_pct 78.2 (so 21.8% shift more than Google’s ‘good’ limit), data/lighthouse-2026.json"
+  "Pryce Digital Lighthouse study 2026, 12,621 Australian small-business sites (prycedigital.com/research)"
  ],
  "data": {
-  "hook": "How to keep people on your site longer.",
-  "footer": "Google’s lab test · 12,621 AU sites · May–Sep 2026",
-  "coverKicker": "How to, in plain English",
+  "audience": "Tradies and motel owners",
+  "hook": "How to keep visitors on your website.",
+  "footer": "Save this. Check yours tonight.",
+  "coverKicker": "People who leave don’t ring or book",
   "coverStat": {
    "value": "3",
-   "label": "changes to your homepage. Over 1 in 5 of the 12,621 sites we tested jump around while they load."
+   "label": "changes to the first screen of your website."
   },
   "cover": {
    "layout": "number",
@@ -35,21 +36,21 @@
   "slides": [
    {
     "type": "list",
-    "kicker": "How to keep them",
+    "kicker": "So they ring or book, not leave",
     "title": "Three changes.",
     "size": 84,
     "items": [
      {
       "title": "Say what you do first",
-      "body": "What, where and how much. Not “Welcome to”."
+      "body": "What you do, where, and how much. Not “Welcome to”."
      },
      {
-      "title": "One next step",
+      "title": "Give one next step",
       "body": "One clear button: Book, Call or Get a quote."
      },
      {
       "title": "Stop the page jumping",
-      "body": "Pop-ups and banners that push the page make people leave."
+      "body": "Pop-up boxes that shove the words down the screen make people leave."
      }
     ],
     "foot": "Changes to the first screen"
@@ -65,8 +66,8 @@
       "body": "Can you tell what you sell?"
      },
      {
-      "title": "One tap",
-      "body": "Is there one obvious thing to press?"
+      "title": "One button",
+      "body": "Is there one obvious button to press?"
      },
      {
       "title": "No jumps",
@@ -77,13 +78,12 @@
    },
    {
     "type": "cta",
-    "foot": "Free · no obligation",
     "cta": {
      "dm": true,
      "rec": false,
-     "kicker": "Want a second pair of eyes?",
-     "headline": "Comment AUDIT.",
-     "sub": "I’ll send you the link for a free homepage review: your homepage on a phone, and what I’d fix first, in plain English."
+     "kicker": "Try it tonight",
+     "headline": "Save this. Check your own website tonight.",
+     "sub": "Follow Pryce Digital for one website fix a day."
     }
    }
   ]
