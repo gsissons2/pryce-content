@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-28-kinetic-squint-test",
+ "format": "scene-video",
+ "design": 2,
+ "funnel": "top",
+ "experiment": {
+  "breadth": "anyone",
+  "topic": "squint-test",
+  "hookShape": "test-yourself"
+ },
+ "schedule": {
+  "instagram": "2026-12-28T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Squint at your website until the words blur. What can you still see?\n\nYou should still make out three things: the biggest words, which say what you sell. One bright button. And everything else smaller and quieter. If it is all one blur, make one thing bigger.\n\nSave this and squint at your own website tonight.\n\n#webdesign #websitedesign #websitetips #beforeandafter #smallbusinessowner"
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "Squint at your website. What can you still see?",
+   "structure": "question the owner can answer tonight",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "A 10-second test for any website: squint at it.",
+   "structure": "1 promise and proof",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "3 things you should still see when you squint.",
+   "structure": "1 promise and proof",
+   "score": 7
+  },
+  {
+   "text": "Your website can pass the squint test.",
+   "structure": "5 capability",
+   "score": 5
+  },
+  {
+   "text": "Stop making everything on your website the same size.",
+   "structure": "4 command",
+   "score": 6
+  }
+ ],
+ "data": {
+  "scene": "kinetic",
+  "trialReel": true,
+  "audience": "Anyone with a website",
+  "voice": {
+   "oneTake": true
+  },
+  "phone": {
+   "screen": "corrabelle-after",
+   "side": "right"
+  },
+  "beats": [
+   {
+    "tag": "A 10-second test",
+    "text": "Squint at your *website*.",
+    "vo": "[curious] Squint at your website. What can you still see?"
+   },
+   {
+    "tag": "You should still see",
+    "text": "Big words say what you *sell*.",
+    "vo": "One. The big words should say what you sell.",
+    "phone": {
+     "focus": "answer"
+    }
+   },
+   {
+    "tag": "You should still see",
+    "bg": "amber",
+    "text": "One bright button stands *out*.",
+    "vo": "Two. One bright button stands out.",
+    "phone": {
+     "focus": "call"
+    }
+   },
+   {
+    "tag": "And the rest",
+    "bg": "ink",
+    "text": "Everything else looks *smaller*.",
+    "vo": "Three. Everything else looks smaller and quieter.",
+    "phone": {
+     "focus": "menu"
+    }
+   },
+   {
+    "tag": "If it is all one blur",
+    "bg": "blue",
+    "text": "Make one thing *bigger*.",
+    "vo": "[upbeat] If it is all one blur, make one thing bigger."
+   },
+   {
+    "text": "",
+    "vo": "[warm] Save this, and squint at yours tonight."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "A 10-second test",
+   "headline": "Save this.",
+   "sub": "Squint at your own website tonight."
+  }
+ },
+ "published": {},
+ "instagramGrid": false
+}

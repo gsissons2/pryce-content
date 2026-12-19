@@ -1,10 +1,11 @@
 {
  "id": "2026-12-29-race-new-years-phone",
  "format": "race-video",
- "funnel": "top",
+ "funnel": "middle",
  "experiment": {
   "breadth": "niche",
-  "topic": "apartments-new-years-phone"
+  "topic": "apartments-new-years-phone",
+  "hookShape": "owner-loss"
  },
  "design": 2,
  "instagramGrid": false,
@@ -12,7 +13,7 @@
   "instagram": "2026-12-29T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Holiday apartment owners: at 9 at night, can a guest book on your website, or does it tell them to ring the office?\nIf the office is shut, they book on Booking.com instead. Booking.com keeps about 15%, which is $153 of a 3-night, $1,020 stay.\n\nSave this and try to book on your own website tonight. Follow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
+  "instagram": "Holiday apartment owners: at 9 at night, can a guest book on your website, or does it tell them to ring the office?\nIf the office is shut, they book on Booking.com instead. Booking.com keeps about 15%, which is $153 of a 3-night, $1,020 stay.\n\nComment AUDIT for a free check of your website. I look at it on a phone and tell you what to fix first, in plain English.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
  },
  "alt": [],
  "hooks": [
@@ -118,9 +119,9 @@
     ]
    },
    {
-    "focus": "both",
-    "text": "Can guests book on yours tonight?",
-    "vo": "[warm] Can guests book on yours tonight? Save this and try it."
+    "focus": "end",
+    "text": "",
+    "vo": "[warm] Can guests book on yours tonight? Comment AUDIT for a free check."
    }
   ],
   "sheets": {
@@ -140,7 +141,12 @@
    "title": "Booked on Booking.com",
    "sub": "Booking.com keeps $153 of this $1,020 stay"
   },
-  "audience": "Holiday apartment owners"
+  "audience": "Holiday apartment owners",
+  "cta": {
+   "word": "AUDIT",
+   "kicker": "Can guests book on your website at night?",
+   "sub": "Comment the word AUDIT and I’ll message you a link to book a free check of your website."
+  }
  },
  "published": {}
 }

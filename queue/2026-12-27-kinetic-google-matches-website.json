@@ -13,29 +13,29 @@
   "youtube": "2026-12-27T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Business owners: does Google match your website?\n\nSearch your own business name. The name, the phone number and the suburb on your Google listing should be the same as on your website. Check your opening hours while you are there. If one is different, fix it today.\n\nSave this and search your own name tonight. Follow for more plain website tips.\n\n#smallbusinessowner #websitetips #smallbusinesstips #webdesign",
+  "instagram": "Business owners: search your business name on Google, then check 3 things against your website.\n\nThe name, the phone number and the suburb on your Google listing should be the same as on your website. Check your opening hours while you are there. If Google is wrong, sign in to Google and edit your listing. If your website is wrong, change it there.\n\nSave this and search your own name tonight. Follow for more plain website tips.\n\n#smallbusinessowner #websitetips #smallbusinesstips #webdesign",
   "youtube": {
-   "title": "Does Google match your website? 3 things to check",
-   "description": "Business owners: search your own business name. The name, the phone number and the suburb on your Google listing should be the same as on your website. If one is different, fix it today.\n\nSave this and search your own name tonight.\n\n#smallbusinessowner #websitetips #webdesign"
+   "title": "Search your business name on Google: 3 things to check",
+   "description": "Business owners: the name, the phone number and the suburb on your Google listing should be the same as on your website. Check your opening hours while you are there. If Google is wrong, sign in to Google and edit your listing. If your website is wrong, change it there.\n\nSave this and search your own name tonight.\n\n#smallbusinessowner #websitetips #webdesign"
   }
  },
  "alt": [],
  "hooks": [
   {
-   "text": "Does Google match your website?",
-   "structure": "question the owner can answer tonight",
+   "text": "Search your business name on Google. Does it match your website?",
+   "structure": "4 command",
    "score": 8,
    "picked": true
   },
   {
-   "text": "Search your own business name. Check 3 things.",
-   "structure": "4 command",
+   "text": "3 things Google and your website should both say.",
+   "structure": "1 promise and proof",
    "score": 8,
    "runnerUp": true
   },
   {
-   "text": "3 things Google and your website should both say.",
-   "structure": "1 promise and proof",
+   "text": "Does Google show the same phone number as your website?",
+   "structure": "question the owner can answer tonight",
    "score": 7
   },
   {
@@ -62,38 +62,39 @@
   },
   "beats": [
    {
-    "text": "Does Google match your *website*?",
-    "vo": "[direct] Does Google match your website? Search your own business name."
+    "tag": "Search your business name on Google",
+    "text": "Does it match your *website*?",
+    "vo": "[direct] Search your business name on Google. Does it match your website? Check three things."
    },
    {
     "tag": "Check 1",
-    "text": "The same *name*.",
-    "vo": "One. Is it the same name?",
+    "text": "Is the *name* the same?",
+    "vo": "One. Is the name the same as on your website?",
     "phone": {
      "focus": "head"
     }
    },
    {
     "tag": "Check 2",
-    "text": "The same phone *number*.",
-    "vo": "Two. The same phone number?",
+    "text": "Is the phone *number* the same?",
+    "vo": "Two. Is the phone number the same?",
     "phone": {
      "focus": "call"
     }
    },
    {
     "tag": "Check 3",
-    "text": "The same *suburb*.",
-    "vo": "Three. The same suburb?",
+    "text": "Is the *suburb* the same?",
+    "vo": "Three. Is the suburb the same?",
     "phone": {
      "focus": "area"
     }
    },
    {
-    "tag": "If one is different",
+    "tag": "If Google is wrong",
     "bg": "blue",
-    "text": "Fix it *today*.",
-    "vo": "[upbeat] If one is different, fix it today."
+    "text": "Edit your Google *listing*.",
+    "vo": "[upbeat] If Google is wrong, edit your Google listing."
    },
    {
     "text": "",
@@ -102,7 +103,7 @@
   ],
   "cta": {
    "mode": "save",
-   "kicker": "Worth keeping",
+   "kicker": "Google against your website",
    "headline": "Save this.",
    "sub": "Search your own business name tonight."
   }

@@ -12,12 +12,12 @@
   "instagram": "2026-12-25T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Same pizza shop, two websites. Which one answers first?\n\nThe question is simple: is there a gluten-free pizza? One website hides the answer in a photo of the menu. The other says it at the top of the page.\n\nSave this, and follow for more on how good websites are made.\n\n#webdesign #websitedesign #websitetips #beforeandafter #smallbusinessowner"
+  "instagram": "One pizza shop, two websites. Which one answers a customer faster?\n\nThe customer asks: is there a gluten-free pizza? Before, the menu is a photo and the answer is not on the page. After, the top line says yes.\n\nSave this, then ask a friend to find one answer on your own website, and time them.\n\n#webdesign #websitedesign #websitetips #beforeandafter #smallbusinessowner"
  },
  "alt": [],
  "hooks": [
   {
-   "text": "Which website answers first?",
+   "text": "Which website answers a customer faster?",
    "structure": "2 motion toward the payoff",
    "score": 8,
    "picked": true
@@ -29,9 +29,9 @@
    "runnerUp": true
   },
   {
-   "text": "Why some websites feel fast.",
-   "structure": "6 outcome",
-   "score": 6
+   "text": "Can a customer find one answer on your website?",
+   "structure": "question the owner can answer tonight",
+   "score": 7
   },
   {
    "text": "A good website answers before you ask.",
@@ -57,11 +57,11 @@
   "clock": "18:40",
   "clockSec": 4,
   "labels": {
-   "left": "Website A",
-   "right": "Website B"
+   "left": "Before",
+   "right": "After"
   },
   "done": {
-   "left": "✕ Still looking",
+   "left": "✕ Still no answer",
    "right": "✓ Answered"
   },
   "voice": {
@@ -70,13 +70,13 @@
   "beats": [
    {
     "focus": "both",
-    "text": "Which website answers first?",
-    "vo": "[curious] One pizza shop, two websites. Which website answers first?"
+    "text": "Which website answers a customer faster?",
+    "vo": "[curious] One pizza shop, two websites. Which website answers a customer faster?"
    },
    {
     "focus": "both",
     "text": "Is there a gluten-free pizza?",
-    "vo": "The question: is there a gluten-free pizza?",
+    "vo": "A customer asks: is there a gluten-free pizza?",
     "left": [
      {
       "tap": "menu-photo",
@@ -92,8 +92,8 @@
    },
    {
     "focus": "left-big",
-    "text": "The menu is a photo.",
-    "vo": "[dry] On the left, the menu is a photo. No answer.",
+    "text": "Before: the menu is a photo.",
+    "vo": "[dry] Before: the menu is a photo. It does not say.",
     "left": [
      {
       "tap": "order-note",
@@ -111,8 +111,8 @@
    },
    {
     "focus": "right-big",
-    "text": "The answer is at the top.",
-    "vo": "[upbeat] On the right, the answer is at the top.",
+    "text": "After: the top line answers it.",
+    "vo": "[upbeat] After: the top line answers it straight away.",
     "right": [
      {
       "tap": "answer",
@@ -127,7 +127,7 @@
    {
     "focus": "end",
     "text": "",
-    "vo": "[warm] Good websites answer before you ask. Save this."
+    "vo": "[warm] Save this, then ask a friend to find one answer on your website."
    }
   ],
   "sheets": {
@@ -145,13 +145,13 @@
   },
   "lost": {
    "title": "Still no answer",
-   "sub": "They have to ring and ask"
+   "sub": "The customer has to ring and ask"
   },
   "cta": {
    "mode": "save",
-   "kicker": "Good websites answer first",
+   "kicker": "A 10-second test",
    "headline": "Save this.",
-   "sub": "Does your website answer the first question?"
+   "sub": "Ask a friend to find one answer on your website. Time them."
   }
  },
  "published": {},

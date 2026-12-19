@@ -13,14 +13,14 @@
   "tiktok": "2026-12-26T19:30:00+11:00"
  },
  "captions": {
-  "instagram": "One café website, before and after. 4 changes, and you can see every one.\n\nBefore: photos that slide past, a menu you have to download, a feed that never finishes loading, and the opening hours at the very bottom.\n\nAfter: open now at the top, one button to order, the menu as words on the page, and a map you can tap.\n\nSave this, and follow for more before and afters.\n\n#webdesign #websitedesign #websitetips #beforeandafter #smallbusinessowner",
+  "instagram": "One café website, before and after. 4 changes, and you can see every one.\n\nBefore: photos that slide past, a menu you have to download, a box of photos that never finishes loading, and the opening hours at the very bottom.\n\nAfter: open now at the top, one button to order, the menu as words on the page, and a map you can tap.\n\nSave this, then open your own website on your phone. Can you see the hours without scrolling?\n\n#webdesign #websitedesign #websitetips #beforeandafter #smallbusinessowner",
   "tiktok": "One café website, before and after. 4 changes: open now at the top, one button, the menu on the page, a map to tap. Save this. #webdesign #websitetips #beforeandafter"
  },
  "alt": [
-  "For anyone with a website: 4 changes to this café’s website. Two phones side by side show the same café homepage before and after.",
-  "One change, up close. The menu: a download, or on the page. Before, a strip that says view our menu as a download. After, today’s menu as words with prices.",
-  "Before, with numbered problems: photos that slide past, the menu is a download, a feed still loading, and the opening hours at the very bottom.",
-  "After, with numbered changes: open now at the top, one clear button to order for pickup, the menu as words on the page, and a map to tap.",
+  "For anyone with a website: 4 changes to this café’s website. Two phones side by side show the same café website before and after.",
+  "The biggest change, up close. The menu: a download, or on the page. Before, a strip that says view our menu as a download. After, today’s menu as words with prices.",
+  "Before, with numbered problems: photos that slide past, the menu is a download, photos still loading, and the opening hours at the very bottom.",
+  "After, with numbered changes: open now at the top, one button to order for pickup, the menu as words on the page, and a map to tap.",
   "Before and after side by side. Before: opening hours at the bottom. After: opening hours at the top.",
   "Worth keeping. Save this. Check your own website tonight. Open your website on your phone. Can you see the hours without scrolling? Follow for more before and afters."
  ],
@@ -60,7 +60,7 @@
   "banner": false,
   "footLabel": "Before and after",
   "hook": "4 changes to this café’s website",
-  "hookSub": "The same homepage, before and after. Swipe to see each change.",
+  "hookSub": "The same website, before and after. Swipe to see each change.",
   "before": {
    "screen": "screens/fernleaf-before.json",
    "title": "Pretty. No answers.",
@@ -85,7 +85,7 @@
      }
     },
     {
-     "title": "A feed still loading",
+     "title": "Photos still loading",
      "body": "Spinning circles where the answers should be.",
      "mark": "instagram",
      "anchor": {
@@ -110,7 +110,7 @@
      "mark": "open-now"
     },
     {
-     "title": "One clear button",
+     "title": "One button to order",
      "body": "Order for pickup. Nothing to hunt for.",
      "mark": "order",
      "anchor": {
@@ -141,7 +141,7 @@
   "closeup": {
    "before": 1,
    "after": 2,
-   "kicker": "One change, up close",
+   "kicker": "The biggest change, up close",
    "title": "The menu: a download, or on the page.",
    "beforeTitle": "A download.",
    "afterTitle": "On the page."
@@ -159,7 +159,8 @@
    "headline": "Save this. Check your own website tonight.",
    "sub": "Open your website on your phone. Can you see the hours without scrolling? Follow for more before and afters.",
    "shareSub": "Open your website on your phone. Can you see the hours without scrolling? Follow for more before and afters."
-  }
+  },
+  "beforeLabel": "Before"
  },
  "published": {}
 }

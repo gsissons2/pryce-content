@@ -1,10 +1,11 @@
 {
  "id": "2026-12-27-gullhaven-apartments",
  "format": "redesign-carousel",
- "funnel": "top",
+ "funnel": "middle",
  "experiment": {
   "breadth": "niche",
-  "topic": "apartments-new-years-booking"
+  "topic": "apartments-new-years-booking",
+  "hookShape": "owner-loss"
  },
  "design": 2,
  "markStyle": "numbers",
@@ -13,8 +14,8 @@
   "tiktok": "2026-12-27T19:30:00+11:00"
  },
  "captions": {
-  "instagram": "Holiday apartment owners: if guests can’t book New Year’s on your website, they book it on Booking.com.\n\nPeople book holidays on their phones at night. A typical holiday apartment homepage says: ring the office to book. The office is shut. So they book on Booking.com instead. On a 3-night, $1,020 New Year’s stay, Booking.com keeps about 15%, which is $153.\n\nThe redesign says how many apartments are left on the first photo, shows the dates and the minimum stay with the price, and books it with one button. No phone call.\n\nSave this and try to book a night on your own website tonight, after the office shuts. Follow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
-  "tiktok": "Holiday apartments: if guests can’t book New Year’s on your website, they use Booking.com. Try to book a night on yours tonight. Follow for one website fix a day. #accommodationmarketing #tourismbusiness #webdesign"
+  "instagram": "Holiday apartment owners: if guests can’t book New Year’s on your website, they book it on Booking.com.\n\nPeople book holidays on their phones at night. A typical holiday apartment homepage says: ring the office to book. The office is shut. So they book on Booking.com instead. On a 3-night, $1,020 New Year’s stay, Booking.com keeps about 15%, which is $153.\n\nThe redesign says how many apartments are left on the first photo, shows the dates and the minimum stay with the price, and books it with one button. No phone call.\n\nComment AUDIT for a free check of your website. I look at it on a phone and tell you what to fix first, in plain English.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "tiktok": "Holiday apartments: if guests can’t book New Year’s on your website, they use Booking.com. Comment AUDIT for a free check of your website. #accommodationmarketing #tourismbusiness #webdesign"
  },
  "alt": [
   "Website redesign, for holiday apartment owners. New Year’s guests can’t book on your website tonight. This homepage says to ring the office. At 9 pm, they book on Booking.com instead. A phone showing the usual holiday apartment homepage, angled, its ‘bookings are by phone only’ line ringed.",
@@ -22,7 +23,7 @@
   "The usual homepage with numbered problems: Christmas and New Year bookings by phone only, rates on application, and an office open Monday to Friday, 9am to 4pm.",
   "The redesign: ‘New Year’s: 2 apartments left’ on the first photo, a 2-bedroom sea-view apartment for Tue 29 Dec to Fri 1 Jan, 3 nights at $340 a night, $1,020, booked with one button, and the minimum stays listed.",
   "9 pm, a parent wants New Year’s at the beach. Who gets the booking? Your site now, phone bookings only and the office is shut: not you. Booking.com: Booking.com, which keeps about $153 of the $1,020 stay. Your site redesigned, which shows the nights left and the price and books it: you.",
-  "Can someone book yours tonight? Save this. Check your own website tonight. Try to book a night on your own website after the office shuts. Follow for one website fix a day."
+  "Can someone book yours tonight? Comment AUDIT and I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first, in plain English."
  ],
  "data": {
   "audience": "Holiday apartment owners",
@@ -140,8 +141,8 @@
    "dm": true,
    "rec": false,
    "kicker": "Can someone book yours tonight?",
-   "headline": "Save this. Check your own website tonight.",
-   "sub": "Try to book a night on your own website after the office shuts. Follow for one website fix a day."
+   "headline": "Comment AUDIT.",
+   "sub": "I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first, in plain English."
   }
  },
  "published": {}

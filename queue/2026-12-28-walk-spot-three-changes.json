@@ -13,10 +13,10 @@
   "youtube": "2026-12-28T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "One roofer’s website, before and after. Can you spot 3 changes?\n\nThe first line now says what they fix. The photos are of their own jobs. And there is a call button that stays on the screen.\n\nDid you get all three? Follow for more before and afters.\n\n#webdesign #websitedesign #websitetips #beforeandafter #smallbusinessowner",
+  "instagram": "One roofer’s website, before and after. Can you spot 3 changes?\n\nThe first line now says what they fix. The photos are of their own jobs. And there is a call button that stays on the screen.\n\nDid you get all three? Save this, and look for the same three on your own website.\n\n#webdesign #websitedesign #websitetips #beforeandafter #smallbusinessowner",
   "youtube": {
    "title": "Can you spot 3 changes? One website, before and after",
-   "description": "One roofer’s website, before and after. The first line now says what they fix. The photos are of their own jobs. And there is a call button that stays on the screen.\n\nFollow for more before and afters.\n\n#webdesign #websitetips #beforeandafter"
+   "description": "One roofer’s website, before and after. The first line now says what they fix. The photos are of their own jobs. And there is a call button that stays on the screen.\n\nSave this, and look for the same three on your own website.\n\n#webdesign #websitetips #beforeandafter"
   }
  },
  "alt": [],
@@ -82,8 +82,8 @@
    },
    {
     "focus": "both",
-    "text": "One. The first line.",
-    "vo": "One. The first line now says what they fix.",
+    "text": "One. It says what they fix.",
+    "vo": "One. Now it says what they fix.",
     "left": [
      {
       "tap": "headline",
@@ -99,8 +99,8 @@
    },
    {
     "focus": "right",
-    "text": "Two. Real photos.",
-    "vo": "Two. Real photos of their own jobs.",
+    "text": "Two. The photos are their own.",
+    "vo": "Two. The photos are their own jobs.",
     "left": [
      {
       "tap": "page",
@@ -116,8 +116,8 @@
    },
    {
     "focus": "both",
-    "text": "Three. A call button.",
-    "vo": "Three. A call button that stays on screen.",
+    "text": "Three. There is a call button.",
+    "vo": "Three. There is a call button that stays.",
     "left": [
      {
       "tap": "hours",
@@ -134,14 +134,14 @@
    {
     "focus": "end",
     "text": "",
-    "vo": "[warm] Did you get all three? Follow for more."
+    "vo": "[warm] Did you get all three? Save this, and check your own website."
    }
   ],
   "cta": {
-   "mode": "follow",
+   "mode": "save",
    "kicker": "Did you get all three?",
-   "headline": "Follow for more.",
-   "sub": "More before and afters like this one."
+   "headline": "Save this.",
+   "sub": "Look for the same three on your own website."
   }
  },
  "published": {},

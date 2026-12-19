@@ -67,7 +67,7 @@
     "vo": "[direct] Is your website showing your holiday hours?"
    },
    {
-    "tag": "The usual website",
+    "tag": "Before",
     "text": "This one shows the *usual* hours.",
     "vo": "[dry] This one still shows the usual hours, Monday to Friday.",
     "phone": {
@@ -75,7 +75,7 @@
     }
    },
    {
-    "tag": "Fixed",
+    "tag": "After",
     "bg": "blue",
     "text": "The top says open *today*.",
     "vo": "[upbeat] Here it is, fixed. The top says open today.",

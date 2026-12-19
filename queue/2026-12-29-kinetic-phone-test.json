@@ -14,11 +14,11 @@
   "tiktok": "2026-12-29T12:45:00+11:00"
  },
  "captions": {
-  "instagram": "Business owners: test your own website on your phone. It takes half a minute.\n\nOpen it on your phone, not your computer. Read the first line without zooming. Then press the main button with your thumb. All three should be easy.\n\nSave this and test yours tonight. Follow for more plain website tips.\n\n#smallbusinessowner #websitetips #smallbusinesstips #webdesign",
-  "tiktok": "Business owners: test your website on your phone. Open it, read the first line without zooming, press the main button with your thumb. Save this and try it tonight. #smallbusinessowner #websitetips #webdesign",
+  "instagram": "Business owners: test your own website on your phone. It takes half a minute.\n\nOpen it on your phone, not your computer. Read the first line without zooming. Then tap the biggest button with your thumb. All three should be easy. If one is hard, fix that one first.\n\nSave this and test yours tonight. Follow for more plain website tips.\n\n#smallbusinessowner #websitetips #smallbusinesstips #webdesign",
+  "tiktok": "Business owners: test your website on your phone. Open it, read the first line without zooming, tap the biggest button with your thumb. Save this and try it tonight. #smallbusinessowner #websitetips #webdesign",
   "youtube": {
    "title": "Test your own website on your phone: 3 steps",
-   "description": "Business owners: open your website on your phone, not your computer. Read the first line without zooming. Then press the main button with your thumb. All three should be easy.\n\nSave this and test yours tonight.\n\n#smallbusinessowner #websitetips #webdesign"
+   "description": "Business owners: open your website on your phone, not your computer. Read the first line without zooming. Then tap the biggest button with your thumb. All three should be easy. If one is hard, fix that one first.\n\nSave this and test yours tonight.\n\n#smallbusinessowner #websitetips #webdesign"
   }
  },
  "alt": [],
@@ -88,17 +88,17 @@
    {
     "tag": "Step 3",
     "bg": "ink",
-    "text": "Press the main *button*.",
-    "vo": "Three. Press the main button with your thumb.",
+    "text": "Tap the biggest *button*.",
+    "vo": "Three. Tap the biggest button with your thumb.",
     "phone": {
      "focus": "book"
     }
    },
    {
-    "tag": "Passed?",
+    "tag": "If one is hard",
     "bg": "blue",
-    "text": "All three should be *easy*.",
-    "vo": "[upbeat] All three should be easy."
+    "text": "Fix that one *first*.",
+    "vo": "[upbeat] If one of them is hard, fix that one first."
    },
    {
     "text": "",

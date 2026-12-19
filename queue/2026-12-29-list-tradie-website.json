@@ -4,7 +4,8 @@
  "funnel": "top",
  "experiment": {
   "breadth": "niche",
-  "topic": "tradie-website-list"
+  "topic": "tradie-website-list",
+  "hookShape": "list"
  },
  "design": 2,
  "schedule": {
@@ -18,7 +19,7 @@
  "alt": [
   "Tradies: 15 things your website needs to win the call. Small phones show example trade websites.",
   "The first screen. 1, name the job you fix: Blocked drain, no hot water. Their problem, in their words. 2, a number that rings: Tapping it on a phone should start the call. 3, list your suburbs: People want a tradie near them. Say where you go. 4, say when you can come: Today, this week, weekends. Tell them before they have to ask. 5, keep the button in reach: The Call button should stay on screen while they scroll.",
-  "Proof you are real. 6, show your own jobs: Photos of work you did, not stock pictures. 7, say you are licensed: Licensed and insured, said plainly near the top. 8, point to your reviews: Link to your Google reviews so people can read them. 9, say what you promise: A fixed price before you start, a warranty, when you charge. 10, give a rough price: Even a from price or a price range saves a phone call.",
+  "Proof you are real. 6, show your own jobs: Photos of work you did, not bought pictures. 7, say you are licensed: Licensed and insured, said plainly near the top. 8, point to your reviews: Link to your Google reviews so people can read them. 9, say what you promise: A fixed price before you start, a warranty, when you charge. 10, give a rough price: Even a starting price or a price range saves a phone call.",
   "Easy to reach. 11, keep the form short: Name, number and what is wrong. That is enough to ring back. 12, let them send a photo: A picture of the leak tells you more than a paragraph. 13, say when you will reply: Within the hour, or by tomorrow morning. Then do it. 14, cover after hours: Say what to do when it can’t wait until morning. 15, match your google listing: Same name, number and hours as your Google profile.",
   "Worth keeping. Save this. Check yours tonight. Open your website on your phone and go down the list. Follow for one website fix a day."
  ],
@@ -118,7 +119,7 @@
     "items": [
      {
       "name": "Show your own jobs",
-      "why": "Photos of work you did, not stock pictures.",
+      "why": "Photos of work you did, not bought pictures.",
       "visual": {
        "screen": "southgate-after",
        "focus": "job-photos"
@@ -153,7 +154,7 @@
      },
      {
       "name": "Give a rough price",
-      "why": "Even a from price or a price range saves a phone call.",
+      "why": "Even a starting price or a price range saves a phone call.",
       "visual": {
        "screen": "brindlow-after",
        "focus": "quote",

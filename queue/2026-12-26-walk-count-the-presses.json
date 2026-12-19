@@ -5,7 +5,7 @@
  "funnel": "top",
  "experiment": {
   "breadth": "anyone",
-  "topic": "count-the-presses",
+  "topic": "taps-to-a-price",
   "hookShape": "question"
  },
  "schedule": {
@@ -13,47 +13,47 @@
   "youtube": "2026-12-26T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Same motel, two websites. How many presses does it take to book a room?\n\nOn the first website you type the dates, press search, and still see no price. On the second, the price is already showing and one press books it.\n\nSave this, then count the presses on your own website.\n\n#webdesign #websitedesign #websitetips #beforeandafter #smallbusinessowner",
+  "instagram": "One motel’s website, before and after. How many taps until you see a price?\n\nBefore, you type two dates, tap search, and still see no price. After, the price is on the first page before you tap anything.\n\nSave this, then count the taps to a price on your own website.\n\n#webdesign #websitedesign #websitetips #beforeandafter #smallbusinessowner",
   "youtube": {
-   "title": "How many presses to book a room? Same motel, two websites",
-   "description": "On the first website you type the dates, press search, and still see no price. On the second, the price is already showing and one press books it.\n\nSave this, then count the presses on your own website.\n\n#webdesign #websitetips #beforeandafter"
+   "title": "How many taps to a price? One website, before and after",
+   "description": "Before, you type two dates, tap search, and still see no price. After, the price is on the first page before you tap anything.\n\nSave this, then count the taps to a price on your own website.\n\n#webdesign #websitetips #beforeandafter"
   }
  },
  "alt": [],
  "hooks": [
   {
-   "text": "How many presses to book a room?",
+   "text": "How many taps to a price?",
    "structure": "2 motion toward the payoff",
    "score": 8,
    "picked": true
   },
   {
-   "text": "Same motel, 2 websites. Count the presses.",
+   "text": "Same motel, 2 websites. Count the taps.",
    "structure": "2 motion toward the payoff",
    "score": 8,
    "runnerUp": true
   },
   {
-   "text": "3 presses and still no price.",
+   "text": "3 taps and still no price.",
    "structure": "1 promise and proof",
    "score": 7
   },
   {
-   "text": "One press should be enough to book.",
+   "text": "Your price can be on the first page.",
    "structure": "5 capability",
    "score": 6
   },
   {
-   "text": "Stop making people type the dates twice.",
+   "text": "Stop making people search for your price.",
    "structure": "4 command",
-   "score": 5
+   "score": 6
   }
  ],
  "data": {
   "trialReel": true,
   "mode": "walk",
-  "counterLabel": "presses",
-  "audience": "Anyone who books online",
+  "counterLabel": "taps",
+  "audience": "Anyone with a website",
   "business": "Wattle Creek Motel",
   "before": {
    "screen": "screens/wattlecreek-before.json"
@@ -63,12 +63,12 @@
   },
   "clock": "21:20",
   "labels": {
-   "left": "First website",
-   "right": "Second website"
+   "left": "Before",
+   "right": "After"
   },
   "done": {
    "left": "✕ Still no price",
-   "right": "✓ Booked"
+   "right": "✓ Price showing"
   },
   "voice": {
    "oneTake": true
@@ -76,13 +76,13 @@
   "beats": [
    {
     "focus": "both",
-    "text": "How many presses to book?",
-    "vo": "[curious] Same motel, two websites. How many presses to book a room?"
+    "text": "How many taps to a price?",
+    "vo": "[curious] One motel’s website, before and after. How many taps to a price?"
    },
    {
     "focus": "left-big",
-    "text": "First website: dates, then search.",
-    "vo": "[brisk] First website: two dates, then search.",
+    "text": "Before: two dates, then search.",
+    "vo": "[brisk] Before: two dates, then search.",
     "left": [
      {
       "type": [
@@ -101,8 +101,8 @@
    },
    {
     "focus": "left-big",
-    "text": "3 presses. Still no price.",
-    "vo": "[dry] Three presses in, and still no price.",
+    "text": "3 taps and still no price.",
+    "vo": "[dry] Three taps in, and still no price.",
     "left": [
      {
       "sheet": true,
@@ -116,47 +116,43 @@
    },
    {
     "focus": "right-big",
-    "text": "Second website: one press books it.",
-    "vo": "[upbeat] Second website: the price is showing. One press books it.",
+    "text": "After: the price is there.",
+    "vo": "[upbeat] After: the price is there on the first page.",
     "right": [
      {
-      "tap": "book",
-      "at": 1.6
-     },
-     {
       "sheet": true,
-      "at": 1.9
+      "at": 1.7
      }
     ]
    },
    {
     "focus": "end",
     "text": "",
-    "vo": "[warm] Save this, and count the presses on yours."
+    "vo": "[warm] Save this, and count the taps on your own website."
    }
   ],
   "sheets": {
    "left": {
     "kind": "web",
-    "title": "Step 2 of 6: Select your room",
+    "title": "Select your room",
     "sub": "Room rates are displayed once you have selected your room type.",
     "button": "CONTINUE"
    },
    "right": {
     "kind": "booked",
-    "title": "Booking confirmed",
-    "sub": "Queen room · Sat 9 to Mon 11 Jan"
+    "title": "Price found",
+    "sub": "It was on the first page. No taps."
    }
   },
   "lost": {
-   "title": "3 presses, no price",
-   "sub": "Four more steps to go"
+   "title": "3 taps, no price",
+   "sub": "And more pages to go"
   },
   "cta": {
    "mode": "save",
    "kicker": "Try it tonight",
    "headline": "Save this.",
-   "sub": "Count the presses on your own website."
+   "sub": "Count the taps to a price on your own website."
   }
  },
  "published": {},

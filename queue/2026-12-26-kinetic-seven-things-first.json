@@ -12,12 +12,12 @@
   "instagram": "2026-12-26T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Business owners: 7 things people look for on your website first.\n\nWhat you do, where you are, if you are open, what it costs, a real photo, one clear button and a number to ring. Each one should be easy to find at a glance.\n\nSave this and check your own website tonight. Follow for more plain website tips.\n\n#smallbusinessowner #websitetips #smallbusinesstips #webdesign"
+  "instagram": "Business owners: 7 things people look for on your website first.\n\nWhat you do, where you are, if you are open, what it costs, a real photo, a button to book or call, and a number to ring. Each one should be easy to find at a glance.\n\nSave this and check your own website tonight. Follow for more plain website tips.\n\n#smallbusinessowner #websitetips #smallbusinesstips #webdesign"
  },
  "alt": [],
  "hooks": [
   {
-   "text": "7 things people look for first.",
+   "text": "7 things people look for on your website.",
    "structure": "1 promise and proof",
    "score": 8,
    "picked": true
@@ -58,7 +58,7 @@
   "beats": [
    {
     "big": "7",
-    "text": "things people look for *first*.",
+    "text": "things people look for on your *website*.",
     "vo": "[firm] Seven things people look for first on your website."
    },
    {
@@ -108,8 +108,8 @@
    },
    {
     "tag": "6",
-    "text": "One clear *button*.",
-    "vo": "Six. One clear button.",
+    "text": "A button to book or *call*.",
+    "vo": "Six. A button to book or call.",
     "phone": {
      "screen": "thornquill-after",
      "focus": "book"

@@ -74,15 +74,15 @@
     "show": "before",
     "focus": "welcome",
     "tags": "First line: Welcome to",
-    "text": "It says welcome.",
-    "vo": "[dry] It says welcome, then the name again."
+    "text": "This one says welcome.",
+    "vo": "[dry] This one says welcome, then the name again."
    },
    {
     "show": "before",
     "focus": "nestled",
     "tags": "Next line: nestled in the heart",
-    "text": "It never says what it is.",
-    "vo": "Then, nestled in the heart. It never says what it is."
+    "text": "It never says what it sells.",
+    "vo": "Then, nestled in the heart. It never says what it sells."
    },
    {
     "show": "after",
