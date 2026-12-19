@@ -106,7 +106,7 @@ def report(rows: list[dict], days: int) -> str:
         out.append(f"- {g}: {sum(v) / len(v):.1f} over {len(v)} posts")
     best, worst = rows and max(rows, key=lambda r: score(r["m"])), min(rows, key=lambda r: score(r["m"]))
     out += ["", f"Best: {best['id']} on {best['platform']}. Worst: {worst['id']} on {worst['platform']}.",
-            ""] + remix_section(rows) + [
+            ""] + variant_section(rows) + remix_section(rows) + [
             "", "Writer: read this, say in the PR body what you're repeating from the best posts and "
             "what you're dropping from the worst, queue the remixes above, then close this issue."]
     return "\n".join(out)
@@ -126,6 +126,46 @@ def winners(rows: list[dict], top: int = 3) -> list[dict]:
         if signal and sc >= 2 * median and (r["id"] not in best or sc > score(best[r["id"]]["m"])):
             best[r["id"]] = r
     return sorted(best.values(), key=lambda r: -score(r["m"]))[:top]
+
+
+def hook_of(spec: dict) -> str:
+    """The opening line a viewer gets: the cover hook, the number flash's hook, or the first beat's words."""
+    d = spec.get("data") or {}
+    hook = d.get("hook") or (d.get("flash") or {}).get("hook") or ((d.get("beats") or [{}])[0].get("text")) \
+        or ((d.get("beats") or [{}])[0].get("vo")) or ""
+    return str(hook.get("text", "") if isinstance(hook, dict) else hook)
+
+
+def variant_section(rows: list[dict]) -> list[str]:
+    """Hook variants ("variantOf": "<first id>", WRITER.md "Daily mix"): each idea's edits side by side, and
+    which opening line won. A spec's score is its average over the platforms it has numbers for."""
+    per_spec: dict[str, dict] = {}
+    for r in rows:
+        e = per_spec.setdefault(r["id"], {"scores": [], "hook": r.get("hook", ""), "root": r.get("variantOf") or r["id"],
+                                          "format": r.get("format", "")})
+        e["scores"].append(score(r["m"]))
+    groups: dict[str, list[str]] = {}
+    for sid, e in per_spec.items():
+        groups.setdefault(e["root"], []).append(sid)
+    out = []
+    for root, ids in sorted(groups.items()):
+        if not any(per_spec[i]["root"] != i for i in ids):
+            continue  # no variant of this post in the window
+        avg = {i: sum(per_spec[i]["scores"]) / len(per_spec[i]["scores"]) for i in ids}
+        ranked = sorted(ids, key=lambda i: -avg[i])
+        out.append(f"- Idea `{root}`:" + ("" if root in ids else " (the first edit was posted before this window)"))
+        for i in ranked:
+            e = per_spec[i]
+            label = "first edit" if i == root else "variant"
+            out.append(f"  - `{i}` ({label}, {e['format']}): \"{e['hook'][:60]}\" scored {avg[i]:.1f}")
+        if len(ranked) < 2:
+            out.append("  - Nothing to compare it with yet.")
+        elif avg[ranked[0]] == avg[ranked[1]]:
+            out.append("  - No winner: the top two scored the same.")
+        else:
+            out.append(f"  - Winner: `{ranked[0]}`, \"{per_spec[ranked[0]]['hook'][:60]}\". "
+                       "It goes on the grid next week as a story video or carousel.")
+    return (["**Hook variants** (same idea, different opening):", ""] + out + [""]) if out else []
 
 
 def remix_section(rows: list[dict]) -> list[str]:
@@ -173,7 +213,7 @@ def main(argv: list[str]) -> int:
             m = metrics_for(http, key, str(entry["id"]))
         rows.append({"id": spec["id"], "platform": platform, "format": spec.get("format", ""),
                      "variant": (spec.get("experiment") or {}).get("variant"),
-                     "hook": str((spec.get("data") or {}).get("hook") or ((spec.get("data") or {}).get("beats") or [{}])[0].get("text") or ""),
+                     "hook": hook_of(spec), "variantOf": spec.get("variantOf"),
                      "m": m, "spec": spec})
     text = report(rows, args.days)
     if args.calibrate:

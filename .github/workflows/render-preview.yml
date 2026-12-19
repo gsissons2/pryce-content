@@ -102,6 +102,8 @@ jobs:
           git diff --name-only --diff-filter=AMR "origin/${BASE_REF}...HEAD" > "$RUNNER_TEMP/changed.txt"
           cat "$RUNNER_TEMP/changed.txt"
           set +e
+          # also runs the grid check (engine/grid.py) and the style rotation check (engine/mix.py);
+          # both only add warnings to the comment and to this run, they never fail it
           python -m publish.preview --pr "$PR" --changed "$RUNNER_TEMP/changed.txt" \
             --comment "$RUNNER_TEMP/preview-comment.md" --media-dir _media \
             --summary "$RUNNER_TEMP/preview-summary.json"
