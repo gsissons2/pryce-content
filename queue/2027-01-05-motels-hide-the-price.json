@@ -7,30 +7,30 @@
   "instagram": "2027-01-05T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Motel owners: can a guest see your price without tapping anything?\n\nOn 9 Dec I opened 15 independent Gippsland motel homepages. 13 showed no price. Comment DATES and I’ll record yours.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
+  "instagram": "Motel owners: can a guest see your room price on your homepage without tapping anything?\n\nOn 9 Dec I opened 15 independent Gippsland motel homepages. 13 showed no price. Booking.com always shows one, so that is where guests book.\n\nComment DATES and I’ll send you a free 2-minute video of your homepage on a phone, showing whether a guest can find your price.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
  },
  "hooks": [
   {
-   "text": "13 of 15 motel homepages hide the price.",
+   "text": "13 of 15 motel homepages hide prices.",
    "score": 9,
    "picked": true
   },
   {
-   "text": "Motel owners: can a guest see your price?",
-   "score": 7,
+   "text": "Guests can’t see your room price, so they book on Booking.com.",
+   "score": 8,
    "runnerUp": true
   },
   {
-   "text": "No price on your homepage? Booking.com has one.",
+   "text": "Can a guest see your room price without tapping?",
    "score": 8
   },
   {
-   "text": "New year, same homepage, still no price.",
-   "score": 6
+   "text": "Booking.com shows a price. 13 of 15 motel homepages don’t.",
+   "score": 7
   },
   {
-   "text": "Your motel’s price is a secret. Why?",
-   "score": 5
+   "text": "Put your room price at the top of your homepage tonight.",
+   "score": 6
   }
  ],
  "alt": [],
@@ -38,6 +38,7 @@
   "Pryce Digital check of independent Gippsland accommodation homepages listed on the regional tourism board’s site, each opened once on 9 Dec 2026, chains left out (assets/proof/scan-gippsland/result.json): 13 of 15 motel homepages showed no price (n_motels, motels_no_price)"
  ],
  "data": {
+  "audience": "Motel owners",
   "scene": "kinetic",
   "voice": {
    "oneTake": true
@@ -45,33 +46,42 @@
   "beats": [
    {
     "big": "13",
-    "tag": "Gippsland motels · checked 9 Dec",
+    "tag": "We checked 15 Gippsland motel websites",
     "bg": "ink",
-    "text": "of 15 homepages *hide* the price.",
-    "vo": "[firm] 13 of 15 motel homepages hide the price. Is yours one?"
+    "text": "of 15 motel homepages *hide* prices.",
+    "vo": "[firm] Thirteen of fifteen motel homepages hide prices. Is yours one?"
    },
    {
     "bg": "amber",
-    "text": "Booking.com shows *one*.",
-    "vo": "[dry] Booking.com shows one. Guests book there."
+    "text": "So guests book on *Booking.com*.",
+    "vo": "[dry] Booking.com shows a price. So guests book on Booking.com."
    },
    {
     "bg": "blue",
     "tag": "Do this tonight",
-    "text": "Yours. *First* screen.",
-    "vo": "[brisk] Put yours on the first screen. Tonight."
+    "text": "Put your *price* at the top.",
+    "phone": {
+     "screen": "wattlecreek-after",
+     "focus": "booking"
+    },
+    "vo": "[brisk] Tonight, put your price at the top of your homepage."
    },
    {
     "text": "",
-    "vo": "[warm] Want yours checked? Comment DATES."
+    "vo": "[warm] Comment DATES for a free check of yours."
    }
   ],
   "cta": {
    "word": "DATES",
    "kicker": "Can a guest see your price?",
-   "sub": "I’ll send a 2-minute recording of your homepage on a phone, and the first thing I’d fix."
+   "sub": "Comment DATES and I’ll send you a free 2-minute video of your homepage on a phone."
   },
-  "trialReel": true
+  "trialReel": true,
+  "phone": {
+   "screen": "wattlecreek-before",
+   "side": "right",
+   "focus": "engine"
+  }
  },
  "published": {}
 }

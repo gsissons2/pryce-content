@@ -9,39 +9,40 @@
   "tiktok": "2027-01-07T12:45:00+11:00"
  },
  "captions": {
-  "instagram": "Plumbers: how many boxes does your quote form have before it asks what’s wrong?\n\nCount them tonight. Comment PIPE and I’ll send a 2-minute recording of your homepage on a phone.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
-  "tiktok": "Plumbers: your website asks 7 things before the leak. We counted the taps. How many is yours? Comment PIPE #plumbingbusiness #tradiebusiness #webdesign",
+  "instagram": "Plumbers: someone with a burst pipe won’t fill in a long quote form. They ring the plumber they can reach in one tap.\n\nTonight, open your own website on your phone and count the boxes on your quote form.\n\nComment PIPE and I’ll send you a free 2-minute video of your homepage on a phone, with the taps counted.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "tiktok": "Plumbers: someone with a burst pipe won’t fill in a long quote form. We counted the taps on a typical plumber’s website. Comment PIPE for a free 2-minute video of yours. #plumbingbusiness #tradiebusiness #webdesign",
   "youtube": {
    "title": "How to get more leads as a plumber: count your quote form",
-   "description": "We tried to get a plumber from a typical plumber’s website on a phone and counted the taps: five, and the form still hadn’t asked what was wrong. On the redesign it takes one. One step for tonight: count the boxes on your own quote form. Comment PIPE for a free 2-minute recording, or visit prycedigital.com/audit"
+   "description": "We tried to reach a plumber from a typical plumber’s website on a phone and counted the taps. After five taps the form still had not asked what was wrong. On the rebuilt site, one tap starts the call. One step for tonight: count the boxes on your own quote form. Comment PIPE and I’ll send you a free 2-minute video of your homepage on a phone, or visit prycedigital.com/audit"
   }
  },
  "hooks": [
   {
-   "text": "Plumbers: your website asks 7 things before the leak.",
+   "text": "Your long quote form loses jobs.",
    "score": 9,
    "picked": true
   },
   {
-   "text": "Plumbers: 5 taps in, still no ‘what’s wrong?’",
+   "text": "5 taps into your quote form, the customer gives up.",
    "score": 8,
    "runnerUp": true
   },
   {
-   "text": "Burst pipe. Your website wants my postcode.",
+   "text": "Someone with a burst pipe won’t fill in your quote form.",
    "score": 8
   },
   {
-   "text": "Count the boxes on your quote form.",
+   "text": "Count the boxes on your own quote form tonight.",
    "score": 6
   },
   {
-   "text": "Is your quote form losing jobs?",
-   "score": 4
+   "text": "One tap should start the call on your website.",
+   "score": 6
   }
  ],
  "alt": [],
  "data": {
+  "audience": "Plumbers",
   "mode": "walk",
   "business": "Southgate Plumbing",
   "before": {
@@ -52,8 +53,8 @@
   },
   "clock": "06:52",
   "labels": {
-   "left": "The usual website",
-   "right": "Our redesign"
+   "left": "A typical plumber’s site",
+   "right": "The same site, rebuilt"
   },
   "done": {
    "left": "✕ Rang another plumber",
@@ -65,8 +66,8 @@
   "beats": [
    {
     "focus": "both",
-    "text": "7 things before the leak.",
-    "vo": "[dry] Plumbers. Your website asks seven things before the leak.",
+    "text": "Your long quote form loses jobs.",
+    "vo": "[dry] Your website’s long quote form loses you jobs. Watch a customer with a burst pipe.",
     "left": [
      {
       "tap": "quote-form",
@@ -76,8 +77,8 @@
    },
    {
     "focus": "left-big",
-    "text": "Name, email, phone, street…",
-    "vo": "[brisk] First name... last name... email... phone... street...",
+    "text": "It asks name, email, phone, street.",
+    "vo": "[brisk] It asks first name, last name, email, phone, street...",
     "left": [
      {
       "type": [
@@ -94,8 +95,8 @@
    },
    {
     "focus": "left-big",
-    "text": "Five taps. They ring someone else.",
-    "vo": "[dry] Five taps. They ring someone else.",
+    "text": "5 taps in, they give up.",
+    "vo": "[dry] Five taps in, they give up and ring another plumber.",
     "left": [
      {
       "lost": true,
@@ -105,8 +106,8 @@
    },
    {
     "focus": "right-big",
-    "text": "One tap. Talking.",
-    "vo": "[upbeat] Ours: one tap. Talking.",
+    "text": "Rebuilt, one tap starts the call.",
+    "vo": "[upbeat] Rebuilt, one tap starts the call.",
     "right": [
      {
       "tap": "call",
@@ -121,7 +122,7 @@
    {
     "focus": "end",
     "text": "Comment PIPE.",
-    "vo": "[warm] Count yours. Comment PIPE."
+    "vo": "[warm] How long is your form? Comment PIPE for a free check."
    }
   ],
   "sheets": {
@@ -139,12 +140,12 @@
   },
   "lost": {
    "title": "Rang another plumber",
-   "sub": "5 taps · never asked what’s wrong"
+   "sub": "5 taps · still not asked what’s wrong"
   },
   "cta": {
    "word": "PIPE",
-   "kicker": "How many taps is yours?",
-   "sub": "I’ll send a 2-minute recording of your homepage on a phone, with the taps counted."
+   "kicker": "How many taps is your quote form?",
+   "sub": "Comment PIPE and I’ll send you a free 2-minute video of your homepage on a phone, with the taps counted."
   },
   "trialReel": true
  },

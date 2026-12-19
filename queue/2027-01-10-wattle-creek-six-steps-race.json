@@ -9,39 +9,40 @@
   "tiktok": "2027-01-10T12:45:00+11:00"
  },
  "captions": {
-  "instagram": "Motel owners: Australia Day weekend is being booked now. Six steps, or one button?\n\nComment DATES and I’ll send a 2-minute recording of your booking page on a phone.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
-  "tiktok": "Motel owners: same guest, same long weekend, two websites. Six steps, or one button? Which is yours? Comment DATES #accommodationmarketing #tourismbusiness #webdesign",
+  "instagram": "Motel owners: how many steps does it take to book a room on your website?\n\nAustralia Day weekend is being booked now. A guest who is asked for their dates twice gives up and books somewhere else.\n\nComment DATES and I’ll send you a free 2-minute video of your booking page on a phone, with the steps counted.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "tiktok": "Motel owners: how many steps does it take to book a room on your website? The same guest tries two motel websites. Comment DATES for a free 2-minute video of yours. #accommodationmarketing #tourismbusiness #webdesign",
   "youtube": {
-   "title": "How to get more direct bookings: 6 steps or 1 button?",
-   "description": "Same guest, same Australia Day weekend, two typical motel websites on a phone. One asks for the dates again at step one of six. One books with a single button. One step for tonight: count the steps on your own booking page. Comment DATES for a free 2-minute recording, or visit prycedigital.com/audit"
+   "title": "How to get more direct bookings: count your booking steps",
+   "description": "The same guest books the same Australia Day weekend on two typical motel websites on a phone. One takes six steps and asks for the dates twice. One books with a single button. One step for tonight: count the steps on your own booking page. Comment DATES and I’ll send you a free 2-minute video of your booking page on a phone, or visit prycedigital.com/audit"
   }
  },
  "hooks": [
   {
-   "text": "Motels: 6 steps, or 1 button?",
+   "text": "Your booking page takes 6 steps.",
    "score": 9,
    "picked": true
   },
   {
-   "text": "Same guest, two motel websites. One’s on step 1 of 6.",
+   "text": "Your website asks guests for their dates twice.",
    "score": 8,
    "runnerUp": true
   },
   {
-   "text": "Your booking page asks for the dates twice.",
+   "text": "The same guest tries two motel websites. One takes 6 steps.",
+   "score": 8
+  },
+  {
+   "text": "How many steps does it take to book a room on your website?",
    "score": 7
   },
   {
-   "text": "Six steps to book a $417 long weekend?",
+   "text": "A guest gives up at step 2 of 6 on your booking page.",
    "score": 7
-  },
-  {
-   "text": "Australia Day weekend: is your booking page ready?",
-   "score": 5
   }
  ],
  "alt": [],
  "data": {
+  "audience": "Motel owners",
   "business": "Wattle Creek Motel",
   "before": {
    "screen": "screens/wattlecreek-before.json"
@@ -52,12 +53,12 @@
   "clock": "21:15",
   "clockSec": 4,
   "labels": {
-   "left": "6-step booking",
-   "right": "1 button"
+   "left": "6 steps to book",
+   "right": "1 button to book"
   },
   "done": {
    "left": "✕ Booked somewhere else",
-   "right": "✓ Booked direct"
+   "right": "✓ Booked on your site"
   },
   "voice": {
    "oneTake": true
@@ -65,8 +66,8 @@
   "beats": [
    {
     "focus": "both",
-    "text": "Motels: 6 steps, or 1 button?",
-    "vo": "[urgent] Motels. Your website: six steps, or one button?",
+    "text": "Your booking page takes 6 steps.",
+    "vo": "[urgent] Your website’s booking page takes six steps. Same guest, two motels.",
     "left": [
      {
       "type": [
@@ -91,8 +92,8 @@
    },
    {
     "focus": "left",
-    "text": "Dates again. Step one of six.",
-    "vo": "[brisk] This one asks the dates again. Step one of six.",
+    "text": "The left site asks dates twice.",
+    "vo": "[brisk] The left site asks for the dates twice.",
     "left": [
      {
       "tap": "engine-button",
@@ -106,13 +107,13 @@
    },
    {
     "focus": "right-big",
-    "text": "Booked. Direct.",
-    "vo": "[upbeat] This one’s booked. Direct."
+    "text": "The right site is already booked.",
+    "vo": "[upbeat] The right site is already booked."
    },
    {
     "focus": "left-big",
-    "text": "She books somewhere else.",
-    "vo": "[sigh] So she books somewhere else.",
+    "text": "So the guest books somewhere else.",
+    "vo": "[sigh] Still on step two, so the guest books somewhere else.",
     "left": [
      {
       "lost": true,
@@ -123,7 +124,7 @@
    {
     "focus": "end",
     "text": "Comment DATES.",
-    "vo": "[warm] Comment DATES. I’ll time yours."
+    "vo": "[warm] How many steps is yours? Comment DATES for a free check."
    }
   ],
   "sheets": {
@@ -141,12 +142,12 @@
   },
   "lost": {
    "title": "Booked somewhere else",
-   "sub": "Step 2 of 6 · dates asked twice"
+   "sub": "Stuck on step 2 of 6 · dates asked twice"
   },
   "cta": {
    "word": "DATES",
-   "kicker": "Six steps, or one button?",
-   "sub": "I’ll send a 2-minute recording of your booking page on a phone, with the steps counted."
+   "kicker": "How many steps does your booking take?",
+   "sub": "Comment DATES and I’ll send you a free 2-minute video of your booking page on a phone, with the steps counted."
   },
   "trialReel": true
  },

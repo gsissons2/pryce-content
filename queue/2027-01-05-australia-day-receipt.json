@@ -8,34 +8,34 @@
   "youtube": "2027-01-05T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Motel owners: what does your Australia Day weekend cost when the guest books on Booking.com?\n\n3 nights at $180 is $540. At 15% that’s $81. Comment DATES and I’ll check where your Book button goes.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "instagram": "Motel owners: if the Book button on your website opens Booking.com, Booking.com keeps about 15% of the booking.\n\nOn an Australia Day weekend of 3 nights at $180 ($540), that is $81. If the guest books on your own website instead, you keep it.\n\nComment DATES and I’ll send you a free 2-minute video of your booking page on a phone, showing where your Book button goes.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
   "youtube": {
    "title": "Booking.com commission Australia: a long weekend, itemised",
-   "description": "Motel owners: 3 nights at $180 is $540. At around 15% commission, $81 goes to Booking.com and you keep $459. Booked on your own site, the $81 stays (less card fees). Comment DATES for a free 2-minute recording of your booking page, or visit prycedigital.com/audit"
+   "description": "Motel owners: 3 nights at $180 is $540. Booking.com keeps about 15% in commission, which is $81, and you keep $459. If the guest books on your own website, the $81 stays with you (less card fees). Comment DATES and I’ll send you a free 2-minute video of your booking page on a phone, or visit prycedigital.com/audit"
   }
  },
  "hooks": [
   {
-   "text": "Motel owners: your website’s Australia Day bill is $81.",
+   "text": "Your website gave Booking.com $81.",
    "score": 9,
    "picked": true
   },
   {
-   "text": "Motels: paying $81 for your own guest?",
+   "text": "Booking.com keeps $81 of your Australia Day weekend.",
    "score": 8,
    "runnerUp": true
   },
   {
-   "text": "Where $81 of your long weekend goes.",
+   "text": "Your Book button opens Booking.com, and that costs you $81.",
+   "score": 8
+  },
+  {
+   "text": "A $540 long weekend pays you $459 on Booking.com.",
    "score": 7
   },
   {
-   "text": "3 nights, $540. You keep $459.",
+   "text": "Guests who book on your own website save you $81.",
    "score": 7
-  },
-  {
-   "text": "Is Booking.com worth it on a long weekend?",
-   "score": 5
   }
  ],
  "alt": [],
@@ -45,33 +45,34 @@
   "Card fees apply to direct bookings and are not included"
  ],
  "data": {
+  "audience": "Motel owners",
   "scene": "receipt",
   "voice": {
    "oneTake": true
   },
   "receipt": {
    "title": "Booking statement",
-   "sub": "Queen room · Sat 23 to Tue 26 Jan"
+   "sub": "Queen room · Australia Day weekend, 3 nights"
   },
   "beats": [
    {
-    "text": "Your Australia Day bill: $81.",
-    "vo": "[dry] Motel owners. Your website’s Australia Day bill: eighty-one dollars.",
+    "text": "Your website gave Booking.com $81.",
+    "vo": "[dry] Your website just gave Booking.com eighty-one dollars.",
     "lines": [
      {
       "l": "3 nights x $180",
       "r": "$540.00"
      },
      {
-      "l": "Commission 15%",
+      "l": "Booking.com keeps 15%",
       "r": "-$81.00",
       "red": true
      }
     ]
    },
    {
-    "text": "Booked on Booking.com.",
-    "vo": "[flat] They booked on Booking.com.",
+    "text": "Your Book button opens Booking.com.",
+    "vo": "[flat] That’s because your Book button opens Booking.com.",
     "lines": [
      {
       "rule": true
@@ -84,14 +85,18 @@
     ]
    },
    {
-    "text": "On your site, it stays.",
-    "vo": "[upbeat] Booked on your site, it stays.",
+    "text": "On your site, you keep $81.",
+    "vo": "[upbeat] If they book on your site, you keep the eighty-one dollars.",
+    "phone": {
+     "screen": "reedmoor-after",
+     "focus": "booking"
+    },
     "lines": [
      {
       "rule": true
      },
      {
-      "l": "Booked direct",
+      "l": "Booked on your own site",
       "r": "+$81.00",
       "big": true
      }
@@ -99,15 +104,19 @@
    },
    {
     "text": "",
-    "vo": "[warm] Want yours checked? Comment DATES."
+    "vo": "[warm] Comment DATES and I’ll check where your Book button goes."
    }
   ],
   "cta": {
    "word": "DATES",
    "kicker": "Where does your Book button go?",
-   "sub": "I’ll send a 2-minute recording of your booking page on a phone, and the first thing I’d fix."
+   "sub": "Comment DATES and I’ll send you a free 2-minute video of your booking page on a phone."
   },
-  "trialReel": true
+  "trialReel": true,
+  "phone": {
+   "screen": "reedmoor-before",
+   "focus": "book"
+  }
  },
  "published": {}
 }

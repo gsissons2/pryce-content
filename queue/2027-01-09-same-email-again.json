@@ -7,34 +7,35 @@
   "instagram": "2027-01-09T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "B&B owners: which question do you answer by email every single week?\n\nPut that answer on your homepage tonight. Comment AUDIT and I’ll send you the link for a free homepage review.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
+  "instagram": "B&B owners: which question do guests email you every single week?\n\nIf it is ‘Can we check in late?’, your website isn’t answering it. Put the answer on your homepage tonight, and guests can book instead of emailing.\n\nComment AUDIT and I’ll send you the link for a free check of your homepage on a phone.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
  },
  "hooks": [
   {
-   "text": "B&B owners: your website sends you this email. Again.",
+   "text": "Guests email you the same question.",
    "score": 9,
    "picked": true
   },
   {
-   "text": "B&B owners: the same question, twice tonight.",
+   "text": "Your website makes guests email you to ask about check-in.",
    "score": 8,
    "runnerUp": true
   },
   {
-   "text": "Stop answering ‘what time is check-in?’",
+   "text": "2 guests asked the same question tonight. Your homepage could answer it.",
    "score": 7
   },
   {
-   "text": "Two emails tonight. Your homepage could answer both.",
+   "text": "Stop answering ‘Can we check in late?’ by email.",
    "score": 7
   },
   {
-   "text": "Your inbox is your homepage’s to-do list.",
-   "score": 5
+   "text": "Put the answer to your most asked question on your homepage.",
+   "score": 6
   }
  ],
  "alt": [],
  "data": {
+  "audience": "B&B owners",
   "scene": "lock",
   "voice": {
    "oneTake": true
@@ -45,21 +46,21 @@
   "beats": [
    {
     "time": "8:14",
-    "text": "Your website sends this email.",
-    "vo": "[dry] B&B owners. Your website sends you this email.",
+    "text": "Guests email you the same question.",
+    "vo": "[dry] Your website makes guests email you the same question.",
     "notes": [
      {
       "app": "Mail",
-      "title": "Booking question",
+      "title": "Question about check-in",
       "body": "Hi, can we check in after 9 pm on Sat 23 Jan?",
       "ago": "now"
      }
     ]
    },
    {
-    "time": "9:02",
-    "text": "And again. Same question.",
-    "vo": "[flat] And again. Same question.",
+    "time": "9:14",
+    "text": "Another guest asks it again.",
+    "vo": "[flat] An hour later, another guest asks it again.",
     "notes": [
      {
       "app": "Mail",
@@ -70,28 +71,28 @@
     ]
    },
    {
-    "time": "9:03",
+    "time": "9:15",
     "text": "Put the answer on your homepage.",
-    "vo": "[brisk] Tonight, put the answer on your homepage.",
+    "vo": "[brisk] Tonight, put the answer on your homepage. Then guests book instead of asking.",
     "notes": [
      {
       "app": "Bookings",
-      "title": "New booking",
-      "body": "Garden Room · Sat 23 to Tue 26 Jan · late check-in, paid",
+      "title": "New booking from your website",
+      "body": "Garden Room, 3 nights. The guest read ‘Late check-in is fine’ and booked.",
       "ago": "now"
      }
     ]
    },
    {
-    "time": "9:03",
+    "time": "9:15",
     "text": "",
-    "vo": "[warm] Which question’s yours? Comment AUDIT."
+    "vo": "[warm] Comment AUDIT for a free check of your homepage."
    }
   ],
   "cta": {
    "word": "AUDIT",
-   "kicker": "Which question is yours?",
-   "sub": "I’ll send the link for a free homepage review: your site on a phone, and what to fix first."
+   "kicker": "Which question do you keep answering?",
+   "sub": "Comment AUDIT and I’ll send you the link for a free check of your homepage on a phone."
   },
   "trialReel": true
  },

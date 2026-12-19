@@ -8,25 +8,25 @@
   "youtube": "2027-01-06T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Cabin park owners: does your homepage say whether the dog can come?\n\n16 of the 33 Gippsland park homepages I opened never mention dogs. Comment DOGS and I’ll record yours.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "instagram": "Cabin park owners: does your homepage say whether the dog can come?\n\n16 of the 33 Gippsland park homepages I opened never mention dogs. A guest who has to ask often books the park that already says yes. On 3 nights at $190, that is a $570 booking.\n\nComment DOGS and I’ll send you a free 2-minute video of your homepage on a phone.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
   "youtube": {
    "title": "How to get more direct bookings: say ‘dogs welcome’ up top",
-   "description": "Cabin and caravan park owners: 16 of the 33 independent Gippsland park homepages I opened on 9 Dec 2026 never mention dogs or pets. A guest who has to ask often books the park that says yes. One step for tonight: put ‘Dogs welcome’ in your first line. Comment DOGS for a free 2-minute recording of your homepage, or visit prycedigital.com/audit"
+   "description": "Cabin and caravan park owners: 16 of the 33 independent Gippsland park homepages I opened on 9 Dec 2026 never mention dogs or pets. A guest who has to ask often books the park that already says yes. One step for tonight: put ‘Dogs welcome’ in the first line of your homepage. Comment DOGS and I’ll send you a free 2-minute video of your homepage on a phone, or visit prycedigital.com/audit"
   }
  },
  "hooks": [
   {
-   "text": "Park owners: your website just lost you $570.",
+   "text": "Your website lost you $570.",
    "score": 9,
    "picked": true
   },
   {
-   "text": "Park owners: does your website say ‘dogs welcome’?",
+   "text": "Does your website say ‘dogs welcome’?",
    "score": 8,
    "runnerUp": true
   },
   {
-   "text": "‘Can we bring the dog?’ Your website should answer.",
+   "text": "A guest asked if dogs can come, then booked another park.",
    "score": 8
   },
   {
@@ -34,7 +34,7 @@
    "score": 8
   },
   {
-   "text": "One unanswered text. Three nights gone.",
+   "text": "One unanswered text cost this park 3 nights.",
    "score": 6
   }
  ],
@@ -44,6 +44,7 @@
   "The sum: 3 nights at $190 is $570 (a typical rate, not a claim about a real park)"
  ],
  "data": {
+  "audience": "Cabin park owners",
   "scene": "chat",
   "business": "Tidewhistle Cabins",
   "voice": {
@@ -51,12 +52,12 @@
   },
   "chat": {
    "name": "Tidewhistle Cabins",
-   "sub": "Booking enquiry"
+   "sub": "A guest asks about booking"
   },
   "beats": [
    {
     "text": "Your website lost you $570.",
-    "vo": "[dry] Park owners. Your website just lost you five hundred and seventy dollars.",
+    "vo": "[dry] Your website lost you five hundred and seventy dollars.",
     "msgs": [
      {
       "time": "Wed 9:14 pm"
@@ -71,21 +72,21 @@
     ]
    },
    {
-    "text": "It never says dogs.",
-    "vo": "[flat] It never says if dogs can come.",
+    "text": "It never says dogs are welcome.",
+    "vo": "[flat] It never says dogs are welcome, so the guest booked another park.",
     "msgs": [
      {
       "time": "Wed 9:52 pm"
      },
      {
       "from": "me",
-      "text": "All good, found a park that says dogs welcome. Booked!"
+      "text": "All good, we found a park that says dogs welcome. Booked 3 nights there!"
      }
     ]
    },
    {
-    "text": "3 nights at $190. Gone.",
-    "vo": "[sigh] Three nights at one ninety. Gone.",
+    "text": "3 nights at $190 is $570.",
+    "vo": "[sigh] Three nights at one ninety is five hundred and seventy dollars.",
     "msgs": [
      {
       "time": "Thu 8:05 am"
@@ -98,13 +99,13 @@
    },
    {
     "text": "",
-    "vo": "[warm] Does yours say it? Comment DOGS."
+    "vo": "[warm] Comment DOGS for a free check of yours."
    }
   ],
   "cta": {
    "word": "DOGS",
-   "kicker": "Does your homepage say it?",
-   "sub": "Tonight: put ‘Dogs welcome’ in your first line. Or I’ll send a 2-minute recording of yours on a phone."
+   "kicker": "Does your homepage say ‘dogs welcome’?",
+   "sub": "Comment DOGS and I’ll send you a free 2-minute video of your homepage on a phone."
   },
   "trialReel": true
  },
