@@ -150,9 +150,10 @@ jobs:
           ZERNIO_TIKTOK_USERNAME: ${{ vars.ZERNIO_TIKTOK_USERNAME || 'prycedigital' }}
           ZERNIO_YOUTUBE_USERNAME: ${{ vars.ZERNIO_YOUTUBE_USERNAME || 'prycedigital' }}
           ZERNIO_TIKTOK_PRIVACY: ${{ vars.ZERNIO_TIKTOK_PRIVACY }}
-          # Graham 19 Dec: TikTok videos post publicly while he's away; photo posts stay inbox drafts
-          # (TikTok rejects public API photo posts). "true" = everything as drafts, "false" = everything public.
-          ZERNIO_TIKTOK_DRAFT: photos
+          # Graham 20 Dec: every TikTok lands in his TikTok inbox as a draft and he posts it by hand
+          # (his calendar reminds him at 12:45 and 19:30). "photos" = videos public, photo posts as drafts;
+          # "false" = everything public.
+          ZERNIO_TIKTOK_DRAFT: "true"
         run: |
           args=(--summary "$RUNNER_TEMP/publish-summary.json")
           if [ "$DRY_RUN" = "true" ]; then args+=(--dry-run); else args+=(--media-dir _media); fi
