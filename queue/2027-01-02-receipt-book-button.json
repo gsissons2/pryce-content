@@ -1,0 +1,111 @@
+{
+ "id": "2027-01-02-receipt-book-button",
+ "format": "scene-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-02T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "B&B owners: the guest found you on your own website. So why did the booking come through Booking.com?\nTap your Book button tonight and see where it goes.\n\nComment DATES and I’ll check yours on a 2-minute recording.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
+ },
+ "alt": [],
+ "variantOf": "2026-12-30-kinetic-own-guest",
+ "hooks": [
+  {
+   "text": "If your Book button opens Booking.com, you pay.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Found on your site. Booked on Booking.com. $60 gone.",
+   "score": 7
+  },
+  {
+   "text": "The $60 receipt for a guest you already had.",
+   "score": 7
+  },
+  {
+   "text": "B&B owners: read this receipt before you sleep.",
+   "score": 5
+  },
+  {
+   "text": "Your own website is selling for Booking.com.",
+   "score": 6
+  }
+ ],
+ "sources": [
+  "About 15% commission on a 2-night, $400 stay is $60."
+ ],
+ "data": {
+  "trialReel": true,
+  "scene": "receipt",
+  "voice": {
+   "oneTake": true
+  },
+  "receipt": {
+   "title": "Booking statement",
+   "sub": "Garden Room · Fri 8 to Sun 10 Jan"
+  },
+  "beats": [
+   {
+    "text": "Your Book button? You pay 15%.",
+    "vo": "[dry] Your website's Book button? Opens Booking.com, you pay fifteen percent.",
+    "lines": [
+     {
+      "l": "Guest found you on",
+      "r": "Your site"
+     },
+     {
+      "l": "Booked through",
+      "r": "Booking.com",
+      "red": true
+     }
+    ]
+   },
+   {
+    "text": "2 nights. $400.",
+    "vo": "[flat] Two nights. Four hundred dollars.",
+    "lines": [
+     {
+      "l": "2 nights x $200",
+      "r": "$400.00"
+     }
+    ]
+   },
+   {
+    "text": "$60 is commission.",
+    "vo": "[dry] Sixty of it is commission.",
+    "lines": [
+     {
+      "l": "Commission 15%",
+      "r": "-$60.00",
+      "red": true
+     },
+     {
+      "rule": true
+     },
+     {
+      "l": "You keep",
+      "r": "$340.00",
+      "big": true
+     }
+    ]
+   },
+   {
+    "text": "A guest already yours.",
+    "vo": "[serious] For a guest already yours."
+   },
+   {
+    "text": "",
+    "vo": "[warm] Want it fixed? Comment DATES."
+   }
+  ],
+  "cta": {
+   "word": "DATES",
+   "kicker": "Where does your Book button go?",
+   "sub": "I’ll send a 2-minute recording of your homepage on a phone, and the first thing I’d fix."
+  }
+ },
+ "published": {}
+}

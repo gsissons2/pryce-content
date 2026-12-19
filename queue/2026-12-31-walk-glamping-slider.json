@@ -1,0 +1,161 @@
+{
+ "id": "2026-12-31-walk-glamping-slider",
+ "format": "race-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-31T07:30:00+11:00",
+  "youtube": "2026-12-31T07:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "Glamping, cabin and B&B owners: does your homepage open on a photo slider? Count the taps from there to a price.\n\nComment DATES and I’ll count yours on a 2-minute recording.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "youtube": {
+   "title": "How to get more direct bookings: lose the homepage photo slider",
+   "description": "A typical glamping homepage opens on a photo slider and an Enquire Now button: four taps and still no price. On a 2-night, $580 stay, about 15% commission is $87. The redesign puts the price up top: two taps, booked. Comment DATES for a free 2-minute recording of your homepage, or visit prycedigital.com/audit"
+  }
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "Your photo slider just cost you $87.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "‘Enquire now’ is not a booking button.",
+   "score": 8
+  },
+  {
+   "text": "Glamping owners: 4 taps and nothing to book.",
+   "score": 7
+  },
+  {
+   "text": "If your site opens on a slider, count this.",
+   "score": 7
+  },
+  {
+   "text": "Guests swipe 4 photos, then leave.",
+   "score": 6
+  }
+ ],
+ "sources": [
+  "About 15% commission on a 2-night, $580 stay is $87."
+ ],
+ "data": {
+  "trialReel": true,
+  "mode": "walk",
+  "business": "Sallowmere Glamping",
+  "before": {
+   "screen": "screens/sallowmere-before.json"
+  },
+  "after": {
+   "screen": "screens/sallowmere-after.json"
+  },
+  "clock": "07:42",
+  "labels": {
+   "left": "The usual website",
+   "right": "Our redesign"
+  },
+  "done": {
+   "left": "✕ Gone to Booking.com",
+   "right": "✓ Booked direct"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "Your photo slider cost you $87.",
+    "vo": "[dry] Your website's photo slider. It cost you eighty-seven dollars.",
+    "left": [
+     {
+      "tap": "controls",
+      "at": 0.8
+     },
+     {
+      "tap": "controls",
+      "at": 1.5
+     },
+     {
+      "tap": "controls",
+      "at": 2.2
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "3 swipes, then ‘Enquire now’.",
+    "vo": "[brisk] Three swipes... then 'Enquire now'.",
+    "left": [
+     {
+      "tap": "enquire",
+      "at": 0.45
+     },
+     {
+      "sheet": true,
+      "at": 0.7
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "4 taps. No price.",
+    "vo": "[flat] Four taps. No price. They're gone.",
+    "left": [
+     {
+      "lost": true,
+      "at": 0.3
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "Price up top. 2 taps.",
+    "vo": "[upbeat] Ours: price up top. Two taps. Booked.",
+    "right": [
+     {
+      "tap": "dates",
+      "at": 0.5
+     },
+     {
+      "tap": "book",
+      "at": 1.15
+     },
+     {
+      "sheet": true,
+      "at": 1.4
+     }
+    ]
+   },
+   {
+    "focus": "end",
+    "text": "Comment DATES.",
+    "vo": "[warm] Count yours. Comment DATES."
+   }
+  ],
+  "sheets": {
+   "left": {
+    "kind": "web",
+    "title": "Enquire now",
+    "sub": "Tell us your dates and we will reply within 48 hours.",
+    "button": "OK"
+   },
+   "right": {
+    "kind": "booked",
+    "title": "Booking confirmed",
+    "sub": "Ridge Dome · Fri 15 to Sun 17 Jan · $580, booked direct"
+   }
+  },
+  "lost": {
+   "title": "Booked on Booking.com",
+   "sub": "$580 stay · $87 commission"
+  },
+  "cta": {
+   "word": "DATES",
+   "kicker": "How many taps to your price?",
+   "sub": "I’ll send a 2-minute recording of your homepage on a phone, with the taps counted."
+  }
+ },
+ "published": {}
+}

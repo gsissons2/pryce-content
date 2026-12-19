@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-30-lock-kept-129",
+ "format": "scene-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2026-12-30T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Park and cabin owners: school-holiday parents book after the kids are in bed. Can your website take the booking at 10 pm?\nTwo direct bookings, $860. At about 15%, that’s $129 of commission you don’t pay.\n\nComment DATES and I’ll send a 2-minute recording of your homepage on a phone.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
+ },
+ "alt": [],
+ "hooks": [
+  {
+   "text": "2 bookings tonight. You keep all $860.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "Your phone, 10 pm. $129 you didn’t pay.",
+   "score": 8
+  },
+  {
+   "text": "What $0 commission looks like at 10 pm.",
+   "score": 7
+  },
+  {
+   "text": "Would your website take a booking at 10 pm?",
+   "score": 7
+  },
+  {
+   "text": "School holidays: guests book after the kids’ bedtime.",
+   "score": 5
+  }
+ ],
+ "sources": [
+  "Two stays of $540 and $320 total $860. About 15% commission on $860 is $129."
+ ],
+ "data": {
+  "trialReel": true,
+  "scene": "lock",
+  "voice": {
+   "oneTake": true
+  },
+  "lock": {
+   "date": "Wednesday 30 December"
+  },
+  "beats": [
+   {
+    "time": "9:48",
+    "text": "2 bookings. You keep $860.",
+    "vo": "[calm] Two bookings on your website tonight. You keep eight sixty.",
+    "notes": [
+     {
+      "app": "Bookings",
+      "title": "New direct booking",
+      "body": "Family cabin · 3 nights · $540, paid"
+     }
+    ]
+   },
+   {
+    "time": "10:21",
+    "text": "No commission.",
+    "vo": "[soft] No commission on either.",
+    "notes": [
+     {
+      "app": "Bookings",
+      "title": "New direct booking",
+      "body": "Powered site · 4 nights · $320, paid"
+     }
+    ]
+   },
+   {
+    "time": "11:05",
+    "text": "That’s $129 you kept.",
+    "vo": "[warm] That's one twenty-nine you kept.",
+    "notes": [
+     {
+      "app": "Bank",
+      "title": "Tonight: $860 direct",
+      "body": "15% commission you did not pay: $129"
+     }
+    ]
+   },
+   {
+    "time": "11:05",
+    "text": "",
+    "vo": "[warm] Want nights like this? Comment DATES."
+   }
+  ],
+  "cta": {
+   "word": "DATES",
+   "kicker": "Want nights like this?",
+   "sub": "I’ll send a 2-minute recording of your homepage on a phone, and the first thing I’d fix."
+  }
+ },
+ "published": {}
+}

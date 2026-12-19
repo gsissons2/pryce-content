@@ -1,0 +1,159 @@
+{
+ "id": "2027-01-03-walk-plumber-taps",
+ "format": "race-video",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-03T12:30:00+11:00",
+  "youtube": "2027-01-03T12:15:00+11:00",
+  "tiktok": "2027-01-03T12:45:00+11:00"
+ },
+ "captions": {
+  "instagram": "Plumbers: how many taps does it take a customer to reach you from your website?\nOn a typical quote form it’s five, then a wait of 2 to 3 business days.\n\nComment PIPE and I’ll count yours on a 2-minute recording.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "tiktok": "Plumbers: we counted the taps to reach a typical plumber’s website. Five, then a 2 to 3 day wait. How many is yours? Comment PIPE #plumbingbusiness #tradiebusiness #smallbusinessowner",
+  "youtube": {
+   "title": "How to get more leads as a plumber: count the taps to call you",
+   "description": "We counted the taps to reach a plumber from a typical plumbing website: five taps into a quote form, then a reply in 2 to 3 business days. On the redesign it is one tap on a Call button. Comment PIPE for a free 2-minute recording of your homepage, or visit prycedigital.com/audit"
+  }
+ },
+ "alt": [],
+ "variantOf": "2026-12-29-kinetic-plumber-number",
+ "hooks": [
+  {
+   "text": "Plumbers: 5 taps to reach you. Or 1.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "A burst pipe won’t fill in your quote form.",
+   "score": 7
+  },
+  {
+   "text": "Plumbers: your quote form takes 3 days to answer.",
+   "score": 7
+  },
+  {
+   "text": "We counted the taps to call a plumber.",
+   "score": 6
+  },
+  {
+   "text": "Your Call button is your best salesperson.",
+   "score": 5
+  }
+ ],
+ "data": {
+  "trialReel": true,
+  "mode": "walk",
+  "business": "Southgate Plumbing",
+  "before": {
+   "screen": "screens/southgate-before.json"
+  },
+  "after": {
+   "screen": "screens/southgate-after.json"
+  },
+  "clock": "12:18",
+  "labels": {
+   "left": "The usual website",
+   "right": "Our redesign"
+  },
+  "done": {
+   "left": "✕ Called someone else",
+   "right": "✓ On the phone"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "Plumbers: 5 taps. Or just 1.",
+    "vo": "[curious] Plumbers: your website. Five taps to reach you. Or just one.",
+    "left": [
+     {
+      "tap": "quote-form",
+      "at": 0.8
+     },
+     {
+      "type": [
+       "Sarah",
+       "Mills",
+       "sarah.mills@gmail.com"
+      ],
+      "into": "quote-form",
+      "at": 1.2,
+      "cps": 30
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "First name, last name, email, send.",
+    "vo": "[brisk] First name... last name... email... send.",
+    "left": [
+     {
+      "tap": "quote-form",
+      "at": 0.9
+     },
+     {
+      "sheet": true,
+      "at": 1.15
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "5 taps. 2 to 3 days.",
+    "vo": "[dry] Five taps. Reply in two to three days.",
+    "left": [
+     {
+      "lost": true,
+      "at": 0.35
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "1 tap. Ringing.",
+    "vo": "[upbeat] Ours: one tap. Ringing.",
+    "right": [
+     {
+      "tap": "call",
+      "at": 0.55
+     },
+     {
+      "sheet": true,
+      "at": 0.8
+     }
+    ]
+   },
+   {
+    "focus": "end",
+    "text": "Comment PIPE.",
+    "vo": "[warm] Count yours. Comment PIPE."
+   }
+  ],
+  "sheets": {
+   "left": {
+    "kind": "web",
+    "title": "Thank you",
+    "sub": "A member of our team will contact you within 2–3 business days.",
+    "button": "OK"
+   },
+   "right": {
+    "kind": "booked",
+    "title": "Calling Southgate Plumbing",
+    "sub": "0491 570 156 · one tap from the homepage"
+   }
+  },
+  "lost": {
+   "title": "Called the next plumber",
+   "sub": "5 taps · reply in 2 to 3 business days"
+  },
+  "cta": {
+   "word": "PIPE",
+   "kicker": "How many taps is yours?",
+   "sub": "I’ll send a 2-minute recording of your homepage on a phone, with the taps counted."
+  }
+ },
+ "published": {}
+}
