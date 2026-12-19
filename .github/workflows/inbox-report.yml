@@ -70,6 +70,23 @@ jobs:
           python -m publish.inbox_report --hours 4
           date > .inbox-report-sent
 
+      # Graham 19 Dec: a daily socials report (posts out, failures, what's queued, views and
+      # interactions) with the 9am inbox report, and with every manual run.
+      - name: Send the socials report (9am)
+        if: steps.due.outputs.slot != '' && steps.sent.outputs.cache-hit != 'true' && (endsWith(steps.due.outputs.slot, '-9') || startsWith(steps.due.outputs.slot, 'manual-'))
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FB_USER_TOKEN: ${{ secrets.FB_USER_TOKEN }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_MIRROR_INSTAGRAM: ${{ vars.FB_MIRROR_INSTAGRAM }}
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+        run: python -m publish.social_report
+
       - name: Remember it was sent
         if: steps.due.outputs.slot != '' && steps.sent.outputs.cache-hit != 'true'
         uses: actions/cache/save@v4
