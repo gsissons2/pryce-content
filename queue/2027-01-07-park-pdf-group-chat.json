@@ -8,30 +8,30 @@
   "instagram": "2027-01-07T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Caravan park owners: what do guests text each other about your booking form?\n\nIf it’s a PDF: Comment DATES and I’ll send a 2-minute recording of your booking page on a phone.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #tourismbusiness #webdesign"
+  "instagram": "Caravan park owners: can a guest book on your website, or do they have to print a form?\n\nIf your booking form is a PDF to print and post, most guests won’t. They book the park that takes bookings online. Here that was 7 nights at $58, a $406 booking.\n\nComment DATES and I’ll send you a free 2-minute video of your booking page on a phone.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #tourismbusiness #webdesign"
  },
  "hooks": [
   {
-   "text": "Tried to book your powered site. Got a PDF.",
+   "text": "Guests can’t book on your website.",
    "score": 8,
    "picked": true
   },
   {
-   "text": "Park owners: read the text your guest just sent.",
-   "score": 7,
+   "text": "Your guest has no printer, so their $406 goes to another park.",
+   "score": 8,
    "runnerUp": true
   },
   {
-   "text": "‘Who has a printer?’ There goes $406.",
-   "score": 8
+   "text": "Read what a guest texts after trying to book on your website.",
+   "score": 7
   },
   {
-   "text": "Your guests screenshot your booking form.",
-   "score": 5
+   "text": "Your booking form is a PDF that guests must print and post.",
+   "score": 7
   },
   {
-   "text": "The park down the road books online.",
-   "score": 5
+   "text": "The park down the road takes bookings online. Does yours?",
+   "score": 6
   }
  ],
  "alt": [],
@@ -39,57 +39,58 @@
   "The sum: a powered site at $58 a night for 7 nights is $406 (a typical January rate, not a claim about a real park)"
  ],
  "data": {
+  "audience": "Caravan park owners",
   "scene": "chat",
   "voice": {
    "oneTake": true
   },
   "chat": {
-   "name": "Jess",
-   "sub": "School holidays plan"
+   "name": "Two guests texting",
+   "sub": "Planning a school holiday trip"
   },
   "beats": [
    {
-    "text": "A guest tried your website.",
-    "vo": "[dry] Park owners. A guest tried your website. Got a PDF.",
+    "text": "Guests can’t book on your website.",
+    "vo": "[dry] Guests can’t book on your website. Your booking form is a PDF.",
     "msgs": [
      {
       "time": "Thu 8:42 pm"
      },
      {
       "from": "me",
-      "text": "Tried to book the caravan park. The booking form is a PDF you print and post."
+      "text": "I tried to book the caravan park online. Their booking form is a PDF you have to print and post!"
      }
     ]
    },
    {
-    "text": "‘Who has a printer?’",
-    "vo": "[flat] Her mate asks: who has a printer?",
+    "text": "They don’t have a printer.",
+    "vo": "[flat] They don’t have a printer. Most people don’t.",
     "msgs": [
      {
       "from": "them",
-      "text": "Who has a printer?? The park down the road books online."
+      "text": "Who has a printer?? The park down the road lets you book online."
      }
     ]
    },
    {
-    "text": "$406. Down the road.",
-    "vo": "[sigh] So four hundred and six dollars goes down the road.",
+    "text": "Their $406 goes down the road.",
+    "vo": "[sigh] So their four hundred and six dollars goes to the park down the road.",
     "msgs": [
      {
       "from": "me",
-      "text": "Done. Booked that one. 7 nights at $58, $406."
+      "text": "Done, I booked that one instead. 7 nights at $58, $406."
      }
     ]
    },
    {
     "text": "",
-    "vo": "[warm] Still a PDF? Comment DATES."
+    "vo": "[warm] Comment DATES for a free check of yours."
    }
   ],
   "cta": {
    "word": "DATES",
-   "kicker": "Is your booking form still a PDF?",
-   "sub": "I’ll send a 2-minute recording of your booking page on a phone, and the first thing I’d fix."
+   "kicker": "Is your booking form a PDF?",
+   "sub": "Comment DATES and I’ll send you a free 2-minute video of your booking page on a phone."
   },
   "trialReel": true
  },

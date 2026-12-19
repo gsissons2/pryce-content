@@ -9,39 +9,40 @@
   "tiktok": "2027-01-05T12:45:00+11:00"
  },
  "captions": {
-  "instagram": "Sparkies: when the power’s out, does your website ask for a form or start a call?\n\nComment AUDIT and I’ll send you the link for a free homepage review.\n\n#electricalcontractor #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
-  "tiktok": "Sparkies: same blackout, two websites. Four boxes to fill, or one tap to call. Which one’s yours? Comment AUDIT #electricalcontractor #tradiebusiness #webdesign",
+  "instagram": "Sparkies: when the power is out, nobody fills in a quote form. They ring the electrician they can reach in one tap.\n\nOpen your own website on your phone tonight. Is there a call button at the top, or a form to fill in?\n\nComment AUDIT and I’ll send you the link for a free check of your homepage on a phone.\n\n#electricalcontractor #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "tiktok": "Sparkies: when the power is out, nobody fills in a quote form. They ring the electrician they can reach in one tap. Comment AUDIT for a free check of your homepage. #electricalcontractor #tradiebusiness #webdesign",
   "youtube": {
-   "title": "How to get more leads as an electrician: 4 boxes or 1 tap?",
-   "description": "Same blackout, two typical electricians’ websites on a phone. One asks for a four-box quote form. One starts the call in one tap. One step for tonight: put a tap-to-call button at the top of your homepage. Free homepage review: prycedigital.com/audit"
+   "title": "How to get more leads as an electrician: a form or a call button?",
+   "description": "The same blackout, on two typical electricians’ websites on a phone. One makes the customer fill in a quote form. One starts the call in one tap. One step for tonight: put a call button at the top of your homepage. Free homepage check: prycedigital.com/audit"
   }
  },
  "hooks": [
   {
-   "text": "Sparkies: 4 boxes, or 1 tap?",
+   "text": "Your website’s form loses urgent jobs.",
    "score": 9,
    "picked": true
   },
   {
-   "text": "Same blackout, two sparky websites. One gets the call.",
+   "text": "In a blackout, nobody fills in your quote form.",
    "score": 8,
    "runnerUp": true
   },
   {
-   "text": "Power’s out. Nobody fills in your quote form.",
+   "text": "Can a customer ring you from your website in 1 tap?",
+   "score": 8
+  },
+  {
+   "text": "The same blackout on two websites: one gets the call.",
    "score": 7
   },
   {
-   "text": "Back Monday. Can customers reach you in one tap?",
-   "score": 6
-  },
-  {
-   "text": "Your quote form is losing the urgent jobs.",
-   "score": 5
+   "text": "Your quote form asks for an email while the power is out.",
+   "score": 7
   }
  ],
  "alt": [],
  "data": {
+  "audience": "Electricians",
   "business": "Coppervane Electrical",
   "before": {
    "screen": "screens/coppervane-before.json"
@@ -52,11 +53,11 @@
   "clock": "06:40",
   "clockSec": 2,
   "labels": {
-   "left": "4-box quote form",
-   "right": "1 tap to call"
+   "left": "A form to fill in",
+   "right": "A call button"
   },
   "done": {
-   "left": "✕ Called another sparky",
+   "left": "✕ Rang another sparky",
    "right": "✓ Call answered"
   },
   "voice": {
@@ -65,8 +66,8 @@
   "beats": [
    {
     "focus": "both",
-    "text": "Sparkies: 4 boxes, or 1 tap?",
-    "vo": "[urgent] Sparkies. Your website: four boxes, or one tap?",
+    "text": "Your website’s form loses urgent jobs.",
+    "vo": "[urgent] Your website’s form loses you urgent jobs. Same blackout, two websites.",
     "left": [
      {
       "tap": "form",
@@ -86,8 +87,8 @@
    },
    {
     "focus": "left",
-    "text": "Name, email, phone…",
-    "vo": "[brisk] This one wants name... email... phone...",
+    "text": "The left site wants a form.",
+    "vo": "[brisk] The left site wants a form: name, email, phone.",
     "left": [
      {
       "type": [
@@ -103,13 +104,13 @@
    },
    {
     "focus": "right-big",
-    "text": "Already talking to you.",
-    "vo": "[upbeat] This one’s already talking to you."
+    "text": "The right calls in one tap.",
+    "vo": "[upbeat] The right calls you in one tap."
    },
    {
     "focus": "left-big",
-    "text": "She rings someone else.",
-    "vo": "[dry] Still typing. She rings someone else.",
+    "text": "The customer rings another sparky.",
+    "vo": "[dry] Still typing on the left, the customer rings another sparky.",
     "left": [
      {
       "lost": true,
@@ -120,7 +121,7 @@
    {
     "focus": "end",
     "text": "Comment AUDIT.",
-    "vo": "[warm] Which one’s yours? Comment AUDIT."
+    "vo": "[warm] Which one is yours? Comment AUDIT for a free check of your website."
    }
   ],
   "sheets": {
@@ -137,13 +138,13 @@
    }
   },
   "lost": {
-   "title": "Called another sparky",
-   "sub": "4 boxes to fill · no call button"
+   "title": "Rang another sparky",
+   "sub": "A form to fill in · no call button"
   },
   "cta": {
    "word": "AUDIT",
-   "kicker": "Which one is yours?",
-   "sub": "I’ll send the link for a free homepage review: your site on a phone, and what to fix first."
+   "kicker": "Which website is yours?",
+   "sub": "Comment AUDIT and I’ll send you the link for a free check of your homepage on a phone."
   },
   "trialReel": true
  },
