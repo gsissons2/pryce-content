@@ -2,6 +2,7 @@ name: Telegram approvals
 
 # Reads Approve / Hold taps from the Telegram bot and merges approved batches.
 # Also merges any batch whose render checks passed 24 h ago (AUTO_APPROVE_HOURS) and isn't on hold.
+# A message holding an Instagram, TikTok or YouTube link starts the Link reader (link.yml, docs/LINKS.md).
 # Merging is the approval, exactly as when it's done on GitHub. Does nothing until
 # TELEGRAM_BOT_TOKEN is set (docs/SETUP.md, section F).
 
@@ -19,6 +20,7 @@ permissions:
   pull-requests: write
   issues: write
   checks: read
+  actions: write   # starts link.yml for each link Graham sends
 
 jobs:
   poll:

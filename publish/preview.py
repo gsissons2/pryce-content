@@ -74,6 +74,7 @@ def build_section(spec: dict, code: int, log: str, checks, assets: Assets | None
         lines.append("")
     elif note:
         lines += [f"_{note}_", ""]
+    lines += hooks_table(spec)
     lines += ["**Checks**", "", _checks_table(checks)]
     if prepost:
         lines += [prepost_md(prepost)]
@@ -85,6 +86,21 @@ def build_section(spec: dict, code: int, log: str, checks, assets: Assets | None
     if code != 0:
         lines += ["<details><summary>Render log</summary>", "", "```", log.strip()[-1500:], "```", "</details>", ""]
     return "\n".join(lines)
+
+
+def hooks_table(spec: dict) -> list[str]:
+    """The hooks written for this post (spec "hooks", docs/HOOKS.md): the picked one, the runner-up and the rest."""
+    rows = [h for h in spec.get("hooks") or [] if isinstance(h, dict) and h.get("text")]
+    if not rows:
+        return []
+    rows.sort(key=lambda h: (not h.get("picked"), -(h.get("score") or 0)))
+    out = ["**Hooks written** (docs/HOOKS.md: write five, ship the best two)", "", "| hook | score /10 | |", "|---|---|---|"]
+    for i, h in enumerate(rows):
+        second = h.get("runnerUp") or (i == 1 and rows[0].get("picked") and not any(r.get("runnerUp") for r in rows))
+        mark = "picked" if h.get("picked") else "runner-up, ships as a variant" if second else ""
+        text = " ".join(str(h["text"]).split()).replace("|", "\\|")
+        out.append(f"| {text} | {h.get('score', '')} | {mark} |")
+    return out + [""]
 
 
 def prepost_md(r: dict) -> str:
