@@ -219,6 +219,20 @@ On-screen `text`, written after the script is final:
 - The voice is Emma on Eleven v4 (the code default). Don't set `data.voice` in weekly specs.
 - No "concept", "fictional" or "not a client project" wording anywhere, the same as the carousel.
 
+## Carousel method (Graham, 20 Dec 2026)
+
+From an Instagram creator's method Graham approved for every carousel (`redesign-carousel`, `stat-carousel`, `list-carousel`). It sits on top of the carousel rules in docs/HOOKS.md; where they differ, this wins.
+
+- **Size: 3:4, 1080×1440.** The engine renders every slide at that size (Instagram takes 4:5 to 3:4 portrait, and every slide in one carousel shares the size). Nothing for the writer to set.
+- **Cover: one-line hook, big and bold, one idea.** The hook rules are unchanged (HOOKS.md: 45 characters is the aim, 9 words the limit). One idea only: no second fact, no "and".
+- **Slide 2 is a second hook.** Instagram shows a carousel again to people who skipped it, starting at slide 2. So slide 2 must stop a stranger on its own: a new angle on the stake, with its own number or loss. Never an intro or a lead-in ("Here's why", "Let's look", "So", "In this post"), and never a line that only makes sense after the cover.
+- **One idea per slide, simple words, 50 to 60 words at most on a slide** (everything a reader reads on it: headline, kicker, items, body). Under that is better; the 2-second rule in HOOKS.md still holds for the headline.
+- **Open loops.** Never finish a thought on the slide you start it. End a slide on the question, the cause or the "but", and pay it off on the next slide, so the reader swipes to get the answer. The last slide pays off the last loop and asks for one word.
+- **Premium design.** The kit handles the look (docs/BRAND.md). Don't crowd a slide to fit more in: split it, or cut it.
+- **Location tag: automatic.** The publisher tags every Instagram carousel Melbourne, where the studio is (config/locations.json, spec `data.location`, docs/SPEC.md). The businesses in posts are invented, so never tag the town a post is about; only real places with a verified Facebook place id go in that file.
+- **Music: none from us.** The Instagram API can't add music to a carousel. If Graham wants a track, he adds it by hand in the app; there is no music step in the spec or the run.
+- The pre-post check gives small points (never a HOLD) for a slide over 60 words and for a slide 2 whose headline opens like an intro (`carousel.slide_words`, `carousel.slide2_intro`). On a list post a long slide is a tip with no points, since list items already have their own limits (List posts).
+
 ## Redesigns
 
 - Footers say "Website redesign" and the before side is "the usual homepage", never the invented business's name, so nothing reads as a real business being called out. `data.business` stays for alt text and captions only.
@@ -263,7 +277,7 @@ Graham sent a carousel that did very well ("100 things to install...") and asked
 - **Every item is true advice the owner can act on.** Written for a 55-year-old owner with their phone in their hand: show a price on the first screen, a Book button that books, a phone number that rings when tapped, your own photos, opening hours, the suburbs you go to. If an item needs a developer or a word like "SEO", "CTA" or "above the fold", rewrite it in plain words or drop it. Nothing that is only an opinion about looks.
 - **No made-up numbers.** List items carry no statistics, percentages or dollar figures: nothing fact-checks a list, so numbers stay in the data posts. The only number is the count.
 - **The count in the title equals the items shown.** Count them. The render fails if they differ. Pick the count the content fills honestly: 25 good items beat 40 padded ones. 3 to 6 items a slide (5 reads best), 8 item slides at most.
-- **Plain words, short.** Name: a clear imperative or a thing, 5 words at most ("Keep their dates"). Line: one full sentence or two short ones, 12 words at most, saying why or how ("Never make a guest type the same dates in twice."). Australian spelling, no em dashes.
+- **Plain words, short.** Name: a clear imperative or a thing, 5 words at most ("Keep their dates"). Line: one full sentence or two short ones, 12 words at most, saying why or how ("Never make a guest type the same dates in twice."). The whole item slide stays under 60 words (WRITER.md "Carousel method"), so with 5 items aim for a name of about 3 words and a line of about 8; with 3 or 4 items the 12-word line fits. Australian spelling, no em dashes.
 - **Group them** under titles a stranger understands ("Your first screen", "Booking", "Questions guests ask"), most important first, so the first item slide already pays off the cover.
 - **Show the websites.** The cover names at least 4 screens of the reader's kind of business. Give most items a `visual` that shows the thing itself (the price on a booking card, the Call button), and an icon where no screen shows it. At least half the item slides must show a website. Look at every crop: a window that shows the wrong part of the page is worse than an icon; move it with `at`.
 - **Caption:** the reader and the title first, then the groups as short lines so it works without swiping, then the ask: "Comment AUDIT, or go to prycedigital.com/audit". Only comment words that are live (config/comment-automations.json). There is no "comment for the full list" download yet, so never promise one.

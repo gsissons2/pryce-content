@@ -168,7 +168,7 @@ def video(browser, spec, tmp_path):
 def slide(browser, spec, tmp_path, n):
     f = tmp_path / "c.json"
     f.write_text(json.dumps(spec))
-    pg = browser.new_page(viewport={"width": 1080, "height": 1350}, device_scale_factor=1)
+    pg = browser.new_page(viewport={"width": render.SLIDE_W, "height": render.SLIDE_H}, device_scale_factor=1)
     pg.goto(render.KIT.as_uri())
     checks = pg.evaluate("([s, p]) => window.boot(s, p)", [render.load_spec(f), {"slide": n}])
     return pg, checks

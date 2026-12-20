@@ -75,7 +75,7 @@ Same `data` for both (see SPEC.md). Carousel: hook, before (numbered problems), 
 
 ## list-carousel
 
-"25 things to fix on your motel website" (Graham, 19 Dec 2026: "100 of x to do to your website, 10 of x to get da da da"). A numbered list an owner saves and works through. Design 2 only, 1080×1350, published as images wherever `stat-carousel` goes. Examples: `queue/examples/list-motel-website.json`, `queue/examples/list-tradie-website.json`. Code: `engine/kit/list.js`.
+"25 things to fix on your motel website" (Graham, 19 Dec 2026: "100 of x to do to your website, 10 of x to get da da da"). A numbered list an owner saves and works through. Design 2 only, 1080×1440 (3:4, like every carousel), published as images wherever `stat-carousel` goes. Examples: `queue/examples/list-motel-website.json`, `queue/examples/list-tradie-website.json`. Code: `engine/kit/list.js`.
 
 Slides: a cover, one slide per group, the last slide. Instagram and Facebook take 10 slides, so at most 8 groups.
 

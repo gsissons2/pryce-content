@@ -14,6 +14,9 @@ ROOT = Path(__file__).resolve().parent.parent
 KIT = ROOT / "engine" / "kit" / "render.html"
 CAROUSELS = {"redesign-carousel", "stat-carousel", "list-carousel"}
 VIDEOS = {"redesign-video", "stat-video", "story-video", "race-video", "scene-video"}
+# carousel slide size: 3:4 portrait (Graham, 20 Dec 2026; was 4:5). Also in kit.css (.slide), kit/slides.js
+# (SLIDE_H) and config/brand.json canvas.carousel. Instagram takes 4:5 to 3:4; every slide of a post shares the size.
+SLIDE_W, SLIDE_H = 1080, 1440
 
 
 def load_spec(path: Path) -> dict:
@@ -274,7 +277,7 @@ def main():
             outdir.mkdir(parents=True, exist_ok=True)
             fmt = spec["format"]
             if fmt in CAROUSELS:
-                page = browser.new_page(viewport={"width": 1080, "height": 1350}, device_scale_factor=1)
+                page = browser.new_page(viewport={"width": SLIDE_W, "height": SLIDE_H}, device_scale_factor=1)
             elif fmt in VIDEOS:
                 page = browser.new_page(viewport={"width": 1080, "height": 1920}, device_scale_factor=1)
             else:
