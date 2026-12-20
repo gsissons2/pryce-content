@@ -10,7 +10,7 @@
   "tiktok": "2027-01-10T12:45:00+11:00"
  },
  "captions": {
-  "instagram": "Motel owners: how many steps does it take to book a room on your website?\n\nAustralia Day weekend is being booked now. A guest who is asked for their dates twice gives up and books somewhere else.\n\nComment STEPS and I’ll send you a free 2-minute video of your booking page on a phone, showing each step a guest has to take.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "instagram": "Motel booking page: how many steps does it take to book a room on your website?\nAustralia Day weekend is being booked now. A guest who is asked for their dates twice gives up and books somewhere else. Keep their dates from the first step to the last.\n\nComment STEPS and I’ll send you a free 2-minute video of your booking page on a phone, showing each step a guest has to take.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
   "tiktok": "Motel owners: how many steps does it take to book a room on your website? The same guest tries two motel websites. Comment STEPS for a free 2-minute video of yours. #accommodationmarketing #tourismbusiness #webdesign",
   "youtube": {
    "title": "How to get more direct bookings: count your booking steps",
@@ -152,5 +152,8 @@
   },
   "trialReel": true
  },
- "published": {}
+ "published": {},
+ "experiment": {
+  "caption": "medium"
+ }
 }

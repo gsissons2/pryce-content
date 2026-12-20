@@ -9,7 +9,7 @@
   "tiktok": "2027-01-07T19:30:00+11:00"
  },
  "captions": {
-  "instagram": "Motel owners: if your Book button opens Booking.com, you’re paying commission on your own guest.\n\nA guest searches your motel by name and lands on your homepage. A typical motel homepage has a Book Now button that sends them to Booking.com to finish. They were already yours. Booking.com says its standard commission is around 15%, so on a 2-night, $320 stay that’s $48.\n\nThe redesign shows the dates and the price on your own page, and the button books it right there.\n\nWhere does your Book button go? Save this, and tap yours tonight. Follow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "instagram": "Motel website tip: if your Book button opens Booking.com, you pay commission on your own guest.\n\nYour guest lands on your homepage and taps Book Now. It sends them to Booking.com, which keeps about 15%: $48 of a 2-night, $320 stay. The redesign books on your own page.\n\nSave this. Follow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
   "tiktok": "Motel owners: if your Book button opens Booking.com, it keeps about 15% of your own guest’s booking. Tap yours tonight and see where it goes. Save this. #accommodationmarketing #tourismbusiness #webdesign"
  },
  "hooks": [
@@ -160,5 +160,8 @@
   "share": "Send this to a motel owner who lists on Booking.com.",
   "shareKicker": "Know a motel owner like this?"
  },
- "published": {}
+ "published": {},
+ "experiment": {
+  "caption": "medium"
+ }
 }

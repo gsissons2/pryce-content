@@ -7,13 +7,14 @@
  "experiment": {
   "breadth": "niche",
   "topic": "photos-of-your-work",
-  "hookShape": "list"
+  "hookShape": "list",
+  "caption": "medium"
  },
  "schedule": {
   "facebook": "2026-12-25T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Tradies: 7 photos to put on your tradie website. You can take every one of them on your phone, on your next job.\n\nPhotos of the work: a finished job, before and after, the tricky bit, a job in each suburb.\n\nPhotos of the business: your ute or van, your licence, your tools at work.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner"
+  "facebook": "Tradie website photos: 7 to take on your phone at your next job.\n\nThe work: a finished job, before and after, the tricky bit, a job in each suburb. The business: your ute or van, your licence, your tools at work.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner"
  },
  "hooks": [
   {

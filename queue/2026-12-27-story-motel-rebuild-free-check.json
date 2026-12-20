@@ -6,13 +6,14 @@
  "experiment": {
   "breadth": "niche",
   "topic": "rebuild-offer-motel",
-  "hookShape": "before/after"
+  "hookShape": "before/after",
+  "caption": "medium"
  },
  "schedule": {
   "instagram": "2026-12-27T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Motel and B&B owners: is your website like the first one here?\n\nA typical motel website says welcome, then sends guests to Booking.com to book. Rebuilt, it says it is a motel and where, shows the dates and the price first, and takes the booking right there.\n\nI rebuild websites for small accommodation businesses and trades. Start with a free check: prycedigital.com/audit\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
+  "instagram": "Motel and B&B website rebuild: show the dates and the price first, and take the booking on your own website.\n\nA typical motel website says welcome, then sends guests to Booking.com to book. Rebuilt, it says it is a motel and where, shows the dates and the price first, and takes the booking right there.\n\nI rebuild websites for small accommodation businesses and trades. Start with a free check of your website: prycedigital.com/audit\n\n#accommodationmarketing #bnbowner #tourismbusiness #smallbusinessowner #webdesign"
  },
  "alt": [],
  "hooks": [

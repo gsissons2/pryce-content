@@ -10,7 +10,7 @@
   "youtube": "2027-01-04T12:15:00+11:00"
  },
  "captions": {
-  "instagram": "Motel owners: where does the Book button on your website go?\n\nIf it opens Booking.com, Booking.com keeps about 15% of the booking. On a 2-night, $320 stay that is $48, for a guest who was already on your website.\n\nSave this, and tap your own Book button tonight. Follow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "instagram": "Motel website tip: where does the Book button on your website go?\nIf it opens Booking.com, Booking.com keeps about 15% of the booking. On a 2-night, $320 stay that is $48, for a guest who was already on your website. Rebuilt, guests book on your own page and you keep the $48.\n\nSave this, and tap your own Book button tonight. Follow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
   "tiktok": "Motel owners: if the Book button on your website opens Booking.com, Booking.com keeps about 15% of your own guest’s booking. Tap yours tonight and see where it goes. #accommodationmarketing #tourismbusiness #webdesign",
   "youtube": {
    "title": "Motel owners: what a Book button that opens Booking.com costs you",
@@ -112,5 +112,8 @@
    "hookTag": "A motel website, before and after"
   }
  },
- "published": {}
+ "published": {},
+ "experiment": {
+  "caption": "medium"
+ }
 }

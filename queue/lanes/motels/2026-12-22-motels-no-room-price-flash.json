@@ -7,14 +7,15 @@
  "experiment": {
   "breadth": "niche",
   "topic": "price-on-first-screen",
-  "hookShape": "number"
+  "hookShape": "number",
+  "caption": "medium"
  },
  "schedule": {
   "facebook": "2026-12-22T18:00:00+11:00",
   "youtube": "2026-12-22T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Motel owners: we opened 15 independent motel websites in Gippsland. 13 showed no room price at all.\n\nA guest who can't see a price goes back to Google and books the motel that shows one. Put one nightly price on the first screen of your website.\n\nFree website check: prycedigital.com/audit\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
+  "facebook": "Motel website room price: motel owners, 13 of the 15 independent Gippsland motel websites we opened showed no price.\n\nA guest who can't see a price goes back to Google and books the motel that shows one. Put one nightly price on the first screen of your website.\n\nFree website check: prycedigital.com/audit\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
   "youtube": {
    "title": "Motel owners: 13 of 15 motel websites showed no room price",
    "description": "Motel owners: we opened 15 independent motel websites in Gippsland. 13 showed no room price at all.\n\nA guest who can't see a price goes back to Google and books the motel that shows one. Put one nightly price on the first screen of your website.\n\nFree website check: prycedigital.com/audit"

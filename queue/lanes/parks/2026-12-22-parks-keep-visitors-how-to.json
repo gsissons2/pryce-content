@@ -7,13 +7,14 @@
  "experiment": {
   "breadth": "niche",
   "topic": "first-screen",
-  "hookShape": "question"
+  "hookShape": "question",
+  "caption": "medium"
  },
  "schedule": {
   "facebook": "2026-12-22T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Park and B&B owners: do people leave your website without booking a night? Three changes to the top of your website keep them there.\n\n1. Say what you are and where: caravan park, cabins or B&B, the town and the price a night. Not 'Welcome to'.\n2. Give one next step: one clear Book button.\n3. Remove pop-up boxes. A box that covers the page before people can read it makes them leave.\n\nThen check it on your phone, not your computer.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness"
+  "facebook": "Park and B&B website tip: three changes to the top of your website that keep guests there.\n\n1. Say what you are, where, and the nightly price.\n2. One clear Book button.\n3. No pop-up boxes.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness"
  },
  "hooks": [
   {

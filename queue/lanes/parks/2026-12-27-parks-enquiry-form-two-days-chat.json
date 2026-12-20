@@ -7,14 +7,15 @@
  "experiment": {
   "breadth": "niche",
   "topic": "enquiry-form-wait",
-  "hookShape": "before/after"
+  "hookShape": "before/after",
+  "caption": "medium"
  },
  "schedule": {
   "facebook": "2026-12-27T12:00:00+11:00",
   "youtube": "2026-12-27T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Park and B&B owners: how long does a guest wait for a reply from your website's enquiry form?\n\nA guest fills in the form on Friday night. The reply comes on Sunday. By then they have booked somewhere else. Let guests book on your own website, at any hour.\n\nFree website check: prycedigital.com/audit\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
+  "facebook": "B&B website enquiry form: park and B&B owners, a guest who waits two days for a reply books somewhere else.\n\nA guest fills in the form on Friday night. The reply comes on Sunday. By then they have booked somewhere else. Let guests book on your own website, at any hour.\n\nFree website check: prycedigital.com/audit\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
   "youtube": {
    "title": "Park and B&B owners: your enquiry form answers two days late",
    "description": "Park and B&B owners: how long does a guest wait for a reply from your website's enquiry form?\n\nA guest fills in the form on Friday night. The reply comes on Sunday. By then they have booked somewhere else. Let guests book on your own website, at any hour.\n\nFree website check: prycedigital.com/audit"

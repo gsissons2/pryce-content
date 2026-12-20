@@ -6,13 +6,14 @@
  "experiment": {
   "breadth": "anyone",
   "topic": "which-answers-first",
-  "hookShape": "which-would-you-pick"
+  "hookShape": "which-would-you-pick",
+  "caption": "medium"
  },
  "schedule": {
   "instagram": "2026-12-25T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "One pizza shop, two websites. Which one answers a customer faster?\n\nThe customer asks: is there a gluten-free pizza? Before, the menu is a photo and the answer is not on the page. After, the top line says yes.\n\nSave this, then ask a friend to find one answer on your own website, and time them.\n\n#webdesign #websitedesign #websitetips #beforeandafter #smallbusinessowner"
+  "instagram": "Pizza shop website tip: put the answers customers want in words on the page, not in a photo of the menu.\n\nOne pizza shop, two websites. The customer asks: is there a gluten-free pizza? Before, the menu is a photo and the answer is not on the page. After, the top line says yes.\n\nSave this, then ask a friend to find one answer on your own website, and time them.\n\n#restaurantowner #smallbusinessowner #webdesign"
  },
  "alt": [],
  "hooks": [

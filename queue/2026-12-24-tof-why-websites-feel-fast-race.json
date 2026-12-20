@@ -6,14 +6,15 @@
  "experiment": {
   "breadth": "anyone",
   "topic": "too-many-steps-to-book",
-  "hookShape": "question"
+  "hookShape": "question",
+  "caption": "medium"
  },
  "instagramGrid": false,
  "schedule": {
   "instagram": "2026-12-24T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Ever given up booking a room online? Two websites, same motel, same time of night. Watch which one gets the booking.\n\nOne has six steps and still shows no price at step two. The other shows the price first.\n\nSave this, and count the steps it takes to book or buy on your own website tonight. Follow for more plain website tips.\n\n#webdesign #websitedesign #beforeandafter #websitetips #smallbusinessowner"
+  "instagram": "Motel booking page tip: show the price first, before the booking steps.\n\nTwo websites, same motel, same time of night. One has six steps and still shows no price at step two. The other shows the price first. Watch which one gets the booking.\n\nSave this, and count the steps it takes to book or buy on your own website tonight. Follow for more plain website tips.\n\n#accommodationmarketing #hospitalitymarketing #smallbusinessowner #webdesign"
  },
  "alt": [],
  "hooks": [

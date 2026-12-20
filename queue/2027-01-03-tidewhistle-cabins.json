@@ -6,7 +6,7 @@
   "instagram": "2027-01-03T19:00:00+11:00"
  },
  "captions": {
-  "instagram": "Cabin park owners: if you take dogs, does your website say so? Booking.com does.\n\nSo a family with a dog books you through Booking.com, and Booking.com keeps about 15%, which is $57 of a 2-night, $380 stay. On 9 Dec I checked 33 independent Gippsland cabin and caravan park homepages: 16 never mention dogs or pets. A typical one has a lovely photo and a booking form for adults and children. Can you bring the dog? All it says is “conditions apply, see our Terms page”.\n\nThe redesign puts “Dogs welcome in six cabins” on the first photo, lets a guest add the dog to the booking, writes the rules in one line and shows which cabins take dogs.\n\nWe can build this for you: a new website with fewer steps to book, for $0 upfront and $399 a month. Seven dog stays a month booked on your own website instead of Booking.com cover that fee (7 × $57 = $399).\n\nWant to see yours first? Comment DOGS and I’ll send you a free 2-minute video of your own website on a phone, and the first thing I’d fix.\n\n#caravanparkowner #holidayparkowner #caravanparkaustralia #holidaypark #tourismbusiness"
+  "instagram": "Cabin park website: if you take dogs, does your homepage say so? Booking.com does.\n\nSo a family with a dog books you through Booking.com, and Booking.com keeps about 15%, which is $57 of a 2-night, $380 stay. On 9 Dec I checked 33 independent Gippsland cabin and caravan park homepages: 16 never mention dogs or pets.\n\nWhat a dog owner looks for on your homepage:\n1. A plain yes on the first photo, such as “Dogs welcome in six cabins.”\n2. Photos that show which cabins take dogs.\n3. The rules in one line: “On a lead in the park, off it in the paddock, never left alone.”\n4. A booking form that lets them add the dog, not one that only counts adults and children.\n5. No “conditions apply, see our Terms page”. Put the rules next to the yes.\n\nIf you don’t take dogs, say that too. A clear no saves you the emails.\n\nWe can build this for you: a new website with fewer steps to book, for $0 upfront and $399 a month. Seven dog stays a month booked on your own website instead of Booking.com cover that fee (7 × $57 = $399).\n\nWant to see yours first? Comment DOGS and I’ll send you a free 2-minute video of your own website on a phone, and the first thing I’d fix.\n\n#caravanparkowner #holidayparkowner #tourismbusiness #smallbusinessowner"
  },
  "alt": [
   "Website redesign, for cabin park owners. Your website never says you take dogs. Take dogs? Say so on your website, or Booking.com keeps $57 of a $380 stay. The usual cabin park homepage and the redesign, angled.",
@@ -152,5 +152,8 @@
  },
  "published": {},
  "design": 2,
- "markStyle": "numbers"
+ "markStyle": "numbers",
+ "experiment": {
+  "caption": "long"
+ }
 }

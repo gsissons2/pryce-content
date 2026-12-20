@@ -9,7 +9,7 @@
   "youtube": "2026-12-30T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Motel and B&B owners: where does the Book button on your website go? Press it tonight.\nIf it opens Booking.com, Booking.com keeps about 15% for a guest who was already on your website. On a 2-night, $400 stay that is $60.\n\nComment AUDIT and I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "instagram": "Motel and B&B website tip: press your own Book button tonight and see where it goes.\nIf it opens Booking.com, Booking.com keeps about 15% for a guest who was already on your website. On a 2-night, $400 stay that is $60.\n\nComment AUDIT for a free check of your website. I’ll send you a link to book it, then look at your website on a phone and tell you what to fix first.\n\n#bnbowner #guesthouseowner #accommodationmarketing #smallbusinessowner",
   "youtube": {
    "title": "How to pay Booking.com less commission: check your Book button",
    "description": "Press the Book button on your own website tonight. If it opens Booking.com, Booking.com keeps about 15% for a guest who was already on your website: $60 of a 2-night, $400 stay. Comment AUDIT and I’ll send you a link to book a free check of your website, or visit prycedigital.com/audit"
@@ -93,5 +93,8 @@
    "focus": "book"
   }
  },
- "published": {}
+ "published": {},
+ "experiment": {
+  "caption": "medium"
+ }
 }

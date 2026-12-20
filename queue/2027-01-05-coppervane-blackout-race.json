@@ -10,7 +10,7 @@
   "tiktok": "2027-01-05T12:45:00+11:00"
  },
  "captions": {
-  "instagram": "Sparkies: when the power is out, nobody fills in a quote form. They ring the electrician they can reach in one tap.\n\nOpen your own website on your phone tonight. Is there a call button at the top, or a form to fill in?\n\nComment AUDIT and I’ll message you a link to book a free check of your website: I open your homepage on a phone and tell you what I’d fix first, in plain English.\n\n#electricalcontractor #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "instagram": "Electrician website: when the power is out, nobody fills in a quote form. They ring the sparky they reach in one tap.\nOpen your own website on your phone tonight. Is there a call button at the top, or a form asking for a name, email and phone?\n\nComment AUDIT for a free check of your website. I’ll message you a link to book it, then open your homepage on a phone and tell you what I’d fix first, in plain English.\n\n#electricalcontractor #tradiebusiness #smallbusinessowner #australianbusiness",
   "tiktok": "Sparkies: when the power is out, nobody fills in a quote form. They ring the electrician they can reach in one tap. Comment AUDIT for a free check of your website. #electricalcontractor #tradiebusiness #webdesign",
   "youtube": {
    "title": "How to get more leads as an electrician: a form or a call button?",
@@ -149,5 +149,8 @@
   },
   "trialReel": true
  },
- "published": {}
+ "published": {},
+ "experiment": {
+  "caption": "medium"
+ }
 }

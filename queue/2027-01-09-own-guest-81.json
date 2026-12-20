@@ -10,7 +10,7 @@
   "youtube": "2027-01-09T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Motel owners: tap the Book button on your own website tonight. Where does it go?\n\nIf it opens Booking.com, Booking.com keeps about 15% of the booking. On 3 nights at $180 ($540), that is $81 for a guest who was already on your website.\n\nComment AUDIT and I’ll message you a link to book a free check of your website: I open your homepage on a phone and tell you what I’d fix first, in plain English.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #australianbusiness",
+  "instagram": "Motel website tip: tap the Book button on your own website tonight. Where does it go?\nIf it opens Booking.com, Booking.com keeps about 15% of the booking. On 3 nights at $180 ($540), that is $81 for a guest who was already on your website.\n\nComment AUDIT for a free check of your website. I’ll message you a link to book it, then open your homepage on a phone and tell you what I’d fix first, in plain English.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
   "youtube": {
    "title": "How to pay Booking.com less: tap your own Book button",
    "description": "Motel owners: 3 nights at $180 is $540. Booking.com keeps about 15% in commission, which is $81. One step for tonight: tap the Book button on your own homepage and see where it goes. If it opens Booking.com, you pay that for a guest who was already on your website. Comment AUDIT and I’ll message you a link to book a free check of your website, or visit prycedigital.com/audit"
@@ -96,5 +96,8 @@
    "focus": "engine"
   }
  },
- "published": {}
+ "published": {},
+ "experiment": {
+  "caption": "medium"
+ }
 }

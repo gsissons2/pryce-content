@@ -7,14 +7,15 @@
  "experiment": {
   "breadth": "niche",
   "topic": "website-speed",
-  "hookShape": "question"
+  "hookShape": "question",
+  "caption": "medium"
  },
  "schedule": {
   "facebook": "2026-12-24T12:00:00+11:00",
   "youtube": "2026-12-24T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Tradies: we timed 137 electricians' websites with Google's lab test, which opens each website the way a phone on mobile data would. The typical one took 5.6 seconds to open.\n\nA customer with no power won't wait. They ring the next electrician. Time yours tonight: wifi off, open your website, count.\n\nFree website check: prycedigital.com/audit\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
+  "facebook": "Electrician website speed: tradies, we timed 137 electricians' websites and the typical one took 5.6 seconds to open.\n\nThat was with Google's lab test, which opens each website the way a phone on mobile data would. A customer with no power won't wait. They ring the next electrician. Time yours tonight: wifi off, open your website, count.\n\nFree website check: prycedigital.com/audit\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
   "youtube": {
    "title": "Tradies: a typical electrician's website takes 5.6 seconds",
    "description": "Tradies: we timed 137 electricians' websites with Google's lab test, which opens each website the way a phone on mobile data would. The typical one took 5.6 seconds to open.\n\nA customer with no power won't wait. They ring the next electrician. Time yours tonight: wifi off, open your website, count.\n\nFree website check: prycedigital.com/audit"

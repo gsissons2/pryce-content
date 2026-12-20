@@ -8,7 +8,7 @@
   "instagram": "2027-01-05T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Motel owners: can a guest see your room price on your homepage without tapping anything?\n\nOn 9 Dec I opened 15 independent Gippsland motel homepages. 13 showed no price. Booking.com always shows one, so that is where guests book.\n\nComment AUDIT and I’ll message you a link to book a free check of your website: I open your homepage on a phone and tell you what I’d fix first, in plain English.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
+  "instagram": "Motel website tip: show your room price on your homepage, before a guest taps anything.\n\nOn 9 Dec I opened 15 independent Gippsland motel homepages. 13 showed no price. Booking.com always shows one, so that is where guests book.\n\nHow to put a price on your homepage:\n1. Pick the rate most guests pay, such as your standard queen room on a weeknight.\n2. Write it as ‘Rooms from’ and your price, in plain text near the top of the page, not inside a photo.\n3. Put it next to your Book button, so the price and the way to book sit together.\n4. Change it when your rates change, so guests see the price they will pay.\n5. Check it on your phone, not your computer. If you have to scroll or tap to see it, move it up.\n\nWhy it matters: a guest choosing a motel on a phone looks for prices first. If yours is missing, they compare on Booking.com instead, and Booking.com takes its commission when they book you there.\n\nComment AUDIT for a free check of your website. I’ll message you a link to book it, then open your homepage on a phone and tell you what I’d fix first, in plain English.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
  },
  "hooks": [
   {
@@ -84,5 +84,8 @@
    "focus": "engine"
   }
  },
- "published": {}
+ "published": {},
+ "experiment": {
+  "caption": "long"
+ }
 }

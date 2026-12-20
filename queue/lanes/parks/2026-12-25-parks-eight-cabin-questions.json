@@ -7,13 +7,14 @@
  "experiment": {
   "breadth": "niche",
   "topic": "answer-guest-questions",
-  "hookShape": "question"
+  "hookShape": "question",
+  "caption": "medium"
  },
  "schedule": {
   "facebook": "2026-12-25T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Park and B&B owners: 8 questions guests ask before they book. Your website can answer them before anyone has to text you.\n\nAbout the cabin or room: how many does it sleep?, is linen included?, can the dog come?, is there a kitchen?.\n\nAbout the stay: how much a night?, can I book tonight?, where does the boat go?, can I cancel?.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness"
+  "facebook": "Cabin and B&B website FAQ: park and B&B owners, 8 questions your website should answer.\n\nThe cabin or room: how many it sleeps, linen, the dog, a kitchen. The stay: the nightly price, booking tonight, boat parking, cancelling.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness"
  },
  "hooks": [
   {

@@ -9,7 +9,7 @@
   "instagram": "2027-01-07T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Caravan park owners: can a guest book on your website, or do they have to print a form?\n\nIf your booking form has to be printed and posted, most guests won’t. They book the park that takes bookings online. Here that was 7 nights at $58, a $406 booking.\n\nComment AUDIT and I’ll message you a link to book a free check of your website: I open your homepage on a phone and tell you what I’d fix first, in plain English.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #tourismbusiness #webdesign"
+  "instagram": "Caravan park booking: can a guest book on your website, or do they have to print a form?\nIf your booking form has to be printed and posted, most guests won’t. They book the park that takes bookings online. Here that was 7 nights at $58, a $406 booking.\n\nComment AUDIT for a free check of your website. I’ll message you a link to book it, then open your homepage on a phone and tell you what I’d fix first, in plain English.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #tourismbusiness"
  },
  "hooks": [
   {
@@ -95,5 +95,8 @@
   },
   "trialReel": true
  },
- "published": {}
+ "published": {},
+ "experiment": {
+  "caption": "medium"
+ }
 }

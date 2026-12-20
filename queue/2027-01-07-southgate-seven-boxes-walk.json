@@ -10,7 +10,7 @@
   "tiktok": "2027-01-07T12:45:00+11:00"
  },
  "captions": {
-  "instagram": "Plumbers: someone with a burst pipe won’t fill in a long quote form. They ring a plumber they can reach straight away.\n\nTonight, open your own website on your phone and count the boxes on your quote form.\n\nComment PIPE and I’ll send you a free 2-minute video of your homepage on a phone, showing each step a customer has to take.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "instagram": "Plumber quote form: someone with a burst pipe won’t fill in a long one. They ring a plumber they can reach.\nTonight, open your own website on your phone and count the boxes on your quote form. Then put a Call button above it.\n\nComment PIPE and I’ll send you a free 2-minute video of your homepage on a phone, showing each step a customer has to take.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness",
   "tiktok": "Plumbers: someone with a burst pipe won’t fill in a long quote form. We counted the steps on a typical plumber’s website. Comment PIPE for a free 2-minute video of yours. #plumbingbusiness #tradiebusiness #webdesign",
   "youtube": {
    "title": "How to get more leads as a plumber: count your quote form",
@@ -150,5 +150,8 @@
   },
   "trialReel": true
  },
- "published": {}
+ "published": {},
+ "experiment": {
+  "caption": "medium"
+ }
 }

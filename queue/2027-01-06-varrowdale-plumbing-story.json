@@ -10,7 +10,7 @@
   "youtube": "2027-01-06T12:15:00+11:00"
  },
  "captions": {
-  "instagram": "Plumbers: does your website still say you’re closed for Christmas?\n\nOpen your own website on your phone before Monday. If the Christmas notice is still at the top, customers think you’re shut and ring another plumber.\n\nSave this so you remember. Follow for one website fix a day.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "instagram": "Plumber website: does yours still say you’re closed for Christmas?\nOpen your own website on your phone before Monday. If the Christmas notice is still at the top, customers think you’re shut and ring another plumber. Rebuilt, it says ‘Open today’ at the top, and one tap calls you.\n\nSave this so you remember. Follow for one website fix a day.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness",
   "tiktok": "Plumbers: does your website still say you’re closed for Christmas? Customers who read ‘closed’ ring another plumber. Check yours before Monday. #plumbingbusiness #tradiebusiness #smallbusinessowner",
   "youtube": {
    "title": "Plumbers: does your website still say closed for Christmas?",
@@ -118,5 +118,8 @@
    "hookTag": "A plumber’s website, before and after"
   }
  },
- "published": {}
+ "published": {},
+ "experiment": {
+  "caption": "medium"
+ }
 }

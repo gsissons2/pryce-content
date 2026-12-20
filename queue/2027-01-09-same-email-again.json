@@ -8,7 +8,7 @@
   "instagram": "2027-01-09T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "B&B owners: which question do guests email you every single week?\n\nIf it is ‘Can we check in late?’, your website isn’t answering it. Put the answer on your homepage tonight, and guests can book instead of emailing.\n\nComment AUDIT and I’ll message you a link to book a free check of your website: I open your homepage on a phone and tell you what I’d fix first, in plain English.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
+  "instagram": "B&B website tip: answer the question guests email you every week on your homepage.\nIf guests keep asking ‘Can we check in late?’, your website isn’t answering it. Put the answer on your homepage tonight, and guests can book instead of emailing.\n\nComment AUDIT for a free check of your website. I’ll message you a link to book it, then open your homepage on a phone and tell you what I’d fix first, in plain English.\n\n#bnbowner #guesthouseowner #accommodationmarketing #smallbusinessowner"
  },
  "hooks": [
   {
@@ -97,5 +97,8 @@
   },
   "trialReel": true
  },
- "published": {}
+ "published": {},
+ "experiment": {
+  "caption": "medium"
+ }
 }

@@ -7,13 +7,14 @@
  "experiment": {
   "breadth": "niche",
   "topic": "found-on-google",
-  "hookShape": "question"
+  "hookShape": "question",
+  "caption": "medium"
  },
  "schedule": {
   "facebook": "2026-12-22T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Tradies: can Google tell what your business does and where?\n\nWe tested 12,620 Australian small-business websites with Google's lab test. Over 1 in 3 missed Google's 'good' mark for the basics of being found on Google.\n\nCheck yours: search your business name and town, read the top line (it should say what you do and where, not just 'Home'), then read the line under it.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner"
+  "facebook": "Tradie website on Google: check it says what you do and where.\n\nOver 1 in 3 of 12,620 Australian small-business websites we tested missed Google's 'good' mark for being found. Search your name and town, then read the top line.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner"
  },
  "hooks": [
   {

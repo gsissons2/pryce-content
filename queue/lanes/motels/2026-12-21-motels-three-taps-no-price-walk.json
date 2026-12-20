@@ -7,14 +7,15 @@
  "experiment": {
   "breadth": "niche",
   "topic": "price-on-first-screen",
-  "hookShape": "number"
+  "hookShape": "number",
+  "caption": "medium"
  },
  "schedule": {
   "facebook": "2026-12-21T12:00:00+11:00",
   "youtube": "2026-12-21T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Motel owners: count the taps on your own website before a guest sees a room price.\n\nOn a typical motel website the guest picks dates, then a room, then a rate, and still has no price. On the fixed website the price is at the top of the first page, with the Book button right under it.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
+  "facebook": "Motel website room price: motel owners, count the taps on your website before a guest sees what a room costs.\n\nOn a typical motel website the guest picks dates, then a room, then a rate, and still has no price. On the fixed website the price is at the top of the first page, with the Book button right under it.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
   "youtube": {
    "title": "Motel owners: 3 taps in, your website shows no price",
    "description": "Motel owners: count the taps on your own website before a guest sees a room price.\n\nOn a typical motel website the guest picks dates, then a room, then a rate, and still has no price. On the fixed website the price is at the top of the first page, with the Book button right under it.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes."

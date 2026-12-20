@@ -3,13 +3,18 @@
  "format": "list-carousel",
  "funnel": "top",
  "design": 2,
- "experiment": {"breadth": "niche", "topic": "25-things-motel-website", "hookShape": "list"},
+ "experiment": {
+  "breadth": "niche",
+  "topic": "25-things-motel-website",
+  "hookShape": "list",
+  "caption": "medium"
+ },
  "schedule": {
   "instagram": "2026-12-24T19:00:00+11:00",
   "tiktok": "2026-12-24T19:30:00+11:00"
  },
  "captions": {
-  "instagram": "Motel owners: 25 things to fix on your motel website. Save this and work through it with your phone in your hand.\n\nYour first screen: show a price, say what you are, use your own photo, one clear Book button, lose the slider.\n\nPrices and rooms: list every room type, say what the price covers, no PDF rate sheets, show your busy weeks, state the minimum stay.\n\nBooking: a Book button that books, keep their dates, cut the steps, show the total early, confirm it on the spot.\n\nThe rest is on the slides: the questions guests ask, then your phone number and Google.\n\nSave this and check your own website tonight. Follow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "instagram": "Motel website checklist: 25 things to fix on your motel website. Save this and work through it on your phone.\n\nYour first screen, prices and rooms, booking, the questions guests ask, then your phone number and Google. Every item is on the slides.\n\nFollow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
   "tiktok": "Motel owners: 25 things to fix on your motel website. Save it and check yours tonight. Follow for one website fix a day. #accommodationmarketing #smallbusinessowner #webdesign"
  },
  "alt": [

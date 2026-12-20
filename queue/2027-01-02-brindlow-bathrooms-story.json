@@ -7,7 +7,7 @@
   "instagram": "2027-01-02T12:30:00+11:00"
  },
  "captions": {
-  "instagram": "Bathroom renovators: is there a bathroom you built on your website, or a bought photo of a tap?\n\nPut a job you finished first. Save this and check your own website tonight. Follow for one website fix a day.\n\n#tradiebusiness #smallbusinessowner #webdesign #australianbusiness #plumbingbusiness"
+  "instagram": "Bathroom renovator website: put a bathroom you finished on your homepage, not a bought photo of a tap.\nAny renovator can buy that tap photo. A finished bathroom of yours shows a customer what they will get, and then they send you photos of their own bathroom for a quote.\n\nIs your first photo your own job? Save this and check your own website tonight. Follow for one website fix a day.\n\n#tradiebusiness #plumbingbusiness #smallbusinessowner #australianbusiness"
  },
  "alt": [],
  "data": {
@@ -90,5 +90,8 @@
   "audience": "Bathroom renovators"
  },
  "published": {},
- "instagramGrid": false
+ "instagramGrid": false,
+ "experiment": {
+  "caption": "medium"
+ }
 }

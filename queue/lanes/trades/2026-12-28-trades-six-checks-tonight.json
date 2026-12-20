@@ -7,13 +7,14 @@
  "experiment": {
   "breadth": "niche",
   "topic": "check-your-own-website",
-  "hookShape": "test-yourself"
+  "hookShape": "test-yourself",
+  "caption": "medium"
  },
  "schedule": {
   "facebook": "2026-12-28T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Tradies: 6 checks to run on your tradie website tonight. All on your own phone, in about five minutes.\n\nOn your own phone: press your number, turn wifi off, find your suburbs.\n\nThen three more: find your licence, fill in your quote form, read your first line.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner"
+  "facebook": "Tradie website test: 6 checks to run on your own phone tonight, in about five minutes.\n\nPress your number, turn wifi off, find your suburbs, find your licence, fill in your quote form, read your first line.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner"
  },
  "hooks": [
   {

@@ -10,7 +10,7 @@
   "tiktok": "2026-12-31T12:45:00+11:00"
  },
  "captions": {
-  "instagram": "Motel owners: how many steps does the booking form on your website have?\nA guest who gives up part way books on Booking.com instead, and Booking.com keeps about 15%. That is $41.70 of a 2-night, $278 stay. Ten bookings like that cost $417.\n\nComment AUDIT and I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "instagram": "Motel booking form: how many steps does the one on your website have?\nA guest who gives up part way books on Booking.com instead, and Booking.com keeps about 15%. That is $41.70 of a 2-night, $278 stay. Ten bookings like that cost $417.\n\nComment AUDIT for a free check of your website. I’ll send you a link to book it, then look at your website on a phone and tell you what to fix first.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
   "tiktok": "Motel owners: how many steps is the booking form on your website? A guest who gives up books on Booking.com, which keeps about 15%. Comment AUDIT for a free check of your website. #accommodationmarketing #tourismbusiness #smallbusinessowner",
   "youtube": {
    "title": "Is Booking.com worth it for a small motel? One stay, itemised",
@@ -141,5 +141,8 @@
    "focus": "steps"
   }
  },
- "published": {}
+ "published": {},
+ "experiment": {
+  "caption": "medium"
+ }
 }

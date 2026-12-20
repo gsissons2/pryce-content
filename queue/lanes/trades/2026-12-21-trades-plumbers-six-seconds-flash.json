@@ -7,14 +7,15 @@
  "experiment": {
   "breadth": "niche",
   "topic": "website-speed",
-  "hookShape": "number"
+  "hookShape": "number",
+  "caption": "medium"
  },
  "schedule": {
   "facebook": "2026-12-21T18:00:00+11:00",
   "youtube": "2026-12-21T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Tradies: we timed 147 plumbers' websites with Google's lab test, which opens each website the way a phone on mobile data would. The typical one took over 6 seconds to open.\n\nSomeone with a burst pipe does not wait 6 seconds. Time yours tonight: wifi off, open your website, count.\n\nFree website check: prycedigital.com/audit\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
+  "facebook": "Plumber website speed: tradies, we timed 147 plumbers' websites and the typical one took over 6 seconds to open.\n\nThat was with Google's lab test, which opens each website the way a phone on mobile data would. Someone with a burst pipe does not wait 6 seconds. Time yours tonight: wifi off, open your website, count.\n\nFree website check: prycedigital.com/audit\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
   "youtube": {
    "title": "Tradies: a typical plumber's website takes 6 seconds to open",
    "description": "Tradies: we timed 147 plumbers' websites with Google's lab test, which opens each website the way a phone on mobile data would. The typical one took over 6 seconds to open.\n\nSomeone with a burst pipe does not wait 6 seconds. Time yours tonight: wifi off, open your website, count.\n\nFree website check: prycedigital.com/audit"

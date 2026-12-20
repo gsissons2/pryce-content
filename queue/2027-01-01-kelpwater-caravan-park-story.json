@@ -8,7 +8,7 @@
   "instagram": "2027-01-01T12:30:00+11:00"
  },
  "captions": {
-  "instagram": "Caravan park owners: could a parent book a January camp site on your website tonight, on a phone, without printing anything?\n\nPut the prices on the page and let them book there. Save this and check your own website tonight. Follow for one website fix a day.\n\n#caravanparkowner #holidayparkowner #tourismbusiness #accommodationmarketing #smallbusinessowner"
+  "instagram": "Caravan park booking page: can a parent book a January camp site on your website tonight, without a printer?\nIf your prices are a PDF to download and the booking form has to be printed, parents book another park online. Put January’s prices on the page and let them book a camp site there.\n\nAre your prices still a PDF? Save this and check your own website tonight. Follow for one website fix a day.\n\n#caravanparkowner #holidayparkowner #tourismbusiness #accommodationmarketing"
  },
  "alt": [],
  "data": {
@@ -116,5 +116,8 @@
    "text": "Are your prices still a PDF?",
    "score": 6
   }
- ]
+ ],
+ "experiment": {
+  "caption": "medium"
+ }
 }

@@ -8,7 +8,7 @@
   "instagram": "2027-01-02T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "B&B owners: the guest found you on your own website. So why did the booking come through Booking.com?\nIf your Book button opens Booking.com, it keeps about 15%, which is $60 of a 2-night, $400 stay. Press your Book button tonight and see where it goes.\n\nComment AUDIT and I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
+  "instagram": "B&B website tip: if your Book button opens Booking.com, you pay commission on a guest who found you.\nBooking.com keeps about 15%, which is $60 of a 2-night, $400 stay. Press your Book button tonight and see where it goes.\n\nComment AUDIT for a free check of your website. I’ll send you a link to book it, then look at your website on a phone and tell you what to fix first.\n\n#bnbowner #guesthouseowner #accommodationmarketing #smallbusinessowner"
  },
  "alt": [],
  "variantOf": "2026-12-30-kinetic-own-guest",
@@ -113,5 +113,8 @@
    "focus": "engine"
   }
  },
- "published": {}
+ "published": {},
+ "experiment": {
+  "caption": "medium"
+ }
 }

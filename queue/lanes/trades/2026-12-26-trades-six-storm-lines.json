@@ -7,13 +7,14 @@
  "experiment": {
   "breadth": "niche",
   "topic": "storm-ready-first-screen",
-  "hookShape": "number"
+  "hookShape": "number",
+  "caption": "medium"
  },
  "schedule": {
   "facebook": "2026-12-26T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Tradies: 6 lines your website needs after a storm. This is what a customer with storm damage looks for. The example is a roofer's website.\n\nAt the top: ‘Storm damage?’, ‘We’ll make it safe’, ‘Weekend call-outs’.\n\nUnder it: the towns you cover, a number that rings, photos of your repairs.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner"
+  "facebook": "Roofer website after a storm: 6 lines a customer with storm damage looks for.\n\nAt the top: ‘Storm damage?’, ‘We’ll make it safe’, ‘Weekend call-outs’. Under it: the towns you cover, a number that rings, photos of your repairs.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner"
  },
  "hooks": [
   {

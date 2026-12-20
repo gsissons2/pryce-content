@@ -9,7 +9,7 @@
   "tiktok": "2026-12-30T19:30:00+11:00"
  },
  "captions": {
-  "instagram": "Caravan park owners: your January prices are a PDF download.\n\nIt’s school holidays, and parents are booking January on a phone, at night, once the kids are in bed. A typical caravan park homepage hands them a price list PDF to pinch and zoom, a booking form to print, and office hours of 9 to 5. So they book the park down the road that takes a booking online.\n\nOn 9 Dec I checked 33 independent Gippsland cabin and caravan park homepages: 26 show no price on the page.\n\nThe redesign puts January’s prices on the page, says which camp sites are still available, and books one with a single button. Nothing to download, nothing to print.\n\nAre your January prices still a PDF? Save this and try to find a price on your own website tonight. Follow for one website fix a day.\n\n#caravanparkowner #holidayparkowner #tourismbusiness #accommodationmarketing #smallbusinessowner",
+  "instagram": "Caravan park website tip: put your January prices on the page, not in a PDF download.\n\nIt’s school holidays, and parents book January on a phone at night, once the kids are in bed. A typical caravan park homepage hands them a price list PDF to pinch and zoom, a booking form to print, and office hours of 9 to 5. So they book the park down the road that takes a booking online.\n\nOn 9 Dec I checked 33 independent Gippsland cabin and caravan park homepages: 26 show no price on the page.\n\nWhat to put on your homepage instead:\n1. January’s prices as plain text on the page: powered site, unpowered site, cabin.\n2. A line on the first photo that says camp sites are still available for the school holidays.\n3. A Book button that takes the dates, shows the price and books the site there and then.\n4. Nothing to download and nothing to print.\n\nWhy plain text beats a PDF: on a phone, a PDF opens on its own and the guest has to pinch and zoom to read a price. Text on the page can be read at a glance, by a tired parent, in bed, at 9 pm.\n\nAre your January prices still a PDF? Save this and try to find a price on your own website tonight. Follow for one website fix a day.\n\n#caravanparkowner #holidayparkowner #tourismbusiness #accommodationmarketing #smallbusinessowner",
   "tiktok": "Caravan park owners: your January prices are a PDF download. Parents are booking school holidays on a phone tonight. Save this and try to find a price on your own website. #caravanparkowner #holidayparkowner #tourismbusiness"
  },
  "alt": [
@@ -146,5 +146,8 @@
   "audience": "Caravan park owners",
   "share": "Send this to a park owner whose prices are a PDF."
  },
- "published": {}
+ "published": {},
+ "experiment": {
+  "caption": "long"
+ }
 }

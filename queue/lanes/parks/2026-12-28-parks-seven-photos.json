@@ -7,13 +7,14 @@
  "experiment": {
   "breadth": "niche",
   "topic": "photos-of-the-park",
-  "hookShape": "number"
+  "hookShape": "number",
+  "caption": "medium"
  },
  "schedule": {
   "facebook": "2026-12-28T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Caravan park owners: 7 photos every park website needs. You can take all of them on your phone this week.\n\nWhere they sleep: a van on a site, inside a cabin, the bathroom, the view.\n\nAround the park: the amenities block, the camp kitchen, the way in.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness"
+  "facebook": "Caravan park website photos for park owners: 7 to take on your phone.\n\nWhere they sleep: a van on a site, inside a cabin, the bathroom, the view. Around the park: the amenities block, the camp kitchen, the way in.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness"
  },
  "hooks": [
   {

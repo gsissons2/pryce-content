@@ -8,7 +8,7 @@
   "tiktok": "2027-01-08T19:30:00+11:00"
  },
  "captions": {
-  "instagram": "Motel and park owners: $15 of every $100 room booked on Booking.com never reaches you.\n\nThe sum is short. Booking.com says its standard commission is around 15%. A $100 night pays you $85. Two nights, $30 gone. Six nights, $90.\n\nThat’s the price of being found by a stranger, and sometimes it’s worth it. The part that hurts is slide 5: the guest who searched for you by name, landed on your own homepage, and still booked on Booking.com because your Book button sent them there or your page showed no price.\n\nSlides 6 and 7 are three fixes and three checks for tonight.\n\nSave this, then tap your own Book button and see where it goes. Follow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "instagram": "Booking.com commission for motels and parks: $15 of every $100 room booked there never reaches you.\n\nBooking.com says its standard commission is around 15%. A $100 night pays you $85. Two nights, $30 gone. Six nights, $90.\n\nThat’s the price of being found by a stranger, and sometimes it’s worth it. The part that hurts is slide 5: the guest who searched for you by name, landed on your own homepage, and still booked on Booking.com because your Book button sent them there or your page showed no price.\n\nThree fixes for your homepage:\n1. Show a price: a ‘from $’ on the first screen.\n2. Let guests book on your own page: dates, price and one button.\n3. Say ‘Book with us here’ in words, on the first photo.\n\nThree checks for tonight, on your phone:\n1. Search your business name. Who comes first?\n2. Tap your Book button. Does it stay on your site?\n3. Look for a price. How many steps before you see one?\n\nSave this, then tap your own Book button and see where it goes. Follow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
   "tiktok": "Motel and park owners: Booking.com keeps about $15 of every $100 room. Three fixes and three checks for your own website are inside. Save this. #accommodationmarketing #tourismbusiness #smallbusinessowner"
  },
  "hooks": [
@@ -182,5 +182,8 @@
    }
   ]
  },
- "published": {}
+ "published": {},
+ "experiment": {
+  "caption": "long"
+ }
 }

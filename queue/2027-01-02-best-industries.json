@@ -6,7 +6,7 @@
   "instagram": "2027-01-02T19:00:00+11:00"
  },
  "captions": {
-  "instagram": "Plumbers: the average plumbing website scores 64 out of 100 for speed on a phone. Google calls 90 or more good.\n\nI ran Google’s phone speed test on 12,621 Australian small-business websites, 147 of them plumbers. The average plumbing website scored 64 out of 100. Of the 8 trades where I tested 80 or more websites, plumbers had the most slow ones: 27% scored under 50, which Google rates poor. Half of the plumbing websites took longer than 6 seconds to show on a phone.\n\nTime yours tonight: turn off the wifi, open your website on your phone and count the seconds. Save this so you remember. Follow for one website fix a day.\n\n#plumbingbusiness #plumbingcontractor #plumbingaustralia #tradiesofaustralia #tradiebusiness"
+  "instagram": "Plumber website speed: the average plumbing website scored 64 out of 100 on Google’s phone test.\n\nGoogle calls 90 or more good. Of the 8 trades with 80 or more websites tested, plumbers had the most slow ones: 27% scored under 50.\n\nTime yours tonight with the wifi off. Follow for one website fix a day.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness"
  },
  "alt": [
   "For plumbers. Plumbing websites average 64 out of 100 for speed. A speed dial with red, amber and green bands, the needle at 64, the average of 147 plumbing websites on Google’s phone speed test. Good is 90 or more.",
@@ -131,5 +131,8 @@
   "audience": "Plumbers"
  },
  "published": {},
- "design": 2
+ "design": 2,
+ "experiment": {
+  "caption": "medium"
+ }
 }
