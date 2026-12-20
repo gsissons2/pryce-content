@@ -8,13 +8,18 @@ video bytes POSTed to rupload.facebook.com, wait for FINISHED, then media_publis
 resumable upload under Facebook Login for Business only, so if Instagram refuses it we fall back to
 video_url from Pages in the same attempt (nothing is live yet, so this cannot double post).
 IG_REELS_UPLOAD=url skips resumable and always uses video_url.
+Location: carousels carry location_id (a Facebook place Page id) from config/locations.json, keyed by the
+spec's data.location (default "melbourne"). If Instagram refuses the container with the location, it is
+created once more without it and a warning is logged: a location never fails a post.
 """
 from __future__ import annotations
 
 import itertools
+import json
 import os
 import re
 from datetime import timedelta
+from pathlib import Path
 
 from . import accounts, captions
 from .common import PermanentError, PublishError, SkipForNow, UncertainError, env, iso, now_utc
@@ -31,6 +36,29 @@ VIDEO_TIMEOUT = 600
 UPLOAD_TIMEOUT = 900
 
 _dry_ids = itertools.count(1)
+LOCATIONS = Path(__file__).resolve().parent.parent / "config" / "locations.json"
+DEFAULT_LOCATION = "melbourne"   # where the studio is; the businesses in posts are invented
+
+
+def location_for(spec: dict) -> tuple[str | None, list[str]]:
+    """(Facebook place Page id, warnings) for an Instagram carousel. data.location is a key into
+    config/locations.json; absent means melbourne; false, "" or "none" means no tag. An unknown key
+    falls back to melbourne with a warning, so a typo never drops the tag or fails the post."""
+    key = (spec.get("data") or {}).get("location", DEFAULT_LOCATION)
+    if key is False or key is None or str(key).strip().lower() in ("", "none", "off"):
+        return None, []
+    try:
+        places = json.loads(LOCATIONS.read_text())
+    except (OSError, ValueError) as e:
+        return None, [f"instagram: no location tag (config/locations.json unreadable: {type(e).__name__})"]
+    warnings = []
+    k = str(key).strip().lower()
+    if not isinstance(places.get(k), dict):
+        warnings.append(f"instagram: data.location {key!r} is not in config/locations.json, tagged {DEFAULT_LOCATION}")
+        k = DEFAULT_LOCATION
+    place = places.get(k) or {}
+    pid = str(place.get("id") or "").strip()
+    return (pid if pid.isdigit() else None), warnings
 
 
 def host_for(token: str | None) -> str:
@@ -115,7 +143,22 @@ class Instagram:
             return None  # the post is live; a missing link is not worth a retry
 
     # Posts --------------------------------------------------------------
-    def post_carousel(self, image_urls: list[str], caption: str, alts: list[str] | None = None) -> dict:
+    def located_container(self, body: dict, what: str, location_id: str | None) -> str:
+        """Create the post's container with location_id; if Instagram refuses it, once more without."""
+        if not location_id:
+            return self.create_container(body, what)
+        try:
+            return self.create_container(dict(body, location_id=location_id), what)
+        except UncertainError:
+            raise
+        except PublishError as e:
+            # nothing is live yet (this is a container, not media_publish), so a second try cannot double post
+            self.warnings.append(f"instagram: location {location_id} refused ({str(e)[:160]}), posted without a location")
+            print(f"   instagram: location {location_id} refused, creating the {what} container without it: {str(e)[:160]}")
+            return self.create_container(body, what)
+
+    def post_carousel(self, image_urls: list[str], caption: str, alts: list[str] | None = None,
+                      location_id: str | None = None) -> dict:
         n = len(image_urls)
         if n == 0:
             raise PermanentError("no slides to post")
@@ -127,7 +170,7 @@ class Instagram:
             body = {"image_url": image_urls[0], "caption": caption}
             if alts and alts[0]:
                 body["alt_text"] = alts[0]
-            cid = self.create_container(body, "image")
+            cid = self.located_container(body, "image", location_id)
         else:
             children = []
             for i, url in enumerate(image_urls):
@@ -135,8 +178,8 @@ class Instagram:
                 if i < len(alts) and alts[i]:
                     body["alt_text"] = alts[i]
                 children.append(self.create_container(body, f"slide {i + 1}"))
-            cid = self.create_container({"media_type": "CAROUSEL", "children": ",".join(children),
-                                         "caption": caption}, "carousel")
+            cid = self.located_container({"media_type": "CAROUSEL", "children": ",".join(children),
+                                          "caption": caption}, "carousel", location_id)
         self.wait_ready(cid, CAROUSEL_TIMEOUT, "carousel")
         mid = self.publish_container(cid)
         return {"id": mid, "url": self.permalink(mid)}
@@ -251,7 +294,9 @@ def publish(http: Http, spec: dict, assets) -> dict:
     if assets.kind == "carousel":
         alts, w = captions.instagram_alt(spec, len(assets.slides))
         warnings += w
-        result = ig.post_carousel([assets.url(p) for p in assets.slides], caption, alts)
+        location_id, w = location_for(spec)
+        warnings += w
+        result = ig.post_carousel([assets.url(p) for p in assets.slides], caption, alts, location_id=location_id)
     else:
         mode = (os.environ.get("IG_REELS_UPLOAD") or "resumable").strip().lower()
         if mode not in ("resumable", "url"):

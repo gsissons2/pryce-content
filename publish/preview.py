@@ -47,6 +47,41 @@ def specs_to_render(changed: list[str], queue_dir: Path) -> list[Path]:
     return picked
 
 
+
+TEXT_ONLY_KEYS = ("captions", "experiment")
+
+
+def text_only(path: Path, base: str | None) -> bool:
+    """True when this spec differs from the base branch only in captions/experiment.
+
+    Such a change can't alter a frame or a voice line, so it is checked as text (fact check and
+    pre-post check) instead of being rendered again: a caption pass over a whole queue once
+    overran the preview job's time limit (PR 124, 139 specs).
+    """
+    if not base:
+        return False
+    rel = path.resolve().relative_to(ROOT).as_posix()
+    try:
+        old = subprocess.run(["git", "show", f"{base}:{rel}"], cwd=ROOT, capture_output=True, text=True, check=True).stdout
+        old_spec, new_spec = json.loads(old), json.loads(path.read_text(encoding="utf-8"))
+    except (subprocess.CalledProcessError, ValueError, OSError):
+        return False
+    strip = lambda d: {k: v for k, v in d.items() if k not in TEXT_ONLY_KEYS}
+    return strip(old_spec) == strip(new_spec)
+
+
+def text_section(path: Path) -> tuple[str, bool]:
+    """Fact check and pre-post check for a caption-only change. Returns (markdown, failed)."""
+    from engine import factcheck, prepost
+    spec = json.loads(path.read_text(encoding="utf-8"))
+    errors = [c for c in factcheck.check(spec) if c.get("level") == "error"]
+    r = prepost.run(spec)
+    failed = bool(errors) or bool(r.get("hold"))
+    lines = [f"### {'FAIL' if failed else 'ok'} `{spec['id']}` (caption change only, not re-rendered)", ""]
+    lines += [f"- Fact check: {e['msg']}" for e in errors] or ["- Fact check: no problems."]
+    lines.append(f"- Pre-post check: {r.get('score')}/100" + (" (held)" if r.get("hold") else ""))
+    return "\n".join(lines) + "\n", failed
+
 def lane_specs(changed: list[str], queue_dir: Path) -> list[Path]:
     """Changed queue/lanes/<lane>/*.json files."""
     picked = []
@@ -291,13 +326,17 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--out", default=str(ROOT / "out"))
     ap.add_argument("--media-dir", help="media branch checkout to stage previews into")
     ap.add_argument("--summary", help="also write a JSON summary here (for the Telegram notifier)")
+    ap.add_argument("--base", help="git ref of the base branch: specs that changed only in captions are checked, not rendered")
     args = ap.parse_args(argv)
 
     queue_dir = Path(args.queue).resolve()
     changed = Path(args.changed).read_text(encoding="utf-8").splitlines()
     paths = specs_to_render(changed, queue_dir)
+    text_paths = [p for p in paths if text_only(p, args.base)]
+    paths = [p for p in paths if p not in text_paths]
     # lane specs: rendered (and voiced) only once their lane is connected; until then stills only
-    lane_paths, drafts = lane_specs(changed, queue_dir), []
+    lane_paths, drafts = [p for p in lane_specs(changed, queue_dir) if not text_only(p, args.base)], []
+    text_paths += [p for p in lane_specs(changed, queue_dir) if text_only(p, args.base)]
     for lp in lane_paths:
         try:
             lspec = json.loads(lp.read_text(encoding="utf-8"))
@@ -343,6 +382,12 @@ def main(argv: list[str] | None = None) -> int:
         summary_posts.append(summary_entry(spec, code, assets, urls, pp))
         rendered.append(spec)
 
+    text_md = []
+    for tp in text_paths:
+        md, bad = text_section(tp)
+        failed |= bad
+        text_md.append(md)
+
     lane_md, draft_specs = [], []
     for lp in drafts:
         try:
@@ -355,12 +400,15 @@ def main(argv: list[str] | None = None) -> int:
         draft_specs.append(lspec)
 
     head = [MARKER, "## Render preview", ""]
+    if text_paths:
+        head.append(f"{len(text_paths)} spec(s) changed only in captions: fact check and pre-post check only, "
+                    f"{'some FAILED' if any(m.startswith('### FAIL') for m in text_md) else 'all passed'}.")
     if drafts:
         head.append(f"{len(drafts)} lane draft(s) shown as stills only: their accounts are not connected "
                     "(config/accounts.json), so nothing was voiced and nothing will post.")
     if not paths and drafts:
         head.append("Lane draft checks FAILED, fix before merging." if failed else "Lane draft checks passed.")
-    elif not paths:
+    elif not paths and not text_paths:
         head.append("No post specs changed in this PR, nothing to render.")
     else:
         head.append(f"{len(paths)} spec(s) rendered. {'Some checks FAILED, fix before merging.' if failed else 'All checks passed.'}")
@@ -377,7 +425,7 @@ def main(argv: list[str] | None = None) -> int:
         # Kept on the media branch so the Telegram bot can resend the full batch on /pending.
         media_root.mkdir(parents=True, exist_ok=True)
         (media_root / "summary.json").write_text(summary_json, encoding="utf-8")
-    Path(args.comment).write_text("\n".join(head) + "\n\n" + grid_md + "\n---\n\n".join(sections + lane_md),
+    Path(args.comment).write_text("\n".join(head) + "\n\n" + grid_md + "\n---\n\n".join(sections + text_md + lane_md),
                                   encoding="utf-8")
     return 1 if failed else 0
 

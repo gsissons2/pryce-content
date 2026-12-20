@@ -36,6 +36,7 @@ Merging a spec into `main` is the approval. The publisher only ever posts specs 
 - `account`: optional, `"motels"`, `"parks"` or `"trades"` for a lane account's post (WRITER.md "Lane accounts"). Absent means the main account. A lane spec lives in `queue/lanes/<lane>/` and the folder and `account` must agree, or it is not posted anywhere. It only ever goes to the ids `config/accounts.json` lists for that lane, and waits while they are empty.
 - `experiment`: optional, what this post is testing: `{"breadth": "niche", "topic": "<slug>", "hookShape": "question"}`.
 - `movedFrom`: optional, on a lane post that was moved from the main queue: the id it had there. It is not posted while a spec with that id is still in `queue/`.
+- `data.location`: optional, carousels only. A key into `config/locations.json` (`"melbourne"`, the default when it is left out) whose Facebook place id the publisher sends as the Instagram carousel's `location_id`. `false` posts without a location. An unknown key falls back to Melbourne with a warning, and if Instagram refuses the location the carousel posts once more without it (a warning in the run, never a failed post). The businesses are invented, so leave it out: posts are tagged Melbourne, where the studio is. Only real places with a verified id go in that file.
 - `instagramGrid`: optional, `false` keeps a video's Reel off the profile grid (Reels tab only). Set it on every short video.
 - `prepostOverride`: optional, a reason to post even though the pre-post check scored under its hold line (`engine/prepost.py`). Use it rarely and say why.
 - `published`: written by the publisher, never by hand. Shape: `{ "instagram": { "id": "...", "url": "...", "at": "ISO time" } }`. A platform listed here is never posted again. When the spec asked for a Trial Reel (`data.trialReel`), the Instagram entry also has `"trial": "on"` (posted as a Trial Reel) or `"trial": "refused"` (Instagram refused the trial, so it went out once as a normal Reel off the grid); the daily report shows which.
@@ -45,9 +46,9 @@ Merging a spec into `main` is the approval. The publisher only ever posts specs 
 
 | format | outputs | platforms |
 |---|---|---|
-| `redesign-carousel` | `slide-01.jpg` to `slide-05.jpg`, or to `slide-06.jpg` with `"design": 2` (1080×1350), `carousel.pdf` | instagram, tiktok (photo post), linkedin (PDF) |
-| `stat-carousel` | `slide-NN.jpg` (1080×1350), `carousel.pdf` | instagram, tiktok, linkedin |
-| `list-carousel` | `slide-NN.jpg` (1080×1350, a cover, one slide per group, a last slide: 10 at most), `carousel.pdf` | instagram, facebook, tiktok, linkedin |
+| `redesign-carousel` | `slide-01.jpg` to `slide-05.jpg`, or to `slide-06.jpg` with `"design": 2` (1080×1440, 3:4), `carousel.pdf` | instagram, tiktok (photo post), linkedin (PDF) |
+| `stat-carousel` | `slide-NN.jpg` (1080×1440, 3:4), `carousel.pdf` | instagram, tiktok, linkedin |
+| `list-carousel` | `slide-NN.jpg` (1080×1440, 3:4, a cover, one slide per group, a last slide: 10 at most), `carousel.pdf` | instagram, facebook, tiktok, linkedin |
 | `redesign-video` | `video.mp4` (1080×1920, H.264, AAC silent track), `cover.jpg` | instagram (Reel), tiktok, youtube (Short), linkedin |
 | `stat-video` | `video.mp4`, `cover.jpg` | instagram, tiktok, youtube, linkedin |
 | `story-video` | `video.mp4` (with voice), `cover.jpg` | instagram (Reel), facebook, tiktok, youtube (Short) |

@@ -30,7 +30,7 @@ def main():
             spec = render.load_spec(Path(sp))
             fmt, d = spec["format"], spec["data"]
             carousel = fmt in render.CAROUSELS
-            page = browser.new_page(viewport={"width": 1080, "height": 1350 if carousel else 1920}, device_scale_factor=1)
+            page = browser.new_page(viewport={"width": 1080, "height": render.SLIDE_H if carousel else 1920}, device_scale_factor=1)
             page.goto(render.KIT.as_uri())
             checks = []
             if carousel:
