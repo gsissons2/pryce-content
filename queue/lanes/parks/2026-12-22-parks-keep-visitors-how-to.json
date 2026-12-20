@@ -18,7 +18,7 @@
  },
  "hooks": [
   {
-   "text": "Do people leave your website without booking a night?",
+   "text": "Why do guests leave your website fast?",
    "score": 8,
    "picked": true
   },
@@ -41,9 +41,9 @@
   }
  ],
  "alt": [
-  "For park and B&B owners. Do people leave your website without booking a night? 3 changes to the top of your website that keep them there.",
-  "Three changes. 1, say what you are and where: caravan park, cabins or B&B, the town and the price a night, not ‘Welcome to’. 2, give one next step: one clear button, Book now, or Call. 3, remove pop-up boxes: a box that covers the page before people can read it makes them leave.",
-  "Then check it, on your phone, not your computer. One look: can you tell what you are and where? One button: is there one obvious button to press? No pop-ups: does a box cover the page before you can read it?",
+  "For park and B&B owners. In plain English. Why do guests leave your website fast? 3 changes to the top of your website that keep guests there.",
+  "The top of your website. What keeps guests past the first look? 1, say what you are and where: caravan park, cabins or B&B, the town, the price a night. 2, give one next step: one clear button, Book now, or Call. 3, remove pop-up boxes: a box that covers the page makes people leave. Send this to your website person.",
+  "On your phone, tonight. Now check your own. One look: can you tell what you are and where? One button: is there one obvious button to press? No pop-ups: can you read the page with no box in the way?",
   "Try it tonight. Save this. Check your own website tonight. Follow Park and B&B Website Fixes for one website fix a day."
  ],
  "sources": [
@@ -52,27 +52,23 @@
  "movedFrom": "2026-12-26-how-to-keep-visitors",
  "data": {
   "audience": "Park and B&B owners",
-  "hook": "Do people leave your website without booking a night?",
-  "footer": "Save this. Check yours tonight.",
-  "coverKicker": "For your park or B&B website",
-  "coverStat": {
-   "value": "3",
-   "label": "changes to the top of your website that keep them there."
-  },
+  "hook": "Why do guests leave your website fast?",
+  "footer": "Three fixes for the top of your website",
+  "coverKicker": "In plain English",
   "cover": {
-   "layout": "number",
+   "layout": "type",
    "bg": "ink"
   },
   "slides": [
    {
     "type": "list",
-    "kicker": "So people stay and book",
-    "title": "Three changes.",
+    "kicker": "The top of your website",
+    "title": "What keeps guests past the first look?",
     "size": 84,
     "items": [
      {
       "title": "Say what you are and where",
-      "body": "Caravan park, cabins or B&B, the town and the price a night. Not “Welcome to”."
+      "body": "Caravan park, cabins or B&B, the town, the price a night."
      },
      {
       "title": "Give one next step",
@@ -80,15 +76,15 @@
      },
      {
       "title": "Remove pop-up boxes",
-      "body": "A box that covers the page before people can read it makes them leave."
+      "body": "A box that covers the page makes people leave."
      }
     ],
-    "foot": "Changes to the top of your website"
+    "foot": "Send this to your website person."
    },
    {
     "type": "list",
-    "kicker": "Then check",
-    "title": "Then check it.",
+    "kicker": "On your phone, tonight",
+    "title": "Now check your own.",
     "size": 84,
     "items": [
      {
@@ -101,7 +97,7 @@
      },
      {
       "title": "No pop-ups",
-      "body": "Does a box cover the page before you can read it?"
+      "body": "Can you read the page with no box in the way?"
      }
     ],
     "foot": "On your phone, not your computer"
@@ -116,7 +112,11 @@
      "sub": "Follow Park and B&B Website Fixes for one website fix a day."
     }
    }
-  ]
+  ],
+  "coverStat": {
+   "value": "3",
+   "label": "changes to the top of your website that keep guests there."
+  }
  },
  "published": {}
 }

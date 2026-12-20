@@ -14,11 +14,11 @@
   "facebook": "2026-12-26T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Roofer website after a storm: 6 lines a customer with storm damage looks for.\n\nAt the top: ‘Storm damage?’, ‘We’ll make it safe’, ‘Weekend call-outs’. Under it: the towns you cover, a number that rings, photos of your repairs.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner"
+  "facebook": "Roofer website: 6 things a customer with storm damage looks for. Add them before the next storm.\n\nAt the top: ‘Storm damage?’, ‘We’ll make it safe’, ‘Weekend call-outs’. Under it: the towns you cover, a number that rings, photos of your repairs.\n\nSave this and send it to whoever does your website. Follow Tradie Website Fixes for more plain website fixes.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness"
  },
  "hooks": [
   {
-   "text": "6 lines your website needs after a storm",
+   "text": "6 things your roofing website needs before storms",
    "score": 8,
    "picked": true
   },
@@ -41,15 +41,15 @@
   }
  ],
  "alt": [
-  "For tradies. 6 lines your website needs after a storm. Small phones show example websites for two roofers.",
-  "At the top. 1, ‘Storm damage?’: Open on the customer’s problem, not on a slogan. 2, ‘We’ll make it safe’: Say what you do first: make it safe, then repair. 3, ‘Weekend call-outs’: Say if you come on Saturday and Sunday.",
-  "Under it. 4, The towns you cover: Name them, so they know you come to them. 5, A number that rings: One press starts the call. 6, Photos of your repairs: Your own jobs, with the suburb named.",
-  "Save this. Add them before the next storm. Follow for more plain tradie website fixes."
+  "For roofers. 6 things your roofing website needs before storms. Small phones show example websites for two roofers.",
+  "Does the top of yours say these three? 1, ‘Storm damage?’: Open on the customer’s problem, not on a slogan. 2, ‘We’ll make it safe’: Say what you do first: make it safe, then repair. 3, ‘Weekend call-outs’: Say if you come on Saturday and Sunday.",
+  "Then show them you can get there. 4, The towns you cover: Name them, so they know you come to them. 5, A number that rings: One press starts the call. 6, Photos of your repairs: Your own jobs, with the suburb named.",
+  "Save this. Send it to whoever does your website. Add them before the next storm. Follow for more plain roofing website fixes."
  ],
  "data": {
-  "audience": "Tradies",
-  "hook": "6 lines your website needs after a storm",
-  "footer": "Save this. Add them before the next storm.",
+  "audience": "Roofers",
+  "hook": "6 things your roofing website needs before storms",
+  "footer": "Roofing websites · before the next storm",
   "cover": {
    "bg": "amber",
    "screens": [
@@ -61,7 +61,7 @@
   },
   "groups": [
    {
-    "title": "At the top",
+    "title": "Does the top of yours say these three?",
     "items": [
      {
       "name": "‘Storm damage?’",
@@ -90,7 +90,7 @@
     ]
    },
    {
-    "title": "Under it",
+    "title": "Then show them you can get there.",
     "items": [
      {
       "name": "The towns you cover",
@@ -122,8 +122,8 @@
   "cta": {
    "mode": "save",
    "kicker": "Worth keeping",
-   "headline": "Save this. Add them before the next storm.",
-   "sub": "Follow for more plain tradie website fixes."
+   "headline": "Save this. Send it to whoever does your website.",
+   "sub": "Add them before the next storm. Follow for more plain roofing website fixes."
   }
  },
  "published": {}

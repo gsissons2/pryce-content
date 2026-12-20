@@ -42,14 +42,14 @@
  ],
  "alt": [
   "For park and B&B owners. 8 questions guests ask before they book. Small phones show example websites for cabins, a holiday park, a caravan park and cottages.",
-  "About the cabin or room. 1, How many does it sleep?: Say the beds, not just ‘sleeps 4’. 2, Is linen included?: Say yes, or what to bring. 3, Can the dog come?: Say which cabins take dogs, and the rules. 4, Is there a kitchen?: List what is in it: stove, fridge, kettle.",
+  "How many can you tick? 1, How many does it sleep?: Say the beds, not just ‘sleeps 4’. 2, Is linen included?: Say yes, or what to bring. 3, Can the dog come?: Say which cabins take dogs, and the rules. 4, Is there a kitchen?: List what is in it: stove, fridge, kettle.",
   "About the stay. 5, How much a night?: Show the price for their dates. 6, Can I book tonight?: Take the booking on the page, any hour. 7, Where does the boat go?: Say if a trailer fits beside the cabin. 8, Can I cancel?: Say your cancelling rule in one plain line.",
   "Save this. Answer them on your website. Follow for more plain park website fixes."
  ],
  "data": {
   "audience": "Park and B&B owners",
   "hook": "8 questions guests ask before they book",
-  "footer": "Save this. Answer them on your website.",
+  "footer": "8 questions guests ask",
   "cover": {
    "bg": "paper",
    "screens": [
@@ -61,7 +61,7 @@
   },
   "groups": [
    {
-    "title": "About the cabin or room",
+    "title": "How many can you tick?",
     "items": [
      {
       "name": "How many does it sleep?",
@@ -104,7 +104,7 @@
     ]
    },
    {
-    "title": "About the stay",
+    "title": "Then: can they book it?",
     "items": [
      {
       "name": "How much a night?",

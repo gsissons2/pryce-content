@@ -8,7 +8,7 @@
   "tiktok": "2027-01-04T19:30:00+11:00"
  },
  "captions": {
-  "instagram": "Website check on your phone: five checks for motels, parks and tradies.\n\n1. Wifi off. Open by a slow count of 4?\n2. A price without tapping?\n3. Number starts a call?\n4. Book stays on your site?\n5. First line says what you do and where?\n\nSend this to whoever runs your website. Follow for one website fix a day.\n\n#smallbusinessowner #accommodationmarketing #tradiebusiness #australianbusiness",
+  "instagram": "Website check on your phone: five checks for motels, parks and tradies.\n\n1. Turn off the wifi. Does your website open by a slow count of 4?\n2. Can you see a price without tapping?\n3. Does tapping your number start a call?\n4. Does Book stay on your own website?\n5. Does the first line say what you do and where?\n\nSend this to whoever runs your website. Follow for one website fix a day.\n\n#smallbusinessowner #accommodationmarketing #tradiebusiness #australianbusiness",
   "tiktok": "How to check your own website on your phone in five minutes: five checks you can do tonight. Save this and send it to whoever runs your website. #smallbusinessowner #australianbusiness #webdesign"
  },
  "hooks": [
@@ -36,13 +36,13 @@
   }
  ],
  "alt": [
-  "How to, in plain English. How to check your website on your phone. 5 checks you can do tonight. Send this to whoever runs your website.",
-  "Check 1 of 5. Turn off the wifi. Open your website on your phone without wifi, the way a guest or customer does. Still waiting after a slow count of 4? So are they.",
+  "For motels, parks and tradies. Five minutes, on your own phone. How to check your website on your phone. 5 checks a customer makes without thinking. Does yours pass?",
+  "Check 1 of 5. Turn off your wifi. Your customers aren’t on it. Open your website on mobile internet. Still loading by a slow count of 4? They’ve gone.",
   "Check 2 of 5. Find the price. Don’t tap anything. Is there a price, or a ‘from $’, on the first screen? If you can’t find it, they can’t.",
   "Check 3 of 5. Tap your number. Does your phone start the call? If you have to copy the number and paste it, most people won’t.",
-  "Check 4 of 5. Tap Book or Quote. Does it stay on your site? Count the boxes you’d have to fill in before anything happens.",
+  "Check 4 of 5. Tap Book or Quote. Does it stay on your website? Then count how many boxes they fill in before it books.",
   "Check 5 of 5. Read the first line. Does it say what you do and where? Or is it ‘Welcome to our website’?",
-  "What each ‘no’ costs you. Every ‘no’ is a customer lost. If no price shows, people book with someone who shows one. If your number won’t call, people ring the next business. If Book opens Booking.com, Booking.com keeps part of the booking. If it only says ‘Welcome’, people still don’t know what you do.",
+  "What each ‘no’ costs you. Every ‘no’ is a customer lost. Slow to open: they tap back and try the next one. No price: they book someone who shows one. Number won’t call: they ring the next business. Book opens Booking.com: Booking.com keeps part of it. Only says ‘Welcome’: they don’t know what you do.",
   "Know who runs your website? Send them this. Then save it and run the five checks on your own website tonight. Follow for one website fix a day."
  ],
  "sources": [
@@ -52,10 +52,10 @@
   "audience": "Motels, parks and tradies",
   "hook": "How to check your website on your phone.",
   "footer": "Five checks · your own phone · five minutes",
-  "coverKicker": "How to, in plain English",
+  "coverKicker": "Five minutes, on your own phone",
   "coverStat": {
    "value": "5",
-   "label": "checks you can do tonight. Send this to whoever runs your website."
+   "label": "checks a customer makes without thinking. Does yours pass?"
   },
   "cover": {
    "layout": "type",
@@ -64,36 +64,35 @@
   "slides": [
    {
     "type": "bignum",
-    "kicker": "Check 1 of 5 · on your own phone",
+    "kicker": "Check 1 of 5",
     "value": "1",
-    "unit": "Turn off the wifi.",
-    "body": "Open your website on your phone without wifi, the way a guest or customer does. Still waiting after a slow count of 4? So are they.",
-    "foot": "Send this to whoever runs your website"
+    "unit": "Turn off your wifi.",
+    "body": "Your customers aren’t on it. Open your website on mobile internet. Still loading by a slow count of 4? They’ve gone."
    },
    {
     "type": "bignum",
-    "kicker": "Check 2 of 5 · on your own phone",
+    "kicker": "Check 2 of 5",
     "value": "2",
     "unit": "Find the price.",
     "body": "Don’t tap anything. Is there a price, or a ‘from $’, on the first screen? If you can’t find it, they can’t."
    },
    {
     "type": "bignum",
-    "kicker": "Check 3 of 5 · on your own phone",
+    "kicker": "Check 3 of 5",
     "value": "3",
     "unit": "Tap your number.",
     "body": "Does your phone start the call? If you have to copy the number and paste it, most people won’t."
    },
    {
     "type": "bignum",
-    "kicker": "Check 4 of 5 · on your own phone",
+    "kicker": "Check 4 of 5",
     "value": "4",
     "unit": "Tap Book or Quote.",
-    "body": "Does it stay on your site? Count the boxes you’d have to fill in before anything happens."
+    "body": "Does it stay on your website? Then count how many boxes they fill in before it books."
    },
    {
     "type": "bignum",
-    "kicker": "Check 5 of 5 · on your own phone",
+    "kicker": "Check 5 of 5",
     "value": "5",
     "unit": "Read the first line.",
     "body": "Does it say what you do and where? Or is it ‘Welcome to our website’?"
@@ -105,20 +104,24 @@
     "size": 84,
     "facts": [
      {
-      "label": "If no price shows",
-      "value": "People book with someone who shows one."
+      "label": "Slow to open",
+      "value": "They tap back and try the next one."
      },
      {
-      "label": "If your number won’t call",
-      "value": "People ring the next business."
+      "label": "No price",
+      "value": "They book someone who shows one."
      },
      {
-      "label": "If Book opens Booking.com",
-      "value": "Booking.com keeps part of the booking."
+      "label": "Number won’t call",
+      "value": "They ring the next business."
      },
      {
-      "label": "If it only says ‘Welcome’",
-      "value": "People still don’t know what you do."
+      "label": "Book opens Booking.com",
+      "value": "Booking.com keeps part of it."
+     },
+     {
+      "label": "Only says ‘Welcome’",
+      "value": "They don’t know what you do."
      }
     ],
     "foot": "Five checks · your own phone"

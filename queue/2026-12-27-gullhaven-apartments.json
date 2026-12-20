@@ -106,9 +106,9 @@
   "closeup": {
    "before": 0,
    "after": 0,
-   "title": "Can a guest book tonight?",
-   "beforeTitle": "No, it is phone only.",
-   "afterTitle": "Yes, 2 apartments are left."
+   "title": "At 9 pm, your office is shut. Booking.com isn’t.",
+   "beforeTitle": "Phone bookings only.",
+   "afterTitle": "2 left. Book tonight."
   },
   "cover": {
    "layout": "tilt",
@@ -126,12 +126,12 @@
     },
     {
      "label": "Booking.com",
-     "note": "Takes the booking and keeps about $153 of the $1,020",
+     "note": "Takes the booking, keeps about $153",
      "value": "Booking.com"
     },
     {
      "label": "Your site, redesigned",
-     "note": "Shows the nights left and the price, and books it",
+     "note": "Shows what is left, and books it",
      "value": "You",
      "good": true
     }

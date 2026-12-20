@@ -42,14 +42,14 @@
  ],
  "alt": [
   "For caravan park owners. 10 things guests check on a park website. Small phones show example websites for a caravan park, cabins, a holiday park and a glamping site.",
-  "Before they scroll. 1, A nightly price: Put it on the page, not in a download. 2, What you are: Caravan park, cabins or both, and the town. 3, What is available: Say if you still have sites for the holidays. 4, One Book button: It should take the booking on your own website. 5, A number that rings: One press on a phone starts the call.",
+  "How many can you tick? 1, A nightly price: Put it on the page, not in a download. 2, What you are: Caravan park, cabins or both, and the town. 3, What is available: Say if you still have sites for the holidays. 4, One Book button: It should take the booking on your own website. 5, A number that rings: One press on a phone starts the call.",
   "Before they book. 6, Are dogs allowed?: Say yes or no, and which cabins. 7, Powered or unpowered: List each site type with its own price. 8, How big a van fits: Give the site length in metres. 9, What is in a cabin: Linen, kitchen, bathroom: say what is included. 10, Office hours: Say when someone answers the phone.",
   "Save this. Check your own website tonight. Follow for more plain park website fixes."
  ],
  "data": {
   "audience": "Caravan park owners",
   "hook": "10 things guests check on a park website",
-  "footer": "Save this. Check yours tonight.",
+  "footer": "10 things guests check",
   "cover": {
    "bg": "blue",
    "screens": [
@@ -61,7 +61,7 @@
   },
   "groups": [
    {
-    "title": "Before they scroll",
+    "title": "How many can you tick?",
     "items": [
      {
       "name": "A nightly price",
@@ -85,7 +85,7 @@
      },
      {
       "name": "What is available",
-      "why": "Say if you still have sites for the holidays.",
+      "why": "Say if sites are left for the holidays.",
       "visual": {
        "screen": "kelpwater-after",
        "focus": "holidays"
@@ -93,7 +93,7 @@
      },
      {
       "name": "One Book button",
-      "why": "It should take the booking on your own website.",
+      "why": "It books on your own website.",
       "visual": {
        "screen": "kelpwater-after",
        "focus": "booking",
@@ -113,7 +113,7 @@
     ]
    },
    {
-    "title": "Before they book",
+    "title": "Then they dig deeper.",
     "items": [
      {
       "name": "Are dogs allowed?",

@@ -42,14 +42,14 @@
  ],
  "alt": [
   "For tradies. 8 questions before they ring a tradie. Small phones show example websites for two plumbers.",
-  "Before they ring. 1, Do you come to me?: Name the suburbs you work in. 2, Are you open now?: Say today’s hours, and after hours. 3, Can you fix this?: List the jobs you do in plain words. 4, Are you licensed?: Put your licence near the top.",
+  "How many can you tick? 1, Do you come to me?: Name the suburbs you work in. 2, Are you open now?: Say today’s hours, and after hours. 3, Can you fix this?: List the jobs you do in plain words. 4, Are you licensed?: Put your licence near the top.",
   "Before they choose you. 5, What will it cost?: A fixed price, or a call-out fee, said plainly. 6, How fast can you come?: Say it in minutes or hours, if you can. 7, Can I see your work?: Use photos of your own jobs. 8, How do I reach you?: One button that rings your phone.",
   "Save this. Answer them on your website. Follow for more plain tradie website fixes."
  ],
  "data": {
   "audience": "Tradies",
   "hook": "8 questions before they ring a tradie",
-  "footer": "Save this. Answer them on your website.",
+  "footer": "8 questions customers ask",
   "cover": {
    "bg": "blue",
    "screens": [
@@ -61,7 +61,7 @@
   },
   "groups": [
    {
-    "title": "Before they ring",
+    "title": "How many can you tick?",
     "items": [
      {
       "name": "Do you come to me?",
@@ -102,7 +102,7 @@
     ]
    },
    {
-    "title": "Before they choose you",
+    "title": "Then they pick a tradie.",
     "items": [
      {
       "name": "What will it cost?",

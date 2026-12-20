@@ -6,13 +6,13 @@
   "instagram": "2027-01-02T19:00:00+11:00"
  },
  "captions": {
-  "instagram": "Plumber website speed: the average plumbing website scored 64 out of 100 on Google’s phone test.\n\nGoogle calls 90 or more good. Of the 8 trades with 80 or more websites tested, plumbers had the most slow ones: 27% scored under 50.\n\nTime yours tonight with the wifi off. Follow for one website fix a day.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness"
+  "instagram": "Plumber website speed: half the plumbing websites we tested took over 6 seconds on a phone.\n\nA pipe bursts at 7 am and someone grabs their phone. Of 8 trades we tested, plumbers had the most slow websites: 27% rated poor.\n\nTime yours tonight with the wifi off. Follow for one website fix a day.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness"
  },
  "alt": [
-  "For plumbers. Plumbing websites average 64 out of 100 for speed. A speed dial with red, amber and green bands, the needle at 64, the average of 147 plumbing websites on Google’s phone speed test. Good is 90 or more.",
-  "Share of each trade’s websites that Google rated poor for speed, 8 trades: plumbers 27% (the most, marked), landscapers 24%, removalists 21%, fencing 20%, air conditioning 20%, pest control 19%, builders 18%, electricians 17%.",
-  "A pipe bursts at 7 am. Your website is still loading. A phone still loading after 6 seconds. Half of the 147 plumbing websites we tested took over 6 seconds to show on a phone.",
-  "A real Victorian plumber’s website, tested 9 Dec 2026, name hidden, shown blurred. Faster than half of them, still rated poor: it scores 48 out of 100 on Google’s phone speed test. Something first shows after 2.2 seconds, the main part after 4.2 seconds.",
+  "For plumbers. We timed plumbing websites on a phone: half of the 147 plumbing websites we tested took over 6 seconds to show. It’s 7 am, a pipe bursts. Your website’s loading.",
+  "27% of the 147 plumbing websites were rated poor for speed on Google’s free speed test. Of the 8 trades where we tested 80 or more websites, no trade had more. A grid of 100 squares, 27 filled.",
+  "A phone still loading after 6 seconds with a Call now button. They give up. They ring the next plumber. Whoever’s website shows first gets the call. So how quick is quick enough?",
+  "A real Victorian plumber’s website, tested 9 Dec 2026, name hidden, shown blurred. Quicker than half of them, still rated poor: Google’s free speed test scores it 48 out of 100. Something first shows after 2.2 seconds, and it is readable after 4.2 seconds. Google says good is 2.5.",
   "Worth keeping. Save this. Time your website tonight. Turn off the wifi, open your website on your phone and count the seconds. Follow for one website fix a day."
  ],
  "sources": [
@@ -21,71 +21,20 @@
   "Real Lighthouse 12.8 mobile run, 9 Dec 2026, assets/proof/plumber-a/result.json (site anonymised)"
  ],
  "data": {
-  "hook": "Plumbing websites average 64 out of 100 for speed.",
-  "footer": "Google’s lab test for phone speed · 147 plumbing websites · 2026",
+  "hook": "It’s 7 am, a pipe bursts. Your website’s loading.",
+  "footer": "Google’s free speed test · 147 plumbing websites · 2026",
   "slides": [
    {
-    "type": "bars",
-    "kicker": "Share of each trade’s websites that Google rated poor for speed",
-    "title": "Plumbers had more slow websites than any trade.",
-    "unit": "%",
-    "max": 100,
-    "bars": [
-     {
-      "label": "Plumbers",
-      "value": 27.2,
-      "display": "27%",
-      "highlight": true
-     },
-     {
-      "label": "Landscapers",
-      "value": 23.6,
-      "display": "24%",
-      "highlight": false
-     },
-     {
-      "label": "Removalists",
-      "value": 21.3,
-      "display": "21%",
-      "highlight": false
-     },
-     {
-      "label": "Fencing",
-      "value": 20.3,
-      "display": "20%",
-      "highlight": false
-     },
-     {
-      "label": "Air conditioning",
-      "value": 20.1,
-      "display": "20%",
-      "highlight": false
-     },
-     {
-      "label": "Pest control",
-      "value": 18.9,
-      "display": "19%",
-      "highlight": false
-     },
-     {
-      "label": "Builders",
-      "value": 17.5,
-      "display": "18%",
-      "highlight": false
-     },
-     {
-      "label": "Electricians",
-      "value": 16.8,
-      "display": "17%",
-      "highlight": false
-     }
-    ],
+    "type": "percent",
+    "kicker": "147 plumbing websites, Google’s free speed test",
+    "value": "27%",
+    "body": "were rated poor for speed. Of 8 trades we tested, no trade had more.",
     "foot": "The 8 trades where we tested 80 or more websites"
    },
    {
     "type": "loading",
-    "title": "A pipe bursts at 7 am. Your website is still loading.",
-    "body": "Half of the 147 plumbing websites we tested took over 6 seconds to show on a phone. Someone with water on the floor won’t wait.",
+    "title": "They give up. They ring the next plumber.",
+    "body": "Whoever’s website shows first gets the call. So how quick is quick enough?",
     "button": "Call now",
     "status": "Still loading after 6 seconds"
    },
@@ -93,7 +42,7 @@
     "type": "proofcard",
     "proof": "plumber-a",
     "kicker": "A real plumber’s website, tested 9 Dec 2026 · name hidden",
-    "title": "Faster than half of them. Still rated poor.",
+    "title": "Quicker than half of them. Still rated poor.",
     "score": 48,
     "rows": [
      {
@@ -101,12 +50,12 @@
       "value": "2.2 s"
      },
      {
-      "label": "Main part shows after",
+      "label": "Readable after",
       "value": "4.2 s"
      }
     ],
-    "body": "One Victorian plumber’s website. It shows in 4.2 seconds, quicker than half of those I tested, and Google still scores its speed 48 out of 100. The picture is blurred.",
-    "foot": "Google’s lab speed test for phones · 9 Dec 2026"
+    "body": "Readable after 4.2 seconds, quicker than half the plumbing websites we tested. Google says good is 2.5. Picture blurred.",
+    "foot": "Google’s free speed test, on a phone · 9 Dec 2026"
    },
    {
     "type": "cta",
@@ -117,18 +66,16 @@
     }
    }
   ],
-  "coverKicker": "We ran Google’s phone speed test on 147 plumbing websites",
+  "coverKicker": "We timed plumbing websites on a phone",
   "cover": {
    "layout": "number",
    "bg": "ink"
   },
-  "coverGauge": {
-   "value": 64,
-   "mark": 90,
-   "markLabel": "Good: 90 or more",
-   "zoom": 1.25
-  },
-  "audience": "Plumbers"
+  "audience": "Plumbers",
+  "coverStat": {
+   "value": "Half",
+   "label": "of the 147 plumbing websites we tested took over 6 seconds to show."
+  }
  },
  "published": {},
  "design": 2,

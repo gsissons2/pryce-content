@@ -14,7 +14,7 @@
   "facebook": "2026-12-29T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Motel website design for motel owners: 6 things yours may be missing.\n\nUp top: town, rooms, one nightly price, one Book button. Under it: every room priced, the usual questions answered, a number that rings.\n\nI rebuild websites for small accommodation businesses and trades. Pryce Digital is a one-person web design studio in Melbourne.\n\nFree website check: prycedigital.com/audit\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
+  "facebook": "Motel website design for motel owners: 6 things yours may be missing.\n\nUp top: town, rooms, one nightly price, one Book button. Under it: every room priced, the usual questions answered, a number that rings.\n\nI’m Graham at Pryce Digital, a one-person web design studio in Melbourne. I rebuild websites for motels.\n\nFree website check: prycedigital.com/audit\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
  },
  "hooks": [
   {
@@ -42,9 +42,9 @@
  ],
  "alt": [
   "For motel owners. 6 things your motel website may be missing. Small phones show example websites for three motels.",
-  "At the top of your website. 1, The town and the room: A stranger knows where you are and what you have. 2, One nightly price: Shown before anyone has to tap. 3, One Book button: It books the room on your own website.",
-  "Under it. 4, Every room, priced: Each room with a photo and a price. 5, The usual questions: Parking, check-in and pets, in plain words. 6, A number that rings: One press on a phone starts the call.",
-  "Start with a free check. I rebuild websites for small accommodation businesses and trades. prycedigital.com/audit"
+  "Would a stranger book from your first screen? 1, Your town and rooms: Say the town and your room types at the top. 2, One nightly price: Shown before anyone has to tap. 3, One Book button: It books the room on your own website.",
+  "What would they ring you to ask? 4, Every room, priced: Each room with a photo and a price. 5, The usual questions: Parking, check-in and pets, in plain words. 6, A number that rings: One press on a phone starts the call.",
+  "Not sure about yours? Start with a free check. I’m Graham at Pryce Digital. I rebuild websites for motels. prycedigital.com/audit"
  ],
  "data": {
   "audience": "Motel owners",
@@ -61,11 +61,11 @@
   },
   "groups": [
    {
-    "title": "At the top of your website",
+    "title": "Would a stranger book from your first screen?",
     "items": [
      {
-      "name": "The town and the room",
-      "why": "A stranger knows where you are and what you have.",
+      "name": "Your town and rooms",
+      "why": "Say the town and your room types at the top.",
       "visual": {
        "screen": "thornquill-after",
        "focus": "photo-header",
@@ -98,7 +98,7 @@
     ]
    },
    {
-    "title": "Under it",
+    "title": "What would they ring you to ask?",
     "items": [
      {
       "name": "Every room, priced",
@@ -127,9 +127,9 @@
    }
   ],
   "cta": {
-   "kicker": "Pryce Digital",
+   "kicker": "Not sure about yours?",
    "headline": "Start with a free check.",
-   "sub": "I rebuild websites for small accommodation businesses and trades.",
+   "sub": "I’m Graham at Pryce Digital. I rebuild websites for motels.",
    "label": "Free check of your website",
    "url": "prycedigital.com/audit"
   }

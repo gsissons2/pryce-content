@@ -36,9 +36,9 @@
   }
  ],
  "alt": [
-  "How to, in plain English. 3. How to get more calls from your website. 3 changes to your homepage before the phones start again on Monday.",
-  "Three changes. 1, number at the top: big, and one tap starts the call. 2, say you’re open: today’s hours, or the day you’re back. 3, name suburbs and jobs: ‘Hot water in Geelong’, not ‘all areas’.",
-  "Then check it, on your own phone. 1, tap your number: does the call start? 2, read the first line: open or closed? 3, find your suburb: is it on the first screen?",
+  "For tradies. In plain English. How to get more calls from your website. 3 changes to your homepage, then three checks on your phone.",
+  "Three changes to your homepage. What makes a customer ring you? 1, number at the top: big, and one tap starts the call. 2, say you’re open: today’s hours, or the day you’re back. 3, name suburbs and jobs: ‘Hot water in Geelong’, not ‘all areas’. Missing one? Send this to your website person.",
+  "On your own phone, tonight. Then check it. 1, tap your number: does the call start? 2, read the first line: open or closed? 3, find your suburb: is it on the first screen?",
   "Worth keeping. Save this. Check your website tonight. Follow for one website fix a day."
  ],
  "sources": [
@@ -47,21 +47,17 @@
  "data": {
   "audience": "Tradies",
   "hook": "How to get more calls from your website.",
-  "footer": "Three changes · your homepage · tonight",
-  "coverKicker": "How to, in plain English",
-  "coverStat": {
-   "value": "3",
-   "label": "changes to your homepage before the phones start again on Monday."
-  },
+  "footer": "Three changes to your homepage",
+  "coverKicker": "In plain English",
   "cover": {
-   "layout": "number",
+   "layout": "type",
    "bg": "blue"
   },
   "slides": [
    {
     "type": "list",
-    "kicker": "How to get the call",
-    "title": "Three changes.",
+    "kicker": "Three changes to your homepage",
+    "title": "What makes a customer ring you?",
     "size": 84,
     "items": [
      {
@@ -77,11 +73,11 @@
       "body": "‘Hot water in Geelong’, not ‘all areas’."
      }
     ],
-    "foot": "All three go at the top of your homepage"
+    "foot": "Missing one? Send this to your website person."
    },
    {
     "type": "list",
-    "kicker": "On your own phone",
+    "kicker": "On your own phone, tonight",
     "title": "Then check it.",
     "size": 84,
     "items": [
@@ -108,7 +104,11 @@
      "sub": "Follow for one website fix a day."
     }
    }
-  ]
+  ],
+  "coverStat": {
+   "value": "3",
+   "label": "changes to your homepage, then three checks on your phone."
+  }
  },
  "published": {},
  "experiment": {

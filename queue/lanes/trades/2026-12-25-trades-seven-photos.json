@@ -14,7 +14,7 @@
   "facebook": "2026-12-25T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Tradie website photos: 7 to take on your phone at your next job.\n\nThe work: a finished job, before and after, the tricky bit, a job in each suburb. The business: your ute or van, your licence, your tools at work.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner"
+  "facebook": "Tradie website photos: 7 to take on your phone at your next job.\n\nThe work: a finished job, before and after, the tricky bit, a job in each suburb. The business: your ute or van, your licence, your tools at work.\n\nSave this and take them on your next job. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner"
  },
  "hooks": [
   {
@@ -42,14 +42,14 @@
  ],
  "alt": [
   "For tradies. 7 photos to put on your tradie website. Small phones show example websites for a plumber, a bathroom builder and two roofers.",
-  "Photos of the work. 1, A finished job: One clear photo, in good light. 2, Before and after: The same spot, from the same angle. 3, The tricky bit: The part of the job that shows your skill. 4, A job in each suburb: Say where it was under the photo.",
+  "How many are on yours? 1, A finished job: One clear photo, in good light. 2, Before and after: The same spot, from the same angle. 3, The tricky bit: The part of the job that shows your skill. 4, A job in each suburb: Say where it was under the photo.",
   "Photos of the business. 5, Your ute or van: With your name on the side. 6, Your licence: A photo, or the number in plain text. 7, Your tools at work: On a real site, not a picture you bought.",
   "Save this. Take them on your next job. Follow for more plain tradie website fixes."
  ],
  "data": {
   "audience": "Tradies",
   "hook": "7 photos to put on your tradie website",
-  "footer": "Save this. Take them on your next job.",
+  "footer": "7 photos customers look for",
   "cover": {
    "bg": "ink",
    "screens": [
@@ -61,7 +61,7 @@
   },
   "groups": [
    {
-    "title": "Photos of the work",
+    "title": "How many are on yours?",
     "items": [
      {
       "name": "A finished job",
@@ -102,7 +102,7 @@
     ]
    },
    {
-    "title": "Photos of the business",
+    "title": "Then prove you are real.",
     "items": [
      {
       "name": "Your ute or van",
