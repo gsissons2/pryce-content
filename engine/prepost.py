@@ -365,6 +365,77 @@ def check_carousel(spec: dict, rep: Report):
                       str(stat.get("value") or ""), "The cover hook", "hookSub")
 
 
+# Carousel method (Graham, 20 Dec 2026; docs/WRITER.md): 60 words at most a slide, and slide 2 is a second hook,
+# because Instagram shows a skipped carousel again from slide 2. Small points only, never enough alone to HOLD.
+SLIDE_MAX_WORDS = 60
+TEXT_KEYS = {"hook", "hookSub", "coverKicker", "kicker", "title", "headline", "sub", "body", "foot", "label", "note",
+             "value", "stat", "name", "why", "text", "beforeTitle", "afterTitle", "share", "shareKicker", "caption"}
+SKIP_KEYS = {"screen", "screens", "mark", "anchor", "type", "size", "layout", "bg", "visual", "icon", "cta", "audience"}
+INTRO = re.compile(r"^\s*(here[’']?s\b|here (is|are)\b|let[’']?s\b|let me\b|so[,.]?\s|in this (post|carousel|one)\b|today (we|i)\b|"
+                   r"first,|a quick\b|read on\b|swipe\b|keep reading\b|this is why\b|that[’']?s why\b|the reason\b|"
+                   r"why\??$|introducing\b|welcome\b)", re.I)
+
+
+def _slide_text(node) -> list[str]:
+    """Every reader-facing string in one slide's data, in order (titles, kickers, bodies, item names and lines)."""
+    out = []
+    if isinstance(node, dict):
+        for k, v in node.items():
+            if k in SKIP_KEYS:
+                continue
+            if isinstance(v, str) and k in TEXT_KEYS:
+                out.append(v)
+            elif isinstance(v, (dict, list)):
+                out += _slide_text(v)
+    elif isinstance(node, list):
+        for v in node:
+            out += _slide_text(v)
+    return out
+
+
+def carousel_slides(spec: dict) -> list[list[str]]:
+    """The text on each slide, worked out from the spec (no render), slide 1 first. Close enough for word counts:
+    the kit's fixed labels ("Redesign", footers) are left out. The last call-to-action slide is left out too."""
+    d, fmt = spec.get("data") or {}, spec.get("format")
+    cover = [x for x in (d.get("hook") if isinstance(d.get("hook"), str) else "", d.get("hookSub"), d.get("coverKicker"),
+                         (d.get("coverStat") or {}).get("label") if isinstance(d.get("coverStat"), dict) else None) if isinstance(x, str) and x]
+    if fmt == "stat-carousel":
+        return [cover] + [_slide_text(s) for s in d.get("slides") or [] if isinstance(s, dict) and s.get("type") != "cta"]
+    if fmt == "list-carousel":
+        return [cover] + [_slide_text(g) for g in d.get("groups") or [] if isinstance(g, dict)]
+    if fmt == "redesign-carousel":
+        slides = [cover]
+        if ((d.get("design") or 2) >= 2):
+            slides.append(_slide_text({k: v for k, v in (d.get("closeup") or {}).items() if k in ("title", "beforeTitle", "afterTitle")}))
+        for side in ("before", "after"):
+            s = d.get(side) or {}
+            slides.append(_slide_text({"title": s.get("title"), "items": s.get("items")}) if isinstance(s, dict) else [])
+        if isinstance(d.get("money"), dict):
+            slides.append(_slide_text(d["money"]))
+        return slides
+    return [cover]
+
+
+def check_carousel_method(spec: dict, rep: Report):
+    slides = carousel_slides(spec)
+    long = [(i + 1, n) for i, s in enumerate(slides) if (n := len(_words(" ".join(s)))) > SLIDE_MAX_WORDS]
+    if long:
+        where = ", ".join(f"slide {i} ({n} words)" for i, n in long[:3])
+        msg = f"{where}: over {SLIDE_MAX_WORDS} words. One idea a slide, 50 to 60 words at most; split it or cut it (WRITER.md \"Carousel method\")."
+        if spec.get("format") == "list-carousel":
+            # a list slide is rows to scan, already held to 5 + 12 words an item by list.item_long: advice only
+            rep.tip("carousel.slide_words", msg + " On a list, shorter item lines or fewer items a slide.")
+        else:
+            rep.fix("carousel.slide_words", min(6, 2 * len(long)), msg, area="one idea")
+    if len(slides) > 1 and slides[1]:
+        # the slide's headline and kicker (its first two lines), not the items under them
+        opener = next((s for s in slides[1][:2] if INTRO.search(s)), None)
+        if opener:
+            rep.fix("carousel.slide2_intro", 3, f"Slide 2 opens like an intro (\"{opener[:50]}\"). Instagram shows a skipped "
+                    "carousel again from slide 2, so make it a second hook: the stake again, from a new angle, with its own "
+                    "number (WRITER.md \"Carousel method\").", area="hook")
+
+
 MAX_LIST_SLIDES = 10  # publish/instagram.py MAX_CAROUSEL_ITEMS, publish/facebook.py MAX_PHOTOS
 STAT_IN_ITEM = re.compile(r"\d+(\.\d+)?\s?%|\b\d+ (in|of|out of) \d+\b|\$\s?\d")
 
@@ -461,6 +532,7 @@ def run(spec: dict, checks: list | None = None, meta: dict | None = None, voice:
     curve: list[int] = []
     if spec.get("format") in CAROUSELS:
         check_carousel(spec, rep)
+        check_carousel_method(spec, rep)
         if spec.get("format") == "list-carousel":
             check_list(spec, rep)
     else:

@@ -180,13 +180,13 @@ def compose(paths: list[Path], dest: Path, cols: int = 3) -> Path:
 def render_covers(specs: list[dict], out: Path) -> None:
     """Only the grid tile of each post: slide 1, or the Reel cover (no voice, no encode)."""
     from playwright.sync_api import sync_playwright
-    from render import KIT, chrome_kwargs, load_spec
+    from render import KIT, SLIDE_H, chrome_kwargs, load_spec
     with sync_playwright() as p:
         browser = p.chromium.launch(**chrome_kwargs())
         for s in specs:
             spec = load_spec(Path(s["_path"]))
             video = spec["format"] in VIDEOS
-            page = browser.new_page(viewport={"width": 1080, "height": 1920 if video else 1350}, device_scale_factor=1)
+            page = browser.new_page(viewport={"width": 1080, "height": 1920 if video else SLIDE_H}, device_scale_factor=1)
             page.goto(KIT.as_uri())
             dest = cover_file(spec, out); dest.parent.mkdir(parents=True, exist_ok=True)
             if video:

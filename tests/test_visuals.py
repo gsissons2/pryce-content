@@ -327,7 +327,7 @@ def test_carousel_cover_carries_the_chip_and_only_the_cover(page, tmp_path, name
     f = tmp_path / "c.json"
     f.write_text(json.dumps(spec))
     spec = render.load_spec(f)
-    page.set_viewport_size({"width": 1080, "height": 1350})
+    page.set_viewport_size({"width": render.SLIDE_W, "height": render.SLIDE_H})
     try:
         checks = page.evaluate("([s, p]) => window.boot(s, p)", [spec, {"slide": 1}])
         assert not [c for c in checks if c["level"] == "error"], checks

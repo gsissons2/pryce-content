@@ -3,6 +3,7 @@
 (function () {
   const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
   const LABEL = "Pryce Digital";
+  const SLIDE_H = 1440; // 3:4 carousel slide height, as .slide in kit.css and SLIDE_H in render.py
   const CTA = {
     review: { kicker: "Is yours doing this?", headline: "We’ll show you what to fix first.", sub: "A free review of your homepage on a phone. Plain English, no obligation.", label: "Book a free review", url: "prycedigital.com/book" },
     bio: { kicker: "Is yours doing this?", headline: "Free homepage review.", sub: "Plain English, no obligation. Book it from the link in our bio.", label: "Book a free review", url: "Link in bio" },
@@ -140,7 +141,7 @@
     const el = scr.querySelector(`[data-block="${CSS.escape(mark || "")}"]`);
     if (!el) { checks.push({ level: "error", msg: `Cover: no block "${mark}" in the before screen` }); return; }
     const sr = scr.getBoundingClientRect(), r = el.getBoundingClientRect();
-    const visible = (1350 - sr.top) / s; // screen px that show above the slide's bottom edge
+    const visible = (SLIDE_H - sr.top) / s; // screen px that show above the slide's bottom edge
     const top = (r.top - sr.top) / s, h = r.height / s;
     let dy = Math.max(0, top - Math.max(60, (visible - h) / 2));
     dy = Math.min(dy, 844 - visible);
@@ -154,13 +155,13 @@
     }
     const ring = document.createElement("div"); ring.className = `covring ${tone}`;
     ring.style.left = `${r.left - sr.left - 12}px`; ring.style.top = `${(top - dy) * s - 12}px`;
-    ring.style.width = `${r.width + 24}px`; ring.style.height = `${Math.min(h * s + 24, 1350 - sr.top - (top - dy) * s - 20)}px`;
+    ring.style.width = `${r.width + 24}px`; ring.style.height = `${Math.min(h * s + 24, SLIDE_H - sr.top - (top - dy) * s - 20)}px`;
     scr.appendChild(ring);
   }
   function placeCrops(cropMap, d, checks, budget = 560) {
     if (cropMap.__cover) {
       const cv = cropMap.__cover;
-      if (cv.layout === "crop") { placeCrops({ cvc: { screen: "before", mark: cv.mark } }, d, checks, d.audience ? 390 : 430); return; }
+      if (cv.layout === "crop") { placeCrops({ cvc: { screen: "before", mark: cv.mark } }, d, checks, d.audience ? 470 : 510); return; } // +80 for the 1440px slide
       placeCover(cv.mark, checks);
       if (cv.layout === "pair") placeCover(cv.amark, checks, "ph1", "acc");
       // Cover phones are posed in 3D: render.py photographs the flat screen, renders a real phone at this pose
