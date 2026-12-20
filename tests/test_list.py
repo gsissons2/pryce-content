@@ -176,7 +176,7 @@ def page():
         browser = p.chromium.launch(**render.chrome_kwargs())
     except Exception as e:  # no browser on this machine
         pytest.skip(f"no Chrome: {e}")
-    pg = browser.new_page(viewport={"width": 1080, "height": 1350}, device_scale_factor=1)
+    pg = browser.new_page(viewport={"width": render.SLIDE_W, "height": render.SLIDE_H}, device_scale_factor=1)
     pg.goto(render.KIT.as_uri())
     yield pg
     browser.close()

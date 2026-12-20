@@ -278,10 +278,10 @@ The pre-post check reads the list from config/prepost.json `bannedOpeners`. Add 
 | Rule | Why |
 |---|---|
 | The cover works alone | It is the grid thumbnail and the first feed impression |
-| Slide 2 works alone | Instagram can show a carousel again starting on slide 2 (PLAYBOOK.md). Slide 2 restates the stake and has its own number |
+| Slide 2 is a second hook | Instagram shows a skipped carousel again starting on slide 2 (PLAYBOOK.md). Slide 2 restates the stake from a new angle with its own number, never an intro or "Here's why" (WRITER.md "Carousel method") |
 | The cover's big number is the result, never the sample size | "13 of 15", not "15 checked" |
 | The best point sits on a late slide (5 of 6, or 7 of 8) | Swipes are watch time. Say "don't miss slide 5" in the caption |
-| One step or one fact a slide | The reader should finish a slide in 2 seconds |
+| One step or one fact a slide, 60 words at most | The reader should get the headline in 2 seconds. Each slide ends on an open loop that the next slide pays off (WRITER.md "Carousel method") |
 | The last slide asks for one word | See structure 8 |
 | The cover names the reader in the hook or the line under it | A motel owner should know it is for them before reading the second line |
 

@@ -1,0 +1,4 @@
+{
+  "_note": "Instagram location tags for carousels (publish/instagram.py). Key: a spec's data.location; default melbourne. id: the Facebook Page id of the place. Only real places with a verified id; the businesses in posts are invented, so posts are tagged where the studio is.",
+  "melbourne": {"name": "Melbourne, Victoria, Australia", "id": "116190411724975"}
+}

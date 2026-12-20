@@ -107,7 +107,7 @@ jobs:
           # both only add warnings to the comment and to this run, they never fail it
           python -m publish.preview --pr "$PR" --changed "$RUNNER_TEMP/changed.txt" \
             --comment "$RUNNER_TEMP/preview-comment.md" --media-dir _media \
-            --summary "$RUNNER_TEMP/preview-summary.json"
+            --summary "$RUNNER_TEMP/preview-summary.json" --base "origin/${BASE_REF}"
           echo "code=$?" >> "$GITHUB_OUTPUT"
 
       - name: Push previews to the media branch
