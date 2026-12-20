@@ -49,6 +49,7 @@ Merging a spec into `main` is the approval. The publisher only ever posts specs 
 | `redesign-carousel` | `slide-01.jpg` to `slide-05.jpg`, or to `slide-06.jpg` with `"design": 2` (1080×1440, 3:4), `carousel.pdf` | instagram, tiktok (photo post), linkedin (PDF) |
 | `stat-carousel` | `slide-NN.jpg` (1080×1440, 3:4), `carousel.pdf` | instagram, tiktok, linkedin |
 | `list-carousel` | `slide-NN.jpg` (1080×1440, 3:4, a cover, one slide per group, a last slide: 10 at most), `carousel.pdf` | instagram, facebook, tiktok, linkedin |
+| `photo-carousel` | `slide-NN.jpg` copied as they are from `data.slides` (repo paths to finished JPEGs, 2 to 10, one size, 4:5 to 1.91:1). Used by the Sissons Design lane; `engine/portfolio.py` builds them | instagram, facebook |
 | `redesign-video` | `video.mp4` (1080×1920, H.264, AAC silent track), `cover.jpg` | instagram (Reel), tiktok, youtube (Short), linkedin |
 | `stat-video` | `video.mp4`, `cover.jpg` | instagram, tiktok, youtube, linkedin |
 | `story-video` | `video.mp4` (with voice), `cover.jpg` | instagram (Reel), facebook, tiktok, youtube (Short) |

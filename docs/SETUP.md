@@ -196,6 +196,14 @@ Three lane accounts post beside the main one: `motels` ("Motel Website Fixes"), 
 Fixes") and `trades` ("Tradie Website Fixes"), each "by Pryce Digital". Facebook Pages and YouTube channels come
 first, Instagram later, TikTok last. Their posts live in `queue/lanes/<lane>/` and carry `"account": "<lane>"`.
 
+A fourth lane, `sissons` ("Sissons Design", @sissonsdesign, no Pryce byline), posts Graham's own portfolio
+carousels to Instagram. It connects exactly like the Instagram step below: make @sissonsdesign a professional
+account, create a "Sissons Design" Facebook Page and link the account to it, re-issue `FB_USER_TOKEN` with that
+Page and account ticked (keep Pryce Digital and @madebypryce ticked), run Token check, then put the Page id in
+`lanes.sissons.targets.facebook` and the Instagram id in `lanes.sissons.targets.instagram`. Each Instagram post
+also goes to that Page (set `FB_MIRROR_INSTAGRAM` only if you want that off for every account). To rebuild the
+pictures after the website changes: `python engine/portfolio.py --site <grahamsissons-site checkout>`.
+
 Everything about where a lane posts is in **`config/accounts.json`**, under `lanes.<lane>.targets`. The four
 values are ids, not secrets, and all start empty:
 

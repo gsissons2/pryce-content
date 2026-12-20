@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-26-sissons-kelna",
+  "account": "sissons",
+  "format": "photo-carousel",
+  "schedule": {
+    "instagram": "2026-12-26T01:00:00Z"
+  },
+  "captions": {
+    "instagram": "Kelna.\n\nA sculptural bedside cabinet: a solid timber block carved by flowing grain, with two soft-front drawers.\n\nFull project at grahamsissons.com\n\n#furnituredesign #cabinetry #bedsidetable #woodgrain #industrialdesign #productdesign"
+  },
+  "alt": [
+    "Poster for Kelna, Furniture · Cabinetry, 2025, part GS-05.",
+    "Kelna render: 03.",
+    "Kelna render: 02.",
+    "Kelna render: 05.",
+    "Kelna render: 04.",
+    "Kelna render: 07.",
+    "End card: the full Kelna project is at grahamsissons.com."
+  ],
+  "data": {
+    "project": "kelna",
+    "slides": [
+      "assets/sissons/kelna/slide-01.jpg",
+      "assets/sissons/kelna/slide-02.jpg",
+      "assets/sissons/kelna/slide-03.jpg",
+      "assets/sissons/kelna/slide-04.jpg",
+      "assets/sissons/kelna/slide-05.jpg",
+      "assets/sissons/kelna/slide-06.jpg",
+      "assets/sissons/kelna/slide-07.jpg"
+    ]
+  }
+}

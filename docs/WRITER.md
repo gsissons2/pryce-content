@@ -80,6 +80,9 @@ Three lane accounts run beside the main one, each for one kind of reader (`confi
 `motels` (motel and motor inn owners), `parks` (caravan parks, cabins, B&Bs, cottages, glamping) and `trades`
 (plumbers, electricians, roofers, builders). Specs go in `queue/lanes/<lane>/` with top-level `"account": "<lane>"`.
 
+A fourth lane, `sissons`, is Graham's own design portfolio (@sissonsdesign). **The writer never writes for it.**
+Its posts are finished `photo-carousel`s built by `engine/portfolio.py` from his website; the rules below do not apply.
+
 - **Unique posts only.** A lane post is never a copy of a post on the main account or on another lane: its own id, its own script. A post *moved* from the main queue keeps its old id in `"movedFrom"` and the publisher will not post it while the original is still in the main queue.
 - **Each lane speaks only to its reader.** `data.audience` names the lane's broad reader ("Motel owners", "Park and B&B owners", "Tradies"); a narrower label ("Caravan park owners", "Roofers") only when the post applies to that group alone, and otherwise the example business stays the example ("This cottage's website ..."), the screens are that kind of business, and the words are theirs (guests and rooms; customers and jobs).
 - **A range, on purpose.** Graham: "the entire point is that we have a large range, and can see what works", wide "in terms of the different levels of the funnel and nicheness". Per lane aim for about 60% `"funnel": "top"` (useful, ends on save or follow, no pitch), 30% `"middle"` (a named problem and what it costs) and 10% `"bottom"` (what Pryce builds and how to start). Vary the hook shape and the format as well.

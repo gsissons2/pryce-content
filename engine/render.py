@@ -14,6 +14,9 @@ ROOT = Path(__file__).resolve().parent.parent
 KIT = ROOT / "engine" / "kit" / "render.html"
 CAROUSELS = {"redesign-carousel", "stat-carousel", "list-carousel"}
 VIDEOS = {"redesign-video", "stat-video", "story-video", "race-video", "scene-video"}
+# finished pictures posted as they are (the Sissons Design portfolio lane, engine/portfolio.py builds them)
+PHOTOS = {"photo-carousel"}
+PHOTO_MAX_BYTES = 8 * 1024 * 1024   # Instagram's limit for a carousel image
 # carousel slide size: 3:4 portrait (Graham, 20 Dec 2026; was 4:5). Also in kit.css (.slide), kit/slides.js
 # (SLIDE_H) and config/brand.json canvas.carousel. Instagram takes 4:5 to 3:4; every slide of a post shares the size.
 SLIDE_W, SLIDE_H = 1080, 1440
@@ -66,8 +69,44 @@ def chrome_kwargs():
     return kw
 
 
+def render_photos(spec: dict, outdir: Path) -> list:
+    """photo-carousel: copy data.slides (repo paths to finished JPEGs) to slide-01.jpg ... and check them.
+    Instagram takes 2 to 10 JPEGs per carousel, crops every slide to the first one's shape and allows
+    4:5 (portrait) to 1.91:1, so the slides must share one size within that range."""
+    from PIL import Image
+    checks, sizes = [], []
+    slides = (spec.get("data") or {}).get("slides") or []
+    if not 2 <= len(slides) <= 10:
+        checks.append({"level": "error", "msg": f"photo-carousel needs 2 to 10 slides, has {len(slides)}"})
+    for old in outdir.glob("slide-*.jpg"):
+        old.unlink()
+    for i, rel in enumerate(slides, 1):
+        src = ROOT / rel
+        if not src.is_file():
+            checks.append({"level": "error", "slide": i, "msg": f"missing picture {rel}"})
+            continue
+        if src.stat().st_size > PHOTO_MAX_BYTES:
+            checks.append({"level": "error", "slide": i, "msg": f"{rel} is over 8 MB"})
+        with Image.open(src) as im:
+            if im.format != "JPEG":
+                checks.append({"level": "error", "slide": i, "msg": f"{rel} is {im.format}, not JPEG"})
+            sizes.append(im.size)
+            w, h = im.size
+            if not 0.8 - 1e-3 <= w / h <= 1.91:
+                checks.append({"level": "error", "slide": i, "msg": f"{rel} is {w}x{h}: Instagram takes 4:5 to 1.91:1"})
+        shutil.copyfile(src, outdir / f"slide-{i:02d}.jpg")
+    if len(set(sizes)) > 1:
+        checks.append({"level": "error", "msg": f"slides differ in size ({sorted(set(sizes))}): Instagram crops all to the first"})
+    alts = spec.get("alt") or []
+    if len(alts) < len(slides):
+        checks.append({"level": "warn", "msg": f"{len(slides)} slides but {len(alts)} alt texts"})
+    return checks
+
+
 def slide_count(spec):
     f = spec["format"]
+    if f in PHOTOS:
+        return len((spec.get("data") or {}).get("slides") or [])
     v2 = (spec.get("design") or 1) >= 2
     if f == "redesign-carousel":
         return 6 if v2 else 5
@@ -276,6 +315,18 @@ def main():
             outdir = Path(args.out) / spec["id"]
             outdir.mkdir(parents=True, exist_ok=True)
             fmt = spec["format"]
+            if fmt in PHOTOS:
+                checks = render_photos(spec, outdir)
+                import prepost
+                (outdir / "prepost.json").write_text(json.dumps(prepost.run(spec, checks), indent=1, ensure_ascii=False))
+                (outdir / "checks.json").write_text(json.dumps(checks, indent=1, ensure_ascii=False))
+                errs = [c for c in checks if c["level"] == "error"]
+                print(f"{'FAIL' if errs else 'ok'}  {spec['id']}  ({len(errs)} errors, {len(checks) - len(errs)} warnings)")
+                for c in checks:
+                    where = f"slide {c['slide']}: " if "slide" in c else ""
+                    print(f"   {c['level']}: {where}{c['msg']}")
+                failed |= bool(errs)
+                continue
             if fmt in CAROUSELS:
                 page = browser.new_page(viewport={"width": SLIDE_W, "height": SLIDE_H}, device_scale_factor=1)
             elif fmt in VIDEOS:

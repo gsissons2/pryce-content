@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-24-sissons-da-vinci-machine",
+  "account": "sissons",
+  "format": "photo-carousel",
+  "schedule": {
+    "instagram": "2026-12-24T07:00:00Z"
+  },
+  "captions": {
+    "instagram": "Da Vinci Machine.\n\nA mechanical study and a kinetic homage to Leonardo, presented as a render show-reel.\n\nFull project at grahamsissons.com\n\n#davinci #mechanicaldesign #kinetic #3drender #industrialdesign #fusion360"
+  },
+  "alt": [
+    "Poster for Da Vinci Machine, Mechanical, 2023, part GS-06.",
+    "Da Vinci Machine render: 02.",
+    "Da Vinci Machine render: 03.",
+    "Da Vinci Machine render: 05.",
+    "Da Vinci Machine render: 06.",
+    "Da Vinci Machine render: 07.",
+    "End card: the full Da Vinci Machine project is at grahamsissons.com."
+  ],
+  "data": {
+    "project": "da-vinci-machine",
+    "slides": [
+      "assets/sissons/da-vinci-machine/slide-01.jpg",
+      "assets/sissons/da-vinci-machine/slide-02.jpg",
+      "assets/sissons/da-vinci-machine/slide-03.jpg",
+      "assets/sissons/da-vinci-machine/slide-04.jpg",
+      "assets/sissons/da-vinci-machine/slide-05.jpg",
+      "assets/sissons/da-vinci-machine/slide-06.jpg",
+      "assets/sissons/da-vinci-machine/slide-07.jpg"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-27-sissons-gen-design-table-leg",
+  "account": "sissons",
+  "format": "photo-carousel",
+  "schedule": {
+    "instagram": "2026-12-27T07:00:00Z"
+  },
+  "captions": {
+    "instagram": "Gen-Design Table Leg.\n\nA table leg grown in Fusion 360's generative design workspace, meant for metal 3D printing.\n\nFull project at grahamsissons.com\n\n#generativedesign #fusion360 #metal3dprinting #additivemanufacturing #industrialdesign #furnituredesign"
+  },
+  "alt": [
+    "Poster for Gen-Design Table Leg, Generative, 2025, part GS-02.",
+    "Gen-Design Table Leg render: 01.",
+    "Gen-Design Table Leg render: 03.",
+    "Gen-Design Table Leg render: 04.",
+    "Gen-Design Table Leg render: 08.",
+    "Gen-Design Table Leg render: 02.",
+    "End card: the full Gen-Design Table Leg project is at grahamsissons.com."
+  ],
+  "data": {
+    "project": "gen-design-table-leg",
+    "slides": [
+      "assets/sissons/gen-design-table-leg/slide-01.jpg",
+      "assets/sissons/gen-design-table-leg/slide-02.jpg",
+      "assets/sissons/gen-design-table-leg/slide-03.jpg",
+      "assets/sissons/gen-design-table-leg/slide-04.jpg",
+      "assets/sissons/gen-design-table-leg/slide-05.jpg",
+      "assets/sissons/gen-design-table-leg/slide-06.jpg",
+      "assets/sissons/gen-design-table-leg/slide-07.jpg"
+    ]
+  }
+}
