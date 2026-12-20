@@ -258,6 +258,27 @@ def is_staged(media_dir: Path, spec: dict) -> bool:
     return f.is_file() and f.read_text().strip() == spec_hash(spec)
 
 
+def add_slideshow(spec: dict, platforms: list[str], d: Path, maker=None) -> bool:
+    """For a carousel going to TikTok, write slideshow.mp4 next to its slides (TikTok refuses photo
+    posts, see publish/slideshow.py). True when a file was made. A failure only prints: the photo
+    post is still tried."""
+    from .common import SLIDESHOW
+    if "tiktok" not in platforms or kind_of(spec) != "carousel" or (Path(d) / SLIDESHOW).is_file():
+        return False
+    slides = sorted(Path(d).glob("slide-*.jpg"))
+    if not slides:
+        return False
+    if maker is None:
+        from .slideshow import make_slideshow as maker
+    try:
+        maker(slides, Path(d) / SLIDESHOW)
+    except Exception as e:  # noqa: BLE001 - never block staging on this
+        print(f"   {spec['id']}: slideshow video not made: {e}")
+        return False
+    print(f"   {spec['id']}: slideshow video made for TikTok")
+    return True
+
+
 def stage_media(queue_dir: Path, out_dir: Path, media_dir: Path, now: datetime, only: str | None = None,
                 runner=subprocess.run, live_check=None) -> dict:
     """Render every due spec whose media is missing or stale and copy its files into
@@ -280,6 +301,9 @@ def stage_media(queue_dir: Path, out_dir: Path, media_dir: Path, now: datetime, 
                 check = live_check or (lambda u, t, s: media.is_live(_live_http(), u, t, s))
                 if not check(url, media.content_type(first), len(data)):
                     result["deploy"] = True
+            if add_slideshow(spec, platforms, staged_dir(media_dir, sid)):
+                result["changed"] = result["deploy"] = True
+                result["ids"].append(sid)
             print(f"staged already: {sid}")
             continue
         code, log = render(path, out_dir, runner)
@@ -287,6 +311,7 @@ def stage_media(queue_dir: Path, out_dir: Path, media_dir: Path, now: datetime, 
         try:
             if code != 0:
                 raise PublishError(f"render failed (exit {code}): {log.strip()[-500:]}")
+            add_slideshow(spec, platforms, Path(out_dir) / sid)
             assets = Assets.from_dir(spec, Path(out_dir) / sid)
             target = staged_dir(media_dir, sid)
             media.stage_files(assets.all_files(), target)

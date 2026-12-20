@@ -154,26 +154,5 @@
  },
  "experiment": {
   "caption": "medium"
- },
- "failed": {
-  "tiktok": {
-   "at": "2026-12-20T08:53:21Z",
-   "error": "Zernio tiktok publish failed: TikTok is currently rejecting photo posts at every visibility and as drafts (a TikTok-side issue we have reported). Video posts work. Retry the photo post later.",
-   "history": [
-    {
-     "at": "2026-12-20T08:32:15Z",
-     "error": "Zernio tiktok publish failed: TikTok is currently rejecting photo posts at every visibility and as drafts (a TikTok-side issue we have reported). Video posts work. Retry the photo post later."
-    },
-    {
-     "at": "2026-12-20T08:42:12Z",
-     "error": "Zernio tiktok publish failed: TikTok is currently rejecting photo posts at every visibility and as drafts (a TikTok-side issue we have reported). Video posts work. Retry the photo post later."
-    },
-    {
-     "at": "2026-12-20T08:53:21Z",
-     "error": "Zernio tiktok publish failed: TikTok is currently rejecting photo posts at every visibility and as drafts (a TikTok-side issue we have reported). Video posts work. Retry the photo post later."
-    }
-   ],
-   "gave_up": true
-  }
  }
 }

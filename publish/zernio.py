@@ -244,7 +244,9 @@ def tiktok_preflight(http: Http, key: str, account_id: str, image_url: str) -> d
 
 
 def tiktok_body(spec: dict, assets, account_id: str) -> tuple[dict, list[str]]:
-    text, warnings = captions.tiktok_caption(spec, assets.kind)
+    # TikTok refuses API photo posts (19 Dec 2026), so a carousel goes out as its slideshow video when it has one.
+    as_video = assets.kind != "carousel" or getattr(assets, "slideshow", None) is not None
+    text, warnings = captions.tiktok_caption(spec, "video" if as_video else "carousel")
     settings = {
         "privacyLevel": TIKTOK_PRIVACY,
         "allowComment": True,
@@ -254,7 +256,7 @@ def tiktok_body(spec: dict, assets, account_id: str) -> tuple[dict, list[str]]:
     }
     if tiktok_draft(assets.kind):
         settings["draft"] = True
-    if assets.kind == "carousel":
+    if not as_video:
         if len(assets.slides) > MAX_TIKTOK_PHOTOS:
             raise PermanentError(f"{len(assets.slides)} slides, TikTok photo posts take at most {MAX_TIKTOK_PHOTOS}")
         media = [{"type": "image", "url": assets.url(p)} for p in assets.slides]
@@ -262,7 +264,7 @@ def tiktok_body(spec: dict, assets, account_id: str) -> tuple[dict, list[str]]:
         settings.update({"mediaType": "photo", "photoCoverIndex": 0, "description": text["description"],
                          "autoAddMusic": TIKTOK_AUTO_MUSIC})
     else:
-        media = [{"type": "video", "url": assets.url(assets.video)}]
+        media = [{"type": "video", "url": assets.url(assets.video if assets.kind != "carousel" else assets.slideshow)}]
         content = text["caption"]
         settings.update({"mediaType": "video", "allowDuet": True, "allowStitch": True})
     body = {
