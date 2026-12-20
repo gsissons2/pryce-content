@@ -69,6 +69,9 @@ def kind_of(spec: dict) -> str:
     raise PermanentError(f"unknown format {fmt!r}")
 
 
+SLIDESHOW = "slideshow.mp4"
+
+
 @dataclass
 class Assets:
     """Rendered files for one spec, plus their public URLs once hosted."""
@@ -79,6 +82,7 @@ class Assets:
     pdf: Path | None = None
     video: Path | None = None
     cover: Path | None = None
+    slideshow: Path | None = None   # carousel only: the slides as a short video, for TikTok
     urls: dict[str, str] = field(default_factory=dict)  # file name -> public URL
 
     @classmethod
@@ -91,6 +95,7 @@ class Assets:
         if kind == "carousel":
             a.slides = sorted(d.glob("slide-*.jpg"))
             a.pdf = d / "carousel.pdf" if (d / "carousel.pdf").is_file() else None
+            a.slideshow = d / SLIDESHOW if (d / SLIDESHOW).is_file() else None
             if not a.slides:
                 raise PublishError(f"no slide-*.jpg in {d}")
         else:
@@ -103,7 +108,7 @@ class Assets:
     def public_files(self) -> list[Path]:
         """Files the URL-based platforms (Instagram, Zernio) fetch from Pages."""
         if self.kind == "carousel":
-            return list(self.slides)
+            return list(self.slides) + ([self.slideshow] if self.slideshow else [])
         return [p for p in (self.video, self.cover) if p]
 
     def all_files(self) -> list[Path]:
