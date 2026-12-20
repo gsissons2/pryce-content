@@ -160,5 +160,12 @@
   },
   "trialReel": true
  },
- "published": {}
+ "published": {
+  "youtube": {
+   "id": "6b272ecd8cb8fdc2db6f538b",
+   "url": "https://www.youtube.com/watch?v=uJ_YQgRXuTg",
+   "at": "2026-12-20T01:26:40Z",
+   "platform_id": "uJ_YQgRXuTg"
+  }
+ }
 }
