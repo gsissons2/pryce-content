@@ -6,7 +6,8 @@
  "experiment": {
   "breadth": "business-owner",
   "topic": "where-the-phone-number-goes",
-  "hookShape": "test-yourself"
+  "hookShape": "test-yourself",
+  "caption": "long"
  },
  "instagramGrid": false,
  "schedule": {
@@ -15,7 +16,7 @@
   "tiktok": "2026-12-24T12:45:00+11:00"
  },
  "captions": {
-  "instagram": "Business owners: can customers ring you in one tap from your website? Count the taps on these two.\n\nSave this and count the taps on your own website tonight. Follow for more plain website tips.\n\n#smallbusinessowner #websitetips #smallbusinesstips #webdesign #australiansmallbusiness",
+  "instagram": "Small business website tip: customers should be able to ring you in one tap from your website.\n\nOn the first website, the number is on another page. Three taps, and still no phone call, so the customer orders somewhere else. On the second, tapping the number rings the shop. One tap.\n\nHere is how to check yours:\n\n1. Open your website on your phone, not your computer.\n2. Look for your phone number on the first screen. If it is only on a Contact page, that is already extra taps.\n3. Tap it. It should open the phone with your number ready to ring. If nothing happens, the number is plain text, and whoever runs your website can fix that.\n4. Scroll down. A Call button that stays on the screen means nobody has to scroll back up to find it.\n5. Count your taps. One is the goal.\n\nSave this and count the taps on your own website tonight. Follow for more plain website tips.\n\n#smallbusinessowner #restaurantowner #tradiebusiness #webdesign",
   "tiktok": "Business owners: can customers ring you in one tap from your website? Same pizza shop, two websites: 3 taps and still no phone call, or 1 tap. Save this and count your own tonight. #smallbusinessowner #websitetips #webdesign",
   "youtube": {
    "title": "Can customers ring you in one tap from your website?",

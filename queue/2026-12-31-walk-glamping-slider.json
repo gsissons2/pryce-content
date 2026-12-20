@@ -9,7 +9,7 @@
   "youtube": "2026-12-31T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Glamping owners: does your website open on a row of photos with no price? Count the taps from there to a price.\nA guest who can’t find one books on Booking.com instead, and Booking.com keeps about 15%, which is $87 of a 2-night, $580 stay.\n\nSave this and count the taps to a price on your own website tonight. Follow for one website fix a day.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "instagram": "Glamping website tip: show the price first, not a row of photos.\nCount the taps from your homepage to a price. On a typical glamping website, the fourth tap only says ‘Enquire now’. A guest who can’t find a price books on Booking.com instead, and Booking.com keeps about 15%, which is $87 of a 2-night, $580 stay.\n\nSave this and count the taps on your own website tonight. Follow for one website fix a day.\n\n#bnbowner #guesthouseowner #accommodationmarketing #tourismbusiness",
   "youtube": {
    "title": "How to get more bookings on your own website: show the price first",
    "description": "A typical glamping website opens on a row of photos and an Enquire Now button: four taps and still no price. The guest books on Booking.com instead, and Booking.com keeps about 15%, which is $87 of a 2-night, $580 stay. The fixed website puts the price first: two taps and it is booked. Save this and count the taps to a price on your own website tonight."
@@ -154,5 +154,8 @@
   },
   "audience": "Glamping owners"
  },
- "published": {}
+ "published": {},
+ "experiment": {
+  "caption": "medium"
+ }
 }

@@ -8,7 +8,7 @@
   "instagram": "2026-12-31T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Electricians: if you take call-outs over the break, does your website say so?\nA customer whose power has tripped won’t wait two hours for a reply. Put one line at the top of your website: “Open all January.”\n\nComment AUDIT and I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first.\n\n#electricalcontractor #tradiebusiness #smallbusinessowner #australianbusiness #webdesign"
+  "instagram": "Electrician website: if you take call-outs over the break, say so at the top of your homepage.\nA customer whose power has tripped won’t wait two hours for a reply. They text, hear nothing and find another electrician. One line at the top of your website fixes it: “Open all January.”\n\nComment AUDIT for a free check of your website. I’ll send you a link to book it, then look at your website on a phone and tell you what to fix first.\n\n#electricalcontractor #tradiebusiness #smallbusinessowner #australianbusiness"
  },
  "alt": [],
  "hooks": [
@@ -103,5 +103,8 @@
   },
   "audience": "Electricians"
  },
- "published": {}
+ "published": {},
+ "experiment": {
+  "caption": "medium"
+ }
 }

@@ -9,7 +9,7 @@
   "tiktok": "2027-01-05T19:30:00+11:00"
  },
  "captions": {
-  "instagram": "Roofers: ‘servicing all areas’ loses the local job.\n\nSomeone in Buninyong has a leak after last night’s storm. They open two roofers’ homepages. A typical roofer’s homepage says ‘Quality roofing you can trust’ and ‘Servicing all areas’. Do you come to Buninyong? It never says. So they ring the roofer who names their suburb.\n\nThe redesign says ‘Roof repairs in Ballarat’, lists the suburbs you drive to, and puts a call button under the thumb.\n\nDoes your homepage name a single suburb? Save this, and add your suburbs tonight. Follow for one website fix a day.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "instagram": "Roofer website tip: ‘servicing all areas’ loses the local job.\n\nSomeone in Buninyong has a leak. A typical roofer’s homepage never names a suburb, so they ring a roofer who does. The redesign names your suburbs and puts a call button under the thumb.\n\nSave this, and add your suburbs tonight. Follow for one website fix a day.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness",
   "tiktok": "Roofers: ‘servicing all areas’ doesn’t tell a customer you come to their suburb. Name the suburbs you drive to on your homepage. Save this. #roofingbusiness #tradiebusiness #webdesign"
  },
  "hooks": [
@@ -160,5 +160,8 @@
   "share": "Send this to a roofer whose website says ‘all areas’.",
   "shareKicker": "Know a roofer like this?"
  },
- "published": {}
+ "published": {},
+ "experiment": {
+  "caption": "medium"
+ }
 }

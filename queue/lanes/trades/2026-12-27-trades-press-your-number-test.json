@@ -7,14 +7,15 @@
  "experiment": {
   "breadth": "niche",
   "topic": "call-button-up-top",
-  "hookShape": "test-yourself"
+  "hookShape": "test-yourself",
+  "caption": "medium"
  },
  "schedule": {
   "facebook": "2026-12-27T18:00:00+11:00",
   "youtube": "2026-12-27T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Tradies: a three second test. On your own website, press your phone number.\n\nOne press should start a call to you. If nothing happens, the customer rings someone else. The fix is to make your number a Call button at the top of the page.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
+  "facebook": "Tradie website test: tradies, press your phone number on your own website. One press should start a call.\n\nIf nothing happens, the customer rings someone else. The fix is to make your number a Call button at the top of the page. It takes three seconds to check.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner",
   "youtube": {
    "title": "Tradies: press the phone number on your own website",
    "description": "Tradies: a three second test. On your own website, press your phone number.\n\nOne press should start a call to you. If nothing happens, the customer rings someone else. The fix is to make your number a Call button at the top of the page.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes."

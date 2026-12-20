@@ -7,13 +7,14 @@
  "experiment": {
   "breadth": "niche",
   "topic": "what-guests-look-for",
-  "hookShape": "list"
+  "hookShape": "list",
+  "caption": "medium"
  },
  "schedule": {
   "facebook": "2026-12-23T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Motel owners: 9 things guests look for on a motel website.\n\nBefore they scroll: a room price, your town, a Book button.\n\nQuestions they ask: where do I park?, what are the rooms?, can I ring you?.\n\nBefore they book: photos of the rooms, reception hours, dates typed once.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
+  "facebook": "Motel website checklist for motel owners: 9 things guests look for.\n\nUp top: a room price, your town, a Book button. Then parking, the rooms, a number to ring, room photos, reception hours and dates typed once.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
  },
  "hooks": [
   {

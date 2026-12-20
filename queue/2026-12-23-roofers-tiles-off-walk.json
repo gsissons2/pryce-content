@@ -6,14 +6,15 @@
  "experiment": {
   "breadth": "niche",
   "topic": "phone-number-does-nothing",
-  "hookShape": "test-yourself"
+  "hookShape": "test-yourself",
+  "caption": "medium"
  },
  "instagramGrid": false,
  "schedule": {
   "instagram": "2026-12-23T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "A storm lifts tiles this week. When a customer presses the phone number on your website, does it ring you?\n\nOn a typical roofer’s website pressing the number does nothing, so the customer ends up on a quote form with a reply the next business day. By then they have rung the next roofer. Comment AUDIT for a free check of your website. I’ll message you a link to ask for it, and the check tells you what to fix first, in plain English.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign"
+  "instagram": "Roofer website tip: when a customer presses the phone number on your website, it should ring you.\n\nA storm lifts tiles this week. On a typical roofer’s website, pressing the number does nothing, so the customer ends up on a quote form with a reply the next business day. By then they have rung the next roofer.\n\nComment AUDIT for a free check of your website. I’ll message you a link to ask for it, and the check tells you what to fix first, in plain English.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #webdesign"
  },
  "hooks": [
   {

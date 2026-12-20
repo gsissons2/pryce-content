@@ -7,14 +7,15 @@
  "experiment": {
   "breadth": "niche",
   "topic": "first-screen-layout",
-  "hookShape": "which-would-you-pick"
+  "hookShape": "which-would-you-pick",
+  "caption": "medium"
  },
  "schedule": {
   "facebook": "2026-12-25T18:00:00+11:00",
   "youtube": "2026-12-25T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Motel owners: same motel, two websites. Which would you book?\n\nWebsite one opens by asking for dates and shows no price. Website two shows the room, the price and one button. Guests pick the one with the price.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
+  "facebook": "Motel website first screen: motel owners, show the room, the price and one button before asking for dates.\n\nSame motel, two websites. Website one opens by asking for dates and shows no price. Website two shows the room, the price and one button. Which would you book? Guests pick the one with the price.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
   "youtube": {
    "title": "Motel owners: same motel, two websites. Which would you book?",
    "description": "Motel owners: same motel, two websites. Which would you book?\n\nWebsite one opens by asking for dates and shows no price. Website two shows the room, the price and one button. Guests pick the one with the price.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes."

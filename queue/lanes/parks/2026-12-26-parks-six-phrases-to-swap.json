@@ -7,13 +7,14 @@
  "experiment": {
   "breadth": "niche",
   "topic": "first-screen-words",
-  "hookShape": "before/after"
+  "hookShape": "before/after",
+  "caption": "medium"
  },
  "schedule": {
   "facebook": "2026-12-26T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Park and B&B owners: 6 phrases to swap on your website. Each one could be about any place to stay. Say the real thing instead.\n\nAt the top: ‘Nestled in the heart of’, ‘A unique experience’, ‘Luxury accommodation’.\n\nFurther down: ‘Hustle and bustle’, ‘Please enquire’, ‘We will reply soon’.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness"
+  "facebook": "Park and B&B website words: 6 phrases that could be about any place to stay.\n\nAt the top: ‘Nestled in the heart of’, ‘A unique experience’, ‘Luxury accommodation’. Further down: ‘Hustle and bustle’, ‘Please enquire’, ‘We will reply soon’.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness"
  },
  "hooks": [
   {

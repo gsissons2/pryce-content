@@ -7,13 +7,14 @@
  "experiment": {
   "breadth": "niche",
   "topic": "answer-guest-questions",
-  "hookShape": "question"
+  "hookShape": "question",
+  "caption": "medium"
  },
  "schedule": {
   "facebook": "2026-12-26T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Motel owners: 7 questions your motel website should answer. Guests ring to ask them. Your website can answer them first.\n\nBefore they book: how much a night?, is a room available?, can I book right here?, can I cancel?.\n\nBefore they arrive: will my trailer fit?, when is check-in?, who do I ring?.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
+  "facebook": "Motel website FAQ for motel owners: 7 questions guests ring to ask, that your website can answer first.\n\nBefore they book: the nightly price, availability, booking on the page, cancelling. Before they arrive: trailer parking, check-in time, who to ring.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
  },
  "hooks": [
   {

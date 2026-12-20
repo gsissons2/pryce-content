@@ -6,14 +6,15 @@
  "experiment": {
   "breadth": "business-owner",
   "topic": "text-too-small-arms-length-test",
-  "hookShape": "test-yourself"
+  "hookShape": "test-yourself",
+  "caption": "medium"
  },
  "instagramGrid": false,
  "schedule": {
   "instagram": "2026-12-22T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Business owners: is your website hard to read on a phone?\n\nHold it at arm’s length. If you can’t read it, the words are too small.\n\nSave this and try it on your own website tonight. Follow for more plain website tips.\n\n#smallbusinessowner #websitetips #smallbusinesstips #webdesign #australiansmallbusiness"
+  "instagram": "Small business website tip: is your website hard to read on a phone? Try the arm’s length test.\n\nOpen your website on your phone and hold it at arm’s length. If you can’t read it, the words are too small. Ask whoever runs your website to make them bigger.\n\nSave this and try it on your own website tonight. Follow for more plain website tips.\n\n#smallbusinessowner #tradiebusiness #accommodationmarketing #webdesign"
  },
  "alt": [],
  "hooks": [

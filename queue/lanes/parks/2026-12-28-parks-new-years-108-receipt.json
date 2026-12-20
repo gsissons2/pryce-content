@@ -7,14 +7,15 @@
  "experiment": {
   "breadth": "niche",
   "topic": "commission-sum",
-  "hookShape": "number"
+  "hookShape": "number",
+  "caption": "medium"
  },
  "schedule": {
   "facebook": "2026-12-28T18:00:00+11:00",
   "youtube": "2026-12-28T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Park and B&B owners: is your website losing New Year's bookings?\n\nOn a $720 New Year's stay, Booking.com keeps about 15%, which is $108. You bank $612. Booked on your own website, you keep the $108 (less card fees).\n\nFree website check: prycedigital.com/audit\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
+  "facebook": "Caravan park and B&B booking fees: park and B&B owners, on a $720 New Year's stay Booking.com keeps about $108.\n\nThat is about 15%, so you bank $612. Booked on your own website, you keep the $108 (less card fees). Check where your website's Book button sends guests.\n\nFree website check: prycedigital.com/audit\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
   "youtube": {
    "title": "Park and B&B owners: Booking.com kept $108 of this New Year's stay",
    "description": "Park and B&B owners: is your website losing New Year's bookings?\n\nOn a $720 New Year's stay, Booking.com keeps about 15%, which is $108. You bank $612. Booked on your own website, you keep the $108 (less card fees).\n\nFree website check: prycedigital.com/audit"

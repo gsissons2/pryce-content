@@ -10,7 +10,7 @@
   "tiktok": "2027-01-03T12:45:00+11:00"
  },
  "captions": {
-  "instagram": "Plumbers: how many steps does it take a customer to reach you from your website?\nOn a typical quote form it takes five, and then they wait 2 to 3 business days for a reply. A Call button takes one.\n\nSave this and count the steps on your own website tonight. Follow for one website fix a day.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #webdesign",
+  "instagram": "Plumber website: how many steps does it take a customer to reach you? A Call button takes one.\nOn a typical quote form it takes five, and then they wait 2 to 3 business days for a reply. Put a Call button at the top of your homepage instead.\n\nSave this and count the steps on your own website tonight. Follow for one website fix a day.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness",
   "tiktok": "Plumbers: we counted the steps it takes to reach a typical plumber from their website. Five, then a 2 to 3 day wait for a reply. Save this and count yours tonight. #plumbingbusiness #tradiebusiness #smallbusinessowner",
   "youtube": {
    "title": "How to get more leads as a plumber: count the steps to call you",
@@ -153,5 +153,8 @@
   },
   "audience": "Plumbers"
  },
- "published": {}
+ "published": {},
+ "experiment": {
+  "caption": "medium"
+ }
 }

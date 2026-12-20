@@ -8,7 +8,7 @@
   "instagram": "2026-12-20T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Booking.com keeps about 15% of every room it books for your motel.\n\nOn a $160 room that is $24. When the same guest books on your own website, you keep that $24. Comment AUDIT for a free check of your website. I’ll send you the link, and it tells you what to fix first, in plain English.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
+  "instagram": "Motel website tip: Booking.com keeps about $24 of every $160 room. Your own website lets you keep it.\n\nThat $24 is the 15% fee Booking.com charges you on each booking it sends. When the same guest books on your own website, the $24 stays with you.\n\nMost guests book through Booking.com because it is easier there. Three things decide whether they book on your website instead:\n\n1. The price is on your first screen. If a guest has to type dates and press search before they see one, they go back to the app.\n2. The Book button books. It keeps their dates and confirms the room on the spot, with no \"we will get back to you\".\n3. It works on a phone, late at night, when your office is shut.\n\nOpen your own website on your phone tonight and check all three. If one is missing, fix that one first.\n\nComment AUDIT for a free check of your website. I’ll send you the link, and it tells you what to fix first, in plain English.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
  },
  "hooks": [
   {
@@ -87,5 +87,8 @@
   },
   "trialReel": true
  },
- "published": {}
+ "published": {},
+ "experiment": {
+  "caption": "long"
+ }
 }

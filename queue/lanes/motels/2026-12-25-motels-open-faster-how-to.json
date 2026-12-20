@@ -7,13 +7,14 @@
  "experiment": {
   "breadth": "niche",
   "topic": "website-speed",
-  "hookShape": "list"
+  "hookShape": "list",
+  "caption": "medium"
  },
  "schedule": {
   "facebook": "2026-12-25T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Motel owners: how to make your website open faster on phones. Three fixes that do not need a new website. Your website person can do each one.\n\n1. Make your photos smaller. Photos straight off a camera are huge.\n2. Use one photo, not a slideshow.\n3. Remove what nobody uses, like an old chat box or a pop-up.\n\nThen time it: wifi off, open your website, count the seconds until you can see your rooms. Over 4 seconds is slow.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
+  "facebook": "Motel website speed: motel owners, three fixes that make your website open faster on phones, no new website needed.\n\n1. Make your photos smaller.\n2. Use one photo, not a slideshow.\n3. Remove old chat boxes and pop-ups.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
  },
  "hooks": [
   {

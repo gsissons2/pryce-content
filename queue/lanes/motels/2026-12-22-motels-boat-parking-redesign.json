@@ -7,13 +7,14 @@
  "experiment": {
   "breadth": "niche",
   "topic": "answer-the-parking-question",
-  "hookShape": "before/after"
+  "hookShape": "before/after",
+  "caption": "medium"
  },
  "schedule": {
   "facebook": "2026-12-22T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Motel owners: your website says 'ample parking'. A guest towing a boat or a trailer still has to ring and ask if it fits.\n\nSwipe to see a typical motel website and the redesign. The redesign says boat and trailer parking on the first photo, answers what boat owners ask, and holds the trailer bay with the room.\n\nNo boats near you? Think caravans, trailers and work utes.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
+  "facebook": "Motel website parking: motel owners, 'ample parking' does not tell a guest towing a boat if it fits.\n\nSwipe for the redesign: boat and trailer parking on the first photo, and the trailer bay held with the room.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
  },
  "hooks": [
   {

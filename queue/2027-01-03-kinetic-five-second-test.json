@@ -9,7 +9,7 @@
   "youtube": "2027-01-03T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Motel owners: open your website on your phone and count to five. Did you see a room price?\nWe opened 15 independent motel websites on 9 Dec, and 13 of them showed no price.\n\nComment AUDIT and I’ll send you a link to book a free check of your website. I look at it on a phone and tell you what to fix first.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "instagram": "Motel website tip: open yours on your phone and count to five. Did you see a room price?\nWe opened 15 independent motel websites on 9 Dec, and 13 of them showed no price. No price yet, and that guest has gone.\n\nComment AUDIT for a free check of your website. I’ll send you a link to book it, then look at your website on a phone and tell you what to fix first.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
   "youtube": {
    "title": "What to put on a motel website: the 5-second price test",
    "description": "Open your motel’s website on a phone and count to five. No price yet? We opened 15 independent Gippsland motel websites on 9 Dec 2026 and 13 showed no price at all. Comment AUDIT and I’ll send you a link to book a free check of your website, or visit prycedigital.com/audit"
@@ -96,5 +96,8 @@
    "focus": "engine"
   }
  },
- "published": {}
+ "published": {},
+ "experiment": {
+  "caption": "medium"
+ }
 }

@@ -6,14 +6,15 @@
  "experiment": {
   "breadth": "anyone",
   "topic": "cafe-before-after",
-  "hookShape": "before/after"
+  "hookShape": "before/after",
+  "caption": "medium"
  },
  "schedule": {
   "instagram": "2026-12-26T19:00:00+11:00",
   "tiktok": "2026-12-26T19:30:00+11:00"
  },
  "captions": {
-  "instagram": "One café website, before and after. 4 changes, and you can see every one.\n\nBefore: photos that slide past, a menu you have to download, a box of photos that never finishes loading, and the opening hours at the very bottom.\n\nAfter: open now at the top, one button to order, the menu as words on the page, and a map you can tap.\n\nSave this, then open your own website on your phone. Can you see the hours without scrolling?\n\n#webdesign #websitedesign #websitetips #beforeandafter #smallbusinessowner",
+  "instagram": "Café website before and after: 4 changes, and you can see every one.\n\nBefore: a photo slider, a menu to download, a photo box that never loads, hours at the bottom. After: open now at the top, one Order button, the menu as words, a map you can tap.\n\nSave this. Can you see your own hours without scrolling?\n\n#cafeowner #smallbusinessowner #webdesign",
   "tiktok": "One café website, before and after. 4 changes: open now at the top, one button, the menu on the page, a map to tap. Save this. #webdesign #websitetips #beforeandafter"
  },
  "alt": [

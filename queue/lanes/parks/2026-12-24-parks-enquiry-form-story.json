@@ -7,14 +7,15 @@
  "experiment": {
   "breadth": "niche",
   "topic": "enquiry-form-to-booking",
-  "hookShape": "before/after"
+  "hookShape": "before/after",
+  "caption": "medium"
  },
  "schedule": {
   "facebook": "2026-12-24T18:00:00+11:00",
   "youtube": "2026-12-24T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Park and B&B owners: does your website's enquiry form make guests wait?\n\nOn a typical B&B website a guest fills in a form and the reply takes two days. Here is the same website fixed: it shows rooms and prices, and the guest books in a minute.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
+  "facebook": "B&B website booking: park and B&B owners, an enquiry form makes guests wait for a reply.\n\nOn a typical B&B website a guest fills in a form and the reply takes two days. Here is the same website fixed: it shows rooms and prices, and the guest books in a minute.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness",
   "youtube": {
    "title": "Park and B&B owners: your enquiry form loses tonight's booking",
    "description": "Park and B&B owners: does your website's enquiry form make guests wait?\n\nOn a typical B&B website a guest fills in a form and the reply takes two days. Here is the same website fixed: it shows rooms and prices, and the guest books in a minute.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes."

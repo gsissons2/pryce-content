@@ -7,13 +7,14 @@
  "experiment": {
   "breadth": "niche",
   "topic": "what-guests-look-for",
-  "hookShape": "list"
+  "hookShape": "list",
+  "caption": "medium"
  },
  "schedule": {
   "facebook": "2026-12-23T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Caravan park owners: 10 things guests check on a park website.\n\nBefore they scroll: a nightly price, what you are, what is available, one Book button, a number that rings.\n\nBefore they book: are dogs allowed?, powered or unpowered, how big a van fits, what is in a cabin, office hours.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness"
+  "facebook": "Caravan park website checklist for caravan park owners: 10 things guests check.\n\nUp top: a nightly price, what you are, availability, one Book button, a number that rings. Before booking: dogs, powered or unpowered, van size, cabins, office hours.\n\nSave this and check your own website tonight. Follow Park and B&B Website Fixes for more plain website fixes.\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness"
  },
  "hooks": [
   {

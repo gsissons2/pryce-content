@@ -10,7 +10,7 @@
   "youtube": "2027-01-10T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Cabin and caravan park owners: does your homepage say whether dogs can come?\n\n16 of the 33 Gippsland park homepages I opened on 9 Dec never mention dogs. A dog owner who can’t tell books the park that says yes.\n\nSave this, and put ‘Dogs welcome’ or ‘Sorry, no dogs’ in the first line of your homepage tonight. Follow for one website fix a day.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #webdesign",
+  "instagram": "Caravan park website: does your homepage say whether dogs can come?\n16 of the 33 Gippsland park homepages I opened on 9 Dec never mention dogs. A dog owner who can’t tell books the park that says yes.\n\nSave this, and put ‘Dogs welcome’ or ‘Sorry, no dogs’ in the first line of your homepage tonight. Follow for one website fix a day.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness",
   "youtube": {
    "title": "How to get more direct bookings: does your park say dogs OK?",
    "description": "On 9 Dec 2026 I opened 33 independent Gippsland cabin and caravan park homepages. 16 never mention dogs or pets. One step for tonight: put ‘Dogs welcome’ or ‘Sorry, no dogs’ in the first line of your homepage. Follow for one website fix a day."
@@ -65,5 +65,8 @@
    "focus": "facilities"
   }
  },
- "published": {}
+ "published": {},
+ "experiment": {
+  "caption": "medium"
+ }
 }

@@ -9,7 +9,7 @@
   "youtube": "2027-01-09T12:15:00+11:00"
  },
  "captions": {
-  "instagram": "Holiday park owners: how many steps does it take before your website shows a guest a price?\n\nCount them tonight. Australia Day weekend is being booked right now, and a guest who can’t see a price books on Booking.com instead.\n\nSave this so you remember. Follow for one website fix a day.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #smallbusinessowner #webdesign",
+  "instagram": "Holiday park website: how many steps before a guest sees your cabin price?\nCount them tonight. On a typical park website it’s six steps in and still no price, so guests leave for Booking.com. Rebuilt, the price comes up first and it books in two. Australia Day weekend is being booked right now.\n\nSave this so you remember. Follow for one website fix a day.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #smallbusinessowner",
   "tiktok": "Holiday park owners: how many steps before your website shows a guest a price? Count them tonight. Save this. #holidayparkowner #caravanparkowner #webdesign",
   "youtube": {
    "title": "Holiday parks: how many steps before your website shows a price?",
@@ -121,5 +121,8 @@
    "hookTag": "A park website, before and after"
   }
  },
- "published": {}
+ "published": {},
+ "experiment": {
+  "caption": "medium"
+ }
 }

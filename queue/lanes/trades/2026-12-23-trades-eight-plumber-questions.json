@@ -7,13 +7,14 @@
  "experiment": {
   "breadth": "niche",
   "topic": "answer-customer-questions",
-  "hookShape": "question"
+  "hookShape": "question",
+  "caption": "medium"
  },
  "schedule": {
   "facebook": "2026-12-23T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Tradies: 8 questions customers ask before they ring a tradie. Your website can answer all of them before they pick up the phone.\n\nBefore they ring: do you come to me?, are you open now?, can you fix this?, are you licensed?.\n\nBefore they choose you: what will it cost?, how fast can you come?, can I see your work?, how do I reach you?.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner"
+  "facebook": "Tradie website FAQ: 8 questions customers ask before they ring a tradie.\n\nBefore they ring: do you come to me, are you open, can you fix this, are you licensed? Before they choose: cost, how fast, your work, how to reach you.\n\nSave this and check your own website tonight. Follow Tradie Website Fixes for more plain website fixes.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner"
  },
  "hooks": [
   {

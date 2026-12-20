@@ -7,14 +7,15 @@
  "experiment": {
   "breadth": "niche",
   "topic": "website-speed",
-  "hookShape": "question"
+  "hookShape": "question",
+  "caption": "medium"
  },
  "schedule": {
   "facebook": "2026-12-29T12:00:00+11:00",
   "youtube": "2026-12-29T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Motel owners: does your website open in 4 seconds on a phone?\n\nWe tested 12,621 Australian small-business websites with Google's lab test, which opens each website the way a phone on mobile data would. Nearly 3 in 4 (74.3%) took over 4 seconds. A guest on the road gives up and books another motel.\n\nFree website check: prycedigital.com/audit\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
+  "facebook": "Motel website speed: motel owners, check your website opens within 4 seconds on a phone.\n\nWe tested 12,621 Australian small-business websites with Google's lab test, which opens each website the way a phone on mobile data would. Nearly 3 in 4 (74.3%) took over 4 seconds. A guest on the road gives up and books another motel.\n\nFree website check: prycedigital.com/audit\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
   "youtube": {
    "title": "Motel owners: does your website open in 4 seconds?",
    "description": "Motel owners: does your website open in 4 seconds on a phone?\n\nWe tested 12,621 Australian small-business websites with Google's lab test, which opens each website the way a phone on mobile data would. Nearly 3 in 4 (74.3%) took over 4 seconds. A guest on the road gives up and books another motel.\n\nFree website check: prycedigital.com/audit"

@@ -9,7 +9,7 @@
   "youtube": "2027-01-01T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Tradies: is your website quick enough on a customer’s phone?\nWe ran Google’s speed test on 2,049 Australian trade websites. Nearly 1 in 4 (23.2%) scored under 50 out of 100 for speed on a phone, which Google rates poor. A customer in a hurry won’t wait for a slow page.\n\nTime yours tonight: turn off the wifi, open your website on your phone and count the seconds. Follow for one website fix a day.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #smallbusinessowner #webdesign",
+  "instagram": "Tradie website speed: nearly 1 in 4 trade websites we tested were slow on a phone.\nWe ran Google’s speed test on 2,049 Australian trade websites. 23.2% scored under 50 out of 100 for speed on a phone, which Google rates poor. A customer in a hurry won’t wait for a slow page.\n\nTime yours tonight: turn off the wifi, open your website on your phone and count the seconds. Follow for one website fix a day.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #smallbusinessowner",
   "youtube": {
    "title": "Do tradies need a fast website? 1 in 4 trade websites rated poor",
    "description": "We ran Google’s lab speed test on 2,049 Australian trade websites. 23.2% scored under 50 out of 100 for speed on a phone, which Google rates poor. Time yours tonight: turn off the wifi, open your website on your phone and count the seconds."
@@ -64,5 +64,8 @@
    "side": "right"
   }
  },
- "published": {}
+ "published": {},
+ "experiment": {
+  "caption": "medium"
+ }
 }

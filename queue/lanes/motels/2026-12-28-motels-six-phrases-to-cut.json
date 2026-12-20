@@ -7,13 +7,14 @@
  "experiment": {
   "breadth": "niche",
   "topic": "first-screen-words",
-  "hookShape": "list"
+  "hookShape": "list",
+  "caption": "medium"
  },
  "schedule": {
   "facebook": "2026-12-28T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Motel owners: 6 phrases to cut from your motel website. Each one could be about any motel. Say the real thing instead.\n\nAt the top of your website: ‘Welcome to’, ‘Home away from home’, ‘Affordable rooms’.\n\nFurther down: ‘Ample parking’, ‘Close to attractions’, ‘Enquire now’.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
+  "facebook": "Motel website words: motel owners, 6 phrases to cut because they could be about any motel.\n\nAt the top: ‘Welcome to’, ‘Home away from home’, ‘Affordable rooms’. Further down: ‘Ample parking’, ‘Close to attractions’, ‘Enquire now’. Say the real thing instead.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
  },
  "hooks": [
   {

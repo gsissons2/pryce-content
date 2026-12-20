@@ -9,7 +9,7 @@
   "youtube": "2027-01-04T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Tradies: a slow website loses you the job. People with a leak or no power don’t wait for a page to load.\n\nWe tested 2,049 Australian trades websites with Google’s free speed test. Nearly 1 in 4 scored under 50 out of 100 for speed on a phone.\n\nSave this, and time your own website on your phone tonight. Follow for one website fix a day.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #smallbusinessowner #webdesign",
+  "instagram": "Tradie website speed: a slow website loses you the job. People with a leak or no power don’t wait.\nWe tested 2,049 Australian trades websites with Google’s free speed test. Nearly 1 in 4 scored under 50 out of 100 for speed on a phone.\n\nSave this, and time your own website on your phone tonight with the wifi off. Follow for one website fix a day.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #smallbusinessowner",
   "youtube": {
    "title": "Why is my website so slow? Nearly 1 in 4 tradie websites are",
    "description": "We tested 2,049 Australian trades websites with Google’s free speed test, which loads each website on a test phone. Nearly 1 in 4 scored under 50 out of 100 for speed on a phone. A slow website loses you the job, because people in a hurry do not wait. Time your own website on your phone tonight. Follow for one website fix a day."
@@ -66,5 +66,8 @@
    "focus": "stock-hero"
   }
  },
- "published": {}
+ "published": {},
+ "experiment": {
+  "caption": "medium"
+ }
 }

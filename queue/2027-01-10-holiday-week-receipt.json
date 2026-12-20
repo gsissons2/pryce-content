@@ -8,7 +8,7 @@
   "instagram": "2027-01-10T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Caravan park owners: what does one school holiday week cost you when it’s booked on Booking.com?\n\nA cabin for 7 nights at $160 is $1,120. Booking.com keeps about 15%, which is $168. Three more weeks like that is $504.\n\nComment AUDIT and I’ll message you a link to book a free check of your website: I open your homepage on a phone and tell you what I’d fix first, in plain English.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness #australianbusiness"
+  "instagram": "Caravan park bookings: what does one school holiday week cost you on Booking.com?\nA cabin for 7 nights at $160 is $1,120. Booking.com keeps about 15%, which is $168. Three more weeks like that is $504.\n\nComment AUDIT for a free check of your website. I’ll message you a link to book it, then open your homepage on a phone and tell you what I’d fix first, in plain English.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness"
  },
  "hooks": [
   {
@@ -119,5 +119,8 @@
    "focus": "rates"
   }
  },
- "published": {}
+ "published": {},
+ "experiment": {
+  "caption": "medium"
+ }
 }

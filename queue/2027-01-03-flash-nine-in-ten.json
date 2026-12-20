@@ -8,7 +8,7 @@
   "instagram": "2027-01-03T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Motel, B&B and park owners: how long does your website take to open on a phone?\nWe tested 12,621 Australian small-business websites of all kinds. Nearly 9 in 10 (88.3%) took longer than 2.5 seconds, which is what Google calls good. A guest booking the Australia Day long weekend on a phone won’t wait for a slow page.\n\nTime yours tonight: turn off the wifi, open your website on your phone and count the seconds. Follow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign"
+  "instagram": "Accommodation website speed: nearly 9 in 10 websites we tested took over 2.5 seconds to open on a phone.\nWe tested 12,621 Australian small-business websites of all kinds. 88.3% took longer than 2.5 seconds, the mark Google calls good. A guest booking the Australia Day long weekend on a phone won’t wait for a slow page.\n\nTime yours tonight: turn off the wifi, open your website on your phone and count the seconds. Follow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
  },
  "alt": [],
  "hooks": [
@@ -59,5 +59,8 @@
    "side": "right"
   }
  },
- "published": {}
+ "published": {},
+ "experiment": {
+  "caption": "medium"
+ }
 }

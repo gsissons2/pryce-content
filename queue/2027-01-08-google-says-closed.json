@@ -8,7 +8,7 @@
   "instagram": "2027-01-08T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Tradies: Google may still be showing your Christmas hours and telling customers you’re closed.\n\nYou’re back at work on Monday. Tonight, search Google for your own business name and read the opening hours next to it. If they still show your holiday hours, sign in to Google with the account you set the listing up with, search your business name again, tap ‘Edit profile’ and change the hours.\n\nWant your website checked too? Comment AUDIT and I’ll message you a link to book a free check of your website: I open your homepage on a phone and tell you what I’d fix first, in plain English.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #smallbusinessowner #australianbusiness"
+  "instagram": "Google business hours for tradies: Google may still show your Christmas hours and say you’re closed.\nTonight, search Google for your business name and read the hours next to it. If they still show your holiday hours, sign in with the account you set the listing up with, search your name again, tap ‘Edit profile’ and change them.\n\nWant your website checked too? Comment AUDIT for a free check of your website. I’ll message you a link to book it.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #smallbusinessowner"
  },
  "hooks": [
   {
@@ -84,5 +84,8 @@
    "focus": "hours"
   }
  },
- "published": {}
+ "published": {},
+ "experiment": {
+  "caption": "medium"
+ }
 }

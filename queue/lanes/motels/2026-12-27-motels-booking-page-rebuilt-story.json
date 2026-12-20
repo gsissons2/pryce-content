@@ -7,14 +7,15 @@
  "experiment": {
   "breadth": "niche",
   "topic": "booking-steps",
-  "hookShape": "question"
+  "hookShape": "question",
+  "caption": "medium"
  },
  "schedule": {
   "facebook": "2026-12-27T12:00:00+11:00",
   "youtube": "2026-12-27T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Motel owners: does booking a room on your website take six steps?\n\nOn a typical motel website it takes six steps, and the first one shows no price. On the rebuilt website the room and the price come first, and one button books the room. Count the steps on yours.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
+  "facebook": "Motel booking page: motel owners, count the steps it takes to book a room on your website.\n\nOn a typical motel website it takes six steps, and the first one shows no price. On the rebuilt website the room and the price come first, and one button books the room.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
   "youtube": {
    "title": "Motel owners: does booking a room on your website take six steps?",
    "description": "Motel owners: does booking a room on your website take six steps?\n\nOn a typical motel website it takes six steps, and the first one shows no price. On the rebuilt website the room and the price come first, and one button books the room. Count the steps on yours.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes."
