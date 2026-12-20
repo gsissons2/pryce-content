@@ -126,5 +126,12 @@
    "sub": "If your first page has more than one big button, pick the one that matters most."
   }
  },
- "published": {}
+ "published": {
+  "youtube": {
+   "id": "6b2839b568ea5b9e364d916e",
+   "url": "https://www.youtube.com/watch?v=f80_uq8EoI4",
+   "at": "2026-12-20T20:25:28Z",
+   "platform_id": "f80_uq8EoI4"
+  }
+ }
 }
