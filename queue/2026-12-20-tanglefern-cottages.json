@@ -140,7 +140,18 @@
    "sub": "Read the first line of your homepage. Does it say what, where and the price? Follow for one website fix a day."
   }
  },
- "published": {},
+ "published": {
+  "facebook": {
+   "id": "1424105964130333_122101265511589562",
+   "url": "https://www.facebook.com/122100068655589562/posts/122101265511589562",
+   "at": "2026-12-20T08:04:43Z"
+  },
+  "instagram": {
+   "id": "18460782097125175",
+   "url": "https://www.instagram.com/p/DhKbsqkjg3g/",
+   "at": "2026-12-20T08:05:17Z"
+  }
+ },
  "experiment": {
   "caption": "medium"
  }
