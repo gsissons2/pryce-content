@@ -29,6 +29,19 @@ def main():
         for sp in args.specs:
             spec = render.load_spec(Path(sp))
             fmt, d = spec["format"], spec["data"]
+            if fmt in render.PHOTOS:   # finished pictures: the stills are the slides themselves
+                tmp = out / f".{spec['id']}"
+                tmp.mkdir(parents=True, exist_ok=True)
+                for c in render.render_photos(spec, tmp):
+                    print(f"   {c['level']}: {c['msg']}")
+                every = list(range(1, render.slide_count(spec) + 1)) if "all" in (args.at or []) else []
+                for n in every or [int(a) for a in (args.at or []) if a.isdigit() and int(a) >= 1] or [1]:
+                    src = tmp / f"slide-{n:02d}.jpg"
+                    if src.is_file():
+                        fn = out / f"{spec['id']}-slide-{n}.jpg"
+                        src.replace(fn)
+                        print(fn)
+                continue
             carousel = fmt in render.CAROUSELS
             page = browser.new_page(viewport={"width": 1080, "height": render.SLIDE_H if carousel else 1920}, device_scale_factor=1)
             page.goto(render.KIT.as_uri())

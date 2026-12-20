@@ -10,7 +10,7 @@ PLATFORMS = ("instagram", "tiktok", "youtube", "linkedin", "facebook")
 # A platform with no slot of its own posts at the same time as another one's slot.
 # Facebook mirrors Instagram unless FB_MIRROR_INSTAGRAM=off (Graham, 18 Dec 2026: "we should post on facebook").
 MIRRORS = {"facebook": "instagram"}
-CAROUSEL_FORMATS = {"redesign-carousel", "stat-carousel", "list-carousel"}
+CAROUSEL_FORMATS = {"redesign-carousel", "stat-carousel", "list-carousel", "photo-carousel"}
 VIDEO_FORMATS = {"redesign-video", "stat-video", "story-video", "race-video", "scene-video"}
 MAX_FAILURES = 3
 # A slot more than this late is dropped, not posted late (a backlog must never all go out at once).

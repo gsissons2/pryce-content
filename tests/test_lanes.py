@@ -101,10 +101,12 @@ class Transport:
 
 # ---------------------------------------------------------------- the config and where specs live
 
-def test_the_real_config_has_three_lanes_and_no_ids_yet():
+def test_the_real_config_has_its_lanes_and_no_tokens():
     cfg = accounts.load(ROOT / "config" / "accounts.json")
-    assert list(cfg) == ["motels", "parks", "trades"]
-    assert [cfg[k]["name"] for k in cfg] == ["Motel Website Fixes", "Park and B&B Website Fixes", "Tradie Website Fixes"]
+    assert list(cfg) == ["motels", "parks", "trades", "sissons"]
+    assert [cfg[k]["name"] for k in cfg] == ["Motel Website Fixes", "Park and B&B Website Fixes", "Tradie Website Fixes",
+                                             "Sissons Design"]
+    assert cfg["sissons"]["byline"] == ""   # Graham's own portfolio: never "by Pryce Digital"
     text = (ROOT / "config" / "accounts.json").read_text()
     assert not re.search(r"EAA|token\"\s*:|secret", text.split('"lanes"')[1], re.I)   # ids only, never a token
 
@@ -564,6 +566,31 @@ def test_every_lane_draft_is_in_the_right_place_with_its_own_id():
         ids.add(s["id"])
 
 
+PORTFOLIO_LANES = {"sissons"}
+
+
+def test_sissons_portfolio_posts():
+    """The Sissons Design lane posts Graham's finished portfolio carousels (engine/portfolio.py): Instagram only,
+    every slide built, no Pryce wording, one post per project."""
+    from PIL import Image
+    files = [f for f in lane_files() if f.parent.name == "sissons"]
+    assert files
+    projects = set()
+    for f in files:
+        s = json.loads(f.read_text())
+        assert s["account"] == "sissons" and s["format"] == "photo-carousel", f.name
+        assert set(s["schedule"]) == {"instagram"}, f.name
+        assert not s.get("published") and not s.get("failed"), f.name
+        slides = s["data"]["slides"]
+        assert 2 <= len(slides) <= 10 and len(s["alt"]) == len(slides), f.name
+        assert {Image.open(ROOT / p).size for p in slides} == {(1080, 1350)}, f.name
+        text = f.read_text().lower()
+        assert "pryce" not in text and "\u2014" not in text, f.name
+        assert "grahamsissons.com" in s["captions"]["instagram"], f.name
+        assert s["data"]["project"] not in projects, f.name
+        projects.add(s["data"]["project"])
+
+
 def test_lane_drafts_follow_the_lane_rules():
     cfg = accounts.load(ROOT / "config" / "accounts.json")
     shapes = {"question", "list", "test-yourself", "before/after", "which-would-you-pick", "how-it-is-made", "number"}
@@ -571,6 +598,8 @@ def test_lane_drafts_follow_the_lane_rules():
     for f in lane_files():
         s = json.loads(f.read_text())
         lane, d, text = s["account"], s["data"], f.read_text()
+        if lane in PORTFOLIO_LANES:   # Graham's own portfolio posts: test_sissons_portfolio_posts
+            continue
         assert d.get("audience") in cfg[lane]["audience"], f"{f.name}: reader {d.get('audience')!r}"
         assert s.get("funnel") in ("top", "middle", "bottom"), f.name
         e = s.get("experiment") or {}

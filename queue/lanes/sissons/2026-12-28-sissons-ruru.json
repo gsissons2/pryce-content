@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-28-sissons-ruru",
+  "account": "sissons",
+  "format": "photo-carousel",
+  "schedule": {
+    "instagram": "2026-12-28T07:00:00Z"
+  },
+  "captions": {
+    "instagram": "Ruru. A bedside robot for people with type 1 diabetes.\n\nIt follows a continuous glucose monitor through the night. If a reading falls too low, it wakes the sleeper with light, sound and a jointed arm that uncoils from the body to reach the pillow. A drawer in the base keeps glucose tablets and gel within reach.\n\nOiled walnut on an espresso body, with a warm white display that reads through the timber. Inside: one main board, a brushless winch and gearbox for the arm, a pan motor, a speaker and two rechargeable cells. Also in space grey and cream.\n\nPair project, Design Studio, RMIT. I built the working prototype and made the renders and packaging.\n\nFull project at grahamsissons.com\n\n#industrialdesign #productdesign #type1diabetes #t1d #healthtech #robotics #rmit #designstudent"
+  },
+  "alt": [
+    "Poster for Ruru, Product · Robotics, 2026, part GS-01.",
+    "Ruru render: night.",
+    "Ruru render: arm reach.",
+    "Ruru render: drawer.",
+    "Ruru render: cutaway.",
+    "Ruru render: exploded.",
+    "Ruru render: colourways.",
+    "End card: the full Ruru project is at grahamsissons.com."
+  ],
+  "data": {
+    "project": "ruru",
+    "slides": [
+      "assets/sissons/ruru/slide-01.jpg",
+      "assets/sissons/ruru/slide-02.jpg",
+      "assets/sissons/ruru/slide-03.jpg",
+      "assets/sissons/ruru/slide-04.jpg",
+      "assets/sissons/ruru/slide-05.jpg",
+      "assets/sissons/ruru/slide-06.jpg",
+      "assets/sissons/ruru/slide-07.jpg",
+      "assets/sissons/ruru/slide-08.jpg"
+    ]
+  }
+}

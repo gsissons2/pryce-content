@@ -21,6 +21,13 @@
       "reader": "Plumbers, electricians, roofers and builders",
       "audience": ["Tradies", "Plumbers", "Electricians", "Roofers", "Builders"],
       "targets": {"facebook": "", "instagram": "", "youtube": "", "tiktok": ""}
+    },
+    "sissons": {
+      "name": "Sissons Design",
+      "byline": "",
+      "reader": "People who follow product and industrial design",
+      "audience": ["Design followers"],
+      "targets": {"facebook": "", "instagram": "", "youtube": "", "tiktok": ""}
     }
   }
 }

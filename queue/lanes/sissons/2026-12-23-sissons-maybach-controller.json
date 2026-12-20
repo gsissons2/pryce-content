@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-23-sissons-maybach-controller",
+  "account": "sissons",
+  "format": "photo-carousel",
+  "schedule": {
+    "instagram": "2026-12-23T07:00:00Z"
+  },
+  "captions": {
+    "instagram": "Maybach Controller.\n\nA luxury take on the game controller: Maybach's automotive material language applied to a console gamepad.\n\nFull project at grahamsissons.com\n\n#conceptdesign #productdesign #industrialdesign #maybach #gamingcontroller #3drender"
+  },
+  "alt": [
+    "Poster for Maybach Controller, Concept · Product, 2025, part GS-08.",
+    "Maybach Controller render: 02.",
+    "Maybach Controller render: 03.",
+    "Maybach Controller render: 06.",
+    "Maybach Controller render: 08.",
+    "Maybach Controller render: 09.",
+    "End card: the full Maybach Controller project is at grahamsissons.com."
+  ],
+  "data": {
+    "project": "maybach-controller",
+    "slides": [
+      "assets/sissons/maybach-controller/slide-01.jpg",
+      "assets/sissons/maybach-controller/slide-02.jpg",
+      "assets/sissons/maybach-controller/slide-03.jpg",
+      "assets/sissons/maybach-controller/slide-04.jpg",
+      "assets/sissons/maybach-controller/slide-05.jpg",
+      "assets/sissons/maybach-controller/slide-06.jpg",
+      "assets/sissons/maybach-controller/slide-07.jpg"
+    ]
+  }
+}

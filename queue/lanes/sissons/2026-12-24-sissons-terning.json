@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-24-sissons-terning",
+  "account": "sissons",
+  "format": "photo-carousel",
+  "schedule": {
+    "instagram": "2026-12-24T01:00:00Z"
+  },
+  "captions": {
+    "instagram": "Terning.\n\nA modular pendant light of timber cube frames, each hung on its own so they can be rearranged to throw a shifting map of shadows.\n\nFull project at grahamsissons.com\n\n#lightingdesign #pendantlight #timber #industrialdesign #designandmake #productdesign"
+  },
+  "alt": [
+    "Poster for Terning, Lighting, 2022, part GS-07.",
+    "Terning render: 03.",
+    "Terning render: 01.",
+    "Terning render: 05.",
+    "Terning render: 06.",
+    "End card: the full Terning project is at grahamsissons.com."
+  ],
+  "data": {
+    "project": "terning",
+    "slides": [
+      "assets/sissons/terning/slide-01.jpg",
+      "assets/sissons/terning/slide-02.jpg",
+      "assets/sissons/terning/slide-03.jpg",
+      "assets/sissons/terning/slide-04.jpg",
+      "assets/sissons/terning/slide-05.jpg",
+      "assets/sissons/terning/slide-06.jpg"
+    ]
+  }
+}

@@ -527,6 +527,10 @@ def check_layout(checks: list, rep: Report):
 
 def run(spec: dict, checks: list | None = None, meta: dict | None = None, voice: list | None = None) -> dict:
     cfg = config()
+    if spec.get("format") == "photo-carousel":
+        # finished portfolio pictures (the Sissons Design lane): none of the Pryce post rules apply
+        return {"id": spec.get("id"), "score": 100, "holdBelow": cfg["holdBelow"], "hold": False,
+                "override": "photo-carousel: finished pictures, not scored", "bonuses": [], "fixes": [], "retention": []}
     rep = Report(cfg.get("weights"), cfg)
     rep.audience = str((spec.get("data") or {}).get("audience") or "")  # the chip on the first frame names the reader too
     curve: list[int] = []

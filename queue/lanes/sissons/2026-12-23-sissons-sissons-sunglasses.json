@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-23-sissons-sissons-sunglasses",
+  "account": "sissons",
+  "format": "photo-carousel",
+  "schedule": {
+    "instagram": "2026-12-23T01:00:00Z"
+  },
+  "captions": {
+    "instagram": "Sissons' Sunglasses.\n\nAn eyewear concept built around a single continuous frame line.\n\nFull project at grahamsissons.com\n\n#eyeweardesign #sunglasses #productdesign #industrialdesign #conceptdesign #3drender"
+  },
+  "alt": [
+    "Poster for Sissons' Sunglasses, Eyewear, 2023, part GS-09.",
+    "Sissons' Sunglasses render: 03.",
+    "Sissons' Sunglasses render: 06.",
+    "Sissons' Sunglasses render: 08.",
+    "Sissons' Sunglasses render: 02.",
+    "Sissons' Sunglasses render: 09.",
+    "End card: the full Sissons' Sunglasses project is at grahamsissons.com."
+  ],
+  "data": {
+    "project": "sissons-sunglasses",
+    "slides": [
+      "assets/sissons/sissons-sunglasses/slide-01.jpg",
+      "assets/sissons/sissons-sunglasses/slide-02.jpg",
+      "assets/sissons/sissons-sunglasses/slide-03.jpg",
+      "assets/sissons/sissons-sunglasses/slide-04.jpg",
+      "assets/sissons/sissons-sunglasses/slide-05.jpg",
+      "assets/sissons/sissons-sunglasses/slide-06.jpg",
+      "assets/sissons/sissons-sunglasses/slide-07.jpg"
+    ]
+  }
+}

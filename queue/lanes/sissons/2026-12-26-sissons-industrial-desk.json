@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-26-sissons-industrial-desk",
+  "account": "sissons",
+  "format": "photo-carousel",
+  "schedule": {
+    "instagram": "2026-12-26T07:00:00Z"
+  },
+  "captions": {
+    "instagram": "Industrial Desk.\n\nA hand-built desk with honest materials, an exposed structure and real fabrication. Designed, then made.\n\nFull project at grahamsissons.com\n\n#furnituredesign #industrialdesign #makersgonnamake #fabrication #deskdesign #designandmake"
+  },
+  "alt": [
+    "Poster for Industrial Desk, Furniture, 2021, part GS-04.",
+    "Industrial Desk render: 02.",
+    "Industrial Desk render: 03.",
+    "Industrial Desk render: 04.",
+    "Industrial Desk render: 05.",
+    "End card: the full Industrial Desk project is at grahamsissons.com."
+  ],
+  "data": {
+    "project": "industrial-desk",
+    "slides": [
+      "assets/sissons/industrial-desk/slide-01.jpg",
+      "assets/sissons/industrial-desk/slide-02.jpg",
+      "assets/sissons/industrial-desk/slide-03.jpg",
+      "assets/sissons/industrial-desk/slide-04.jpg",
+      "assets/sissons/industrial-desk/slide-05.jpg",
+      "assets/sissons/industrial-desk/slide-06.jpg"
+    ]
+  }
+}

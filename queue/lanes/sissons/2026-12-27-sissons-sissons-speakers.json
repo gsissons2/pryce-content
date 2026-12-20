@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-27-sissons-sissons-speakers",
+  "account": "sissons",
+  "format": "photo-carousel",
+  "schedule": {
+    "instagram": "2026-12-27T01:00:00Z"
+  },
+  "captions": {
+    "instagram": "Sissons Speakers.\n\nA pair of wireless desktop speakers in turned timber. The steel grille is drilled in a spiral and carries the Sissons script.\n\nFull project at grahamsissons.com\n\n#productdesign #industrialdesign #speakerdesign #audiodesign #woodwork #designstudent"
+  },
+  "alt": [
+    "Poster for Sissons Speakers, Product · Audio, 2025, part GS-03.",
+    "Sissons Speakers render: 01.",
+    "Sissons Speakers render: 02.",
+    "Sissons Speakers render: 03.",
+    "Sissons Speakers render: 07.",
+    "Sissons Speakers render: 06.",
+    "End card: the full Sissons Speakers project is at grahamsissons.com."
+  ],
+  "data": {
+    "project": "sissons-speakers",
+    "slides": [
+      "assets/sissons/sissons-speakers/slide-01.jpg",
+      "assets/sissons/sissons-speakers/slide-02.jpg",
+      "assets/sissons/sissons-speakers/slide-03.jpg",
+      "assets/sissons/sissons-speakers/slide-04.jpg",
+      "assets/sissons/sissons-speakers/slide-05.jpg",
+      "assets/sissons/sissons-speakers/slide-06.jpg",
+      "assets/sissons/sissons-speakers/slide-07.jpg"
+    ]
+  }
+}
