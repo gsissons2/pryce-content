@@ -67,24 +67,24 @@
   "slides": [
    {
     "type": "list",
-    "kicker": "How to open faster",
-    "title": "Three fixes.",
+    "kicker": "No new website needed",
+    "title": "Three things slow your motel website.",
     "size": 84,
     "items": [
      {
       "title": "Make your photos smaller",
-      "body": "Photos straight off a camera are huge. Ask your website person to shrink them."
+      "body": "Camera photos are huge. Ask your website person to shrink them."
      },
      {
       "title": "Use one photo, not a slideshow",
-      "body": "One good photo opens faster than five that slide past."
+      "body": "One photo opens faster than five sliding past."
      },
      {
       "title": "Remove what nobody uses",
-      "body": "An old chat box or pop-up has to open before your page does. Ask your website person to remove it."
+      "body": "An old chat box or pop-up must open before your page can."
      }
     ],
-    "foot": "No new website needed"
+    "foot": "Did it work? Time it."
    },
    {
     "type": "list",

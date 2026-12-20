@@ -15,7 +15,7 @@
   "Up close: the usual homepage says ‘We will reply to your enquiry within 24–48 hours’, next to the redesign’s ‘2 rooms left for your dates’.",
   "The usual homepage with numbered problems: booking is an enquiry form, the reply takes 24 to 48 hours, and there is no price anywhere.",
   "The redesign: ‘2 rooms left for your dates’ on the first photo, the price beside the dates (Verandah Room, Fri 15 to Sun 17 Jan, 2 nights, $400), and one Book these dates button.",
-  "39 of 48 independent Gippsland accommodation homepages checked on 9 Dec 2026 show no price at all. Sunday, 10:40 pm, a guest wants next weekend. Who says yes first? Your enquiry form: in 2 days. Booking.com: tonight, and it keeps about $60 of a $400 stay. Your site, redesigned: tonight, booked with you.",
+  "39 of 48 independent Gippsland accommodation homepages checked on 9 Dec 2026 show no price at all. Sunday, 10:40 pm, a guest wants next weekend. Who says yes? Your enquiry form: in 2 days. Booking.com: tonight, and it keeps about $60 of a $400 stay. Your site, redesigned: tonight, booked with you.",
   "Know one? Send this to a B&B owner who still uses an enquiry form. Or save it, and try to book a room on your own website tonight. Follow for one website fix a day."
  ],
  "data": {
@@ -97,7 +97,7 @@
   "closeup": {
    "before": 1,
    "after": 0,
-   "title": "Who answers tonight?",
+   "title": "Booking.com says yes tonight. You say wait.",
    "beforeTitle": "A reply in two days.",
    "afterTitle": "Rooms left, shown tonight."
   },
@@ -107,30 +107,30 @@
    "mark": "enquiry-head"
   },
   "money": {
-   "kicker": "Sunday, 10:40 pm. A guest wants next weekend.",
-   "title": "Who says yes first?",
+   "kicker": "10:40 pm. A guest wants next weekend.",
+   "title": "Who says yes?",
    "rows": [
     {
      "label": "Your enquiry form",
-     "note": "A reply in 24 to 48 hours",
+     "note": "Replies in 24 to 48 hours",
      "value": "In 2 days"
     },
     {
      "label": "Booking.com",
-     "note": "It keeps about $60 of a $400 stay",
+     "note": "Keeps about $60",
      "value": "Tonight"
     },
     {
      "label": "Your site, redesigned",
-     "note": "Rooms and price, booked with you",
+     "note": "Booked with you",
      "value": "Tonight",
      "good": true
     }
    ],
-   "foot": "Booking.com keeps about 15%: $60 of a $400 stay.",
+   "foot": "Booking.com keeps about 15% of a $400 stay.",
    "survey": {
     "value": "39 of 48",
-    "body": "independent Gippsland accommodation homepages I checked show no price at all.",
+    "body": "Gippsland accommodation homepages I checked show no price.",
     "foot": "Counted 9 Dec 2026 · names kept private"
    }
   },

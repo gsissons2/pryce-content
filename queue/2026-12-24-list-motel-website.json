@@ -19,11 +19,11 @@
  },
  "alt": [
   "Motel owners: 25 things to fix on your motel website. Small phones show example motel and holiday park websites.",
-  "Your first screen. 1, show a price: Put a nightly rate on the first screen, before any scrolling. 2, say what you are: Motel, town and one handy thing about you, in a single line. 3, use your own photo: A real room of yours beats any stock picture. 4, one clear book button: One big button, not three links that say different things. 5, lose the photo slider: People wait for it to load, then scroll straight past it.",
-  "Prices and rooms. 6, list every room type: A name, a photo and a from price for each one. 7, say what the price covers: Parking, wifi, breakfast. Say it right beside the rate. 8, no pdf rate sheets: Nobody opens a file on a phone. Put rates on the page. 9, show your busy weeks: School holidays and long weekends: say what is still free. 10, state the minimum stay: If a long weekend is three nights, say so up front.",
-  "Booking. 11, a book button that books: It should start the booking, not open a contact form. 12, keep their dates: Never make a guest type the same dates in twice. 13, cut the steps: Count the taps from homepage to booked. Then take some out. 14, show the total early: Nobody likes a price that only turns up at the last step. 15, confirm it on the spot: Say it is booked straight away, not that you will call back.",
-  "Questions guests ask. 16, answer the dog question: Dogs welcome or not. Say it where people look first. 17, say where they park: At the door? Room for a trailer or a boat? 18, be clear about steps: Guests who can’t do stairs need to know before they book. 19, give check-in times: And say what happens if they arrive late at night. 20, show how to cancel: Put it in plain words, right under the Book button.",
-  "Phone and Google. 21, a number you can tap: On a phone, tapping it should start the call. 22, link your address: One tap should open directions in their maps app. 23, match your google listing: Same name, phone number and hours as your Google profile. 24, test it on your phone: Use mobile data, not wifi. That is how guests see it. 25, keep the dates current: Last winter’s special on the homepage says nobody is home.",
+  "Guests decide up top. 1, show a price: A nightly rate on the first screen. 2, say what you are: Motel, town and one handy thing. 3, use your own photo: Your real rooms beat stock pictures. 4, one clear Book button: One big button, not three different links. 5, lose the photo slider: Guests wait for it, then scroll past.",
+  "Next, they check the price. 6, list every room type: A name, photo and from price each. 7, say what is included: Parking, wifi, breakfast, right by the rate. 8, no PDF rate sheets: Nobody opens a file on a phone. 9, show your busy weeks: Holidays and long weekends: what is free? 10, state the minimum stay: Long weekend is three nights? Say so.",
+  "Then they try to book. 11, a Book button that books: It starts a booking, not a form. 12, keep their dates: Never make guests type dates in twice. 13, cut the steps: Count the taps to booked. Cut some. 14, show the total early: No surprise price at the last step. 15, confirm on the spot: Booked now, not a call back later.",
+  "What guests ring about. 16, answer the dog question: Dogs welcome or not? Say it up top. 17, say where they park: At the door? Room for a trailer? 18, be clear about steps: Say if there are stairs. 19, give check-in times: And what to do if they arrive late. 20, show how to cancel: In plain words, under the Book button.",
+  "Phone and Google. 21, a number you can tap: Tapping it should start the call. 22, link your address: One tap opens directions in their maps. 23, match your Google listing: Same name, phone and hours as Google. 24, test it on your phone: On mobile data, not wifi, like guests. 25, keep the dates current: Last winter’s special says nobody is home.",
   "Try it tonight. Save this. Check your own website tonight. Work through the list with your phone in your hand. Follow Pryce Digital for one website fix a day."
  ],
  "data": {
@@ -46,11 +46,11 @@
   },
   "groups": [
    {
-    "title": "Your first screen",
+    "title": "Guests decide up top.",
     "items": [
      {
       "name": "Show a price",
-      "why": "Put a nightly rate on the first screen, before any scrolling.",
+      "why": "A nightly rate on the first screen.",
       "visual": {
        "screen": "wattlecreek-after",
        "focus": "booking",
@@ -62,7 +62,7 @@
      },
      {
       "name": "Say what you are",
-      "why": "Motel, town and one handy thing about you, in a single line.",
+      "why": "Motel, town and one handy thing.",
       "visual": {
        "screen": "wattlecreek-after",
        "focus": "photo-header",
@@ -74,7 +74,7 @@
      },
      {
       "name": "Use your own photo",
-      "why": "A real room of yours beats any stock picture.",
+      "why": "Your real rooms beat stock pictures.",
       "visual": {
        "screen": "pennycress-after",
        "focus": "photo-header",
@@ -86,7 +86,7 @@
      },
      {
       "name": "One clear Book button",
-      "why": "One big button, not three links that say different things.",
+      "why": "One big button, not three different links.",
       "visual": {
        "screen": "reedmoor-after",
        "focus": "booking",
@@ -98,7 +98,7 @@
      },
      {
       "name": "Lose the photo slider",
-      "why": "People wait for it to load, then scroll straight past it.",
+      "why": "Guests wait for it, then scroll past.",
       "visual": {
        "screen": "tanglefern-before",
        "focus": "slider"
@@ -107,19 +107,19 @@
     ]
    },
    {
-    "title": "Prices and rooms",
+    "title": "Next, they check the price.",
     "items": [
      {
       "name": "List every room type",
-      "why": "A name, a photo and a from price for each one.",
+      "why": "A name, photo and from price each.",
       "visual": {
        "screen": "wattlecreek-after",
        "focus": "rooms"
       }
      },
      {
-      "name": "Say what the price covers",
-      "why": "Parking, wifi, breakfast. Say it right beside the rate.",
+      "name": "Say what is included",
+      "why": "Parking, wifi, breakfast, right by the rate.",
       "visual": {
        "screen": "reedmoor-after",
        "focus": "booking",
@@ -131,7 +131,7 @@
      },
      {
       "name": "No PDF rate sheets",
-      "why": "Nobody opens a file on a phone. Put rates on the page.",
+      "why": "Nobody opens a file on a phone.",
       "visual": {
        "screen": "kelpwater-before",
        "focus": "pdf"
@@ -139,7 +139,7 @@
      },
      {
       "name": "Show your busy weeks",
-      "why": "School holidays and long weekends: say what is still free.",
+      "why": "Holidays and long weekends: what is free?",
       "visual": {
        "screen": "kelpwater-after",
        "focus": "photo-header",
@@ -151,7 +151,7 @@
      },
      {
       "name": "State the minimum stay",
-      "why": "If a long weekend is three nights, say so up front.",
+      "why": "Long weekend is three nights? Say so.",
       "visual": {
        "screen": "gullhaven-after",
        "focus": "peak"
@@ -160,11 +160,11 @@
     ]
    },
    {
-    "title": "Booking",
+    "title": "Then they try to book.",
     "items": [
      {
       "name": "A Book button that books",
-      "why": "It should start the booking, not open a contact form.",
+      "why": "It starts a booking, not a form.",
       "visual": {
        "screen": "tidewhistle-after",
        "focus": "booking",
@@ -176,7 +176,7 @@
      },
      {
       "name": "Keep their dates",
-      "why": "Never make a guest type the same dates in twice.",
+      "why": "Never make guests type dates in twice.",
       "visual": {
        "screen": "wattlecreek-after",
        "focus": "booking",
@@ -188,7 +188,7 @@
      },
      {
       "name": "Cut the steps",
-      "why": "Count the taps from homepage to booked. Then take some out.",
+      "why": "Count the taps to booked. Cut some.",
       "visual": {
        "screen": "wattlecreek-before",
        "focus": "steps"
@@ -196,7 +196,7 @@
      },
      {
       "name": "Show the total early",
-      "why": "Nobody likes a price that only turns up at the last step.",
+      "why": "No surprise price at the last step.",
       "visual": {
        "screen": "gullhaven-after",
        "focus": "booking",
@@ -207,8 +207,8 @@
       }
      },
      {
-      "name": "Confirm it on the spot",
-      "why": "Say it is booked straight away, not that you will call back.",
+      "name": "Confirm on the spot",
+      "why": "Booked now, not a call back later.",
       "visual": {
        "screen": "kelpwater-after",
        "focus": "booking",
@@ -221,11 +221,11 @@
     ]
    },
    {
-    "title": "Questions guests ask",
+    "title": "What guests ring about",
     "items": [
      {
       "name": "Answer the dog question",
-      "why": "Dogs welcome or not. Say it where people look first.",
+      "why": "Dogs welcome or not? Say it up top.",
       "visual": {
        "screen": "tidewhistle-after",
        "focus": "photo-header",
@@ -237,7 +237,7 @@
      },
      {
       "name": "Say where they park",
-      "why": "At the door? Room for a trailer or a boat?",
+      "why": "At the door? Room for a trailer?",
       "visual": {
        "screen": "reedmoor-after",
        "focus": "boat"
@@ -245,7 +245,7 @@
      },
      {
       "name": "Be clear about steps",
-      "why": "Guests who can’t do stairs need to know before they book.",
+      "why": "Say if there are stairs.",
       "visual": {
        "screen": "pennycress-after",
        "focus": "access"
@@ -253,14 +253,14 @@
      },
      {
       "name": "Give check-in times",
-      "why": "And say what happens if they arrive late at night.",
+      "why": "And what to do if they arrive late.",
       "visual": {
        "icon": "clock"
       }
      },
      {
       "name": "Show how to cancel",
-      "why": "Put it in plain words, right under the Book button.",
+      "why": "In plain words, under the Book button.",
       "visual": {
        "screen": "tanglefern-after",
        "focus": "booking",
@@ -277,35 +277,35 @@
     "items": [
      {
       "name": "A number you can tap",
-      "why": "On a phone, tapping it should start the call.",
+      "why": "Tapping it should start the call.",
       "visual": {
        "icon": "phone"
       }
      },
      {
       "name": "Link your address",
-      "why": "One tap should open directions in their maps app.",
+      "why": "One tap opens directions in their maps.",
       "visual": {
        "icon": "pin"
       }
      },
      {
       "name": "Match your Google listing",
-      "why": "Same name, phone number and hours as your Google profile.",
+      "why": "Same name, phone and hours as Google.",
       "visual": {
        "icon": "search"
       }
      },
      {
       "name": "Test it on your phone",
-      "why": "Use mobile data, not wifi. That is how guests see it.",
+      "why": "On mobile data, not wifi, like guests.",
       "visual": {
        "icon": "bolt"
       }
      },
      {
       "name": "Keep the dates current",
-      "why": "Last winter’s special on the homepage says nobody is home.",
+      "why": "Last winter’s special says nobody is home.",
       "visual": {
        "icon": "calendar"
       }

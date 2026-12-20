@@ -61,7 +61,7 @@
   },
   "groups": [
    {
-    "title": "At the top",
+    "title": "Guests read these and keep scrolling.",
     "items": [
      {
       "name": "‘Nestled in the heart of’",
@@ -90,7 +90,7 @@
     ]
    },
    {
-    "title": "Further down",
+    "title": "Lower down, these slow the booking.",
     "items": [
      {
       "name": "‘Hustle and bustle’",

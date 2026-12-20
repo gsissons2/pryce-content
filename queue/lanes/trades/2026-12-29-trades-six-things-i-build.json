@@ -14,7 +14,7 @@
   "facebook": "2026-12-29T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Tradie website design: 6 things your website may be missing.\n\nUp top: what you fix, where you work, a call button. Under it: your hours this week, photos of your jobs, a short quote form.\n\nI rebuild websites for small accommodation businesses and trades. Pryce Digital is a one-person web design studio in Melbourne.\n\nFree website check: prycedigital.com/audit\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner"
+  "facebook": "Tradie website design: 6 things your website may be missing.\n\nUp top: what you fix, where you work, a call button. Under it: your hours this week, photos of your jobs, a short quote form.\n\nI’m Graham at Pryce Digital, a one-person web design studio in Melbourne. I rebuild websites for tradies.\n\nFree website check: prycedigital.com/audit\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #roofingbusiness #smallbusinessowner"
  },
  "hooks": [
   {
@@ -43,8 +43,8 @@
  "alt": [
   "For tradies. 6 things your tradie website may be missing. Small phones show example websites for a plumber, a roofer and an electrician.",
   "At the top of your website. 1, What you fix: In the customer’s words: no hot water, roof leaking. 2, Where you work: The suburbs or towns, by name. 3, A call button: One press on a phone rings you.",
-  "Under it. 4, Your hours this week: Say if you take urgent jobs. 5, Photos of your jobs: Your own work, not pictures you bought. 6, A short quote form: It asks for a name, a phone number and the job.",
-  "Start with a free check. I rebuild websites for small accommodation businesses and trades. prycedigital.com/audit"
+  "Under it. 4, Your hours this week: Open today? Say so, and if you take urgent jobs. 5, Photos of your jobs: Your own work, not pictures you bought. 6, A short quote form: It asks for a name, a phone number and the job.",
+  "Not sure about yours? Start with a free check. I’m Graham at Pryce Digital. I rebuild websites for tradies. prycedigital.com/audit"
  ],
  "data": {
   "audience": "Tradies",
@@ -61,7 +61,7 @@
   },
   "groups": [
    {
-    "title": "At the top of your website",
+    "title": "A customer with a leak won’t scroll.",
     "items": [
      {
       "name": "What you fix",
@@ -90,11 +90,11 @@
     ]
    },
    {
-    "title": "Under it",
+    "title": "Under it, the answers that win the call.",
     "items": [
      {
       "name": "Your hours this week",
-      "why": "Say if you take urgent jobs.",
+      "why": "Open today? Say so, and if you take urgent jobs.",
       "visual": {
        "screen": "varrowdale-after",
        "focus": "hours"
@@ -124,9 +124,9 @@
    }
   ],
   "cta": {
-   "kicker": "Pryce Digital",
+   "kicker": "Not sure about yours?",
    "headline": "Start with a free check.",
-   "sub": "I rebuild websites for small accommodation businesses and trades.",
+   "sub": "I’m Graham at Pryce Digital. I rebuild websites for tradies.",
    "label": "Free check of your website",
    "url": "prycedigital.com/audit"
   }

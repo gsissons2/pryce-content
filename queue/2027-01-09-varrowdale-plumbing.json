@@ -124,7 +124,7 @@
   "closeup": {
    "before": 0,
    "after": 0,
-   "title": "Open or closed?",
+   "title": "They read ‘closed’ and ring the next plumber.",
    "beforeTitle": "Closed, it says.",
    "afterTitle": "Open today."
   },
@@ -149,7 +149,7 @@
      "good": true
     }
    ],
-   "foot": "A closed sign sends the call to the next plumber."
+   "foot": "Take the Christmas notice down today."
   },
   "share": "Send this to a plumber whose website still says closed.",
   "cta": {

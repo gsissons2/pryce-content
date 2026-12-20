@@ -19,9 +19,9 @@
  },
  "alt": [
   "Tradies: 15 things your website needs to win the call. Small phones show example trade websites.",
-  "The first screen. 1, name the job you fix: Blocked drain, no hot water. Their problem, in their words. 2, a number that rings: Tapping it on a phone should start the call. 3, list your suburbs: People want a tradie near them. Say where you go. 4, say when you can come: Today, this week, weekends. Tell them before they have to ask. 5, keep the button in reach: The Call button should stay on screen while they scroll.",
-  "Proof you are real. 6, show your own jobs: Photos of work you did, not bought pictures. 7, say you are licensed: Licensed and insured, said plainly near the top. 8, point to your reviews: Link to your Google reviews so people can read them. 9, say what you promise: A fixed price before you start, a warranty, when you charge. 10, give a rough price: Even a starting price or a price range saves a phone call.",
-  "Easy to reach. 11, keep the form short: Name, number and what is wrong. That is enough to ring back. 12, let them send a photo: A picture of the leak tells you more than a paragraph. 13, say when you will reply: Within the hour, or by tomorrow morning. Then do it. 14, cover after hours: Say what to do when it can’t wait until morning. 15, match your google listing: Same name, number and hours as your Google listing.",
+  "The call is won up top. 1, name the job you fix: Blocked drain, no hot water: their words. 2, a number that rings: Tapping it should start the call. 3, list your suburbs: People want a tradie near them. 4, say when you can come: Today, this week or weekends. 5, keep the button in reach: Call stays on screen as they scroll.",
+  "Next, prove you are real. 6, show your own jobs: Photos of your work, not bought pictures. 7, say you are licensed: Licensed and insured, said near the top. 8, point to your reviews: Link to your Google reviews. 9, say what you promise: Fixed price, warranty, when you charge. 10, give a rough price: Even a price range saves a phone call.",
+  "Easy to reach. 11, keep the form short: Name, number and what is wrong. 12, let them send a photo: A photo of the leak says more. 13, say when you will reply: Within the hour? Then do it. 14, cover after hours: Say what to do when it can’t wait. 15, match your Google listing: Same name, number and hours as Google.",
   "Worth keeping. Save this. Check yours tonight. Open your website on your phone and go down the list. Follow for one website fix a day."
  ],
  "hooks": [
@@ -63,11 +63,11 @@
   },
   "groups": [
    {
-    "title": "The first screen",
+    "title": "The call is won up top.",
     "items": [
      {
       "name": "Name the job you fix",
-      "why": "Blocked drain, no hot water. Their problem, in their words.",
+      "why": "Blocked drain, no hot water: their words.",
       "visual": {
        "screen": "southgate-after",
        "focus": "hero",
@@ -79,7 +79,7 @@
      },
      {
       "name": "A number that rings",
-      "why": "Tapping it on a phone should start the call.",
+      "why": "Tapping it should start the call.",
       "visual": {
        "screen": "southgate-after",
        "focus": "call"
@@ -87,7 +87,7 @@
      },
      {
       "name": "List your suburbs",
-      "why": "People want a tradie near them. Say where you go.",
+      "why": "People want a tradie near them.",
       "visual": {
        "screen": "coppervane-after",
        "focus": "area"
@@ -95,7 +95,7 @@
      },
      {
       "name": "Say when you can come",
-      "why": "Today, this week, weekends. Tell them before they have to ask.",
+      "why": "Today, this week or weekends.",
       "visual": {
        "screen": "coppervane-after",
        "focus": "hero",
@@ -107,7 +107,7 @@
      },
      {
       "name": "Keep the button in reach",
-      "why": "The Call button should stay on screen while they scroll.",
+      "why": "Call stays on screen as they scroll.",
       "visual": {
        "screen": "tarrowby-after",
        "focus": "call"
@@ -116,11 +116,11 @@
     ]
    },
    {
-    "title": "Proof you are real",
+    "title": "Next, prove you are real.",
     "items": [
      {
       "name": "Show your own jobs",
-      "why": "Photos of work you did, not bought pictures.",
+      "why": "Photos of your work, not bought pictures.",
       "visual": {
        "screen": "southgate-after",
        "focus": "job-photos"
@@ -128,7 +128,7 @@
      },
      {
       "name": "Say you are licensed",
-      "why": "Licensed and insured, said plainly near the top.",
+      "why": "Licensed and insured, said near the top.",
       "visual": {
        "screen": "southgate-after",
        "focus": "header"
@@ -136,14 +136,14 @@
      },
      {
       "name": "Point to your reviews",
-      "why": "Link to your Google reviews so people can read them.",
+      "why": "Link to your Google reviews.",
       "visual": {
        "icon": "star"
       }
      },
      {
       "name": "Say what you promise",
-      "why": "A fixed price before you start, a warranty, when you charge.",
+      "why": "Fixed price, warranty, when you charge.",
       "visual": {
        "screen": "tarrowby-after",
        "focus": "job-photos",
@@ -155,7 +155,7 @@
      },
      {
       "name": "Give a rough price",
-      "why": "Even a starting price or a price range saves a phone call.",
+      "why": "Even a price range saves a phone call.",
       "visual": {
        "screen": "brindlow-after",
        "focus": "quote",
@@ -172,14 +172,14 @@
     "items": [
      {
       "name": "Keep the form short",
-      "why": "Name, number and what is wrong. That is enough to ring back.",
+      "why": "Name, number and what is wrong.",
       "visual": {
        "icon": "list"
       }
      },
      {
       "name": "Let them send a photo",
-      "why": "A picture of the leak tells you more than a paragraph.",
+      "why": "A photo of the leak says more.",
       "visual": {
        "screen": "brindlow-after",
        "focus": "quote",
@@ -191,14 +191,14 @@
      },
      {
       "name": "Say when you will reply",
-      "why": "Within the hour, or by tomorrow morning. Then do it.",
+      "why": "Within the hour? Then do it.",
       "visual": {
        "icon": "clock"
       }
      },
      {
       "name": "Cover after hours",
-      "why": "Say what to do when it can’t wait until morning.",
+      "why": "Say what to do when it can’t wait.",
       "visual": {
        "screen": "tarrowby-after",
        "focus": "weekend"
@@ -206,7 +206,7 @@
      },
      {
       "name": "Match your Google listing",
-      "why": "Same name, number and hours as your Google listing.",
+      "why": "Same name, number and hours as Google.",
       "visual": {
        "icon": "search"
       }

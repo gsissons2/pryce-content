@@ -14,7 +14,7 @@
   "facebook": "2026-12-22T12:00:00+11:00"
  },
  "captions": {
-  "facebook": "Motel website parking: motel owners, 'ample parking' does not tell a guest towing a boat if it fits.\n\nSwipe for the redesign: boat and trailer parking on the first photo, and the trailer bay held with the room.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
+  "facebook": "Motel website parking: motel owners, 'ample parking' does not tell a guest towing a boat if it fits.\n\nSwipe for the redesign: boat and trailer parking on the first photo, and one button that books the room and a trailer bay.\n\nSave this and check your own website tonight. Follow Motel Website Fixes for more plain website fixes.\n\n#motelowner #accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner"
  },
  "hooks": [
   {
@@ -44,8 +44,8 @@
   "Website redesign, for motel owners. Your website doesn’t say if a trailer fits. This website only says ‘ample parking’, so guests towing a boat or a caravan book elsewhere. The usual motel website and the redesign, angled side by side.",
   "Up close: the usual website’s feature list, ‘Ample parking, close to all attractions’, next to the redesign’s ‘Boat and trailer parking on site’ on the first photo.",
   "The usual website with numbered problems: ‘ample parking’ that doesn’t say if a boat fits, a heading that could be any motel, and a Book Now button with no word about the trailer.",
-  "The redesign: ‘Boat and trailer parking on site’ on the first photo, trailer bays up to 12 metres, the nearest boat ramp 4 minutes away, and a queen room with a trailer bay, Fri 8 to Mon 11 Jan, 3 nights, $495, booked with one button.",
-  "A guest towing a boat looks at your website. What do you earn from this guest? Your website today, which only says ‘ample parking’: $0, because the guest books elsewhere. Booking.com: $421, because Booking.com keeps about $74 of the $495 stay. Your website, fixed, which says the boat fits: $495.",
+  "The redesign: ‘Boat and trailer parking on site’ on the first photo, trailer bays up to 12 metres, the nearest boat ramp 4 minutes away, and a queen room with a trailer bay, Fri 8 to Mon 11 Jan, 3 nights, $495, one button that books the room and the trailer bay.",
+  "A guest towing a boat looks at your website. What do you keep from this guest? Your website today, which only says ‘ample parking’: $0, because the guest books elsewhere. Booked on Booking.com: you keep $421, and Booking.com takes about $74 of the $495 stay. Your website, fixed, which says the boat fits: you keep $495.",
   "No boats near you? Think caravans, trailers, work utes. Save this. Check your own website tonight. Does your website say what fits in your car park? Follow for one website fix a day."
  ],
  "movedFrom": "2026-12-21-reedmoor-motor-inn",
@@ -117,7 +117,7 @@
     },
     {
      "title": "Room and boat spot",
-     "body": "The trailer spot is held with the room.",
+     "body": "One button books the room and a trailer bay. What is that worth?",
      "mark": "book",
      "anchor": {
       "x": 1.09,
@@ -129,7 +129,7 @@
   "closeup": {
    "before": 0,
    "after": 0,
-   "title": "Which says the boat fits?",
+   "title": "Towing a 6-metre boat, which would you book?",
    "beforeTitle": "It says ‘ample parking’.",
    "afterTitle": "It says ‘boat parking on site’."
   },
@@ -140,22 +140,22 @@
    "sub": true
   },
   "money": {
-   "kicker": "A guest towing a boat looks at your website",
-   "title": "What do you earn from this guest?",
+   "kicker": "A guest towing a boat",
+   "title": "What do you keep from this guest?",
    "rows": [
     {
      "label": "Your website today",
-     "note": "It only says “ample parking”, so the guest books elsewhere",
+     "note": "It only says “ample parking”, so they book elsewhere",
      "value": "$0"
     },
     {
-     "label": "Booking.com",
-     "note": "The guest books there, and Booking.com keeps about $74 of the $495",
+     "label": "Booked on Booking.com",
+     "note": "You keep this. Booking.com takes about $74.",
      "value": "$421"
     },
     {
      "label": "Your website, fixed",
-     "note": "It says the boat fits, and the guest books with you",
+     "note": "It says the boat fits, so they book with you",
      "value": "$495",
      "good": true
     }

@@ -8,28 +8,27 @@
   "tiktok": "2026-12-31T19:30:00+11:00"
  },
  "captions": {
-  "instagram": "Small business website speed: nearly 1 in 3 took over 10 seconds to show on a phone.\n\nI ran Google’s own website test on 12,621 Australian small-business websites, set up like a mid-priced phone with slow mobile internet. 32.2% took more than 10 seconds to show the main part of the page. 74.3% took more than 4. Google says a good website shows in 2.5 seconds. A typical hospitality website took 7.5 seconds and a typical trades website took 6.6.\n\nHow to time your own website tonight:\n1. Turn off the wifi, so your phone uses mobile internet the way a guest or customer does.\n2. Search your business name and tap your website, the way a stranger would.\n3. Count the seconds out loud until you can read the page.\n4. Over 4 seconds is slow by Google’s measure. Write your number down.\n5. Send that number to whoever runs your website, and ask them to beat it.\n\nWhy it matters: that wait is a guest waiting for your Book button, or someone with a leak waiting for your phone number. Most of them won’t wait. They go back and tap the next result.\n\nSave this so you remember. Follow for one website fix a day.\n\n#smallbusinessowner #hospitalitymarketing #tradiebusiness #accommodationmarketing #australianbusiness",
+  "instagram": "Small business website speed: nearly 1 in 3 took over 10 seconds to show on a phone.\n\nI ran Google’s free speed test on 12,621 Australian small-business websites, set up like a mid-priced phone with slow mobile internet. 32.2% took more than 10 seconds before you could read the page. 74.3% took more than 4. Google says a good website shows in 2.5 seconds. A typical hospitality website took 7.5 seconds and a typical trades website took 6.6.\n\nHow to time your own website tonight:\n1. Turn off the wifi, so your phone uses mobile internet the way a guest or customer does.\n2. Search your business name and tap your website, the way a stranger would.\n3. Count the seconds out loud until you can read the page.\n4. Over 4 seconds is slow by Google’s measure. Write your number down.\n5. Send that number to whoever runs your website, and ask them to beat it.\n\nWhy it matters: that wait is a guest waiting for your Book button, or someone with a leak waiting for your phone number. Most of them won’t wait. They go back and tap the next result.\n\nSave this so you remember. Follow for one website fix a day.\n\n#smallbusinessowner #hospitalitymarketing #tradiebusiness #accommodationmarketing #australianbusiness",
   "tiktok": "Tradies and motel owners: nearly 1 in 3 small-business websites we tested took over 10 seconds to show up on a phone. Time yours tonight: turn off the wifi and count the seconds. #smallbusinessowner #hospitalitymarketing #tradiebusiness"
  },
  "alt": [
-  "For tradies and motel owners. Nearly 1 in 3 websites take over 10 seconds to load. We tested 12,621 Australian small-business websites: 32.2% took over 10 seconds to show on a phone.",
-  "Ten seconds in, it is still loading. 4,062 of the 12,621 websites we tested took over 10 seconds to show the main part of the page on a phone.",
-  "Seconds for a typical website to show the main part of the page. Hospitality: 7.5 seconds. Trades: 6.6 seconds. Google says a good website shows in 2.5 seconds. Neither comes close.",
-  "74.3% of the websites took over 4 seconds to show the main part of the page. Google calls that slow. Each website was tested as if on a mid-priced phone with slow mobile internet.",
-  "Check yours tonight. Time your website. Turn off the wifi and use your phone’s mobile internet, the way a customer would. Open your website and count the seconds out loud until you can read the page. Compare: over 4 seconds is slow, and Google says a good website shows in 2.5.",
+  "For tradies and motel owners. Your customer is still waiting 10 seconds in. We timed small-business websites on a phone: 32% of the 12,621 websites we tested took over 10 seconds to show.",
+  "How long a typical website took to show on a phone. Hospitality: 7.5 seconds. Trades: 6.6 seconds. Google says a good website shows in 2.5 seconds.",
+  "A phone with a page still loading after 10 seconds and a Book now button. So they try someone else: they tap back to Google and pick the next business. Is your website that slow? You can time it tonight.",
+  "Check yours tonight. Time your website. Turn off the wifi and use your phone’s mobile internet, the way a customer does. Open your website and count the seconds out loud until you can read the page. Compare: over 4 seconds is slow, and Google says a good website shows in 2.5.",
   "Worth keeping. Save this. Time your website tonight. Follow for one website fix a day."
  ],
  "sources": [
   "Pryce Digital Lighthouse study 2026, 12,621 Australian small-business sites (prycedigital.com/research)",
-  "page_weight.lcp_gt_10s_pct 32.2 (n 4,062), lcp_gt_4s_pct 74.3; by_sector median_lcp_ms for retail/ecommerce, real estate, hospitality, education, health, fitness/wellness, trades, professional services, data/lighthouse-2026.json"
+  "page_weight.lcp_gt_10s_pct 32.2, lcp_gt_4s_pct 74.3 (caption); by_sector median_lcp_ms for hospitality and trades, data/lighthouse-2026.json"
  ],
  "data": {
-  "hook": "Nearly 1 in 3 websites take over 10 seconds to load.",
-  "footer": "Google’s lab test on a test phone · 12,621 Australian websites · 2026",
-  "coverKicker": "We tested 12,621 Australian small-business websites",
+  "hook": "Your customer is still waiting 10 seconds in.",
+  "footer": "Google’s free speed test · 12,621 Australian websites · 2026",
+  "coverKicker": "We timed small-business websites on a phone",
   "coverStat": {
-   "value": "1 in 3",
-   "label": "32.2% of the websites we tested took over 10 seconds to show on a phone"
+   "value": "32%",
+   "label": "of the 12,621 websites we tested took over 10 seconds to show."
   },
   "cover": {
    "layout": "type",
@@ -37,15 +36,8 @@
   },
   "slides": [
    {
-    "type": "loading",
-    "title": "Ten seconds in, it is still loading.",
-    "body": "4,062 of the 12,621 websites we tested took over 10 seconds to show the main part of the page on a phone.",
-    "button": "Book now",
-    "status": "Still loading after 10 seconds"
-   },
-   {
     "type": "bars",
-    "kicker": "Seconds for a typical website to show the main part of the page",
+    "kicker": "How long a typical website took to show on a phone",
     "title": "Hospitality: 7.5 seconds. Trades: 6.6.",
     "unit": " s",
     "max": 10,
@@ -63,16 +55,16 @@
     ],
     "marker": {
      "value": 2.5,
-     "note": "Google says a good website shows in 2.5 seconds. Neither comes close."
+     "note": "Google says a good website shows in 2.5 seconds."
     },
     "foot": "Shorter is better"
    },
    {
-    "type": "percent",
-    "kicker": "12,621 websites tested",
-    "value": "74.3%",
-    "body": "of the websites took over 4 seconds to show the main part of the page. Google calls that slow.",
-    "foot": "Each website was tested as if on a mid-priced phone with slow mobile internet"
+    "type": "loading",
+    "title": "So they try someone else.",
+    "body": "They tap back to Google and pick the next business. Is your website that slow? You can time it tonight.",
+    "button": "Book now",
+    "status": "Still loading after 10 seconds"
    },
    {
     "type": "list",
@@ -82,7 +74,7 @@
     "items": [
      {
       "title": "Turn off the wifi",
-      "body": "Use your phone’s mobile internet, the way a customer would."
+      "body": "Use your phone’s mobile internet, the way a customer does."
      },
      {
       "title": "Open your website",

@@ -42,14 +42,14 @@
  ],
  "alt": [
   "For motel owners. 7 questions your motel website should answer. Small phones show example websites for three motels.",
-  "Before they book. 1, How much a night?: Put one nightly price where nobody has to scroll. 2, Is a room available?: Show which rooms are available for their dates. 3, Can I book right here?: Let them book on your own website, not somewhere else. 4, Can I cancel?: Say your cancelling rule in one plain line.",
+  "How many can you tick? 1, How much a night?: Put one nightly price where nobody has to scroll. 2, Is a room available?: Show which rooms are available for their dates. 3, Can I book right here?: Let them book on your own website, not somewhere else. 4, Can I cancel?: Say your cancelling rule in one plain line.",
   "Before they arrive. 5, Will my trailer fit?: Say if a boat, a trailer or a work ute fits. 6, When is check-in?: Give check-in and check-out times, and late arrival. 7, Who do I ring?: A phone number that rings when they press it.",
   "Save this. Answer them on your website. Follow for more plain motel website fixes."
  ],
  "data": {
   "audience": "Motel owners",
   "hook": "7 questions your motel website should answer",
-  "footer": "Save this. Answer them on your website.",
+  "footer": "7 questions guests ring to ask",
   "cover": {
    "bg": "paper",
    "screens": [
@@ -61,7 +61,7 @@
   },
   "groups": [
    {
-    "title": "Before they book",
+    "title": "How many can you tick?",
     "items": [
      {
       "name": "How much a night?",
@@ -101,7 +101,7 @@
     ]
    },
    {
-    "title": "Before they arrive",
+    "title": "Booked? Now they worry about arriving.",
     "items": [
      {
       "name": "Will my trailer fit?",

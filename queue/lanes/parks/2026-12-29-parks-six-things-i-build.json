@@ -14,11 +14,11 @@
   "facebook": "2026-12-29T18:00:00+11:00"
  },
  "captions": {
-  "facebook": "Park and B&B website design: 6 things your website may be missing.\n\nUp top: what you are, where, nightly prices, a Book button. Below: your top question answered, cabin photos, a number that rings.\n\nI rebuild websites for small accommodation businesses and trades. Pryce Digital is a one-person web design studio in Melbourne.\n\nFree website check: prycedigital.com/audit\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness"
+  "facebook": "Park and B&B website design: 6 things your website may be missing.\n\nUp top: what you are, where, nightly prices, a Book button. Below: your top question answered, cabin photos, a number that rings.\n\nI’m Graham at Pryce Digital, a one-person web design studio in Melbourne. I rebuild websites for caravan parks, cabins and B&Bs.\n\nFree website check: prycedigital.com/audit\n\n#caravanparkowner #holidayparkowner #bnbowner #accommodationmarketing #tourismbusiness"
  },
  "hooks": [
   {
-   "text": "6 things your park or B&B website may be missing",
+   "text": "6 things your website may be missing",
    "score": 8,
    "picked": true
   },
@@ -42,13 +42,13 @@
  ],
  "alt": [
   "For park and B&B owners. 6 things your park or B&B website may be missing. Small phones show example websites for a caravan park, cabins and a B&B.",
-  "At the top of your website. 1, What you are, and where: Caravan park, cabins or B&B, and the town. 2, The nightly prices: Each site and cabin type, with its price. 3, One Book button: It books on your own website, with nothing to print.",
-  "Under it. 4, The question you get most: Dogs, linen, van length: answered at the top. 5, Every cabin, with a photo: So guests can pick one without ringing. 6, A number that rings: One press on a phone starts the call.",
-  "Start with a free check. I rebuild websites for small accommodation businesses and trades. prycedigital.com/audit"
+  "Can a guest book from the first screen? 1, What you are, and where: Caravan park, cabins or B&B, and the town. 2, The nightly prices: Each site and cabin type, with its price. 3, One Book button: It books the site or cabin on your own website.",
+  "Then answer what they would ring about. 4, The question you get most: Dogs, linen, van length: answered at the top. 5, Every cabin, with a photo: So guests can pick one without ringing. 6, A number that rings: One press on a phone starts the call.",
+  "Not sure about yours? Start with a free check. I’m Graham at Pryce Digital. I rebuild websites for caravan parks and B&Bs. prycedigital.com/audit"
  ],
  "data": {
   "audience": "Park and B&B owners",
-  "hook": "6 things your park or B&B website may be missing",
+  "hook": "6 things your website may be missing",
   "footer": "Pryce Digital · websites for parks and B&Bs",
   "cover": {
    "bg": "blue",
@@ -61,7 +61,7 @@
   },
   "groups": [
    {
-    "title": "At the top of your website",
+    "title": "Can a guest book from the first screen?",
     "items": [
      {
       "name": "What you are, and where",
@@ -85,7 +85,7 @@
      },
      {
       "name": "One Book button",
-      "why": "It books on your own website, with nothing to print.",
+      "why": "It books the site or cabin on your own website.",
       "visual": {
        "screen": "kelpwater-after",
        "focus": "booking",
@@ -98,7 +98,7 @@
     ]
    },
    {
-    "title": "Under it",
+    "title": "Then answer what they would ring about.",
     "items": [
      {
       "name": "The question you get most",
@@ -127,9 +127,9 @@
    }
   ],
   "cta": {
-   "kicker": "Pryce Digital",
+   "kicker": "Not sure about yours?",
    "headline": "Start with a free check.",
-   "sub": "I rebuild websites for small accommodation businesses and trades.",
+   "sub": "I’m Graham at Pryce Digital. I rebuild websites for caravan parks and B&Bs.",
    "label": "Free check of your website",
    "url": "prycedigital.com/audit"
   }

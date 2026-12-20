@@ -99,7 +99,7 @@
   "closeup": {
    "before": 0,
    "after": 1,
-   "title": "Same prices, but nothing to download.",
+   "title": "Nobody books a holiday from a PDF on a phone.",
    "beforeTitle": "Prices: a PDF.",
    "afterTitle": "Prices: on the page."
   },
@@ -110,30 +110,30 @@
    "sub": true
   },
   "money": {
-   "kicker": "It’s 9 pm and the kids are in bed. A parent looks at January.",
+   "kicker": "9 pm. A parent looks at January.",
    "title": "Who gets the booking?",
    "rows": [
     {
      "label": "Your site, now",
-     "note": "A PDF and a form to print",
+     "note": "A PDF and a form",
      "value": "Not tonight"
     },
     {
      "label": "The park down the road",
-     "note": "Takes a booking online",
+     "note": "Books online",
      "value": "Them"
     },
     {
      "label": "Your site, redesigned",
-     "note": "Prices on the page, and a site booked online",
+     "note": "Prices shown, booked online",
      "value": "You",
      "good": true
     }
    ],
-   "foot": "School holidays get booked on phones, after office hours.",
+   "foot": "Holidays get booked at night.",
    "survey": {
     "value": "26 of 33",
-    "body": "independent Gippsland cabin and caravan park homepages I checked show no price.",
+    "body": "Gippsland park homepages I checked show no price.",
     "foot": "Counted 9 Dec 2026 · names kept private"
    }
   },

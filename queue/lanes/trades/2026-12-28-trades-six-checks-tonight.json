@@ -42,14 +42,14 @@
  ],
  "alt": [
   "For tradies. 6 checks to run on your tradie website tonight. Small phones show example websites for a plumber, an electrician and two roofers.",
-  "On your own phone. 1, Press your number: It should start a call, not just sit there. 2, Turn wifi off: Open your website like a customer on the road, and count. 3, Find your suburbs: Can you see where you work without scrolling?",
+  "On your own phone. 1, Press your number: It should start a call, not just sit there. 2, Turn wifi off: Use mobile data. Not open by a count of 4? Too slow. 3, Find your suburbs: Can you see where you work without scrolling?",
   "Then three more. 4, Find your licence: It should be near the top, in plain text. 5, Fill in your quote form: Send it, then see what arrives and when. 6, Read your first line: Does it say what you fix, and for whom?",
   "Save this. Run the checks tonight. Follow for more plain tradie website fixes."
  ],
  "data": {
   "audience": "Tradies",
   "hook": "6 checks to run on your tradie website tonight",
-  "footer": "Save this. Run the checks tonight.",
+  "footer": "On your own phone, not your computer",
   "cover": {
    "bg": "paper",
    "screens": [
@@ -61,7 +61,7 @@
   },
   "groups": [
    {
-    "title": "On your own phone",
+    "title": "Fail these and they call someone else.",
     "items": [
      {
       "name": "Press your number",
@@ -73,7 +73,7 @@
      },
      {
       "name": "Turn wifi off",
-      "why": "Open your website like a customer on the road, and count.",
+      "why": "Use mobile data. Not open by a count of 4? Too slow.",
       "visual": {
        "icon": "clock"
       }
@@ -89,7 +89,7 @@
     ]
    },
    {
-    "title": "Then three more",
+    "title": "Three more, before bed.",
     "items": [
      {
       "name": "Find your licence",

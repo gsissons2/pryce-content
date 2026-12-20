@@ -37,7 +37,7 @@
   "hookSub": "They need your number now. This homepage shows a picture of a light bulb instead.",
   "before": {
    "screen": "screens/coppervane-before.json",
-   "title": "Where’s your number?",
+   "title": "What they see instead.",
    "stat": "Phone number: bottom of the page",
    "items": [
     {
@@ -106,7 +106,7 @@
   "closeup": {
    "before": 1,
    "after": 1,
-   "title": "Where’s the number?",
+   "title": "No power, and your number is at the bottom.",
    "beforeTitle": "No number.",
    "afterTitle": "The number, up top."
   },
