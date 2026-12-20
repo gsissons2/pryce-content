@@ -73,3 +73,25 @@ def test_carousel_without_slideshow_still_posts_photos(tmp_path):
     a.urls = {p.name: f"https://h/{p.name}" for p in a.slides}
     body, _ = zernio.tiktok_body(SPEC, a, "acc")
     assert body["platforms"][0]["platformSpecificData"]["mediaType"] == "photo"
+
+
+def test_slideshow_uses_its_own_idempotency_key(tmp_path, monkeypatch):
+    slides(tmp_path)
+    (tmp_path / "slideshow.mp4").write_bytes(b"x")
+    a = Assets.from_dir(SPEC, tmp_path)
+    a.urls = {p.name: f"https://h/{p.name}" for p in a.public_files()}
+    seen = {}
+
+    class Z:
+        def __init__(self, http):
+            pass
+
+        def account_id(self, *a):
+            return "acc"
+
+        def create_and_wait(self, body, platform, idem):
+            seen["idem"] = idem
+            return {"id": "1"}
+    monkeypatch.setattr(zernio, "Zernio", Z)
+    zernio.publish_tiktok(None, SPEC, a)
+    assert seen["idem"] == "pryce-x-carousel-tiktok-1-video"

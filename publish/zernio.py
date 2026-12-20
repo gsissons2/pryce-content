@@ -296,7 +296,11 @@ def youtube_body(spec: dict, assets, account_id: str) -> tuple[dict, list[str]]:
 def publish_tiktok(http: Http, spec: dict, assets) -> dict:
     z = Zernio(http)
     body, warnings = tiktok_body(spec, assets, z.account_id("tiktok", accounts.account_of(spec)))
-    result = z.create_and_wait(body, "tiktok", idempotency_key(spec, "tiktok"))
+    idem = idempotency_key(spec, "tiktok")
+    if assets.kind == "carousel" and getattr(assets, "slideshow", None) is not None:
+        # A new key for the video, or Zernio hands back the failed photo post made under the old one.
+        idem += "-video"
+    result = z.create_and_wait(body, "tiktok", idem)
     result["warnings"] = warnings
     return result
 
