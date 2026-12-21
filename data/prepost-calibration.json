@@ -1,0 +1,309 @@
+[
+ {
+  "id": "2026-12-14-pennycress-house-story",
+  "platform": "tiktok",
+  "at": "2026-12-21",
+  "rel": 0.0,
+  "score": 88,
+  "rules": [
+   "hook.no_number",
+   "hook.website_not_said",
+   "idea.screen_line",
+   "idea.spoken_line"
+  ],
+  "base": {
+   "hook.website_not_said": 4,
+   "hook.no_number": 4,
+   "idea.screen_line": 3,
+   "idea.spoken_line": 3
+  }
+ },
+ {
+  "id": "2026-12-14-pennycress-house-story",
+  "platform": "youtube",
+  "at": "2026-12-21",
+  "rel": 1.077,
+  "score": 88,
+  "rules": [
+   "hook.no_number",
+   "hook.website_not_said",
+   "idea.screen_line",
+   "idea.spoken_line"
+  ],
+  "base": {
+   "hook.website_not_said": 4,
+   "hook.no_number": 4,
+   "idea.screen_line": 3,
+   "idea.spoken_line": 3
+  }
+ },
+ {
+  "id": "2026-12-18-kelpwater-caravan-park-story",
+  "platform": "tiktok",
+  "at": "2026-12-21",
+  "rel": 0.0,
+  "score": 88,
+  "rules": [
+   "cta.caption_cut",
+   "cta.no_ask",
+   "hook.no_number"
+  ],
+  "base": {
+   "hook.no_number": 4,
+   "cta.no_ask": 5,
+   "cta.caption_cut": 3
+  }
+ },
+ {
+  "id": "2026-12-18-kelpwater-caravan-park-story",
+  "platform": "youtube",
+  "at": "2026-12-21",
+  "rel": 1.0,
+  "score": 88,
+  "rules": [
+   "cta.caption_cut",
+   "cta.no_ask",
+   "hook.no_number"
+  ],
+  "base": {
+   "hook.no_number": 4,
+   "cta.no_ask": 5,
+   "cta.caption_cut": 3
+  }
+ },
+ {
+  "id": "2026-12-18-thistlewick-homestead",
+  "platform": "tiktok",
+  "at": "2026-12-21",
+  "rel": 0.0,
+  "score": 86,
+  "rules": [
+   "carousel.slide_words",
+   "cover.hook_long",
+   "cover.no_number"
+  ],
+  "base": {
+   "cover.no_number": 4,
+   "cover.hook_long": 10,
+   "carousel.slide_words": 2
+  }
+ },
+ {
+  "id": "2026-12-19-brindlow-bathrooms-story",
+  "platform": "tiktok",
+  "at": "2026-12-21",
+  "rel": 0.0,
+  "score": 84,
+  "rules": [
+   "cta.no_ask",
+   "hook.no_number",
+   "hook.no_reader",
+   "idea.screen_line"
+  ],
+  "base": {
+   "hook.no_number": 4,
+   "hook.no_reader": 4,
+   "idea.screen_line": 3,
+   "cta.no_ask": 5
+  }
+ },
+ {
+  "id": "2026-12-19-brindlow-bathrooms-story",
+  "platform": "youtube",
+  "at": "2026-12-21",
+  "rel": 2.154,
+  "score": 84,
+  "rules": [
+   "cta.no_ask",
+   "hook.no_number",
+   "hook.no_reader",
+   "idea.screen_line"
+  ],
+  "base": {
+   "hook.no_number": 4,
+   "hook.no_reader": 4,
+   "idea.screen_line": 3,
+   "cta.no_ask": 5
+  }
+ },
+ {
+  "id": "2026-12-19-victoria-poor-public",
+  "platform": "facebook",
+  "at": "2026-12-21",
+  "rel": 0.0,
+  "score": 86,
+  "rules": [
+   "cover.hook_long",
+   "cover.no_reader"
+  ],
+  "base": {
+   "cover.no_reader": 4,
+   "cover.hook_long": 10
+  }
+ },
+ {
+  "id": "2026-12-19-victoria-poor-public",
+  "platform": "instagram",
+  "at": "2026-12-21",
+  "rel": 0.714,
+  "score": 86,
+  "rules": [
+   "cover.hook_long",
+   "cover.no_reader"
+  ],
+  "base": {
+   "cover.no_reader": 4,
+   "cover.hook_long": 10
+  }
+ },
+ {
+  "id": "2026-12-19-victoria-poor",
+  "platform": "facebook",
+  "at": "2026-12-21",
+  "rel": 0.0,
+  "score": 86,
+  "rules": [
+   "cover.hook_long",
+   "cover.no_reader"
+  ],
+  "base": {
+   "cover.no_reader": 4,
+   "cover.hook_long": 10
+  }
+ },
+ {
+  "id": "2026-12-19-victoria-poor",
+  "platform": "instagram",
+  "at": "2026-12-21",
+  "rel": 0.0,
+  "score": 86,
+  "rules": [
+   "cover.hook_long",
+   "cover.no_reader"
+  ],
+  "base": {
+   "cover.no_reader": 4,
+   "cover.hook_long": 10
+  }
+ },
+ {
+  "id": "2026-12-20-bnb-five-taps-walk",
+  "platform": "youtube",
+  "at": "2026-12-21",
+  "rel": 0.173,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-20-bnb-five-taps-walk",
+  "platform": "facebook",
+  "at": "2026-12-21",
+  "rel": 0.0,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-20-bnb-five-taps-walk",
+  "platform": "instagram",
+  "at": "2026-12-21",
+  "rel": 1.286,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-20-bnb-five-taps-walk",
+  "platform": "tiktok",
+  "at": "2026-12-21",
+  "rel": 8.99,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-20-motel-24-a-night",
+  "platform": "facebook",
+  "at": "2026-12-21",
+  "rel": 0.0,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-20-motel-24-a-night",
+  "platform": "instagram",
+  "at": "2026-12-21",
+  "rel": 1.0,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-20-tanglefern-cottages",
+  "platform": "facebook",
+  "at": "2026-12-21",
+  "rel": 0.0,
+  "score": 99,
+  "rules": [
+   "cover.no_number"
+  ],
+  "base": {
+   "cover.no_number": 4
+  }
+ },
+ {
+  "id": "2026-12-20-tanglefern-cottages",
+  "platform": "instagram",
+  "at": "2026-12-21",
+  "rel": 43.714,
+  "score": 99,
+  "rules": [
+   "cover.no_number"
+  ],
+  "base": {
+   "cover.no_number": 4
+  }
+ },
+ {
+  "id": "2026-12-20-tanglefern-cottages",
+  "platform": "tiktok",
+  "at": "2026-12-21",
+  "rel": 6.88,
+  "score": 99,
+  "rules": [
+   "cover.no_number"
+  ],
+  "base": {
+   "cover.no_number": 4
+  }
+ },
+ {
+  "id": "2026-12-21-tof-one-main-button",
+  "platform": "youtube",
+  "at": "2026-12-21",
+  "rel": 0.029,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-21-tof-one-main-button",
+  "platform": "facebook",
+  "at": "2026-12-21",
+  "rel": 0.0,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-21-tof-one-main-button",
+  "platform": "instagram",
+  "at": "2026-12-21",
+  "rel": 0.714,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ }
+]
