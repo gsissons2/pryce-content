@@ -63,7 +63,7 @@ def whoami(http: Http) -> list[str]:
         org = linkedin.org_urn()
         try:
             r = http.request("GET", f"{linkedin.API}/organizationAcls",
-                             headers={"Authorization": f"Bearer {os.environ['LINKEDIN_ACCESS_TOKEN']}",
+                             headers={"Authorization": f"Bearer {os.environ['LINKEDIN_ACCESS_TOKEN'].strip()}",
                                       "LinkedIn-Version": linkedin.LINKEDIN_VERSION,
                                       "X-Restli-Protocol-Version": "2.0.0"},
                              params={"q": "roleAssignee", "state": "APPROVED"})
@@ -74,7 +74,9 @@ def whoami(http: Http) -> list[str]:
             if org not in orgs:
                 problems.append(f"LinkedIn page key does not manage the Pryce Digital page ({org}).")
         except PublishError as e:
-            problems.append(f"LinkedIn page key check failed: {e}")
+            raw = os.environ["LINKEDIN_ACCESS_TOKEN"]
+            problems.append(f"LinkedIn page key check failed: {e} (key is {len(raw.strip())} characters"
+                            f"{', with spaces or line breaks around it' if raw != raw.strip() else ''})")
     if os.environ.get("ZERNIO_API_KEY"):
         key = os.environ["ZERNIO_API_KEY"]
         try:
