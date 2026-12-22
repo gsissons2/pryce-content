@@ -1,0 +1,939 @@
+{
+ "_about": "Idea bank (engine/ideas.py, WRITER.md 'Idea bank'). Each idea is one post-worthy question, tagged top, middle or bottom of funnel and a pillar. The writer picks ideas at the funnel mix in config/funnel.json, links each spec with \"idea\": \"<id>\", and the board shows them. Breakouts from the swipe file land here as status 'breakout' until a Pryce angle is written.",
+ "pillars": {
+  "glow-up": "Glow-ups: the same business, before and after",
+  "judge": "Judge it: the viewer rates, guesses or picks",
+  "eyes": "Through the customer's eyes: what people really do on a website",
+  "tonight": "Fix it tonight: one quick win anyone can do",
+  "myths": "Myths and hot takes about websites, Google and AI",
+  "build": "Behind the build: how websites and our posts get made",
+  "money": "Money and leaks: what a weak website costs (middle)",
+  "offer": "What we build and how to start (bottom)"
+ },
+ "ideas": [
+  {
+   "id": "idea-001",
+   "title": "Same café, three decades of websites",
+   "funnel": "top",
+   "pillar": "glow-up",
+   "format": "race-video or scene-video:flash",
+   "bigQuestion": "What did a café website look like in 1999, 2012 and now, and which era is yours stuck in?",
+   "hooks": [
+    "This café's website, 1999 vs 2012 vs today.",
+    "Which decade is your website from?",
+    "We rebuilt one café's website in three eras."
+   ],
+   "why": "Nostalgia + self-diagnosis: people comment the year their site feels like.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-002",
+   "title": "60-second glow-up of a plumber's homepage",
+   "funnel": "top",
+   "pillar": "glow-up",
+   "format": "story-video",
+   "bigQuestion": "Can a homepage go from confusing to obvious in one minute?",
+   "hooks": [
+    "This plumber's homepage in 60 seconds.",
+    "Watch this website go from 'who are you?' to 'call now'.",
+    "One homepage, five changes, 60 seconds."
+   ],
+   "why": "Transformation payoff at the end; satisfying to watch.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-003",
+   "title": "Rebuilding a website from a napkin sketch",
+   "funnel": "top",
+   "pillar": "glow-up",
+   "format": "story-video",
+   "bigQuestion": "Can a scribble on a napkin become a real homepage?",
+   "hooks": [
+    "A bakery owner drew this on a napkin.",
+    "From napkin to website.",
+    "Draw your website on a napkin. Here's ours."
+   ],
+   "why": "Hand-drawn opener stands out in a feed of screens.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-004",
+   "title": "One website, three budgets",
+   "funnel": "top",
+   "pillar": "glow-up",
+   "format": "scene-video:kinetic",
+   "bigQuestion": "What changes between a cheap, a middle and a premium version of the same homepage?",
+   "hooks": [
+    "The same homepage at three budgets.",
+    "Spot the expensive one.",
+    "Cheap, fine, premium: same website."
+   ],
+   "why": "Viewers guess before the reveal (no prices shown, just tiers).",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-005",
+   "title": "Fixing the font that makes a business look cheap",
+   "funnel": "top",
+   "pillar": "glow-up",
+   "format": "scene-video:flash",
+   "bigQuestion": "Which single font change makes a homepage look more expensive?",
+   "hooks": [
+    "One font made this business look cheap.",
+    "Swap one font. Watch the price feel go up.",
+    "This is why your website looks cheap."
+   ],
+   "why": "Small change, big visible effect.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-006",
+   "title": "Before and after: colours that feel like summer",
+   "funnel": "top",
+   "pillar": "glow-up",
+   "format": "redesign-carousel",
+   "bigQuestion": "How do colours change the feeling of a holiday park homepage?",
+   "hooks": [
+    "Same holiday park. Different summer.",
+    "These colours sell a beach holiday.",
+    "Change the colours, change the holiday."
+   ],
+   "why": "Visual, saveable, seasonal.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-007",
+   "title": "Guess the business from its website (logo hidden)",
+   "funnel": "top",
+   "pillar": "judge",
+   "format": "scene-video:kinetic",
+   "bigQuestion": "Can you tell what a business does from its homepage alone?",
+   "hooks": [
+    "Guess the business. No logo, no name.",
+    "What does this business sell? 3 seconds.",
+    "If you can't guess, neither can customers."
+   ],
+   "why": "Game format: comments with guesses drive reach.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-008",
+   "title": "Which website would you call first?",
+   "funnel": "top",
+   "pillar": "judge",
+   "format": "race-video",
+   "bigQuestion": "Two tradies, two websites, who gets the call?",
+   "hooks": [
+    "Pipe burst. Which one are you calling?",
+    "Pick one in 3 seconds.",
+    "Two plumbers. One gets the job."
+   ],
+   "why": "Choice prompt: 'comment left or right'.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-009",
+   "title": "Rate this homepage out of 10",
+   "funnel": "top",
+   "pillar": "judge",
+   "format": "story-video",
+   "bigQuestion": "What score does an ordinary homepage get, line by line?",
+   "hooks": [
+    "Rating this homepage out of 10.",
+    "Is this a 3 or an 8?",
+    "I score websites for a living. This one is…"
+   ],
+   "why": "Ratings bait debate; a series format that repeats weekly.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-010",
+   "title": "Spot the 3 differences between these websites",
+   "funnel": "top",
+   "pillar": "judge",
+   "format": "race-video",
+   "bigQuestion": "Can you find what changed between two near-identical homepages?",
+   "hooks": [
+    "Can you spot 3 changes?",
+    "Two websites. Three differences. Go.",
+    "Only 1 in 3 spot the last one."
+   ],
+   "why": "Puzzle keeps viewers to the end; replays count.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-011",
+   "title": "Real or fake: is this business still open?",
+   "funnel": "top",
+   "pillar": "judge",
+   "format": "scene-video:flash",
+   "bigQuestion": "Which signs on a website make a business look closed?",
+   "hooks": [
+    "Is this business still open?",
+    "Open or closed? Guess from the website.",
+    "Customers ask this about your website."
+   ],
+   "why": "Guess + reveal.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-012",
+   "title": "Which homepage feels more expensive?",
+   "funnel": "top",
+   "pillar": "judge",
+   "format": "scene-video:kinetic",
+   "bigQuestion": "Same motel, two homepages: which one would you pay more to stay at?",
+   "hooks": [
+    "Which room costs more?",
+    "Same room. Which looks dearer?",
+    "Pick the pricier stay."
+   ],
+   "why": "Perception test; surprises when they're the same price.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-013",
+   "title": "What customers look at in the first 3 seconds",
+   "funnel": "top",
+   "pillar": "eyes",
+   "format": "scene-video:kinetic",
+   "bigQuestion": "Where do eyes land first on a homepage?",
+   "hooks": [
+    "The first 3 seconds on your website.",
+    "Your customer sees this first.",
+    "Where do eyes go first?"
+   ],
+   "why": "Heatmap-style animation: satisfying and useful.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-014",
+   "title": "Watch a customer try to book (screen recording)",
+   "funnel": "top",
+   "pillar": "eyes",
+   "format": "race-video:walk",
+   "bigQuestion": "How many taps does a real person need to book or call?",
+   "hooks": [
+    "Watch someone try to book this room.",
+    "Count the taps.",
+    "This is what customers go through."
+   ],
+   "why": "Following a person's thumb is gripping; tension of giving up.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-015",
+   "title": "Your website at 9pm vs 9am",
+   "funnel": "top",
+   "pillar": "eyes",
+   "format": "story-video",
+   "bigQuestion": "What does a customer find when they look you up after hours?",
+   "hooks": [
+    "Your business at 9pm.",
+    "The office is shut. Your website isn't.",
+    "Who answers at 9pm?"
+   ],
+   "why": "Relatable time hook.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-016",
+   "title": "What your mum sees on your website",
+   "funnel": "top",
+   "pillar": "eyes",
+   "format": "scene-video:chat",
+   "bigQuestion": "What does a non-techy person make of a typical homepage?",
+   "hooks": [
+    "I showed my mum this website.",
+    "Would your mum find your phone number?",
+    "The mum test for websites."
+   ],
+   "why": "Humour + relatable test.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-017",
+   "title": "Google your own business like a stranger",
+   "funnel": "top",
+   "pillar": "eyes",
+   "format": "scene-video:kinetic",
+   "bigQuestion": "What does a stranger find when they search your business name?",
+   "hooks": [
+    "Search your business name. Do it now.",
+    "Google yourself like a customer.",
+    "What comes up when they search you?"
+   ],
+   "why": "Do-it-now action; people actually try it.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-018",
+   "title": "Ask ChatGPT to find a business like yours",
+   "funnel": "top",
+   "pillar": "eyes",
+   "format": "scene-video:chat",
+   "bigQuestion": "Who does AI recommend when someone asks for a café or plumber near them, and why?",
+   "hooks": [
+    "I asked ChatGPT for a plumber nearby.",
+    "Does AI recommend your business?",
+    "ChatGPT picked this café. Here's why."
+   ],
+   "why": "AI topic is hot; curiosity about who gets picked.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-019",
+   "title": "The 10-second phone test",
+   "funnel": "top",
+   "pillar": "tonight",
+   "format": "scene-video:kinetic",
+   "bigQuestion": "Can someone call you within 10 seconds of opening your site?",
+   "hooks": [
+    "The 10-second phone test.",
+    "Open your website. Start a timer.",
+    "Can they call you in 10 seconds?"
+   ],
+   "why": "Challenge format; save-worthy.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-020",
+   "title": "Squint test: what stands out on your homepage",
+   "funnel": "top",
+   "pillar": "tonight",
+   "format": "scene-video:flash",
+   "bigQuestion": "What's left when you blur your eyes at your homepage?",
+   "hooks": [
+    "Squint at your website.",
+    "Blur your eyes. What's left?",
+    "The squint test designers use."
+   ],
+   "why": "Insider trick feels like a secret.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-021",
+   "title": "Read your first line out loud",
+   "funnel": "top",
+   "pillar": "tonight",
+   "format": "story-video",
+   "bigQuestion": "Does the first line on your site say what you do?",
+   "hooks": [
+    "Read your website's first line out loud.",
+    "Does your first line make sense out loud?",
+    "Say it out loud. Would a stranger get it?"
+   ],
+   "why": "Simple ritual, instantly testable.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-022",
+   "title": "3 photos every business website needs",
+   "funnel": "top",
+   "pillar": "tonight",
+   "format": "list-carousel",
+   "bigQuestion": "Which three photos make people trust a business?",
+   "hooks": [
+    "3 photos every website needs.",
+    "Take these 3 photos this week.",
+    "No photos of these? Customers notice."
+   ],
+   "why": "Practical checklist, saved and shared.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-023",
+   "title": "Write a homepage headline in 3 steps",
+   "funnel": "top",
+   "pillar": "tonight",
+   "format": "list-carousel",
+   "bigQuestion": "How do you write a first line that says what you do, where, and for who?",
+   "hooks": [
+    "Your headline in 3 steps.",
+    "Fill in the blanks: your new headline.",
+    "The headline formula."
+   ],
+   "why": "Template people screenshot.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-024",
+   "title": "The holiday hours checklist",
+   "funnel": "top",
+   "pillar": "tonight",
+   "format": "scene-video:kinetic",
+   "bigQuestion": "Where do your holiday hours need to show so nobody gets caught out?",
+   "hooks": [
+    "Closed over Christmas? Check 4 places.",
+    "Your holiday hours are wrong somewhere.",
+    "4 places to update your hours."
+   ],
+   "why": "Timely and practical.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-025",
+   "title": "Myth: you need a fancy website",
+   "funnel": "top",
+   "pillar": "myths",
+   "format": "scene-video:kinetic",
+   "bigQuestion": "Does a plain website beat a fancy one for small businesses?",
+   "hooks": [
+    "You don't need a fancy website.",
+    "Plain websites win. Here's why.",
+    "Fancy websites can backfire."
+   ],
+   "why": "Contrarian opinion triggers comments.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-026",
+   "title": "Do people still use websites, or just Instagram?",
+   "funnel": "top",
+   "pillar": "myths",
+   "format": "story-video",
+   "bigQuestion": "Where do customers check before they buy: Instagram, Google or your site?",
+   "hooks": [
+    "'Nobody uses websites any more.' Wrong.",
+    "Instagram or website: where do customers check?",
+    "Your Instagram isn't enough. Here's why."
+   ],
+   "why": "Debate hook; common belief challenged.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-027",
+   "title": "Can AI build your website?",
+   "funnel": "top",
+   "pillar": "myths",
+   "format": "race-video",
+   "bigQuestion": "What does an AI-built website get right, and what does it miss?",
+   "hooks": [
+    "I let AI build a café website.",
+    "AI website vs designed website.",
+    "Can AI replace your web designer?"
+   ],
+   "why": "Very topical; head-to-head.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-028",
+   "title": "Things that make a website look old",
+   "funnel": "top",
+   "pillar": "myths",
+   "format": "list-carousel",
+   "bigQuestion": "Which small details date a website instantly?",
+   "hooks": [
+    "7 signs your website looks old.",
+    "Your website is showing its age.",
+    "If your site has these, it's dated."
+   ],
+   "why": "List of red flags: people check their own.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-029",
+   "title": "Website red flags customers notice",
+   "funnel": "top",
+   "pillar": "myths",
+   "format": "list-carousel",
+   "bigQuestion": "What makes a customer leave a website in seconds?",
+   "hooks": [
+    "Website red flags.",
+    "These make customers leave.",
+    "Red flags on a business website."
+   ],
+   "why": "'Red flags' format trends broadly.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-030",
+   "title": "How our posts make themselves",
+   "funnel": "top",
+   "pillar": "build",
+   "format": "scene-video:kinetic",
+   "bigQuestion": "How does one idea become a week of videos without filming?",
+   "hooks": [
+    "This is how our posts make themselves.",
+    "No camera. No editor. 28 posts a week.",
+    "Our content system, start to finish."
+   ],
+   "why": "The Founder OS reel shape: show the board; process content travels.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-031",
+   "title": "How a website gets built, sped up",
+   "funnel": "top",
+   "pillar": "build",
+   "format": "race-video",
+   "bigQuestion": "What happens between a sketch and a live website?",
+   "hooks": [
+    "A website, built in 30 seconds.",
+    "From blank page to live site.",
+    "What building a website actually looks like."
+   ],
+   "why": "Timelapse satisfaction.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-032",
+   "title": "Designer reacts: the best small business website we found",
+   "funnel": "top",
+   "pillar": "build",
+   "format": "story-video",
+   "bigQuestion": "What does a great small business website do that most don't?",
+   "hooks": [
+    "The best tradie website in Australia?",
+    "This small business website is brilliant.",
+    "Steal this website's best idea."
+   ],
+   "why": "Positive reaction content; shareable to the business.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-033",
+   "title": "Why every button is the same colour",
+   "funnel": "top",
+   "pillar": "build",
+   "format": "scene-video:flash",
+   "bigQuestion": "Why do good websites keep one colour for every button?",
+   "hooks": [
+    "Why every button is the same colour.",
+    "The one-colour rule.",
+    "Designers use one colour for this."
+   ],
+   "why": "Insider design rule; aha moment.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-034",
+   "title": "What a website looks like to Google",
+   "funnel": "top",
+   "pillar": "build",
+   "format": "scene-video:kinetic",
+   "bigQuestion": "What does Google actually read on your homepage?",
+   "hooks": [
+    "This is your website to Google.",
+    "Google can't see your photos.",
+    "What Google reads on your site."
+   ],
+   "why": "Reveal of an invisible layer.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-035",
+   "title": "Website or menu board: which explains the business better?",
+   "funnel": "top",
+   "pillar": "judge",
+   "format": "race-video",
+   "bigQuestion": "Does the café's chalkboard explain more than its website?",
+   "hooks": [
+    "The chalkboard beats the website.",
+    "This café's sign says more than its site.",
+    "Your shopfront vs your website."
+   ],
+   "why": "Real-world comparison; surprising result.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-036",
+   "title": "The website that works at 2% battery",
+   "funnel": "top",
+   "pillar": "eyes",
+   "format": "scene-video:flash",
+   "bigQuestion": "What does a customer with a dying phone need to find first?",
+   "hooks": [
+    "2% battery. Find their number.",
+    "Your customer's phone is about to die.",
+    "What matters at 2% battery?"
+   ],
+   "why": "Tension and urgency, everyday situation.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-037",
+   "title": "The Book button that sends guests to Booking.com",
+   "funnel": "middle",
+   "pillar": "money",
+   "format": "scene-video:receipt",
+   "bigQuestion": "Where does your Book button actually go, and what does that cost?",
+   "hooks": [
+    "Where does your Book button go?",
+    "Tap your own Book button.",
+    "Your Book button pays Booking.com."
+   ],
+   "why": "Specific named problem for accommodation owners.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-038",
+   "title": "The quote form that loses urgent jobs",
+   "funnel": "middle",
+   "pillar": "money",
+   "format": "race-video",
+   "bigQuestion": "Why does a long quote form lose the burst-pipe customer?",
+   "hooks": [
+    "Burst pipe. 8-field form.",
+    "Urgent jobs don't fill forms.",
+    "Your form loses emergency jobs."
+   ],
+   "why": "Named problem for trades.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-039",
+   "title": "What a missed after-hours call is worth",
+   "funnel": "middle",
+   "pillar": "money",
+   "format": "scene-video:receipt",
+   "bigQuestion": "How much work rings at night and goes to voicemail?",
+   "hooks": [
+    "3 missed calls last night.",
+    "Who called after 5?",
+    "After-hours calls you never see."
+   ],
+   "why": "Concrete cost for trades.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-040",
+   "title": "Hidden room prices send guests elsewhere",
+   "funnel": "middle",
+   "pillar": "money",
+   "format": "race-video:walk",
+   "bigQuestion": "What happens when guests can't see a price?",
+   "hooks": [
+    "No price? They book elsewhere.",
+    "Where's the price?",
+    "Guests leave when prices hide."
+   ],
+   "why": "Problem-aware middle.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-041",
+   "title": "Slow website, lost job",
+   "funnel": "middle",
+   "pillar": "money",
+   "format": "race-video",
+   "bigQuestion": "What happens in the seconds a slow site takes to open?",
+   "hooks": [
+    "Your website is still loading.",
+    "They rang someone else.",
+    "Slow site, lost job."
+   ],
+   "why": "Problem-aware middle.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-042",
+   "title": "Before/after: the motel that took bookings back",
+   "funnel": "middle",
+   "pillar": "money",
+   "format": "story-video",
+   "bigQuestion": "What changed when a motel moved bookings to its own site?",
+   "hooks": [
+    "This motel took its bookings back.",
+    "From Booking.com to its own website.",
+    "Same motel. More direct bookings."
+   ],
+   "why": "Case-style middle.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-043",
+   "title": "What a Pryce website rebuild includes",
+   "funnel": "bottom",
+   "pillar": "offer",
+   "format": "redesign-carousel",
+   "bigQuestion": "What do you get, step by step, when we rebuild your site?",
+   "hooks": [
+    "What a rebuild looks like, step by step.",
+    "Here's exactly what we build.",
+    "From call to live site."
+   ],
+   "why": "Clear offer for warm viewers.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  },
+  {
+   "id": "idea-044",
+   "title": "Free website check: what we look at",
+   "funnel": "bottom",
+   "pillar": "offer",
+   "format": "scene-video:kinetic",
+   "bigQuestion": "What happens when you ask us to check your site?",
+   "hooks": [
+    "We check your website for free. Here's how.",
+    "Our free check, in 20 seconds.",
+    "Ask for a free website check."
+   ],
+   "why": "Low-friction ask.",
+   "source": {
+    "kind": "seed",
+    "note": "Seeded 22 Dec 2026 from the content-OS reel review"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-22"
+  }
+ ]
+}
