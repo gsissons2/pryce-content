@@ -134,6 +134,12 @@ def outliers(username: str, media: list[dict], since: datetime, min_ratio: float
 def load_state(cfg: dict) -> dict:
     st = json.loads(STATE.read_text()) if STATE.is_file() else {"active": {}, "candidates": [], "dropped": {}}
     st.setdefault("niche", {})
+    for a in cfg.get("block", []):  # off-topic accounts: never scanned again
+        a = a.lower().lstrip("@")
+        st["active"].pop(a, None)
+        if a in st["candidates"]:
+            st["candidates"].remove(a)
+        st["dropped"][a] = "blocked in config/swipe.json (off-topic)"
     for niche, key in (("web", "accounts"), ("broad", "broadAccounts")):
         for a in cfg.get(key, []):  # seeds from config/swipe.json join once; a dropped one stays dropped
             a = a.lower().lstrip("@")
