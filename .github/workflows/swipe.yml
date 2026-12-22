@@ -1,12 +1,22 @@
 name: Swipe file
 
-# Friday 8:07am Melbourne, before the writer runs: Reels from web design studios and website builders
-# that beat their own account's usual numbers, into a "swipe-file" issue the writer reads (publish/swipe.py). Does nothing until
-# SWIPE_TOKEN and SWIPE_IG_USER_ID are set (docs/SETUP.md).
+# Daily breakouts scan (publish/swipe.py, Graham 22 Dec 2026): about 1,000 creators in our niche and more
+# broadly related, scanned in hourly slices so the whole list is covered about once a day. Outliers go to
+# data/breakouts.json and into the idea bank (engine/ideas.py breakouts). The 7:23am Melbourne run also opens the
+# daily "swipe-file" digest issue the writer reads. Needs SWIPE_TOKEN/SWIPE_IG_USER_ID or FB_USER_TOKEN (docs/SETUP.md).
 on:
   schedule:
-    - cron: '7 21 * * 4'   # Thursday 21:07 UTC = Friday 8:07am Melbourne (summer)
+    - cron: '23 * * * *'   # every hour at :23; the 20:23 UTC run (7:23am Melbourne, summer) is the digest
   workflow_dispatch:
+    inputs:
+      digest:
+        description: 'Also open the digest issue'
+        type: boolean
+        default: false
+
+concurrency:
+  group: swipe
+  cancel-in-progress: false
 
 permissions:
   contents: write   # commits data/swipe-state.json (the self-updating account list)
@@ -15,28 +25,43 @@ permissions:
 jobs:
   swipe:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: |
-          pip install requests
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install requests
       - name: Find this week's outliers
         env:
           SWIPE_TOKEN: ${{ secrets.SWIPE_TOKEN }}
           FB_USER_TOKEN: ${{ secrets.FB_USER_TOKEN }}
           SWIPE_IG_USER_ID: ${{ secrets.SWIPE_IG_USER_ID }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python -m publish.swipe --issue
+          DIGEST: ${{ inputs.digest }}
+        run: |
+          if [ "$DIGEST" = "true" ] || [ "$(date -u +%H)" = "20" ]; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg   # pace of the top 5
+            python -m publish.swipe --issue
+            echo "BOARD=1" >> "$GITHUB_ENV"
+          else
+            python -m publish.swipe
+          fi
+          python engine/ideas.py breakouts
+      - name: Update the Content Lab board (gsissons2.github.io/pryce-content/board/, live after the next Pages deploy)
+        if: env.BOARD == '1'
+        continue-on-error: true
+        run: |
+          python -m publish.media checkout _media
+          python engine/ideas.py sync
+          python engine/board.py --out _media/board/index.html
+          python -m publish.media push _media -m "Content Lab board"
       - name: Save the account list
         run: |
-          git add data/swipe-state.json 2>/dev/null || exit 0
+          git add data/swipe-state.json data/breakouts.json data/ideas.json 2>/dev/null || exit 0
           if git diff --cached --quiet; then echo "No change."; exit 0; fi
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-            commit -q -m "Swipe file: account list update [skip ci]"
+            commit -q -m "Breakouts scan: accounts, breakouts and ideas [skip ci]"
           for i in 1 2 3; do
             if git pull -q --rebase --autostash origin main && git push -q origin HEAD:main; then echo "Pushed."; exit 0; fi
             sleep 5
