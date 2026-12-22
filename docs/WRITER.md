@@ -74,6 +74,27 @@ Graham on the first batch in the new style: "those ones are great, but they feel
 - **Mark it:** top-level `"funnel": "top"`. The pre-post check then stops asking for a comment word. Everything else still applies: five scored hooks, plain words, Australian spelling, the clarity audit.
 - Examples (never scheduled): `queue/examples/tof-list-small-business-website.json`, `queue/examples/tof-kinetic-website-looks-old.json`.
 
+## Funnel levels and the idea bank (Graham, 22 Dec 2026)
+
+Graham: "we are going to BOF which means that our ideas arent engaging enough. i think we need to start with like 80% TOF, 15% MOF, 5% BOF. need to ensure our ideas are great." And: scan about 1,000 creators in our niche and more broadly related every day, and see what has stuck out.
+
+**The mix, every account, every Monday to Sunday week: 80% top, 15% middle, 5% bottom** (`config/funnel.json`). For 28 posts that is 23 / 4 / 1. `engine/mix.py` and the PR preview warn when a week drifts more than 5 points, when a spec has no `funnel`, and when a post marked top reads like middle.
+
+| Level | Who it's for | What it is | Never |
+|---|---|---|---|
+| `top` | Anyone with a business, or curious about websites | Entertaining, surprising or useful on its own: glow-ups, guess/rate/pick games, what customers really do, tonight's quick win, myths and hot takes, how things get made | A money sum, an OTA commission angle, a cost-or-loss framing, a comment-word ask, a pitch or a free check |
+| `middle` | Owners who feel a problem | A named problem and what it costs (the Book button, the quote form, the hidden price) | A price for our work |
+| `bottom` | Warm viewers | What Pryce builds and how to start | More than 1 or 2 a week |
+
+A top post may end on "Follow Pryce Digital" or "Save this". A game post may ask for a comment that isn't a keyword ("Left or right?").
+
+**Every post starts in the idea bank** (`data/ideas.json`, `engine/ideas.py`). Each idea is one question a post answers (`bigQuestion`), with a funnel level, a pillar (glow-up, judge, eyes, tonight, myths, build, money, offer), a suggested format and three or more hook ideas.
+
+1. `python engine/ideas.py plan 28` picks unused ideas at the mix, pillars in turn. If it says the bank is short, add ideas first.
+2. Read the newest `swipe-file` digest issue and `data/breakouts.json` (Reels that beat their own account's median, from ~1,000 creators scanned daily). New ones sit in the bank as status `breakout`: for the best, write a Pryce angle (title, funnel, pillar, bigQuestion, hooks) and set status `new`. Borrow the structure, never the words, footage, music or look. Aim for at least 5 new breakout-based ideas a week, mostly top.
+3. Put `"idea": "<idea id>"` at the top of every spec. `python engine/ideas.py sync` marks ideas scheduled and then posted; the board shows them.
+4. A top idea must pass `python engine/ideas.py check` (the same words test as posts).
+
 ## Lane accounts (Graham, 20 Dec 2026)
 
 Three lane accounts run beside the main one, each for one kind of reader (`config/accounts.json`):
@@ -82,7 +103,7 @@ Three lane accounts run beside the main one, each for one kind of reader (`confi
 
 - **Unique posts only.** A lane post is never a copy of a post on the main account or on another lane: its own id, its own script. A post *moved* from the main queue keeps its old id in `"movedFrom"` and the publisher will not post it while the original is still in the main queue.
 - **Each lane speaks only to its reader.** `data.audience` names the lane's broad reader ("Motel owners", "Park and B&B owners", "Tradies"); a narrower label ("Caravan park owners", "Roofers") only when the post applies to that group alone, and otherwise the example business stays the example ("This cottage's website ..."), the screens are that kind of business, and the words are theirs (guests and rooms; customers and jobs).
-- **A range, on purpose.** Graham: "the entire point is that we have a large range, and can see what works", wide "in terms of the different levels of the funnel and nicheness". Per lane aim for about 60% `"funnel": "top"` (useful, ends on save or follow, no pitch), 30% `"middle"` (a named problem and what it costs) and 10% `"bottom"` (what Pryce builds and how to start). Vary the hook shape and the format as well.
+- **A range, on purpose.** Graham: "the entire point is that we have a large range, and can see what works", wide "in terms of the different levels of the funnel and nicheness". Per lane the mix is the same 80% `"funnel": "top"` (useful, ends on save or follow, no pitch), 15% `"middle"` (a named problem and what it costs) and 5% `"bottom"` (what Pryce builds and how to start), Graham 22 Dec 2026 (was 60/30/10). Vary the hook shape and the format as well.
 - **Middle and bottom end on the address, not a comment word.** Lanes have no comment replies yet, so the last card and the caption say `Free website check: prycedigital.com/audit`. Never "Comment AUDIT" on a lane. No prices or timelines (Words).
 - **Mark the experiment** so the results can be read back: `"experiment": {"breadth": "niche", "topic": "<slug>", "hookShape": "question"}`. Hook shapes: `question`, `list`, `test-yourself`, `before/after`, `which-would-you-pick`, `how-it-is-made`, `number`.
 - **Timing:** two posts a day per lane, 12:00 and 18:00 Melbourne. Videos go to `facebook` and `youtube`; every third post is a carousel on `facebook` only. Add `instagram` and `tiktok` slots only once that lane has those accounts.
@@ -93,7 +114,7 @@ Three lane accounts run beside the main one, each for one kind of reader (`confi
 
 1. Clone `gsissons2/pryce-content`, create branch `week/<YYYY-MM-DD>` (the Monday the batch starts).
 2. Read `docs/SPEC.md`, `docs/FORMATS.md`, `docs/BLOCKS.md`, `data/README.md`, and the last 4 weeks of `queue/` so nothing repeats (same business type two weeks in a row, same stat angle within a month).
-3. Read the open `weekly-review` issue (results and "Remix these winners") and the open `swipe-file` issue (Reels from web design studios and website builders that beat their own average). If there's no swipe-file issue, web search for 3 recent short-form videos from web design studios or website builders that clearly beat their account's usual numbers, and use those. Weight next week's mix toward what worked, never drop a format entirely on one bad week. Also read every open `swipe-link` issue (links Graham sent, read by the link reader, docs/LINKS.md): note each one's hook structure, pace and ending from its transcript and frame sheets, borrow structure only, say in the PR body what you used, and close it once used. See "Remix and swipe" below.
+3. Plan from the idea bank (`python engine/ideas.py plan <posts>`, "Funnel levels and the idea bank" above). Read the open `weekly-review` issue (results and "Remix these winners") and the newest `swipe-file` digest issue (breakouts from ~1,000 creators, daily). If there's no swipe-file issue, web search for 3 recent short-form videos from web design studios or website builders that clearly beat their account's usual numbers, and use those. Weight next week's mix toward what worked, never drop a format entirely on one bad week. Also read every open `swipe-link` issue (links Graham sent, read by the link reader, docs/LINKS.md): note each one's hook structure, pace and ending from its transcript and frame sheets, borrow structure only, say in the PR body what you used, and close it once used. See "Remix and swipe" below.
 4. Write the specs for the week (mix below) into `queue/`.
 4a. Hooks first (`docs/HOOKS.md`, "Write five, ship the best two"). For every post write five hooks from different structures and score each out of 10 with the rubric. The best (8 or more) is the post's hook. Put all five in the spec's `hooks` list with `"picked": true` on the best and `"runnerUp": true` on the second (SPEC.md `hooks`), and in the PR body as a table per post: hook, structure, score, with the chosen one and the runner-up marked. The week's five highest-scoring runner-ups each ship as a `variantOf` edit at least 3 days after the first, with a different first picture and style family (Daily mix allows 5 variants a week); the other runner-ups stay in the table for next week.
 4b. Story loop check, new video scripts from the week of 11 January 2027 ("Story loop check (videos)" above). For each video write the big question in one sentence, walk the beats, rewrite every skip point, and put the big question in the PR body beside that post's hooks table.

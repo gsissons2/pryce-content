@@ -1,0 +1,33 @@
+{
+  "_about": "Funnel mix for every account (Graham, 22 Dec 2026): 80% top, 15% middle, 5% bottom. engine/mix.py warns per Monday to Sunday week when the scheduled posts drift from it, and when a post marked top reads like a middle or bottom post. engine/ideas.py uses the same split to plan a batch. Warnings only.",
+  "target": {
+    "top": 0.8,
+    "middle": 0.15,
+    "bottom": 0.05
+  },
+  "slack": 0.05,
+  "minPostsPerWeek": 6,
+  "notTop": [
+    {
+      "pattern": "\\$\\s?\\d",
+      "why": "a money sum",
+      "said": true
+    },
+    {
+      "pattern": "booking\\.com|airbnb|commission|\\bstayz\\b|\\bwotif\\b|\\bexpedia\\b",
+      "why": "an OTA commission angle"
+    },
+    {
+      "pattern": "comment\\s+(audit|dates|list|kit)\\b",
+      "why": "a comment-word ask"
+    },
+    {
+      "pattern": "prycedigital\\.com|free (website )?check|\\baudit\\b|\\bwe (build|make|design)\\b|\\bour (kit|service|studio)\\b",
+      "why": "a pitch or a mention of us"
+    },
+    {
+      "pattern": "costs? you|lose[sd]? (you )?(bookings|jobs|guests|customers|calls)",
+      "why": "a cost or loss framing"
+    }
+  ]
+}
