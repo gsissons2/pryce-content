@@ -106,5 +106,17 @@
    "sub": "Hold your own website at arm’s length tonight."
   }
  },
- "published": {}
+ "published": {
+  "facebook": {
+   "id": "1210720678180700",
+   "url": "https://www.facebook.com/reel/1210720678180700/",
+   "at": "2026-12-22T09:36:05Z"
+  },
+  "instagram": {
+   "id": "18005459985030600",
+   "url": "https://www.instagram.com/reel/DhPvtQIoY6Y/",
+   "at": "2026-12-22T09:36:43Z",
+   "trial": "refused"
+  }
+ }
 }
