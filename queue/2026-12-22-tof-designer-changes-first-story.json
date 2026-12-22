@@ -131,5 +131,23 @@
    "pill": "paper"
   }
  },
- "published": {}
+ "published": {
+  "youtube": {
+   "id": "6b298b6d9c20ca22e2ebd060",
+   "url": "https://www.youtube.com/watch?v=aBcg4scK-ro",
+   "at": "2026-12-21T20:26:24Z",
+   "platform_id": "aBcg4scK-ro"
+  },
+  "facebook": {
+   "id": "1125451903881353",
+   "url": "https://www.facebook.com/reel/1125451903881353/",
+   "at": "2026-12-21T20:34:04Z"
+  },
+  "instagram": {
+   "id": "18101396036126608",
+   "url": "https://www.instagram.com/reel/DhOWNm3IjNX/",
+   "at": "2026-12-21T20:34:46Z",
+   "trial": "refused"
+  }
+ }
 }

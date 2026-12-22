@@ -171,7 +171,13 @@
   },
   "beforeLabel": "The usual website"
  },
- "published": {},
+ "published": {
+  "facebook": {
+   "id": "1603177226203868_122097923655595839",
+   "url": "https://www.facebook.com/122097923673595839/posts/122097923655595839",
+   "at": "2026-12-22T01:14:07Z"
+  }
+ },
  "sources": [
   "The sum: 3 nights at $165 is $495; about 15% of $495 is $74, leaving about $421 (a typical rate, not a claim about a real motel). Commission rate: Booking.com says its standard commission is ‘at the global average of around 15 per cent’ (ABC News, 30 May 2026). Card fees apply to direct bookings and are not included."
  ]

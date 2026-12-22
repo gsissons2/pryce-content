@@ -32,32 +32,76 @@
     "tiktok": 0,
     "youtube": 2
    }
+  },
+  {
+   "date": "2026-12-22",
+   "total": 131,
+   "views": {
+    "instagram": 96,
+    "facebook": null,
+    "tiktok": 0,
+    "youtube": 35
+   },
+   "posts": {
+    "instagram": 8,
+    "facebook": 10,
+    "tiktok": 0,
+    "youtube": 4
+   },
+   "accounts": {
+    "main": 131,
+    "motels": 0
+   }
   }
  ],
  "posts": {
   "2026-12-20-bnb-five-taps-walk/youtube": {
-   "views": 18,
-   "read": "2026-12-21"
+   "views": 19,
+   "read": "2026-12-22"
   },
   "2026-12-20-bnb-five-taps-walk/instagram": {
    "views": 9,
-   "read": "2026-12-21"
+   "read": "2026-12-22"
   },
   "2026-12-20-motel-24-a-night/instagram": {
-   "views": 7,
-   "read": "2026-12-21"
+   "views": 9,
+   "read": "2026-12-22"
   },
   "2026-12-20-tanglefern-cottages/instagram": {
    "views": 6,
-   "read": "2026-12-21"
+   "read": "2026-12-22"
   },
   "2026-12-21-tof-one-main-button/youtube": {
-   "views": 0,
-   "read": "2026-12-21"
+   "views": 9,
+   "read": "2026-12-22"
   },
   "2026-12-21-tof-one-main-button/instagram": {
-   "views": 3,
-   "read": "2026-12-21"
+   "views": 7,
+   "read": "2026-12-22"
+  },
+  "2026-12-21-sallowmere-glamping-story/instagram": {
+   "views": 26,
+   "read": "2026-12-22"
+  },
+  "2026-12-21-sallowmere-glamping-story/youtube": {
+   "views": 2,
+   "read": "2026-12-22"
+  },
+  "2026-12-21-tof-list-12-questions/instagram": {
+   "views": 5,
+   "read": "2026-12-22"
+  },
+  "2026-12-21-tof-price-taps-walk/instagram": {
+   "views": 32,
+   "read": "2026-12-22"
+  },
+  "2026-12-22-tof-designer-changes-first-story/youtube": {
+   "views": 5,
+   "read": "2026-12-22"
+  },
+  "2026-12-22-tof-designer-changes-first-story/instagram": {
+   "views": 2,
+   "read": "2026-12-22"
   }
  }
 }

@@ -199,5 +199,22 @@
    "sub": "Open it on your phone and tick off all 12."
   }
  },
- "published": {}
+ "published": {
+  "facebook": {
+   "id": "1424105964130333_122102363469589562",
+   "url": "https://www.facebook.com/122100068655589562/posts/122102363469589562",
+   "at": "2026-12-21T08:04:56Z"
+  },
+  "instagram": {
+   "id": "18106149155452572",
+   "url": "https://www.instagram.com/p/DhNAgzKDpij/",
+   "at": "2026-12-21T08:05:42Z"
+  },
+  "tiktok": {
+   "id": "6b28e4c49c8bf3398f5a1c85",
+   "url": null,
+   "at": "2026-12-21T08:35:35Z",
+   "platform_id": "v_inbox_url~v2.7721672793423448070"
+  }
+ }
 }

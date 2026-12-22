@@ -1,0 +1,219 @@
+{
+ "slug": "2026-12-22-instagram-DfQjdC4NgJi",
+ "url": "https://www.instagram.com/reel/DfQjdC4NgJi/",
+ "sourceUrl": "https://www.instagram.com/reel/DfQjdC4NgJi/",
+ "platform": "instagram",
+ "id": "DfQjdC4NgJi",
+ "kind": "reel",
+ "provider": "yt-dlp",
+ "note": "",
+ "fetchedAt": "2026-12-22T05:33:31Z",
+ "author": "brodyautomates",
+ "authorName": "Brody Glanville",
+ "postedAt": "2026-11-03T00:17:58Z",
+ "caption": "Comment “Founder” and I’ll send you access",
+ "counts": {
+  "likes": 2769,
+  "comments": 4236,
+  "views": null,
+  "shares": null,
+  "saves": null
+ },
+ "durationSecs": 68.3,
+ "pace": {
+  "seconds": 68.3,
+  "cuts": 21,
+  "cutsInFirst3s": 1,
+  "avgShotSecs": 3.1,
+  "longestShotSecs": 10.93,
+  "cutTimes": [
+   1.96,
+   7.47,
+   9.59,
+   11.26,
+   13.85,
+   14.81,
+   16.35,
+   17.56,
+   19.44,
+   27.69,
+   29.86,
+   31.49,
+   33.45,
+   34.53,
+   35.95,
+   40.87,
+   44.96,
+   47.42,
+   58.35,
+   59.93,
+   62.77
+  ]
+ },
+ "transcript": {
+  "model": "faster-whisper small",
+  "language": "en",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 4.0,
+    "text": "This is how I edit all of my videos with AI, running in sandboxes overnight, and posting"
+   },
+   {
+    "start": 4.0,
+    "end": 5.0,
+    "text": "for me on autopilot."
+   },
+   {
+    "start": 5.0,
+    "end": 7.6,
+    "text": "What you were looking at right here is the founder OS."
+   },
+   {
+    "start": 7.6,
+    "end": 9.0,
+    "text": "You start here in the content lab."
+   },
+   {
+    "start": 9.0,
+    "end": 11.4,
+    "text": "This is where you can track every single creator in your industry."
+   },
+   {
+    "start": 11.4,
+    "end": 14.1,
+    "text": "The system is identifying what ideas are working in your niche based on the creators"
+   },
+   {
+    "start": 14.1,
+    "end": 17.8,
+    "text": "that you follow, and creating content ideas for you and scripting them for you."
+   },
+   {
+    "start": 17.8,
+    "end": 19.8,
+    "text": "After you have an idea, it's going to live in this idea bank."
+   },
+   {
+    "start": 19.8,
+    "end": 22.6,
+    "text": "We can drag this onto our calendar and any of our slots based on how many posting"
+   },
+   {
+    "start": 22.6,
+    "end": 25.5,
+    "text": "slots we have per day, and I also have it so the weeks are color coded to the"
+   },
+   {
+    "start": 25.5,
+    "end": 27.9,
+    "text": "pillar of content that I make so I can align my ideas."
+   },
+   {
+    "start": 27.9,
+    "end": 28.9,
+    "text": "Here we film the content idea."
+   },
+   {
+    "start": 28.9,
+    "end": 31.6,
+    "text": "We just link the footage here, and you can open the raw footage."
+   },
+   {
+    "start": 31.6,
+    "end": 35.2,
+    "text": "You can add in notes or revisions or how you want to edit it, and then you add this"
+   },
+   {
+    "start": 35.2,
+    "end": 36.2,
+    "text": "to the render queue."
+   },
+   {
+    "start": 36.2,
+    "end": 39.5,
+    "text": "We can keep track of our render queue here as we can see this video is being edited."
+   },
+   {
+    "start": 39.5,
+    "end": 42.2,
+    "text": "And if we look in the media tracker here and scroll through, as you can see, I have"
+   },
+   {
+    "start": 42.2,
+    "end": 45.1,
+    "text": "several videos that actually turn one video into 24."
+   },
+   {
+    "start": 45.1,
+    "end": 48.1,
+    "text": "This is typically because I filmed five hooks and three bodies, and the AI is going"
+   },
+   {
+    "start": 48.1,
+    "end": 49.7,
+    "text": "to edit all of those combinations."
+   },
+   {
+    "start": 49.7,
+    "end": 53.2,
+    "text": "And on top of that, change the captions and do other sequencing as well to get"
+   },
+   {
+    "start": 53.2,
+    "end": 56.0,
+    "text": "as many video combinations as possible from a single video."
+   },
+   {
+    "start": 56.0,
+    "end": 58.5,
+    "text": "We can see the percent completion of every single video too."
+   },
+   {
+    "start": 58.5,
+    "end": 61.3,
+    "text": "And of course, this post to all of my platforms, including trial reels to"
+   },
+   {
+    "start": 61.3,
+    "end": 64.4,
+    "text": "Instagram fully automatically, so if this is something that you would find"
+   },
+   {
+    "start": 64.4,
+    "end": 66.8,
+    "text": "useful for yourself, comment founder, and then I'll send you the waitlist"
+   },
+   {
+    "start": 66.8,
+    "end": 68.3,
+    "text": "to this platform as we are launching this soon."
+   }
+  ],
+  "note": ""
+ },
+ "sheets": [
+  {
+   "file": "first.jpg",
+   "label": "The frame at 0 s",
+   "url": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/links/2026-12-22-instagram-DfQjdC4NgJi/first.jpg?v=4a6e68cc21"
+  },
+  {
+   "file": "hook.jpg",
+   "label": "The hook: first 5 s, one frame every 0.5 s",
+   "url": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/links/2026-12-22-instagram-DfQjdC4NgJi/hook.jpg?v=e44fb78c13"
+  },
+  {
+   "file": "sheet-1.jpg",
+   "label": "Whole video, one frame every 2.5 s (sheet 1 of 2)",
+   "url": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/links/2026-12-22-instagram-DfQjdC4NgJi/sheet-1.jpg?v=450ee99bfc"
+  },
+  {
+   "file": "sheet-2.jpg",
+   "label": "Whole video, one frame every 2.5 s (sheet 2 of 2)",
+   "url": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/links/2026-12-22-instagram-DfQjdC4NgJi/sheet-2.jpg?v=e85e14d0db"
+  }
+ ],
+ "issue": 135,
+ "issueUrl": "https://github.com/gsissons2/pryce-content/issues/135"
+}
