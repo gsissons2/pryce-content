@@ -1,0 +1,68 @@
+{
+  "posts": [
+    {
+      "id": "2026-12-27-gullhaven-apartments",
+      "format": "redesign-carousel",
+      "status": "PASS",
+      "schedule": {
+        "instagram": "2027-01-11T19:00:00+11:00",
+        "tiktok": "2027-01-11T19:30:00+11:00",
+        "linkedin": "2027-01-11T12:00:00+11:00"
+      },
+      "caption": "Holiday apartment website: if guests can\u2019t book New Year\u2019s on it, they book on Booking.com.\n\nA typical homepage says ring the office, and at night it is shut. The redesign shows the dates, minimum stay and price, and books with one button.\n\nComment AUDIT for a free check of your website. I tell you what to fix first.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
+      "captions": {
+        "instagram": "Holiday apartment website: if guests can\u2019t book New Year\u2019s on it, they book on Booking.com.\n\nA typical homepage says ring the office, and at night it is shut. The redesign shows the dates, minimum stay and price, and books with one button.\n\nComment AUDIT for a free check of your website. I tell you what to fix first.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
+        "tiktok": "Holiday apartments: if guests can\u2019t book New Year\u2019s on your website, they use Booking.com. Comment AUDIT for a free check of your website. #accommodationmarketing #tourismbusiness #webdesign",
+        "linkedin": "Holiday apartment website: if guests can\u2019t book New Year\u2019s on it, they book on Booking.com.\n\nA typical homepage says ring the office, and at night it is shut. The redesign shows the dates, minimum stay and price, and books with one button.\n\nWant a free check of your website? I tell you what to fix first: prycedigital.com/audit\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing"
+      },
+      "images": [
+        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-138/2026-12-27-gullhaven-apartments/slide-01.jpg?v=50e95a1369",
+        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-138/2026-12-27-gullhaven-apartments/slide-02.jpg?v=112d669781",
+        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-138/2026-12-27-gullhaven-apartments/slide-03.jpg?v=6068d0d21e",
+        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-138/2026-12-27-gullhaven-apartments/slide-04.jpg?v=d1beb44cad",
+        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-138/2026-12-27-gullhaven-apartments/slide-05.jpg?v=81c897c808",
+        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-138/2026-12-27-gullhaven-apartments/slide-06.jpg?v=7a128d18c8"
+      ],
+      "video": "",
+      "prepost": {
+        "score": 82,
+        "hold": false,
+        "top": [
+          "The cover hook has no number or dollar figure. Put one in: a dollar loss, a count of taps, a share of sites.",
+          "Cover hook is 9 words. Keep it to 9 or fewer so it reads as a thumbnail."
+        ]
+      }
+    },
+    {
+      "id": "2026-12-27-list-motel-free-listings",
+      "format": "list-carousel",
+      "status": "PASS",
+      "schedule": {
+        "instagram": "2026-12-27T19:00:00+11:00",
+        "tiktok": "2026-12-27T19:30:00+11:00"
+      },
+      "caption": "Free places to list your motel: 10 free listings guests check before they book.\n\nEach one is free and sends guests to book with you direct, with no commission. Google, Apple Maps, Bing, Tripadvisor, tourism sites and more.\n\nComment LISTINGS for the full list of 20, sent to your DMs.\n\n#motelowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
+      "captions": {
+        "instagram": "Free places to list your motel: 10 free listings guests check before they book.\n\nEach one is free and sends guests to book with you direct, with no commission. Google, Apple Maps, Bing, Tripadvisor, tourism sites and more.\n\nComment LISTINGS for the full list of 20, sent to your DMs.\n\n#motelowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
+        "tiktok": "Motel owners: 10 free places your motel should be listed. Comment LISTINGS for all 20. #motelowner #accommodationmarketing #smallbusinessowner"
+      },
+      "images": [
+        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-138/2026-12-27-list-motel-free-listings/slide-01.jpg?v=2fc4938672",
+        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-138/2026-12-27-list-motel-free-listings/slide-02.jpg?v=c33b6d53e1",
+        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-138/2026-12-27-list-motel-free-listings/slide-03.jpg?v=63074329e5",
+        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-138/2026-12-27-list-motel-free-listings/slide-04.jpg?v=47ea40e118",
+        "https://raw.githubusercontent.com/gsissons2/pryce-content/media/previews/pr-138/2026-12-27-list-motel-free-listings/slide-05.jpg?v=0084f59633"
+      ],
+      "video": "",
+      "prepost": {
+        "score": 97,
+        "hold": false,
+        "top": [
+          "Only 0 of 3 item slides show a website. Give at least half a visual ({\"screen\", \"focus\"}).",
+          "Render warning: List: only 0 of 3 item slides show a website. Give at least half of them a visual ({\"screen\", \"focus\"})"
+        ]
+      }
+    }
+  ],
+  "mixNotes": []
+}
