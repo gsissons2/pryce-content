@@ -59,16 +59,22 @@ def whoami(http: Http) -> list[str]:
         except PublishError as e:
             problems.append(f"Facebook Page token check failed: {e}")
     if os.environ.get("LINKEDIN_ACCESS_TOKEN"):
+        # The page key (secret LINKEDIN_PAGE_TOKEN): check it can post as the Pryce Digital page.
+        org = linkedin.org_urn()
         try:
-            r = http.request("GET", "https://api.linkedin.com/v2/userinfo",
-                             headers={"Authorization": f"Bearer {os.environ['LINKEDIN_ACCESS_TOKEN']}"})
-            sub = http.check(r, "LinkedIn userinfo").json().get("sub")
-            print(f"LinkedIn: person URN is urn:li:person:{sub}")
-            want = os.environ.get("LINKEDIN_PERSON_URN", "")
-            if want and want not in (sub, f"urn:li:person:{sub}"):
-                problems.append(f"LINKEDIN_PERSON_URN does not match the token (expected urn:li:person:{sub}).")
+            r = http.request("GET", f"{linkedin.API}/organizationAcls",
+                             headers={"Authorization": f"Bearer {os.environ['LINKEDIN_ACCESS_TOKEN']}",
+                                      "LinkedIn-Version": linkedin.LINKEDIN_VERSION,
+                                      "X-Restli-Protocol-Version": "2.0.0"},
+                             params={"q": "roleAssignee", "state": "APPROVED"})
+            rows = http.check(r, "LinkedIn organizationAcls").json().get("elements") or []
+            orgs = sorted({str(x.get("organization") or x.get("organizationTarget")) for x in rows})
+            roles = sorted({str(x.get("role")) for x in rows if str(x.get("organization") or x.get("organizationTarget")) == org})
+            print(f"LinkedIn: page key manages {', '.join(orgs) or 'no pages'}; Pryce page {org} roles: {', '.join(roles) or 'none'}")
+            if org not in orgs:
+                problems.append(f"LinkedIn page key does not manage the Pryce Digital page ({org}).")
         except PublishError as e:
-            problems.append(f"LinkedIn token check failed: {e}")
+            problems.append(f"LinkedIn page key check failed: {e}")
     if os.environ.get("ZERNIO_API_KEY"):
         key = os.environ["ZERNIO_API_KEY"]
         try:
@@ -122,14 +128,14 @@ def main(argv: list[str] | None = None) -> int:
     left = linkedin.days_left()
     if left is None:
         if os.environ.get("LINKEDIN_ACCESS_TOKEN"):
-            warnings.append("LINKEDIN_TOKEN_EXPIRES is not set, so the LinkedIn reminder cannot work. "
-                            "Set it to the date 60 days after you made the token.")
+            warnings.append("The LinkedIn page key's expiry date is not set, so the reminder cannot work. "
+                            "Set token_expires in config/linkedin.json to 60 days after the key was made.")
     else:
         print(f"LinkedIn token expires {linkedin.token_expires_at()} ({left} days).")
         if left <= args.warn_days:
             warnings.append(f"LinkedIn token expires {linkedin.token_expires_at()} ({left} days). Make a new one "
-                            "with the token generator, update LINKEDIN_ACCESS_TOKEN and LINKEDIN_TOKEN_EXPIRES. "
-                            "See docs/SETUP.md, LinkedIn steps.")
+                            "with the token generator, paste it into secret LINKEDIN_PAGE_TOKEN and update token_expires "
+                            "in config/linkedin.json. See docs/SETUP.md, section D.")
 
     if os.environ.get("IG_ACCESS_TOKEN") and instagram.host_for(os.environ["IG_ACCESS_TOKEN"]) != instagram.FB_HOST:
         try:
