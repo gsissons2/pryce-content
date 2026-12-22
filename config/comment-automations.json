@@ -1,62 +1,89 @@
 {
-  "_about": "Comment keyword replies, set up in Zernio by the 'Comment replies' workflow. See docs/COMMENTS.md. One automation per platform per set. Changing text here does not edit an automation that already exists: delete it in the Zernio dashboard, then run the workflow again.",
-  "sets": [
-    {
-      "keywords": [
-        "AUDIT"
-      ],
-      "instagram": {
-        "name": "AUDIT keyword: free review DM",
-        "dmMessage": "Thanks for commenting! Here's the link to book your free homepage review. We look at your homepage on a phone and send back what to fix first, in plain English. No obligation.",
-        "buttons": [
-          {
-            "type": "url",
-            "title": "Book a free review",
-            "url": "https://prycedigital.com/book"
-          }
-        ],
-        "commentReply": "Sent you a DM 👋",
-        "dmDelaySeconds": 20
-      },
-      "tiktok": {
-        "name": "AUDIT keyword: reply",
-        "commentReply": "Thanks! Book your free homepage review from the link in our bio."
-      },
-      "youtube": {
-        "name": "AUDIT keyword: reply",
-        "commentReply": "Thanks! Book your free homepage review here: prycedigital.com/yt/book"
-      }
-    },
-    {
-      "keywords": [
-        "DATES",
-        "SPEED",
-        "DOGS",
-        "ROOF",
-        "STEPS",
-        "PIPE"
-      ],
-      "instagram": {
-        "name": "Post keywords: screen recording DM",
-        "dmMessage": "Thanks for commenting! Send me your web address and I'll record your homepage on a phone (about 2 minutes) and tell you the first thing I'd fix. Free, no obligation. Or drop it in here:",
-        "buttons": [
-          {
-            "type": "url",
-            "title": "Get my free recording",
-            "url": "https://prycedigital.com/audit"
-          }
-        ],
-        "commentReply": "Sent you a DM 👋",
-        "dmDelaySeconds": 20
-      },
-      "tiktok": {
-        "name": "Post keywords: reply",
-        "commentReply": "Thanks! Pop your web address in via the link in our bio and I'll send your free 2-minute recording."
-      },
-      "youtube": {
-        "name": "Post keywords: reply",
-        "commentReply": "Thanks! Pop your web address in at prycedigital.com/yt and I'll send your free 2-minute recording."
-      }
-    }
-  ]
+ "_about": "Comment keyword replies, set up in Zernio by the 'Comment replies' workflow. See docs/COMMENTS.md. One automation per platform per set. Changing text here does not edit an automation that already exists: delete it in the Zernio dashboard, then run the workflow again.",
+ "sets": [
+  {
+   "keywords": [
+    "LISTINGS"
+   ],
+   "_note": "Lead magnet, Graham approved 22 Dec 2026: 20 free places a motel should be listed. Source list /mnt/project-files/socials-plan/lead-magnets/motel-free-listings.md. Every item must stay free to list; re-check before reuse.",
+   "instagram": {
+    "name": "LISTINGS keyword: free listings list DM",
+    "dmMessage": "Here are 20 free places your motel should be listed. All free to list:\n1. Google Business Profile\n2. Google Hotels free booking links (ask your booking system)\n3. Apple Business Connect\n4. Bing Places\n5. Tripadvisor (claim it)\n6. trivago Business Studio\n7. ATDW (free in most states; Victoria charges a yearly fee)\n8. Your regional tourism board\n9. Your council or visitor centre website\n10. Facebook Page with a Book Now button\n11. Instagram profile with your booking link\n12. Yelp\n13. Yellow Pages\n14. TrueLocal\n15. Localsearch\n16. Hotfrog\n17. StartLocal\n18. Brownbook\n19. Foursquare\n20. OpenStreetMap\n\nEach one points guests to book with you direct, with no commission. Want to know which you're missing? Free check of your website and listings:",
+    "buttons": [
+     {
+      "type": "url",
+      "title": "Get my free check",
+      "url": "https://prycedigital.com/audit"
+     }
+    ],
+    "commentReply": "Sent you the list in a DM 👋",
+    "dmDelaySeconds": 20
+   },
+   "tiktok": {
+    "name": "LISTINGS keyword: reply",
+    "commentReply": "Thanks! The full list of 20 is in our Instagram DMs: comment LISTINGS on @madebypryce, or get a free check from the link in our bio."
+   },
+   "youtube": {
+    "name": "LISTINGS keyword: reply",
+    "commentReply": "Thanks! Comment LISTINGS on our Instagram @madebypryce and we'll DM you all 20, or get a free check at prycedigital.com/yt"
+   }
+  },
+  {
+   "keywords": [
+    "AUDIT"
+   ],
+   "instagram": {
+    "name": "AUDIT keyword: free review DM",
+    "dmMessage": "Thanks for commenting! Here's the link to book your free homepage review. We look at your homepage on a phone and send back what to fix first, in plain English. No obligation.",
+    "buttons": [
+     {
+      "type": "url",
+      "title": "Book a free review",
+      "url": "https://prycedigital.com/book"
+     }
+    ],
+    "commentReply": "Sent you a DM 👋",
+    "dmDelaySeconds": 20
+   },
+   "tiktok": {
+    "name": "AUDIT keyword: reply",
+    "commentReply": "Thanks! Book your free homepage review from the link in our bio."
+   },
+   "youtube": {
+    "name": "AUDIT keyword: reply",
+    "commentReply": "Thanks! Book your free homepage review here: prycedigital.com/yt/book"
+   }
+  },
+  {
+   "keywords": [
+    "DATES",
+    "SPEED",
+    "DOGS",
+    "ROOF",
+    "STEPS",
+    "PIPE"
+   ],
+   "instagram": {
+    "name": "Post keywords: screen recording DM",
+    "dmMessage": "Thanks for commenting! Send me your web address and I'll record your homepage on a phone (about 2 minutes) and tell you the first thing I'd fix. Free, no obligation. Or drop it in here:",
+    "buttons": [
+     {
+      "type": "url",
+      "title": "Get my free recording",
+      "url": "https://prycedigital.com/audit"
+     }
+    ],
+    "commentReply": "Sent you a DM 👋",
+    "dmDelaySeconds": 20
+   },
+   "tiktok": {
+    "name": "Post keywords: reply",
+    "commentReply": "Thanks! Pop your web address in via the link in our bio and I'll send your free 2-minute recording."
+   },
+   "youtube": {
+    "name": "Post keywords: reply",
+    "commentReply": "Thanks! Pop your web address in at prycedigital.com/yt and I'll send your free 2-minute recording."
+   }
+  }
+ ]
 }
