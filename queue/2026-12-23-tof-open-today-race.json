@@ -151,5 +151,12 @@
    "sub": "Does your website say you are open today?"
   }
  },
- "published": {}
+ "published": {
+  "youtube": {
+   "id": "6b2add008693ab36d89f5cd0",
+   "url": "https://www.youtube.com/watch?v=FTBLcPbQgeg",
+   "at": "2026-12-22T20:26:43Z",
+   "platform_id": "FTBLcPbQgeg"
+  }
+ }
 }
