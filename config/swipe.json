@@ -1,5 +1,5 @@
 {
-  "_about": "Daily breakouts scan (publish/swipe.py, .github/workflows/swipe.yml). Graham 22 Dec 2026: scan about 1,000 creators in our niche and more broadly related, every day, and see what stood out. 'accounts' = web design studios and website builders; 'broadAccounts' = small-business, marketing, AI and content creators whose videos reach business owners. These are seeds only: the live list is data/swipe-state.json and grows itself (up to maxActive) from accounts that standout Reels tag or credit, and drops accounts that can't be read twice in a row or have had no standout Reel for dropAfterRuns scans. Add a handle here to have it tried. Only hook structures and pace are copied, never words, footage, music or looks.",
+  "_about": "Daily breakouts scan (publish/swipe.py, .github/workflows/swipe.yml). Graham 22 Dec 2026: scan about 1,000 creators in our niche and more broadly related, every day, and see what stood out. 'accounts' = web design studios and website builders; 'broadAccounts' = small-business, marketing, AI and content creators whose videos reach business owners. These are seeds only: the live list is data/swipe-state.json and grows itself (up to maxActive) from accounts that standout Reels tag or credit, and drops accounts that can't be read twice in a row or have had no standout Reel for dropAfterRuns scans. Add a handle here to have it tried. Only hook structures and pace are copied, never words, footage, music or looks. 'block' = accounts never scanned (off-topic: lifestyle, music or non-English feeds); they are moved to dropped on the next run.",
   "accounts": [
     "wix",
     "wixstudio",
@@ -10,8 +10,6 @@
     "iambeccaluna",
     "thejeremymura",
     "webdesign.uiux",
-    "karolainewaysla",
-    "kevinfigman",
     "creaticdigitalagency",
     "thefutur",
     "flux.academy",
@@ -198,5 +196,9 @@
   ],
   "scanPerRun": 60,
   "rescanHours": 20,
-  "stopAtUsage": 75
+  "stopAtUsage": 75,
+  "block": [
+    "kevinfigman",
+    "karolainewaysla"
+  ]
 }
