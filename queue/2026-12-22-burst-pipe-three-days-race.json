@@ -159,5 +159,12 @@
    "sub": "Comment AUDIT and I’ll message you a link to ask for your free check. It tells you what to fix first, in plain English."
   }
  },
- "published": {}
+ "published": {
+  "youtube": {
+   "id": "6b29d185603e1716e395b9b1",
+   "url": "https://www.youtube.com/watch?v=uwfCdto_xu4",
+   "at": "2026-12-22T01:25:29Z",
+   "platform_id": "uwfCdto_xu4"
+  }
+ }
 }
