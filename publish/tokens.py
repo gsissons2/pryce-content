@@ -75,6 +75,13 @@ def whoami(http: Http) -> list[str]:
                 problems.append(f"LinkedIn page key does not manage the Pryce Digital page ({org}).")
         except PublishError as e:
             raw = os.environ["LINKEDIN_ACCESS_TOKEN"]
+            for url in ("https://api.linkedin.com/v2/organizationAcls?q=roleAssignee",
+                        f"https://api.linkedin.com/rest/organizations/{org.rsplit(':', 1)[-1]}",
+                        "https://api.linkedin.com/v2/userinfo"):
+                probe = http.request("GET", url, headers={"Authorization": f"Bearer {raw.strip()}",
+                                                          "LinkedIn-Version": linkedin.LINKEDIN_VERSION,
+                                                          "X-Restli-Protocol-Version": "2.0.0"})
+                print(f"LinkedIn probe {url.split('?')[0]}: HTTP {probe.status_code} {probe.text[:160]}")
             problems.append(f"LinkedIn page key check failed: {e} (key is {len(raw.strip())} characters"
                             f"{', with spaces or line breaks around it' if raw != raw.strip() else ''})")
     if os.environ.get("ZERNIO_API_KEY"):

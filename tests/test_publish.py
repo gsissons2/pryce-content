@@ -338,7 +338,8 @@ class TestLinkedIn(Base):
         with mock.patch.dict(os.environ, {"LINKEDIN_TOKEN_EXPIRES": "2026-12-01"}):
             self.assertEqual(linkedin.token_expires_at(), date(2026, 12, 1))
             self.assertEqual(linkedin.days_left(date(2026, 11, 25)), 6)
-        with mock.patch.dict(os.environ, {"LINKEDIN_TOKEN_EXPIRES": ""}):
+        with mock.patch.dict(os.environ, {"LINKEDIN_TOKEN_EXPIRES": ""}), \
+                mock.patch.object(linkedin, "config", lambda: {}):
             self.assertIsNone(linkedin.days_left())
 
 
