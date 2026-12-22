@@ -1,0 +1,90 @@
+{
+ "slug": "2026-12-22-instagram-Dful5VOBx21",
+ "url": "https://www.instagram.com/reel/Dful5VOBx21/",
+ "sourceUrl": "https://www.instagram.com/reel/Dful5VOBx21/",
+ "platform": "instagram",
+ "id": "Dful5VOBx21",
+ "kind": "reel",
+ "provider": "yt-dlp",
+ "note": "",
+ "fetchedAt": "2026-12-22T05:33:40Z",
+ "author": "davi.d_roberts",
+ "authorName": "David Roberts",
+ "postedAt": "2026-11-14T16:04:38Z",
+ "caption": "Comment “BACKLINKS” and I’ll send you all 50 free backlink sites 👇\n\nHere are 50 free backlinks to help you rank on Google and in AI search:\n\n→ Software review sites like G2 and TrustRadius\n→ Startup databases like Crunchbase and Wellfound\n→ Launch sites like Product Hunt and Uneed\n\nThese are the sites Google and ChatGPT already trust and pull from when someone asks for a recommendation.\n\nOnce you have the list, give it to your AI agent and say: “Get us on all 50.”\n\nComment “BACKLINKS” and I’ll send it 📩\n\nKlint AI lets your AI agent find influencers and creators in your niche automatically.\n\n#seo #backlinks #aimarketing",
+ "counts": {
+  "likes": 1533,
+  "comments": 6736,
+  "views": null,
+  "shares": null,
+  "saves": null
+ },
+ "durationSecs": 14.8,
+ "pace": {
+  "seconds": 14.8,
+  "cuts": 2,
+  "cutsInFirst3s": 0,
+  "avgShotSecs": 4.92,
+  "longestShotSecs": 9.72,
+  "cutTimes": [
+   9.72,
+   12.1
+  ]
+ },
+ "transcript": {
+  "model": "faster-whisper small",
+  "language": "en",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 2.8,
+    "text": "50 free backlinks to get ranked on Google and AI search."
+   },
+   {
+    "start": 2.8,
+    "end": 5.1,
+    "text": "Software review sites like G2 and Trustradius."
+   },
+   {
+    "start": 5.1,
+    "end": 7.7,
+    "text": "Startup databases like CrunchBase and Wellfound."
+   },
+   {
+    "start": 7.7,
+    "end": 9.7,
+    "text": "Launch sites like Product Hunt and Unique."
+   },
+   {
+    "start": 9.7,
+    "end": 12.1,
+    "text": "Come and back links and I'll send you the full list."
+   },
+   {
+    "start": 12.1,
+    "end": 14.8,
+    "text": "Then give it to your agent and say get us an all 50."
+   }
+  ],
+  "note": ""
+ },
+ "sheets": [
+  {
+   "file": "first.jpg",
+   "label": "The frame at 0 s",
+   "url": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/links/2026-12-22-instagram-Dful5VOBx21/first.jpg?v=1ae1b1291e"
+  },
+  {
+   "file": "hook.jpg",
+   "label": "The hook: first 5 s, one frame every 0.5 s",
+   "url": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/links/2026-12-22-instagram-Dful5VOBx21/hook.jpg?v=2f8242f428"
+  },
+  {
+   "file": "sheet-1.jpg",
+   "label": "Whole video, one frame every 2.5 s (sheet 1 of 1)",
+   "url": "https://raw.githubusercontent.com/gsissons2/pryce-content/media/links/2026-12-22-instagram-Dful5VOBx21/sheet-1.jpg?v=21ceb2a97c"
+  }
+ ],
+ "issue": 134,
+ "issueUrl": "https://github.com/gsissons2/pryce-content/issues/134"
+}

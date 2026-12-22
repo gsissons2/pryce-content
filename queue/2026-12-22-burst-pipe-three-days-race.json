@@ -159,5 +159,29 @@
    "sub": "Comment AUDIT and I’ll message you a link to ask for your free check. It tells you what to fix first, in plain English."
   }
  },
- "published": {}
+ "published": {
+  "youtube": {
+   "id": "6b29d185603e1716e395b9b1",
+   "url": "https://www.youtube.com/watch?v=uwfCdto_xu4",
+   "at": "2026-12-22T01:25:29Z",
+   "platform_id": "uwfCdto_xu4"
+  },
+  "facebook": {
+   "id": "1576288004338910",
+   "url": "https://www.facebook.com/reel/1576288004338910/",
+   "at": "2026-12-22T01:33:07Z"
+  },
+  "instagram": {
+   "id": "18146104330543460",
+   "url": "https://www.instagram.com/reel/DhO4bw4Bwht/",
+   "at": "2026-12-22T01:33:46Z",
+   "trial": "refused"
+  },
+  "tiktok": {
+   "id": "6b29d7f607fd911a7c9368a6",
+   "url": null,
+   "at": "2026-12-22T01:53:28Z",
+   "platform_id": "v_inbox_url~v2.7721940027609221121"
+  }
+ }
 }
