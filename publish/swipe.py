@@ -1,4 +1,13 @@
-"""Weekly swipe file: Reels from other website builders and web design studios that beat their own usual numbers.
+"""Daily breakouts scan (the swipe file): Reels from creators in our niche, and in the wider small-business
+world, that beat their own usual numbers.
+
+Graham, 22 Dec 2026: "a bank of like 1k creators in our niche, or even more broadly related, that we scan
+for new videos each day, see what has stuck out." So the list holds up to `maxActive` accounts in two
+niches ("web": web design studios and website builders; "broad": small-business, marketing and content
+creators whose videos reach business owners). The workflow runs hourly; each run scans the accounts not
+scanned for `rescanHours`, `scanPerRun` at a time, and stops early when Meta's usage header passes
+`stopAtUsage` percent, so the whole list is covered about once a day. Every outlier is kept in
+data/breakouts.json (engine/ideas.py turns new ones into ideas), and the morning run opens the digest issue.
 
 Our niche is web design and website builders (Graham, 18 Dec 2026): accounts like ours that sell
 websites. The audience we write for stays accommodation and trades owners; the swipe file is about
@@ -14,8 +23,8 @@ token the publisher uses. It needs SWIPE_TOKEN (a Facebook Login user or Page to
 instagram_basic and pages_show_list) and SWIPE_IG_USER_ID (the Instagram account id seen through
 that Page). Until both exist the run says so and does nothing else.
 
-    python -m publish.swipe              # prints the report
-    python -m publish.swipe --issue      # also opens the "swipe-file" issue (in Actions)
+    python -m publish.swipe              # scans the accounts that are due, prints the report
+    python -m publish.swipe --issue      # also opens the daily "swipe-file" digest issue (in Actions)
 """
 from __future__ import annotations
 
@@ -38,12 +47,15 @@ HOST = "https://graph.facebook.com"
 LABEL = "swipe-file"
 MEDIA_FIELDS = "caption,like_count,comments_count,view_count,media_product_type,media_url,permalink,timestamp"
 STATE = ROOT / "data" / "swipe-state.json"
+BREAKOUTS = ROOT / "data" / "breakouts.json"
+KEEP_DAYS = 60
 MENTION = __import__("re").compile(r"(?<![\w@])@([A-Za-z0-9_.]{3,30})")
 
 
 def load_config() -> dict:
-    cfg = {"accounts": [], "perAccount": 25, "days": 45, "minOutlier": 2.0, "top": 15,
-           "maxActive": 30, "tryPerRun": 5, "dropAfterRuns": 6, "dropAfterErrors": 2}
+    cfg = {"accounts": [], "broadAccounts": [], "perAccount": 25, "days": 45, "minOutlier": 2.0, "top": 15,
+           "maxActive": 30, "tryPerRun": 5, "dropAfterRuns": 6, "dropAfterErrors": 2,
+           "scanPerRun": 1000, "rescanHours": 0, "stopAtUsage": 75}
     cfg.update(json.loads(CONFIG.read_text()))
     return cfg
 
@@ -57,8 +69,35 @@ def discover(http: Http, ig_id: str, token: str, username: str, n: int, version:
             msg = r.json().get("error", {}).get("message", "")
         except ValueError:
             msg = ""
-        return {"error": f"HTTP {r.status_code} {msg[:120]}"}
-    return r.json().get("business_discovery") or {}
+        return {"error": f"HTTP {r.status_code} {msg[:120]}", "usage": usage_of(getattr(r, "headers", {}) or {})}
+    bd = r.json().get("business_discovery") or {}
+    bd["usage"] = usage_of(getattr(r, "headers", {}) or {})
+    return bd
+
+
+def usage_of(headers) -> int:
+    """The highest percentage in Meta's rate-limit headers (x-app-usage, x-business-use-case-usage), 0 if none."""
+    top = 0
+    for name in ("x-app-usage", "x-business-use-case-usage", "x-ad-account-usage"):
+        raw = headers.get(name) if hasattr(headers, "get") else None
+        if not raw:
+            continue
+        try:
+            val = json.loads(raw)
+        except ValueError:
+            continue
+        stack = [val]
+        while stack:
+            v = stack.pop()
+            if isinstance(v, dict):
+                for k, x in v.items():
+                    if isinstance(x, (int, float)) and k in ("call_count", "total_cputime", "total_time"):
+                        top = max(top, int(x))
+                    elif isinstance(x, (dict, list)):
+                        stack.append(x)
+            elif isinstance(v, list):
+                stack.extend(v)
+    return top
 
 
 def reach_of(m: dict) -> int:
@@ -94,11 +133,46 @@ def outliers(username: str, media: list[dict], since: datetime, min_ratio: float
 # The account list improves itself -------------------------------------------
 def load_state(cfg: dict) -> dict:
     st = json.loads(STATE.read_text()) if STATE.is_file() else {"active": {}, "candidates": [], "dropped": {}}
-    for a in cfg["accounts"]:  # seeds from config/swipe.json join once; a dropped one stays dropped
-        a = a.lower()
-        if a not in st["active"] and a not in st["dropped"] and a not in st["candidates"]:
-            st["candidates"].append(a)
+    st.setdefault("niche", {})
+    for niche, key in (("web", "accounts"), ("broad", "broadAccounts")):
+        for a in cfg.get(key, []):  # seeds from config/swipe.json join once; a dropped one stays dropped
+            a = a.lower().lstrip("@")
+            st["niche"].setdefault(a, niche)
+            if a not in st["active"] and a not in st["dropped"] and a not in st["candidates"]:
+                st["candidates"].append(a)
     return st
+
+
+def due(st: dict, cfg: dict, now: datetime) -> list[str]:
+    """Accounts to scan this run: active ones not scanned for rescanHours (oldest first), then new candidates."""
+    cutoff = (now - timedelta(hours=cfg["rescanHours"])).isoformat()
+    stale = sorted((a for a, v in st["active"].items() if (v.get("lastScan") or "") <= cutoff),
+                   key=lambda a: st["active"][a].get("lastScan") or "")
+    room = max(0, cfg["maxActive"] - len(st["active"]))
+    return stale[: cfg["scanPerRun"]] + st["candidates"][: min(cfg["tryPerRun"], room or cfg["tryPerRun"])]
+
+
+def keep_breakouts(rows: list[dict], now: datetime, path: Path = BREAKOUTS) -> list[dict]:
+    """Merge this run's outliers into data/breakouts.json (one row per post, newest numbers win, 60 days kept).
+    Returns the rows seen for the first time."""
+    old = json.loads(path.read_text()).get("rows", []) if path.is_file() else []
+    by_url = {r["url"]: r for r in old if r.get("url")}
+    fresh = []
+    stamp = now.strftime("%Y-%m-%dT%H:%MZ")
+    for r in rows:
+        if not r.get("url"):
+            continue
+        keep = dict(r)  # media is a short-lived video address, kept so the morning digest can measure pace
+        if r["url"] in by_url:
+            keep["firstSeen"] = by_url[r["url"]].get("firstSeen", stamp)
+        else:
+            keep["firstSeen"] = stamp
+            fresh.append(keep)
+        by_url[r["url"]] = keep
+    cutoff = (now - timedelta(days=KEEP_DAYS)).strftime("%Y-%m-%d")
+    rows_out = sorted((r for r in by_url.values() if (r.get("at") or "9") >= cutoff), key=lambda r: (r.get("firstSeen", ""), -r.get("ratio", 0)), reverse=True)
+    path.write_text(json.dumps({"_about": "Outlier Reels found by publish/swipe.py (x = views over the account's own median). engine/ideas.py turns new ones into ideas. Internal analysis only: borrow structure, never words, footage, music or looks.", "rows": rows_out}, indent=1, ensure_ascii=False) + "\n")
+    return fresh
 
 
 def update_state(st: dict, cfg: dict, results: dict[str, dict], today: str) -> list[str]:
@@ -114,7 +188,8 @@ def update_state(st: dict, cfg: dict, results: dict[str, dict], today: str) -> l
             if len(st["active"]) >= cfg["maxActive"]:
                 st["candidates"].append(acct)
                 continue
-            st["active"][acct] = {"added": today, "runs": 0, "outliers": 0, "lastOutlier": None, "errors": 0}
+            st["active"][acct] = {"added": today, "runs": 0, "outliers": 0, "lastOutlier": None, "errors": 0,
+                                  "niche": st.get("niche", {}).get(acct, "web")}
             notes.append(f"Added @{acct}.")
         a = st["active"].get(acct)
         if a is None:
@@ -127,6 +202,7 @@ def update_state(st: dict, cfg: dict, results: dict[str, dict], today: str) -> l
                 notes.append(f"Dropped @{acct}: couldn't be read {a['errors']} runs in a row.")
             continue
         a["errors"], a["runs"] = 0, a["runs"] + 1
+        a["lastScan"] = r.get("scannedAt") or today
         if r.get("outliers"):
             a["outliers"] += r["outliers"]
             a["lastOutlier"], a["dry"] = today, 0
@@ -140,6 +216,7 @@ def update_state(st: dict, cfg: dict, results: dict[str, dict], today: str) -> l
             m = m.lower().rstrip(".")
             if m not in st["active"] and m not in st["dropped"] and m not in st["candidates"]:
                 st["candidates"].append(m)
+                st.setdefault("niche", {}).setdefault(m, a.get("niche", "web"))
                 notes.append(f"Will try @{m} next run (mentioned in a standout Reel by @{acct}).")
     return notes
 
@@ -170,14 +247,14 @@ def watch(rows: list[dict], n: int = 5) -> None:
 
 
 def report(rows: list[dict], problems: list[str], days: int, changes: list[str] | None = None) -> str:
-    out = [f"Reels from web design studios and website builders, last {days} days, that beat their own "
-           "account's median by 2x or more (Instagram Business Discovery, public numbers; pace measured "
-           "from the video itself).", ""]
+    out = [f"New breakouts since yesterday: Reels from the last {days} days that beat their own account's median "
+           "(web = web design studios and website builders; broad = small-business, marketing and content creators). "
+           "Instagram Business Discovery, public numbers; pace measured from the video itself.", ""]
     if rows:
-        out += ["| x median | account | views | comments | hook (first caption line) | pace | link |", "|---|---|---|---|---|---|---|"]
+        out += ["| x median | niche | account | views | comments | hook (first caption line) | pace | link |", "|---|---|---|---|---|---|---|---|"]
         for r in rows:
             hook = r["hook"].replace("|", "/")
-            out.append(f"| {r['ratio']} | @{r['account']} | {r['views'] or ''} | {r['comments'] or ''} | {hook} | "
+            out.append(f"| {r['ratio']} | {r.get('niche', '')} | @{r['account']} | {r['views'] or ''} | {r['comments'] or ''} | {hook} | "
                        f"{r.get('pace', '')} | [open]({r['url']}) |")
     else:
         out.append("No clear outliers this time.")
@@ -186,7 +263,9 @@ def report(rows: list[dict], problems: list[str], days: int, changes: list[str] 
         out += [f"- {p}" for p in problems]
     if changes:
         out += ["", "**The account list, learning** (data/swipe-state.json):", ""] + [f"- {c}" for c in changes]
-    out += ["", "Writer: watch the top 5. For each, write down the hook's structure (a number, a time, a quote, "
+    out += ["", "These are also in data/breakouts.json and, as status \"breakout\", in the idea bank (data/ideas.json). "
+            "Writer: give the best ones a Pryce angle there (WRITER.md \"Idea bank\"), mostly top of funnel.",
+            "", "Writer: watch the top 5. For each, write down the hook's structure (a number, a time, a quote, "
             "an opinion, a question), how fast it gets to the point and how it ends. Use 2 of those structures "
             "in next batch's hooks, made for accommodation and trades owners, and name them in the PR body. Copy structure only: never their words, "
             "footage, music or look. Then close this issue."]
@@ -219,28 +298,51 @@ def main(argv: list[str]) -> int:
         return 0
     version = os.environ.get("FB_API_VERSION") or "v24.0"
     http = Http()
-    since = datetime.now(timezone.utc) - timedelta(days=cfg["days"])
+    now = datetime.now(timezone.utc)
+    since = now - timedelta(days=cfg["days"])
     st = load_state(cfg)
-    rows, problems, results = [], [], {}
-    for username in list(st["active"]) + st["candidates"][: cfg["tryPerRun"]]:
+    rows, problems, results, stopped = [], [], {}, ""
+    todo = due(st, cfg, now)
+    for username in todo:
         bd = discover(http, ig_id, token, username, cfg["perAccount"], version)
         if bd.get("error"):
             problems.append(f"@{username}: {bd['error']}")
             results[username] = {"error": bd["error"]}
+            if "limit reached" in bd["error"].lower() or "rate limit" in bd["error"].lower():
+                stopped = f"Meta's rate limit answered ({bd['error'][:80]}); the rest wait for the next run."
+                results.pop(username)
+                break
             continue
         media = (bd.get("media") or {}).get("data") or []
+        niche = st["active"].get(username, {}).get("niche") or st["niche"].get(username, "web")
         found = outliers(username, media, since, cfg["minOutlier"])
+        for f in found:
+            f["niche"] = niche
         rows += found
         results[username] = {"reels": sum(1 for m in media if m.get("media_product_type") == "REELS"),
-                             "outliers": len(found), "mentions": [m for r in found for m in r["mentions"]]}
-    changes = update_state(st, cfg, results, datetime.now(timezone.utc).strftime("%Y-%m-%d"))
+                             "outliers": len(found), "mentions": [m for r in found for m in r["mentions"]],
+                             "scannedAt": now.isoformat()}
+        if bd.get("usage", 0) >= cfg["stopAtUsage"]:
+            stopped = f"Meta's usage reached {bd['usage']}%; the rest wait for the next run."
+            break
+    changes = update_state(st, cfg, results, now.strftime("%Y-%m-%d"))
     STATE.write_text(json.dumps(st, indent=1, sort_keys=True) + "\n")
+    fresh = keep_breakouts(rows, now)
+    print(f"Scanned {len(results)} of {len(todo)} due accounts ({len(st['active'])} active, {len(st['candidates'])} waiting); "
+          f"{len(rows)} outliers, {len(fresh)} new. {stopped}")
+    if args.issue:  # the morning digest: everything first seen in the last day
+        day_ago = (now - timedelta(hours=24)).strftime("%Y-%m-%dT%H:%MZ")
+        all_rows = json.loads(BREAKOUTS.read_text()).get("rows", []) if BREAKOUTS.is_file() else []
+        rows = [r for r in all_rows if r.get("firstSeen", "") >= day_ago]
+    else:
+        rows = fresh
     rows = sorted(rows, key=lambda r: -r["ratio"])[: cfg["top"]]
-    watch(rows)
-    text = report(rows, problems, cfg["days"], changes)
+    if args.issue:
+        watch(rows)
+    text = report(rows, problems[:30] + ([f"...and {len(problems) - 30} more"] if len(problems) > 30 else []), cfg["days"], changes[:40])
     print(text)
     if args.issue:
-        open_issue(text, f"Swipe file, {datetime.now(timezone.utc):%d %b %Y}")
+        open_issue(text, f"Breakouts, {datetime.now(timezone.utc):%d %b %Y}")
     return 0
 
 

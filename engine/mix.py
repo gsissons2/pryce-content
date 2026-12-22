@@ -7,6 +7,9 @@ day's and a week's videos must not all come from one template. Over a set of que
   b. the same family sits in the same slot two days running
   c. one family is used more than 5 times in a Monday to Sunday week
   d. two specs on the same platform carry the same script or hook (or the same rendered file)
+  e. a week drifts from the funnel mix in config/funnel.json (80% top, 15% middle, 5% bottom, Graham 22 Dec 2026),
+     a spec has no "funnel", or a post marked "top" reads like a middle or bottom post (a money sum, a commission
+     angle, a comment-word ask, a pitch)
 Each account is checked on its own: a lane's posts ("account": "<lane>") never count against the main account's rotation.
 Warnings only: it never fails a render or blocks a post.
 
@@ -26,6 +29,98 @@ VIDEOS = {"redesign-video", "stat-video", "story-video", "race-video", "scene-vi
 MAX_PER_WEEK = 5
 SLOTS = ((11, "morning"), (16, "lunch"), (20, "evening"), (24, "night"))  # local hour the slot ends before
 TAG = re.compile(r"\[[^\]]*\]")
+FUNNEL_CONFIG = Path(__file__).resolve().parent.parent / "config" / "funnel.json"
+LEVELS = ("top", "middle", "bottom")
+
+
+def funnel_config() -> dict:
+    try:
+        return json.loads(FUNNEL_CONFIG.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {"target": {"top": 0.8, "middle": 0.15, "bottom": 0.05}, "slack": 0.05, "minPostsPerWeek": 6, "notTop": []}
+
+
+SAID = {"vo", "text", "hook", "headline", "line", "title", "body", "items", "kicker", "value", "sub"}
+SKIP = {"phone", "voice", "screen", "photo", "photos", "image", "src", "file", "receipt", "sites", "lanes", "screens"}
+
+
+def words(spec: dict, said_only: bool = False) -> str:
+    """What a viewer reads or hears: picked hook, beats, on-screen lines, slides, captions.
+    said_only keeps the script and captions and leaves out mock-up details (a price on an invented booking screen)."""
+    parts: list[str] = []
+
+    def walk(v, key=""):
+        if isinstance(v, str):
+            if not said_only or key in SAID:
+                parts.append(v)
+        elif isinstance(v, dict):
+            for k, x in v.items():
+                if k not in SKIP:
+                    walk(x, k if k in SAID else key)
+        elif isinstance(v, list):
+            for x in v:
+                walk(x, key)
+
+    walk(spec.get("data") or {})
+    walk(spec.get("captions") or {}, "text")
+    for h in spec.get("hooks") or []:
+        if isinstance(h, dict) and h.get("picked"):
+            parts.append(str(h.get("text", "")))
+    return TAG.sub(" ", " ".join(parts))
+
+
+def not_top_reasons(spec: dict, cfg: dict | None = None) -> list[str]:
+    """Why a post marked top of funnel reads like a middle or bottom post (WRITER.md "Funnel levels")."""
+    cfg = cfg or funnel_config()
+    text, said = words(spec).lower(), words(spec, said_only=True).lower()
+    out = []
+    for rule in cfg.get("notTop", []):
+        m = re.search(rule["pattern"], said if rule.get("said") else text)
+        if m and rule["why"] not in out:
+            out.append(f'{rule["why"]} ("{m.group(0).strip()}")')
+    return out
+
+
+def funnel_problems(specs: list[dict]) -> list[tuple[str, set[str], str]]:
+    """Week-by-week funnel mix and mislabelled top posts, for one account's specs."""
+    cfg = funnel_config()
+    target, slack, least = cfg["target"], float(cfg.get("slack", 0.05)), int(cfg.get("minPostsPerWeek", 6))
+    out: list[tuple[str, set[str], str]] = []
+    weeks: dict[date, list[dict]] = {}
+    today = date.today()
+    for s in specs:
+        at = when(s)
+        if not at or at.date() < today - timedelta(days=today.weekday()):
+            continue  # weeks already gone are history, not something to fix
+        day = at.date()
+        weeks.setdefault(day - timedelta(days=day.weekday()), []).append(s)
+        level = s.get("funnel")
+        if level not in LEVELS:
+            out.append((day.isoformat(), {s["id"]}, f'{s["id"]} has no "funnel" (top, middle or bottom). Every post needs one (WRITER.md "Funnel levels").'))
+        elif level == "top":
+            why = not_top_reasons(s, cfg)
+            if why:
+                out.append((day.isoformat(), {s["id"]}, f'{s["id"]} is marked top of funnel but has {"; ".join(why)}. Make it a true top post or mark it middle.'))
+    for monday, group in sorted(weeks.items()):
+        if len(group) < least:
+            continue
+        n = len(group)
+        counts = {lv: sum(1 for s in group if s.get("funnel") == lv) for lv in LEVELS}
+        share = {lv: counts[lv] / n for lv in LEVELS}
+        off = []
+        if share["top"] < target["top"] - slack:
+            off.append(f'top is {share["top"]:.0%}, aim for {target["top"]:.0%}')
+        if share["bottom"] > target["bottom"] + slack:
+            off.append(f'bottom is {share["bottom"]:.0%}, at most {target["bottom"]:.0%}')
+        if share["middle"] > target["middle"] + slack:
+            off.append(f'middle is {share["middle"]:.0%}, about {target["middle"]:.0%}')
+        if off:
+            want = {lv: round(target[lv] * n) for lv in LEVELS}
+            want["top"] += n - sum(want.values())
+            out.append((monday.isoformat(), {s["id"] for s in group},
+                        f'Week of {monday:%-d %b}: funnel mix is {counts["top"]} top / {counts["middle"]} middle / {counts["bottom"]} bottom of {n}; '
+                        f'{", ".join(off)}. For {n} posts that is about {want["top"]} / {want["middle"]} / {want["bottom"]}.'))
+    return out
 
 
 def family(spec: dict) -> str | None:
@@ -140,6 +235,17 @@ def problems(specs: list[dict], renders: Path | None = None, only: set[str] | No
     return res
 
 
+def funnel_warnings(specs: list[dict], only: set[str] | None = None) -> list[str]:
+    """The funnel rules (e above), per account, in date order. With `only`, just the ones that involve those ids."""
+    groups: dict[str, list[dict]] = {}
+    for sp in specs:
+        groups.setdefault(str(sp.get("account") or ""), []).append(sp)
+    out = [o for key in sorted(groups) for o in funnel_problems(groups[key])]
+    if only is not None:
+        out = [o for o in out if o[1] & only]
+    return [msg for _, _, msg in sorted(out, key=lambda o: o[0])]
+
+
 def load(paths: list[str]) -> list[dict]:
     specs = []
     for p in paths:
@@ -160,9 +266,14 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--github", action="store_true", help="print as GitHub Actions warnings")
     args = ap.parse_args(argv)
     only = {i.strip() for i in args.only.split(",") if i.strip()} if args.only else None
-    found = problems(load(args.specs), Path(args.out) if args.out else None, only)
+    specs = load(args.specs)
+    found = problems(specs, Path(args.out) if args.out else None, only)
     for m in found:
         print(f"::warning title=Style mix::{m}" if args.github else f"warn: {m}")
+    funnel = funnel_warnings(specs, only)
+    for m in funnel:
+        print(f"::warning title=Funnel mix::{m}" if args.github else f"warn: {m}")
+    found = found + funnel
     if not found and not args.github:
         print("Style mix OK.")
     return 0

@@ -314,6 +314,21 @@ def mix_preview(specs: list[dict], queue_dir: Path, out: Path, summary: dict) ->
     if not notes and not any(mix.family(s) for s in specs):
         return ""
     lines = ["### Style mix", ""] + ([f"- {n}" for n in notes] or ["Video styles rotate OK: no family twice in a day or in the same slot two days running."])
+    return "\n".join(lines) + "\n\n" + funnel_preview(specs, everything, summary)
+
+
+def funnel_preview(specs: list[dict], everything: list[dict], summary: dict) -> str:
+    """Funnel mix (80/15/5, config/funnel.json) and top posts that read like middle ones. Warnings only."""
+    sys.path.insert(0, str(ROOT / "engine"))
+    import mix
+    try:
+        notes = mix.funnel_warnings(everything, {s["id"] for s in specs})
+    except Exception as e:  # never block the preview
+        return f"### Funnel mix\n\nNot checked: {e}\n\n"
+    summary["funnelNotes"] = notes
+    for n in notes:
+        print(f"::warning title=Funnel mix::{n}")
+    lines = ["### Funnel mix (aim 80% top, 15% middle, 5% bottom)", ""] + ([f"- {n}" for n in notes] or ["On the mix, and every top post reads as top of funnel."])
     return "\n".join(lines) + "\n\n"
 
 
