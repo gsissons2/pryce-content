@@ -1,14 +1,14 @@
 {
  "id": "2027-01-01-kinetic-fifteen-of-hundred",
  "format": "scene-video",
- "funnel": "middle",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
   "instagram": "2027-01-01T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Caravan park bookings: how many of last month’s came through Booking.com? Count them tonight.\n\nBooking.com keeps about 15% of each booking it sends you. That is $15 of every $100, and $165 of a 5-night, $1,100 cabin week.\n\nHow to count it:\n1. Open the Booking.com account you run your listing from, and find last month’s reservations.\n2. Count the bookings, and add up what they were worth.\n3. Take 15% of that total. That is roughly what last month cost you in commission.\n4. Now look down the guest names. Circle the ones who have stayed with you before, or who rang you first.\n5. Those circled bookings are the ones your own website could have taken.\n\nSome Booking.com bookings are worth paying for: a stranger who would never have found you. The ones that hurt are your own guests going through it, because your website shows no price or has no way to book.\n\nComment AUDIT for a free check of your website. I’ll send you a link to book it, then look at your website on a phone and tell you what to fix first.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
+  "instagram": "Caravan park bookings: how many of last month’s came through Booking.com? Count them tonight.\n\nBooking.com keeps about 15% of each booking it sends you. That is $15 of every $100, and $165 of a 5-night, $1,100 cabin week.\n\nHow to count it:\n1. Open the Booking.com account you run your listing from, and find last month’s reservations.\n2. Count the bookings, and add up what they were worth.\n3. Take 15% of that total. That is roughly what last month cost you in commission.\n4. Now look down the guest names. Circle the ones who have stayed with you before, or who rang you first.\n5. Those circled bookings are the ones your own website could have taken.\n\nSome Booking.com bookings are worth paying for: a stranger who would never have found you. The ones that hurt are your own guests going through it, because your website shows no price or has no way to book.\n\nSave this, and count last month's Booking.com bookings tonight. Follow for one website fix a day.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #tourismbusiness #smallbusinessowner"
  },
  "alt": [],
  "variantOf": "2026-12-29-receipt-holiday-week",
@@ -71,7 +71,7 @@
    },
    {
     "text": "",
-    "vo": "[warm] Comment AUDIT for a free check of your website.",
+    "vo": "[warm] Save this, and count them tonight.",
     "phone": {
      "screen": "kelpwater-after",
      "focus": "booking"
@@ -79,9 +79,10 @@
    }
   ],
   "cta": {
-   "word": "AUDIT",
-   "kicker": "Want a free check of your website?",
-   "sub": "I’ll send you a link to book it. I look at your website on a phone and tell you what to fix first."
+   "mode": "save",
+   "kicker": "Try it tonight",
+   "headline": "Save this.",
+   "sub": "Count last month's Booking.com bookings."
   },
   "audience": "Caravan park owners",
   "phone": {

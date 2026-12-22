@@ -1,14 +1,14 @@
 {
  "id": "2027-01-09-same-email-again",
  "format": "scene-video",
- "funnel": "middle",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
   "instagram": "2027-01-09T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "B&B website tip: answer the question guests email you every week on your homepage.\nIf guests keep asking ‘Can we check in late?’, your website isn’t answering it. Put the answer on your homepage tonight, and guests can book instead of emailing.\n\nComment AUDIT for a free check of your website. I’ll message you a link to book it, then open your homepage on a phone and tell you what I’d fix first, in plain English.\n\n#bnbowner #guesthouseowner #accommodationmarketing #smallbusinessowner"
+  "instagram": "B&B website tip: answer the question guests email you every week on your homepage.\nIf guests keep asking ‘Can we check in late?’, your website isn’t answering it. Put the answer on your homepage tonight, and guests can book instead of emailing.\n\nSave this. Which question do you keep answering? Put the answer on your homepage tonight. Follow for one website fix a day.\n\n#bnbowner #guesthouseowner #accommodationmarketing #smallbusinessowner"
  },
  "hooks": [
   {
@@ -87,13 +87,14 @@
    {
     "time": "9:15",
     "text": "",
-    "vo": "[warm] Comment AUDIT for a free check of your website."
+    "vo": "[warm] Save this. Which question do you keep answering?"
    }
   ],
   "cta": {
-   "word": "AUDIT",
+   "mode": "save",
    "kicker": "Which question do you keep answering?",
-   "sub": "Comment the word AUDIT and I’ll message you a link to book a free check of your website."
+   "headline": "Save this.",
+   "sub": "Put the answer on your homepage tonight."
   },
   "trialReel": true
  },

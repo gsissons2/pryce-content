@@ -1,7 +1,7 @@
 {
  "id": "2026-12-26-reedmoor-motor-inn-story",
  "format": "story-video",
- "funnel": "middle",
+ "funnel": "top",
  "experiment": {
   "breadth": "niche",
   "topic": "motel-boat-trailer",
@@ -16,11 +16,11 @@
   "youtube": "2026-12-26T18:00:00+11:00"
  },
  "captions": {
-  "instagram": "Motel website tip: if guests tow a boat, say where the trailer goes. ‘Ample parking’ doesn’t tell them.\n\nA guest towing a six-metre boat reads ‘ample parking’ and can’t tell if the trailer fits, so they leave. The rebuilt website says trailer parking, on site, and they book the room and the trailer parking together.\n\nNo boats near you? The same goes for caravans, trailers and work utes. Here is how to answer the parking question your guests have:\n\n1. Look back through the emails and calls that asked about parking. Write down what people tow or drive.\n2. Say on your website, in their words, what fits: boat trailer, caravan, work ute.\n3. Put it where guests look before they book, next to the rooms and the price, not only on a Contact page.\n4. If you have a trailer bay, let guests book it with the room.\n\nRead your own website the way a guest towing a boat would.\n\nComment AUDIT for a free check of your website. I look at it on a phone and tell you what to fix first, in plain English.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
-  "tiktok": "Motel owners: read your website the way a guest towing a boat would. Does it say where the trailer goes? Comment AUDIT for a free check of your website. #accommodationmarketing #tourismbusiness #webdesign",
+  "instagram": "Motel website tip: if guests tow a boat, say where the trailer goes. ‘Ample parking’ doesn’t tell them.\n\nA guest towing a six-metre boat reads ‘ample parking’ and can’t tell if the trailer fits, so they leave. The rebuilt website says trailer parking, on site, and they book the room and the trailer parking together.\n\nNo boats near you? The same goes for caravans, trailers and work utes. Here is how to answer the parking question your guests have:\n\n1. Look back through the emails and calls that asked about parking. Write down what people tow or drive.\n2. Say on your website, in their words, what fits: boat trailer, caravan, work ute.\n3. Put it where guests look before they book, next to the rooms and the price, not only on a Contact page.\n4. If you have a trailer bay, let guests book it with the room.\n\nRead your own website the way a guest towing a boat would.\n\nDoes your website say a trailer fits? Save this, and check tonight. Follow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner #webdesign",
+  "tiktok": "Motel owners: read your website the way a guest towing a boat would. Does it say where the trailer goes? Save this and check yours tonight. #accommodationmarketing #tourismbusiness #webdesign",
   "youtube": {
    "title": "Motel owners: does your website say a boat trailer fits?",
-   "description": "A typical motel website only says ‘ample parking’, so a guest towing a boat can’t tell if the trailer fits. The rebuilt website says boat and trailer parking on site, and books the room with a trailer spot. Comment AUDIT for a free check of your website."
+   "description": "A typical motel website only says ‘ample parking’, so a guest towing a boat can’t tell if the trailer fits. The rebuilt website says boat and trailer parking on site, and books the room with a trailer spot. Save this and check yours tonight. Follow for one website fix a day."
   }
  },
  "alt": [],
@@ -34,8 +34,8 @@
    "screen": "screens/reedmoor-after.json"
   },
   "cta": {
-   "label": "For a free check of your website",
-   "url": "Comment AUDIT"
+   "label": "Does yours say a trailer fits?",
+   "url": "Save this"
   },
   "beats": [
    {
@@ -72,7 +72,7 @@
    {
     "show": "end",
     "text": "Does yours say a trailer fits?",
-    "vo": "[warm] Does yours say a trailer fits? Comment AUDIT for a free check."
+    "vo": "[warm] Does yours say a trailer fits? Save this, and check tonight."
    }
   ],
   "closeup": {
