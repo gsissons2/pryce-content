@@ -1,5 +1,5 @@
 {
   "_note": "Pryce Digital company page. org = urn of the page (admin URL linkedin.com/company/114324384/admin). token_expires = 60 days after the page key (secret LINKEDIN_PAGE_TOKEN) was made; update it each time the key is remade. Env vars LINKEDIN_ORG_URN and LINKEDIN_TOKEN_EXPIRES override these.",
   "org": "urn:li:organization:114324384",
-  "token_expires": ""
+  "token_expires": "2027-02-20"
 }
