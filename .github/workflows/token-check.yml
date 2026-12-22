@@ -29,9 +29,10 @@ jobs:
           FB_USER_TOKEN: ${{ secrets.FB_USER_TOKEN }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
-          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
-          LINKEDIN_PERSON_URN: ${{ secrets.LINKEDIN_PERSON_URN }}
-          LINKEDIN_TOKEN_EXPIRES: ${{ vars.LINKEDIN_TOKEN_EXPIRES }}
+          # Company page key only (the old personal LINKEDIN_ACCESS_TOKEN is never used).
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_PAGE_TOKEN }}
+          LINKEDIN_ORG_URN: ${{ vars.LINKEDIN_ORG_URN }}
+          LINKEDIN_TOKEN_EXPIRES: ${{ vars.LINKEDIN_PAGE_TOKEN_EXPIRES }}
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
           ZERNIO_TIKTOK_USERNAME: ${{ vars.ZERNIO_TIKTOK_USERNAME || 'prycedigital' }}
           ZERNIO_YOUTUBE_USERNAME: ${{ vars.ZERNIO_YOUTUBE_USERNAME || 'prycedigital' }}

@@ -7,8 +7,10 @@ Self-serve tokens last 60 days and cannot be refreshed. LINKEDIN_TOKEN_EXPIRES d
 """
 from __future__ import annotations
 
+import json
 import os
 from datetime import date, datetime
+from pathlib import Path
 from urllib.parse import quote
 
 from . import captions
@@ -27,8 +29,26 @@ MIN_VIDEO_BYTES = 75 * 1024
 MAX_VIDEO_BYTES = 500 * 1024 * 1024
 
 
+CONFIG = Path(__file__).resolve().parent.parent / "config" / "linkedin.json"
+
+
+def config() -> dict:
+    try:
+        return json.loads(CONFIG.read_text())
+    except (OSError, ValueError):
+        return {}
+
+
+def org_urn() -> str:
+    """The Pryce Digital company page: env LINKEDIN_ORG_URN, else config/linkedin.json."""
+    org = os.environ.get("LINKEDIN_ORG_URN", "").strip() or str(config().get("org") or "").strip()
+    if org and not org.startswith("urn:li:"):
+        org = f"urn:li:organization:{org}"
+    return org
+
+
 def token_expires_at() -> date | None:
-    raw = os.environ.get("LINKEDIN_TOKEN_EXPIRES", "").strip()
+    raw = os.environ.get("LINKEDIN_TOKEN_EXPIRES", "").strip() or str(config().get("token_expires") or "").strip()
     if not raw:
         return None
     try:
@@ -164,11 +184,9 @@ def publish(http: Http, spec: dict, assets) -> dict:
     warnings += w
     # Company page only (Graham, 7 Dec 2026). LINKEDIN_ORG_URN is the page (urn:li:organization:<id>);
     # the token (secret LINKEDIN_PAGE_TOKEN) needs w_organization_social from the Community Management API.
-    org = os.environ.get("LINKEDIN_ORG_URN", "").strip()
+    org = org_urn()
     if not org and not http.dry_run:
-        raise SkipForNow("LINKEDIN_ORG_URN is not set: LinkedIn posts only from the Pryce Digital company page")
-    if org and not org.startswith("urn:li:"):
-        org = f"urn:li:organization:{org}"
+        raise SkipForNow("no LinkedIn page set (config/linkedin.json org): LinkedIn posts only from the Pryce Digital company page")
     li = LinkedIn(http, person=org or None)
     if assets.kind == "carousel":
         if not assets.pdf:

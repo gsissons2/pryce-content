@@ -48,10 +48,12 @@ Token check refreshes this token every week, which pushes its expiry out another
 Posts go out only as the company page (linkedin.com/company/prycedigital), never your profile. Posting as a page needs LinkedIn's **Community Management API**, which LinkedIn grants on application (free; needs a registered business, a business email and you as the page's super admin). Until it is granted, every LinkedIn slot is skipped.
 
 1. **[Graham]** In the Pryce Publisher LinkedIn app (steps below if it doesn't exist), Products tab, request **Community Management API**. Fill in the form as Pryce Digital with studio@prycedigital.com. Wait for approval (Development tier first).
-2. **[Graham]** Token generator (step 5 below) with scopes `w_organization_social`, `r_organization_social`, `rw_organization_admin`. Add it as secret `LINKEDIN_PAGE_TOKEN` (not `LINKEDIN_ACCESS_TOKEN`, which is the old personal one and is never used).
-3. **[Graham]** Add variable `LINKEDIN_ORG_URN` = `urn:li:organization:<id>`. The id is the number in the page admin URL (linkedin.com/company/<id>/admin).
-4. **[Graham]** Update `LINKEDIN_TOKEN_EXPIRES` (today plus 60 days). Every 60 days, redo step 2.
-5. Writers add a `linkedin` slot and caption to specs again (docs/WRITER.md).
+Status 22 Dec 2026: LinkedIn APPROVED the Community Management API (Development tier) for the app "Pryce Page Publisher".
+
+2. **[Graham]** Token generator (linkedin.com/developers/tools/oauth/token-generator, app Pryce Page Publisher) with scopes `w_organization_social`, `r_organization_social`, `rw_organization_admin`, `r_organization_followers`. Paste it as secret `LINKEDIN_PAGE_TOKEN` (not `LINKEDIN_ACCESS_TOKEN`, the old personal one, which is never used).
+3. The page is set in `config/linkedin.json` (`org`, the Pryce Digital page `urn:li:organization:114324384`). Variable `LINKEDIN_ORG_URN` overrides it if ever needed.
+4. Set `token_expires` in `config/linkedin.json` to the day 60 days after the key was made. Token check warns 10 days before. Every 60 days, redo step 2 and this date.
+5. Writers add a `linkedin` slot and caption to carousels: 12:00 Melbourne the same day, caption = the Instagram one with no "Comment WORD" asks (LinkedIn has no keyword replies; point to prycedigital.com/audit), "Follow Pryce Digital", 3 hashtags.
 
 The app setup from before (personal profile) is kept below for reference.
 
@@ -106,7 +108,7 @@ Taps are picked up every 10 minutes, so an approval can take up to 10 minutes (s
 | `FB_PAGE_TOKEN` | secret | Page access token, never expires (section J) |
 | `FB_MIRROR_INSTAGRAM` | variable, optional | `off` stops Facebook posting at every Instagram time |
 | `LINKEDIN_PAGE_TOKEN` | secret | LinkedIn token with `w_organization_social` (section D) |
-| `LINKEDIN_ORG_URN` | variable | `urn:li:organization:<id>` of the Pryce Digital page |
+| `LINKEDIN_ORG_URN` | variable, optional | overrides `org` in config/linkedin.json |
 | `AUTO_APPROVE_HOURS` | variable, optional | hours before an un-held batch merges itself (default 24, `off`) |
 | `TELEGRAM_BOT_TOKEN` | secret | Telegram bot token from @BotFather |
 | `TELEGRAM_CHAT_ID` | secret | your Telegram chat id (the bot tells you) |

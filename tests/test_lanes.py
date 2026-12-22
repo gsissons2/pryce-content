@@ -577,7 +577,8 @@ def test_lane_drafts_follow_the_lane_rules():
         assert e.get("breadth") == "niche" and e.get("topic") and e.get("hookShape") in shapes, f.name
         video = "video" in s["format"]
         assert set(s["schedule"]) == ({"facebook", "youtube"} if video else {"facebook"}), f.name
-        assert not s.get("published") and not s.get("failed"), f.name
+        # The motel lane went live on 21 Dec 2026, so its drafts now carry published entries.
+        assert set(s.get("published") or {}) <= set(s["schedule"]), f.name
         hooks = s.get("hooks") or []
         assert len(hooks) == 5 and sum(1 for h in hooks if h.get("picked")) == 1, f.name
         assert "\u2014" not in text and "Brunswick West" not in text and "Brunswick East" not in text, f.name

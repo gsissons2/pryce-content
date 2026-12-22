@@ -5,11 +5,13 @@
  "design": 2,
  "schedule": {
   "instagram": "2027-01-06T19:00:00+11:00",
-  "tiktok": "2027-01-06T19:30:00+11:00"
+  "tiktok": "2027-01-06T19:30:00+11:00",
+  "linkedin": "2027-01-06T12:00:00+11:00"
  },
  "captions": {
   "instagram": "Website Book button slow on a phone? 43% of the websites I tested were slow to respond to a tap.\n\nThe phone is still loading chat boxes, pop-ups and sliding photos, so the button waits. Slide 7 is a 10-second test.\n\nSave this, and test your Book button tonight. Follow for one website fix a day.\n\n#accommodationmarketing #holidayparkowner #tourismbusiness #smallbusinessowner",
-  "tiktok": "Motel and park owners: a guest taps Book on your website and nothing happens. 43% of the 12,621 websites we tested were slow to respond. A 10-second test and the three usual causes are inside. Save this. #accommodationmarketing #smallbusinessowner #webdesign"
+  "tiktok": "Motel and park owners: a guest taps Book on your website and nothing happens. 43% of the 12,621 websites we tested were slow to respond. A 10-second test and the three usual causes are inside. Save this. #accommodationmarketing #smallbusinessowner #webdesign",
+  "linkedin": "Website Book button slow on a phone? 43% of the websites I tested were slow to respond to a tap.\n\nThe phone is still loading chat boxes, pop-ups and sliding photos, so the button waits. Slide 7 is a 10-second test.\n\nSave this, and test your Book button tonight. Follow Pryce Digital for one website fix a day.\n\n#accommodationmarketing #holidayparkowner #tourismbusiness"
  },
  "hooks": [
   {
