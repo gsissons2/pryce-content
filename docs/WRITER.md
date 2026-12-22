@@ -74,6 +74,14 @@ Graham on the first batch in the new style: "those ones are great, but they feel
 - **Mark it:** top-level `"funnel": "top"`. The pre-post check then stops asking for a comment word. Everything else still applies: five scored hooks, plain words, Australian spelling, the clarity audit.
 - Examples (never scheduled): `queue/examples/tof-list-small-business-website.json`, `queue/examples/tof-kinetic-website-looks-old.json`.
 
+## Funnel mix: 80 / 15 / 5 (Graham, 22 Dec 2026)
+
+Graham: "we are going to BOF which means that our ideas arent engaging enough. i think we need to start with like 80% TOF, 15% MOF, 5% BOF. need to ensure our ideas are great." This replaces every earlier split (70/25/5 on main, 60/30/10 on lanes).
+
+- **Every week, on every account:** about 80% `"funnel": "top"`, 15% `"middle"`, 5% `"bottom"`. In a 28-post main week that is 22 top, 4 middle, 1 or 2 bottom.
+- **The idea comes first.** A top of funnel post must be worth watching for someone who will never hire us (rules above). A commission sum with the pitch removed is not top of funnel: it is a middle idea with a save ending. Pick ideas from the idea bank (data/ideas.json) and from what is breaking out, not from our own problem list.
+- **22 Dec queue rebalance:** 17 queued middle posts (24 Dec to 10 Jan) were switched to save endings so the queue reads 60 top / 11 middle / 4 bottom of 75. Several of those are still commission or lost-booking topics, so from the week of 11 Jan new top posts come from broad ideas only.
+
 ## Lane accounts (Graham, 20 Dec 2026)
 
 Three lane accounts run beside the main one, each for one kind of reader (`config/accounts.json`):
@@ -82,7 +90,7 @@ Three lane accounts run beside the main one, each for one kind of reader (`confi
 
 - **Unique posts only.** A lane post is never a copy of a post on the main account or on another lane: its own id, its own script. A post *moved* from the main queue keeps its old id in `"movedFrom"` and the publisher will not post it while the original is still in the main queue.
 - **Each lane speaks only to its reader.** `data.audience` names the lane's broad reader ("Motel owners", "Park and B&B owners", "Tradies"); a narrower label ("Caravan park owners", "Roofers") only when the post applies to that group alone, and otherwise the example business stays the example ("This cottage's website ..."), the screens are that kind of business, and the words are theirs (guests and rooms; customers and jobs).
-- **A range, on purpose.** Graham: "the entire point is that we have a large range, and can see what works", wide "in terms of the different levels of the funnel and nicheness". Per lane aim for about 60% `"funnel": "top"` (useful, ends on save or follow, no pitch), 30% `"middle"` (a named problem and what it costs) and 10% `"bottom"` (what Pryce builds and how to start). Vary the hook shape and the format as well.
+- **A range, on purpose.** Graham: "the entire point is that we have a large range, and can see what works", wide "in terms of the different levels of the funnel and nicheness". Per lane aim for about 80% `"funnel": "top"` (useful, ends on save or follow, no pitch), 15% `"middle"` (a named problem and what it costs) and 5% `"bottom"` (what Pryce builds and how to start). Vary the hook shape and the format as well.
 - **Middle and bottom end on the address, not a comment word.** Lanes have no comment replies yet, so the last card and the caption say `Free website check: prycedigital.com/audit`. Never "Comment AUDIT" on a lane. No prices or timelines (Words).
 - **Mark the experiment** so the results can be read back: `"experiment": {"breadth": "niche", "topic": "<slug>", "hookShape": "question"}`. Hook shapes: `question`, `list`, `test-yourself`, `before/after`, `which-would-you-pick`, `how-it-is-made`, `number`.
 - **Timing:** two posts a day per lane, 12:00 and 18:00 Melbourne. Videos go to `facebook` and `youtube`; every third post is a carousel on `facebook` only. Add `instagram` and `tiktok` slots only once that lane has those accounts.

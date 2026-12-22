@@ -1,7 +1,7 @@
 {
  "id": "2027-01-07-tradies-pagespeed-check",
  "format": "scene-video",
- "funnel": "middle",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "variantOf": "2027-01-04-tradies-one-in-four",
@@ -10,10 +10,10 @@
   "youtube": "2027-01-07T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Tradie website speed test: how to check yours for free with Google’s PageSpeed Insights.\n\nNearly 1 in 4 trades websites were slow on a phone when we tested them. Here is how to test yours:\n1. Search Google for PageSpeed Insights. It is Google’s free speed test.\n2. Type in your website address and run the test.\n3. Read the score under Mobile, not Desktop. It is out of 100, and under 50 is slow.\n\nWhat to do with the score:\n• Write it down, with the date, so you have something to compare.\n• If it is under 50, send it to whoever looks after your website. Ask what is slowing the homepage down and what they can take off it.\n• Run the test again after any change, on the same page.\n• Then do the real test: turn off the wifi, open your website on your phone and count the seconds until you can tap your phone number.\n\nWhy it matters: someone with a leak or no power is on a phone and in a hurry. A slow page sends them back to the results, and the next tradie gets the call.\n\nOr comment SPEED and I’ll send you a free 2-minute video of your homepage loading on a phone.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #australianbusiness",
+  "instagram": "Tradie website speed test: how to check yours for free with Google’s PageSpeed Insights.\n\nNearly 1 in 4 trades websites were slow on a phone when we tested them. Here is how to test yours:\n1. Search Google for PageSpeed Insights. It is Google’s free speed test.\n2. Type in your website address and run the test.\n3. Read the score under Mobile, not Desktop. It is out of 100, and under 50 is slow.\n\nWhat to do with the score:\n• Write it down, with the date, so you have something to compare.\n• If it is under 50, send it to whoever looks after your website. Ask what is slowing the homepage down and what they can take off it.\n• Run the test again after any change, on the same page.\n• Then do the real test: turn off the wifi, open your website on your phone and count the seconds until you can tap your phone number.\n\nWhy it matters: someone with a leak or no power is on a phone and in a hurry. A slow page sends them back to the results, and the next tradie gets the call.\n\nSave this, and test your own website tonight. Follow for one website fix a day.\n\n#tradiebusiness #plumbingbusiness #electricalcontractor #australianbusiness",
   "youtube": {
    "title": "Why is my website so slow? Test your tradie website for free",
-   "description": "Nearly 1 in 4 of the 2,049 Australian trades websites we tested (23.2%) scored under 50 out of 100 for speed on a phone in Google’s speed test. To test yours: search Google for PageSpeed Insights (Google’s free speed test), type in your website address and read the score under Mobile. Under 50 is slow. Comment SPEED and I’ll send you a free 2-minute video of your homepage loading on a phone, or visit prycedigital.com/audit"
+   "description": "Nearly 1 in 4 of the 2,049 Australian trades websites we tested (23.2%) scored under 50 out of 100 for speed on a phone in Google’s speed test. To test yours: search Google for PageSpeed Insights (Google’s free speed test), type in your website address and read the score under Mobile. Under 50 is slow.Save this and check yours tonight.com/audit"
   }
  },
  "hooks": [
@@ -77,14 +77,15 @@
    },
    {
     "text": "",
-    "vo": "[warm] Or comment SPEED and I’ll test it for you."
+    "vo": "[warm] Save this, and test yours tonight."
    }
   ],
   "endBg": "blue",
   "cta": {
-   "word": "SPEED",
-   "kicker": "Want me to test yours?",
-   "sub": "Comment the word SPEED and I’ll send you a free 2-minute video of your homepage loading on a phone."
+   "mode": "save",
+   "kicker": "Test yours tonight",
+   "headline": "Save this.",
+   "sub": "Search PageSpeed Insights, type in your website, read the Mobile score."
   },
   "trialReel": true,
   "phone": {

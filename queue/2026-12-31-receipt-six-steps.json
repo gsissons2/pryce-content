@@ -1,7 +1,7 @@
 {
  "id": "2026-12-31-receipt-six-steps",
  "format": "scene-video",
- "funnel": "middle",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -10,11 +10,11 @@
   "tiktok": "2026-12-31T12:45:00+11:00"
  },
  "captions": {
-  "instagram": "Motel booking form: how many steps does the one on your website have?\nA guest who gives up part way books on Booking.com instead, and Booking.com keeps about 15%. That is $41.70 of a 2-night, $278 stay. Ten bookings like that cost $417.\n\nComment AUDIT for a free check of your website. I’ll send you a link to book it, then look at your website on a phone and tell you what to fix first.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
-  "tiktok": "Motel owners: how many steps is the booking form on your website? A guest who gives up books on Booking.com, which keeps about 15%. Comment AUDIT for a free check of your website. #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "instagram": "Motel booking form: how many steps does the one on your website have?\nA guest who gives up part way books on Booking.com instead, and Booking.com keeps about 15%. That is $41.70 of a 2-night, $278 stay. Ten bookings like that cost $417.\n\nSave this, and count the steps on your own booking form tonight. Follow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
+  "tiktok": "Motel owners: how many steps is the booking form on your website? A guest who gives up books on Booking.com, which keeps about 15%. Save this and check yours tonight. #accommodationmarketing #tourismbusiness #smallbusinessowner",
   "youtube": {
    "title": "Is Booking.com worth it for a small motel? One stay, itemised",
-   "description": "A guest gives up on a six-step booking form and books the same motel room on Booking.com. On a 2-night, $278 stay, Booking.com keeps about 15%, which is $41.70, so the motel keeps $236.30. Ten bookings like that cost $417. Comment AUDIT and I’ll send you a link to book a free check of your website, or visit prycedigital.com/audit"
+   "description": "A guest gives up on a six-step booking form and books the same motel room on Booking.com. On a 2-night, $278 stay, Booking.com keeps about 15%, which is $41.70, so the motel keeps $236.30. Ten bookings like that cost $417.Save this and check yours tonight.com/audit"
   }
  },
  "alt": [],
@@ -127,13 +127,14 @@
    },
    {
     "text": "",
-    "vo": "[warm] Comment AUDIT for a free check of your website."
+    "vo": "[warm] Save this, and count the steps on your own booking form."
    }
   ],
   "cta": {
-   "word": "AUDIT",
-   "kicker": "Want a free check of your website?",
-   "sub": "I’ll send you a link to book it. I look at your website on a phone and tell you what to fix first."
+   "mode": "save",
+   "kicker": "Try it tonight",
+   "headline": "Save this.",
+   "sub": "Count the steps on your own booking form."
   },
   "audience": "Motel owners",
   "phone": {

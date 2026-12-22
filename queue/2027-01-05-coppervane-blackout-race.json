@@ -1,7 +1,7 @@
 {
  "id": "2027-01-05-coppervane-blackout-race",
  "format": "race-video",
- "funnel": "middle",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -10,8 +10,8 @@
   "tiktok": "2027-01-05T12:45:00+11:00"
  },
  "captions": {
-  "instagram": "Electrician website: when the power is out, nobody fills in a quote form. They ring the sparky they reach in one tap.\nOpen your own website on your phone tonight. Is there a call button at the top, or a form asking for a name, email and phone?\n\nComment AUDIT for a free check of your website. I’ll message you a link to book it, then open your homepage on a phone and tell you what I’d fix first, in plain English.\n\n#electricalcontractor #tradiebusiness #smallbusinessowner #australianbusiness",
-  "tiktok": "Sparkies: when the power is out, nobody fills in a quote form. They ring the electrician they can reach in one tap. Comment AUDIT for a free check of your website. #electricalcontractor #tradiebusiness #webdesign",
+  "instagram": "Electrician website: when the power is out, nobody fills in a quote form. They ring the sparky they reach in one tap.\nOpen your own website on your phone tonight. Is there a call button at the top, or a form asking for a name, email and phone?\n\nWhich one is yours? Save this, and try to ring yourself from your own website tonight. Follow for one website fix a day.\n\n#electricalcontractor #tradiebusiness #smallbusinessowner #australianbusiness",
+  "tiktok": "Sparkies: when the power is out, nobody fills in a quote form. They ring the electrician they can reach in one tap. Save this and check yours tonight. #electricalcontractor #tradiebusiness #webdesign",
   "youtube": {
    "title": "How to get more leads as an electrician: a form or a call button?",
    "description": "The same blackout, on two typical electricians’ websites on a phone. One makes the customer fill in a quote form. One starts the call in one tap. One step for tonight: put a call button at the top of your homepage. Free check of your website: prycedigital.com/audit"
@@ -121,8 +121,8 @@
    },
    {
     "focus": "end",
-    "text": "Comment AUDIT.",
-    "vo": "[warm] Which is yours? Comment AUDIT for a free check of your website."
+    "text": "Save this.",
+    "vo": "[warm] Which is yours? Save this, and press call on your own website."
    }
   ],
   "sheets": {
@@ -143,9 +143,10 @@
    "sub": "A form to fill in · no call button"
   },
   "cta": {
-   "word": "AUDIT",
+   "mode": "save",
    "kicker": "Which website is yours?",
-   "sub": "Comment the word AUDIT and I’ll message you a link to book a free check of your website."
+   "headline": "Save this.",
+   "sub": "Open your website on your phone. Can one press start a call?"
   },
   "trialReel": true
  },

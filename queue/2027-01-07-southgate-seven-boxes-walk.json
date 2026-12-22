@@ -1,7 +1,7 @@
 {
  "id": "2027-01-07-southgate-seven-boxes-walk",
  "format": "race-video",
- "funnel": "middle",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -10,11 +10,11 @@
   "tiktok": "2027-01-07T12:45:00+11:00"
  },
  "captions": {
-  "instagram": "Plumber quote form: someone with a burst pipe won’t fill in a long one. They ring a plumber they can reach.\nTonight, open your own website on your phone and count the boxes on your quote form. Then put a Call button above it.\n\nComment PIPE and I’ll send you a free 2-minute video of your homepage on a phone, showing each step a customer has to take.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness",
-  "tiktok": "Plumbers: someone with a burst pipe won’t fill in a long quote form. We counted the steps on a typical plumber’s website. Comment PIPE for a free 2-minute video of yours. #plumbingbusiness #tradiebusiness #webdesign",
+  "instagram": "Plumber quote form: someone with a burst pipe won’t fill in a long one. They ring a plumber they can reach.\nTonight, open your own website on your phone and count the boxes on your quote form. Then put a Call button above it.\n\nHow long is your quote form? Save this, and count the boxes tonight. Follow for one website fix a day.\n\n#plumbingbusiness #tradiebusiness #smallbusinessowner #australianbusiness",
+  "tiktok": "Plumbers: someone with a burst pipe won’t fill in a long quote form. We counted the steps on a typical plumber’s website. Save this and check yours tonight. #plumbingbusiness #tradiebusiness #webdesign",
   "youtube": {
    "title": "How to get more leads as a plumber: count your quote form",
-   "description": "We tried to reach a plumber from a typical plumber’s website on a phone and counted the steps. After five presses the form still had not asked what was wrong. On the rebuilt site, one press starts the call. One step for tonight: count the boxes on your own quote form. Comment PIPE and I’ll send you a free 2-minute video of your homepage on a phone, or visit prycedigital.com/audit"
+   "description": "We tried to reach a plumber from a typical plumber’s website on a phone and counted the steps. After five presses the form still had not asked what was wrong. On the rebuilt site, one press starts the call. One step for tonight: count the boxes on your own quote form.Save this and check yours tonight.com/audit"
   }
  },
  "hooks": [
@@ -122,8 +122,8 @@
    },
    {
     "focus": "end",
-    "text": "Comment PIPE.",
-    "vo": "[warm] How long is your quote form? Comment PIPE for a free check."
+    "text": "Save this.",
+    "vo": "[warm] How long is your quote form? Save this, and count the boxes."
    }
   ],
   "sheets": {
@@ -144,9 +144,10 @@
    "sub": "5 presses · still not asked what’s wrong"
   },
   "cta": {
-   "word": "PIPE",
+   "mode": "save",
    "kicker": "How long is your quote form?",
-   "sub": "Comment the word PIPE and I’ll send you a free 2-minute video of your homepage on a phone."
+   "headline": "Save this.",
+   "sub": "Count the boxes on your own quote form tonight."
   },
   "trialReel": true
  },

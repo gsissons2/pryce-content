@@ -1,7 +1,7 @@
 {
  "id": "2027-01-06-dogs-text-570",
  "format": "scene-video",
- "funnel": "middle",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -9,10 +9,10 @@
   "youtube": "2027-01-06T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Cabin park website: does your homepage say whether the dog can come?\n16 of the 33 Gippsland park homepages I opened never mention dogs. A guest who has to ask often books the park that already says yes. On 3 nights at $190, that is a $570 booking.\n\nComment DOGS and I’ll send you a free 2-minute video of your homepage on a phone, showing what a guest with a dog sees.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness",
+  "instagram": "Cabin park website: does your homepage say whether the dog can come?\n16 of the 33 Gippsland park homepages I opened never mention dogs. A guest who has to ask often books the park that already says yes. On 3 nights at $190, that is a $570 booking.\n\nSave this. Does your homepage say ‘dogs welcome’? Check tonight. Follow for one website fix a day.\n\n#holidayparkowner #caravanparkowner #accommodationmarketing #tourismbusiness",
   "youtube": {
    "title": "How to get more direct bookings: say ‘dogs welcome’ up top",
-   "description": "Cabin and caravan park owners: 16 of the 33 independent Gippsland park homepages I opened on 9 Dec 2026 never mention dogs or pets. A guest who has to ask often books the park that already says yes. One step for tonight: put ‘Dogs welcome’ in the first line of your homepage. Comment DOGS and I’ll send you a free 2-minute video of your homepage on a phone, or visit prycedigital.com/audit"
+   "description": "Cabin and caravan park owners: 16 of the 33 independent Gippsland park homepages I opened on 9 Dec 2026 never mention dogs or pets. A guest who has to ask often books the park that already says yes. One step for tonight: put ‘Dogs welcome’ in the first line of your homepage.Save this and check yours tonight.com/audit"
   }
  },
  "hooks": [
@@ -97,13 +97,14 @@
    },
    {
     "text": "",
-    "vo": "[warm] Comment DOGS for a free check of yours."
+    "vo": "[warm] Save this. Does your homepage say dogs are welcome?"
    }
   ],
   "cta": {
-   "word": "DOGS",
+   "mode": "save",
    "kicker": "Does your homepage say ‘dogs welcome’?",
-   "sub": "Comment the word DOGS and I’ll send you a free 2-minute video of your homepage on a phone."
+   "headline": "Save this.",
+   "sub": "Check your own homepage tonight."
   },
   "trialReel": true
  },

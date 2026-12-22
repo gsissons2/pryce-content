@@ -1,7 +1,7 @@
 {
  "id": "2027-01-05-australia-day-receipt",
  "format": "scene-video",
- "funnel": "middle",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
@@ -9,10 +9,10 @@
   "youtube": "2027-01-05T07:15:00+11:00"
  },
  "captions": {
-  "instagram": "Motel website tip: if your Book button opens Booking.com, Booking.com keeps about 15% of the booking.\nOn an Australia Day weekend of 3 nights at $180 ($540), that is $81, so you are paid $459. If the guest books on your own website instead, you keep it.\n\nComment AUDIT for a free check of your website. I’ll message you a link to book it, then open your homepage on a phone and tell you what I’d fix first, in plain English.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
+  "instagram": "Motel website tip: if your Book button opens Booking.com, Booking.com keeps about 15% of the booking.\nOn an Australia Day weekend of 3 nights at $180 ($540), that is $81, so you are paid $459. If the guest books on your own website instead, you keep it.\n\nSave this, and tap your own Book button tonight. Where does it go? Follow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
   "youtube": {
    "title": "Booking.com commission Australia: a long weekend, itemised",
-   "description": "Motel owners: 3 nights at $180 is $540. If the Book button on your website opens Booking.com, Booking.com keeps about 15% in commission, which is $81, and you are paid $459. If the guest books on your own website, the $81 stays with you (less card fees). Comment AUDIT and I’ll message you a link to book a free check of your website, or visit prycedigital.com/audit"
+   "description": "Motel owners: 3 nights at $180 is $540. If the Book button on your website opens Booking.com, Booking.com keeps about 15% in commission, which is $81, and you are paid $459. If the guest books on your own website, the $81 stays with you (less card fees).Save this and check yours tonight.com/audit"
   }
  },
  "hooks": [
@@ -105,13 +105,14 @@
    },
    {
     "text": "",
-    "vo": "[warm] Comment AUDIT for a free check of your website."
+    "vo": "[warm] Save this, and see where your Book button goes."
    }
   ],
   "cta": {
-   "word": "AUDIT",
+   "mode": "save",
    "kicker": "Where does your Book button go?",
-   "sub": "Comment the word AUDIT and I’ll message you a link to book a free check of your website."
+   "headline": "Save this.",
+   "sub": "Tap it on your own website tonight."
   },
   "trialReel": true,
   "phone": {

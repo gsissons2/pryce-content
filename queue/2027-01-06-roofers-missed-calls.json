@@ -1,14 +1,14 @@
 {
  "id": "2027-01-06-roofers-missed-calls",
  "format": "scene-video",
- "funnel": "middle",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
   "instagram": "2027-01-06T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Roofer website tip: you can’t answer the phone on a roof, so let your website take a message.\nCallers who get no answer ring the next roofer. A short form on your website (name, suburb, what’s wrong) takes the message while you’re up there, so you can ring back.\n\nComment ROOF and I’ll send you a free 2-minute video of your homepage on a phone, showing what a caller sees.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness"
+  "instagram": "Roofer website tip: you can’t answer the phone on a roof, so let your website take a message.\nCallers who get no answer ring the next roofer. A short form on your website (name, suburb, what’s wrong) takes the message while you’re up there, so you can ring back.\n\nSave this. Can your website take a message while you're on a roof? Check tonight. Follow for one website fix a day.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness"
  },
  "hooks": [
   {
@@ -85,13 +85,14 @@
    {
     "time": "7:31",
     "text": "",
-    "vo": "[warm] Comment ROOF for a free check of your website."
+    "vo": "[warm] Save this. Can your website take a message?"
    }
   ],
   "cta": {
-   "word": "ROOF",
+   "mode": "save",
    "kicker": "Can your website take a message?",
-   "sub": "Comment the word ROOF and I’ll send you a free 2-minute video of your homepage on a phone."
+   "headline": "Save this.",
+   "sub": "Check your own website tonight."
   },
   "trialReel": true
  },
