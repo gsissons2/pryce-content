@@ -1,0 +1,162 @@
+{
+ "id": "2026-12-27-list-motel-free-listings",
+ "format": "list-carousel",
+ "funnel": "middle",
+ "design": 2,
+ "experiment": {
+  "breadth": "niche",
+  "topic": "free-listings-lead-magnet",
+  "hookShape": "list",
+  "caption": "medium",
+  "leadMagnet": "LISTINGS"
+ },
+ "schedule": {
+  "instagram": "2026-12-27T19:00:00+11:00",
+  "tiktok": "2026-12-27T19:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Free places to list your motel: 10 free listings guests check before they book.\n\nEach one is free and sends guests to book with you direct, with no commission. Google, Apple Maps, Bing, Tripadvisor, tourism sites and more.\n\nComment LISTINGS for the full list of 20, sent to your DMs.\n\n#motelowner #accommodationmarketing #tourismbusiness #smallbusinessowner",
+  "tiktok": "Motel owners: 10 free places your motel should be listed. Comment LISTINGS for all 20. #motelowner #accommodationmarketing #smallbusinessowner"
+ },
+ "alt": [
+  "Motel owners: 10 free places your motel should be listed. Comment LISTINGS for all 20, with links.",
+  "Google, Apple and Bing. 1, Google Business Profile: The listing that shows in Google Search and Maps. Free. 2, Google Hotels links: Your own rate beside Booking.com, free per click. Ask your booking system. 3, Apple Business Connect: Puts your motel on Apple Maps and iPhone searches. 4, Bing Places: Bing and Windows maps. It can copy your Google profile.",
+  "Travel and map apps. 5, Tripadvisor: Claim your free listing, add photos and reply to reviews. 6, trivago Business Studio: A free profile with links to book on your own website. 7, Foursquare: Its places data is used by lots of map and travel apps.",
+  "Tourism sites. 8, ATDW: One listing can feed Australia.com and your state tourism site. 9, Regional tourism board: Most list places to stay for free. 10, Council or visitor centre: Ask to be on its ‘where to stay’ page.",
+  "Want the other 10? Comment LISTINGS. I’ll DM you all 20 free places, with the links. Or get a free check at prycedigital.com/audit."
+ ],
+ "data": {
+  "audience": "Motel owners",
+  "hook": "10 free places your motel should be listed",
+  "hookSub": "Comment LISTINGS for all 20, with links.",
+  "footer": "Comment LISTINGS for all 20.",
+  "cover": {
+   "bg": "amber",
+   "screens": [
+    "wattlecreek-after",
+    "reedmoor-after",
+    "gullhaven-after",
+    "pennycress-after",
+    "tidewhistle-after",
+    "kelpwater-after"
+   ]
+  },
+  "groups": [
+   {
+    "title": "Google, Apple and Bing",
+    "items": [
+     {
+      "name": "Google Business Profile",
+      "why": "The listing that shows in Google Search and Maps. Free.",
+      "visual": {
+       "icon": "search"
+      }
+     },
+     {
+      "name": "Google Hotels links",
+      "why": "Your own rate beside Booking.com, free per click. Ask your booking system.",
+      "visual": {
+       "icon": "bed"
+      }
+     },
+     {
+      "name": "Apple Business Connect",
+      "why": "Puts your motel on Apple Maps and iPhone searches.",
+      "visual": {
+       "icon": "pin"
+      }
+     },
+     {
+      "name": "Bing Places",
+      "why": "Bing and Windows maps. It can copy your Google profile.",
+      "visual": {
+       "icon": "map"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Travel and map apps",
+    "items": [
+     {
+      "name": "Tripadvisor",
+      "why": "Claim your free listing, add photos and reply to reviews.",
+      "visual": {
+       "icon": "star"
+      }
+     },
+     {
+      "name": "trivago Business Studio",
+      "why": "A free profile with links to book on your own website.",
+      "visual": {
+       "icon": "tap"
+      }
+     },
+     {
+      "name": "Foursquare",
+      "why": "Its places data is used by lots of map and travel apps.",
+      "visual": {
+       "icon": "pin"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Tourism sites",
+    "items": [
+     {
+      "name": "ATDW",
+      "why": "One listing can feed Australia.com and your state tourism site.",
+      "visual": {
+       "icon": "list"
+      }
+     },
+     {
+      "name": "Regional tourism board",
+      "why": "Most list places to stay for free.",
+      "visual": {
+       "icon": "map"
+      }
+     },
+     {
+      "name": "Council or visitor centre",
+      "why": "Ask to be on its ‘where to stay’ page.",
+      "visual": {
+       "icon": "chat"
+      }
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "kicker": "Want the other 10?",
+   "headline": "Comment LISTINGS.",
+   "sub": "I’ll DM you all 20 free places, with the links. Free, no catch.",
+   "label": "Or get a free check at",
+   "url": "prycedigital.com/audit"
+  }
+ },
+ "hooks": [
+  {
+   "text": "10 free places your motel should be listed",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Your motel is missing from these free listings",
+   "score": 7
+  },
+  {
+   "text": "Free listings most motels never claim",
+   "score": 7
+  },
+  {
+   "text": "Where guests look before they book your motel",
+   "score": 6
+  },
+  {
+   "text": "Stop paying commission for guests these free sites send",
+   "score": 6
+  }
+ ]
+}

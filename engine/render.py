@@ -60,7 +60,10 @@ def list_screens(d: dict) -> list:
 def chrome_kwargs():
     exe = os.environ.get("CHROME_PATH") or ("/usr/bin/google-chrome" if Path("/usr/bin/google-chrome").exists() else None)
     # SwiftShader gives headless Chrome WebGL for the 3D phones
-    kw = {"args": ["--no-sandbox", "--font-render-hinting=none", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"]}
+    kw = {"args": ["--no-sandbox", "--font-render-hinting=none", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist",
+                     # CPU raster: on the CI runner GPU (SwiftShader) raster left tiles of big slides unpainted, so a
+                     # light cover came out half black (Graham, 22 Dec 2026). WebGL still uses SwiftShader.
+                     "--disable-gpu-rasterization"]}
     if exe:
         kw["executable_path"] = exe
     return kw
@@ -147,6 +150,8 @@ def render_carousel(spec, outdir: Path, page):
         checks += res
         pose_phones(page, checks)
         el = page.query_selector(".slide")
+        # let every tile finish painting before the capture
+        page.evaluate("() => new Promise(r => requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(r, 250))))")
         fn = outdir / f"slide-{i:02d}.jpg"
         el.screenshot(path=str(fn), type="jpeg", quality=92)
         files.append(fn)
