@@ -1,0 +1,56 @@
+{
+ "active": {
+  "framer": {
+   "added": "2026-12-22",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "outliers": 0,
+   "runs": 1
+  },
+  "squarespace": {
+   "added": "2026-12-22",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "outliers": 0,
+   "runs": 1
+  },
+  "webflow": {
+   "added": "2026-12-22",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "outliers": 0,
+   "runs": 1
+  },
+  "wix": {
+   "added": "2026-12-22",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "outliers": 0,
+   "runs": 1
+  },
+  "wixstudio": {
+   "added": "2026-12-22",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "outliers": 0,
+   "runs": 1
+  }
+ },
+ "candidates": [
+  "uxui_shrut",
+  "iambeccaluna",
+  "thejeremymura",
+  "webdesign.uiux",
+  "karolainewaysla",
+  "kevinfigman",
+  "creaticdigitalagency",
+  "thefutur",
+  "flux.academy"
+ ],
+ "dropped": {}
+}
