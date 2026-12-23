@@ -148,11 +148,15 @@
  "published": {},
  "failed": {
   "linkedin": {
-   "at": "2026-12-23T01:05:43Z",
+   "at": "2026-12-23T01:12:31Z",
    "error": "LinkedIn document initializeUpload: HTTP 401: {\"status\":401,\"code\":\"AUTHENTICATION_FAILED\",\"message\":\"Could not authenticate\"}",
    "history": [
     {
      "at": "2026-12-23T01:05:43Z",
+     "error": "LinkedIn document initializeUpload: HTTP 401: {\"status\":401,\"code\":\"AUTHENTICATION_FAILED\",\"message\":\"Could not authenticate\"}"
+    },
+    {
+     "at": "2026-12-23T01:12:31Z",
      "error": "LinkedIn document initializeUpload: HTTP 401: {\"status\":401,\"code\":\"AUTHENTICATION_FAILED\",\"message\":\"Could not authenticate\"}"
     }
    ]
