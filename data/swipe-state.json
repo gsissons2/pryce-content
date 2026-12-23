@@ -105,10 +105,10 @@
    "dry": 0,
    "errors": 0,
    "lastOutlier": "2026-12-23",
-   "lastScan": "2026-12-23T01:28:47.796680+00:00",
+   "lastScan": "2026-12-23T21:59:31.581671+00:00",
    "niche": "broad",
-   "outliers": 2,
-   "runs": 1
+   "outliers": 4,
+   "runs": 2
   },
   "codiesanchez": {
    "added": "2026-12-22",
@@ -125,10 +125,10 @@
    "dry": 0,
    "errors": 0,
    "lastOutlier": "2026-12-23",
-   "lastScan": "2026-12-23T01:28:47.796680+00:00",
+   "lastScan": "2026-12-23T21:59:31.581671+00:00",
    "niche": "broad",
-   "outliers": 10,
-   "runs": 1
+   "outliers": 18,
+   "runs": 2
   },
   "danmartell": {
    "added": "2026-12-22",
@@ -142,23 +142,23 @@
   },
   "dickiebush": {
    "added": "2026-12-23",
-   "dry": 1,
+   "dry": 2,
    "errors": 0,
    "lastOutlier": null,
-   "lastScan": "2026-12-23T01:28:47.796680+00:00",
+   "lastScan": "2026-12-23T21:59:31.581671+00:00",
    "niche": "broad",
    "outliers": 0,
-   "runs": 1
+   "runs": 2
   },
   "directbookingsuccess": {
    "added": "2026-12-23",
-   "dry": 1,
+   "dry": 2,
    "errors": 0,
    "lastOutlier": null,
-   "lastScan": "2026-12-23T01:28:47.796680+00:00",
+   "lastScan": "2026-12-23T21:59:31.581671+00:00",
    "niche": "broad",
    "outliers": 0,
-   "runs": 1
+   "runs": 2
   },
   "entrepreneur": {
    "added": "2026-12-22",
@@ -314,10 +314,10 @@
    "dry": 0,
    "errors": 0,
    "lastOutlier": "2026-12-23",
-   "lastScan": "2026-12-23T01:28:47.796680+00:00",
+   "lastScan": "2026-12-23T21:59:31.581671+00:00",
    "niche": "broad",
-   "outliers": 1,
-   "runs": 1
+   "outliers": 2,
+   "runs": 2
   },
   "karolainewaysla": {
    "added": "2026-12-22",
@@ -361,13 +361,13 @@
   },
   "marketingharry": {
    "added": "2026-12-23",
-   "dry": 1,
+   "dry": 2,
    "errors": 0,
    "lastOutlier": null,
-   "lastScan": "2026-12-23T01:28:47.796680+00:00",
+   "lastScan": "2026-12-23T21:59:31.581671+00:00",
    "niche": "broad",
    "outliers": 0,
-   "runs": 1
+   "runs": 2
   },
   "meredithmarsh.co": {
    "added": "2026-12-22",
@@ -384,10 +384,10 @@
    "dry": 0,
    "errors": 0,
    "lastOutlier": "2026-12-23",
-   "lastScan": "2026-12-23T01:28:47.796680+00:00",
+   "lastScan": "2026-12-23T21:59:31.581671+00:00",
    "niche": "broad",
-   "outliers": 2,
-   "runs": 1
+   "outliers": 4,
+   "runs": 2
   },
   "nataliebarbu": {
    "added": "2026-12-22",
@@ -464,10 +464,10 @@
    "dry": 0,
    "errors": 0,
    "lastOutlier": "2026-12-23",
-   "lastScan": "2026-12-23T01:28:47.796680+00:00",
+   "lastScan": "2026-12-23T21:59:31.581671+00:00",
    "niche": "broad",
-   "outliers": 6,
-   "runs": 1
+   "outliers": 12,
+   "runs": 2
   },
   "sabrisuby": {
    "added": "2026-12-22",
@@ -511,13 +511,13 @@
   },
   "siteminder": {
    "added": "2026-12-23",
-   "dry": 1,
+   "dry": 2,
    "errors": 0,
    "lastOutlier": null,
-   "lastScan": "2026-12-23T01:28:47.796680+00:00",
+   "lastScan": "2026-12-23T21:59:31.581671+00:00",
    "niche": "broad",
    "outliers": 0,
-   "runs": 1
+   "runs": 2
   },
   "softr.io": {
    "added": "2026-12-22",
@@ -570,13 +570,13 @@
   },
   "thecopywriterclub": {
    "added": "2026-12-23",
-   "dry": 1,
+   "dry": 2,
    "errors": 0,
    "lastOutlier": null,
-   "lastScan": "2026-12-23T01:28:47.796680+00:00",
+   "lastScan": "2026-12-23T21:59:31.581671+00:00",
    "niche": "broad",
    "outliers": 0,
-   "runs": 1
+   "runs": 2
   },
   "thedesigncanvas": {
    "added": "2026-12-22",
@@ -610,13 +610,13 @@
   },
   "tradiemarketing": {
    "added": "2026-12-23",
-   "dry": 1,
+   "dry": 2,
    "errors": 0,
    "lastOutlier": null,
-   "lastScan": "2026-12-23T01:28:47.796680+00:00",
+   "lastScan": "2026-12-23T21:59:31.581671+00:00",
    "niche": "broad",
    "outliers": 0,
-   "runs": 1
+   "runs": 2
   },
   "uxui_shrut": {
    "added": "2026-12-22",
