@@ -125,7 +125,14 @@
   },
   "trialReel": true
  },
- "published": {},
+ "published": {
+  "youtube": {
+   "id": "6b2c2e91c4d9e6137cd1fe09",
+   "url": "https://www.youtube.com/watch?v=8zjAIHSobEI",
+   "at": "2026-12-23T20:27:00Z",
+   "platform_id": "8zjAIHSobEI"
+  }
+ },
  "experiment": {
   "breadth": "niche",
   "topic": "booking-com-keeps-60-of-400",
