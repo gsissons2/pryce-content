@@ -145,7 +145,18 @@
    "url": "prycedigital.com/audit"
   }
  },
- "published": {},
+ "published": {
+  "facebook": {
+   "id": "1424105964130333_122104914675589562",
+   "url": "https://www.facebook.com/122100068655589562/posts/122104914675589562",
+   "at": "2026-12-23T08:03:34Z"
+  },
+  "instagram": {
+   "id": "18119938892116805",
+   "url": "https://www.instagram.com/p/DhSJ8HVDa3K/",
+   "at": "2026-12-23T08:04:15Z"
+  }
+ },
  "failed": {
   "linkedin": {
    "at": "2026-12-23T01:22:42Z",
