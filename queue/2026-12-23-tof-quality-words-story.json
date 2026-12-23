@@ -131,5 +131,16 @@
    "pill": "paper"
   }
  },
- "published": {}
+ "published": {
+  "facebook": {
+   "id": "991573883824941",
+   "url": "https://www.facebook.com/reel/991573883824941/",
+   "at": "2026-12-23T01:37:35Z"
+  },
+  "instagram": {
+   "id": "18225843091347776",
+   "url": "https://www.instagram.com/reel/DhRdvP0Tom0/",
+   "at": "2026-12-23T01:38:12Z"
+  }
+ }
 }
