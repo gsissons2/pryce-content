@@ -323,7 +323,18 @@
    "url": ""
   }
  },
- "published": {},
+ "published": {
+  "facebook": {
+   "id": "1424105964130333_122106137553589562",
+   "url": "https://www.facebook.com/122100068655589562/posts/122106137553589562",
+   "at": "2026-12-24T08:04:06Z"
+  },
+  "instagram": {
+   "id": "18018480683760733",
+   "url": "https://www.instagram.com/p/DhUu0Uxjyd5/",
+   "at": "2026-12-24T08:05:00Z"
+  }
+ },
  "hooks": [
   {
    "text": "25 things to fix on your motel website",
