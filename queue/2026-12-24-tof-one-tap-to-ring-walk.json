@@ -154,5 +154,12 @@
    "sub": "Count the taps to ring you from your own website."
   }
  },
- "published": {}
+ "published": {
+  "youtube": {
+   "id": "6b2c74e2319dff9fffdce7d8",
+   "url": "https://www.youtube.com/watch?v=pbqG72PJ7HI",
+   "at": "2026-12-24T01:27:02Z",
+   "platform_id": "pbqG72PJ7HI"
+  }
+ }
 }
