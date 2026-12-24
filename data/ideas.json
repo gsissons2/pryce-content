@@ -4273,6 +4273,111 @@
    "status": "breakout",
    "specs": [],
    "added": "2026-12-23"
+  },
+  {
+   "id": "idea-204",
+   "title": "Struggle to make geometric logos? Try this.",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "6.5x @thejeremymura's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "thejeremymura",
+    "url": "https://www.instagram.com/reel/DhST_h0lIdx/",
+    "ratio": 6.5,
+    "niche": "web",
+    "at": "2026-12-23"
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "idea-205",
+   "title": "Tortoise Gets A 3D-Printed Shell 😮",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "3.6x @zackdfilms's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "zackdfilms",
+    "url": "https://www.instagram.com/reel/DhJB8HbQ7PG/",
+    "ratio": 3.6,
+    "niche": "broad",
+    "at": "2026-12-19"
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "idea-206",
+   "title": "Gamifying our 2027 side quests with a little help from #Cora in Canva. 🗓️",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "3.3x @canva's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "canva",
+    "url": "https://www.instagram.com/reel/DhPydItzZfR/",
+    "ratio": 3.3,
+    "niche": "web",
+    "at": "2026-12-22"
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "idea-207",
+   "title": "A gingerbread house that eats and leaves no crumbs.",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "3.2x @adobe's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "adobe",
+    "url": "https://www.instagram.com/reel/DhQW1LwOOkq/",
+    "ratio": 3.2,
+    "niche": "web",
+    "at": "2026-12-22"
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "idea-208",
+   "title": "Small business is, actually, all around ❤️",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "3.1x @godaddy's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "godaddy",
+    "url": "https://www.instagram.com/reel/DhSxAI9oHzu/",
+    "ratio": 3.1,
+    "niche": "web",
+    "at": "2026-12-23"
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-24"
   }
  ]
 }
