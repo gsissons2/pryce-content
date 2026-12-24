@@ -92,104 +92,140 @@
     "main": 292,
     "motels": 0
    }
+  },
+  {
+   "date": "2026-12-25",
+   "total": 330,
+   "views": {
+    "instagram": 254,
+    "facebook": null,
+    "tiktok": 0,
+    "youtube": 76
+   },
+   "posts": {
+    "instagram": 19,
+    "facebook": 27,
+    "tiktok": 0,
+    "youtube": 9
+   },
+   "accounts": {
+    "main": 330,
+    "motels": 0
+   }
   }
  ],
  "posts": {
   "2026-12-20-bnb-five-taps-walk/youtube": {
-   "views": 28,
-   "read": "2026-12-24"
+   "views": 29,
+   "read": "2026-12-25"
   },
   "2026-12-20-bnb-five-taps-walk/instagram": {
    "views": 11,
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   "2026-12-20-motel-24-a-night/instagram": {
    "views": 13,
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   "2026-12-20-tanglefern-cottages/instagram": {
    "views": 10,
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   "2026-12-21-tof-one-main-button/youtube": {
    "views": 14,
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   "2026-12-21-tof-one-main-button/instagram": {
    "views": 10,
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   "2026-12-21-sallowmere-glamping-story/instagram": {
    "views": 28,
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   "2026-12-21-sallowmere-glamping-story/youtube": {
-   "views": 4,
-   "read": "2026-12-24"
+   "views": 5,
+   "read": "2026-12-25"
   },
   "2026-12-21-tof-list-12-questions/instagram": {
    "views": 6,
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   "2026-12-21-tof-price-taps-walk/instagram": {
    "views": 39,
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   "2026-12-22-tof-designer-changes-first-story/youtube": {
    "views": 6,
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   "2026-12-22-tof-designer-changes-first-story/instagram": {
    "views": 20,
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   "2026-12-22-burst-pipe-three-days-race/youtube": {
    "views": 3,
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   "2026-12-22-burst-pipe-three-days-race/instagram": {
    "views": 35,
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   "2026-12-22-tof-arms-length-test/instagram": {
    "views": 11,
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   "2026-12-22-tof-same-cafe-two-websites/instagram": {
    "views": 8,
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   "2026-12-23-tof-open-today-race/youtube": {
    "views": 4,
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   "2026-12-23-tof-open-today-race/instagram": {
    "views": 11,
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   "2026-12-23-coppervane-electrical/instagram": {
    "views": 1,
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   "2026-12-23-roofers-tiles-off-walk/instagram": {
-   "views": 10,
-   "read": "2026-12-24"
+   "views": 11,
+   "read": "2026-12-25"
   },
   "2026-12-23-tof-quality-words-story/instagram": {
    "views": 6,
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   "2026-12-23-tof-quality-words-story/youtube": {
-   "views": 8,
-   "read": "2026-12-24"
+   "views": 7,
+   "read": "2026-12-25"
   },
   "2026-12-24-bnb-sixty-of-400-receipt/youtube": {
-   "views": 3,
-   "read": "2026-12-24"
+   "views": 5,
+   "read": "2026-12-25"
   },
   "2026-12-24-bnb-sixty-of-400-receipt/instagram": {
    "views": 3,
-   "read": "2026-12-24"
+   "read": "2026-12-25"
+  },
+  "2026-12-24-list-motel-website/instagram": {
+   "views": 2,
+   "read": "2026-12-25"
+  },
+  "2026-12-24-tof-one-tap-to-ring-walk/youtube": {
+   "views": 3,
+   "read": "2026-12-25"
+  },
+  "2026-12-24-tof-one-tap-to-ring-walk/instagram": {
+   "views": 14,
+   "read": "2026-12-25"
+  },
+  "2026-12-24-tof-why-websites-feel-fast-race/instagram": {
+   "views": 15,
+   "read": "2026-12-25"
   }
  }
 }
