@@ -333,6 +333,12 @@
    "id": "18018480683760733",
    "url": "https://www.instagram.com/p/DhUu0Uxjyd5/",
    "at": "2026-12-24T08:05:00Z"
+  },
+  "tiktok": {
+   "id": "6b2cd925c1f8bb25af3767e8",
+   "url": null,
+   "at": "2026-12-24T08:35:04Z",
+   "platform_id": "v_inbox_url~v2.7722786056164313094"
   }
  },
  "hooks": [
