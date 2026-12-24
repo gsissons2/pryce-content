@@ -4987,6 +4987,48 @@
    "status": "breakout",
    "specs": [],
    "added": "2026-12-24"
+  },
+  {
+   "id": "idea-238",
+   "title": "My biggest giveaway ever? I bought 100 cars and this Sunday I’ll be live on whatnot giving them to you for free!",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "3.9x @mrbeast's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "mrbeast",
+    "url": "https://www.instagram.com/reel/DgQ999Mi7Xm/",
+    "ratio": 3.9,
+    "niche": "broad",
+    "at": "2026-11-28"
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "idea-239",
+   "title": "Most fun I’ve had with a claw machine 😁",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "3.1x @mrbeast's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "mrbeast",
+    "url": "https://www.instagram.com/reel/DhGSfXqtB2v/",
+    "ratio": 3.1,
+    "niche": "broad",
+    "at": "2026-12-18"
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-24"
   }
  ]
 }
