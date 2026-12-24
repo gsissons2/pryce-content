@@ -171,6 +171,12 @@
    "url": "https://www.instagram.com/reel/DhUCC_LAzsK/",
    "at": "2026-12-24T01:33:55Z",
    "trial": "refused"
+  },
+  "tiktok": {
+   "id": "6b2c7ae31f28ea3cd5ae74ac",
+   "url": null,
+   "at": "2026-12-24T01:52:54Z",
+   "platform_id": "v_inbox_url~v2.7722682199748855814"
   }
  }
 }
