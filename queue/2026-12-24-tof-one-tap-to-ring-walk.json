@@ -160,6 +160,17 @@
    "url": "https://www.youtube.com/watch?v=pbqG72PJ7HI",
    "at": "2026-12-24T01:27:02Z",
    "platform_id": "pbqG72PJ7HI"
+  },
+  "facebook": {
+   "id": "1947149523320458",
+   "url": "https://www.facebook.com/reel/1947149523320458/",
+   "at": "2026-12-24T01:33:19Z"
+  },
+  "instagram": {
+   "id": "18365117833247435",
+   "url": "https://www.instagram.com/reel/DhUCC_LAzsK/",
+   "at": "2026-12-24T01:33:55Z",
+   "trial": "refused"
   }
  }
 }
