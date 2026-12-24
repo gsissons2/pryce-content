@@ -347,5 +347,17 @@
    "text": "Is your motel website missing any of these 25 things?",
    "score": 6
   }
- ]
+ ],
+ "failed": {
+  "linkedin": {
+   "at": "2026-12-24T01:07:23Z",
+   "error": "LinkedIn document initializeUpload: HTTP 401: {\"status\":401,\"code\":\"AUTHENTICATION_FAILED\",\"message\":\"Could not authenticate\"}",
+   "history": [
+    {
+     "at": "2026-12-24T01:07:23Z",
+     "error": "LinkedIn document initializeUpload: HTTP 401: {\"status\":401,\"code\":\"AUTHENTICATION_FAILED\",\"message\":\"Could not authenticate\"}"
+    }
+   ]
+  }
+ }
 }
