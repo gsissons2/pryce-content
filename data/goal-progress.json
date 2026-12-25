@@ -112,120 +112,164 @@
     "main": 330,
     "motels": 0
    }
+  },
+  {
+   "date": "2026-12-26",
+   "total": 570,
+   "views": {
+    "instagram": 482,
+    "facebook": null,
+    "tiktok": 0,
+    "youtube": 88
+   },
+   "posts": {
+    "instagram": 23,
+    "facebook": 33,
+    "tiktok": 0,
+    "youtube": 11
+   },
+   "accounts": {
+    "main": 570,
+    "motels": 0
+   }
   }
  ],
  "posts": {
   "2026-12-20-bnb-five-taps-walk/youtube": {
    "views": 29,
-   "read": "2026-12-25"
+   "read": "2026-12-26"
   },
   "2026-12-20-bnb-five-taps-walk/instagram": {
    "views": 11,
-   "read": "2026-12-25"
+   "read": "2026-12-26"
   },
   "2026-12-20-motel-24-a-night/instagram": {
    "views": 13,
-   "read": "2026-12-25"
+   "read": "2026-12-26"
   },
   "2026-12-20-tanglefern-cottages/instagram": {
    "views": 10,
-   "read": "2026-12-25"
+   "read": "2026-12-26"
   },
   "2026-12-21-tof-one-main-button/youtube": {
    "views": 14,
-   "read": "2026-12-25"
+   "read": "2026-12-26"
   },
   "2026-12-21-tof-one-main-button/instagram": {
    "views": 10,
-   "read": "2026-12-25"
+   "read": "2026-12-26"
   },
   "2026-12-21-sallowmere-glamping-story/instagram": {
    "views": 28,
-   "read": "2026-12-25"
+   "read": "2026-12-26"
   },
   "2026-12-21-sallowmere-glamping-story/youtube": {
    "views": 5,
-   "read": "2026-12-25"
+   "read": "2026-12-26"
   },
   "2026-12-21-tof-list-12-questions/instagram": {
    "views": 6,
-   "read": "2026-12-25"
+   "read": "2026-12-26"
   },
   "2026-12-21-tof-price-taps-walk/instagram": {
    "views": 39,
-   "read": "2026-12-25"
+   "read": "2026-12-26"
   },
   "2026-12-22-tof-designer-changes-first-story/youtube": {
    "views": 6,
-   "read": "2026-12-25"
+   "read": "2026-12-26"
   },
   "2026-12-22-tof-designer-changes-first-story/instagram": {
    "views": 20,
-   "read": "2026-12-25"
+   "read": "2026-12-26"
   },
   "2026-12-22-burst-pipe-three-days-race/youtube": {
    "views": 3,
-   "read": "2026-12-25"
+   "read": "2026-12-26"
   },
   "2026-12-22-burst-pipe-three-days-race/instagram": {
    "views": 35,
-   "read": "2026-12-25"
+   "read": "2026-12-26"
   },
   "2026-12-22-tof-arms-length-test/instagram": {
    "views": 11,
-   "read": "2026-12-25"
+   "read": "2026-12-26"
   },
   "2026-12-22-tof-same-cafe-two-websites/instagram": {
    "views": 8,
-   "read": "2026-12-25"
+   "read": "2026-12-26"
   },
   "2026-12-23-tof-open-today-race/youtube": {
    "views": 4,
-   "read": "2026-12-25"
+   "read": "2026-12-26"
   },
   "2026-12-23-tof-open-today-race/instagram": {
    "views": 11,
-   "read": "2026-12-25"
+   "read": "2026-12-26"
   },
   "2026-12-23-coppervane-electrical/instagram": {
    "views": 1,
-   "read": "2026-12-25"
+   "read": "2026-12-26"
   },
   "2026-12-23-roofers-tiles-off-walk/instagram": {
    "views": 11,
-   "read": "2026-12-25"
+   "read": "2026-12-26"
   },
   "2026-12-23-tof-quality-words-story/instagram": {
    "views": 6,
-   "read": "2026-12-25"
+   "read": "2026-12-26"
   },
   "2026-12-23-tof-quality-words-story/youtube": {
    "views": 7,
-   "read": "2026-12-25"
+   "read": "2026-12-26"
   },
   "2026-12-24-bnb-sixty-of-400-receipt/youtube": {
-   "views": 5,
-   "read": "2026-12-25"
+   "views": 6,
+   "read": "2026-12-26"
   },
   "2026-12-24-bnb-sixty-of-400-receipt/instagram": {
    "views": 3,
-   "read": "2026-12-25"
+   "read": "2026-12-26"
   },
   "2026-12-24-list-motel-website/instagram": {
    "views": 2,
-   "read": "2026-12-25"
+   "read": "2026-12-26"
   },
   "2026-12-24-tof-one-tap-to-ring-walk/youtube": {
    "views": 3,
-   "read": "2026-12-25"
+   "read": "2026-12-26"
   },
   "2026-12-24-tof-one-tap-to-ring-walk/instagram": {
    "views": 14,
-   "read": "2026-12-25"
+   "read": "2026-12-26"
   },
   "2026-12-24-tof-why-websites-feel-fast-race/instagram": {
    "views": 15,
-   "read": "2026-12-25"
+   "read": "2026-12-26"
+  },
+  "2026-12-25-kinetic-holiday-hours/instagram": {
+   "views": 4,
+   "read": "2026-12-26"
+  },
+  "2026-12-25-kinetic-holiday-hours/youtube": {
+   "views": 11,
+   "read": "2026-12-26"
+  },
+  "2026-12-25-race-which-answers-first/instagram": {
+   "views": 101,
+   "read": "2026-12-26"
+  },
+  "2026-12-25-sallowmere-glamping/instagram": {
+   "views": 5,
+   "read": "2026-12-26"
+  },
+  "2026-12-26-walk-count-the-presses/youtube": {
+   "views": 0,
+   "read": "2026-12-26"
+  },
+  "2026-12-26-walk-count-the-presses/instagram": {
+   "views": 118,
+   "read": "2026-12-26"
   }
  }
 }
