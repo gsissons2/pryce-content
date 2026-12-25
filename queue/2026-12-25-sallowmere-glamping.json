@@ -148,7 +148,18 @@
    "sub": "I’ll message you a link to ask for your free check. I look at it on a phone and tell you what to fix first, in plain English."
   }
  },
- "published": {},
+ "published": {
+  "facebook": {
+   "id": "1424105964130333_122107127961589562",
+   "url": "https://www.facebook.com/122100068655589562/posts/122107127961589562",
+   "at": "2026-12-25T08:02:47Z"
+  },
+  "instagram": {
+   "id": "18118108907155101",
+   "url": "https://www.instagram.com/p/DhXTc7vjeiy/",
+   "at": "2026-12-25T08:03:36Z"
+  }
+ },
  "failed": {
   "linkedin": {
    "at": "2026-12-25T01:22:24Z",
