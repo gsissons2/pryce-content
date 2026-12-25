@@ -5029,6 +5029,90 @@
    "status": "breakout",
    "specs": [],
    "added": "2026-12-24"
+  },
+  {
+   "id": "idea-240",
+   "title": "Neste Natal, não se deixe de fora da sua própria lista. Você também merece esse cuidado!❤️",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "31.2x @karolainewaysla's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "karolainewaysla",
+    "url": "https://www.instagram.com/reel/DhWBX60SViB/",
+    "ratio": 31.2,
+    "niche": "web",
+    "at": "2026-12-24"
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "idea-241",
+   "title": "Happy holidays from the Readymag team 🎄",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "5.0x @readymag's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "readymag",
+    "url": "https://www.instagram.com/reel/DhVaYG_sYYf/",
+    "ratio": 5.0,
+    "niche": "web",
+    "at": "2026-12-24"
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "idea-242",
+   "title": "How Tarantula Hairs Can Blind You 😵",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "3.4x @zackdfilms's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "zackdfilms",
+    "url": "https://www.instagram.com/reel/DhL0gLRhawc/",
+    "ratio": 3.4,
+    "niche": "broad",
+    "at": "2026-12-20"
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "idea-243",
+   "title": "Unfortunately, we've discovered another way to romanticize our reading habits with #Cora. 📚",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "3.2x @canva's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "canva",
+    "url": "https://www.instagram.com/reel/DhFfYR2AwYY/",
+    "ratio": 3.2,
+    "niche": "web",
+    "at": "2026-12-18"
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-25"
   }
  ]
 }
