@@ -106,6 +106,17 @@
    "sub": "Check the hours on your own website tonight."
   }
  },
- "published": {},
+ "published": {
+  "facebook": {
+   "id": "1727031792331812",
+   "url": "https://www.facebook.com/reel/1727031792331812/",
+   "at": "2026-12-25T01:36:28Z"
+  },
+  "instagram": {
+   "id": "18129685715515872",
+   "url": "https://www.instagram.com/reel/DhWnMreAb2N/",
+   "at": "2026-12-25T01:37:00Z"
+  }
+ },
  "instagramGrid": false
 }
