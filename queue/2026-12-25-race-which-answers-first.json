@@ -155,6 +155,18 @@
    "sub": "Ask a friend to find one answer on your website. Time them."
   }
  },
- "published": {},
+ "published": {
+  "facebook": {
+   "id": "1183875394613476",
+   "url": "https://www.facebook.com/reel/1183875394613476/",
+   "at": "2026-12-25T09:37:33Z"
+  },
+  "instagram": {
+   "id": "18143868109633870",
+   "url": "https://www.instagram.com/reel/DhXeQbAgKie/",
+   "at": "2026-12-25T09:38:08Z",
+   "trial": "refused"
+  }
+ },
  "instagramGrid": false
 }
