@@ -156,6 +156,13 @@
    "sub": "Count the presses to your price or your phone number."
   }
  },
- "published": {},
+ "published": {
+  "youtube": {
+   "id": "6b2ed16f3c803cdef8c6b093",
+   "url": "https://www.youtube.com/watch?v=Kr_JbuER1gY",
+   "at": "2026-12-25T20:26:27Z",
+   "platform_id": "Kr_JbuER1gY"
+  }
+ },
  "instagramGrid": false
 }
