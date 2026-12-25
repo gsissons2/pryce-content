@@ -148,5 +148,17 @@
    "sub": "I’ll message you a link to ask for your free check. I look at it on a phone and tell you what to fix first, in plain English."
   }
  },
- "published": {}
+ "published": {},
+ "failed": {
+  "linkedin": {
+   "at": "2026-12-25T01:05:57Z",
+   "error": "LinkedIn document initializeUpload: HTTP 401: {\"status\":401,\"code\":\"AUTHENTICATION_FAILED\",\"message\":\"Could not authenticate\"}",
+   "history": [
+    {
+     "at": "2026-12-25T01:05:57Z",
+     "error": "LinkedIn document initializeUpload: HTTP 401: {\"status\":401,\"code\":\"AUTHENTICATION_FAILED\",\"message\":\"Could not authenticate\"}"
+    }
+   ]
+  }
+ }
 }
