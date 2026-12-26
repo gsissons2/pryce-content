@@ -165,7 +165,18 @@
   },
   "beforeLabel": "Before"
  },
- "published": {},
+ "published": {
+  "facebook": {
+   "id": "1424105964130333_122108228697589562",
+   "url": "https://www.facebook.com/122100068655589562/posts/122108228697589562",
+   "at": "2026-12-26T08:02:56Z"
+  },
+  "instagram": {
+   "id": "18144722815725918",
+   "url": "https://www.instagram.com/p/DhZ4QUjjdZf/",
+   "at": "2026-12-26T08:03:44Z"
+  }
+ },
  "failed": {
   "linkedin": {
    "at": "2026-12-26T01:22:28Z",
