@@ -137,6 +137,18 @@
    "sub": "Check your own website tonight."
   }
  },
- "published": {},
+ "published": {
+  "facebook": {
+   "id": "1748851153157200",
+   "url": "https://www.facebook.com/reel/1748851153157200/",
+   "at": "2026-12-26T09:37:32Z"
+  },
+  "instagram": {
+   "id": "17947975686391044",
+   "url": "https://www.instagram.com/reel/DhaDDLmNr9S/",
+   "at": "2026-12-26T09:38:06Z",
+   "trial": "refused"
+  }
+ },
  "instagramGrid": false
 }
