@@ -98,5 +98,16 @@
    "hookTag": "Your website"
   }
  },
- "published": {}
+ "published": {
+  "facebook": {
+   "id": "1735919857968331",
+   "url": "https://www.facebook.com/reel/1735919857968331/",
+   "at": "2026-12-26T01:39:13Z"
+  },
+  "instagram": {
+   "id": "18508086250105788",
+   "url": "https://www.instagram.com/reel/DhZMT3EyMcR/",
+   "at": "2026-12-26T01:39:50Z"
+  }
+ }
 }
