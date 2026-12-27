@@ -104,11 +104,11 @@
    "added": "2026-12-23",
    "dry": 0,
    "errors": 0,
-   "lastOutlier": "2026-12-26",
-   "lastScan": "2026-12-26T20:58:58.225006+00:00",
+   "lastOutlier": "2026-12-27",
+   "lastScan": "2026-12-27T20:47:13.910304+00:00",
    "niche": "broad",
-   "outliers": 10,
-   "runs": 5
+   "outliers": 12,
+   "runs": 6
   },
   "codiesanchez": {
    "added": "2026-12-22",
@@ -124,11 +124,11 @@
    "added": "2026-12-23",
    "dry": 0,
    "errors": 0,
-   "lastOutlier": "2026-12-26",
-   "lastScan": "2026-12-26T20:58:58.225006+00:00",
+   "lastOutlier": "2026-12-27",
+   "lastScan": "2026-12-27T20:47:13.910304+00:00",
    "niche": "broad",
-   "outliers": 40,
-   "runs": 5
+   "outliers": 47,
+   "runs": 6
   },
   "danmartell": {
    "added": "2026-12-22",
@@ -144,21 +144,21 @@
    "added": "2026-12-23",
    "dry": 0,
    "errors": 0,
-   "lastOutlier": "2026-12-26",
-   "lastScan": "2026-12-26T20:58:58.225006+00:00",
+   "lastOutlier": "2026-12-27",
+   "lastScan": "2026-12-27T20:47:13.910304+00:00",
    "niche": "broad",
-   "outliers": 1,
-   "runs": 5
+   "outliers": 2,
+   "runs": 6
   },
   "directbookingsuccess": {
    "added": "2026-12-23",
-   "dry": 5,
+   "dry": 6,
    "errors": 0,
    "lastOutlier": null,
-   "lastScan": "2026-12-26T20:58:58.225006+00:00",
+   "lastScan": "2026-12-27T20:47:13.910304+00:00",
    "niche": "broad",
    "outliers": 0,
-   "runs": 5
+   "runs": 6
   },
   "entrepreneur": {
    "added": "2026-12-22",
@@ -311,13 +311,13 @@
   },
   "jayshetty": {
    "added": "2026-12-23",
-   "dry": 0,
+   "dry": 1,
    "errors": 0,
    "lastOutlier": "2026-12-26",
-   "lastScan": "2026-12-26T20:58:58.225006+00:00",
+   "lastScan": "2026-12-27T20:47:13.910304+00:00",
    "niche": "broad",
    "outliers": 5,
-   "runs": 5
+   "runs": 6
   },
   "karolainewaysla": {
    "added": "2026-12-22",
@@ -361,13 +361,13 @@
   },
   "marketingharry": {
    "added": "2026-12-23",
-   "dry": 5,
+   "dry": 6,
    "errors": 0,
    "lastOutlier": null,
-   "lastScan": "2026-12-26T20:58:58.225006+00:00",
+   "lastScan": "2026-12-27T20:47:13.910304+00:00",
    "niche": "broad",
    "outliers": 0,
-   "runs": 5
+   "runs": 6
   },
   "meredithmarsh.co": {
    "added": "2026-12-22",
@@ -383,11 +383,11 @@
    "added": "2026-12-23",
    "dry": 0,
    "errors": 0,
-   "lastOutlier": "2026-12-26",
-   "lastScan": "2026-12-26T20:58:58.225006+00:00",
+   "lastOutlier": "2026-12-27",
+   "lastScan": "2026-12-27T20:47:13.910304+00:00",
    "niche": "broad",
-   "outliers": 16,
-   "runs": 5
+   "outliers": 20,
+   "runs": 6
   },
   "nataliebarbu": {
    "added": "2026-12-22",
@@ -463,11 +463,11 @@
    "added": "2026-12-23",
    "dry": 0,
    "errors": 0,
-   "lastOutlier": "2026-12-26",
-   "lastScan": "2026-12-26T20:58:58.225006+00:00",
+   "lastOutlier": "2026-12-27",
+   "lastScan": "2026-12-27T20:47:13.910304+00:00",
    "niche": "broad",
-   "outliers": 21,
-   "runs": 5
+   "outliers": 24,
+   "runs": 6
   },
   "sabrisuby": {
    "added": "2026-12-22",
@@ -511,13 +511,13 @@
   },
   "siteminder": {
    "added": "2026-12-23",
-   "dry": 5,
+   "dry": 6,
    "errors": 0,
    "lastOutlier": null,
-   "lastScan": "2026-12-26T20:58:58.225006+00:00",
+   "lastScan": "2026-12-27T20:47:13.910304+00:00",
    "niche": "broad",
    "outliers": 0,
-   "runs": 5
+   "runs": 6
   },
   "softr.io": {
    "added": "2026-12-22",
@@ -570,13 +570,13 @@
   },
   "thecopywriterclub": {
    "added": "2026-12-23",
-   "dry": 5,
+   "dry": 6,
    "errors": 0,
    "lastOutlier": null,
-   "lastScan": "2026-12-26T20:58:58.225006+00:00",
+   "lastScan": "2026-12-27T20:47:13.910304+00:00",
    "niche": "broad",
    "outliers": 0,
-   "runs": 5
+   "runs": 6
   },
   "thedesigncanvas": {
    "added": "2026-12-22",
@@ -610,13 +610,13 @@
   },
   "tradiemarketing": {
    "added": "2026-12-23",
-   "dry": 5,
+   "dry": 6,
    "errors": 0,
    "lastOutlier": null,
-   "lastScan": "2026-12-26T20:58:58.225006+00:00",
+   "lastScan": "2026-12-27T20:47:13.910304+00:00",
    "niche": "broad",
    "outliers": 0,
-   "runs": 5
+   "runs": 6
   },
   "uxui_shrut": {
    "added": "2026-12-22",
