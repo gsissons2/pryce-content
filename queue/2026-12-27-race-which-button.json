@@ -152,6 +152,13 @@
    "sub": "Tap the biggest button on your own website. What does it do?"
   }
  },
- "published": {},
+ "published": {
+  "youtube": {
+   "id": "6b3069f611ad8f7a2559f839",
+   "url": "https://www.youtube.com/watch?v=tnQ38OxCDJ8",
+   "at": "2026-12-27T01:29:30Z",
+   "platform_id": "tnQ38OxCDJ8"
+  }
+ },
  "instagramGrid": false
 }
