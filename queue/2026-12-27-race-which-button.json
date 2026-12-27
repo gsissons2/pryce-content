@@ -169,6 +169,12 @@
    "url": "https://www.instagram.com/reel/DhbwaNQRbiW/",
    "at": "2026-12-27T01:33:44Z",
    "trial": "refused"
+  },
+  "tiktok": {
+   "id": "6b306f575afbcb5d44f10113",
+   "url": null,
+   "at": "2026-12-27T01:52:57Z",
+   "platform_id": "v_inbox_url~v2.7723795381951383604"
   }
  },
  "instagramGrid": false
