@@ -128,6 +128,18 @@
    "hookTag": "Website rebuild"
   }
  },
- "published": {},
+ "published": {
+  "facebook": {
+   "id": "1009917325172188",
+   "url": "https://www.facebook.com/reel/1009917325172188/",
+   "at": "2026-12-27T09:37:34Z"
+  },
+  "instagram": {
+   "id": "18475097203142821",
+   "url": "https://www.instagram.com/reel/Dhcn2TXu2Le/",
+   "at": "2026-12-27T09:38:08Z",
+   "trial": "refused"
+  }
+ },
  "instagramGrid": false
 }

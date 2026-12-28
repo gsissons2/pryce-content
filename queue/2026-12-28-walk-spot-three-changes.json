@@ -145,6 +145,24 @@
    "sub": "Look for the same three on your own website."
   }
  },
- "published": {},
+ "published": {
+  "youtube": {
+   "id": "6b317450d89365a98336f458",
+   "url": "https://www.youtube.com/watch?v=QEzvXS3REak",
+   "at": "2026-12-27T20:25:56Z",
+   "platform_id": "QEzvXS3REak"
+  },
+  "facebook": {
+   "id": "1965850791054487",
+   "url": "https://www.facebook.com/reel/1965850791054487/",
+   "at": "2026-12-27T20:33:07Z"
+  },
+  "instagram": {
+   "id": "17964722631263472",
+   "url": "https://www.instagram.com/reel/Dhdy3s9MOjZ/",
+   "at": "2026-12-27T20:33:33Z",
+   "trial": "refused"
+  }
+ },
  "instagramGrid": false
 }

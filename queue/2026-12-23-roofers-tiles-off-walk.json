@@ -151,5 +151,17 @@
   },
   "counterLabel": "presses"
  },
- "published": {}
+ "published": {
+  "facebook": {
+   "id": "1183342351227269",
+   "url": "https://www.facebook.com/reel/1183342351227269/",
+   "at": "2026-12-23T09:38:28Z"
+  },
+  "instagram": {
+   "id": "18152473615577811",
+   "url": "https://www.instagram.com/reel/DhSUxdSAxEi/",
+   "at": "2026-12-23T09:39:02Z",
+   "trial": "refused"
+  }
+ }
 }

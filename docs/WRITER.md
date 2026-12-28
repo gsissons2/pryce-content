@@ -94,6 +94,7 @@ A top post may end on "Follow Pryce Digital" or "Save this". A game post may ask
 2. Read the newest `swipe-file` digest issue and `data/breakouts.json` (Reels that beat their own account's median, from ~1,000 creators scanned daily). New ones sit in the bank as status `breakout`: for the best, write a Pryce angle (title, funnel, pillar, bigQuestion, hooks) and set status `new`. Borrow the structure, never the words, footage, music or look. Aim for at least 5 new breakout-based ideas a week, mostly top.
 3. Put `"idea": "<idea id>"` at the top of every spec. `python engine/ideas.py sync` marks ideas scheduled and then posted; the board shows them.
 4. A top idea must pass `python engine/ideas.py check` (the same words test as posts).
+5. **22 Dec queue rebalance:** 17 queued middle posts (24 Dec to 10 Jan) were switched to save endings so the queue reads 60 top / 11 middle / 4 bottom of 75. Several are still commission or lost-booking topics (middle ideas with a save ending), so from the week of 11 Jan new top posts come from the idea bank only.
 
 ## Lane accounts (Graham, 20 Dec 2026)
 

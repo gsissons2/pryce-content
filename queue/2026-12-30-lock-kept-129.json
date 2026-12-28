@@ -1,14 +1,14 @@
 {
  "id": "2026-12-30-lock-kept-129",
  "format": "scene-video",
- "funnel": "middle",
+ "funnel": "top",
  "design": 2,
  "instagramGrid": false,
  "schedule": {
   "instagram": "2026-12-30T20:30:00+11:00"
  },
  "captions": {
-  "instagram": "Caravan park booking page: can your website take a booking at 10 at night?\nSchool-holiday parents book after the kids are in bed. Two bookings, $540 and $320, come to $860. When they come through Booking.com, about 15% of that, $129, goes in commission. When the guest books on your own website, you keep it.\n\nComment AUDIT for a free check of your website. I’ll send you a link to book it, then look at your website on a phone and tell you what to fix first.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #smallbusinessowner"
+  "instagram": "Caravan park booking page: can your website take a booking at 10 at night?\nSchool-holiday parents book after the kids are in bed. Two bookings, $540 and $320, come to $860. When they come through Booking.com, about 15% of that, $129, goes in commission. When the guest books on your own website, you keep it.\n\nSave this, and try booking a night on your own website tonight. Follow for one website fix a day.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #smallbusinessowner"
  },
  "alt": [],
  "hooks": [
@@ -92,13 +92,14 @@
    {
     "time": "11:05",
     "text": "",
-    "vo": "[warm] Comment AUDIT for a free check of your website."
+    "vo": "[warm] Save this, and book a night on your own website tonight."
    }
   ],
   "cta": {
-   "word": "AUDIT",
-   "kicker": "Want a free check of your website?",
-   "sub": "I’ll send you a link to book it. I look at your website on a phone and tell you what to fix first."
+   "mode": "save",
+   "kicker": "Try it tonight",
+   "headline": "Save this.",
+   "sub": "Book a night on your own website. How many steps did it take?"
   },
   "audience": "Caravan park owners"
  },

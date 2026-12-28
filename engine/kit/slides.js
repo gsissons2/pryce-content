@@ -511,6 +511,11 @@
     if (fmt.crops) placeCrops(fmt.crops(spec.data, params.slide, spec), spec.data, checks);
     if (fmt.place) fmt.place(spec.data, params.slide, checks);
     runChecks(stage.querySelector(".slide"), fmt.needsLabel, checks);
+    // Graham, 22 Dec 2026: on the CI runner Chrome sometimes leaves parts of a light slide's textured background
+    // unpainted, so the black page showed through and black headline words vanished ("dark grey on black").
+    // The page behind the slide now takes the slide's own colour, so any unpainted patch is the right colour.
+    { const sl = stage.querySelector(".slide"), bgc = sl && getComputedStyle(sl).backgroundColor;
+      if (bgc) { document.documentElement.style.background = bgc; document.body.style.background = bgc; stage.style.background = bgc; } }
     return checks;
   };
 })();

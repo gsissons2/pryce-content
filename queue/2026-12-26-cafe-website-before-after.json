@@ -165,5 +165,43 @@
   },
   "beforeLabel": "Before"
  },
- "published": {}
+ "published": {
+  "facebook": {
+   "id": "1424105964130333_122108228697589562",
+   "url": "https://www.facebook.com/122100068655589562/posts/122108228697589562",
+   "at": "2026-12-26T08:02:56Z"
+  },
+  "instagram": {
+   "id": "18144722815725918",
+   "url": "https://www.instagram.com/p/DhZ4QUjjdZf/",
+   "at": "2026-12-26T08:03:44Z"
+  },
+  "tiktok": {
+   "id": "6b2f7c243f714ea8ac32dcaf",
+   "url": null,
+   "at": "2026-12-26T08:35:02Z",
+   "platform_id": "v_inbox_url~v2.7723528010011363346"
+  }
+ },
+ "failed": {
+  "linkedin": {
+   "at": "2026-12-26T01:22:28Z",
+   "error": "LinkedIn document initializeUpload: HTTP 401: {\"status\":401,\"code\":\"AUTHENTICATION_FAILED\",\"message\":\"Could not authenticate\"}",
+   "history": [
+    {
+     "at": "2026-12-26T01:07:54Z",
+     "error": "LinkedIn document initializeUpload: HTTP 401: {\"status\":401,\"code\":\"AUTHENTICATION_FAILED\",\"message\":\"Could not authenticate\"}"
+    },
+    {
+     "at": "2026-12-26T01:13:02Z",
+     "error": "LinkedIn document initializeUpload: HTTP 401: {\"status\":401,\"code\":\"AUTHENTICATION_FAILED\",\"message\":\"Could not authenticate\"}"
+    },
+    {
+     "at": "2026-12-26T01:22:28Z",
+     "error": "LinkedIn document initializeUpload: HTTP 401: {\"status\":401,\"code\":\"AUTHENTICATION_FAILED\",\"message\":\"Could not authenticate\"}"
+    }
+   ],
+   "gave_up": true
+  }
+ }
 }

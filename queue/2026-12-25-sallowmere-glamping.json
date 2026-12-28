@@ -148,5 +148,43 @@
    "sub": "I’ll message you a link to ask for your free check. I look at it on a phone and tell you what to fix first, in plain English."
   }
  },
- "published": {}
+ "published": {
+  "facebook": {
+   "id": "1424105964130333_122107127961589562",
+   "url": "https://www.facebook.com/122100068655589562/posts/122107127961589562",
+   "at": "2026-12-25T08:02:47Z"
+  },
+  "instagram": {
+   "id": "18118108907155101",
+   "url": "https://www.instagram.com/p/DhXTc7vjeiy/",
+   "at": "2026-12-25T08:03:36Z"
+  },
+  "tiktok": {
+   "id": "6b2e2ac544fb23d59e43c851",
+   "url": null,
+   "at": "2026-12-25T08:35:37Z",
+   "platform_id": "v_inbox_url~v2.7723157259706009620"
+  }
+ },
+ "failed": {
+  "linkedin": {
+   "at": "2026-12-25T01:22:24Z",
+   "error": "LinkedIn document initializeUpload: HTTP 401: {\"status\":401,\"code\":\"AUTHENTICATION_FAILED\",\"message\":\"Could not authenticate\"}",
+   "history": [
+    {
+     "at": "2026-12-25T01:05:57Z",
+     "error": "LinkedIn document initializeUpload: HTTP 401: {\"status\":401,\"code\":\"AUTHENTICATION_FAILED\",\"message\":\"Could not authenticate\"}"
+    },
+    {
+     "at": "2026-12-25T01:12:20Z",
+     "error": "LinkedIn document initializeUpload: HTTP 401: {\"status\":401,\"code\":\"AUTHENTICATION_FAILED\",\"message\":\"Could not authenticate\"}"
+    },
+    {
+     "at": "2026-12-25T01:22:24Z",
+     "error": "LinkedIn document initializeUpload: HTTP 401: {\"status\":401,\"code\":\"AUTHENTICATION_FAILED\",\"message\":\"Could not authenticate\"}"
+    }
+   ],
+   "gave_up": true
+  }
+ }
 }

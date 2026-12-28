@@ -152,5 +152,17 @@
   },
   "clockSec": 4
  },
- "published": {}
+ "published": {
+  "facebook": {
+   "id": "1185993730677946",
+   "url": "https://www.facebook.com/reel/1185993730677946/",
+   "at": "2026-12-24T09:37:24Z"
+  },
+  "instagram": {
+   "id": "17949977442379968",
+   "url": "https://www.instagram.com/reel/DhU5cf-pesa/",
+   "at": "2026-12-24T09:37:58Z",
+   "trial": "refused"
+  }
+ }
 }
