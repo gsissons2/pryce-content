@@ -13,8 +13,10 @@ What "views" means on each platform:
 - Instagram: the `views` insight of the post (Reels and carousels), from Meta.
 - Facebook: `post_media_view` for a photo post, `fb_reels_total_plays` for a Reel, from Meta. Older names
   are tried when Meta refuses those. Needs the Page token to carry read_insights.
-- TikTok and YouTube: `views` from Zernio's analytics (its Analytics add-on). TikTok inbox drafts have
-  no numbers until they are posted from the app, so they are not counted.
+- TikTok and YouTube: `views` from Zernio's analytics (its Analytics add-on). A TikTok that went to the
+  inbox as a draft and was then posted by hand has no API numbers: it counts once it is marked posted
+  (published.tiktok.handPosted, from the Content Lab) or listed in data/tiktok-views.json, and its views
+  come from that file (read off the public profile in a browser: TikTok shows no numbers to a script).
 
 Lane accounts (publish/accounts.py): posts in queue/lanes/<lane>/ count in the total like any other post,
 each read with its own lane's token, and a "By account" line splits the total when a lane has posted.
@@ -42,6 +44,7 @@ from .http import Http
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "config" / "goal.json"
 DATA = ROOT / "data" / "goal-progress.json"
+HAND = ROOT / "data" / "tiktok-views.json"
 MEL = ZoneInfo("Australia/Melbourne")
 NAMES = {"instagram": "Instagram", "facebook": "Facebook", "tiktok": "TikTok", "youtube": "YouTube"}
 PLATFORMS = ("instagram", "facebook", "tiktok", "youtube")
@@ -81,21 +84,48 @@ def family(spec: dict) -> str:
     return f
 
 
-def window_posts(specs: list[dict], cfg: dict) -> list[dict]:
-    """One row per post per platform that went out inside the goal window. Drafts are not posts."""
+def load_hand(path: Path = HAND) -> dict:
+    """{spec id: {"url", "views", "read", ...}} for TikToks posted by hand from the inbox."""
+    try:
+        return json.loads(path.read_text()).get("videos") or {}
+    except (OSError, ValueError):
+        return {}
+
+
+def window_posts(specs: list[dict], cfg: dict, hand: dict | None = None) -> list[dict]:
+    """One row per post per platform that went out inside the goal window. Drafts are not posts, unless a
+    TikTok draft was then posted by hand (handPosted, or listed in data/tiktok-views.json)."""
+    hand = hand or {}
     rows = []
     for spec in specs:
+        sid = spec.get("id", "?")
         for platform, entry in (spec.get("published") or {}).items():
             if platform not in cfg["platforms"] or not isinstance(entry, dict):
                 continue
-            if not entry.get("id") or not entry.get("at") or "inbox" in str(entry.get("platform_id", "")):
+            if not entry.get("id") or not entry.get("at"):
                 continue
-            at = _t(entry["at"])
+            by_hand = False
+            if "inbox" in str(entry.get("platform_id", "")):
+                if platform != "tiktok" or not (entry.get("handPosted") or sid in hand):
+                    continue
+                by_hand = True
+            at = _t(entry.get("handPosted") or (hand.get(sid) or {}).get("posted") or entry["at"]) if by_hand \
+                else _t(entry["at"])
             if cfg["start"] <= at < cfg["end"]:
-                rows.append({"key": f"{spec.get('id', '?')}/{platform}", "id": spec.get("id", "?"), "platform": platform,
-                             "post_id": str(entry["id"]), "at": at, "spec": spec,
+                rows.append({"key": f"{sid}/{platform}", "id": sid, "platform": platform,
+                             "post_id": str(entry["id"]), "at": at, "spec": spec, "hand": by_hand,
                              "account": accounts.lane_of(spec) or accounts.MAIN})
     return rows
+
+
+def hand_readings(rows: list[dict], hand: dict) -> dict:
+    """{post key: {"views", "read"}} from data/tiktok-views.json, for TikToks with no API numbers."""
+    out = {}
+    for r in rows:
+        v = hand.get(r["id"]) if r["platform"] == "tiktok" else None
+        if v and isinstance(v.get("views"), int) and v.get("read"):
+            out[r["key"]] = {"views": v["views"], "read": v["read"]}
+    return out
 
 
 # ---------------------------------------------------------------- reading views
@@ -117,8 +147,18 @@ def ig_views(http: Http, token: str, media_id: str) -> int | None:
     return _insight(r.json()) if r.status_code < 400 else None
 
 
-def fb_views(http: Http, token: str, object_id: str) -> int | None:
-    """A Page photo post is "<page>_<post>"; a Reel is recorded by its video id."""
+def _meta_error(r) -> str:
+    try:
+        e = r.json().get("error") or {}
+    except ValueError:
+        e = {}
+    return f"Meta {r.status_code}" + (f" {e.get('code')}" if e.get("code") else "") + \
+        (f": {' '.join(str(e.get('message', '')).split())[:120]}" if e.get("message") else "")
+
+
+def fb_views(http: Http, token: str, object_id: str, errors: list | None = None) -> int | None:
+    """A Page photo post is "<page>_<post>"; a Reel is recorded by its video id. When nothing reads, the last
+    refusal (status, code and Meta's message: never the token) goes into errors."""
     from .facebook import API_VERSION, HOST
     reel = "_" not in object_id
     path = f"{object_id}/video_insights" if reel else f"{object_id}/insights"
@@ -129,6 +169,10 @@ def fb_views(http: Http, token: str, object_id: str) -> int | None:
             v = _insight(r.json())
             if v is not None:
                 return v
+            if errors is not None:
+                errors.append(f"Meta gave no number for {metric}")
+        elif errors is not None:
+            errors.append(_meta_error(r))
     return None
 
 
@@ -149,6 +193,7 @@ def fetch(http: Http, rows: list[dict], known: dict, today: date) -> tuple[dict,
     fb = os.environ.get("FB_PAGE_TOKEN", "")
     zk = os.environ.get("ZERNIO_API_KEY", "")
     why: dict[str, str] = {}
+    fb_errors: list[str] = []
     for p, have, what in (("instagram", ig, "no Instagram token"), ("facebook", fb, "no Facebook Page token"),
                           ("tiktok", zk, "no Zernio key"), ("youtube", zk, "no Zernio key")):
         if not have:
@@ -173,8 +218,8 @@ def fetch(http: Http, rows: list[dict], known: dict, today: date) -> tuple[dict,
                 return row["key"], (ig_views if p == "instagram" else fb_views)(http, token, row["post_id"])
             except Exception:
                 return row["key"], None
-        if p in why:
-            return row["key"], None
+        if p in why or row.get("hand"):
+            return row["key"], None   # a hand-posted TikTok is read from data/tiktok-views.json
         age = (today - row["at"].astimezone(MEL).date()).days
         if age > OLD_AFTER_DAYS and age % 3 and row["key"] in known:
             return row["key"], None  # keeps its last reading
@@ -182,7 +227,7 @@ def fetch(http: Http, rows: list[dict], known: dict, today: date) -> tuple[dict,
             if p == "instagram":
                 return row["key"], ig_views(http, ig, row["post_id"])
             if p == "facebook":
-                return row["key"], fb_views(http, fb, row["post_id"])
+                return row["key"], fb_views(http, fb, row["post_id"], fb_errors)
             return row["key"], zernio_views(http, zk, row["post_id"])
         except PublishError as e:
             if "402" in str(e):
@@ -193,15 +238,20 @@ def fetch(http: Http, rows: list[dict], known: dict, today: date) -> tuple[dict,
 
     with ThreadPoolExecutor(max_workers=WORKERS) as pool:
         got = dict(pool.map(one, rows))
+    fb_rows = [r["key"] for r in rows if r["platform"] == "facebook" and r.get("account", accounts.MAIN) == accounts.MAIN]
+    if fb_rows and "facebook" not in why and fb_errors and all(got.get(k) is None for k in fb_rows):
+        why["facebook"] = max(set(fb_errors), key=fb_errors.count)
     return {k: v for k, v in got.items() if v is not None}, why
 
 
 # ---------------------------------------------------------------- the sums
 
-def tally(cfg: dict, rows: list[dict], read: dict, why: dict, history: dict, now: datetime) -> dict:
+def tally(cfg: dict, rows: list[dict], read: dict, why: dict, history: dict, now: datetime,
+          hand: dict | None = None) -> dict:
     """Everything the report prints, from today's readings and the earlier snapshots. Pure."""
     today = now.astimezone(MEL).date()
     known = {k: dict(v) for k, v in history["posts"].items()}
+    known.update(hand_readings(rows, hand or {}))
     for k, v in read.items():
         known[k] = {"views": v, "read": today.isoformat()}
     per: dict[str, dict] = {}
@@ -362,12 +412,12 @@ def lines(st: dict) -> list[str]:
     if st["families"]:
         out.append("Views a post, by style: " + "; ".join(f"{f} {_n(a)} ({n})" for f, a, n in st["families"][:6]) + ".")
     out.append("Counted: lifetime views of every post since the start. Instagram views, Facebook media views "
-               "and Reel plays, TikTok and YouTube views (Zernio).")
+               "and Reel plays, TikTok and YouTube views (Zernio; TikToks posted by hand from data/tiktok-views.json).")
     return out + [""]
 
 
 def section(http: Http, specs: list[dict], now: datetime, *, write: bool = True,
-            config_path: Path = CONFIG, data_path: Path = DATA) -> list[str]:
+            config_path: Path = CONFIG, data_path: Path = DATA, hand_path: Path = HAND) -> list[str]:
     """The goal lines for the socials report. Records today's snapshot when write is true."""
     cfg = load_config(config_path)
     end = _day(cfg["end"].astimezone(MEL).date())
@@ -381,9 +431,10 @@ def section(http: Http, specs: list[dict], now: datetime, *, write: bool = True,
         done = "Reached." if total >= cfg["target"] else "Not reached."
         return [f"Goal: {_n(cfg['target'])} views by {end}",
                 f"{bar(total / cfg['target'])} Finished on {_n(total)}, {total / cfg['target'] * 100:.0f}%. {done}", ""]
-    rows = window_posts(specs, cfg)
+    hand = load_hand(hand_path)
+    rows = window_posts(specs, cfg, hand)
     read, why = fetch(http, rows, history["posts"], now.astimezone(MEL).date())
-    st = tally(cfg, rows, read, why, history, now)
+    st = tally(cfg, rows, read, why, history, now, hand)
     if write:
         save(record(history, st), data_path)
     return lines(st)

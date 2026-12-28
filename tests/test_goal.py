@@ -65,7 +65,7 @@ def env(tmp_path, monkeypatch):
         monkeypatch.setenv(k, "test-" + k.lower())
     cfg = tmp_path / "goal.json"
     cfg.write_text(json.dumps(CFG))
-    return {"config_path": cfg, "data_path": tmp_path / "goal-progress.json"}
+    return {"config_path": cfg, "data_path": tmp_path / "goal-progress.json", "hand_path": tmp_path / "tiktok-views.json"}
 
 
 def run(env, http=None, now=NOW, specs=SPECS, **kw):
@@ -167,3 +167,28 @@ def test_goal_lines_sit_at_the_top_of_the_report():
     lines = sr.build(s, {}, {}, [], NOW).splitlines()
     assert lines[2] == "Goal: 1,000,000 views by 1 Feb" and lines[4].startswith("Went out")
     assert "Goal" not in sr.build(sr.summarise([], NOW), {}, {}, [], NOW)
+
+
+def test_hand_posted_tiktok_counts_from_the_views_file(env):
+    """A TikTok inbox draft posted by hand has no API numbers: its views come from data/tiktok-views.json."""
+    env["hand_path"].write_text(json.dumps({"videos": {"2026-12-22-cover": {
+        "url": "https://www.tiktok.com/@x/video/1", "views": 108, "read": "2026-12-28", "posted": "2026-12-23T09:00:00Z"}}}))
+    http = FakeHttp(VIEWS)
+    text = "\n".join(run(env, http))
+    assert "TikTok 808 from 2 posts;" in text and "7,668 so far" in text
+    assert not any(p.get("postId") == "draft" for _, p in http.calls)   # never asked Zernio for the draft
+    assert json.loads(env["data_path"].read_text())["posts"]["2026-12-22-cover/tiktok"]["views"] == 108
+
+
+def test_marked_posted_without_a_reading_is_counted_but_not_read(env):
+    specs = [dict(s) for s in SPECS]
+    specs[2] = json.loads(json.dumps(SPECS[2]))
+    specs[2]["published"]["tiktok"]["handPosted"] = "2026-12-23T09:00:00Z"
+    text = "\n".join(run(env, specs=specs))
+    assert "TikTok 700 from 2 posts, 1 not read yet" in text
+
+
+def test_facebook_no_data_says_what_meta_refused(env):
+    http = FakeHttp({k: v for k, v in VIEWS.items() if k not in ("111", "900_22")})
+    text = "\n".join(run(env, http))
+    assert "Facebook no data (Meta 400: unsupported)" in text
