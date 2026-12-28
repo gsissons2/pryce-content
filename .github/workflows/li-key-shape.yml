@@ -43,6 +43,8 @@ jobs:
           for name, url in [("userinfo", "https://api.linkedin.com/v2/userinfo"), ("me", "https://api.linkedin.com/v2/me"),
                             ("orgAcls", "https://api.linkedin.com/rest/organizationAcls?q=roleAssignee")]:
               print("probe", name, "stored:", probe(s, url)[0], "cleaned:", probe(clean, url)[0])
+          if old.strip():
+              print("probe OLD personal key userinfo:", probe(old.strip())[0], "| me:", probe(old.strip(), "https://api.linkedin.com/v2/me")[0])
           st, body = probe(s)
           print("userinfo body:", body.replace(s, "<key>"))
           PY
