@@ -295,3 +295,16 @@ def test_carousel_has_no_tiktok_slot_unless_already_sent():
             "schedule": {"instagram": "2026-12-29T19:00:00+11:00", "tiktok": "2026-12-29T19:00:00+11:00"}}
     post = lab_data.build_posts([spec], now, {}, None)[0]
     assert "tiktok" not in post["platforms"] and "instagram" in post["platforms"]
+
+
+def test_promote_breakout_takes_the_angle(tmp_path):
+    import json as _j
+    bank = {"pillars": {"build": "x"}, "ideas": [{"id": "idea-001", "title": "raw", "status": "breakout",
+                                                    "source": {"kind": "breakout", "url": "https://www.instagram.com/reel/x/"}}]}
+    (tmp_path / "data").mkdir()
+    (tmp_path / "data" / "ideas.json").write_text(_j.dumps(bank))
+    repo = lab_actions.Repo(tmp_path)
+    lab_actions.promote_breakout(repo, {"id": "idea-001", "title": "Angled", "pillar": "build",
+                                        "bigQuestion": "Why?", "hooks": ["a", "b"], "why": "shape"}, "Daily angling")
+    idea = _j.loads((tmp_path / "data" / "ideas.json").read_text())["ideas"][0]
+    assert idea["status"] == "new" and idea["hooks"] == ["a", "b"] and idea["bigQuestion"] == "Why?"
