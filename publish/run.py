@@ -137,6 +137,10 @@ def due_slots(specs: list[tuple[Path, dict]], now: datetime, only: str | None = 
                 continue
             if platform in published or given_up(spec, platform):
                 continue
+            if platform == "tiktok" and kind_of(spec) == "carousel":
+                # Graham 28 Dec: no carousels on TikTok as slideshow videos ("those will suck"); TikTok gets real videos only.
+                print(f"- {spec['id']} tiktok: carousels don't go to TikTok, skipped", file=sys.stderr)
+                continue
             try:
                 when = parse_time(str(when_raw))
             except ValueError as e:

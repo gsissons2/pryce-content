@@ -152,7 +152,7 @@ That is 28 posts a week. Daily slots (Melbourne time):
 |---|---|---|---|
 | Morning video | 07:30 Reel, off grid | 07:15 Short | none |
 | Lunch video | 12:30 Reel, off grid (on grid for at most 2 story videos a week) | 12:15 Short | 12:45 |
-| Evening carousel | 19:00, on grid | none | 19:30 photo post (lands as a draft) |
+| Evening carousel | 19:00, on grid | none | none (19:30 goes to one of the day's other videos instead) |
 | Night video | 20:30 Reel, off grid | none | none |
 
 Rules for volume:
@@ -162,6 +162,7 @@ Rules for volume:
 - **Every short video carries one real thing:** a number from `data/` or `assets/proof/`, a commission sum worked out on screen, or one how-to step an owner can do tonight. No video that is only an opinion.
 - **Off-grid Reels are how we test.** `"instagramGrid": false` on every short video. Set `data.trialReel: true` as well: if Instagram refuses a Trial Reel (it wants 1,000 followers), the publisher posts it as a normal off-grid Reel.
 - Videos that go to Instagram keep the grid rules below only when they are on the grid.
+- **TikTok gets real videos only, never a carousel** (Graham 28 Dec: carousels turned into slideshow videos "will suck"). Never give a carousel a `tiktok` slot; the publisher skips one if it is there. Carousels go to Instagram, Facebook and LinkedIn.
 - TikTok stays at one video a day until its videos reach people outside the profile (docs/PLAYBOOK.md, "TikTok").
 - Facebook mirrors every Instagram slot. LinkedIn takes the evening carousel as a PDF at 08:15 the next weekday once the company page key exists; until then schedule nothing there.
 

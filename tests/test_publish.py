@@ -731,8 +731,13 @@ class TestRun(unittest.TestCase):
         self.assertEqual([d[2] for d in due], ["instagram"])
         self.assertEqual(runmod.due_slots(runmod.load_specs(self.queue), NOW, only="tiktok"), [])
         later = datetime(2026, 11, 22, tzinfo=timezone.utc)
-        self.assertEqual([d[2] for d in runmod.due_slots(runmod.load_specs(self.queue), later)],
-                         ["instagram", "tiktok"])
+        # Graham 28 Dec: a carousel never goes to TikTok (no slideshow videos); a video still does
+        with contextlib.redirect_stderr(io.StringIO()) as err:
+            self.assertEqual([d[2] for d in runmod.due_slots(runmod.load_specs(self.queue), later)], ["instagram"])
+        self.assertIn("carousels don't go to TikTok", err.getvalue())
+        self.add(make_spec("2026-11-18-video", fmt="redesign-video", schedule={"tiktok": "2026-11-21T19:00:00+11:00"}))
+        self.assertIn(("2026-11-18-video", "tiktok"),
+                      [(d[1]["id"], d[2]) for d in runmod.due_slots(runmod.load_specs(self.queue), later)])
 
     def test_late_slots_are_dropped(self):
         mock.patch.object(runmod, "MAX_LATE", runmod.timedelta(hours=runmod.MAX_LATE_HOURS)).start()
@@ -974,6 +979,7 @@ class TestRun(unittest.TestCase):
                                                 "tiktok": "2026-11-19T19:00:00+11:00",
                                                 "linkedin": "2026-11-19T19:00:00+11:00"})
         video = make_spec(sid="v", fmt="redesign-video", schedule={"youtube": "2026-11-19T19:00:00+11:00",
+                                                                   "tiktok": "2026-11-19T19:00:00+11:00",
                                                                    "instagram": "2026-11-19T19:00:00+11:00",
                                                                    "linkedin": "2026-11-19T19:00:00+11:00"})
         cp, vp = self.add(carousel), self.add(video)
@@ -987,14 +993,14 @@ class TestRun(unittest.TestCase):
             s = runmod.run(self.queue, self.out, NOW, dry_run=True, http=Http(dry_run=True, out=out))
         text = out.getvalue()
         self.assertEqual((cp.read_text(), vp.read_text()), before)
-        self.assertEqual(len(s["published"]), 6, text)
+        self.assertEqual(len(s["published"]), 6, text)   # the carousel's TikTok slot is skipped, the video's is sent
         self.assertNotIn("api.github.com", text)
         for expected in ("[dry-run] HEAD https://gsissons2.github.io/pryce-content/media/c/slide-01.jpg?v=",
                          "[dry-run] POST https://graph.instagram.com/", "media_publish",
                          "[dry-run] POST https://rupload.facebook.com/ig-api-upload/", '"Authorization": "OAuth ***"',
                          "[dry-run] POST https://api.linkedin.com/rest/documents?action=initializeUpload",
                          "[dry-run] POST https://api.linkedin.com/rest/videos?action=finalizeUpload",
-                         "[dry-run] POST https://api.zernio.com/v2/posts", '"photoCoverIndex": 0', '"Idempotency-Key"',
+                         "[dry-run] POST https://api.zernio.com/v2/posts", '"allowDuet": true', '"Idempotency-Key"',
                          '"platform": "youtube"', '"Authorization": "Bearer ***"'):
             self.assertIn(expected, text)
         self.assertNotIn("igtoken", text)
