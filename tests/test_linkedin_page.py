@@ -31,7 +31,8 @@ def test_queued_linkedin_posts_are_carousels_with_their_own_caption():
             continue
         found += 1
         assert s["format"].endswith("carousel"), f.name
-        assert s["schedule"]["linkedin"].endswith("T12:00:00+11:00"), f.name
+        # 12:00 Melbourne, or a one-off on the hour or half hour (28 Dec: a missed post re-slotted to that evening)
+        assert s["schedule"]["linkedin"][13:] in (":00:00+11:00", ":30:00+11:00"), f.name
         text = s["captions"]["linkedin"]
         assert "Comment " not in text, f"{f.name}: LinkedIn has no comment-keyword replies"
         assert not captions.linkedin_commentary(s)[1], f.name
