@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Content Lab · Pryce Digital</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Gloock&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0B0B0B;--ink2:#121212;--ink3:#1A1A1A;--ink4:#222;--paper:#F4F1EA;--paper2:#D9D5CA;--dim:#8A867D;
+  --blue:#8DC8E8;--blue-deep:#2B6A94;--amber:#F5B841;--red:#FF5C5C;--green:#5BE08A;
+  --hair:rgba(244,241,234,.07);--rule:rgba(244,241,234,.15);--wash:rgba(141,200,232,.08);
+  --num:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;--head:"Gloock",Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,"Helvetica Neue",Arial,sans-serif;
+  --r:14px;--pad:28px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--paper);font:15px/1.5 var(--sans);-webkit-font-smoothing:antialiased;min-height:100vh}
+a{color:var(--blue)}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--paper);color:var(--ink);padding:8px 12px;border-radius:8px;z-index:50}
+.skip:focus{left:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header + tabs */
+.masthead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;padding:26px var(--pad) 14px;max-width:1320px;margin:0 auto}
+.kicker{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);font-weight:600}
+h1{font:400 34px/1 var(--head);margin:6px 0 0;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--blue)}
+.status{display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:var(--dim);font-size:13px}
+.chip-ro{border:1px solid var(--rule);border-radius:99px;padding:3px 10px;color:var(--amber);font-size:12px}
+.tabs-wrap{position:sticky;top:0;z-index:20;background:rgba(11,11,11,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--hair)}
+.tabs{display:flex;gap:4px;padding:8px var(--pad);max-width:1320px;margin:0 auto;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:none;color:var(--paper2);text-decoration:none;padding:8px 14px;border-radius:99px;font-weight:600;font-size:14px;display:inline-flex;align-items:center;gap:7px}
+.tabs a:hover{background:var(--ink3);color:var(--paper)}
+.tabs a[aria-current="page"]{background:var(--paper);color:var(--ink)}
+.count{font-size:11px;font-weight:700;min-width:20px;height:20px;padding:0 6px;border-radius:99px;background:var(--ink4);color:var(--paper2);display:inline-grid;place-items:center}
+.count[hidden]{display:none}
+.count.hot{background:var(--amber);color:var(--ink)}
+.tabs a[aria-current="page"] .count{background:var(--ink);color:var(--paper)}
+.tabs a[aria-current="page"] .count[hidden]{display:none}
+.count.hot{background:var(--amber);color:var(--ink)}
+main{max-width:1320px;margin:0 auto;padding:8px var(--pad) 80px;outline:none}
+main:focus,main:focus-visible{outline:none}
+
+/* type + layout */
+h2{font:400 26px/1.15 var(--head);margin:0}
+h3{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin:0;font-weight:700}
+.sec{margin-top:34px}
+.sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.sec-h p{margin:4px 0 0;color:var(--dim);font-size:14px}
+.meta{color:var(--dim);font-size:12.5px}
+.nk{color:var(--dim);font-style:italic}
+.panelbox{background:var(--ink2);border:1px solid var(--hair);border-radius:var(--r);padding:18px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:900px){.grid2,.grid3{grid-template-columns:1fr}}
+
+/* stat strip */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:18px}
+.stat{background:var(--ink2);border:1px solid var(--hair);border-radius:var(--r);padding:16px 18px;color:inherit;text-decoration:none;display:block}
+a.stat:hover{border-color:rgba(141,200,232,.45)}
+.big{font:800 44px/1 var(--num);color:var(--blue);letter-spacing:.01em}
+.big.amber{color:var(--amber)}.big.green{color:var(--green)}
+.stat .lbl{font-weight:600;margin-top:6px;font-size:14px}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.big{font-size:36px}}
+
+/* buttons */
+.btn{appearance:none;border:1px solid transparent;background:var(--paper);color:var(--ink);font-weight:700;font-size:13.5px;border-radius:10px;padding:8px 14px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;text-decoration:none;line-height:1.2;white-space:nowrap}
+.btn:hover{background:#fff}
+.btn.blue{background:var(--blue)}
+.btn.ghost{background:transparent;color:var(--paper);border-color:var(--rule)}
+.btn.ghost:hover{border-color:var(--paper2);background:var(--ink3)}
+.btn.warn{background:transparent;color:var(--red);border-color:rgba(255,92,92,.4)}
+.btn.warn:hover{background:rgba(255,92,92,.1)}
+.btn.sm{font-size:12.5px;padding:6px 10px;border-radius:8px}
+.btn[disabled],.btn[aria-disabled="true"]{opacity:.4;cursor:not-allowed}
+.btns{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+
+/* save states */
+.sv{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;border-radius:99px;padding:3px 9px;white-space:nowrap}
+.sv.saving{color:var(--amber);background:rgba(245,184,65,.1)}
+.sv.saving i{width:8px;height:8px;border-radius:50%;background:var(--amber);animation:pulse 1s infinite ease-in-out}
+.sv.saved{color:var(--green);background:rgba(91,224,138,.1)}
+@keyframes pulse{50%{opacity:.25;transform:scale(.7)}}
+@media (prefers-reduced-motion:reduce){.sv.saving i,.dot.run{animation:none}}
+
+/* pills */
+.pill{display:inline-flex;align-items:center;font-size:11px;font-weight:800;letter-spacing:.03em;color:var(--ink);background:var(--c);border-radius:99px;padding:2px 8px;white-space:nowrap}
+.tag{display:inline-flex;font-size:11.5px;color:var(--paper2);background:var(--ink4);border-radius:6px;padding:1px 7px;white-space:nowrap}
+
+/* needs you */
+.needs{display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}
+.need>*{min-width:0}
+.need .t,.need .d{overflow-wrap:anywhere}
+.need{display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center;background:var(--ink2);border:1px solid var(--hair);border-left:4px solid var(--c);border-radius:var(--r);padding:16px 18px}
+.need .kind{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:var(--c)}
+.need .t{font-weight:650;font-size:16px;margin-top:2px}
+.need .d{color:var(--paper2);font-size:13.5px;margin-top:3px}
+.need .ico{width:40px;height:40px;border-radius:12px;background:color-mix(in srgb,var(--c) 16%,transparent);display:grid;place-items:center;color:var(--c)}
+.need .ico svg{width:20px;height:20px}
+.need.done{opacity:.75;border-left-color:var(--green)}
+.need.done .t{text-decoration:line-through;text-decoration-color:var(--dim)}
+@media (max-width:700px){.need{grid-template-columns:1fr}.need .ico{display:none}}
+.allclear{display:flex;gap:14px;align-items:center;background:var(--ink2);border:1px solid var(--hair);border-radius:var(--r);padding:20px}
+.allclear b{color:var(--green)}
+.okico{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(91,224,138,.14);color:var(--green);flex:none}.okico svg{width:20px;height:20px}
+
+/* running */
+.wf{display:grid;gap:2px}
+.wf-row{display:grid;grid-template-columns:14px 1fr auto;gap:10px;align-items:center;padding:9px 4px;border-bottom:1px solid var(--hair)}
+.wf-row:last-child{border-bottom:0}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--dim)}
+.dot.ok{background:var(--green)}.dot.bad{background:var(--red)}.dot.run{background:var(--amber);animation:pulse 1.2s infinite}
+.kv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px}
+.kv .v{font:800 30px/1 var(--num);color:var(--paper)}
+.kv .v .nk{font:italic 400 14px/1.3 var(--sans)}
+.kv .k{color:var(--dim);font-size:12.5px;margin-top:3px}
+.batch{padding:12px 0;border-bottom:1px solid var(--hair);display:grid;gap:8px}
+.batch:last-child{border-bottom:0;padding-bottom:0}
+.batch:first-child{padding-top:0}
+.batch .t{font-weight:650}
+
+/* post rows + platform badges */
+.plist{display:grid;gap:8px}
+.prow{display:grid;grid-template-columns:78px 1fr auto;gap:14px;align-items:center;width:100%;text-align:left;background:var(--ink2);border:1px solid var(--hair);border-left:3px solid var(--c);border-radius:12px;padding:11px 14px;cursor:pointer;color:inherit}
+.prow:hover{border-color:rgba(141,200,232,.35);border-left-color:var(--c)}
+.prow .when{font:800 22px/1 var(--num)}
+.prow .when small{display:block;font:500 11px/1.3 var(--sans);color:var(--dim);margin-top:3px}
+.prow .h{font-weight:600}
+@media (max-width:600px){.prow{grid-template-columns:62px 1fr}.prow .pfs{grid-column:2}}
+.pfs{display:flex;gap:4px;flex-wrap:wrap}
+.pf{display:inline-flex;align-items:center;gap:3px;font-size:10.5px;font-weight:800;letter-spacing:.02em;border-radius:6px;padding:2px 5px;border:1px solid var(--rule);color:var(--paper2);line-height:1.2}
+.pf svg{width:11px;height:11px}
+.pf.s-posted{background:rgba(91,224,138,.14);border-color:rgba(91,224,138,.45);color:var(--green)}
+.pf.s-failed,.pf.s-gave-up{background:rgba(255,92,92,.14);border-color:rgba(255,92,92,.5);color:var(--red)}
+.pf.s-draft{border-color:rgba(245,184,65,.6);color:var(--amber);border-style:dashed}
+.pf.s-scheduled{color:var(--paper2)}
+.legend{display:flex;gap:16px;flex-wrap:wrap;align-items:center;font-size:12.5px;color:var(--paper2)}
+.legend span{display:inline-flex;gap:6px;align-items:center}
+.legend i{width:10px;height:10px;border-radius:3px;background:var(--c)}
+
+/* filters */
+.filters{display:flex;gap:10px 18px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.fgroup{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.fgroup>.meta{margin-right:2px}
+.fchip{border:1px solid var(--rule);background:transparent;border-radius:99px;padding:5px 12px;font-size:13px;font-weight:600;cursor:pointer;color:var(--paper2)}
+.fchip:hover{border-color:var(--paper2)}
+.fchip[aria-pressed="true"]{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.input,select.input,textarea.input{background:var(--ink);border:1px solid var(--rule);border-radius:10px;padding:9px 12px;font-size:14px;width:100%;color:var(--paper)}
+.input:focus{outline:2px solid var(--blue);outline-offset:0;border-color:transparent}
+textarea.input{resize:vertical;min-height:70px}
+.search{width:240px;max-width:100%}
+label.f{display:grid;gap:6px;font-size:13px;font-weight:600;color:var(--paper2)}
+label.f .meta{font-weight:400}
+.form{display:grid;gap:12px;align-content:start}
+.form .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:600px){.form .row{grid-template-columns:1fr}.search{max-width:none;flex:1 1 100%}}
+.err{color:var(--red);font-size:13px;min-height:0}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.seg label{position:relative}
+.seg input{position:absolute;opacity:0;inset:0}
+.seg span{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--rule);border-radius:99px;padding:6px 12px;font-size:13px;font-weight:600;cursor:pointer}
+.seg span i{width:9px;height:9px;border-radius:50%;background:var(--c)}
+.seg input:checked+span{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.seg input:focus-visible+span{outline:2px solid var(--blue);outline-offset:2px}
+
+/* calendar */
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+.day{background:var(--ink2);border:1px solid var(--hair);border-radius:12px;padding:8px;min-height:150px;min-width:0}
+.day.today{border-color:rgba(141,200,232,.5);box-shadow:inset 0 2px 0 var(--blue)}
+.day.past{opacity:.82}
+.day h4{margin:2px 4px 8px;font-size:12px;color:var(--dim);font-weight:600;display:flex;justify-content:space-between;gap:6px}
+.day h4 b{color:var(--paper)}
+.day .empty{color:var(--dim);font-size:12px;padding:4px}
+.pc{display:block;width:100%;text-align:left;background:color-mix(in srgb,var(--c) 13%,var(--ink3));border:1px solid transparent;border-left:3px solid var(--c);border-radius:9px;padding:7px 8px;margin-bottom:6px;cursor:pointer;color:inherit;font-size:12.5px}
+.pc:hover{border-color:rgba(244,241,234,.25);border-left-color:var(--c)}
+.pc .m{display:flex;justify-content:space-between;gap:6px;color:var(--paper2);font-size:11.5px;align-items:center}
+.pc .m b{color:var(--paper);font-weight:700}
+.pc .h{margin:4px 0 6px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.pc .acct{font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--paper2)}
+.wn{color:var(--amber);font-weight:800;font-size:11px}
+@media (max-width:1100px){.cal{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:760px){.cal{grid-template-columns:1fr}.day{min-height:0}.day h4{font-size:13px}}
+
+/* side panel + modal */
+dialog{color:var(--paper);background:var(--ink2);border:1px solid var(--rule);padding:0}
+dialog::backdrop{background:rgba(11,11,11,.72)}
+.panel{margin:0 0 0 auto;height:100%;max-height:100%;width:min(480px,100%);border-radius:0;border-width:0 0 0 1px}
+.panel[open]{animation:slide .18s ease-out}
+@keyframes slide{from{transform:translateX(24px);opacity:.4}}
+.dlg-in{padding:22px 24px 30px;display:grid;gap:18px}
+.dlg-h{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.dlg-h h2{font-size:24px}
+.x{appearance:none;background:var(--ink3);border:1px solid var(--rule);border-radius:10px;width:36px;height:36px;display:grid;place-items:center;cursor:pointer;flex:none}
+.x svg{width:16px;height:16px}
+.modal{width:min(620px,calc(100% - 24px));border-radius:18px;max-height:calc(100% - 24px)}
+.facts{display:grid;grid-template-columns:110px 1fr;gap:8px 12px;font-size:14px}
+.facts dt{color:var(--dim)}
+.facts dd{margin:0}
+.warnbox{border:1px solid rgba(245,184,65,.4);background:rgba(245,184,65,.07);border-radius:12px;padding:12px 14px;color:var(--paper)}
+.warnbox h3{color:var(--amber);margin-bottom:6px}
+.warnbox ul{margin:0;padding-left:18px;font-size:13.5px}
+table.t{width:100%;border-collapse:collapse;font-size:13.5px}
+table.t th{text-align:left;color:var(--dim);font-weight:600;font-size:12px;padding:6px 8px;border-bottom:1px solid var(--rule)}
+table.t td{padding:9px 8px;border-bottom:1px solid var(--hair);vertical-align:top}
+table.t td.n{text-align:right;font-variant-numeric:tabular-nums}
+table.t th.n{text-align:right}
+.thumb{width:100%;max-height:260px;object-fit:cover;border-radius:12px;border:1px solid var(--hair)}
+
+/* ideas */
+.mix{display:grid;gap:10px}
+.mixrow{display:grid;grid-template-columns:200px 1fr 140px;gap:14px;align-items:center}
+.bar{display:flex;height:14px;border-radius:99px;overflow:hidden;background:var(--ink4)}
+.bar div{height:100%}
+.mixrow.aim .bar{opacity:.45}
+.mixrow .meta{text-align:right}
+@media (max-width:700px){.mixrow{grid-template-columns:1fr}.mixrow .meta{text-align:left}}
+.kanban{display:grid;grid-template-columns:repeat(5,minmax(230px,1fr));gap:12px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory}
+.col{background:var(--ink2);border:1px solid var(--hair);border-radius:var(--r);padding:10px;max-height:78vh;overflow-y:auto;scroll-snap-align:start;min-width:0}
+.col-h{display:flex;justify-content:space-between;align-items:center;margin:4px 4px 10px;position:sticky;top:-10px;background:var(--ink2);padding:6px 0;z-index:1}
+.col-h b{font-size:14px}
+.col-h .meta{max-width:60%;text-align:right}
+@media (max-width:760px){.kanban{grid-template-columns:repeat(5,84vw)}}
+.card{background:var(--ink3);border:1px solid var(--hair);border-left:3px solid var(--c);border-radius:11px;padding:11px 12px;margin-bottom:8px;display:grid;gap:7px}
+.card .top{display:flex;justify-content:space-between;gap:6px;align-items:flex-start}
+.card .top .btns{min-width:0}
+.card .tt{font-weight:650;line-height:1.35;overflow-wrap:anywhere}
+.card .q{color:var(--paper2);font-size:13px}
+.card details summary{cursor:pointer;color:var(--dim);font-size:12.5px}
+.card details ol{margin:6px 0 0;padding-left:18px;font-size:13px;color:var(--paper2)}
+.card.pinned{box-shadow:inset 0 0 0 1px rgba(141,200,232,.35)}
+.score{font:800 15px/1 var(--num);color:var(--paper2)}
+.confirm{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--paper2)}
+
+/* finds */
+.brks{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:12px}
+@media (max-width:420px){.brks{grid-template-columns:1fr}}
+.brk{background:var(--ink2);border:1px solid var(--hair);border-radius:var(--r);padding:14px 16px;display:grid;grid-template-columns:64px 1fr;gap:6px 14px}
+.brk .rel{grid-row:span 3;text-align:center}
+.rel .big{font-size:38px;color:var(--c)}
+.rel .meta{font-size:10.5px;text-transform:uppercase;letter-spacing:.1em}
+.brk .hk{font-weight:600;line-height:1.4;overflow-wrap:anywhere}
+.brk .btns{grid-column:1/-1;margin-top:6px;padding-top:10px;border-top:1px solid var(--hair)}
+.ratio{font:800 18px/1 var(--num);color:var(--blue)}
+.brk.gone{grid-template-columns:1fr;opacity:.7;padding:10px 16px}
+.series{font-size:12px;color:var(--amber)}
+.mine{display:grid;gap:8px;margin-top:14px}
+.mine-row{display:flex;justify-content:space-between;gap:10px;align-items:center;font-size:13.5px;border-top:1px solid var(--hair);padding-top:8px;flex-wrap:wrap}
+.mine-row span{overflow-wrap:anywhere;min-width:0}
+
+/* results */
+.goal{display:grid;grid-template-columns:auto 1fr;gap:10px 28px;align-items:end}
+.goal .big{font-size:72px}
+.track{height:16px;border-radius:99px;background:var(--ink4);overflow:hidden;grid-column:1/-1}
+.track.empty div{display:none}
+.track div{height:100%;background:linear-gradient(90deg,var(--blue-deep),var(--blue));min-width:6px;border-radius:99px}
+.gfacts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;grid-column:1/-1;margin-top:8px}
+.gfacts .v{font:800 26px/1 var(--num)}
+@media (max-width:700px){.goal{grid-template-columns:1fr}.goal .big{font-size:56px}.gfacts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.bars{display:flex;align-items:flex-end;gap:6px;height:200px;padding-top:22px;overflow-x:auto}
+.bcol{flex:1 0 30px;display:flex;flex-direction:column;align-items:center;gap:6px;height:100%;justify-content:flex-end;min-width:30px}
+.bstack{width:100%;max-width:46px;display:flex;flex-direction:column-reverse;border-radius:6px 6px 2px 2px;overflow:hidden;background:var(--ink4);min-height:2px}
+.bstack div{width:100%}
+.bcol .bv{font-size:11px;font-weight:700;color:var(--paper2)}
+.bcol .bd{font-size:10.5px;color:var(--dim);white-space:nowrap}
+.hbar{height:8px;border-radius:99px;background:var(--ink4);overflow:hidden;min-width:60px}
+.hbar div{height:100%;background:var(--c,var(--blue))}
+
+/* toasts */
+.toasts{position:fixed;right:16px;bottom:16px;display:grid;gap:8px;z-index:100;max-width:min(420px,calc(100% - 32px))}
+.toast{background:var(--paper);color:var(--ink);border-radius:12px;padding:12px 14px;font-size:14px;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.4);display:flex;gap:10px;align-items:flex-start;animation:up .2s ease-out}
+.toast.error{background:var(--red);color:var(--ink)}
+.toast.ok{background:var(--green)}
+.toast button{margin-left:auto;background:none;border:0;cursor:pointer;font-weight:800;padding:0 2px}
+@keyframes up{from{transform:translateY(8px);opacity:0}}
+.loading,.fatal{padding:80px 0;text-align:center;color:var(--dim)}
+.fatal h2{color:var(--paper);margin-bottom:10px}
+.note{border:1px dashed var(--rule);border-radius:12px;padding:10px 14px;color:var(--paper2);font-size:13.5px;margin-top:14px}
+footer{max-width:1320px;margin:0 auto;padding:0 var(--pad) 30px;color:var(--dim);font-size:12px}
+@media (max-width:600px){:root{--pad:16px}h1{font-size:28px}h2{font-size:22px}.masthead{padding-top:18px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div><div class="kicker">Pryce Digital</div><h1>Content <em>Lab</em></h1></div>
+  <div class="status" id="status"></div>
+</header>
+<div class="tabs-wrap">
+  <nav class="tabs" id="tabs" aria-label="Lab sections">
+    <a href="#today" data-tab="today">Today <span class="count" id="c-today"></span></a>
+    <a href="#calendar" data-tab="calendar">Calendar</a>
+    <a href="#ideas" data-tab="ideas">Ideas <span class="count" id="c-ideas"></span></a>
+    <a href="#finds" data-tab="finds">Finds <span class="count" id="c-finds"></span></a>
+    <a href="#results" data-tab="results">Results</a>
+  </nav>
+</div>
+<main id="main" tabindex="-1"><div class="loading">Loading the lab…</div></main>
+<footer id="foot"></footer>
+<dialog id="panel" class="panel" aria-labelledby="panel-title"></dialog>
+<dialog id="modal" class="modal" aria-labelledby="modal-title"></dialog>
+<div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
+
+<script>
+(() => {
+'use strict';
+
+/* ---------- constants ---------- */
+const FUNNEL = {top: {c: '#8DC8E8', n: 'Top'}, middle: {c: '#F5B841', n: 'Middle'}, bottom: {c: '#FF5C5C', n: 'Bottom'}};
+const UNSET = {c: '#8A867D', n: 'Not set'};
+const LEVELS = ['top', 'middle', 'bottom'];
+const AIM = {top: 0.8, middle: 0.15, bottom: 0.05};
+const ACCOUNTS = ['main', 'motels', 'parks', 'trades'];
+const PLAT = {instagram: 'IG', tiktok: 'TT', youtube: 'YT', facebook: 'FB', linkedin: 'IN', threads: 'TH', x: 'X'};
+const PLATNAME = {instagram: 'Instagram', tiktok: 'TikTok', youtube: 'YouTube', facebook: 'Facebook', linkedin: 'LinkedIn', threads: 'Threads', x: 'X'};
+const PLATCOL = {instagram: '#8DC8E8', tiktok: '#F5B841', youtube: '#FF5C5C', facebook: '#5BE08A', linkedin: '#2B6A94', threads: '#D9D5CA'};
+const STATE = {posted: 'posted', failed: 'failed', 'gave-up': 'gave up', draft: 'draft, post by hand', scheduled: 'scheduled', unknown: 'not known yet'};
+const FORMAT = {'scene-video': 'Video', 'race-video': 'Race', 'story-video': 'Story', 'redesign-carousel': 'Redesign', 'stat-carousel': 'Stat', 'list-carousel': 'List', 'redesign-video': 'Video', 'stat-video': 'Video'};
+const PILLARS_FALLBACK = {
+  'glow-up': 'Glow-ups: the same business, before and after', judge: 'Judge it: the viewer rates, guesses or picks',
+  eyes: "Through the customer's eyes: what people really do on a website", tonight: 'Fix it tonight: one quick win anyone can do',
+  myths: 'Myths and hot takes about websites, Google and AI', build: 'Behind the build: how websites and our posts get made',
+  money: 'Money and leaks: what a weak website costs (middle)', offer: 'What we build and how to start (bottom)'};
+const NEEDKIND = {
+  'tiktok-draft': {n: 'TikTok draft', c: '#F5B841', i: 'phone'}, 'held-batch': {n: 'Held batch', c: '#8DC8E8', i: 'pause'},
+  failed: {n: 'Failed', c: '#FF5C5C', i: 'alert'}, 'gave-up': {n: 'Gave up', c: '#FF5C5C', i: 'alert'}, card: {n: 'Note', c: '#8A867D', i: 'info'}};
+const TZ = 'Australia/Melbourne';
+const STORE = 'pryce-lab-pending';
+const SVG = {
+  posted: '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 6.3l2.2 2.2 4.8-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  failed: '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 3l6 6M9 3l-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
+  draft: '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 9.5l1-3 4.5-4.5 2 2-4.5 4.5z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>',
+  scheduled: '<svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="4.2" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M6 3.8V6l1.5 1" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>',
+  close: '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
+  phone: '<svg viewBox="0 0 20 20" aria-hidden="true"><rect x="5.5" y="2" width="9" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9 15h2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>',
+  pause: '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4v12M13 4v12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+  alert: '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3l8 14H2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M10 8v4M10 14.5v.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
+  info: '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 9v5M10 6v.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
+  check: '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>'};
+SVG['gave-up'] = SVG.failed;
+
+/* ---------- state ---------- */
+let BASE = null, DATA = null, PENDING = [], TOKEN = null, SOURCE = 'api', LOADERR = null, LOADING = false, LASTLOAD = 0;
+const ui = {
+  cal: {acct: 'all', plat: 'all', back: false},
+  finds: {niche: 'all', min: 0, q: ''},
+  ideas: {q: '', all: {}},
+  confirm: null, drafts: {}, errors: {}, opener: null, panelPost: null,
+};
+
+/* ---------- helpers ---------- */
+const $ = (s, r = document) => r.querySelector(s);
+const arr = v => Array.isArray(v) ? v : [];
+function esc(v) { return String(v ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c])); }
+function safeUrl(u) { if (!u) return null; try { const x = new URL(String(u)); return (x.protocol === 'https:' || x.protocol === 'http:') ? x.href : null; } catch (e) { return null; } }
+function cls(s) { return String(s || 'unknown').toLowerCase().replace(/[^a-z-]/g, ''); }
+function isNum(n) { return typeof n === 'number' && isFinite(n); }
+function num(n) { return isNum(n) ? Math.round(n).toLocaleString('en-AU') : null; }
+function nk(n, suffix = '') { const v = num(n); return v == null ? '<span class="nk">not known yet</span>' : v + suffix; }
+function short(n) { if (!isNum(n)) return null; if (n >= 1e6) return (n / 1e6).toFixed(n >= 1e7 ? 0 : 1).replace(/\.0$/, '') + 'm'; if (n >= 1e4) return Math.round(n / 1e3) + 'k'; if (n >= 1e3) return (n / 1e3).toFixed(1).replace(/\.0$/, '') + 'k'; return String(Math.round(n)); }
+function fun(level) { return FUNNEL[level] || UNSET; }
+function pill(level) { const f = fun(level); return `<span class="pill" style="--c:${f.c}">${f.n}</span>`; }
+function pillarName(id) { const P = pillars(); const v = P[id]; return v ? String(v).split(':')[0] : (id || ''); }
+function pillars() {
+  const p = DATA && DATA.pillars;
+  if (Array.isArray(p)) { const o = {}; p.forEach(x => { if (x && x.id) o[x.id] = x.name || x.title || x.id; else if (typeof x === 'string') o[x] = x; }); return o; }
+  return (p && typeof p === 'object') ? p : PILLARS_FALLBACK;
+}
+function dt(iso) { if (!iso) return null; const x = new Date(iso); return isNaN(x) ? null : x; }
+const F_TIME = new Intl.DateTimeFormat('en-AU', {timeZone: TZ, hour: 'numeric', minute: '2-digit', hour12: true});
+const F_DAYT = new Intl.DateTimeFormat('en-AU', {timeZone: TZ, weekday: 'short', day: 'numeric', month: 'short'});
+const F_YMD = new Intl.DateTimeFormat('en-CA', {timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit'});
+const F_DAYU = new Intl.DateTimeFormat('en-AU', {timeZone: 'UTC', weekday: 'short', day: 'numeric', month: 'short'});
+const F_LONGU = new Intl.DateTimeFormat('en-AU', {timeZone: 'UTC', day: 'numeric', month: 'long', year: 'numeric'});
+function ymd(iso) { const x = dt(iso); return x ? F_YMD.format(x) : null; }
+function tm(iso) { const x = dt(iso); return x ? F_TIME.format(x).replace(/\s/g, '').toLowerCase() : ''; }
+function dayT(iso) { const x = dt(iso); return x ? F_DAYT.format(x).replace(',', '') : ''; }
+function whenT(iso) { const x = dt(iso); if (!x) return '<span class="nk">not known yet</span>'; return `${dayT(iso)}, ${tm(iso)}`; }
+function dayLabel(ymdStr) { return F_DAYU.format(new Date(ymdStr + 'T12:00:00Z')).replace(',', ''); }
+function addDays(ymdStr, n) { const x = new Date(ymdStr + 'T12:00:00Z'); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); }
+function now() { const n = Date.now(); const b = dt(DATA && DATA.built); return (b && Math.abs(n - b) > 2 * 864e5) ? b.getTime() : n; }
+function today() { return (DATA && DATA.today) || F_YMD.format(new Date()); }
+function rel(iso) {
+  const x = dt(iso); if (!x) return '<span class="nk">not known yet</span>';
+  const s = (x - now()) / 1000, a = Math.abs(s);
+  let t;
+  if (a < 60) return 'just now';
+  if (a < 3600) t = Math.round(a / 60) + ' min';
+  else if (a < 86400 * 1.5) t = Math.round(a / 3600) + ' h';
+  else t = Math.round(a / 86400) + ' days';
+  return s < 0 ? t + ' ago' : 'in ' + t;
+}
+function postById(id) { return DATA.posts.find(p => p.id === id); }
+function ideaById(id, D = DATA) { return D.ideas.find(i => i.id === id); }
+function stateOf(e) { return cls(e && e.state || 'unknown'); }
+function pf(name, e) {
+  const s = stateOf(e);
+  const extra = e && isNum(e.views) ? `, ${num(e.views)} views` : '';
+  const label = `${PLATNAME[name] || name}: ${STATE[s] || s}${extra}`;
+  return `<span class="pf s-${s}" title="${esc(label)}" aria-label="${esc(label)}">${esc(PLAT[name] || String(name).slice(0, 2).toUpperCase())}${SVG[s] || ''}</span>`;
+}
+function pfs(p) { return `<span class="pfs">${Object.keys(p.platforms).map(k => pf(k, p.platforms[k])).join('')}</span>`; }
+function hookOf(p) { return clean(p.hook) || p.id || ''; }
+const PICTO = /[\p{Extended_Pictographic}\u{1F1E6}-\u{1F1FF}\u{FE0F}\u{200D}\u{20E3}]/gu;
+function clean(t) { return String(t ?? '').replace(PICTO, '').replace(/\s{2,}/g, ' ').trim(); }
+
+/* ---------- toasts ---------- */
+function toast(msg, kind = 'info', ms = 4200) {
+  const el = document.createElement('div');
+  el.className = 'toast ' + kind; el.setAttribute('role', kind === 'error' ? 'alert' : 'status');
+  const span = document.createElement('span'); span.textContent = msg; el.appendChild(span);
+  const b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', 'Dismiss'); b.textContent = '×'; b.addEventListener('click', () => el.remove()); el.appendChild(b);
+  $('#toasts').appendChild(el);
+  setTimeout(() => el.remove(), kind === 'error' ? 9000 : ms);
+}
+
+/* ---------- data ---------- */
+function norm(x) {
+  x.needsYou = arr(x.needsYou); x.posts = arr(x.posts); x.ideas = arr(x.ideas); x.breakouts = arr(x.breakouts);
+  x.running = x.running && typeof x.running === 'object' ? x.running : {};
+  x.running.workflows = arr(x.running.workflows); x.running.batches = arr(x.running.batches);
+  x.results = x.results && typeof x.results === 'object' ? x.results : {};
+  x.goal = x.goal && typeof x.goal === 'object' ? x.goal : {};
+  x.posts.forEach(p => { p.platforms = p.platforms && typeof p.platforms === 'object' ? p.platforms : {}; p.funnelWarnings = arr(p.funnelWarnings); });
+  x.ideas.forEach(i => { i.hooks = arr(i.hooks); i.source = i.source && typeof i.source === 'object' ? i.source : {}; });
+  return x;
+}
+function loadPending() {
+  try { PENDING = arr(JSON.parse(localStorage.getItem(STORE) || '[]')).filter(a => a && a.status === 'saved' && Date.now() - Date.parse(a.at) < 30 * 60e3); } catch (e) { PENDING = []; }
+}
+function savePending() { try { localStorage.setItem(STORE, JSON.stringify(PENDING.filter(a => a.status === 'saved'))); } catch (e) { /* private mode */ } }
+function rebuild() {
+  if (!BASE) return;
+  const built = dt(BASE.built);
+  // keep a change until the lab.json shown was built well after it (the action lands on GitHub in about a minute)
+  PENDING = PENDING.filter(a => a.status === 'saving' || !built || built.getTime() < Date.parse(a.at) + 3 * 60e3);
+  PENDING = PENDING.filter(a => Date.now() - Date.parse(a.at) < 30 * 60e3 || a.status === 'saving');
+  DATA = norm(JSON.parse(JSON.stringify(BASE)));
+  for (const a of PENDING) { try { APPLY[a.action] && APPLY[a.action](DATA, a.payload, a); } catch (e) { /* skip */ } }
+}
+async function load(first) {
+  if (LOADING) return; LOADING = true;
+  const qs = new URLSearchParams(location.search);
+  try { TOKEN = localStorage.getItem('pryce-crm-token') || null; } catch (e) { TOKEN = null; }
+  try {
+    let data;
+    if (window.LAB_DATA) { data = window.LAB_DATA; SOURCE = 'inline'; }
+    else if (qs.get('data')) {
+      const u = new URL(qs.get('data'), location.href);
+      const r = await fetch(u, {cache: 'no-store'});
+      if (!r.ok) throw new Error(`Could not read ${u.pathname} (${r.status}).`);
+      data = await r.json(); SOURCE = 'file';
+    } else {
+      const r = await fetch('/api/content-lab/data', {headers: TOKEN ? {Authorization: 'Bearer ' + TOKEN} : {}, cache: 'no-store'});
+      if (r.status === 401 || r.status === 403) throw new Error(TOKEN ? 'Your CRM sign-in has expired. Sign in again, then reload this page.' : 'Sign in to the CRM to see the lab.');
+      if (!r.ok) throw new Error(`The lab data could not be read (the server said ${r.status}).`);
+      data = await r.json(); SOURCE = 'api';
+    }
+    if (!data || typeof data !== 'object') throw new Error('The lab data is empty.');
+    BASE = data; LOADERR = null; LASTLOAD = Date.now(); rebuild();
+  } catch (e) {
+    if (!BASE) LOADERR = (e && e.message) || String(e);
+    else if (!first) toast('Could not refresh: ' + ((e && e.message) || e), 'error');
+  } finally { LOADING = false; }
+  render();
+}
+
+/* ---------- actions (optimistic) ---------- */
+const APPLY = {
+  add_idea(D, p, a) {
+    if (ideaById(a.tmp, D)) return;
+    D.ideas.unshift({id: a.tmp, title: p.title, funnel: p.funnel, pillar: p.pillar, bigQuestion: p.bigQuestion, hooks: p.hooks, status: 'new', source: {kind: 'graham'}, added: D.today, specs: [], _local: true});
+  },
+  scratch_idea(D, p) { const i = ideaById(p.id, D); if (i) i.status = 'dropped'; },
+  pin_idea(D, p) { const i = ideaById(p.id, D); if (i) i.pinned = true; },
+  promote_breakout(D, p) {
+    const b = D.breakouts.find(x => x.id === p.id); if (b) b._promoted = true;
+    const i = ideaById(p.id, D);
+    if (i) { i.status = 'new'; if (p.title) i.title = p.title; i.funnel = p.funnel || i.funnel || 'top'; i.pillar = p.pillar || i.pillar || null; }
+    else D.ideas.unshift({id: p.id, title: p.title || (b && b.hook) || 'Breakout', funnel: p.funnel || 'top', pillar: p.pillar || null, bigQuestion: '', hooks: [], status: 'new',
+      source: b ? {kind: 'breakout', account: b.account, url: b.url, ratio: b.ratio} : {kind: 'breakout'}, specs: [], _local: true});
+  },
+  dismiss_breakout(D, p) { const i = ideaById(p.id, D); if (i) i.status = 'dropped'; const b = D.breakouts.find(x => x.id === p.id); if (b) b._dismissed = true; },
+  add_find(D, p, a) {
+    if (ideaById(a.tmp, D)) return;
+    D.ideas.unshift({id: a.tmp, title: p.note || p.url, funnel: null, pillar: null, bigQuestion: '', hooks: [], status: 'breakout', source: {kind: 'find', url: p.url, note: p.note}, added: D.today, specs: [], _local: true});
+  },
+  block_creator(D, p) { const h = String(p.handle).toLowerCase(); D.breakouts.forEach(b => { if (String(b.account).toLowerCase() === h) b._blocked = true; }); },
+  add_creator(D, p, a) { (D._creators = D._creators || []).push({handle: p.handle, niche: p.niche, key: a.keys[0]}); },
+  mark_tiktok_posted(D, p, a) {
+    const post = D.posts.find(x => x.id === p.id);
+    if (post && post.platforms.tiktok) { post.platforms.tiktok.state = 'posted'; post.platforms.tiktok.handPosted = a.at; }
+    D.needsYou.forEach(n => { if (n.kind === 'tiktok-draft' && n.id === p.id) n._done = 'Marked posted'; });
+  },
+  approve_batch(D, p) {
+    D.running.batches.forEach(b => { if (String(b.pr) === String(p.pr)) b.state = 'open'; });
+    D.needsYou.forEach(n => { if (n.kind === 'held-batch' && String(n.id) === String(p.pr)) n._done = 'Approved'; });
+  },
+  hold_batch(D, p) { D.running.batches.forEach(b => { if (String(b.pr) === String(p.pr)) b.state = 'on-hold'; }); },
+  retry(D, p) { D.needsYou.forEach(n => { if (n.id === p.id && n.action === 'retry') n._done = 'Retry asked for'; }); },
+};
+async function act(action, payload, keys, opts = {}) {
+  if (!TOKEN) { toast('Read only: sign in to the CRM to make changes.', 'error'); return false; }
+  const a = {action, payload, keys, at: new Date().toISOString(), tmp: opts.tmp, status: 'saving'};
+  PENDING.push(a); rebuild(); render();
+  try {
+    const r = await fetch('/api/content-lab/action', {method: 'POST', headers: {'Content-Type': 'application/json', Authorization: 'Bearer ' + TOKEN}, body: JSON.stringify({action, payload})});
+    let j = null; try { j = await r.json(); } catch (e) { /* not JSON */ }
+    if (r.status === 401 || r.status === 403) throw new Error('your CRM sign-in has expired. Sign in again.');
+    if (!r.ok || !j || j.ok !== true) throw new Error((j && j.message) || `the server said ${r.status}.`);
+    a.status = 'saved'; a.savedAt = Date.now(); savePending();
+    toast(opts.done || 'Saved. Live in about a minute.', 'ok');
+    setTimeout(() => load(), 75e3);
+  } catch (e) {
+    PENDING = PENDING.filter(x => x !== a); savePending();
+    toast(`${opts.label || 'That change'} did not save: ${(e && e.message) || e}`, 'error');
+  }
+  rebuild(); render(); return a.status === 'saved';
+}
+function sv(key) {
+  for (let k = PENDING.length - 1; k >= 0; k--) {
+    const a = PENDING[k];
+    if (!arr(a.keys).includes(key)) continue;
+    if (a.status === 'saving') return '<span class="sv saving" role="status"><i></i>Saving…</span>';
+    const age = Date.now() - (a.savedAt || Date.parse(a.at));
+    return `<span class="sv saved" role="status">${age < 150e3 ? 'Saved, live in about a minute' : 'Saved, waiting for the next lab refresh'}</span>`;
+  }
+  return '';
+}
+function busy(key) { return PENDING.some(a => a.status === 'saving' && arr(a.keys).includes(key)); }
+function ro() { return TOKEN ? '' : ' disabled title="Read only: sign in to the CRM to make changes"'; }
+function btn(label, attrs, kind = '', key) {
+  const dis = !TOKEN || (key && busy(key));
+  return `<button type="button" class="btn sm ${kind}" ${attrs}${dis ? ' disabled' : ''}${!TOKEN ? ' title="Read only: sign in to the CRM to make changes"' : ''}>${label}</button>`;
+}
+
+/* ---------- render ---------- */
+const TABS = ['today', 'calendar', 'ideas', 'finds', 'results'];
+function route() { const h = location.hash.replace('#', ''); return TABS.includes(h) ? h : 'today'; }
+function render() {
+  const main = $('#main');
+  const active = document.activeElement;
+  const fkey = active && active.dataset ? active.dataset.k : null;
+  let sel = null; try { if (active && active.matches('input[type=search],input[type=text],input:not([type])')) sel = [active.selectionStart, active.selectionEnd]; } catch (e) { sel = null; }
+  const scrolls = {}; document.querySelectorAll('[data-scroll]').forEach(el => { scrolls[el.dataset.scroll] = [el.scrollTop, el.scrollLeft]; });
+  const r = route();
+  document.querySelectorAll('#tabs a').forEach(a => { if (a.dataset.tab === r) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  renderStatus();
+  if (!DATA) {
+    main.innerHTML = LOADERR
+      ? `<div class="fatal"><h2>The lab could not load</h2><p>${esc(LOADERR)}</p><p><button type="button" class="btn" data-do="reload">Try again</button></p></div>`
+      : '<div class="loading">Loading the lab…</div>';
+    return;
+  }
+  renderCounts();
+  main.innerHTML = ({today: vToday, calendar: vCalendar, ideas: vIdeas, finds: vFinds, results: vResults}[r])();
+  $('#foot').innerHTML = `Built ${esc(DATA.built ? dayT(DATA.built) + ', ' + tm(DATA.built) : 'at an unknown time')} from the pryce-content repo. Breakouts are for studying structure only: never copy words, footage, music or looks.`;
+  document.querySelectorAll('[data-scroll]').forEach(el => { const s = scrolls[el.dataset.scroll]; if (s) { el.scrollTop = s[0]; el.scrollLeft = s[1]; } });
+  if (fkey) { const el = document.querySelector(`[data-k="${CSS.escape(fkey)}"]`); if (el && !el.disabled) { el.focus({preventScroll: true}); if (sel && el.setSelectionRange) try { el.setSelectionRange(sel[0], sel[1]); } catch (e) { /* not a text field */ } } }
+  if ($('#panel').open && ui.panelPost) fillPanel(ui.panelPost);
+}
+function renderStatus() {
+  const s = [];
+  if (DATA) s.push(`<span>Updated ${rel(DATA.built)}</span>`);
+  if (SOURCE === 'file' || SOURCE === 'inline') s.push('<span class="chip-ro">Preview data</span>');
+  if (!TOKEN) s.push('<span class="chip-ro" title="Sign in to the CRM to approve, post, add and scratch">Read only</span>');
+  s.push('<button type="button" class="btn ghost sm" data-do="reload" data-k="reload">Refresh</button>');
+  $('#status').innerHTML = s.join('');
+}
+function openNeeds() { return DATA.needsYou.filter(n => !n._done && n.kind !== 'card'); }
+function visibleBreakouts() { return DATA.breakouts.filter(b => !b._dismissed && !b._blocked && !b._promoted); }
+function renderCounts() {
+  const n = openNeeds().length; const c = $('#c-today'); c.textContent = n || ''; c.className = 'count' + (n ? ' hot' : ''); c.hidden = !n;
+  const ready = DATA.ideas.filter(i => i.status === 'new').length; $('#c-ideas').textContent = ready; $('#c-ideas').hidden = !ready;
+  const f = visibleBreakouts().length; $('#c-finds').textContent = f; $('#c-finds').hidden = !f;
+}
+
+/* ----- Today ----- */
+function next24() {
+  const n = now(), end = n + 864e5;
+  const out = [];
+  DATA.posts.forEach(p => {
+    const times = Object.values(p.platforms).filter(e => e && e.state !== 'posted').map(e => dt(e.at)).filter(Boolean).map(Number);
+    const at = dt(p.at); if (at) times.push(+at);
+    const t = times.filter(x => x >= n - 15 * 60e3 && x <= end);
+    if (t.length) out.push({p, t: Math.min(...t)});
+  });
+  return out.sort((a, b) => a.t - b.t);
+}
+function vToday() {
+  const D = DATA, needs = D.needsYou, open = openNeeds(), n24 = next24();
+  const g = D.goal, gPct = isNum(g.total) && isNum(g.target) && g.target ? g.total / g.target * 100 : null;
+  const scan = D.running.scan || {};
+  const stats = `<div class="stats">
+    <a class="stat" href="#today-needs"><div class="big ${open.length ? 'amber' : 'green'}">${open.length}</div><div class="lbl">${open.length === 1 ? 'thing needs you' : 'things need you'}</div><div class="meta">${open.length ? 'Drafts, holds and failures' : 'All clear'}</div></a>
+    <a class="stat" href="#today-next"><div class="big">${n24.length}</div><div class="lbl">posts in the next 24 hours</div><div class="meta">All accounts and platforms</div></a>
+    <a class="stat" href="#results"><div class="big">${gPct == null ? '–' : (gPct < 1 ? gPct.toFixed(2) : gPct.toFixed(1)) + '%'}</div><div class="lbl">of the views goal</div><div class="meta">${isNum(g.total) ? num(g.total) + ' of ' + (short(g.target) || '1m') : 'not known yet'}</div></a>
+    <a class="stat" href="#finds"><div class="big">${isNum(scan.breakoutsThisWeek) ? scan.breakoutsThisWeek : '–'}</div><div class="lbl">breakouts this week</div><div class="meta">${visibleBreakouts().length} worth a look in Finds</div></a>
+  </div>`;
+  const needHtml = needs.length ? `<div class="needs">${[...needs].sort((a, b) => (a.kind === 'card') - (b.kind === 'card')).map(needCard).join('')}</div>` : '';
+  const clear = !open.length ? `<div class="allclear" style="margin-bottom:10px"><span class="okico">${SVG.check}</span><div><b>Nothing needs you right now.</b><div class="meta">The lab scans, writes and posts on its own. Drafts to post by hand, held batches and failures show up here.</div></div></div>` : '';
+  return `${stats}
+  <section class="sec" id="today-needs" aria-labelledby="h-needs"><div class="sec-h"><div><h2 id="h-needs">Needs you</h2><p>Only the things the lab can't do on its own.</p></div></div>${clear}${needHtml}</section>
+  <section class="sec" aria-labelledby="h-run"><div class="sec-h"><div><h2 id="h-run">Running</h2><p>What the lab is doing by itself.</p></div></div>${vRunning()}</section>
+  <section class="sec" id="today-next" aria-labelledby="h-next"><div class="sec-h"><div><h2 id="h-next">Next 24 hours</h2><p>Every post going out, on every account.</p></div><a class="btn ghost sm" href="#calendar">Full calendar</a></div>
+  ${n24.length ? `<div class="plist">${n24.map(x => postRow(x.p, x.t)).join('')}</div>` : '<div class="panelbox meta">Nothing is scheduled in the next 24 hours.</div>'}</section>`;
+}
+function needCard(n) {
+  const k = NEEDKIND[n.kind] || NEEDKIND.card;
+  const id = String(n.id ?? '');
+  const key = 'need:' + id;
+  const url = safeUrl(n.url);
+  let acts = '';
+  if (!n._done) {
+    if (n.action === 'mark_tiktok_posted') acts += btn('Mark posted', `data-do="mark-posted" data-id="${esc(id)}" data-k="mp:${esc(id)}"`, 'blue', key);
+    else if (n.action === 'approve_batch') acts += btn('Approve', `data-do="approve" data-pr="${esc(id)}" data-k="ap:${esc(id)}"`, 'blue', key);
+    else if (n.action === 'retry') acts += btn('Retry', `data-do="retry" data-id="${esc(id)}" data-k="rt:${esc(id)}"`, '', key);
+  }
+  if (postById(id)) acts += `<button type="button" class="btn ghost sm" data-do="post" data-id="${esc(id)}" data-k="np:${esc(id)}">Details</button>`;
+  if (url) acts += `<a class="btn ghost sm" href="${esc(url)}" target="_blank" rel="noopener">${n.kind === 'held-batch' ? 'Open PR' : 'Open'}</a>`;
+  const hint = n.kind === 'tiktok-draft' && !n._done ? '<div class="meta" style="margin-top:4px">In TikTok: Inbox, then Drafts. Add a sound, post it, then tap Mark posted here.</div>' : '';
+  return `<article class="need ${n._done ? 'done' : ''}" style="--c:${k.c}">
+    <div class="ico">${SVG[k.i]}</div>
+    <div><div class="kind">${esc(k.n)}${n._done ? ' · ' + esc(n._done) : ''}</div><div class="t">${esc(n.title || id)}</div>${n.detail ? `<div class="d">${esc(n.detail)}</div>` : ''}${hint}</div>
+    <div class="btns">${sv(key)}${acts}</div></article>`;
+}
+function vRunning() {
+  const R = DATA.running, scan = R.scan || {};
+  const wf = R.workflows.length ? R.workflows.map(w => {
+    const c = String(w.conclusion || '').toLowerCase();
+    const dot = c === 'success' ? 'ok' : (['failure', 'cancelled', 'timed_out', 'startup_failure'].includes(c) ? 'bad' : (['in_progress', 'queued', 'running', 'waiting'].includes(c) ? 'run' : ''));
+    const word = {success: 'OK', failure: 'Failed', cancelled: 'Cancelled', timed_out: 'Timed out', in_progress: 'Running now', queued: 'Queued'}[c] || (c ? c : 'not known yet');
+    const u = safeUrl(w.url);
+    return `<div class="wf-row"><span class="dot ${dot}" aria-hidden="true"></span><div><b>${esc(w.name)}</b> <span class="meta">· ${esc(word)}</span></div><div class="meta">${w.lastRun ? rel(w.lastRun) : '<span class="nk">no run yet</span>'}${u ? ` · <a href="${esc(u)}" target="_blank" rel="noopener">runs</a>` : ''}</div></div>`;
+  }).join('') : '<div class="meta">Workflow runs: not known yet.</div>';
+  const batches = R.batches.length ? R.batches.map(b => {
+    const key = 'batch:' + b.pr, held = b.state === 'on-hold', u = safeUrl(b.url);
+    const auto = held ? '<span style="color:var(--amber)">On hold: nothing posts until you approve it.</span>'
+      : (b.autoApproveAt ? `Auto-approves ${esc(dayT(b.autoApproveAt))}, ${esc(tm(b.autoApproveAt))} (${rel(b.autoApproveAt)})` : 'Auto-approve time: <span class="nk">not known yet</span>');
+    return `<div class="batch"><div><span class="tag">PR ${esc(b.pr)}</span> <span class="t">${esc(b.title || 'Batch')}</span></div>
+      <div class="meta">${isNum(b.posts) ? b.posts + ' posts · ' : ''}${auto}</div>
+      <div class="btns">${sv(key)}${held ? btn('Approve', `data-do="approve" data-pr="${esc(b.pr)}" data-k="bap:${esc(b.pr)}"`, 'blue', key) : btn('Hold', `data-do="hold" data-pr="${esc(b.pr)}" data-k="bh:${esc(b.pr)}"`, 'ghost', key)}${u ? `<a class="btn ghost sm" href="${esc(u)}" target="_blank" rel="noopener">Open PR</a>` : ''}</div></div>`;
+  }).join('') : (BASE && BASE.running && Array.isArray(BASE.running.batches) ? '<div class="meta">No batches open. The writer opens the next one when the queue runs low.</div>' : '<div class="meta">Batches: <span class="nk">not known yet</span>.</div>');
+  return `<div class="grid3">
+    <div class="panelbox"><h3>Scan</h3><div style="margin:10px 0 14px" class="meta">Last scan ${rel(scan.lastRun)}</div>
+      <div class="kv"><div><div class="v">${nk(scan.active)}</div><div class="k">creators scanned</div></div><div><div class="v">${nk(scan.candidates)}</div><div class="k">waiting to be added</div></div>
+      <div><div class="v">${nk(scan.breakoutsThisWeek)}</div><div class="k">breakouts this week</div></div><div><div class="v">${DATA.ideas.filter(i => i.status === 'new').length}</div><div class="k">ideas ready</div></div></div></div>
+    <div class="panelbox"><h3>Workflows</h3><div class="wf" style="margin-top:8px">${wf}</div></div>
+    <div class="panelbox"><h3>Batches</h3><div style="margin-top:12px">${batches}</div></div></div>`;
+}
+function postRow(p, t) {
+  const f = fun(p.funnel), at = t ? new Date(t).toISOString() : p.at;
+  return `<button type="button" class="prow" style="--c:${f.c}" data-do="post" data-id="${esc(p.id)}" data-k="pr:${esc(p.id)}">
+    <span class="when">${esc(tm(at))}<small>${esc(dayT(at))}</small></span>
+    <span><span class="h">${esc(hookOf(p))}</span><br><span class="meta">${esc(p.account || 'main')} · ${esc(FORMAT[p.format] || p.format || '')} · ${f.n} of funnel${p.funnelWarnings.length ? ' · <span class="wn">check funnel</span>' : ''}</span></span>
+    ${pfs(p)}</button>`;
+}
+
+/* ----- Calendar ----- */
+function vCalendar() {
+  const D = DATA, c = ui.cal, t0 = today();
+  const start = c.back ? addDays(t0, -7) : t0;
+  const days = Array.from({length: 14}, (_, k) => addDays(start, k));
+  const plats = [...new Set(D.posts.flatMap(p => Object.keys(p.platforms)))].sort((a, b) => Object.keys(PLAT).indexOf(a) - Object.keys(PLAT).indexOf(b));
+  const accts = [...new Set([...ACCOUNTS, ...D.posts.map(p => p.account || 'main')])];
+  const by = {};
+  D.posts.forEach(p => {
+    if (c.acct !== 'all' && (p.account || 'main') !== c.acct) return;
+    if (c.plat !== 'all' && !p.platforms[c.plat]) return;
+    const d = ymd(p.at); if (!d) return; (by[d] = by[d] || []).push(p);
+  });
+  const chip = (grp, v, label) => `<button type="button" class="fchip" aria-pressed="${c[grp] === v}" data-do="cal" data-g="${grp}" data-v="${esc(v)}" data-k="cal:${grp}:${esc(v)}">${esc(label)}</button>`;
+  const total = days.reduce((s, d) => s + (by[d] || []).length, 0);
+  return `<section class="sec" aria-labelledby="h-cal"><div class="sec-h"><div><h2 id="h-cal">Calendar</h2><p>${total} posts across ${c.acct === 'all' ? 'all accounts' : esc(c.acct)}, ${esc(dayLabel(days[0]))} to ${esc(dayLabel(days[13]))}. Click a post for the detail.</p></div>
+    <div class="btns"><button type="button" class="btn ghost sm" data-do="cal-back" data-k="calback" aria-pressed="${c.back}">${c.back ? 'From today' : 'Show last 7 days'}</button></div></div>
+  <div class="filters">
+    <div class="fgroup" role="group" aria-label="Account"><span class="meta">Account</span>${chip('acct', 'all', 'All')}${accts.map(a => chip('acct', a, a)).join('')}</div>
+    <div class="fgroup" role="group" aria-label="Platform"><span class="meta">Platform</span>${chip('plat', 'all', 'All')}${plats.map(p => chip('plat', p, PLATNAME[p] || p)).join('')}</div>
+  </div>
+  <div class="legend" style="margin-bottom:14px">${LEVELS.map(l => `<span style="--c:${FUNNEL[l].c}"><i></i>${FUNNEL[l].n} of funnel</span>`).join('')}
+    <span>${pf('x', {state: 'posted'}).replace('>X', '>')} posted</span><span>${pf('x', {state: 'scheduled'}).replace('>X', '>')} scheduled</span><span>${pf('x', {state: 'draft'}).replace('>X', '>')} draft to post by hand</span><span>${pf('x', {state: 'failed'}).replace('>X', '>')} failed</span></div>
+  <div class="cal">${days.map(d => {
+    const items = (by[d] || []).sort((a, b) => dt(a.at) - dt(b.at));
+    return `<div class="day ${d === t0 ? 'today' : ''} ${d < t0 ? 'past' : ''}"><h4><span><b>${esc(dayLabel(d))}</b></span><span>${d === t0 ? 'Today' : (items.length ? items.length : '')}</span></h4>
+      ${items.length ? items.map(calCard).join('') : '<div class="empty">Nothing planned</div>'}</div>`;
+  }).join('')}</div></section>`;
+}
+function calCard(p) {
+  const f = fun(p.funnel);
+  return `<button type="button" class="pc" style="--c:${f.c}" data-do="post" data-id="${esc(p.id)}" data-k="pc:${esc(p.id)}" aria-label="${esc(tm(p.at) + ', ' + (p.account || 'main') + ': ' + hookOf(p))}">
+    <span class="m"><span><b>${esc(tm(p.at))}</b> · ${esc(FORMAT[p.format] || p.format || '')}</span><span class="acct">${esc(p.account || 'main')}</span></span>
+    <span class="h">${esc(hookOf(p))}</span>
+    <span class="m">${pfs(p)}${p.funnelWarnings.length ? '<span class="wn" title="Funnel warning">check</span>' : ''}</span></button>`;
+}
+
+/* ----- side panel ----- */
+function openPanel(id, opener) {
+  ui.opener = opener || document.activeElement; ui.panelPost = id;
+  fillPanel(id);
+  const d = $('#panel'); if (!d.open) d.showModal();
+  const x = d.querySelector('.x'); if (x) x.focus();
+}
+function fillPanel(id) {
+  const p = postById(id); const d = $('#panel');
+  if (!p) { d.innerHTML = `<div class="dlg-in"><div class="dlg-h"><h2 id="panel-title">Post not found</h2><button type="button" class="x" data-do="close" aria-label="Close">${SVG.close}</button></div></div>`; return; }
+  const idea = p.idea ? ideaById(p.idea) : null;
+  const thumb = safeUrl(p.thumb);
+  const rows = Object.keys(p.platforms).map(k => {
+    const e = p.platforms[k] || {}, u = safeUrl(e.url), s = stateOf(e);
+    return `<tr><td>${pf(k, e)} ${esc(PLATNAME[k] || k)}</td><td>${esc(STATE[s] || s)}<div class="meta">${e.at ? esc(dayT(e.at) + ', ' + tm(e.at)) : ''}</div>${e.error ? `<div class="meta" style="color:var(--red)">${esc(e.error)}</div>` : ''}</td><td class="n">${s === 'posted' ? nk(e.views) : '–'}</td><td>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">Open</a>` : ''}</td></tr>`;
+  }).join('');
+  const tt = p.platforms.tiktok;
+  const mark = tt && tt.state === 'draft' ? `<div class="btns">${sv('need:' + p.id)}${btn('Mark TikTok posted', `data-do="mark-posted" data-id="${esc(p.id)}" data-k="pmp:${esc(p.id)}"`, 'blue', 'need:' + p.id)}</div>` : sv('need:' + p.id);
+  d.innerHTML = `<div class="dlg-in">
+    <div class="dlg-h"><div><div class="kicker">${esc(p.account || 'main')} · ${esc(whenT(p.at))}</div><h2 id="panel-title" style="margin-top:6px">${esc(hookOf(p))}</h2></div><button type="button" class="x" data-do="close" aria-label="Close">${SVG.close}</button></div>
+    ${thumb ? `<img class="thumb" src="${esc(thumb)}" alt="">` : ''}
+    <dl class="facts"><dt>Funnel</dt><dd>${pill(p.funnel)}</dd><dt>Format</dt><dd>${esc(p.format || '')}${p.family && p.family !== p.format ? ` <span class="meta">(${esc(p.family)})</span>` : ''}</dd>
+    <dt>Idea</dt><dd>${idea ? `<b>${esc(idea.title)}</b>${idea.bigQuestion ? `<div class="meta">${esc(idea.bigQuestion)}</div>` : ''}` : (p.idea ? esc(p.idea) : '<span class="nk">not linked to an idea</span>')}</dd>
+    <dt>Spec</dt><dd class="meta" style="overflow-wrap:anywhere">${esc(p.id)}</dd></dl>
+    ${p.funnelWarnings.length ? `<div class="warnbox"><h3>Funnel warnings</h3><ul>${p.funnelWarnings.map(w => `<li>${esc(w)}</li>`).join('')}</ul></div>` : ''}
+    <div><h3 style="margin-bottom:8px">Platforms</h3><table class="t"><thead><tr><th>Where</th><th>State</th><th class="n">Views</th><th><span class="sr">Link</span></th></tr></thead><tbody>${rows || '<tr><td colspan="4" class="meta">No platforms scheduled.</td></tr>'}</tbody></table></div>
+    ${mark}</div>`;
+}
+function closeDialog(d) { if (d.open) d.close(); }
+$('#panel').addEventListener('close', () => { ui.panelPost = null; if (ui.opener && document.contains(ui.opener)) ui.opener.focus(); });
+$('#modal').addEventListener('close', () => { if (ui.opener && document.contains(ui.opener)) ui.opener.focus(); });
+['#panel', '#modal'].forEach(s => $(s).addEventListener('click', e => { if (e.target === e.currentTarget) e.currentTarget.close(); }));
+
+/* ----- Ideas ----- */
+function ideaMatches(i, q) { if (!q) return true; q = q.toLowerCase(); return [i.title, i.bigQuestion, i.why, i.source.account, ...i.hooks].some(x => String(x || '').toLowerCase().includes(q)); }
+function mixRow(label, counts, note) {
+  const n = LEVELS.reduce((s, l) => s + (counts[l] || 0), 0);
+  const bar = n ? LEVELS.map(l => `<div style="width:${(100 * (counts[l] || 0) / n).toFixed(1)}%;background:${FUNNEL[l].c}" title="${FUNNEL[l].n}: ${counts[l] || 0}"></div>`).join('') : '';
+  return `<div class="mixrow"><div><b>${esc(label)}</b><div class="meta" style="text-align:left">${note || ''}</div></div><div class="bar">${bar}</div><div class="meta">${n ? LEVELS.map(l => `${Math.round(100 * (counts[l] || 0) / n)}%`).join(' / ') : 'none yet'}</div></div>`;
+}
+function vIdeas() {
+  const D = DATA, q = ui.ideas.q;
+  const live = D.ideas.filter(i => i.status !== 'dropped');
+  const ready = live.filter(i => i.status === 'new');
+  const rc = {}; LEVELS.forEach(l => rc[l] = ready.filter(i => i.funnel === l).length);
+  const t0 = today(), end = addDays(t0, 14);
+  const qc = {}; const queued = D.posts.filter(p => { const d = ymd(p.at); return d && d >= t0 && d < end; });
+  LEVELS.forEach(l => qc[l] = queued.filter(p => p.funnel === l).length);
+  const aim = {top: 80, middle: 15, bottom: 5};
+  const cols = [
+    {id: 'breakout', n: 'Breakouts to angle', note: 'Posts that beat their usual reach. Give one an angle to make it an idea.', f: i => i.status === 'breakout'},
+    {id: 'ready', n: 'Ready', note: 'The writer picks from here.', f: i => i.status === 'new' && !i.pinned},
+    {id: 'pinned', n: 'Pinned', note: 'The next writer run must use these.', f: i => i.pinned && i.status === 'new'},
+    {id: 'scheduled', n: 'Scheduled', note: 'In the queue.', f: i => i.status === 'scheduled'},
+    {id: 'posted', n: 'Posted', note: 'Out in the world.', f: i => i.status === 'posted'},
+  ];
+  const dropped = D.ideas.filter(i => i.status === 'dropped').length;
+  const sorters = {breakout: (a, b) => (b.score || 0) - (a.score || 0) || String(b.added || '').localeCompare(String(a.added || '')), ready: (a, b) => (!!b._local - !!a._local) || (b.score || 0) - (a.score || 0)};
+  return `<section class="sec" aria-labelledby="h-ideas"><div class="sec-h"><div><h2 id="h-ideas">Ideas</h2><p>The idea bank the writer works from. Add your own, pin what must go next, scratch what won't work.</p></div>
+    <div class="btns"><label class="sr" for="idea-q">Search ideas</label><input id="idea-q" class="input search" type="search" placeholder="Search ideas" value="${esc(q)}" data-in="ideas-q" data-k="ideas-q">
+    <button type="button" class="btn blue" data-do="new-idea" data-k="new-idea"${ro()}>+ New idea</button></div></div>
+  <div class="panelbox mix">${mixRow('Ready ideas', rc, `${rc.top} top · ${rc.middle} middle · ${rc.bottom} bottom`)}${mixRow('Queued, next 14 days', qc, `${queued.length} posts, all accounts`)}${mixRow('Aim', aim, '80 / 15 / 5').replace('class="mixrow"', 'class="mixrow aim"')}
+    <div class="legend">${LEVELS.map(l => `<span style="--c:${FUNNEL[l].c}"><i></i>${FUNNEL[l].n}</span>`).join('')}</div></div>
+  <div class="kanban" style="margin-top:16px" data-scroll="kanban">${cols.map(c => {
+    let items = live.filter(c.f).filter(i => ideaMatches(i, q));
+    if (sorters[c.id]) items.sort(sorters[c.id]);
+    const lim = ui.ideas.all[c.id] ? items.length : 30;
+    return `<section class="col" aria-label="${esc(c.n)}" data-scroll="col-${c.id}"><div class="col-h"><b>${esc(c.n)} <span class="count">${items.length}</span></b></div>
+      <p class="meta" style="margin:-4px 4px 10px">${esc(c.note)}</p>
+      ${items.slice(0, lim).map(i => ideaCard(i, c.id)).join('') || '<p class="meta" style="margin:4px">Nothing here.</p>'}
+      ${items.length > lim ? `<button type="button" class="btn ghost sm" data-do="showall" data-col="${c.id}" data-k="sa:${c.id}">Show all ${items.length}</button>` : ''}</section>`;
+  }).join('')}</div>
+  <p class="meta">${dropped} scratched ideas are hidden. Scratched ideas stay in data/ideas.json with status dropped.</p></section>`;
+}
+function ideaCard(i, col) {
+  const f = fun(i.funnel), key = 'idea:' + i.id, s = i.source || {}, id = esc(i.id);
+  const u = safeUrl(s.url);
+  let src = '';
+  if (s.kind === 'breakout') src = `from ${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">@${esc(s.account)}</a>` : '@' + esc(s.account)}${isNum(s.ratio) ? `, ${esc(s.ratio)}x usual` : ''}`;
+  else if (s.kind === 'find') src = `Your find${u ? ` · <a href="${esc(u)}" target="_blank" rel="noopener">link</a>` : ''}`;
+  else if (s.kind === 'graham') src = 'Your idea';
+  else if (s.kind && s.kind !== 'seed') src = esc(s.kind);
+  let acts = '';
+  const conf = ui.confirm === key;
+  if (conf) acts = `<div class="confirm">Scratch it?${btn('Yes, scratch', `data-do="${col === 'breakout' ? 'dismiss' : 'scratch'}" data-id="${id}" data-k="cs:${id}"`, 'warn')}<button type="button" class="btn ghost sm" data-do="unconfirm" data-k="cn:${id}">Keep</button></div>`;
+  else if (col === 'breakout') acts = btn('Make it an idea', `data-do="angle" data-id="${id}" data-k="an:${id}"`, 'blue', key) + btn('Scratch', `data-do="confirm" data-key="${esc(key)}" data-k="sc:${id}"`, 'ghost', key);
+  else if (col === 'ready' || col === 'pinned') acts = (col === 'ready' ? btn('Pin', `data-do="pin" data-id="${id}" data-k="pin:${id}"`, 'ghost', key) : '') + btn('Scratch', `data-do="confirm" data-key="${esc(key)}" data-k="sc:${id}"`, 'ghost', key);
+  const specs = arr(i.specs).filter(x => postById(x));
+  return `<article class="card ${i.pinned ? 'pinned' : ''}" style="--c:${f.c}">
+    <div class="top"><span class="btns" style="gap:6px">${i.funnel ? pill(i.funnel) : ''}${i.pillar ? `<span class="tag">${esc(pillarName(i.pillar))}</span>` : ''}${i.pinned ? '<span class="tag" style="color:var(--blue)">Pinned</span>' : ''}</span>${isNum(i.score) ? `<span class="score" title="Score">${Math.round(i.score)}</span>` : ''}</div>
+    <div class="tt">${esc(clean(i.title) || '(untitled)')}</div>
+    ${i.bigQuestion ? `<div class="q">${esc(i.bigQuestion)}</div>` : ''}
+    ${i.hooks.length ? `<details><summary>${i.hooks.length} hooks</summary><ol>${i.hooks.map(h => `<li>${esc(h)}</li>`).join('')}</ol></details>` : ''}
+    ${src || s.note ? `<div class="meta">${src}${s.note && s.kind !== 'seed' ? (src ? ' · ' : '') + esc(s.note) : ''}</div>` : ''}
+    ${specs.length ? `<div class="btns">${specs.map(x => `<button type="button" class="btn ghost sm" data-do="post" data-id="${esc(x)}" data-k="isp:${esc(x)}">${esc(dayT(postById(x).at))}</button>`).join('')}</div>` : ''}
+    ${acts || sv(key) ? `<div class="btns">${sv(key)}${acts}</div>` : ''}</article>`;
+}
+function ideaForm(mode, id) {
+  const P = pillars();
+  const b = mode === 'promote' ? (ideaById(id) || DATA.breakouts.find(x => x.id === id)) : null;
+  const title = b ? clean(b.title || b.hook || '') : '';
+  const srcLine = b ? (() => { const s = b.source || b; const u = safeUrl(s.url); return `<div class="note" style="margin:0">From ${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">@${esc(s.account || 'link')}</a>` : '@' + esc(s.account || '')}${isNum(s.ratio) ? `, ${esc(s.ratio)}x its usual reach` : ''}. Write the angle for Pryce's audience: study the structure, never copy the words.</div>`; })() : '';
+  const funnelSeg = LEVELS.map((l, k) => `<label><input type="radio" name="funnel" value="${l}"${k === 0 ? ' checked' : ''}><span style="--c:${FUNNEL[l].c}"><i></i>${FUNNEL[l].n}</span></label>`).join('');
+  const pill = Object.keys(P).map(k => `<option value="${esc(k)}">${esc(String(P[k]).split(':')[0])}</option>`).join('');
+  return `<form class="dlg-in form" data-form="${mode === 'promote' ? 'promote' : 'idea'}" novalidate>
+    <div class="dlg-h"><h2 id="modal-title">${mode === 'promote' ? 'Make it an idea' : 'New idea'}</h2><button type="button" class="x" data-do="close" aria-label="Close">${SVG.close}</button></div>
+    ${srcLine}<input type="hidden" name="id" value="${esc(id || '')}">
+    <label class="f">Title<input class="input" name="title" required maxlength="140" value="${esc(title.slice(0, 140))}" placeholder="Same motel, two websites: which gets the booking?"></label>
+    <fieldset style="border:0;padding:0;margin:0;display:grid;gap:6px"><legend class="meta" style="font-weight:600;color:var(--paper2);font-size:13px;margin-bottom:6px">Funnel <span class="meta">(aim: 80% top, 15% middle, 5% bottom)</span></legend><div class="seg">${funnelSeg}</div></fieldset>
+    <label class="f">Pillar<select class="input" name="pillar">${pill}</select></label>
+    ${mode === 'promote' ? '<p class="meta" style="margin:0">The writer adds the big question and hooks when it uses this idea.</p>' : `
+    <label class="f">Big question <span class="meta">What the viewer wonders, answered by the end</span><textarea class="input" name="bigQuestion" rows="2" maxlength="300"></textarea></label>
+    <div class="f" style="display:grid;gap:6px"><span style="font-size:13px;font-weight:600;color:var(--paper2)">Three hooks <span class="meta">(first line on screen)</span></span>
+      <label class="sr" for="h1">Hook 1</label><input id="h1" class="input" name="hook1" maxlength="140" placeholder="Hook 1">
+      <label class="sr" for="h2">Hook 2</label><input id="h2" class="input" name="hook2" maxlength="140" placeholder="Hook 2">
+      <label class="sr" for="h3">Hook 3</label><input id="h3" class="input" name="hook3" maxlength="140" placeholder="Hook 3"></div>`}
+    <div class="err" role="alert" data-err></div>
+    <div class="btns" style="justify-content:flex-end"><button type="button" class="btn ghost" data-do="close">Cancel</button><button type="submit" class="btn blue"${ro()}>${mode === 'promote' ? 'Add to Ready' : 'Add idea'}</button></div></form>`;
+}
+function openModal(html, opener) {
+  ui.opener = opener || document.activeElement;
+  const d = $('#modal'); d.innerHTML = html; if (!d.open) d.showModal();
+  const first = d.querySelector('input:not([type=hidden]),select,textarea'); if (first) first.focus();
+}
+
+/* ----- Finds ----- */
+function vFinds() {
+  const D = DATA, F = ui.finds;
+  const niches = [...new Set(D.breakouts.map(b => b.niche || 'web'))].sort();
+  let rows = D.breakouts.filter(b => {
+    if (b._blocked || b._dismissed || b._promoted) return !!sv('brk:' + b.id) || !!sv('creator:' + String(b.account).toLowerCase());
+    if (F.niche !== 'all' && (b.niche || 'web') !== F.niche) return false;
+    if (F.min && !(isNum(b.ratio) && b.ratio >= F.min)) return false;
+    if (F.q) { const q = F.q.toLowerCase(); if (![b.hook, b.account, b.series].some(x => String(x || '').toLowerCase().includes(q))) return false; }
+    return true;
+  }).sort((a, b) => (b.relevance ?? -1) - (a.relevance ?? -1) || (b.ratio || 0) - (a.ratio || 0));
+  // one card per series, the rest counted on it
+  const seen = {}, out = [];
+  rows.forEach(b => { if (b.series && !(b._blocked || b._dismissed || b._promoted)) { if (seen[b.series]) { seen[b.series].more++; return; } seen[b.series] = {more: 0}; b._series = seen[b.series]; } out.push(b); });
+  const chip = (v, label) => `<button type="button" class="fchip" aria-pressed="${F.niche === v}" data-do="niche" data-v="${esc(v)}" data-k="ni:${esc(v)}">${esc(label)}</button>`;
+  const mins = [0, 2, 3, 5, 10];
+  const finds = D.ideas.filter(i => i.source.kind === 'find').sort((a, b) => (!!b._local - !!a._local) || String(b.added || '').localeCompare(String(a.added || ''))).slice(0, 5);
+  const cr = arr(D._creators);
+  const dr = ui.drafts, er = ui.errors;
+  const v = (f, n) => esc((dr[f] || {})[n] || '');
+  return `<section class="sec" aria-labelledby="h-add"><div class="sec-h"><div><h2 id="h-add">Add a find</h2><p>Saw something that would work for motels, parks or tradies? Drop it in. The link reader studies it and the writer angles it.</p></div></div>
+  <div class="grid2">
+    <form class="panelbox form" data-form="find" novalidate>
+      <h3>Paste a link</h3>
+      <label class="f">Instagram, TikTok or YouTube link<input class="input" name="url" type="url" inputmode="url" autocomplete="off" placeholder="https://www.instagram.com/reel/…" value="${v('find', 'url')}" data-k="find-url"></label>
+      <label class="f">Your note <span class="meta">What's good about it? The angle you'd take?</span><textarea class="input" name="note" rows="2" maxlength="400" placeholder="The price reveal at the end. Could work for motels with no prices." data-k="find-note">${v('find', 'note')}</textarea></label>
+      <div class="err" role="alert">${esc(er.find || '')}</div>
+      <div class="btns"><button type="submit" class="btn blue" data-k="find-go"${ro()}>Add find</button>${sv('form:find')}</div>
+      ${finds.length ? `<div class="mine"><h3>Your recent finds</h3>${finds.map(i => { const u = safeUrl(i.source.url); return `<div class="mine-row"><span>${esc(i.title)}${u ? ` <a class="meta" href="${esc(u)}" target="_blank" rel="noopener">link</a>` : ''}</span>${sv('find:' + i.id) || `<span class="meta">${esc(i.status === 'breakout' ? 'waiting for an angle' : i.status)}</span>`}</div>`; }).join('')}</div>` : ''}
+    </form>
+    <form class="panelbox form" data-form="creator" novalidate>
+      <h3>Add a creator to the scan</h3>
+      <div class="row"><label class="f">Handle<input class="input" name="handle" autocomplete="off" placeholder="@someone" value="${v('creator', 'handle')}" data-k="cr-h"></label>
+      <label class="f">Niche<select class="input" name="niche" data-k="cr-n">${[...new Set(['web', 'motels', 'parks', 'trades', 'broad', ...niches])].map(n => `<option${(dr.creator || {}).niche === n ? ' selected' : ''}>${esc(n)}</option>`).join('')}</select></label></div>
+      <p class="meta" style="margin:0">The scan checks them every day and flags posts that beat their usual reach.</p>
+      <div class="err" role="alert">${esc(er.creator || '')}</div>
+      <div class="btns"><button type="submit" class="btn blue" data-k="cr-go"${ro()}>Add creator</button>${sv('form:creator')}</div>
+      ${cr.length ? `<div class="mine">${cr.map(c => `<div class="mine-row"><span>@${esc(c.handle)} <span class="meta">${esc(c.niche)}</span></span>${sv(c.key)}</div>`).join('')}</div>` : ''}
+    </form>
+  </div></section>
+  <section class="sec" aria-labelledby="h-brk"><div class="sec-h"><div><h2 id="h-brk">Breakouts</h2><p>Posts beating their own creator's usual numbers, most relevant to Pryce first. ${out.length} shown.</p></div></div>
+  <div class="filters">
+    <div class="fgroup" role="group" aria-label="Niche"><span class="meta">Niche</span>${chip('all', 'All')}${niches.map(n => chip(n, n)).join('')}</div>
+    <div class="fgroup"><label class="meta" for="minx">At least</label><select id="minx" class="input" style="width:auto;padding:6px 10px" data-in="finds-min" data-k="finds-min">${mins.map(m => `<option value="${m}"${F.min === m ? ' selected' : ''}>${m ? m + 'x usual' : 'any multiple'}</option>`).join('')}</select></div>
+    <div class="fgroup" style="flex:1"><label class="sr" for="fq">Search breakouts</label><input id="fq" class="input search" type="search" placeholder="Search hooks and creators" value="${esc(F.q)}" data-in="finds-q" data-k="finds-q"></div>
+  </div>
+  ${out.length ? `<div class="brks">${out.map(brkCard).join('')}</div>` : '<div class="panelbox meta">No breakouts match. Try a lower multiple or another niche.</div>'}</section>`;
+}
+function brkCard(b) {
+  const key = 'brk:' + b.id, ck = 'creator:' + String(b.account).toLowerCase(), id = esc(b.id);
+  if (b._blocked || b._dismissed || b._promoted) {
+    const what = b._blocked ? `Blocked @${esc(b.account)}` : b._promoted ? 'Promoted to Ready ideas' : 'Dismissed';
+    return `<article class="brk gone"><div class="btns" style="justify-content:space-between;border:0;margin:0;padding:0"><span><b>${what}</b> <span class="meta">${esc(clean(b.hook).slice(0, 60))}</span></span>${sv(key) || sv(ck)}</div></article>`;
+  }
+  const r = isNum(b.relevance) ? Math.round(b.relevance) : null;
+  const rc = r == null ? 'var(--dim)' : r >= 70 ? 'var(--green)' : r >= 45 ? 'var(--blue)' : 'var(--paper2)';
+  const u = safeUrl(b.url);
+  const conf = ui.confirm === ck;
+  const stats = [isNum(b.views) ? short(b.views) + ' views' : null, isNum(b.likes) ? short(b.likes) + ' likes' : null, isNum(b.comments) ? short(b.comments) + ' comments' : null].filter(Boolean).join(' · ');
+  return `<article class="brk">
+    <div class="rel" style="--c:${rc}"><div class="big">${r == null ? '–' : r}</div><div class="meta">relevance</div></div>
+    <div class="meta"><span class="ratio">${isNum(b.ratio) ? esc(b.ratio) + 'x' : ''}</span> usual · @${esc(b.account)} · ${esc(b.niche || 'web')} · ${esc(b.at || '')}</div>
+    <div class="hk">${esc(clean(b.hook) || '(no caption)')}</div>
+    <div class="meta">${stats}${b._series && b._series.more ? ` · <span class="series">+${b._series.more} more like this in the series</span>` : ''}</div>
+    <div class="btns">${sv(key) || sv(ck)}${conf
+      ? `<span class="confirm">Stop scanning @${esc(b.account)}?${btn('Yes, block', `data-do="block" data-h="${esc(b.account)}" data-k="bl:${id}"`, 'warn')}<button type="button" class="btn ghost sm" data-do="unconfirm" data-k="bn:${id}">Keep</button></span>`
+      : `${btn('Promote', `data-do="promote" data-id="${id}" data-k="pm:${id}"`, 'blue', key)}${btn('Dismiss', `data-do="dismiss" data-id="${id}" data-k="ds:${id}"`, 'ghost', key)}${btn('Block creator', `data-do="confirm" data-key="${esc(ck)}" data-k="bc:${id}"`, 'ghost', ck)}${u ? `<a class="btn ghost sm" href="${esc(u)}" target="_blank" rel="noopener">Open</a>` : ''}`}</div></article>`;
+}
+
+/* ----- Results ----- */
+function dailySeries(byDay, goalTotal) {
+  const rows = arr(byDay).filter(r => r && r.date).sort((a, b) => String(a.date).localeCompare(String(b.date)));
+  const totals = rows.map(r => r.total);
+  const mono = totals.every((t, k) => !isNum(t) || k === 0 || !isNum(totals[k - 1]) || t >= totals[k - 1]);
+  const last = totals[totals.length - 1];
+  // goal-progress style snapshots are running totals; turn them into views gained per day
+  const cumulative = rows.length > 1 && mono && isNum(last) && isNum(goalTotal) && Math.abs(last - goalTotal) <= Math.max(5, goalTotal * 0.02);
+  if (!cumulative) return {cumulative, rows: rows.map(r => ({date: r.date, total: r.total, views: r.views || {}}))};
+  return {cumulative, rows: rows.slice(1).map((r, k) => {
+    const prev = rows[k], v = {};
+    Object.keys(r.views || {}).forEach(p => { const a = r.views[p], b = (prev.views || {})[p]; v[p] = isNum(a) && isNum(b) ? Math.max(0, a - b) : (isNum(a) && !isNum(b) && k === 0 ? a : null); });
+    return {date: r.date, total: isNum(r.total) && isNum(prev.total) ? r.total - prev.total : null, views: v};
+  })};
+}
+function vResults() {
+  const D = DATA, R = D.results, g = D.goal;
+  const target = isNum(g.target) ? g.target : 1000000, by = g.by || '2027-02-01';
+  const daysLeft = Math.max(0, Math.round((Date.parse(by + 'T00:00:00Z') - Date.parse(today() + 'T00:00:00Z')) / 864e5));
+  const s = dailySeries(R.byDay, g.total);
+  const recent = s.rows.slice(-7).map(r => r.total).filter(isNum);
+  const pace = recent.length ? recent.reduce((a, b) => a + b, 0) / recent.length : null;
+  const need = isNum(g.total) && daysLeft ? Math.max(0, (target - g.total) / daysLeft) : null;
+  const pct = isNum(g.total) ? Math.min(100, g.total / target * 100) : 0;
+  const goal = `<div class="panelbox goal">
+    <div><div class="kicker">Views since 20 Dec, all platforms</div><div class="big">${isNum(g.total) ? num(g.total) : '–'}</div></div>
+    <div><h2 style="font-size:22px">${isNum(g.total) ? '' : '<span class="nk">Total not known yet. </span>'}Goal: ${num(target)} views by ${esc(F_LONGU.format(new Date(by + 'T12:00:00Z')))}</h2><div class="meta">${isNum(g.total) ? (pct < 1 ? pct.toFixed(2) : pct.toFixed(1)) + '% of the way' : ''}</div></div>
+    <div class="track${pct > 0 ? '' : ' empty'}" role="progressbar" aria-label="Progress to the views goal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct.toFixed(1)}"><div style="width:${pct}%"></div></div>
+    <div class="gfacts"><div><div class="v">${daysLeft}</div><div class="meta">days left</div></div><div><div class="v">${need == null ? '–' : num(need)}</div><div class="meta">views a day needed from here</div></div>
+    <div><div class="v">${pace == null ? '–' : num(pace)}</div><div class="meta">views a day, last ${recent.length || 7} days</div></div><div><div class="v">${pace && need ? (pace >= need ? 'On pace' : 'x' + Math.ceil(need / Math.max(pace, 1))) : '–'}</div><div class="meta">${pace && need && pace < need ? 'the current pace needed' : 'pace check'}</div></div></div></div>`;
+  // views by day
+  const plats = [...new Set(s.rows.flatMap(r => Object.keys(r.views || {})))];
+  const unknownPlats = plats.filter(p => s.rows.length && s.rows.every(r => !isNum(r.views[p])));
+  const maxV = Math.max(1, ...s.rows.map(r => r.total).filter(isNum));
+  const bars = s.rows.length ? `<div class="bars" data-scroll="bars">${s.rows.map(r => {
+    const segs = plats.filter(p => isNum(r.views[p]) && r.views[p] > 0 && isNum(r.total) && r.total > 0).map(p => `<div style="height:${(100 * r.views[p] / r.total).toFixed(1)}%;background:${PLATCOL[p] || '#D9D5CA'}" title="${esc(PLATNAME[p] || p)}: ${num(r.views[p])}"></div>`).join('');
+    const h = isNum(r.total) ? Math.max(1, 100 * r.total / maxV) : 0;
+    return `<div class="bcol" title="${esc(dayLabel(r.date))}: ${isNum(r.total) ? num(r.total) + ' views' : 'not known yet'}"><span class="bv">${isNum(r.total) ? short(r.total) : '?'}</span><div class="bstack" style="height:${h.toFixed(1)}%">${segs}</div><span class="bd">${esc(dayLabel(r.date).replace(/^\w+ /, ''))}</span></div>`;
+  }).join('')}</div>
+  <div class="legend" style="margin-top:12px">${plats.filter(p => !unknownPlats.includes(p)).map(p => `<span style="--c:${PLATCOL[p] || '#D9D5CA'}"><i></i>${esc(PLATNAME[p] || p)}</span>`).join('')}${unknownPlats.length ? `<span class="nk">${unknownPlats.map(p => esc(PLATNAME[p] || p)).join(', ')}: not known yet</span>` : ''}</div>`
+    : '<p class="nk">Views by day: not known yet.</p>';
+  // top posts
+  const top = arr(R.topPosts).slice(0, 10);
+  const topHtml = top.length ? `<table class="t"><thead><tr><th>#</th><th>Post</th><th>Where</th><th class="n">Views</th></tr></thead><tbody>${top.map((t, k) => {
+    const p = postById(t.id), u = safeUrl(t.url || (p && p.platforms[t.platform] && p.platforms[t.platform].url));
+    const label = t.hook || (p && hookOf(p)) || t.id;
+    return `<tr><td class="meta">${k + 1}</td><td>${p ? `<a href="#results" data-do="post" data-id="${esc(t.id)}" data-k="tp:${esc(t.id)}:${k}">${esc(label)}</a>` : esc(label)}<div class="meta">${esc((p && p.account) || t.account || 'main')} · ${esc(p ? dayT(p.at) : '')}</div></td><td>${pf(t.platform, {state: 'posted'})}${u ? ` <a class="meta" href="${esc(u)}" target="_blank" rel="noopener">open</a>` : ''}</td><td class="n"><b>${nk(t.views)}</b></td></tr>`;
+  }).join('')}</tbody></table>` : '<p class="nk">Top posts: not known yet.</p>';
+  const groupTable = (obj, labelFn, colourFn) => {
+    const ent = obj && typeof obj === 'object' ? Object.entries(obj).filter(([, v]) => v && typeof v === 'object') : [];
+    if (!ent.length) return '<p class="nk">Not known yet.</p>';
+    ent.sort((a, b) => (b[1].views || 0) - (a[1].views || 0));
+    const mx = Math.max(1, ...ent.map(([, v]) => isNum(v.views) ? v.views : 0));
+    return `<table class="t"><thead><tr><th>Group</th><th class="n">Posts</th><th class="n">Views</th><th class="n">Per post</th><th style="width:28%"><span class="sr">Share</span></th></tr></thead><tbody>${ent.map(([k, v]) => `<tr><td>${labelFn(k)}</td><td class="n">${nk(v.posts)}</td><td class="n">${nk(v.views)}</td><td class="n">${isNum(v.views) && v.posts ? num(v.views / v.posts) : '–'}</td><td style="vertical-align:middle"><div class="hbar" style="--c:${colourFn(k)}"><div style="width:${isNum(v.views) ? (100 * v.views / mx).toFixed(1) : 0}%"></div></div></td></tr>`).join('')}</tbody></table>`;
+  };
+  return `<section class="sec" aria-labelledby="h-goal"><h2 id="h-goal" class="sr">Goal</h2>${goal}</section>
+  <section class="sec" aria-labelledby="h-days"><div class="sec-h"><div><h2 id="h-days">Views by day</h2><p>${s.cumulative ? 'Views gained each day, from the daily snapshot of every post since 20 Dec.' : 'Views counted each day.'}</p></div></div><div class="panelbox">${bars}</div></section>
+  <section class="sec grid2" aria-label="Breakdowns">
+    <div><div class="sec-h"><h2>Top posts</h2></div><div class="panelbox" style="overflow-x:auto">${topHtml}</div></div>
+    <div><div class="sec-h"><h2>By funnel</h2></div><div class="panelbox" style="overflow-x:auto">${groupTable(R.byFunnel, k => pill(FUNNEL[k] ? k : null).replace('Not set', esc(k === 'unset' ? 'Not set' : k)), k => fun(k).c)}</div>
+    <div class="sec-h" style="margin-top:28px"><h2>By style family</h2></div><div class="panelbox" style="overflow-x:auto">${groupTable(R.byFamily, k => esc(k), () => 'var(--blue)')}</div></div>
+  </section>`;
+}
+
+/* ---------- events ---------- */
+function tmpId(prefix) { return prefix + '-' + Date.now().toString(36); }
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-do]'); if (!b) return;
+  const d = b.dataset, kind = d.do;
+  if (b.tagName === 'A') e.preventDefault();
+  switch (kind) {
+    case 'reload': load(); toast('Refreshing…', 'info', 1500); break;
+    case 'post': openPanel(d.id, b); break;
+    case 'close': closeDialog(b.closest('dialog')); break;
+    case 'mark-posted': act('mark_tiktok_posted', {id: d.id}, ['need:' + d.id, 'post:' + d.id], {label: 'Mark posted', done: 'Marked posted. Saved, live in about a minute.'}); break;
+    case 'approve': act('approve_batch', {pr: Number(d.pr) || d.pr}, ['need:' + d.pr, 'batch:' + d.pr], {label: 'Approve', done: `Batch ${d.pr} approved. Live in about a minute.`}); break;
+    case 'hold': act('hold_batch', {pr: Number(d.pr) || d.pr}, ['batch:' + d.pr], {label: 'Hold', done: `Batch ${d.pr} held. Nothing in it posts until you approve.`}); break;
+    case 'retry': act('retry', {id: d.id}, ['need:' + d.id], {label: 'Retry'}); break;
+    case 'cal': ui.cal[d.g] = d.v; render(); break;
+    case 'cal-back': ui.cal.back = !ui.cal.back; render(); break;
+    case 'niche': ui.finds.niche = d.v; render(); break;
+    case 'showall': ui.ideas.all[d.col] = true; render(); break;
+    case 'confirm': ui.confirm = d.key; render(); { const y = document.querySelector('.confirm .btn.warn'); if (y && !y.disabled) y.focus(); } break;
+    case 'unconfirm': ui.confirm = null; render(); break;
+    case 'pin': act('pin_idea', {id: d.id}, ['idea:' + d.id], {label: 'Pin', done: 'Pinned. The next writer run will use it.'}); break;
+    case 'scratch': ui.confirm = null; act('scratch_idea', {id: d.id}, ['idea:' + d.id], {label: 'Scratch', done: 'Scratched. Saved, live in about a minute.'}); break;
+    case 'dismiss': ui.confirm = null; act('dismiss_breakout', {id: d.id}, ['idea:' + d.id, 'brk:' + d.id], {label: 'Dismiss', done: 'Dismissed. Saved, live in about a minute.'}); break;
+    case 'promote': act('promote_breakout', {id: d.id}, ['idea:' + d.id, 'brk:' + d.id], {label: 'Promote', done: 'Promoted to Ready ideas. Live in about a minute.'}); break;
+    case 'block': ui.confirm = null; act('block_creator', {handle: d.h}, ['creator:' + String(d.h).toLowerCase()], {label: 'Block', done: `@${d.h} blocked. The scan skips them from the next run.`}); break;
+    case 'new-idea': if (TOKEN) openModal(ideaForm('new'), b); break;
+    case 'angle': if (TOKEN) openModal(ideaForm('promote', d.id), b); break;
+  }
+});
+document.addEventListener('input', e => {
+  const t = e.target, k = t.dataset && t.dataset.in;
+  if (k === 'ideas-q') { ui.ideas.q = t.value; render(); }
+  else if (k === 'finds-q') { ui.finds.q = t.value; render(); }
+  else if (k === 'finds-min') { ui.finds.min = Number(t.value) || 0; render(); }
+  else { const f = t.closest('form[data-form]'); if (f && t.name && $('#main').contains(f)) { (ui.drafts[f.dataset.form] = ui.drafts[f.dataset.form] || {})[t.name] = t.value; } }
+});
+document.addEventListener('change', e => { const t = e.target; if (t.dataset && t.dataset.in === 'finds-min') { ui.finds.min = Number(t.value) || 0; render(); } });
+const LINK = /^(https?:\/\/)?([a-z0-9-]+\.)*(instagram\.com|tiktok\.com|youtube\.com|youtu\.be)\//i;
+document.addEventListener('submit', e => {
+  const f = e.target.closest('form[data-form]'); if (!f) return;
+  e.preventDefault();
+  const fd = new FormData(f), g = n => String(fd.get(n) || '').trim();
+  const errEl = f.querySelector('[role=alert]');
+  const fail = (m, field) => { if (errEl) errEl.textContent = m; ui.errors[f.dataset.form] = m; if (field) { const x = f.querySelector(`[name=${field}]`); if (x) x.focus(); } };
+  ui.errors[f.dataset.form] = '';
+  if (f.dataset.form === 'find') {
+    let url = g('url'); const note = g('note');
+    if (!url) return fail('Paste a link first.', 'url');
+    if (!/^https?:\/\//i.test(url)) url = 'https://' + url;
+    if (!LINK.test(url) || !safeUrl(url)) return fail('That needs to be an Instagram, TikTok or YouTube link.', 'url');
+    const tmp = tmpId('find');
+    ui.drafts.find = {};
+    act('add_find', {url, note}, ['form:find', 'find:' + tmp], {tmp, label: 'Add find', done: 'Find added. The link reader picks it up in about a minute.'});
+  } else if (f.dataset.form === 'creator') {
+    const handle = g('handle').replace(/^@/, '').replace(/^https?:\/\/(www\.)?(instagram|tiktok)\.com\/@?/i, '').replace(/\/.*$/, '');
+    if (!/^[A-Za-z0-9._]{2,40}$/.test(handle)) return fail('Type a handle like @someone.', 'handle');
+    const key = 'creator-add:' + handle.toLowerCase();
+    ui.drafts.creator = {niche: g('niche')};
+    act('add_creator', {handle, niche: g('niche') || 'web'}, ['form:creator', key], {label: 'Add creator', done: `@${handle} added. The scan checks them from its next run.`});
+  } else if (f.dataset.form === 'idea') {
+    const title = g('title'); if (!title) return fail('Give it a title.', 'title');
+    const hooks = [g('hook1'), g('hook2'), g('hook3')].filter(Boolean);
+    const tmp = tmpId('new');
+    closeDialog($('#modal'));
+    if (route() !== 'ideas') location.hash = '#ideas';
+    act('add_idea', {title, funnel: g('funnel') || 'top', pillar: g('pillar') || null, bigQuestion: g('bigQuestion'), hooks}, ['idea:' + tmp], {tmp, label: 'New idea', done: 'Idea added to Ready. Live in about a minute.'});
+  } else if (f.dataset.form === 'promote') {
+    const title = g('title'), id = g('id'); if (!title) return fail('Give it a title.', 'title');
+    closeDialog($('#modal'));
+    act('promote_breakout', {id, title, funnel: g('funnel') || 'top', pillar: g('pillar') || null}, ['idea:' + id, 'brk:' + id], {label: 'Make it an idea', done: 'Added to Ready ideas. Live in about a minute.'});
+  }
+});
+window.addEventListener('hashchange', () => { ui.confirm = null; render(); $('#main').focus({preventScroll: true}); window.scrollTo(0, 0); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && ui.confirm) { ui.confirm = null; render(); } });
+setInterval(() => { if (!document.hidden && Date.now() - LASTLOAD > 170e3) load(); }, 60e3);
+setInterval(() => { if (DATA && !document.hidden && !document.activeElement.matches('input,textarea,select')) render(); }, 30e3);
+
+loadPending();
+load(true);
+})();
+</script>
+</body>
+</html>
