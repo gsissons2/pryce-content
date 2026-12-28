@@ -17,28 +17,40 @@ jobs:
           python3 - <<'PY'
           import yaml, json
           d = yaml.safe_load(open("openapi-v2.yaml"))
-          paths = d.get("paths", {})
-          keep = [p for p in paths if any(k in p for k in ("/posts", "/media", "/comment", "/automation", "/metrics", "/analytics", "/jobs", "/accounts/{", "creator-info", "/validations"))]
-          print("ALLPATHS", len(paths))
-          for p in sorted(keep): print("PATH", p, sorted(paths[p].keys()))
-          comps = d.get("components", {}).get("schemas", {})
+          P = d["paths"]; C = d.get("components", {}).get("schemas", {})
           def res(x, depth=0, seen=()):
-              if depth > 7: return "..."
+              if depth > 60: return "..."
               if isinstance(x, dict):
                   if "$ref" in x:
                       n = x["$ref"].split("/")[-1]
                       if n in seen: return "<" + n + ">"
-                      return res(comps.get(n, {}), depth + 1, seen + (n,))
-                  return {k: res(v, depth + 1, seen) for k, v in x.items() if k not in ("example", "examples", "description", "x-codeSamples")}
+                      return res(C.get(n, {}), depth + 1, seen + (n,))
+                  return {k: res(v, depth + 1, seen) for k, v in x.items() if k not in ("examples", "x-codeSamples", "pattern")}
               if isinstance(x, list): return [res(i, depth + 1, seen) for i in x]
               return x
-          want = ["/posts", "/posts/{postId}", "/posts/validations", "/metrics/posts", "/automations", "/accounts/{accountId}/capabilities", "/accounts"]
-          for p in sorted(keep):
-              if p in want or p in ("/jobs/{jobId}", "/media/uploads", "/media/uploads/{uploadId}/complete"):
-                  for m, op in paths[p].items():
-                      if m not in ("get", "post", "put", "patch", "delete"): continue
-                      out = {"params": res(op.get("parameters", [])), "body": res(op.get("requestBody", {})), "resp": res({k: v for k, v in op.get("responses", {}).items() if k.startswith("2")})}
-                      print("OP", m.upper(), p, json.dumps(out)[:30000])
+          def body(path, m): return res(P[path][m]["requestBody"]["content"]["application/json"]["schema"])
+          def resp(path, m, code): return res(P[path][m]["responses"][code]["content"]["application/json"]["schema"])
+          pb = body("/posts", "post")
+          for e in pb["properties"]["platforms"]["items"]["oneOf"]:
+              plat = json.dumps(e.get("properties", {}).get("platform"))
+              if "tiktok" in plat or "youtube" in plat:
+                  print("SEC platform-entry", json.dumps(e))
+          print("SEC mediaItem", json.dumps(pb["properties"]["mediaItems"]["items"]))
+          r = resp("/posts", "post", "202")
+          print("SEC resp-platform", json.dumps(r["properties"]["platforms"]["items"]))
+          print("SEC resp-202-headers", json.dumps(res(P["/posts"]["post"]["responses"]["202"].get("headers", {}))))
+          print("SEC resp-201-headers", json.dumps(res(P["/posts"]["post"]["responses"]["201"].get("headers", {}))))
+          for e in resp("/jobs/{jobId}", "get", "200")["oneOf"]:
+              if "post_publish" in json.dumps(e.get("properties", {}).get("type")):
+                  print("SEC job-post_publish", json.dumps(e))
+          print("SEC validations-body", json.dumps(body("/posts/validations", "post"))[:20000])
+          print("SEC validations-resp", json.dumps(resp("/posts/validations", "post", "200"))[:8000])
+          ab = body("/automations", "post")
+          print("SEC automation-trigger", json.dumps(ab["properties"]["trigger"])[:30000])
+          print("SEC automation-steps", json.dumps(ab["properties"]["steps"])[:30000])
+          print("SEC automations-get-params", json.dumps(res(P["/automations"]["get"].get("parameters", []))))
+          print("SEC metrics-posts-item", json.dumps(resp("/metrics/posts", "get", "200")["properties"]["data"]["items"])[:20000])
+          print("SEC capabilities-posting", json.dumps(resp("/accounts/{accountId}/capabilities", "get", "200")["properties"]["posting"])[:8000])
           PY
       - name: Read-only calls (no posting)
         env:
