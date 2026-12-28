@@ -116,7 +116,7 @@ def whoami(http: Http) -> list[str]:
                                         f"{caps.get('unusableReason') or posting.get('unavailableReason') or 'no reason given'}."
                                         " Reconnect it in the Zernio dashboard.")
                     pre = zernio.tiktok_preflight(http, key, acc, PREFLIGHT_IMAGE)
-                    verdicts = "; ".join(pre.get("reasons") or []) or "; ".join(pre.get("issues") or [])
+                    verdicts = "; ".join((pre.get("issues") or []) + (pre.get("reasons") or []))
                     print(f"Zernio: TikTok preflight (check only, nothing posted): can publish {pre.get('canPublish')}"
                           + (f" ({verdicts})" if verdicts else ""))
                     if pre.get("canPublish") is False:
