@@ -119,10 +119,13 @@
    "barText": "Before / after",
    "pill": "line",
    "hookTag": "A park website, before and after"
-  }
+  },
+  "coverOpen": false,
+  "openScroll": true
  },
  "published": {},
  "experiment": {
-  "caption": "medium"
+  "caption": "medium",
+  "test": "moving-site-at-frame-0"
  }
 }
