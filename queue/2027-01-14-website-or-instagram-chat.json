@@ -7,14 +7,16 @@
  "instagramGrid": false,
  "schedule": {
   "instagram": "2027-01-14T07:30:00+11:00",
-  "youtube": "2027-01-14T07:15:00+11:00"
+  "youtube": "2027-01-14T07:15:00+11:00",
+  "tiktok": "2027-01-14T19:30:00+11:00"
  },
  "captions": {
   "instagram": "Do people still check your website, or just your Instagram?\nInstagram gets the look. Your website gets the call. Before they ring, people check you come to their suburb and how to reach you. If your website only says ‘quality renovations’, they ring someone whose site answers.\n\nSave this, and read your website like a stranger tonight. Follow for one website fix a day.\n\n#smallbusinessowner #webdesign #websitetips #tradiebusiness #australianbusiness",
   "youtube": {
    "title": "Do customers check your website or just Instagram?",
    "description": "A customer finds you on Instagram, then checks your website before they ring. If it doesn’t say which suburbs you cover or show your number, they ring the one whose website does. Save this and read your own website like a stranger tonight. Follow for one website fix a day."
-  }
+  },
+  "tiktok": "Do people still check your website, or just your Instagram?\nInstagram gets the look. Your website gets the call. Before they ring, people check you come to their suburb and how to reach you. If your website only says ‘quality renovations’, they ring someone whose site answers.\n\nSave this, and read your website like a stranger tonight. Follow for one website fix a day.\n\n#smallbusinessowner #webdesign #websitetips"
  },
  "hooks": [
   {

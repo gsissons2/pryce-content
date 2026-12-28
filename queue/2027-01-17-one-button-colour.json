@@ -7,14 +7,16 @@
  "instagramGrid": false,
  "schedule": {
   "instagram": "2027-01-17T07:30:00+11:00",
-  "youtube": "2027-01-17T07:15:00+11:00"
+  "youtube": "2027-01-17T07:15:00+11:00",
+  "tiktok": "2027-01-17T19:30:00+11:00"
  },
  "captions": {
   "instagram": "Website design tip: why good websites make every button the same colour.\nPick one colour and use it only for things people press: call, book, get a quote. Then the eye goes straight to it. When everything is coloured, nothing stands out.\n\nSave this. What colour are your buttons? Follow for one website fix a day.\n\n#smallbusinessowner #webdesign #websitetips #tradiebusiness #australianbusiness",
   "youtube": {
    "title": "Why every button on a good website is the same colour",
    "description": "Pick one colour and use it only for things people press: call, book, get a quote. When everything is coloured, nothing stands out. Save this and check your own buttons tonight. Follow for one website fix a day."
-  }
+  },
+  "tiktok": "Website design tip: why good websites make every button the same colour.\nPick one colour and use it only for things people press: call, book, get a quote. Then the eye goes straight to it. When everything is coloured, nothing stands out.\n\nSave this. What colour are your buttons? Follow for one website fix a day.\n\n#smallbusinessowner #webdesign #websitetips"
  },
  "hooks": [
   {
