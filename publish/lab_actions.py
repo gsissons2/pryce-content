@@ -243,6 +243,21 @@ def promote_breakout(repo: Repo, p: dict, by: str, gh=None) -> str:
         idea["pillar"] = pillar
     if title:
         idea["title"] = title
+    # The daily angling run (and the app's form) can send the angle itself, not just a title.
+    question = _str(p, "bigQuestion", required=False, limit=400)
+    if question:
+        idea["bigQuestion"] = question
+    hooks = p.get("hooks")
+    if hooks is not None:
+        if not isinstance(hooks, list) or not all(isinstance(h, str) for h in hooks) or len(hooks) > 10:
+            raise Refused('"hooks" must be a list of up to 10 lines of text')
+        idea["hooks"] = [h.strip()[:200] for h in hooks if h.strip()]
+    why = _str(p, "why", required=False, limit=400)
+    if why:
+        idea["why"] = why
+    fmt = _str(p, "format", required=False, limit=40)
+    if fmt:
+        idea["format"] = fmt
     idea["status"] = "new"
     idea["promoted"] = {"by": by, "at": _now()}
     repo.save_bank(bank)
