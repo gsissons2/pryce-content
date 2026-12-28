@@ -1035,7 +1035,8 @@ def test_comment_automation_plan():
                                        "right": {"keywords": ["AUDIT"], "mode": "word"}},
                             "entry": ["reply"]}
     assert t["graph"]["nodes"] == [{"id": "reply", "type": "comments.reply",
-                                    "config": {"text": "bio", "secondsAfterTrigger": 0}}]
+                                    "config": {"text": "bio", "publicReplyPolicy": "always",
+                                               "secondsAfterTrigger": 0}}]
     assert t["limits"] == {"repeat": {"mode": "once"}}
     assert any(n.startswith("instagram: skipped") and "replies.py" in n for n in notes)
     assert any("already set up" in n for n in notes)
