@@ -285,3 +285,13 @@ def test_unknown_action_and_bad_payload_and_cli_exit_codes(repo, monkeypatch, ca
     assert lab_actions.main(["--action", "hold_batch", "--payload", '{"pr": 1}', "--by", "Graham"]) == 1
     out = capsys.readouterr().out.strip().splitlines()
     assert out[-1].startswith("Failed:") and len(out) == 2
+
+
+def test_carousel_has_no_tiktok_slot_unless_already_sent():
+    from datetime import datetime, timezone
+    import lab_data
+    now = datetime(2026, 12, 28, tzinfo=timezone.utc)
+    spec = {"id": "c1", "format": "list-carousel", "funnel": "top",
+            "schedule": {"instagram": "2026-12-29T19:00:00+11:00", "tiktok": "2026-12-29T19:00:00+11:00"}}
+    post = lab_data.build_posts([spec], now, {}, None)[0]
+    assert "tiktok" not in post["platforms"] and "instagram" in post["platforms"]
