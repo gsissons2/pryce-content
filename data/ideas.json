@@ -937,13 +937,17 @@
   },
   {
    "id": "idea-045",
-   "title": "Let him cook. He’s making something in Canva.",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "93.6x @canva's usual reach",
+   "title": "Let us cook: building a homepage live, start to finish",
+   "funnel": "top",
+   "pillar": "build",
+   "format": "race-video",
+   "bigQuestion": "What does it look like to build a small business homepage from nothing?",
+   "hooks": [
+    "Let us cook. A bakery website from scratch.",
+    "Watch a website get built in 30 seconds.",
+    "Blank page to bakery website."
+   ],
+   "why": "Breakout shape: hands-on 'let him cook' making-of, no talking needed. (93.6x @canva)",
    "source": {
     "kind": "breakout",
     "account": "canva",
@@ -952,19 +956,23 @@
     "niche": "web",
     "at": "2026-12-10"
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
    "added": "2026-12-22"
   },
   {
    "id": "idea-046",
-   "title": "Playing safe with colours? Try adding one bold accent. Watch the whole design transform.",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "82.6x @uxui_shrut's usual reach",
+   "title": "POV: one accent colour transforms a café homepage",
+   "funnel": "top",
+   "pillar": "glow-up",
+   "format": "scene-video:flash",
+   "bigQuestion": "How much does one bold accent colour change a plain homepage?",
+   "hooks": [
+    "POV: you add one accent colour to your website.",
+    "One colour. Watch this website wake up.",
+    "Your website is playing it safe."
+   ],
+   "why": "Breakout shape: one tiny change, big visual transformation, POV caption. Their colour series hit 40-80x. (82.6x @uxui_shrut)",
    "source": {
     "kind": "breakout",
     "account": "uxui_shrut",
@@ -973,7 +981,7 @@
     "niche": "web",
     "at": "2026-11-24"
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -1099,7 +1107,7 @@
     "niche": "web",
     "at": "2026-12-11"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -1141,7 +1149,7 @@
     "niche": "web",
     "at": "2026-12-12"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -1162,7 +1170,7 @@
     "niche": "web",
     "at": "2026-12-15"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -1309,7 +1317,7 @@
     "niche": "web",
     "at": "2026-12-02"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -1414,7 +1422,7 @@
     "niche": "web",
     "at": "2026-11-27"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -1498,7 +1506,7 @@
     "niche": "web",
     "at": "2026-12-15"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -1540,7 +1548,7 @@
     "niche": "web",
     "at": "2026-12-04"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -1603,7 +1611,7 @@
     "niche": "web",
     "at": "2026-12-17"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -1624,7 +1632,7 @@
     "niche": "web",
     "at": "2026-12-07"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -1666,7 +1674,7 @@
     "niche": "web",
     "at": "2026-11-27"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -1687,7 +1695,7 @@
     "niche": "web",
     "at": "2026-12-14"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -1708,7 +1716,7 @@
     "niche": "web",
     "at": "2026-12-11"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -2407,13 +2415,17 @@
   },
   {
    "id": "idea-115",
-   "title": "Running a business means juggling a million things at once, so I let googlegemini take some off my plate with the help of Tasks. investor re",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "1043.7x @nataliebarbu's usual reach",
+   "title": "Let AI take 3 website jobs off your plate",
+   "funnel": "top",
+   "pillar": "tonight",
+   "format": "scene-video:chat",
+   "bigQuestion": "Which website chores can AI do for a business owner tonight?",
+   "hooks": [
+    "Running a business is a lot. Give AI these 3 website jobs.",
+    "3 website jobs to hand to AI tonight.",
+    "Stop doing these website jobs yourself."
+   ],
+   "why": "Breakout shape: relatable overload, then AI helper as relief (850x). (1043.7x @nataliebarbu)",
    "source": {
     "kind": "breakout",
     "account": "nataliebarbu",
@@ -2422,19 +2434,23 @@
     "niche": "broad",
     "at": "2026-11-25"
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
    "added": "2026-12-22"
   },
   {
    "id": "idea-116",
-   "title": "The biggest insight after 10 years in marketing",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "85.9x @semrush's usual reach",
+   "title": "The biggest thing we've learnt building small business websites",
+   "funnel": "top",
+   "pillar": "myths",
+   "format": "story-video",
+   "bigQuestion": "What's the one lesson every small business website gets wrong?",
+   "hooks": [
+    "The biggest lesson from building small business websites.",
+    "Years of building websites taught us one thing.",
+    "Every small business website gets this wrong."
+   ],
+   "why": "Breakout shape: one-insight confessional (121x for Semrush). (85.9x @semrush)",
    "source": {
     "kind": "breakout",
     "account": "semrush",
@@ -2443,7 +2459,7 @@
     "niche": "broad",
     "at": "2026-12-07"
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -2491,13 +2507,17 @@
   },
   {
    "id": "idea-119",
-   "title": "AI hears about your business in at least 31 places. Most of them aren't your website. Expert roundups. Conference speaker pages. Trade show ",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "18.6x @neilpatel's usual reach",
+   "title": "Where AI hears about your business (mostly not your website)",
+   "funnel": "top",
+   "pillar": "myths",
+   "format": "scene-video:kinetic",
+   "bigQuestion": "Where do ChatGPT and Google's AI actually learn about a local business?",
+   "hooks": [
+    "AI hears about your business in places you never check.",
+    "ChatGPT learnt about your café here.",
+    "Your website isn't where AI looks first."
+   ],
+   "why": "Breakout shape: surprising list about AI and visibility; very topical. (18.6x @neilpatel)",
    "source": {
     "kind": "breakout",
     "account": "neilpatel",
@@ -2506,7 +2526,7 @@
     "niche": "broad",
     "at": "2026-12-19"
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -2533,13 +2553,17 @@
   },
   {
    "id": "idea-121",
-   "title": "Stop optimizing for keywords. Start owning topics",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "18.0x @semrush's usual reach",
+   "title": "Stop writing for keywords, write for questions",
+   "funnel": "top",
+   "pillar": "tonight",
+   "format": "scene-video:kinetic",
+   "bigQuestion": "What should a small business page say so Google and AI pick it?",
+   "hooks": [
+    "Stop stuffing keywords into your website.",
+    "Write your website for questions, not keywords.",
+    "Google stopped caring about keywords."
+   ],
+   "why": "Breakout shape: 'stop doing X, start doing Y' reversal. (18.0x @semrush)",
    "source": {
     "kind": "breakout",
     "account": "semrush",
@@ -2548,7 +2572,7 @@
     "niche": "broad",
     "at": "2026-12-10"
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -2575,13 +2599,17 @@
   },
   {
    "id": "idea-123",
-   "title": "NEVER say these words",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "12.7x @danmartell's usual reach",
+   "title": "Never say these words on your website",
+   "funnel": "top",
+   "pillar": "myths",
+   "format": "scene-video:kinetic",
+   "bigQuestion": "Which common website phrases make customers trust you less?",
+   "hooks": [
+    "Never say these words on your website.",
+    "Delete these 4 words from your homepage.",
+    "These words make your business sound generic."
+   ],
+   "why": "Breakout shape: 'never say these words' list, short and punchy. (12.7x @danmartell)",
    "source": {
     "kind": "breakout",
     "account": "danmartell",
@@ -2590,7 +2618,7 @@
     "niche": "broad",
     "at": "2026-12-21"
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -3268,13 +3296,17 @@
   },
   {
    "id": "idea-156",
-   "title": "In the spirit of Spotify Wrapped, we did a little number crunching of our own.",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "100.2x @cloudbeds's usual reach",
+   "title": "Your website, Wrapped",
+   "funnel": "top",
+   "pillar": "judge",
+   "format": "list-carousel",
+   "bigQuestion": "If your website had a Spotify-Wrapped style year review, what would it say?",
+   "hooks": [
+    "Your website, Wrapped.",
+    "Your website's year in review.",
+    "2026, as told by your website."
+   ],
+   "why": "Breakout shape: borrow a familiar year-end format (104x for Cloudbeds). Time it for late Dec / early Jan. (100.2x @cloudbeds)",
    "source": {
     "kind": "breakout",
     "account": "cloudbeds",
@@ -3283,19 +3315,23 @@
     "niche": "broad",
     "at": "2026-12-08"
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
    "added": "2026-12-23"
   },
   {
    "id": "idea-157",
-   "title": "Why Having Others In Your Niche Is Actually Good",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "76.8x @colinandsamir's usual reach",
+   "title": "Why the café next door having a great website helps you",
+   "funnel": "top",
+   "pillar": "myths",
+   "format": "story-video",
+   "bigQuestion": "Is a competitor's good website bad news, or a free lesson?",
+   "hooks": [
+    "Your competitor's website is good news.",
+    "The café next door just got a new website.",
+    "Steal this from your competitor's website."
+   ],
+   "why": "Breakout shape: counter-intuitive take on competition. (76.8x @colinandsamir)",
    "source": {
     "kind": "breakout",
     "account": "colinandsamir",
@@ -3304,7 +3340,7 @@
     "niche": "broad",
     "at": "2026-12-07"
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
    "added": "2026-12-23"
   },
@@ -3514,7 +3550,7 @@
     "niche": "broad",
     "at": "2026-12-14"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-23"
   },
@@ -3619,7 +3655,7 @@
     "niche": "broad",
     "at": "2026-12-18"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-23"
   },
@@ -3682,7 +3718,7 @@
     "niche": "broad",
     "at": "2026-12-22"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-23"
   },
@@ -3703,7 +3739,7 @@
     "niche": "broad",
     "at": "2026-12-10"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-23"
   },
@@ -3724,7 +3760,7 @@
     "niche": "broad",
     "at": "2026-12-08"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-23"
   },
@@ -3745,7 +3781,7 @@
     "niche": "broad",
     "at": "2026-12-05"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-23"
   },
@@ -3829,7 +3865,7 @@
     "niche": "broad",
     "at": "2026-12-20"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-23"
   },
@@ -3850,7 +3886,7 @@
     "niche": "web",
     "at": "2026-12-22"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-23"
   },
@@ -3871,7 +3907,7 @@
     "niche": "broad",
     "at": "2026-12-16"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-23"
   },
@@ -3892,7 +3928,7 @@
     "niche": "broad",
     "at": "2026-12-01"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-23"
   },
@@ -3913,7 +3949,7 @@
     "niche": "broad",
     "at": "2026-12-19"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-23"
   },
@@ -3934,7 +3970,7 @@
     "niche": "web",
     "at": "2026-12-01"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-23"
   },
@@ -4312,7 +4348,7 @@
     "niche": "broad",
     "at": "2026-12-19"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-24"
   },
@@ -4423,13 +4459,17 @@
   },
   {
    "id": "idea-211",
-   "title": "Welcome to Episode 4 of Slide & Reply, the show where you slide into my DMs and I actually reply 📲",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "29.0x @garyvee's usual reach",
+   "title": "Slide into our DMs: we rate your website live",
+   "funnel": "top",
+   "pillar": "judge",
+   "format": "story-video",
+   "bigQuestion": "What happens when owners send us their website and we answer on camera?",
+   "hooks": [
+    "You sent us your websites. We answered.",
+    "Slide into our DMs: website edition.",
+    "DM us your website. Here's what we said."
+   ],
+   "why": "Breakout shape: recurring DM-reply show; builds comments and a series. Needs real submissions (comment ask without a keyword). (29.0x @garyvee)",
    "source": {
     "kind": "breakout",
     "account": "garyvee",
@@ -4438,7 +4478,7 @@
     "niche": "broad",
     "at": "2026-12-23"
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
    "added": "2026-12-24"
   },
@@ -4486,13 +4526,17 @@
   },
   {
    "id": "idea-214",
-   "title": "$20 or a Mystery Box? (he sent us a video later)",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "21.8x @danmartell's usual reach",
+   "title": "This website or a mystery makeover?",
+   "funnel": "top",
+   "pillar": "judge",
+   "format": "race-video",
+   "bigQuestion": "Would an owner keep their current homepage or gamble on a mystery redesign?",
+   "hooks": [
+    "Keep your website, or take the mystery makeover?",
+    "Your website, or what's behind the box?",
+    "Would you swap your website for a mystery one?"
+   ],
+   "why": "Breakout shape: two-option game ($20 or mystery box), suspense and reveal. (21.8x @danmartell)",
    "source": {
     "kind": "breakout",
     "account": "danmartell",
@@ -4501,7 +4545,7 @@
     "niche": "broad",
     "at": "2026-12-23"
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
    "added": "2026-12-24"
   },
@@ -5005,7 +5049,7 @@
     "niche": "broad",
     "at": "2026-11-28"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-24"
   },
@@ -5026,7 +5070,7 @@
     "niche": "broad",
     "at": "2026-12-18"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-24"
   },
@@ -5047,7 +5091,7 @@
     "niche": "web",
     "at": "2026-12-24"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-25"
   },
@@ -5089,7 +5133,7 @@
     "niche": "broad",
     "at": "2026-12-20"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-25"
   },
@@ -5452,13 +5496,17 @@
   },
   {
    "id": "idea-260",
-   "title": "I asked ChatGPT how it would destroy young men",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "18.8x @danmartell's usual reach",
+   "title": "I asked ChatGPT how it would ruin a small business website",
+   "funnel": "top",
+   "pillar": "myths",
+   "format": "scene-video:chat",
+   "bigQuestion": "If AI tried to drive customers away from a website, what would it do, and does yours do it?",
+   "hooks": [
+    "I asked ChatGPT how it would ruin a website.",
+    "ChatGPT's plan to scare customers off your site.",
+    "AI told me how to wreck a website."
+   ],
+   "why": "Breakout shape: ask AI a provocative 'how would you destroy X' question, read the answer. (18.8x @danmartell)",
    "source": {
     "kind": "breakout",
     "account": "danmartell",
@@ -5467,7 +5515,7 @@
     "niche": "broad",
     "at": "2026-12-25"
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
    "added": "2026-12-26"
   },

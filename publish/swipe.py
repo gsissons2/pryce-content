@@ -134,6 +134,21 @@ def outliers(username: str, media: list[dict], since: datetime, min_ratio: float
 def load_state(cfg: dict) -> dict:
     st = json.loads(STATE.read_text()) if STATE.is_file() else {"active": {}, "candidates": [], "dropped": {}}
     st.setdefault("niche", {})
+    # Business Discovery sometimes answers "Invalid user id" for real creator accounts; give each
+    # account dropped that way one more try (once ever), and candidates two tries before dropping.
+    retried = st.setdefault("retried", [])
+    for a, why in list(st["dropped"].items()):
+        if "Invalid user id" in why and a not in retried and a not in cfg.get("block", []):
+            del st["dropped"][a]
+            retried.append(a)
+            if a not in st["candidates"]:
+                st["candidates"].append(a)
+    for a in cfg.get("block", []):  # off-topic accounts: never scanned again
+        a = a.lower().lstrip("@")
+        st["active"].pop(a, None)
+        if a in st["candidates"]:
+            st["candidates"].remove(a)
+        st["dropped"][a] = "blocked in config/swipe.json (off-topic)"
     for niche, key in (("web", "accounts"), ("broad", "broadAccounts")):
         for a in cfg.get(key, []):  # seeds from config/swipe.json join once; a dropped one stays dropped
             a = a.lower().lstrip("@")
@@ -181,6 +196,12 @@ def update_state(st: dict, cfg: dict, results: dict[str, dict], today: str) -> l
     for acct, r in results.items():
         if acct in st["candidates"]:
             st["candidates"].remove(acct)
+            tries = st.setdefault("tries", {})
+            if r.get("error") and tries.get(acct, 0) < 1 and acct not in st.get("retried", []):
+                tries[acct] = tries.get(acct, 0) + 1
+                st["candidates"].append(acct)  # one more try on a later run
+                continue
+            tries.pop(acct, None)
             if r.get("error") or r.get("reels", 0) < 4:
                 st["dropped"][acct] = f"{today}: tried, {r.get('error') or 'fewer than 4 Reels'}"
                 notes.append(f"Tried @{acct}: not added ({r.get('error') or 'fewer than 4 Reels'}).")

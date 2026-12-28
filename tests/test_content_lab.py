@@ -52,7 +52,7 @@ def test_missing_funnel_and_past_weeks():
 def test_bank_seed_is_valid_and_mostly_top():
     bank = ideas.load()
     assert ideas.check(bank) == []
-    live = [i for i in bank["ideas"] if i["status"] != "breakout"]
+    live = [i for i in bank["ideas"] if i["status"] not in ("breakout", "dropped")]
     assert sum(i["funnel"] == "top" for i in live) / len(live) >= 0.75
 
 
@@ -103,3 +103,16 @@ def test_usage_header_is_read():
          "x-business-use-case-usage": json.dumps({"1": [{"call_count": 30, "type": "instagram"}]})}
     assert swipe.usage_of(h) == 80
     assert swipe.usage_of({}) == 0
+
+
+def test_retry_pass_moves_invalid_ids_back_once(tmp_path, monkeypatch):
+    state = tmp_path / "s.json"
+    state.write_text(json.dumps({"active": {}, "candidates": [], "dropped": {"a": "x: tried, HTTP 400 Invalid user id", "b": "x: tried, fewer than 4 Reels"}}))
+    monkeypatch.setattr(swipe, "STATE", state)
+    st = swipe.load_state({"accounts": [], "broadAccounts": [], "block": []})
+    assert st["candidates"] == ["a"] and "b" in st["dropped"] and st["retried"] == ["a"]
+    st["candidates"].remove("a")
+    st["dropped"]["a"] = "y: tried, HTTP 400 Invalid user id"
+    state.write_text(json.dumps(st))
+    st = swipe.load_state({"accounts": [], "broadAccounts": [], "block": []})
+    assert "a" in st["dropped"] and "a" not in st["candidates"]

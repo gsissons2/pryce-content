@@ -43,13 +43,11 @@ jobs:
           if [ "$DIGEST" = "true" ] || [ "$(date -u +%H)" = "20" ]; then
             sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg   # pace of the top 5
             python -m publish.swipe --issue
-            echo "BOARD=1" >> "$GITHUB_ENV"
           else
             python -m publish.swipe
           fi
           python engine/ideas.py breakouts
-      - name: Update the Content Lab board (gsissons2.github.io/pryce-content/board/, live after the next Pages deploy)
-        if: env.BOARD == '1'
+      - name: Update the Content Lab board (media branch board/index.html; shown in the admin's Content Lab app)
         continue-on-error: true
         run: |
           python -m publish.media checkout _media

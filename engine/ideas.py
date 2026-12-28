@@ -54,8 +54,8 @@ def check(bank: dict) -> list[str]:
         seen.add(iid)
         if i.get("status") not in STATUSES:
             out.append(f"{iid}: status must be one of {', '.join(STATUSES)}")
-        if i.get("status") == "breakout":
-            continue  # not angled yet: no funnel or pillar needed
+        if i.get("status") in ("breakout", "dropped"):
+            continue  # not angled (or set aside): no funnel or pillar needed
         if i.get("funnel") not in LEVELS:
             out.append(f"{iid}: funnel must be top, middle or bottom")
         if i.get("pillar") not in pillars:
