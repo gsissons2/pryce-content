@@ -5,10 +5,12 @@
  "design": 2,
  "instagramGrid": false,
  "schedule": {
-  "instagram": "2027-01-09T20:30:00+11:00"
+  "instagram": "2027-01-09T20:30:00+11:00",
+  "tiktok": "2027-01-09T19:30:00+11:00"
  },
  "captions": {
-  "instagram": "B&B website tip: answer the question guests email you every week on your homepage.\nIf guests keep asking ‘Can we check in late?’, your website isn’t answering it. Put the answer on your homepage tonight, and guests can book instead of emailing.\n\nSave this. Which question do you keep answering? Put the answer on your homepage tonight. Follow for one website fix a day.\n\n#bnbowner #guesthouseowner #accommodationmarketing #smallbusinessowner"
+  "instagram": "B&B website tip: answer the question guests email you every week on your homepage.\nIf guests keep asking ‘Can we check in late?’, your website isn’t answering it. Put the answer on your homepage tonight, and guests can book instead of emailing.\n\nSave this. Which question do you keep answering? Put the answer on your homepage tonight. Follow for one website fix a day.\n\n#bnbowner #guesthouseowner #accommodationmarketing #smallbusinessowner",
+  "tiktok": "B&B website tip: answer the question guests email you every week on your homepage.\nIf guests keep asking ‘Can we check in late?’, your website isn’t answering it. Put the answer on your homepage tonight, and guests can book instead of emailing. Save this. Which question do you keep answering? Put the answer on your homepage tonight. Follow for one website fix a day. #bnbowner #guesthouseowner #accommodationmarketing"
  },
  "hooks": [
   {

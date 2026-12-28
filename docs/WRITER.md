@@ -96,6 +96,14 @@ A top post may end on "Follow Pryce Digital" or "Save this". A game post may ask
 4. A top idea must pass `python engine/ideas.py check` (the same words test as posts).
 5. **22 Dec queue rebalance:** 17 queued middle posts (24 Dec to 10 Jan) were switched to save endings so the queue reads 60 top / 11 middle / 4 bottom of 75. Several are still commission or lost-booking topics (middle ideas with a save ending), so from the week of 11 Jan new top posts come from the idea bank only.
 
+**Breakout relevance and triage (28 Dec 2026).** Most Reels that beat their account's median are no use to a website studio (motivational talk, celebrity, non-English feeds, giveaways, comment-word bait, eight copies of one show). So every row in `data/breakouts.json` carries `relevance` (0-100, `engine/relevance.py`) and `series`:
+
+- **Relevance** comes from the first caption line, the account, the niche and the multiple. It goes up for formats we can borrow (demo, transformation, before/after, list, test-yourself, AI or tool) and for website, design, marketing, small-business and hospitality topics; down for motivation, relationships, celebrity and entertainment, personal finance, fitness, travel and lifestyle, for captions that aren't English (a stopword check), for a comment-word ask with nothing behind it and for giveaways. A very high multiple adds a little (at most 12). `relevanceWhy` lists the rules that fired. Every rule, weight and account nudge is in `config/relevance.json`; tune there.
+- **Series**: rows from one account whose captions are near-identical or open the same way are one series. The best keeps `series: null` (with `seriesSize`), the rest get the series id and are hidden from the digest and the idea bank.
+- `python engine/ideas.py breakouts` only adds rows at or over the `threshold` (45) that aren't series repeats, and keeps the score in the idea's `source.relevance`.
+- `python engine/ideas.py triage` re-scores ideas still at status `breakout` and drops those under the threshold, and the weaker repeats of a series, with a `dropReason`. It never touches new, picked, scheduled, posted or pinned ideas. Run it after changing `config/relevance.json`; `python engine/relevance.py` re-scores `data/breakouts.json` and prints the top rows.
+- If a dropped idea was worth having, angle it by hand (status `new`) and add the missing words to a group in the config so the next one scores right.
+
 ## Lane accounts (Graham, 20 Dec 2026)
 
 Three lane accounts run beside the main one, each for one kind of reader (`config/accounts.json`):
@@ -144,7 +152,7 @@ That is 28 posts a week. Daily slots (Melbourne time):
 |---|---|---|---|
 | Morning video | 07:30 Reel, off grid | 07:15 Short | none |
 | Lunch video | 12:30 Reel, off grid (on grid for at most 2 story videos a week) | 12:15 Short | 12:45 |
-| Evening carousel | 19:00, on grid | none | 19:30 photo post (lands as a draft) |
+| Evening carousel | 19:00, on grid | none | none (19:30 goes to one of the day's other videos instead) |
 | Night video | 20:30 Reel, off grid | none | none |
 
 Rules for volume:
@@ -154,6 +162,7 @@ Rules for volume:
 - **Every short video carries one real thing:** a number from `data/` or `assets/proof/`, a commission sum worked out on screen, or one how-to step an owner can do tonight. No video that is only an opinion.
 - **Off-grid Reels are how we test.** `"instagramGrid": false` on every short video. Set `data.trialReel: true` as well: if Instagram refuses a Trial Reel (it wants 1,000 followers), the publisher posts it as a normal off-grid Reel.
 - Videos that go to Instagram keep the grid rules below only when they are on the grid.
+- **TikTok gets real videos only, never a carousel** (Graham 28 Dec: carousels turned into slideshow videos "will suck"). Never give a carousel a `tiktok` slot; the publisher skips one if it is there. Carousels go to Instagram, Facebook and LinkedIn.
 - TikTok stays at one video a day until its videos reach people outside the profile (docs/PLAYBOOK.md, "TikTok").
 - Facebook mirrors every Instagram slot. LinkedIn takes the evening carousel as a PDF at 08:15 the next weekday once the company page key exists; until then schedule nothing there.
 

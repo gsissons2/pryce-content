@@ -117,6 +117,29 @@
    "hookTag": "A test for your website"
   }
  },
- "published": {},
+ "published": {
+  "facebook": {
+   "id": "1935625444139222",
+   "url": "https://www.facebook.com/reel/1935625444139222/",
+   "at": "2026-12-28T01:36:21Z"
+  },
+  "instagram": {
+   "id": "18661152172039168",
+   "url": "https://www.instagram.com/reel/DheVkZihNSM/",
+   "at": "2026-12-28T01:36:54Z"
+  },
+  "tiktok": {
+   "id": "6b31c0d93214b414c28f8f80",
+   "url": null,
+   "at": "2026-12-28T01:52:45Z",
+   "platform_id": "v_inbox_url~v2.7724165029024712711"
+  },
+  "youtube": {
+   "id": "6b320aad200770993f4ead89",
+   "url": "https://www.youtube.com/watch?v=UlpB_SDTsRk",
+   "at": "2026-12-28T07:07:41Z",
+   "platform_id": "UlpB_SDTsRk"
+  }
+ },
  "instagramGrid": false
 }

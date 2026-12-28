@@ -8,6 +8,8 @@ creators whose videos reach business owners). The workflow runs hourly; each run
 scanned for `rescanHours`, `scanPerRun` at a time, and stops early when Meta's usage header passes
 `stopAtUsage` percent, so the whole list is covered about once a day. Every outlier is kept in
 data/breakouts.json (engine/ideas.py turns new ones into ideas), and the morning run opens the digest issue.
+Every saved row gets `relevance` (0-100, engine/relevance.py, config/relevance.json) and `series`; the digest
+and the idea bank only take rows at or over the threshold that are not series repeats.
 
 Our niche is web design and website builders (Graham, 18 Dec 2026): accounts like ours that sell
 websites. The audience we write for stays accommodation and trades owners; the swipe file is about
@@ -134,6 +136,21 @@ def outliers(username: str, media: list[dict], since: datetime, min_ratio: float
 def load_state(cfg: dict) -> dict:
     st = json.loads(STATE.read_text()) if STATE.is_file() else {"active": {}, "candidates": [], "dropped": {}}
     st.setdefault("niche", {})
+    # Business Discovery sometimes answers "Invalid user id" for real creator accounts; give each
+    # account dropped that way one more try (once ever), and candidates two tries before dropping.
+    retried = st.setdefault("retried", [])
+    for a, why in list(st["dropped"].items()):
+        if "Invalid user id" in why and a not in retried and a not in cfg.get("block", []):
+            del st["dropped"][a]
+            retried.append(a)
+            if a not in st["candidates"]:
+                st["candidates"].append(a)
+    for a in cfg.get("block", []):  # off-topic accounts: never scanned again
+        a = a.lower().lstrip("@")
+        st["active"].pop(a, None)
+        if a in st["candidates"]:
+            st["candidates"].remove(a)
+        st["dropped"][a] = "blocked in config/swipe.json (off-topic)"
     for niche, key in (("web", "accounts"), ("broad", "broadAccounts")):
         for a in cfg.get(key, []):  # seeds from config/swipe.json join once; a dropped one stays dropped
             a = a.lower().lstrip("@")
@@ -150,6 +167,14 @@ def due(st: dict, cfg: dict, now: datetime) -> list[str]:
                    key=lambda a: st["active"][a].get("lastScan") or "")
     room = max(0, cfg["maxActive"] - len(st["active"]))
     return stale[: cfg["scanPerRun"]] + st["candidates"][: min(cfg["tryPerRun"], room or cfg["tryPerRun"])]
+
+
+def _relevance():
+    """engine/relevance.py (scores breakouts for usefulness to Pryce's content and groups series)."""
+    if str(ROOT / "engine") not in sys.path:
+        sys.path.insert(0, str(ROOT / "engine"))
+    import relevance
+    return relevance
 
 
 def keep_breakouts(rows: list[dict], now: datetime, path: Path = BREAKOUTS) -> list[dict]:
@@ -171,6 +196,7 @@ def keep_breakouts(rows: list[dict], now: datetime, path: Path = BREAKOUTS) -> l
         by_url[r["url"]] = keep
     cutoff = (now - timedelta(days=KEEP_DAYS)).strftime("%Y-%m-%d")
     rows_out = sorted((r for r in by_url.values() if (r.get("at") or "9") >= cutoff), key=lambda r: (r.get("firstSeen", ""), -r.get("ratio", 0)), reverse=True)
+    _relevance().annotate(rows_out)  # every row, old ones too: relevance 0-100 and series (config/relevance.json)
     path.write_text(json.dumps({"_about": "Outlier Reels found by publish/swipe.py (x = views over the account's own median). engine/ideas.py turns new ones into ideas. Internal analysis only: borrow structure, never words, footage, music or looks.", "rows": rows_out}, indent=1, ensure_ascii=False) + "\n")
     return fresh
 
@@ -181,6 +207,12 @@ def update_state(st: dict, cfg: dict, results: dict[str, dict], today: str) -> l
     for acct, r in results.items():
         if acct in st["candidates"]:
             st["candidates"].remove(acct)
+            tries = st.setdefault("tries", {})
+            if r.get("error") and tries.get(acct, 0) < 1 and acct not in st.get("retried", []):
+                tries[acct] = tries.get(acct, 0) + 1
+                st["candidates"].append(acct)  # one more try on a later run
+                continue
+            tries.pop(acct, None)
             if r.get("error") or r.get("reels", 0) < 4:
                 st["dropped"][acct] = f"{today}: tried, {r.get('error') or 'fewer than 4 Reels'}"
                 notes.append(f"Tried @{acct}: not added ({r.get('error') or 'fewer than 4 Reels'}).")
@@ -251,13 +283,13 @@ def report(rows: list[dict], problems: list[str], days: int, changes: list[str] 
            "(web = web design studios and website builders; broad = small-business, marketing and content creators). "
            "Instagram Business Discovery, public numbers; pace measured from the video itself.", ""]
     if rows:
-        out += ["| x median | niche | account | views | comments | hook (first caption line) | pace | link |", "|---|---|---|---|---|---|---|---|"]
+        out += ["| x median | relevance | niche | account | views | comments | hook (first caption line) | pace | link |", "|---|---|---|---|---|---|---|---|---|"]
         for r in rows:
             hook = r["hook"].replace("|", "/")
-            out.append(f"| {r['ratio']} | {r.get('niche', '')} | @{r['account']} | {r['views'] or ''} | {r['comments'] or ''} | {hook} | "
+            out.append(f"| {r['ratio']} | {r.get('relevance', '')} | {r.get('niche', '')} | @{r['account']} | {r['views'] or ''} | {r['comments'] or ''} | {hook} | "
                        f"{r.get('pace', '')} | [open]({r['url']}) |")
     else:
-        out.append("No clear outliers this time.")
+        out.append("No clear, relevant outliers this time.")
     if problems:
         out += ["", "Accounts that couldn't be read this run:", ""]
         out += [f"- {p}" for p in problems]
@@ -336,7 +368,8 @@ def main(argv: list[str]) -> int:
         rows = [r for r in all_rows if r.get("firstSeen", "") >= day_ago]
     else:
         rows = fresh
-    rows = sorted(rows, key=lambda r: -r["ratio"])[: cfg["top"]]
+    rows = _relevance().visible(rows)  # off-topic, non-English, bait and series repeats stay out of the digest
+    rows = sorted(rows, key=lambda r: (-(r.get("relevance") or 0), -r["ratio"]))[: cfg["top"]]
     if args.issue:
         watch(rows)
     text = report(rows, problems[:30] + ([f"...and {len(problems) - 30} more"] if len(problems) > 30 else []), cfg["days"], changes[:40])

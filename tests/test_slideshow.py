@@ -60,8 +60,8 @@ def test_carousel_with_slideshow_posts_as_video(tmp_path):
     assert a.slideshow and a.slideshow in a.public_files()
     a.urls = {p.name: f"https://h/{p.name}" for p in a.public_files()}
     body, _ = zernio.tiktok_body(SPEC, a, "acc")
-    data = body["platforms"][0]["platformSpecificData"]
-    assert data["mediaType"] == "video"
+    data = body["platforms"][0]["platformOptions"]
+    assert "mediaType" not in data and data["allowDuet"]   # v2: the media decides video or photo
     assert body["mediaItems"] == [{"type": "video", "url": "https://h/slideshow.mp4"}]
     assert body["content"].startswith("One. Two")
 
@@ -72,7 +72,9 @@ def test_carousel_without_slideshow_still_posts_photos(tmp_path):
     assert a.slideshow is None and a.public_files() == a.slides
     a.urls = {p.name: f"https://h/{p.name}" for p in a.slides}
     body, _ = zernio.tiktok_body(SPEC, a, "acc")
-    assert body["platforms"][0]["platformSpecificData"]["mediaType"] == "photo"
+    opts = body["platforms"][0]["platformOptions"]
+    assert "mediaType" not in opts and opts["photoCoverIndex"] == 0
+    assert [m["type"] for m in body["mediaItems"]] == ["image"] * len(a.slides)
 
 
 def test_slideshow_uses_its_own_idempotency_key(tmp_path, monkeypatch):

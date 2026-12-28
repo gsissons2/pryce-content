@@ -988,13 +988,17 @@
   },
   {
    "id": "idea-045",
-   "title": "Let him cook. He’s making something in Canva.",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "93.6x @canva's usual reach",
+   "title": "Let us cook: building a homepage live, start to finish",
+   "funnel": "top",
+   "pillar": "build",
+   "format": "race-video",
+   "bigQuestion": "What does it look like to build a small business homepage from nothing?",
+   "hooks": [
+    "Let us cook. A bakery website from scratch.",
+    "Watch a website get built in 30 seconds.",
+    "Blank page to bakery website."
+   ],
+   "why": "Breakout shape: hands-on 'let him cook' making-of, no talking needed. (93.6x @canva)",
    "source": {
     "kind": "breakout",
     "account": "canva",
@@ -1003,19 +1007,23 @@
     "niche": "web",
     "at": "2026-12-10"
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
    "added": "2026-12-22"
   },
   {
    "id": "idea-046",
-   "title": "Playing safe with colours? Try adding one bold accent. Watch the whole design transform.",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "82.6x @uxui_shrut's usual reach",
+   "title": "POV: one accent colour transforms a café homepage",
+   "funnel": "top",
+   "pillar": "glow-up",
+   "format": "scene-video:flash",
+   "bigQuestion": "How much does one bold accent colour change a plain homepage?",
+   "hooks": [
+    "POV: you add one accent colour to your website.",
+    "One colour. Watch this website wake up.",
+    "Your website is playing it safe."
+   ],
+   "why": "Breakout shape: one tiny change, big visual transformation, POV caption. Their colour series hit 40-80x. (82.6x @uxui_shrut)",
    "source": {
     "kind": "breakout",
     "account": "uxui_shrut",
@@ -1024,7 +1032,7 @@
     "niche": "web",
     "at": "2026-11-24"
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -1043,7 +1051,8 @@
     "url": "https://www.instagram.com/reel/DgXUzcCozU-/",
     "ratio": 65.3,
     "niche": "web",
-    "at": "2026-11-30"
+    "at": "2026-11-30",
+    "relevance": 97
    },
    "status": "breakout",
    "specs": [],
@@ -1064,7 +1073,8 @@
     "url": "https://www.instagram.com/reel/DgP5dQsRoQb/",
     "ratio": 60.2,
     "niche": "web",
-    "at": "2026-11-27"
+    "at": "2026-11-27",
+    "relevance": 66
    },
    "status": "breakout",
    "specs": [],
@@ -1085,7 +1095,8 @@
     "url": "https://www.instagram.com/reel/DgSFcmcIO2q/",
     "ratio": 59.5,
     "niche": "web",
-    "at": "2026-11-28"
+    "at": "2026-11-28",
+    "relevance": 99
    },
    "status": "breakout",
    "specs": [],
@@ -1106,7 +1117,8 @@
     "url": "https://www.instagram.com/reel/Dg7T38noyF4/",
     "ratio": 43.1,
     "niche": "web",
-    "at": "2026-12-14"
+    "at": "2026-12-14",
+    "relevance": 84
    },
    "status": "breakout",
    "specs": [],
@@ -1127,7 +1139,8 @@
     "url": "https://www.instagram.com/reel/DghmPlVoZi1/",
     "ratio": 41.7,
     "niche": "web",
-    "at": "2026-12-04"
+    "at": "2026-12-04",
+    "relevance": 91
    },
    "status": "breakout",
    "specs": [],
@@ -1150,7 +1163,7 @@
     "niche": "web",
     "at": "2026-12-11"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -1169,7 +1182,8 @@
     "url": "https://www.instagram.com/reel/DguikhAMiXk/",
     "ratio": 32.6,
     "niche": "web",
-    "at": "2026-12-09"
+    "at": "2026-12-09",
+    "relevance": 83
    },
    "status": "breakout",
    "specs": [],
@@ -1192,7 +1206,7 @@
     "niche": "web",
     "at": "2026-12-12"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -1213,7 +1227,7 @@
     "niche": "web",
     "at": "2026-12-15"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -1232,11 +1246,13 @@
     "url": "https://www.instagram.com/reel/Dg9w5ALBYGz/",
     "ratio": 17.9,
     "niche": "web",
-    "at": "2026-12-15"
+    "at": "2026-12-15",
+    "relevance": 22
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 22 < 45 (account canva +2; ai-tool +14; celebrity-entertainment -22; travel-lifestyle -20; 17.9x +8)"
   },
   {
    "id": "idea-057",
@@ -1253,7 +1269,8 @@
     "url": "https://www.instagram.com/reel/DgPuutcxgnq/",
     "ratio": 17.7,
     "niche": "web",
-    "at": "2026-11-27"
+    "at": "2026-11-27",
+    "relevance": 74
    },
    "status": "breakout",
    "specs": [],
@@ -1274,7 +1291,8 @@
     "url": "https://www.instagram.com/reel/Dg6XzDmNevR/",
     "ratio": 16.9,
     "niche": "web",
-    "at": "2026-12-14"
+    "at": "2026-12-14",
+    "relevance": 66
    },
    "status": "breakout",
    "specs": [],
@@ -1295,7 +1313,8 @@
     "url": "https://www.instagram.com/reel/DghroXevnt2/",
     "ratio": 16.0,
     "niche": "web",
-    "at": "2026-12-04"
+    "at": "2026-12-04",
+    "relevance": 85
    },
    "status": "breakout",
    "specs": [],
@@ -1316,7 +1335,8 @@
     "url": "https://www.instagram.com/reel/Dg_Rl5_h9y9/",
     "ratio": 16.0,
     "niche": "web",
-    "at": "2026-12-16"
+    "at": "2026-12-16",
+    "relevance": 87
    },
    "status": "breakout",
    "specs": [],
@@ -1337,7 +1357,8 @@
     "url": "https://www.instagram.com/reel/DgmrL3Ooh9Y/",
     "ratio": 10.6,
     "niche": "web",
-    "at": "2026-12-06"
+    "at": "2026-12-06",
+    "relevance": 88
    },
    "status": "breakout",
    "specs": [],
@@ -1360,7 +1381,7 @@
     "niche": "web",
     "at": "2026-12-02"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -1379,11 +1400,13 @@
     "url": "https://www.instagram.com/reel/Dg2sYfTReSB/",
     "ratio": 10.3,
     "niche": "web",
-    "at": "2026-12-12"
+    "at": "2026-12-12",
+    "relevance": 40
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 40 < 45 (account godaddy +4; nothing on topic -10; 10.3x +6)"
   },
   {
    "id": "idea-064",
@@ -1400,7 +1423,8 @@
     "url": "https://www.instagram.com/reel/DgPgFInIh2J/",
     "ratio": 8.0,
     "niche": "web",
-    "at": "2026-11-27"
+    "at": "2026-11-27",
+    "relevance": 91
    },
    "status": "breakout",
    "specs": [],
@@ -1421,7 +1445,8 @@
     "url": "https://www.instagram.com/reel/DgxVhXLoEQ5/",
     "ratio": 7.6,
     "niche": "web",
-    "at": "2026-12-10"
+    "at": "2026-12-10",
+    "relevance": 85
    },
    "status": "breakout",
    "specs": [],
@@ -1442,7 +1467,8 @@
     "url": "https://www.instagram.com/reel/Dgr4JaDIrvv/",
     "ratio": 7.6,
     "niche": "web",
-    "at": "2026-12-08"
+    "at": "2026-12-08",
+    "relevance": 77
    },
    "status": "breakout",
    "specs": [],
@@ -1465,7 +1491,7 @@
     "niche": "web",
     "at": "2026-11-27"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -1484,7 +1510,8 @@
     "url": "https://www.instagram.com/reel/DhKo29CQsq6/",
     "ratio": 6.4,
     "niche": "web",
-    "at": "2026-12-20"
+    "at": "2026-12-20",
+    "relevance": 71
    },
    "status": "breakout",
    "specs": [],
@@ -1505,7 +1532,8 @@
     "url": "https://www.instagram.com/reel/Dg5f0Wfxat3/",
     "ratio": 6.4,
     "niche": "web",
-    "at": "2026-12-13"
+    "at": "2026-12-13",
+    "relevance": 87
    },
    "status": "breakout",
    "specs": [],
@@ -1526,7 +1554,8 @@
     "url": "https://www.instagram.com/reel/Dg98e0Wo2dm/",
     "ratio": 6.3,
     "niche": "web",
-    "at": "2026-12-15"
+    "at": "2026-12-15",
+    "relevance": 61
    },
    "status": "breakout",
    "specs": [],
@@ -1549,7 +1578,7 @@
     "niche": "web",
     "at": "2026-12-15"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -1568,7 +1597,8 @@
     "url": "https://www.instagram.com/reel/DhDTE9to3_Z/",
     "ratio": 5.7,
     "niche": "web",
-    "at": "2026-12-17"
+    "at": "2026-12-17",
+    "relevance": 83
    },
    "status": "breakout",
    "specs": [],
@@ -1591,7 +1621,7 @@
     "niche": "web",
     "at": "2026-12-04"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -1610,7 +1640,8 @@
     "url": "https://www.instagram.com/reel/DhCL5Y7iJ7r/",
     "ratio": 4.7,
     "niche": "web",
-    "at": "2026-12-17"
+    "at": "2026-12-17",
+    "relevance": 72
    },
    "status": "breakout",
    "specs": [],
@@ -1631,7 +1662,8 @@
     "url": "https://www.instagram.com/reel/DgwaQlopMTc/",
     "ratio": 4.4,
     "niche": "web",
-    "at": "2026-12-10"
+    "at": "2026-12-10",
+    "relevance": 60
    },
    "status": "breakout",
    "specs": [],
@@ -1654,7 +1686,7 @@
     "niche": "web",
     "at": "2026-12-17"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -1675,7 +1707,7 @@
     "niche": "web",
     "at": "2026-12-07"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -1694,7 +1726,8 @@
     "url": "https://www.instagram.com/reel/DgxUeMOh0CT/",
     "ratio": 3.8,
     "niche": "web",
-    "at": "2026-12-10"
+    "at": "2026-12-10",
+    "relevance": 74
    },
    "status": "breakout",
    "specs": [],
@@ -1717,7 +1750,7 @@
     "niche": "web",
     "at": "2026-11-27"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -1738,7 +1771,7 @@
     "niche": "web",
     "at": "2026-12-14"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -1759,7 +1792,7 @@
     "niche": "web",
     "at": "2026-12-11"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -1778,7 +1811,8 @@
     "url": "https://www.instagram.com/reel/Dg5EIPYBtAy/",
     "ratio": 3.1,
     "niche": "web",
-    "at": "2026-12-13"
+    "at": "2026-12-13",
+    "relevance": 97
    },
    "status": "breakout",
    "specs": [],
@@ -1799,11 +1833,13 @@
     "url": "https://www.instagram.com/reel/DhLMNQdsbnr/",
     "ratio": 203.4,
     "niche": "broad",
-    "at": "2026-12-20"
+    "at": "2026-12-20",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 0 < 45 (account garyvee -25; motivation -22; nothing on topic -10; 203.4x +12)"
   },
   {
    "id": "idea-084",
@@ -1820,11 +1856,13 @@
     "url": "https://www.instagram.com/reel/DhGAq1qOIWh/",
     "ratio": 127.2,
     "niche": "broad",
-    "at": "2026-12-18"
+    "at": "2026-12-18",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 0 < 45 (account leilahormozi -20; motivation -22; nothing on topic -10; 127.2x +12)"
   },
   {
    "id": "idea-085",
@@ -1841,11 +1879,13 @@
     "url": "https://www.instagram.com/reel/DhJe-Ofzab7/",
     "ratio": 98.8,
     "niche": "broad",
-    "at": "2026-12-19"
+    "at": "2026-12-19",
+    "relevance": 17
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 17 < 45 (account leilahormozi -20; nothing on topic -10; 98.8x +12)"
   },
   {
    "id": "idea-086",
@@ -1862,11 +1902,13 @@
     "url": "https://www.instagram.com/reel/DhMNzggMDu1/",
     "ratio": 76.8,
     "niche": "broad",
-    "at": "2026-12-21"
+    "at": "2026-12-21",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 0 < 45 (account garyvee -25; motivation -22; nothing on topic -10; 76.8x +11)"
   },
   {
    "id": "idea-087",
@@ -1883,11 +1925,13 @@
     "url": "https://www.instagram.com/reel/DhJlWgwOrkt/",
     "ratio": 50.3,
     "niche": "broad",
-    "at": "2026-12-20"
+    "at": "2026-12-20",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 0 < 45 (account garyvee -25; celebrity-entertainment -22; nothing on topic -10; 50.3x +10)"
   },
   {
    "id": "idea-088",
@@ -1904,11 +1948,13 @@
     "url": "https://www.instagram.com/reel/DhOn0MISUZl/",
     "ratio": 45.9,
     "niche": "broad",
-    "at": "2026-12-21"
+    "at": "2026-12-21",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 0 < 45 (account garyvee -25; motivation -22; nothing on topic -10; 45.9x +10)"
   },
   {
    "id": "idea-089",
@@ -1925,11 +1971,13 @@
     "url": "https://www.instagram.com/reel/DhN9qLdOINo/",
     "ratio": 37.4,
     "niche": "broad",
-    "at": "2026-12-21"
+    "at": "2026-12-21",
+    "relevance": 17
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 17 < 45 (account leilahormozi -20; small-business +15; motivation -22; 37.4x +9)"
   },
   {
    "id": "idea-090",
@@ -1946,11 +1994,13 @@
     "url": "https://www.instagram.com/reel/DhIjgimAIbN/",
     "ratio": 35.9,
     "niche": "broad",
-    "at": "2026-12-19"
+    "at": "2026-12-19",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 0 < 45 (account garyvee -25; celebrity-entertainment -22; nothing on topic -10; 35.9x +9)"
   },
   {
    "id": "idea-091",
@@ -1967,11 +2017,13 @@
     "url": "https://www.instagram.com/reel/DhLtieWBPts/",
     "ratio": 27.2,
     "niche": "broad",
-    "at": "2026-12-20"
+    "at": "2026-12-20",
+    "relevance": 34
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 34 < 45 (account garyvee -25; small-business +15; 27.2x +9)"
   },
   {
    "id": "idea-092",
@@ -1988,11 +2040,13 @@
     "url": "https://www.instagram.com/reel/DhJDDIVOi9W/",
     "ratio": 17.0,
     "niche": "broad",
-    "at": "2026-12-19"
+    "at": "2026-12-19",
+    "relevance": 37
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 37 < 45 (account leilahormozi -20; small-business +15; 17x +7)"
   },
   {
    "id": "idea-093",
@@ -2009,11 +2063,13 @@
     "url": "https://www.instagram.com/reel/DhOad0-zNpt/",
     "ratio": 13.6,
     "niche": "broad",
-    "at": "2026-12-21"
+    "at": "2026-12-21",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 0 < 45 (account leilahormozi -20; motivation -22; nothing on topic -10; 13.6x +7)"
   },
   {
    "id": "idea-094",
@@ -2030,11 +2086,13 @@
     "url": "https://www.instagram.com/reel/DhMMhhVu5rq/",
     "ratio": 13.4,
     "niche": "broad",
-    "at": "2026-12-21"
+    "at": "2026-12-21",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 0 < 45 (account leilahormozi -20; motivation -22; nothing on topic -10; 13.4x +7)"
   },
   {
    "id": "idea-095",
@@ -2051,11 +2109,13 @@
     "url": "https://www.instagram.com/reel/DhJW--_zAMg/",
     "ratio": 10.9,
     "niche": "broad",
-    "at": "2026-12-19"
+    "at": "2026-12-19",
+    "relevance": 3
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 3 < 45 (account sabrisuby -10; personal-finance -18; nothing on topic -10; 10.9x +6)"
   },
   {
    "id": "idea-096",
@@ -2072,11 +2132,13 @@
     "url": "https://www.instagram.com/reel/DhO4Gc4Bica/",
     "ratio": 10.9,
     "niche": "broad",
-    "at": "2026-12-21"
+    "at": "2026-12-21",
+    "relevance": 23
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 23 < 45 (festive-only -8; nothing on topic -10; 10.9x +6)"
   },
   {
    "id": "idea-097",
@@ -2093,11 +2155,13 @@
     "url": "https://www.instagram.com/reel/DgsK8-JDWKY/",
     "ratio": 10.7,
     "niche": "broad",
-    "at": "2026-12-08"
+    "at": "2026-12-08",
+    "relevance": 4
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 4 < 45 (account codiesanchez -5; relationships -22; nothing on topic -10; 10.7x +6)"
   },
   {
    "id": "idea-098",
@@ -2114,11 +2178,13 @@
     "url": "https://www.instagram.com/reel/Dgu7kwBRNnm/",
     "ratio": 9.3,
     "niche": "broad",
-    "at": "2026-12-09"
+    "at": "2026-12-09",
+    "relevance": 25
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 25 < 45 (account jasminestar +2; nothing on topic -10; too short to borrow; 9.3x +6)"
   },
   {
    "id": "idea-099",
@@ -2135,11 +2201,13 @@
     "url": "https://www.instagram.com/reel/DhDznbdMtI6/",
     "ratio": 6.5,
     "niche": "broad",
-    "at": "2026-12-17"
+    "at": "2026-12-17",
+    "relevance": 30
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 30 < 45 (nothing on topic -10; 6.5x +5)"
   },
   {
    "id": "idea-100",
@@ -2156,11 +2224,13 @@
     "url": "https://www.instagram.com/reel/DhE7Uhctniz/",
     "ratio": 6.2,
     "niche": "broad",
-    "at": "2026-12-18"
+    "at": "2026-12-18",
+    "relevance": 5
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 5 < 45 (account sabrisuby -10; no caption; 6.2x +5)"
   },
   {
    "id": "idea-101",
@@ -2177,11 +2247,13 @@
     "url": "https://www.instagram.com/reel/DhBGV7RtSVV/",
     "ratio": 5.1,
     "niche": "broad",
-    "at": "2026-12-16"
+    "at": "2026-12-16",
+    "relevance": 44
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 44 < 45 (account brodyautomates +4; ai-tool +14; format-demo +12; comment bait -25; 5.1x +4)"
   },
   {
    "id": "idea-102",
@@ -2198,11 +2270,13 @@
     "url": "https://www.instagram.com/reel/DhJkeAVMskC/",
     "ratio": 5.1,
     "niche": "broad",
-    "at": "2026-12-20"
+    "at": "2026-12-20",
+    "relevance": 41
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 41 < 45 (hospitality +22; travel-lifestyle -20; 5.1x +4)"
   },
   {
    "id": "idea-103",
@@ -2219,7 +2293,8 @@
     "url": "https://www.instagram.com/reel/DhLbzQ9B2If/",
     "ratio": 5.0,
     "niche": "broad",
-    "at": "2026-12-20"
+    "at": "2026-12-20",
+    "relevance": 54
    },
    "status": "breakout",
    "specs": [],
@@ -2240,7 +2315,8 @@
     "url": "https://www.instagram.com/reel/DhDxc4sAks_/",
     "ratio": 4.8,
     "niche": "broad",
-    "at": "2026-12-17"
+    "at": "2026-12-17",
+    "relevance": 60
    },
    "status": "breakout",
    "specs": [],
@@ -2261,7 +2337,8 @@
     "url": "https://www.instagram.com/reel/DgcubQrR34d/",
     "ratio": 4.2,
     "niche": "broad",
-    "at": "2026-12-02"
+    "at": "2026-12-02",
+    "relevance": 66
    },
    "status": "breakout",
    "specs": [],
@@ -2282,11 +2359,13 @@
     "url": "https://www.instagram.com/reel/Dg2eWeSlenO/",
     "ratio": 4.0,
     "niche": "broad",
-    "at": "2026-12-12"
+    "at": "2026-12-12",
+    "relevance": 24
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 24 < 45 (account codiesanchez -5; nothing on topic -10; 4x +4)"
   },
   {
    "id": "idea-107",
@@ -2303,7 +2382,8 @@
     "url": "https://www.instagram.com/reel/Dg--IXdhRHW/",
     "ratio": 3.9,
     "niche": "broad",
-    "at": "2026-12-15"
+    "at": "2026-12-15",
+    "relevance": 54
    },
    "status": "breakout",
    "specs": [],
@@ -2324,11 +2404,13 @@
     "url": "https://www.instagram.com/reel/DgxvzbbNa9t/",
     "ratio": 3.5,
     "niche": "broad",
-    "at": "2026-12-10"
+    "at": "2026-12-10",
+    "relevance": 23
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 23 < 45 (account codiesanchez -5; nothing on topic -10; 3.5x +3)"
   },
   {
    "id": "idea-109",
@@ -2345,11 +2427,13 @@
     "url": "https://www.instagram.com/reel/DhJB4qeoJVE/",
     "ratio": 3.4,
     "niche": "broad",
-    "at": "2026-12-19"
+    "at": "2026-12-19",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 0 < 45 (account garyvee -25; motivation -22; nothing on topic -10; 3.4x +3)"
   },
   {
    "id": "idea-110",
@@ -2366,11 +2450,13 @@
     "url": "https://www.instagram.com/reel/DhI4HDdRL22/",
     "ratio": 3.4,
     "niche": "broad",
-    "at": "2026-12-19"
+    "at": "2026-12-19",
+    "relevance": 8
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 8 < 45 (account leilahormozi -20; nothing on topic -10; 3.4x +3)"
   },
   {
    "id": "idea-111",
@@ -2387,11 +2473,13 @@
     "url": "https://www.instagram.com/reel/Dg25hutShvQ/",
     "ratio": 3.4,
     "niche": "broad",
-    "at": "2026-12-12"
+    "at": "2026-12-12",
+    "relevance": 23
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 23 < 45 (account codiesanchez -5; nothing on topic -10; 3.4x +3)"
   },
   {
    "id": "idea-112",
@@ -2408,11 +2496,13 @@
     "url": "https://www.instagram.com/reel/Dg_bZd_h3nr/",
     "ratio": 3.4,
     "niche": "broad",
-    "at": "2026-12-17"
+    "at": "2026-12-17",
+    "relevance": 28
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 28 < 45 (nothing on topic -10; 3.4x +3)"
   },
   {
    "id": "idea-113",
@@ -2429,11 +2519,13 @@
     "url": "https://www.instagram.com/reel/Dg6-7nONaxi/",
     "ratio": 3.0,
     "niche": "broad",
-    "at": "2026-12-14"
+    "at": "2026-12-14",
+    "relevance": 20
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 20 < 45 (account sabrisuby -10; format-list +10; personal-finance -18; 3x +3)"
   },
   {
    "id": "idea-114",
@@ -2450,21 +2542,27 @@
     "url": "https://www.instagram.com/reel/DhBivaNS71d/",
     "ratio": 2608.6,
     "niche": "broad",
-    "at": "2026-12-16"
+    "at": "2026-12-16",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 0 < 45 (account marieforleo -25; motivation -22; relationships -22; nothing on topic -10; 2608.6x +12)"
   },
   {
    "id": "idea-115",
-   "title": "Running a business means juggling a million things at once, so I let googlegemini take some off my plate with the help of Tasks. investor re",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "1043.7x @nataliebarbu's usual reach",
+   "title": "Let AI take 3 website jobs off your plate",
+   "funnel": "top",
+   "pillar": "tonight",
+   "format": "scene-video:chat",
+   "bigQuestion": "Which website chores can AI do for a business owner tonight?",
+   "hooks": [
+    "Running a business is a lot. Give AI these 3 website jobs.",
+    "3 website jobs to hand to AI tonight.",
+    "Stop doing these website jobs yourself."
+   ],
+   "why": "Breakout shape: relatable overload, then AI helper as relief (850x). (1043.7x @nataliebarbu)",
    "source": {
     "kind": "breakout",
     "account": "nataliebarbu",
@@ -2473,19 +2571,23 @@
     "niche": "broad",
     "at": "2026-11-25"
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
    "added": "2026-12-22"
   },
   {
    "id": "idea-116",
-   "title": "The biggest insight after 10 years in marketing",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "85.9x @semrush's usual reach",
+   "title": "The biggest thing we've learnt building small business websites",
+   "funnel": "top",
+   "pillar": "myths",
+   "format": "story-video",
+   "bigQuestion": "What's the one lesson every small business website gets wrong?",
+   "hooks": [
+    "The biggest lesson from building small business websites.",
+    "Years of building websites taught us one thing.",
+    "Every small business website gets this wrong."
+   ],
+   "why": "Breakout shape: one-insight confessional (121x for Semrush). (85.9x @semrush)",
    "source": {
     "kind": "breakout",
     "account": "semrush",
@@ -2494,7 +2596,7 @@
     "niche": "broad",
     "at": "2026-12-07"
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -2513,11 +2615,13 @@
     "url": "https://www.instagram.com/reel/DgaH2mNBMU6/",
     "ratio": 43.1,
     "niche": "broad",
-    "at": "2026-12-01"
+    "at": "2026-12-01",
+    "relevance": 41
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 41 < 45 (account semrush +6; nothing on topic -10; 43.1x +10)"
   },
   {
    "id": "idea-118",
@@ -2534,21 +2638,27 @@
     "url": "https://www.instagram.com/reel/Dga8PiNTvlu/",
     "ratio": 26.7,
     "niche": "broad",
-    "at": "2026-12-01"
+    "at": "2026-12-01",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 0 < 45 (account sahilbloom -15; motivation -22; celebrity-entertainment -22; nothing on topic -10; 26.7x +9)"
   },
   {
    "id": "idea-119",
-   "title": "AI hears about your business in at least 31 places. Most of them aren't your website. Expert roundups. Conference speaker pages. Trade show ",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "18.6x @neilpatel's usual reach",
+   "title": "Where AI hears about your business (mostly not your website)",
+   "funnel": "top",
+   "pillar": "myths",
+   "format": "scene-video:kinetic",
+   "bigQuestion": "Where do ChatGPT and Google's AI actually learn about a local business?",
+   "hooks": [
+    "AI hears about your business in places you never check.",
+    "ChatGPT learnt about your café here.",
+    "Your website isn't where AI looks first."
+   ],
+   "why": "Breakout shape: surprising list about AI and visibility; very topical. (18.6x @neilpatel)",
    "source": {
     "kind": "breakout",
     "account": "neilpatel",
@@ -2557,7 +2667,7 @@
     "niche": "broad",
     "at": "2026-12-19"
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -2576,7 +2686,8 @@
     "url": "https://www.instagram.com/reel/DhLngHPSiuy/",
     "ratio": 18.3,
     "niche": "broad",
-    "at": "2026-12-20"
+    "at": "2026-12-20",
+    "relevance": 100
    },
    "status": "breakout",
    "specs": [],
@@ -2584,13 +2695,17 @@
   },
   {
    "id": "idea-121",
-   "title": "Stop optimizing for keywords. Start owning topics",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "18.0x @semrush's usual reach",
+   "title": "Stop writing for keywords, write for questions",
+   "funnel": "top",
+   "pillar": "tonight",
+   "format": "scene-video:kinetic",
+   "bigQuestion": "What should a small business page say so Google and AI pick it?",
+   "hooks": [
+    "Stop stuffing keywords into your website.",
+    "Write your website for questions, not keywords.",
+    "Google stopped caring about keywords."
+   ],
+   "why": "Breakout shape: 'stop doing X, start doing Y' reversal. (18.0x @semrush)",
    "source": {
     "kind": "breakout",
     "account": "semrush",
@@ -2599,7 +2714,7 @@
     "niche": "broad",
     "at": "2026-12-10"
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -2618,21 +2733,27 @@
     "url": "https://www.instagram.com/reel/DgK6FPayHFy/",
     "ratio": 17.7,
     "niche": "broad",
-    "at": "2026-11-25"
+    "at": "2026-11-25",
+    "relevance": 2
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 2 < 45 (relationships -22; festive-only -8; nothing on topic -10; 17.7x +7)"
   },
   {
    "id": "idea-123",
-   "title": "NEVER say these words",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "12.7x @danmartell's usual reach",
+   "title": "Never say these words on your website",
+   "funnel": "top",
+   "pillar": "myths",
+   "format": "scene-video:kinetic",
+   "bigQuestion": "Which common website phrases make customers trust you less?",
+   "hooks": [
+    "Never say these words on your website.",
+    "Delete these 4 words from your homepage.",
+    "These words make your business sound generic."
+   ],
+   "why": "Breakout shape: 'never say these words' list, short and punchy. (12.7x @danmartell)",
    "source": {
     "kind": "breakout",
     "account": "danmartell",
@@ -2641,7 +2762,7 @@
     "niche": "broad",
     "at": "2026-12-21"
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
    "added": "2026-12-22"
   },
@@ -2660,11 +2781,13 @@
     "url": "https://www.instagram.com/reel/DhDxZ4DR-3_/",
     "ratio": 12.5,
     "niche": "broad",
-    "at": "2026-12-17"
+    "at": "2026-12-17",
+    "relevance": 22
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 22 < 45 (account forbes -10; nothing on topic -10; 12.5x +7)"
   },
   {
    "id": "idea-125",
@@ -2681,11 +2804,13 @@
     "url": "https://www.instagram.com/reel/DhO_kvlhTAg/",
     "ratio": 11.3,
     "niche": "broad",
-    "at": "2026-12-22"
+    "at": "2026-12-22",
+    "relevance": 17
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 17 < 45 (account danmartell -20; ai-tool +14; personal-finance -18; 11.3x +6)"
   },
   {
    "id": "idea-126",
@@ -2702,11 +2827,13 @@
     "url": "https://www.instagram.com/reel/DhF7glUy7xc/",
     "ratio": 8.4,
     "niche": "broad",
-    "at": "2026-12-18"
+    "at": "2026-12-18",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 0 < 45 (account marieforleo -25; motivation -22; nothing on topic -10; 8.4x +6)"
   },
   {
    "id": "idea-127",
@@ -2723,11 +2850,13 @@
     "url": "https://www.instagram.com/reel/DhLLYj8zCul/",
     "ratio": 7.8,
     "niche": "broad",
-    "at": "2026-12-20"
+    "at": "2026-12-20",
+    "relevance": 9
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "series: a repeat of idea-272 from @danmartell"
   },
   {
    "id": "idea-128",
@@ -2744,11 +2873,13 @@
     "url": "https://www.instagram.com/reel/DhN90BUCf0C/",
     "ratio": 6.9,
     "niche": "broad",
-    "at": "2026-12-21"
+    "at": "2026-12-21",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 0 < 45 (account businessinsider -15; fitness-food -18; science-trivia -15; nothing on topic -10; 6.9x +5)"
   },
   {
    "id": "idea-129",
@@ -2765,7 +2896,8 @@
     "url": "https://www.instagram.com/reel/DhK-LJFI2Km/",
     "ratio": 6.9,
     "niche": "broad",
-    "at": "2026-12-20"
+    "at": "2026-12-20",
+    "relevance": 87
    },
    "status": "breakout",
    "specs": [],
@@ -2786,11 +2918,13 @@
     "url": "https://www.instagram.com/reel/DhLLTFqgVRJ/",
     "ratio": 6.5,
     "niche": "broad",
-    "at": "2026-12-20"
+    "at": "2026-12-20",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 0 < 45 (account businessinsider -15; celebrity-entertainment -22; nothing on topic -10; 6.5x +5)"
   },
   {
    "id": "idea-131",
@@ -2807,11 +2941,13 @@
     "url": "https://www.instagram.com/reel/Dg-KESoSzld/",
     "ratio": 6.4,
     "niche": "broad",
-    "at": "2026-12-15"
+    "at": "2026-12-15",
+    "relevance": 5
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 5 < 45 (account marieforleo -25; nothing on topic -10; 6.4x +5)"
   },
   {
    "id": "idea-132",
@@ -2828,11 +2964,13 @@
     "url": "https://www.instagram.com/reel/DhA4A23Ksjm/",
     "ratio": 6.2,
     "niche": "broad",
-    "at": "2026-12-16"
+    "at": "2026-12-16",
+    "relevance": 20
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 20 < 45 (account forbes -10; nothing on topic -10; 6.2x +5)"
   },
   {
    "id": "idea-133",
@@ -2849,7 +2987,8 @@
     "url": "https://www.instagram.com/reel/DhOMHe8hXS6/",
     "ratio": 6.2,
     "niche": "broad",
-    "at": "2026-12-21"
+    "at": "2026-12-21",
+    "relevance": 63
    },
    "status": "breakout",
    "specs": [],
@@ -2870,11 +3009,13 @@
     "url": "https://www.instagram.com/reel/DhAN10XTuh3/",
     "ratio": 5.7,
     "niche": "broad",
-    "at": "2026-12-16"
+    "at": "2026-12-16",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 0 < 45 (account ambermarieandco -25; fitness-food -18; nothing on topic -10; 5.7x +5)"
   },
   {
    "id": "idea-135",
@@ -2891,11 +3032,13 @@
     "url": "https://www.instagram.com/reel/DgsZ13hkZM7/",
     "ratio": 5.7,
     "niche": "broad",
-    "at": "2026-12-08"
+    "at": "2026-12-08",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 0 < 45 (account ambermarieandco -25; travel-lifestyle -20; nothing on topic -10; 5.7x +5)"
   },
   {
    "id": "idea-136",
@@ -2912,11 +3055,13 @@
     "url": "https://www.instagram.com/reel/DhL0fsyIT0c/",
     "ratio": 5.6,
     "niche": "broad",
-    "at": "2026-12-20"
+    "at": "2026-12-20",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 0 < 45 (account danmartell -20; ai-tool +14; format-list +10; not English (1 foreign vs 0 English stopwords); 5.6x +4)"
   },
   {
    "id": "idea-137",
@@ -2933,11 +3078,13 @@
     "url": "https://www.instagram.com/reel/DgnnV_IAH3N/",
     "ratio": 5.4,
     "niche": "broad",
-    "at": "2026-12-06"
+    "at": "2026-12-06",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 0 < 45 (account ambermarieandco -25; travel-lifestyle -20; nothing on topic -10; 5.4x +4)"
   },
   {
    "id": "idea-138",
@@ -2954,11 +3101,13 @@
     "url": "https://www.instagram.com/reel/DhLj4KvTdjl/",
     "ratio": 5.0,
     "niche": "broad",
-    "at": "2026-12-20"
+    "at": "2026-12-20",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 0 < 45 (account ambermarieandco -25; fitness-food -18; nothing on topic -10; 5x +4)"
   },
   {
    "id": "idea-139",
@@ -2975,11 +3124,13 @@
     "url": "https://www.instagram.com/reel/DhNndn9Snbo/",
     "ratio": 4.8,
     "niche": "broad",
-    "at": "2026-12-21"
+    "at": "2026-12-21",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 0 < 45 (account marieforleo -25; relationships -22; nothing on topic -10; 4.8x +4)"
   },
   {
    "id": "idea-140",
@@ -2996,11 +3147,13 @@
     "url": "https://www.instagram.com/reel/DhDREeTS3Fn/",
     "ratio": 4.7,
     "niche": "broad",
-    "at": "2026-12-17"
+    "at": "2026-12-17",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 0 < 45 (account marieforleo -25; travel-lifestyle -20; nothing on topic -10; 4.7x +4)"
   },
   {
    "id": "idea-141",
@@ -3017,11 +3170,13 @@
     "url": "https://www.instagram.com/reel/DgQNG-mvT4-/",
     "ratio": 4.5,
     "niche": "broad",
-    "at": "2026-11-27"
+    "at": "2026-11-27",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 0 < 45 (account vanessalau.co -20; comment bait -25; giveaway/promo -35; nothing on topic -10; 4.5x +4)"
   },
   {
    "id": "idea-142",
@@ -3038,7 +3193,8 @@
     "url": "https://www.instagram.com/reel/DhNjIWwBaMN/",
     "ratio": 4.3,
     "niche": "broad",
-    "at": "2026-12-21"
+    "at": "2026-12-21",
+    "relevance": 85
    },
    "status": "breakout",
    "specs": [],
@@ -3059,11 +3215,13 @@
     "url": "https://www.instagram.com/reel/Dgzzf_wvSMp/",
     "ratio": 4.2,
     "niche": "broad",
-    "at": "2026-12-11"
+    "at": "2026-12-11",
+    "relevance": 4
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 4 < 45 (account marieforleo -25; nothing on topic -10; 4.2x +4)"
   },
   {
    "id": "idea-144",
@@ -3080,7 +3238,8 @@
     "url": "https://www.instagram.com/reel/DhQHF6Pzznu/",
     "ratio": 4.1,
     "niche": "broad",
-    "at": "2026-12-22"
+    "at": "2026-12-22",
+    "relevance": 76
    },
    "status": "breakout",
    "specs": [],
@@ -3101,7 +3260,8 @@
     "url": "https://www.instagram.com/reel/DhIZYVJKjsC/",
     "ratio": 4.0,
     "niche": "broad",
-    "at": "2026-12-19"
+    "at": "2026-12-19",
+    "relevance": 86
    },
    "status": "breakout",
    "specs": [],
@@ -3122,11 +3282,13 @@
     "url": "https://www.instagram.com/reel/DhA7O5aSF8G/",
     "ratio": 3.8,
     "niche": "broad",
-    "at": "2026-12-16"
+    "at": "2026-12-16",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 0 < 45 (account marieforleo -25; motivation -22; nothing on topic -10; 3.8x +3)"
   },
   {
    "id": "idea-147",
@@ -3143,11 +3305,13 @@
     "url": "https://www.instagram.com/reel/DhBcIxySMb7/",
     "ratio": 3.7,
     "niche": "broad",
-    "at": "2026-12-16"
+    "at": "2026-12-16",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 0 < 45 (account vanessalau.co -20; fitness-food -18; nothing on topic -10; 3.7x +3)"
   },
   {
    "id": "idea-148",
@@ -3164,11 +3328,13 @@
     "url": "https://www.instagram.com/reel/DhOCqHOTSXh/",
     "ratio": 3.7,
     "niche": "broad",
-    "at": "2026-12-21"
+    "at": "2026-12-21",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 0 < 45 (account ambermarieandco -25; fitness-food -18; nothing on topic -10; 3.7x +3)"
   },
   {
    "id": "idea-149",
@@ -3185,11 +3351,13 @@
     "url": "https://www.instagram.com/reel/DhIs6prClEE/",
     "ratio": 3.6,
     "niche": "broad",
-    "at": "2026-12-19"
+    "at": "2026-12-19",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 0 < 45 (account grantcardone -25; celebrity-entertainment -22; nothing on topic -10; 3.6x +3)"
   },
   {
    "id": "idea-150",
@@ -3206,11 +3374,13 @@
     "url": "https://www.instagram.com/reel/Dguf2UBRqUA/",
     "ratio": 3.6,
     "niche": "broad",
-    "at": "2026-12-09"
+    "at": "2026-12-09",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 0 < 45 (account grantcardone -25; motivation -22; nothing on topic -10; 3.6x +3)"
   },
   {
    "id": "idea-151",
@@ -3227,7 +3397,8 @@
     "url": "https://www.instagram.com/reel/Dg2vVcUxdRV/",
     "ratio": 3.6,
     "niche": "broad",
-    "at": "2026-12-12"
+    "at": "2026-12-12",
+    "relevance": 63
    },
    "status": "breakout",
    "specs": [],
@@ -3248,11 +3419,13 @@
     "url": "https://www.instagram.com/reel/DhFz7p6gbtl/",
     "ratio": 3.3,
     "niche": "broad",
-    "at": "2026-12-18"
+    "at": "2026-12-18",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 0 < 45 (account businessinsider -15; science-trivia -15; nothing on topic -10; 3.3x +3)"
   },
   {
    "id": "idea-153",
@@ -3269,11 +3442,13 @@
     "url": "https://www.instagram.com/reel/DhNwXHloTIO/",
     "ratio": 3.1,
     "niche": "broad",
-    "at": "2026-12-21"
+    "at": "2026-12-21",
+    "relevance": 7
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "series: a repeat of idea-272 from @danmartell"
   },
   {
    "id": "idea-154",
@@ -3290,11 +3465,13 @@
     "url": "https://www.instagram.com/reel/DhDZxBWT8xH/",
     "ratio": 3.0,
     "niche": "broad",
-    "at": "2026-12-17"
+    "at": "2026-12-17",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropReason": "relevance 0 < 45 (account sahilbloom -15; motivation -22; relationships -22; not English (English stopwords 0/4); nothing on topic -10; 3x +3)"
   },
   {
    "id": "idea-155",
@@ -3311,21 +3488,27 @@
     "url": "https://www.instagram.com/reel/DgduASMBWsf/",
     "ratio": 287.6,
     "niche": "broad",
-    "at": "2026-12-02"
+    "at": "2026-12-02",
+    "relevance": 21
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "relevance 21 < 45 (account colinandsamir -8; hospitality +22; celebrity-entertainment -22; fitness-food -18; 287.6x +12)"
   },
   {
    "id": "idea-156",
-   "title": "In the spirit of Spotify Wrapped, we did a little number crunching of our own.",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "100.2x @cloudbeds's usual reach",
+   "title": "Your website, Wrapped",
+   "funnel": "top",
+   "pillar": "judge",
+   "format": "list-carousel",
+   "bigQuestion": "If your website had a Spotify-Wrapped style year review, what would it say?",
+   "hooks": [
+    "Your website, Wrapped.",
+    "Your website's year in review.",
+    "2026, as told by your website."
+   ],
+   "why": "Breakout shape: borrow a familiar year-end format (104x for Cloudbeds). Time it for late Dec / early Jan. (100.2x @cloudbeds)",
    "source": {
     "kind": "breakout",
     "account": "cloudbeds",
@@ -3334,19 +3517,23 @@
     "niche": "broad",
     "at": "2026-12-08"
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
    "added": "2026-12-23"
   },
   {
    "id": "idea-157",
-   "title": "Why Having Others In Your Niche Is Actually Good",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "76.8x @colinandsamir's usual reach",
+   "title": "Why the café next door having a great website helps you",
+   "funnel": "top",
+   "pillar": "myths",
+   "format": "story-video",
+   "bigQuestion": "Is a competitor's good website bad news, or a free lesson?",
+   "hooks": [
+    "Your competitor's website is good news.",
+    "The café next door just got a new website.",
+    "Steal this from your competitor's website."
+   ],
+   "why": "Breakout shape: counter-intuitive take on competition. (76.8x @colinandsamir)",
    "source": {
     "kind": "breakout",
     "account": "colinandsamir",
@@ -3355,7 +3542,7 @@
     "niche": "broad",
     "at": "2026-12-07"
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
    "added": "2026-12-23"
   },
@@ -3374,11 +3561,13 @@
     "url": "https://www.instagram.com/reel/DgikjjxCBI9/",
     "ratio": 42.3,
     "niche": "broad",
-    "at": "2026-12-04"
+    "at": "2026-12-04",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "relevance 0 < 45 (account ryanserhant -20; celebrity-entertainment -22; nothing on topic -10; 42.3x +10)"
   },
   {
    "id": "idea-159",
@@ -3395,11 +3584,13 @@
     "url": "https://www.instagram.com/reel/Dg0PcmEh2XL/",
     "ratio": 40.9,
     "niche": "broad",
-    "at": "2026-12-11"
+    "at": "2026-12-11",
+    "relevance": 27
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "relevance 27 < 45 (account colinandsamir -8; nothing on topic -10; 40.9x +10)"
   },
   {
    "id": "idea-160",
@@ -3416,11 +3607,13 @@
     "url": "https://www.instagram.com/reel/DhNpHjdy2ns/",
     "ratio": 40.4,
     "niche": "broad",
-    "at": "2026-12-21"
+    "at": "2026-12-21",
+    "relevance": 5
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "relevance 5 < 45 (account colinandsamir -8; celebrity-entertainment -22; nothing on topic -10; 40.4x +10)"
   },
   {
    "id": "idea-161",
@@ -3437,11 +3630,13 @@
     "url": "https://www.instagram.com/reel/DhNpHkASWba/",
     "ratio": 40.2,
     "niche": "broad",
-    "at": "2026-12-21"
+    "at": "2026-12-21",
+    "relevance": 5
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "relevance 5 < 45 (account colinandsamir -8; celebrity-entertainment -22; nothing on topic -10; 40.2x +10)"
   },
   {
    "id": "idea-162",
@@ -3458,7 +3653,8 @@
     "url": "https://www.instagram.com/reel/Dgps-BUKmHI/",
     "ratio": 29.3,
     "niche": "broad",
-    "at": "2026-12-07"
+    "at": "2026-12-07",
+    "relevance": 78
    },
    "status": "breakout",
    "specs": [],
@@ -3479,11 +3675,13 @@
     "url": "https://www.instagram.com/reel/Dgxpu9PBDhY/",
     "ratio": 27.4,
     "niche": "broad",
-    "at": "2026-12-10"
+    "at": "2026-12-10",
+    "relevance": 4
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "relevance 4 < 45 (account colinandsamir -8; celebrity-entertainment -22; nothing on topic -10; 27.4x +9)"
   },
   {
    "id": "idea-164",
@@ -3500,11 +3698,13 @@
     "url": "https://www.instagram.com/reel/DgdIXUxBBFo/",
     "ratio": 17.8,
     "niche": "broad",
-    "at": "2026-12-02"
+    "at": "2026-12-02",
+    "relevance": 25
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "relevance 25 < 45 (account colinandsamir -8; nothing on topic -10; 17.8x +8)"
   },
   {
    "id": "idea-165",
@@ -3521,11 +3721,13 @@
     "url": "https://www.instagram.com/reel/DgiR13lRjZt/",
     "ratio": 11.1,
     "niche": "broad",
-    "at": "2026-12-04"
+    "at": "2026-12-04",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "relevance 0 < 45 (account ryanserhant -20; celebrity-entertainment -22; nothing on topic -10; 11.1x +6)"
   },
   {
    "id": "idea-166",
@@ -3542,11 +3744,13 @@
     "url": "https://www.instagram.com/reel/Dguvlu3y3Qb/",
     "ratio": 10.7,
     "niche": "broad",
-    "at": "2026-12-09"
+    "at": "2026-12-09",
+    "relevance": 1
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "relevance 1 < 45 (account colinandsamir -8; celebrity-entertainment -22; nothing on topic -10; 10.7x +6)"
   },
   {
    "id": "idea-167",
@@ -3565,7 +3769,7 @@
     "niche": "broad",
     "at": "2026-12-14"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-23"
   },
@@ -3584,11 +3788,13 @@
     "url": "https://www.instagram.com/reel/DgYR93XiiJf/",
     "ratio": 5.2,
     "niche": "broad",
-    "at": "2026-11-30"
+    "at": "2026-11-30",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "relevance 0 < 45 (account ryanserhant -20; celebrity-entertainment -22; nothing on topic -10; 5.2x +4)"
   },
   {
    "id": "idea-169",
@@ -3605,11 +3811,13 @@
     "url": "https://www.instagram.com/reel/DgdoeUgCaiX/",
     "ratio": 4.8,
     "niche": "broad",
-    "at": "2026-12-02"
+    "at": "2026-12-02",
+    "relevance": 9
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "relevance 9 < 45 (account ryanserhant -20; nothing on topic -10; 4.8x +4)"
   },
   {
    "id": "idea-170",
@@ -3626,11 +3834,13 @@
     "url": "https://www.instagram.com/reel/DgssEKjhCfb/",
     "ratio": 4.8,
     "niche": "broad",
-    "at": "2026-12-08"
+    "at": "2026-12-08",
+    "relevance": 19
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "relevance 19 < 45 (account colinandsamir -8; format-list +10; celebrity-entertainment -22; 4.8x +4)"
   },
   {
    "id": "idea-171",
@@ -3647,11 +3857,13 @@
     "url": "https://www.instagram.com/reel/DhDmITGiauy/",
     "ratio": 4.6,
     "niche": "broad",
-    "at": "2026-12-17"
+    "at": "2026-12-17",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "relevance 0 < 45 (account ryanserhant -20; celebrity-entertainment -22; nothing on topic -10; 4.6x +4)"
   },
   {
    "id": "idea-172",
@@ -3670,7 +3882,7 @@
     "niche": "broad",
     "at": "2026-12-18"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-23"
   },
@@ -3689,11 +3901,13 @@
     "url": "https://www.instagram.com/reel/DgxkvthxoZI/",
     "ratio": 3.7,
     "niche": "broad",
-    "at": "2026-12-10"
+    "at": "2026-12-10",
+    "relevance": 8
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "relevance 8 < 45 (account ryanserhant -20; nothing on topic -10; 3.7x +3)"
   },
   {
    "id": "idea-174",
@@ -3710,11 +3924,13 @@
     "url": "https://www.instagram.com/reel/DgpmE1FywbP/",
     "ratio": 3.4,
     "niche": "broad",
-    "at": "2026-12-07"
+    "at": "2026-12-07",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "relevance 0 < 45 (account colinandsamir -8; celebrity-entertainment -22; nothing on topic -10; 3.4x +3)"
   },
   {
    "id": "idea-175",
@@ -3733,7 +3949,7 @@
     "niche": "broad",
     "at": "2026-12-22"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-23"
   },
@@ -3754,7 +3970,7 @@
     "niche": "broad",
     "at": "2026-12-10"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-23"
   },
@@ -3775,7 +3991,7 @@
     "niche": "broad",
     "at": "2026-12-08"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-23"
   },
@@ -3796,7 +4012,7 @@
     "niche": "broad",
     "at": "2026-12-05"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-23"
   },
@@ -3815,11 +4031,13 @@
     "url": "https://www.instagram.com/reel/DgsvWI1B0Ag/",
     "ratio": 7.8,
     "niche": "broad",
-    "at": "2026-12-08"
+    "at": "2026-12-08",
+    "relevance": 15
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "relevance 15 < 45 (science-trivia -15; nothing on topic -10; 7.8x +5)"
   },
   {
    "id": "idea-180",
@@ -3836,11 +4054,13 @@
     "url": "https://www.instagram.com/reel/DhQCvdXsYjc/",
     "ratio": 6.8,
     "niche": "web",
-    "at": "2026-12-22"
+    "at": "2026-12-22",
+    "relevance": 19
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "relevance 19 < 45 (account uxui_shrut +6; motivation -22; nothing on topic -10; 6.8x +5)"
   },
   {
    "id": "idea-181",
@@ -3857,11 +4077,13 @@
     "url": "https://www.instagram.com/reel/DhNwD3MRmpF/",
     "ratio": 6.4,
     "niche": "broad",
-    "at": "2026-12-19"
+    "at": "2026-12-19",
+    "relevance": 15
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "relevance 15 < 45 (science-trivia -15; nothing on topic -10; 6.4x +5)"
   },
   {
    "id": "idea-182",
@@ -3880,7 +4102,7 @@
     "niche": "broad",
     "at": "2026-12-20"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-23"
   },
@@ -3901,7 +4123,7 @@
     "niche": "web",
     "at": "2026-12-22"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-23"
   },
@@ -3922,7 +4144,7 @@
     "niche": "broad",
     "at": "2026-12-16"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-23"
   },
@@ -3943,7 +4165,7 @@
     "niche": "broad",
     "at": "2026-12-01"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-23"
   },
@@ -3964,7 +4186,7 @@
     "niche": "broad",
     "at": "2026-12-19"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-23"
   },
@@ -3985,7 +4207,7 @@
     "niche": "web",
     "at": "2026-12-01"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-23"
   },
@@ -4004,11 +4226,13 @@
     "url": "https://www.instagram.com/reel/DhQjGc0OYrE/",
     "ratio": 29.3,
     "niche": "broad",
-    "at": "2026-12-22"
+    "at": "2026-12-22",
+    "relevance": 9
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "relevance 9 < 45 (account garyvee -25; nothing on topic -10; 29.3x +9)"
   },
   {
    "id": "idea-189",
@@ -4025,11 +4249,13 @@
     "url": "https://www.instagram.com/reel/DhSyNa0g1dx/",
     "ratio": 28.8,
     "niche": "broad",
-    "at": "2026-12-23"
+    "at": "2026-12-23",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "series: a repeat of idea-210 from @garyvee"
   },
   {
    "id": "idea-190",
@@ -4046,11 +4272,13 @@
     "url": "https://www.instagram.com/reel/DhQJx3qSjSB/",
     "ratio": 27.8,
     "niche": "broad",
-    "at": "2026-12-22"
+    "at": "2026-12-22",
+    "relevance": 9
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "relevance 9 < 45 (account marieforleo -25; nothing on topic -10; 27.8x +9)"
   },
   {
    "id": "idea-191",
@@ -4067,11 +4295,13 @@
     "url": "https://www.instagram.com/reel/DhRpvLyub_X/",
     "ratio": 24.0,
     "niche": "broad",
-    "at": "2026-12-23"
+    "at": "2026-12-23",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "relevance 0 < 45 (account leilahormozi -20; personal-finance -18; nothing on topic -10; 24x +8)"
   },
   {
    "id": "idea-192",
@@ -4088,11 +4318,13 @@
     "url": "https://www.instagram.com/reel/DhS5qOwBX1f/",
     "ratio": 9.8,
     "niche": "broad",
-    "at": "2026-12-23"
+    "at": "2026-12-23",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "series: a repeat of idea-210 from @garyvee"
   },
   {
    "id": "idea-193",
@@ -4109,11 +4341,13 @@
     "url": "https://www.instagram.com/reel/DhOSMA0St8y/",
     "ratio": 6.5,
     "niche": "broad",
-    "at": "2026-12-21"
+    "at": "2026-12-21",
+    "relevance": 5
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "relevance 5 < 45 (account marieforleo -25; nothing on topic -10; 6.5x +5)"
   },
   {
    "id": "idea-194",
@@ -4130,11 +4364,13 @@
     "url": "https://www.instagram.com/reel/DhQVGKwhxT-/",
     "ratio": 5.7,
     "niche": "broad",
-    "at": "2026-12-22"
+    "at": "2026-12-22",
+    "relevance": 9
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "series: a repeat of idea-272 from @danmartell"
   },
   {
    "id": "idea-195",
@@ -4151,11 +4387,13 @@
     "url": "https://www.instagram.com/reel/DhTAhq8hNxi/",
     "ratio": 5.1,
     "niche": "broad",
-    "at": "2026-12-23"
+    "at": "2026-12-23",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "series: a repeat of idea-210 from @garyvee"
   },
   {
    "id": "idea-196",
@@ -4172,11 +4410,13 @@
     "url": "https://www.instagram.com/reel/DhPro3ahok2/",
     "ratio": 5.1,
     "niche": "broad",
-    "at": "2026-12-22"
+    "at": "2026-12-22",
+    "relevance": 19
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "relevance 19 < 45 (account sabrisuby -10; nothing on topic -10; 5.1x +4)"
   },
   {
    "id": "idea-197",
@@ -4193,7 +4433,8 @@
     "url": "https://www.instagram.com/reel/DhQitakhNtQ/",
     "ratio": 4.7,
     "niche": "broad",
-    "at": "2026-12-22"
+    "at": "2026-12-22",
+    "relevance": 100
    },
    "status": "breakout",
    "specs": [],
@@ -4214,11 +4455,13 @@
     "url": "https://www.instagram.com/reel/DhQ-AqYS2q4/",
     "ratio": 4.5,
     "niche": "broad",
-    "at": "2026-12-22"
+    "at": "2026-12-22",
+    "relevance": 11
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "relevance 11 < 45 (account danmartell -20; format-list +10; personal-finance -18; 4.5x +4)"
   },
   {
    "id": "idea-199",
@@ -4235,11 +4478,13 @@
     "url": "https://www.instagram.com/reel/DhL4NCTBXC3/",
     "ratio": 4.4,
     "niche": "broad",
-    "at": "2026-12-20"
+    "at": "2026-12-20",
+    "relevance": 9
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "relevance 9 < 45 (account danmartell -20; nothing on topic -10; 4.4x +4)"
   },
   {
    "id": "idea-200",
@@ -4256,11 +4501,13 @@
     "url": "https://www.instagram.com/reel/DhIma91sSgI/",
     "ratio": 4.3,
     "niche": "broad",
-    "at": "2026-12-19"
+    "at": "2026-12-19",
+    "relevance": 19
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "relevance 19 < 45 (account forbes -10; nothing on topic -10; 4.3x +4)"
   },
   {
    "id": "idea-201",
@@ -4277,11 +4524,13 @@
     "url": "https://www.instagram.com/reel/DhQrx0cNIz2/",
     "ratio": 4.0,
     "niche": "broad",
-    "at": "2026-12-22"
+    "at": "2026-12-22",
+    "relevance": 32
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "relevance 32 < 45 (account brodyautomates +4; ai-tool +14; comment bait -25; 4x +4)"
   },
   {
    "id": "idea-202",
@@ -4298,7 +4547,8 @@
     "url": "https://www.instagram.com/reel/DhQxJwTOv8Z/",
     "ratio": 3.8,
     "niche": "broad",
-    "at": "2026-12-22"
+    "at": "2026-12-22",
+    "relevance": 90
    },
    "status": "breakout",
    "specs": [],
@@ -4319,11 +4569,13 @@
     "url": "https://www.instagram.com/reel/DhNcV6VOLGu/",
     "ratio": 3.3,
     "niche": "broad",
-    "at": "2026-12-21"
+    "at": "2026-12-21",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropReason": "relevance 0 < 45 (account garyvee -25; motivation -22; nothing on topic -10; 3.3x +3)"
   },
   {
    "id": "idea-204",
@@ -4340,7 +4592,8 @@
     "url": "https://www.instagram.com/reel/DhST_h0lIdx/",
     "ratio": 6.5,
     "niche": "web",
-    "at": "2026-12-23"
+    "at": "2026-12-23",
+    "relevance": 81
    },
    "status": "breakout",
    "specs": [],
@@ -4363,7 +4616,7 @@
     "niche": "broad",
     "at": "2026-12-19"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-24"
   },
@@ -4382,11 +4635,13 @@
     "url": "https://www.instagram.com/reel/DhPydItzZfR/",
     "ratio": 3.3,
     "niche": "web",
-    "at": "2026-12-22"
+    "at": "2026-12-22",
+    "relevance": 39
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "dropReason": "relevance 39 < 45 (account canva +2; ai-tool +14; travel-lifestyle -20; 3.3x +3)"
   },
   {
    "id": "idea-207",
@@ -4403,11 +4658,13 @@
     "url": "https://www.instagram.com/reel/DhQW1LwOOkq/",
     "ratio": 3.2,
     "niche": "web",
-    "at": "2026-12-22"
+    "at": "2026-12-22",
+    "relevance": 15
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "dropReason": "relevance 15 < 45 (fitness-food -18; nothing on topic -10; 3.2x +3)"
   },
   {
    "id": "idea-208",
@@ -4424,7 +4681,8 @@
     "url": "https://www.instagram.com/reel/DhSxAI9oHzu/",
     "ratio": 3.1,
     "niche": "web",
-    "at": "2026-12-23"
+    "at": "2026-12-23",
+    "relevance": 62
    },
    "status": "breakout",
    "specs": [],
@@ -4445,11 +4703,13 @@
     "url": "https://www.instagram.com/reel/DhUCMl8vPEZ/",
     "ratio": 39.5,
     "niche": "broad",
-    "at": "2026-12-24"
+    "at": "2026-12-24",
+    "relevance": 40
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "dropReason": "relevance 40 < 45 (account leilahormozi -20; small-business +15; 39.5x +10)"
   },
   {
    "id": "idea-210",
@@ -4466,21 +4726,27 @@
     "url": "https://www.instagram.com/reel/DhTOQj_BkCN/",
     "ratio": 31.7,
     "niche": "broad",
-    "at": "2026-12-23"
+    "at": "2026-12-23",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "dropReason": "relevance 0 < 45 (account garyvee -25; celebrity-entertainment -22; nothing on topic -10; 31.7x +9)"
   },
   {
    "id": "idea-211",
-   "title": "Welcome to Episode 4 of Slide & Reply, the show where you slide into my DMs and I actually reply 📲",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "29.0x @garyvee's usual reach",
+   "title": "Slide into our DMs: we rate your website live",
+   "funnel": "top",
+   "pillar": "judge",
+   "format": "story-video",
+   "bigQuestion": "What happens when owners send us their website and we answer on camera?",
+   "hooks": [
+    "You sent us your websites. We answered.",
+    "Slide into our DMs: website edition.",
+    "DM us your website. Here's what we said."
+   ],
+   "why": "Breakout shape: recurring DM-reply show; builds comments and a series. Needs real submissions (comment ask without a keyword). (29.0x @garyvee)",
    "source": {
     "kind": "breakout",
     "account": "garyvee",
@@ -4489,7 +4755,7 @@
     "niche": "broad",
     "at": "2026-12-23"
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
    "added": "2026-12-24"
   },
@@ -4508,11 +4774,13 @@
     "url": "https://www.instagram.com/reel/DhTb_f7B_tO/",
     "ratio": 26.9,
     "niche": "broad",
-    "at": "2026-12-23"
+    "at": "2026-12-23",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "dropReason": "series: a repeat of idea-210 from @garyvee"
   },
   {
    "id": "idea-213",
@@ -4529,21 +4797,27 @@
     "url": "https://www.instagram.com/reel/DhT3dP5BRRy/",
     "ratio": 26.1,
     "niche": "broad",
-    "at": "2026-12-24"
+    "at": "2026-12-24",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "dropReason": "series: a repeat of idea-210 from @garyvee"
   },
   {
    "id": "idea-214",
-   "title": "$20 or a Mystery Box? (he sent us a video later)",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "21.8x @danmartell's usual reach",
+   "title": "This website or a mystery makeover?",
+   "funnel": "top",
+   "pillar": "judge",
+   "format": "race-video",
+   "bigQuestion": "Would an owner keep their current homepage or gamble on a mystery redesign?",
+   "hooks": [
+    "Keep your website, or take the mystery makeover?",
+    "Your website, or what's behind the box?",
+    "Would you swap your website for a mystery one?"
+   ],
+   "why": "Breakout shape: two-option game ($20 or mystery box), suspense and reveal. (21.8x @danmartell)",
    "source": {
     "kind": "breakout",
     "account": "danmartell",
@@ -4552,7 +4826,7 @@
     "niche": "broad",
     "at": "2026-12-23"
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
    "added": "2026-12-24"
   },
@@ -4571,11 +4845,13 @@
     "url": "https://www.instagram.com/reel/DhTOKiaBRLt/",
     "ratio": 19.3,
     "niche": "broad",
-    "at": "2026-12-23"
+    "at": "2026-12-23",
+    "relevance": 33
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "dropReason": "relevance 33 < 45 (account danmartell -20; format-test-yourself +10; 19.3x +8)"
   },
   {
    "id": "idea-216",
@@ -4592,11 +4868,13 @@
     "url": "https://www.instagram.com/reel/DhTwhQIMXQ-/",
     "ratio": 14.9,
     "niche": "broad",
-    "at": "2026-12-23"
+    "at": "2026-12-23",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "dropReason": "relevance 0 < 45 (account garyvee -25; motivation -22; nothing on topic -10; 14.9x +7)"
   },
   {
    "id": "idea-217",
@@ -4613,11 +4891,13 @@
     "url": "https://www.instagram.com/reel/DhTk8AYtn2t/",
     "ratio": 14.5,
     "niche": "broad",
-    "at": "2026-12-23"
+    "at": "2026-12-23",
+    "relevance": 33
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "dropReason": "relevance 33 < 45 (account brodyautomates +4; format-demo +12; comment bait -25; 14.5x +7)"
   },
   {
    "id": "idea-218",
@@ -4634,7 +4914,8 @@
     "url": "https://www.instagram.com/reel/DhQo6mit-XM/",
     "ratio": 7.8,
     "niche": "broad",
-    "at": "2026-12-22"
+    "at": "2026-12-22",
+    "relevance": 82
    },
    "status": "breakout",
    "specs": [],
@@ -4655,7 +4936,8 @@
     "url": "https://www.instagram.com/reel/DhRINoltm1x/",
     "ratio": 7.3,
     "niche": "broad",
-    "at": "2026-12-22"
+    "at": "2026-12-22",
+    "relevance": 70
    },
    "status": "breakout",
    "specs": [],
@@ -4676,7 +4958,8 @@
     "url": "https://www.instagram.com/reel/DhRqnZ4Nyap/",
     "ratio": 7.2,
     "niche": "broad",
-    "at": "2026-12-23"
+    "at": "2026-12-23",
+    "relevance": 58
    },
    "status": "breakout",
    "specs": [],
@@ -4697,7 +4980,8 @@
     "url": "https://www.instagram.com/reel/DhTWBwZO2NH/",
     "ratio": 6.8,
     "niche": "broad",
-    "at": "2026-12-23"
+    "at": "2026-12-23",
+    "relevance": 63
    },
    "status": "breakout",
    "specs": [],
@@ -4718,11 +5002,13 @@
     "url": "https://www.instagram.com/reel/DhTb_CfKZlv/",
     "ratio": 6.7,
     "niche": "web",
-    "at": "2026-12-23"
+    "at": "2026-12-23",
+    "relevance": 17
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "dropReason": "relevance 17 < 45 (fitness-food -18; nothing on topic -10; 6.7x +5)"
   },
   {
    "id": "idea-223",
@@ -4739,11 +5025,13 @@
     "url": "https://www.instagram.com/reel/DhVe5ceyVCS/",
     "ratio": 6.6,
     "niche": "broad",
-    "at": "2026-12-24"
+    "at": "2026-12-24",
+    "relevance": 9
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "dropReason": "series: a repeat of idea-272 from @danmartell"
   },
   {
    "id": "idea-224",
@@ -4760,11 +5048,13 @@
     "url": "https://www.instagram.com/reel/DhTPCFYhnJC/",
     "ratio": 6.3,
     "niche": "broad",
-    "at": "2026-12-23"
+    "at": "2026-12-23",
+    "relevance": 30
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "dropReason": "relevance 30 < 45 (nothing on topic -10; 6.3x +5)"
   },
   {
    "id": "idea-225",
@@ -4781,11 +5071,13 @@
     "url": "https://www.instagram.com/reel/DhS5w41BWNV/",
     "ratio": 6.0,
     "niche": "broad",
-    "at": "2026-12-23"
+    "at": "2026-12-23",
+    "relevance": 9
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "dropReason": "series: a repeat of idea-272 from @danmartell"
   },
   {
    "id": "idea-226",
@@ -4802,7 +5094,8 @@
     "url": "https://www.instagram.com/reel/DhOlulzt20F/",
     "ratio": 5.4,
     "niche": "broad",
-    "at": "2026-12-21"
+    "at": "2026-12-21",
+    "relevance": 57
    },
    "status": "breakout",
    "specs": [],
@@ -4823,7 +5116,8 @@
     "url": "https://www.instagram.com/reel/DhRgWDytPAK/",
     "ratio": 5.2,
     "niche": "broad",
-    "at": "2026-12-23"
+    "at": "2026-12-23",
+    "relevance": 57
    },
    "status": "breakout",
    "specs": [],
@@ -4844,7 +5138,8 @@
     "url": "https://www.instagram.com/reel/DhQyCwito1Z/",
     "ratio": 4.9,
     "niche": "broad",
-    "at": "2026-12-22"
+    "at": "2026-12-22",
+    "relevance": 72
    },
    "status": "breakout",
    "specs": [],
@@ -4865,7 +5160,8 @@
     "url": "https://www.instagram.com/reel/DhQuo66tgpx/",
     "ratio": 4.6,
     "niche": "broad",
-    "at": "2026-12-22"
+    "at": "2026-12-22",
+    "relevance": 57
    },
    "status": "breakout",
    "specs": [],
@@ -4886,7 +5182,8 @@
     "url": "https://www.instagram.com/reel/DhQmABZN3ob/",
     "ratio": 4.4,
     "niche": "broad",
-    "at": "2026-12-22"
+    "at": "2026-12-22",
+    "relevance": 57
    },
    "status": "breakout",
    "specs": [],
@@ -4907,7 +5204,8 @@
     "url": "https://www.instagram.com/reel/DhOj_hJNaA3/",
     "ratio": 4.2,
     "niche": "broad",
-    "at": "2026-12-21"
+    "at": "2026-12-21",
+    "relevance": 57
    },
    "status": "breakout",
    "specs": [],
@@ -4928,11 +5226,13 @@
     "url": "https://www.instagram.com/reel/DhTVENZJjiG/",
     "ratio": 4.1,
     "niche": "broad",
-    "at": "2026-12-23"
+    "at": "2026-12-23",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "dropReason": "relevance 0 < 45 (account garyvee -25; motivation -22; nothing on topic -10; 4.1x +4)"
   },
   {
    "id": "idea-233",
@@ -4949,11 +5249,13 @@
     "url": "https://www.instagram.com/reel/DhT-ZvdBeqE/",
     "ratio": 3.6,
     "niche": "broad",
-    "at": "2026-12-24"
+    "at": "2026-12-24",
+    "relevance": 8
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "dropReason": "relevance 8 < 45 (account danmartell -20; nothing on topic -10; 3.6x +3)"
   },
   {
    "id": "idea-234",
@@ -4970,11 +5272,13 @@
     "url": "https://www.instagram.com/reel/DhTOLGltQKk/",
     "ratio": 3.5,
     "niche": "broad",
-    "at": "2026-12-23"
+    "at": "2026-12-23",
+    "relevance": 18
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "dropReason": "relevance 18 < 45 (account forbes -10; nothing on topic -10; 3.5x +3)"
   },
   {
    "id": "idea-235",
@@ -4991,11 +5295,13 @@
     "url": "https://www.instagram.com/reel/Dg0Fz4vuEIS/",
     "ratio": 3.4,
     "niche": "broad",
-    "at": "2026-12-11"
+    "at": "2026-12-11",
+    "relevance": 34
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "dropReason": "relevance 34 < 45 (account semrush +6; nothing on topic -10; 3.4x +3)"
   },
   {
    "id": "idea-236",
@@ -5012,11 +5318,13 @@
     "url": "https://www.instagram.com/reel/DhE7n75N-sM/",
     "ratio": 3.2,
     "niche": "broad",
-    "at": "2026-12-18"
+    "at": "2026-12-18",
+    "relevance": 3
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "dropReason": "relevance 3 < 45 (account sabrisuby -10; no caption; 3.2x +3)"
   },
   {
    "id": "idea-237",
@@ -5033,11 +5341,13 @@
     "url": "https://www.instagram.com/reel/DhI0MSrgcck/",
     "ratio": 3.0,
     "niche": "broad",
-    "at": "2026-12-19"
+    "at": "2026-12-19",
+    "relevance": 37
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "dropReason": "relevance 37 < 45 (account businessinsider -15; ai-tool +14; 3x +3)"
   },
   {
    "id": "idea-238",
@@ -5056,7 +5366,7 @@
     "niche": "broad",
     "at": "2026-11-28"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-24"
   },
@@ -5077,7 +5387,7 @@
     "niche": "broad",
     "at": "2026-12-18"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-24"
   },
@@ -5098,7 +5408,7 @@
     "niche": "web",
     "at": "2026-12-24"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-25"
   },
@@ -5117,11 +5427,13 @@
     "url": "https://www.instagram.com/reel/DhVaYG_sYYf/",
     "ratio": 5.0,
     "niche": "web",
-    "at": "2026-12-24"
+    "at": "2026-12-24",
+    "relevance": 32
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-25"
+   "added": "2026-12-25",
+   "dropReason": "relevance 32 < 45 (account readymag +4; ai-tool +14; motivation -22; festive-only -8; 5x +4)"
   },
   {
    "id": "idea-242",
@@ -5140,7 +5452,7 @@
     "niche": "broad",
     "at": "2026-12-20"
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
    "added": "2026-12-25"
   },
@@ -5159,11 +5471,13 @@
     "url": "https://www.instagram.com/reel/DhFfYR2AwYY/",
     "ratio": 3.2,
     "niche": "web",
-    "at": "2026-12-18"
+    "at": "2026-12-18",
+    "relevance": 39
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-25"
+   "added": "2026-12-25",
+   "dropReason": "relevance 39 < 45 (account canva +2; ai-tool +14; travel-lifestyle -20; 3.2x +3)"
   },
   {
    "id": "idea-244",
@@ -5180,11 +5494,13 @@
     "url": "https://www.instagram.com/reel/DhYO92JOe_b/",
     "ratio": 6.5,
     "niche": "broad",
-    "at": "2026-12-25"
+    "at": "2026-12-25",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-25"
+   "added": "2026-12-25",
+   "dropReason": "relevance 0 < 45 (account leilahormozi -20; relationships -22; nothing on topic -10; 6.5x +5)"
   },
   {
    "id": "idea-245",
@@ -5201,11 +5517,13 @@
     "url": "https://www.instagram.com/reel/DhXZ-djhFlP/",
     "ratio": 6.1,
     "niche": "broad",
-    "at": "2026-12-25"
+    "at": "2026-12-25",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-25"
+   "added": "2026-12-25",
+   "dropReason": "relevance 0 < 45 (account sabrisuby -10; personal-finance -18; nothing on topic -10; too short to borrow; 6.1x +5)"
   },
   {
    "id": "idea-246",
@@ -5222,11 +5540,13 @@
     "url": "https://www.instagram.com/reel/DhVsAelFauo/",
     "ratio": 5.4,
     "niche": "broad",
-    "at": "2026-12-24"
+    "at": "2026-12-24",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-25"
+   "added": "2026-12-25",
+   "dropReason": "relevance 0 < 45 (account businessinsider -15; science-trivia -15; nothing on topic -10; 5.4x +4)"
   },
   {
    "id": "idea-247",
@@ -5243,7 +5563,8 @@
     "url": "https://www.instagram.com/reel/DhV56YBOUJb/",
     "ratio": 4.7,
     "niche": "broad",
-    "at": "2026-12-24"
+    "at": "2026-12-24",
+    "relevance": 62
    },
    "status": "breakout",
    "specs": [],
@@ -5264,11 +5585,13 @@
     "url": "https://www.instagram.com/reel/DhWHm_Ihc7i/",
     "ratio": 4.6,
     "niche": "broad",
-    "at": "2026-12-24"
+    "at": "2026-12-24",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-25"
+   "added": "2026-12-25",
+   "dropReason": "relevance 0 < 45 (account danmartell -20; format-demo +12; motivation -22; relationships -22; 4.6x +4)"
   },
   {
    "id": "idea-249",
@@ -5285,11 +5608,13 @@
     "url": "https://www.instagram.com/reel/DhT-PiFJH3u/",
     "ratio": 4.2,
     "niche": "broad",
-    "at": "2026-12-24"
+    "at": "2026-12-24",
+    "relevance": 4
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-25"
+   "added": "2026-12-25",
+   "dropReason": "relevance 4 < 45 (account garyvee -25; nothing on topic -10; 4.2x +4)"
   },
   {
    "id": "idea-250",
@@ -5306,11 +5631,13 @@
     "url": "https://www.instagram.com/reel/DhYDejHipfv/",
     "ratio": 3.6,
     "niche": "broad",
-    "at": "2026-12-25"
+    "at": "2026-12-25",
+    "relevance": 7
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-25"
+   "added": "2026-12-25",
+   "dropReason": "series: a repeat of idea-272 from @danmartell"
   },
   {
    "id": "idea-251",
@@ -5327,11 +5654,13 @@
     "url": "https://www.instagram.com/reel/Dg70Di3RKjm/",
     "ratio": 3.6,
     "niche": "broad",
-    "at": "2026-12-14"
+    "at": "2026-12-14",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-25"
+   "added": "2026-12-25",
+   "dropReason": "relevance 0 < 45 (account grantcardone -25; motivation -22; nothing on topic -10; 3.6x +3)"
   },
   {
    "id": "idea-252",
@@ -5348,11 +5677,13 @@
     "url": "https://www.instagram.com/reel/DhWHl8uTXWI/",
     "ratio": 3.5,
     "niche": "broad",
-    "at": "2026-12-24"
+    "at": "2026-12-24",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-25"
+   "added": "2026-12-25",
+   "dropReason": "relevance 0 < 45 (account garyvee -25; motivation -22; nothing on topic -10; 3.5x +3)"
   },
   {
    "id": "idea-253",
@@ -5369,11 +5700,13 @@
     "url": "https://www.instagram.com/reel/DhWOh6Rhs2L/",
     "ratio": 3.3,
     "niche": "broad",
-    "at": "2026-12-24"
+    "at": "2026-12-24",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-25"
+   "added": "2026-12-25",
+   "dropReason": "relevance 0 < 45 (account danmartell -20; personal-finance -18; nothing on topic -10; 3.3x +3)"
   },
   {
    "id": "idea-254",
@@ -5390,11 +5723,13 @@
     "url": "https://www.instagram.com/reel/DhV8oKDBMyK/",
     "ratio": 3.2,
     "niche": "broad",
-    "at": "2026-12-24"
+    "at": "2026-12-24",
+    "relevance": 15
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-25"
+   "added": "2026-12-25",
+   "dropReason": "relevance 15 < 45 (account codiesanchez -5; festive-only -8; nothing on topic -10; 3.2x +3)"
   },
   {
    "id": "idea-255",
@@ -5411,11 +5746,13 @@
     "url": "https://www.instagram.com/reel/Dgvb8KwSucB/",
     "ratio": 3.1,
     "niche": "broad",
-    "at": "2026-12-09"
+    "at": "2026-12-09",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-25"
+   "added": "2026-12-25",
+   "dropReason": "relevance 0 < 45 (account grantcardone -25; no caption; 3.1x +3)"
   },
   {
    "id": "idea-256",
@@ -5432,11 +5769,13 @@
     "url": "https://www.instagram.com/reel/DhOB4mtxpA9/",
     "ratio": 3.1,
     "niche": "broad",
-    "at": "2026-12-21"
+    "at": "2026-12-21",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-25"
+   "added": "2026-12-25",
+   "dropReason": "relevance 0 < 45 (account leilahormozi -20; fitness-food -18; nothing on topic -10; 3.1x +3)"
   },
   {
    "id": "idea-257",
@@ -5453,11 +5792,13 @@
     "url": "https://www.instagram.com/reel/DhYKJ8kTikc/",
     "ratio": 124.3,
     "niche": "broad",
-    "at": "2026-12-25"
+    "at": "2026-12-25",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-26"
+   "added": "2026-12-26",
+   "dropReason": "relevance 0 < 45 (account garyvee -25; motivation -22; nothing on topic -10; 124.3x +12)"
   },
   {
    "id": "idea-258",
@@ -5474,11 +5815,13 @@
     "url": "https://www.instagram.com/reel/Dhaeqr_Ah8Z/",
     "ratio": 60.5,
     "niche": "broad",
-    "at": "2026-12-26"
+    "at": "2026-12-26",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-26"
+   "added": "2026-12-26",
+   "dropReason": "relevance 0 < 45 (account garyvee -25; celebrity-entertainment -22; nothing on topic -10; 60.5x +11)"
   },
   {
    "id": "idea-259",
@@ -5495,7 +5838,8 @@
     "url": "https://www.instagram.com/reel/DhYfGpuCc3u/",
     "ratio": 32.7,
     "niche": "broad",
-    "at": "2026-12-25"
+    "at": "2026-12-25",
+    "relevance": 91
    },
    "status": "breakout",
    "specs": [],
@@ -5503,13 +5847,17 @@
   },
   {
    "id": "idea-260",
-   "title": "I asked ChatGPT how it would destroy young men",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "18.8x @danmartell's usual reach",
+   "title": "I asked ChatGPT how it would ruin a small business website",
+   "funnel": "top",
+   "pillar": "myths",
+   "format": "scene-video:chat",
+   "bigQuestion": "If AI tried to drive customers away from a website, what would it do, and does yours do it?",
+   "hooks": [
+    "I asked ChatGPT how it would ruin a website.",
+    "ChatGPT's plan to scare customers off your site.",
+    "AI told me how to wreck a website."
+   ],
+   "why": "Breakout shape: ask AI a provocative 'how would you destroy X' question, read the answer. (18.8x @danmartell)",
    "source": {
     "kind": "breakout",
     "account": "danmartell",
@@ -5518,7 +5866,7 @@
     "niche": "broad",
     "at": "2026-12-25"
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
    "added": "2026-12-26"
   },
@@ -5537,11 +5885,13 @@
     "url": "https://www.instagram.com/reel/Dhau1aasN_H/",
     "ratio": 13.0,
     "niche": "broad",
-    "at": "2026-12-26"
+    "at": "2026-12-26",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-26"
+   "added": "2026-12-26",
+   "dropReason": "series: a repeat of idea-258 from @garyvee"
   },
   {
    "id": "idea-262",
@@ -5558,11 +5908,13 @@
     "url": "https://www.instagram.com/reel/DhX8eHpgYqk/",
     "ratio": 7.2,
     "niche": "broad",
-    "at": "2026-12-25"
+    "at": "2026-12-25",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-26"
+   "added": "2026-12-26",
+   "dropReason": "relevance 0 < 45 (account garyvee -25; motivation -22; nothing on topic -10; 7.2x +5)"
   },
   {
    "id": "idea-263",
@@ -5579,11 +5931,13 @@
     "url": "https://www.instagram.com/reel/DhXShj4tHo_/",
     "ratio": 5.2,
     "niche": "broad",
-    "at": "2026-12-25"
+    "at": "2026-12-25",
+    "relevance": 32
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-26"
+   "added": "2026-12-26",
+   "dropReason": "relevance 32 < 45 (account brodyautomates +4; ai-tool +14; comment bait -25; 5.2x +4)"
   },
   {
    "id": "idea-264",
@@ -5600,11 +5954,13 @@
     "url": "https://www.instagram.com/reel/DhYC9yeSmvL/",
     "ratio": 3.9,
     "niche": "broad",
-    "at": "2026-12-25"
+    "at": "2026-12-25",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-26"
+   "added": "2026-12-26",
+   "dropReason": "relevance 0 < 45 (account marieforleo -25; fitness-food -18; nothing on topic -10; 3.9x +4)"
   },
   {
    "id": "idea-265",
@@ -5621,11 +5977,13 @@
     "url": "https://www.instagram.com/reel/DhYvwLdsaEg/",
     "ratio": 3.7,
     "niche": "broad",
-    "at": "2026-12-25"
+    "at": "2026-12-25",
+    "relevance": 32
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-26"
+   "added": "2026-12-26",
+   "dropReason": "relevance 32 < 45 (account brodyautomates +4; small-business +15; comment bait -25; 3.7x +3)"
   },
   {
    "id": "idea-266",
@@ -5642,7 +6000,8 @@
     "url": "https://www.instagram.com/reel/DhYzSlfhvoo/",
     "ratio": 4.2,
     "niche": "broad",
-    "at": "2026-12-25"
+    "at": "2026-12-25",
+    "relevance": 68
    },
    "status": "breakout",
    "specs": [],
@@ -5663,11 +6022,13 @@
     "url": "https://www.instagram.com/reel/Dhbf_5ySSQ2/",
     "ratio": 34.2,
     "niche": "broad",
-    "at": "2026-12-26"
+    "at": "2026-12-26",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-27"
+   "added": "2026-12-27",
+   "dropReason": "relevance 0 < 45 (account leilahormozi -20; motivation -22; comment bait -25; nothing on topic -10; 34.2x +9)"
   },
   {
    "id": "idea-268",
@@ -5684,11 +6045,13 @@
     "url": "https://www.instagram.com/reel/DhblxAJM88d/",
     "ratio": 28.9,
     "niche": "broad",
-    "at": "2026-12-27"
+    "at": "2026-12-27",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-27"
+   "added": "2026-12-27",
+   "dropReason": "series: a repeat of idea-258 from @garyvee"
   },
   {
    "id": "idea-269",
@@ -5705,11 +6068,13 @@
     "url": "https://www.instagram.com/reel/DhbKTNnMiSx/",
     "ratio": 27.9,
     "niche": "broad",
-    "at": "2026-12-26"
+    "at": "2026-12-26",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-27"
+   "added": "2026-12-27",
+   "dropReason": "series: a repeat of idea-258 from @garyvee"
   },
   {
    "id": "idea-270",
@@ -5726,11 +6091,13 @@
     "url": "https://www.instagram.com/reel/DhbDnugh8RA/",
     "ratio": 11.7,
     "niche": "broad",
-    "at": "2026-12-26"
+    "at": "2026-12-26",
+    "relevance": 11
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-27"
+   "added": "2026-12-27",
+   "dropReason": "relevance 11 < 45 (account danmartell -20; nothing on topic -10; 11.7x +6)"
   },
   {
    "id": "idea-271",
@@ -5747,7 +6114,8 @@
     "url": "https://www.instagram.com/reel/DhbUAqUx5L1/",
     "ratio": 10.1,
     "niche": "broad",
-    "at": "2026-12-26"
+    "at": "2026-12-26",
+    "relevance": 58
    },
    "status": "breakout",
    "specs": [],
@@ -5768,11 +6136,13 @@
     "url": "https://www.instagram.com/reel/DhaoErsTsuD/",
     "ratio": 9.2,
     "niche": "broad",
-    "at": "2026-12-26"
+    "at": "2026-12-26",
+    "relevance": 10
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-27"
+   "added": "2026-12-27",
+   "dropReason": "relevance 10 < 45 (account danmartell -20; ai-tool +14; comment bait -25; 9.2x +6)"
   },
   {
    "id": "idea-273",
@@ -5789,11 +6159,13 @@
     "url": "https://www.instagram.com/reel/DhdNP82OCno/",
     "ratio": 7.4,
     "niche": "broad",
-    "at": "2026-12-27"
+    "at": "2026-12-27",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-27"
+   "added": "2026-12-27",
+   "dropReason": "relevance 0 < 45 (account garyvee -25; motivation -22; nothing on topic -10; 7.4x +5)"
   },
   {
    "id": "idea-274",
@@ -5810,11 +6182,13 @@
     "url": "https://www.instagram.com/reel/DhbRRbdBHzN/",
     "ratio": 7.1,
     "niche": "broad",
-    "at": "2026-12-26"
+    "at": "2026-12-26",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-27"
+   "added": "2026-12-27",
+   "dropReason": "relevance 0 < 45 (account danmartell -20; relationships -22; personal-finance -18; nothing on topic -10; 7.1x +5)"
   },
   {
    "id": "idea-275",
@@ -5831,11 +6205,13 @@
     "url": "https://www.instagram.com/reel/Dha1wTEDYmT/",
     "ratio": 5.7,
     "niche": "broad",
-    "at": "2026-12-26"
+    "at": "2026-12-26",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-27"
+   "added": "2026-12-27",
+   "dropReason": "relevance 0 < 45 (account businessinsider -15; science-trivia -15; nothing on topic -10; 5.7x +5)"
   },
   {
    "id": "idea-276",
@@ -5852,7 +6228,8 @@
     "url": "https://www.instagram.com/reel/DhbDhF6TtHk/",
     "ratio": 4.2,
     "niche": "broad",
-    "at": "2026-12-26"
+    "at": "2026-12-26",
+    "relevance": 62
    },
    "status": "breakout",
    "specs": [],
@@ -5873,11 +6250,13 @@
     "url": "https://www.instagram.com/reel/DhawFAaN0LI/",
     "ratio": 4.1,
     "niche": "broad",
-    "at": "2026-12-26"
+    "at": "2026-12-26",
+    "relevance": 11
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-27"
+   "added": "2026-12-27",
+   "dropReason": "relevance 11 < 45 (account sabrisuby -10; nothing on topic -10; too short to borrow; 4.1x +4)"
   },
   {
    "id": "idea-278",
@@ -5894,11 +6273,13 @@
     "url": "https://www.instagram.com/reel/DhbUP9jt8HF/",
     "ratio": 3.6,
     "niche": "broad",
-    "at": "2026-12-26"
+    "at": "2026-12-26",
+    "relevance": 31
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-27"
+   "added": "2026-12-27",
+   "dropReason": "series: a repeat of idea-263 from @brodyautomates"
   },
   {
    "id": "idea-279",
@@ -5915,11 +6296,13 @@
     "url": "https://www.instagram.com/reel/DhYUjDYiE5Q/",
     "ratio": 3.3,
     "niche": "broad",
-    "at": "2026-12-25"
+    "at": "2026-12-25",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-27"
+   "added": "2026-12-27",
+   "dropReason": "relevance 0 < 45 (account grantcardone -25; festive-only -8; nothing on topic -10; too short to borrow; 3.3x +3)"
   },
   {
    "id": "idea-280",
@@ -5936,11 +6319,13 @@
     "url": "https://www.instagram.com/reel/DhbR1lsOdy7/",
     "ratio": 3.3,
     "niche": "broad",
-    "at": "2026-12-26"
+    "at": "2026-12-26",
+    "relevance": 8
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-27"
+   "added": "2026-12-27",
+   "dropReason": "relevance 8 < 45 (account leilahormozi -20; nothing on topic -10; 3.3x +3)"
   },
   {
    "id": "idea-281",
@@ -5957,11 +6342,13 @@
     "url": "https://www.instagram.com/reel/Dg7R6glx5HW/",
     "ratio": 3.2,
     "niche": "broad",
-    "at": "2026-12-14"
+    "at": "2026-12-14",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-27"
+   "added": "2026-12-27",
+   "dropReason": "relevance 0 < 45 (account grantcardone -25; motivation -22; nothing on topic -10; 3.2x +3)"
   },
   {
    "id": "idea-282",
@@ -5978,11 +6365,13 @@
     "url": "https://www.instagram.com/reel/DgviuARyZcl/",
     "ratio": 3.1,
     "niche": "broad",
-    "at": "2026-12-09"
+    "at": "2026-12-09",
+    "relevance": 0
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-27"
+   "added": "2026-12-27",
+   "dropReason": "relevance 0 < 45 (account grantcardone -25; motivation -22; nothing on topic -10; 3.1x +3)"
   },
   {
    "id": "idea-283",

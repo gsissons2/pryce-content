@@ -2,6 +2,7 @@
 
 Run: python -m unittest tests.test_publish -v
 """
+import pytest
 import contextlib
 import requests
 import io
@@ -346,12 +347,12 @@ class TestLinkedIn(Base):
 # Zernio ----------------------------------------------------------------------
 class TestZernio(Base):
     def published(self, platform, url="https://www.tiktok.com/@prycedigital/photo/1"):
-        return R(201, {"message": "ok", "post": {"_id": "P1", "status": "published", "platforms": [
-            {"platform": platform, "status": "published", "platformPostId": "1", "platformPostUrl": url}]}})
+        return R(201, {"id": "P1", "status": "published", "platforms": [
+            {"platform": platform, "status": "published", "platformPostId": "1", "platformPostUrl": url}]})
 
     def test_tiktok_photo_post(self):
         a = make_assets(self.tmp)
-        self.t.on("POST", r"^https://zernio\.com/api/v1/posts$", self.published("tiktok"))
+        self.t.on("POST", r"^https://api\.zernio\.com/v2/posts$", self.published("tiktok"))
         res = zernio.publish_tiktok(http(), make_spec(), a)
         call = self.t.calls[0]
         self.assertEqual(call["headers"]["Authorization"], "Bearer zkey")
@@ -361,8 +362,8 @@ class TestZernio(Base):
         self.assertEqual((target["platform"], target["accountId"]), ("tiktok", "tt1"))
         self.assertEqual([m["type"] for m in body["mediaItems"]], ["image"] * 5)
         self.assertEqual(body["mediaItems"][0]["url"], a.urls["slide-01.jpg"])
-        s = target["platformSpecificData"]
-        self.assertEqual(s["mediaType"], "photo")
+        s = target["platformOptions"]
+        self.assertNotIn("mediaType", s)   # v2 refuses it: the media decides photo or video
         self.assertEqual(s["photoCoverIndex"], 0)
         self.assertEqual(s["privacyLevel"], "PUBLIC_TO_EVERYONE")
         self.assertTrue(s["contentPreviewConfirmed"] and s["expressConsentGiven"] and s["allowComment"])
@@ -377,26 +378,26 @@ class TestZernio(Base):
 
     def test_tiktok_video_waits_for_publishing(self):
         a = make_assets(self.tmp, "video")
-        self.t.on("POST", r"/api/v1/posts$", R(201, {"post": {"_id": "P2", "status": "publishing",
-                                                             "platforms": [{"platform": "tiktok", "status": "processing"}]}}))
-        self.t.on("GET", r"/api/v1/posts/P2$",
-                  R(200, {"post": {"_id": "P2", "platforms": [{"platform": "tiktok", "status": "uploading"}]}}),
-                  R(200, {"post": {"_id": "P2", "platforms": [{"platform": "tiktok", "status": "published",
-                                                               "platformPostUrl": "https://www.tiktok.com/v/2"}]}}))
+        self.t.on("POST", r"/v2/posts$", R(202, {"id": "P2", "status": "publishing",
+                                                "platforms": [{"platform": "tiktok", "status": "processing"}]}))
+        self.t.on("GET", r"/v2/posts/P2$",
+                  R(200, {"id": "P2", "platforms": [{"platform": "tiktok", "status": "uploading"}]}),
+                  R(200, {"id": "P2", "platforms": [{"platform": "tiktok", "status": "published",
+                                                    "platformPostUrl": "https://www.tiktok.com/v/2"}]}))
         res = zernio.publish_tiktok(http(), make_spec(fmt="redesign-video"), a)
         body = self.t.calls[0]["json"]
-        s = body["platforms"][0]["platformSpecificData"]
+        s = body["platforms"][0]["platformOptions"]
         self.assertEqual(body["mediaItems"], [{"type": "video", "url": a.urls["video.mp4"]}])
-        self.assertEqual(s["mediaType"], "video")
+        self.assertNotIn("mediaType", s)
         self.assertTrue(s["allowDuet"] and s["allowStitch"])
         self.assertIn("#webdesign", body["content"])
         self.assertEqual(res["url"], "https://www.tiktok.com/v/2")
 
     def test_still_processing_is_recorded_not_resent(self):
-        self.t.on("POST", r"/api/v1/posts$", R(201, {"post": {"_id": "P4", "platforms": [
-            {"platform": "tiktok", "status": "uploading"}]}}))
-        self.t.on("GET", r"/api/v1/posts/P4$", R(200, {"post": {"_id": "P4", "platforms": [
-            {"platform": "tiktok", "status": "uploading"}]}}))
+        self.t.on("POST", r"/v2/posts$", R(201, {"id": "P4", "platforms": [
+            {"platform": "tiktok", "status": "uploading"}]}))
+        self.t.on("GET", r"/v2/posts/P4$", R(200, {"id": "P4", "platforms": [
+            {"platform": "tiktok", "status": "uploading"}]}))
         res = zernio.publish_tiktok(http(), make_spec(fmt="redesign-video"), make_assets(self.tmp, "video"))
         self.assertEqual(res["id"], "P4")
         self.assertIsNone(res["url"])
@@ -405,16 +406,17 @@ class TestZernio(Base):
         self.assertEqual(len(self.t.find("POST", r"/posts$")), 1)
 
     def test_failure_after_accept_raises(self):
-        self.t.on("POST", r"/api/v1/posts$", R(201, {"post": {"_id": "P5", "platforms": [
-            {"platform": "tiktok", "status": "pending"}]}}))
-        self.t.on("GET", r"/api/v1/posts/P5$", R(200, {"post": {"_id": "P5", "platforms": [
-            {"platform": "tiktok", "status": "failed", "errorMessage": "video too short"}]}}))
+        self.t.on("POST", r"/v2/posts$", R(201, {"id": "P5", "platforms": [
+            {"platform": "tiktok", "status": "pending"}]}))
+        self.t.on("GET", r"/v2/posts/P5$", R(200, {"id": "P5", "platforms": [
+            {"platform": "tiktok", "status": "failed", "error": {"message": "video too short", "category": None,
+                                                                  "source": None}}]}))
         with self.assertRaisesRegex(PublishError, "video too short"):
             zernio.publish_tiktok(http(), make_spec(fmt="redesign-video"), make_assets(self.tmp, "video"))
 
     def test_youtube_short(self):
         a = make_assets(self.tmp, "video")
-        self.t.on("POST", r"/api/v1/posts$", self.published("youtube", "https://youtube.com/shorts/abc"))
+        self.t.on("POST", r"/v2/posts$", self.published("youtube", "https://youtube.com/shorts/abc"))
         spec = make_spec(fmt="redesign-video")
         spec["captions"]["youtube"]["title"] = "T" * 150
         res = zernio.publish_youtube(http(), spec, a)
@@ -422,7 +424,7 @@ class TestZernio(Base):
         target = body["platforms"][0]
         self.assertEqual(target["platform"], "youtube")
         self.assertEqual(target["accountId"], "yt1")
-        psd = target["platformSpecificData"]
+        psd = target["platformOptions"]
         self.assertLessEqual(len(psd["title"]), 100)
         self.assertEqual(psd["visibility"], "public")
         self.assertIs(psd["madeForKids"], False)
@@ -437,26 +439,28 @@ class TestZernio(Base):
         self.assertFalse(self.t.calls)
 
     def test_failed_status_raises(self):
-        self.t.on("POST", r"/api/v1/posts$", R(207, {"error": "No platform published", "post": {
-            "_id": "P3", "status": "failed", "platforms": [{"platform": "tiktok", "status": "failed"}]},
-            "platformResults": [{"platform": "tiktok", "status": "failed", "error": "privacy level not allowed"}]}))
-        with self.assertRaisesRegex(PublishError, "privacy level not allowed"):
+        self.t.on("POST", r"/v2/posts$", R(201, {"id": "P3", "status": "failed", "platforms": [
+            {"platform": "tiktok", "status": "failed", "error": {"message": "privacy level not allowed"},
+             "platformError": {"code": None, "subcode": None, "reason": "privacy_level_option_mismatch", "message": None}}]}))
+        with self.assertRaisesRegex(PublishError, r"privacy level not allowed \(privacy_level_option_mismatch\)"):
             zernio.publish_tiktok(http(), make_spec(), make_assets(self.tmp))
 
     def test_account_ids_come_from_the_key(self):
-        rows = {"accounts": [
-            {"_id": "acc-ig", "platform": "instagram", "username": "madebypryce", "isActive": True},
-            {"_id": "acc-tt", "platform": "tiktok", "username": "prycedigital", "isActive": True},
-            {"_id": "acc-yt", "platform": "youtube", "username": "prycedigital", "isActive": True}]}
-        self.t.on("GET", r"/api/v1/accounts$", R(200, rows))
-        self.t.on("POST", r"/api/v1/posts$", self.published("tiktok"))
+        rows = {"data": [
+            {"id": "acc-ig", "platform": "instagram", "username": "madebypryce", "isActive": True, "isEnabled": True},
+            {"id": "acc-tt", "platform": "tiktok", "username": "prycedigital", "isActive": True, "isEnabled": True},
+            {"id": "acc-yt", "platform": "youtube", "username": "prycedigital", "isActive": True, "isEnabled": True}],
+            "pagination": {"nextCursor": None, "hasMore": False}}
+        self.t.on("GET", r"/v2/accounts$", R(200, rows))
+        self.t.on("POST", r"/v2/posts$", self.published("tiktok"))
         with mock.patch.dict(os.environ, {"ZERNIO_TIKTOK_ACCOUNT_ID": "", "ZERNIO_YOUTUBE_ACCOUNT_ID": ""}):
             zernio.publish_tiktok(http(), make_spec(), make_assets(self.tmp))
         self.assertEqual(self.t.find("POST", r"/posts$")[0]["json"]["platforms"][0]["accountId"], "acc-tt")
 
     def test_no_account_connected_is_a_skip(self):
-        self.t.on("GET", r"/api/v1/accounts$", R(200, {"accounts": [
-            {"_id": "acc-yt", "platform": "youtube", "username": "prycedigital", "isActive": True}]}))
+        self.t.on("GET", r"/v2/accounts$", R(200, {"data": [
+            {"id": "acc-yt", "platform": "youtube", "username": "prycedigital", "isActive": True}],
+            "pagination": {"nextCursor": None, "hasMore": False}}))
         with mock.patch.dict(os.environ, {"ZERNIO_TIKTOK_ACCOUNT_ID": ""}), self.assertRaises(SkipForNow):
             zernio.publish_tiktok(http(), make_spec(), make_assets(self.tmp))
         self.assertFalse(self.t.find("POST", r"/posts$"))
@@ -480,8 +484,8 @@ class TestZernio(Base):
     def test_lost_answer_is_resent_with_the_same_key(self):
         def timeout(kw):
             raise requests.exceptions.ReadTimeout("slow")
-        self.t.on("POST", r"/api/v1/posts$", timeout, R(200, {"post": {"_id": "P1", "status": "published",
-                  "platforms": [{"platform": "tiktok", "status": "published", "platformPostUrl": "https://t/1"}]}}))
+        self.t.on("POST", r"/v2/posts$", timeout, R(200, {"id": "P1", "status": "published",
+                  "platforms": [{"platform": "tiktok", "status": "published", "platformPostUrl": "https://t/1"}]}))
         res = zernio.publish_tiktok(http(), make_spec(), make_assets(self.tmp))
         posts = self.t.find("POST", r"/posts$")
         self.assertEqual(len(posts), 2)
@@ -489,33 +493,42 @@ class TestZernio(Base):
         self.assertEqual(res["url"], "https://t/1")
 
     def test_two_lost_answers_are_uncertain(self):
-        self.t.on("POST", r"/api/v1/posts$", R(502, {"error": "bad gateway"}))
+        self.t.on("POST", r"/v2/posts$", R(502, {"error": {"code": "bad_gateway", "message": "bad gateway",
+                                                            "retryable": True}}))
         with self.assertRaises(UncertainError):
             zernio.publish_tiktok(http(), make_spec(), make_assets(self.tmp))
         self.assertEqual(len(self.t.find("POST", r"/posts$")), 2)
 
-    def test_tiktok_preflight_is_a_dry_run(self):
-        self.t.on("POST", r"/api/v1/posts$", R(200, {"dryRun": True, "canPublish": True, "tiktok": [
-            {"accountId": "tt1", "canPublish": True, "reason": "within limits"}]}))
+    def test_tiktok_preflight_only_validates(self):
+        self.t.on("POST", r"/v2/posts/validations$", R(200, {"valid": True, "issues": [], "destinations": [
+            {"platform": "tiktok", "accountId": "tt1", "characters": {"count": 15, "limit": 2200},
+             "tiktokDirectPost": {"canPublish": True, "alreadyPostedToday": None, "reason": "within limits"}}]}))
         res = zernio.tiktok_preflight(http(), "zkey", "tt1", "https://x/slide.jpg")
+        self.assertFalse(self.t.find("POST", r"/v2/posts$"))   # never the create endpoint
         body = self.t.calls[0]["json"]
-        self.assertIs(body["dryRun"], True)
         self.assertNotIn("publishNow", body)
         self.assertNotIn("scheduledFor", body)
-        self.assertEqual(body["platforms"][0]["platformSpecificData"]["mediaType"], "photo")
+        self.assertNotIn("dryRun", body)
+        self.assertNotIn("mediaType", body["platforms"][0]["platformOptions"])
         self.assertTrue(res["canPublish"])
+        self.assertEqual(res["reasons"], ["within limits"])
         self.t.routes.clear()
-        self.t.on("POST", r"/api/v1/posts$", R(201, {"post": {"_id": "oops"}}))
-        with self.assertRaisesRegex(PermanentError, "did not treat the preflight as a dry run"):
-            zernio.tiktok_preflight(http(), "zkey", "tt1", "https://x/slide.jpg")
+        self.t.on("POST", r"/v2/posts/validations$", R(200, {"valid": True, "issues": [], "destinations": [
+            {"platform": "tiktok", "accountId": "tt1", "tiktokDirectPost": {"canPublish": False,
+                                                                           "reason": "daily limit reached"}}]}))
+        with mock.patch.object(zernio, "TIKTOK_DRAFT_MODE", "false"):   # direct posts: the daily limit applies
+            res = zernio.tiktok_preflight(http(), "zkey", "tt1", "https://x/slide.jpg")
+        self.assertIs(res["canPublish"], False)
+        self.assertEqual(res["reasons"], ["daily limit reached"])
 
     def test_conflicts(self):
-        self.t.on("POST", r"/api/v1/posts$",
-                  R(409, {"code": "idempotency_conflict"}, {"Retry-After": "5"}), self.published("tiktok"))
+        self.t.on("POST", r"/v2/posts$",
+                  R(409, {"error": {"code": "idempotency_conflict", "message": "still processing"}},
+                    {"Retry-After": "5"}), self.published("tiktok"))
         res = zernio.publish_tiktok(http(), make_spec(), make_assets(self.tmp))
         self.assertEqual(res["id"], "P1")
         self.t.routes.clear()
-        self.t.on("POST", r"/api/v1/posts$", R(409, {"error": "Duplicate content"}))
+        self.t.on("POST", r"/v2/posts$", R(409, {"error": "Duplicate content"}))
         with self.assertRaisesRegex(PermanentError, "duplicate"):
             zernio.publish_tiktok(http(), make_spec(), make_assets(self.tmp))
 
@@ -718,8 +731,13 @@ class TestRun(unittest.TestCase):
         self.assertEqual([d[2] for d in due], ["instagram"])
         self.assertEqual(runmod.due_slots(runmod.load_specs(self.queue), NOW, only="tiktok"), [])
         later = datetime(2026, 11, 22, tzinfo=timezone.utc)
-        self.assertEqual([d[2] for d in runmod.due_slots(runmod.load_specs(self.queue), later)],
-                         ["instagram", "tiktok"])
+        # Graham 28 Dec: a carousel never goes to TikTok (no slideshow videos); a video still does
+        with contextlib.redirect_stderr(io.StringIO()) as err:
+            self.assertEqual([d[2] for d in runmod.due_slots(runmod.load_specs(self.queue), later)], ["instagram"])
+        self.assertIn("carousels don't go to TikTok", err.getvalue())
+        self.add(make_spec("2026-11-18-video", fmt="redesign-video", schedule={"tiktok": "2026-11-21T19:00:00+11:00"}))
+        self.assertIn(("2026-11-18-video", "tiktok"),
+                      [(d[1]["id"], d[2]) for d in runmod.due_slots(runmod.load_specs(self.queue), later)])
 
     def test_late_slots_are_dropped(self):
         mock.patch.object(runmod, "MAX_LATE", runmod.timedelta(hours=runmod.MAX_LATE_HOURS)).start()
@@ -961,6 +979,7 @@ class TestRun(unittest.TestCase):
                                                 "tiktok": "2026-11-19T19:00:00+11:00",
                                                 "linkedin": "2026-11-19T19:00:00+11:00"})
         video = make_spec(sid="v", fmt="redesign-video", schedule={"youtube": "2026-11-19T19:00:00+11:00",
+                                                                   "tiktok": "2026-11-19T19:00:00+11:00",
                                                                    "instagram": "2026-11-19T19:00:00+11:00",
                                                                    "linkedin": "2026-11-19T19:00:00+11:00"})
         cp, vp = self.add(carousel), self.add(video)
@@ -974,14 +993,14 @@ class TestRun(unittest.TestCase):
             s = runmod.run(self.queue, self.out, NOW, dry_run=True, http=Http(dry_run=True, out=out))
         text = out.getvalue()
         self.assertEqual((cp.read_text(), vp.read_text()), before)
-        self.assertEqual(len(s["published"]), 6, text)
+        self.assertEqual(len(s["published"]), 6, text)   # the carousel's TikTok slot is skipped, the video's is sent
         self.assertNotIn("api.github.com", text)
         for expected in ("[dry-run] HEAD https://gsissons2.github.io/pryce-content/media/c/slide-01.jpg?v=",
                          "[dry-run] POST https://graph.instagram.com/", "media_publish",
                          "[dry-run] POST https://rupload.facebook.com/ig-api-upload/", '"Authorization": "OAuth ***"',
                          "[dry-run] POST https://api.linkedin.com/rest/documents?action=initializeUpload",
                          "[dry-run] POST https://api.linkedin.com/rest/videos?action=finalizeUpload",
-                         "[dry-run] POST https://zernio.com/api/v1/posts", '"mediaType": "photo"', '"Idempotency-Key"',
+                         "[dry-run] POST https://api.zernio.com/v2/posts", '"allowDuet": true', '"Idempotency-Key"',
                          '"platform": "youtube"', '"Authorization": "Bearer ***"'):
             self.assertIn(expected, text)
         self.assertNotIn("igtoken", text)
@@ -1009,26 +1028,36 @@ def test_comment_automation_plan():
            "instagram": {"name": "ig", "dmMessage": "hi", "commentReply": "dm sent", "buttons": [{"type": "url", "title": "Book", "url": "https://x"}]},
            "tiktok": {"name": "tt", "commentReply": "bio"},
            "youtube": {"name": "yt", "commentReply": "link"}}
-    accounts = [{"_id": "t1", "platform": "tiktok", "profileId": {"_id": "p1"}},
-                {"_id": "y1", "platform": "youtube", "profileId": "p1"}]
-    todo, notes = comments.plan(cfg, accounts, [{"platform": "youtube", "name": "yt"}])
-    assert [b["accountId"] for b in todo] == ["t1"]
+    accounts = [{"id": "t1", "platform": "tiktok", "profileId": {"id": "p1"}},
+                {"id": "y1", "platform": "youtube", "profileId": "p1"},
+                {"id": "i1", "platform": "instagram", "profileId": "p1"}]
+    todo, notes = comments.plan(cfg, accounts, [{"platform": "youtube", "name": "yt", "kind": "comment"}])
+    assert [b["trigger"]["accountId"] for b in todo] == ["t1"]
     t = todo[0]
-    assert t["profileId"] == "p1" and t["keywords"] == ["AUDIT"] and t["matchMode"] == "word"
-    assert "dmMessage" not in t and t["commentReply"] == "bio"
-    assert any(n.startswith("instagram: skipped") for n in notes)
+    # The v2 shape, as Zernio reads back the automations it moved over from v1
+    assert t["name"] == "tt" and t["status"] == "active"
+    assert t["trigger"] == {"type": "comment.keyword", "profileId": "p1", "accountId": "t1",
+                            "filter": {"left": {"var": "comment.text"}, "op": "matches_text",
+                                       "right": {"keywords": ["AUDIT"], "mode": "word"}},
+                            "entry": ["reply"]}
+    assert t["graph"]["nodes"] == [{"id": "reply", "type": "comments.reply",
+                                    "config": {"text": "bio", "publicReplyPolicy": "always",
+                                               "secondsAfterTrigger": 0}}]
+    assert t["limits"] == {"repeat": {"mode": "once"}}
+    assert any(n.startswith("instagram: skipped") and "replies.py" in n for n in notes)
     assert any("already set up" in n for n in notes)
-    ig = comments.body_for("instagram", cfg, {"_id": "i1", "profileId": "p1"})
-    assert ig["dmMessage"] == "hi" and ig["buttons"][0]["url"] == "https://x"
+    with pytest.raises(PermanentError):
+        comments.body_for("instagram", cfg, {"id": "i1", "profileId": "p1"})
 
 
 def test_comment_automation_keyword_sets():
     from publish import comments
     cfg = {"sets": [{"keywords": ["AUDIT"], "youtube": {"name": "old", "commentReply": "a"}},
                     {"keywords": ["DATES", "STEPS"], "youtube": {"name": "new", "commentReply": "b"}}]}
-    accounts = [{"_id": "y1", "platform": "youtube", "profileId": "p1"}]
+    accounts = [{"id": "y1", "platform": "youtube", "profileId": "p1"}]
     todo, notes = comments.plan(cfg, accounts, [{"platform": "youtube", "name": "old"}])
-    assert [b["name"] for b in todo] == ["new"] and todo[0]["keywords"] == ["DATES", "STEPS"]
+    assert [b["name"] for b in todo] == ["new"]
+    assert todo[0]["trigger"]["filter"]["right"]["keywords"] == ["DATES", "STEPS"]
 
 
 def test_weekly_review_report():

@@ -12,7 +12,7 @@
  "schedule": {
   "instagram": "2026-12-24T19:00:00+11:00",
   "tiktok": "2026-12-24T19:30:00+11:00",
-  "linkedin": "2026-12-24T12:00:00+11:00"
+  "linkedin": "2026-12-28T19:30:00+11:00"
  },
  "captions": {
   "instagram": "Motel website checklist: 25 things to fix on your motel website. Save this and work through it on your phone.\n\nYour first screen, prices and rooms, booking, the questions guests ask, then your phone number and Google. Every item is on the slides.\n\nFollow for one website fix a day.\n\n#accommodationmarketing #tourismbusiness #hospitalitymarketing #smallbusinessowner",
@@ -339,6 +339,11 @@
    "url": null,
    "at": "2026-12-24T08:35:04Z",
    "platform_id": "v_inbox_url~v2.7722786056164313094"
+  },
+  "linkedin": {
+   "id": "urn:li:ugcPost:7543233186496065536",
+   "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7543233186496065536/",
+   "at": "2026-12-28T08:35:38Z"
   }
  },
  "hooks": [
@@ -364,26 +369,5 @@
    "text": "Is your motel website missing any of these 25 things?",
    "score": 6
   }
- ],
- "failed": {
-  "linkedin": {
-   "at": "2026-12-24T01:12:15Z",
-   "error": "LinkedIn document initializeUpload: HTTP 401: {\"status\":401,\"code\":\"AUTHENTICATION_FAILED\",\"message\":\"Could not authenticate\"}",
-   "history": [
-    {
-     "at": "2026-12-24T01:07:23Z",
-     "error": "LinkedIn document initializeUpload: HTTP 401: {\"status\":401,\"code\":\"AUTHENTICATION_FAILED\",\"message\":\"Could not authenticate\"}"
-    },
-    {
-     "at": "2026-12-24T01:09:40Z",
-     "error": "LinkedIn document initializeUpload: HTTP 401: {\"status\":401,\"code\":\"AUTHENTICATION_FAILED\",\"message\":\"Could not authenticate\"}"
-    },
-    {
-     "at": "2026-12-24T01:12:15Z",
-     "error": "LinkedIn document initializeUpload: HTTP 401: {\"status\":401,\"code\":\"AUTHENTICATION_FAILED\",\"message\":\"Could not authenticate\"}"
-    }
-   ],
-   "gave_up": true
-  }
- }
+ ]
 }
