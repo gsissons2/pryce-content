@@ -32,6 +32,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import ideas as idea_bank  # noqa: E402
 import mix  # noqa: E402
 
+sys.path.insert(1, str(Path(__file__).resolve().parent.parent))
+try:
+    from publish.common import CAROUSEL_FORMATS  # noqa: E402
+except Exception:  # pragma: no cover
+    CAROUSEL_FORMATS = {"redesign-carousel", "stat-carousel", "list-carousel"}
+
 ROOT = Path(__file__).resolve().parent.parent
 MEL = ZoneInfo("Australia/Melbourne")
 REPO = os.environ.get("GITHUB_REPOSITORY") or "gsissons2/pryce-content"
@@ -176,6 +182,9 @@ def build_posts(specs: list[dict], now: datetime, views: dict, media_dir: Path |
     posts = []
     for s in specs:
         platforms = list(dict.fromkeys([*(s.get("schedule") or {}), *(s.get("published") or {}), *(s.get("failed") or {})]))
+        if s.get("format") in CAROUSEL_FORMATS and "tiktok" not in (s.get("published") or {}):
+            # Graham 28 Dec: TikTok gets real videos only; publish/run.py skips a carousel's TikTok slot.
+            platforms = [p for p in platforms if p != "tiktok"]
         at = mix.when(s)
         posts.append({
             "id": s["id"], "account": account(s), "format": s.get("format"), "family": family(s),
