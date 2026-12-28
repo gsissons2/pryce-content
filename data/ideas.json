@@ -4868,13 +4868,17 @@
   },
   {
    "id": "idea-218",
-   "title": "Impeccable strips the AI look out of your websites.",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "7.8x @brodyautomates's usual reach",
+   "title": "How to spot a website made by AI",
+   "funnel": "top",
+   "pillar": "eyes",
+   "format": "race-video:walk",
+   "bigQuestion": "What gives away that a website was thrown together by AI?",
+   "hooks": [
+    "You can spot an AI-made website in five seconds.",
+    "Five signs this website was made by AI.",
+    "Customers can tell a website was made by AI. Here's how."
+   ],
+   "why": "Breakout shape: scroll a real-looking site and call out each tell as it appears (7.8x @brodyautomates)",
    "source": {
     "kind": "breakout",
     "account": "brodyautomates",
@@ -4884,9 +4888,13 @@
     "at": "2026-12-22",
     "relevance": 82
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "promoted": {
+    "by": "Daily angling",
+    "at": "2026-12-28T21:40:38Z"
+   }
   },
   {
    "id": "idea-219",
