@@ -173,10 +173,17 @@
    "trial": "refused"
   },
   "tiktok": {
-   "id": "6b2c7ae31f28ea3cd5ae74ac",
-   "url": null,
-   "at": "2026-12-24T01:52:54Z",
-   "platform_id": "v_inbox_url~v2.7722682199748855814"
+   "id": "6b3223301a52c9a7e6585e5f",
+   "url": "https://www.tiktok.com/@prycedigital/video/7724274976030854418",
+   "at": "2026-12-28T08:55:00Z",
+   "platform_id": "7724274976030854418",
+   "public": "auto test 28 Dec (Graham)",
+   "draft_before": {
+    "id": "6b2c7ae31f28ea3cd5ae74ac",
+    "url": null,
+    "at": "2026-12-24T01:52:54Z",
+    "platform_id": "v_inbox_url~v2.7722682199748855814"
+   }
   }
  }
 }
