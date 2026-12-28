@@ -152,10 +152,11 @@ jobs:
           ZERNIO_TIKTOK_USERNAME: ${{ vars.ZERNIO_TIKTOK_USERNAME || 'prycedigital' }}
           ZERNIO_YOUTUBE_USERNAME: ${{ vars.ZERNIO_YOUTUBE_USERNAME || 'prycedigital' }}
           ZERNIO_TIKTOK_PRIVACY: ${{ vars.ZERNIO_TIKTOK_PRIVACY }}
-          # Graham 20 Dec: every TikTok lands in his TikTok inbox as a draft and he posts it by hand
-          # (his calendar reminds him at 12:45 and 19:30). "photos" = videos public, photo posts as drafts;
+          # Graham 28 Dec (card): new TikTok videos post publicly by themselves from 29 Dec. (20-28 Dec they
+          # went to his inbox as drafts for him to post by hand; those drafts stay there.) Carousels never go
+          # to TikTok. "true" = every TikTok as an inbox draft; "photos" = videos public, photo posts as drafts;
           # "false" = everything public.
-          ZERNIO_TIKTOK_DRAFT: "true"
+          ZERNIO_TIKTOK_DRAFT: "photos"
         run: |
           args=(--summary "$RUNNER_TEMP/publish-summary.json")
           if [ "$DRY_RUN" = "true" ]; then args+=(--dry-run); else args+=(--media-dir _media); fi
