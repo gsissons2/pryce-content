@@ -18,7 +18,7 @@ from .common import PublishError, SkipForNow
 from .http import Http
 
 # Any public image works; Zernio only validates the request in a dry run.
-PREFLIGHT_IMAGE = "https://gsissons2.github.io/pryce-content/previews/pr-1/pipeline-check/slide-01.jpg"
+PREFLIGHT_IMAGE = "https://raw.githubusercontent.com/gsissons2/pryce-content/main/assets/proof/plumber-b/final.jpg"  # on main, never cleaned up
 
 def whoami(http: Http) -> list[str]:
     """Read-only identity checks. Returns problems found."""
@@ -89,9 +89,9 @@ def whoami(http: Http) -> list[str]:
         try:
             rows = zernio.list_accounts(http, key)
             for a in rows:
-                state = "" if a.get("isActive", True) and not a.get("needsReconnection") else " (NEEDS RECONNECTING)"
+                state = "" if zernio.usable(a) else " (NEEDS RECONNECTING OR TURNED OFF)"
                 print(f"Zernio: {a.get('platform')} @{a.get('username') or a.get('displayName')} "
-                      f"id={a.get('_id') or a.get('id')}{state}")
+                      f"id={zernio._id(a)}{state}")
             for platform in ("tiktok", "youtube"):
                 username = os.environ.get(f"ZERNIO_{platform.upper()}_USERNAME", "").strip() or None
                 try:
@@ -104,23 +104,23 @@ def whoami(http: Http) -> list[str]:
                     problems.append(str(e))
                     continue
                 if platform == "tiktok":
-                    r = http.request("GET", f"{zernio.BASE}/accounts/{acc}/tiktok/creator-info",
-                                     headers={"Authorization": f"Bearer {key}"}, params={"mediaType": "video"})
-                    info = http.check(r, "Zernio TikTok creator info").json()
-                    levels = [str(x.get("value")) for x in info.get("privacyLevels") or [] if isinstance(x, dict)]
-                    can = (info.get("creator") or {}).get("canPostMore")
-                    print(f"Zernio: TikTok privacy levels {', '.join(levels) or '(none listed)'}; "
-                          f"can post now: {can}")
+                    r = http.request("GET", f"{zernio.BASE}/accounts/{acc}/capabilities",
+                                     headers={"Authorization": f"Bearer {key}"})
+                    caps = http.check(r, "Zernio TikTok capabilities").json()
+                    posting = caps.get("posting") or {}
+                    print(f"Zernio: TikTok account usable {caps.get('usable')}; posting available "
+                          f"{posting.get('available')}" + (f" ({posting.get('unavailableReason')})"
+                                                          if posting.get("unavailableReason") else ""))
+                    if caps.get("usable") is False or posting.get("available") is False:
+                        problems.append("Zernio says the TikTok account cannot post right now: "
+                                        f"{caps.get('unusableReason') or posting.get('unavailableReason') or 'no reason given'}."
+                                        " Reconnect it in the Zernio dashboard.")
                     pre = zernio.tiktok_preflight(http, key, acc, PREFLIGHT_IMAGE)
-                    verdicts = "; ".join(str(v.get("reason") or v) for v in pre.get("tiktok") or [] if v)
-                    print(f"Zernio: TikTok preflight (dry run, nothing posted): can publish {pre.get('canPublish')}"
+                    verdicts = "; ".join((pre.get("issues") or []) + (pre.get("reasons") or []))
+                    print(f"Zernio: TikTok preflight (check only, nothing posted): can publish {pre.get('canPublish')}"
                           + (f" ({verdicts})" if verdicts else ""))
                     if pre.get("canPublish") is False:
                         problems.append(f"Zernio says TikTok cannot publish right now: {verdicts or 'no reason given'}")
-                    if levels and zernio.TIKTOK_PRIVACY not in levels:
-                        problems.append(f"TikTok does not offer privacy level {zernio.TIKTOK_PRIVACY} for this "
-                                        f"account (it offers {', '.join(levels)}). Set variable "
-                                        "ZERNIO_TIKTOK_PRIVACY to one of those.")
         except PublishError as e:
             problems.append(f"Zernio key check failed: {e}")
     return problems

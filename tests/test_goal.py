@@ -12,7 +12,7 @@ NOW = datetime(2026, 12, 27, 22, 0, tzinfo=timezone.utc)   # Mon 28 Dec, 9am Mel
 
 
 class FakeHttp(Http):
-    """Answers by post id: Instagram and Facebook insights and Zernio analytics, with no network."""
+    """Answers by post id: Instagram and Facebook insights and Zernio v2 metrics, with no network."""
 
     def __init__(self, views, status=None):
         super().__init__(dry_run=False)
@@ -25,7 +25,9 @@ class FakeHttp(Http):
                 return FakeResponse(code, {"error": "no"})
         if "zernio.com" in url:
             v = self.views.get(params["postId"])
-            return FakeResponse(404, {}) if v is None else FakeResponse(200, {"analytics": {"views": v, "likes": 1}})
+            return FakeResponse(404, {}) if v is None else FakeResponse(200, {
+                "data": [{"postId": (params or {}).get("postId"), "metrics": {"views": v, "likes": 1, "saves": None}}],
+                "pagination": {"nextCursor": None, "hasMore": False}})
         post_id = url.split("/")[-2]
         v = self.views.get(post_id)
         if v is None or (isinstance(v, dict) and params["metric"] not in v):
