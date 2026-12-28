@@ -100,11 +100,11 @@
    "word": "AUDIT",
    "kicker": "Want a free check of your website?",
    "sub": "I’ll send you a link to book it. I look at your website on a phone and tell you what to fix first."
-  },
-  "audience": "Electricians"
+  }
  },
  "published": {},
  "experiment": {
-  "caption": "medium"
+  "caption": "medium",
+  "test": "no-niche-label"
  }
 }

@@ -86,12 +86,12 @@
    "barText": "Before and after",
    "pill": "line",
    "hookTag": "A renovator’s website, before and after"
-  },
-  "audience": "Bathroom renovators"
+  }
  },
  "published": {},
  "instagramGrid": false,
  "experiment": {
-  "caption": "medium"
+  "caption": "medium",
+  "test": "no-niche-label"
  }
 }

@@ -6,7 +6,8 @@
   "breadth": "niche",
   "topic": "apartments-new-years-phone",
   "hookShape": "owner-loss",
-  "caption": "medium"
+  "caption": "medium",
+  "test": "no-niche-label"
  },
  "design": 2,
  "instagramGrid": false,
@@ -144,7 +145,6 @@
    "title": "Booked on Booking.com",
    "sub": "Booking.com keeps $153 of this $1,020 stay"
   },
-  "audience": "Holiday apartment owners",
   "cta": {
    "word": "AUDIT",
    "kicker": "Can guests book on your website at night?",
