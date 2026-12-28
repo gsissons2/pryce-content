@@ -90,7 +90,8 @@
    "barText": "Before and after",
    "pill": "paper"
   },
-  "audience": "Caravan park owners"
+  "audience": "Caravan park owners",
+  "coverHold": 1.2
  },
  "published": {},
  "hooks": [

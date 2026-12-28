@@ -87,7 +87,8 @@
    "pill": "line",
    "hookTag": "A renovator’s website, before and after"
   },
-  "audience": "Bathroom renovators"
+  "audience": "Bathroom renovators",
+  "coverHold": 1.2
  },
  "published": {},
  "instagramGrid": false,

@@ -94,7 +94,8 @@
    "barText": "Before and after",
    "pill": "acc"
   },
-  "audience": "Cottage owners"
+  "audience": "Cottage owners",
+  "coverHold": 1.2
  },
  "published": {},
  "instagramGrid": false,

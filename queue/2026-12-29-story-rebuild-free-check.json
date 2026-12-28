@@ -120,7 +120,8 @@
    "barText": "Before / after",
    "pill": "line",
    "hookTag": "Website rebuild"
-  }
+  },
+  "coverHold": 1.2
  },
  "published": {},
  "instagramGrid": false
