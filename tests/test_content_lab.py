@@ -67,9 +67,9 @@ def test_breakouts_become_ideas_once_and_sync_marks_use():
     bank = {"pillars": {"tonight": "x"}, "ideas": [{"id": "idea-001", "title": "t", "funnel": "top", "pillar": "tonight",
             "bigQuestion": "q", "hooks": ["a", "b", "c"], "status": "new", "specs": [], "source": {}}]}
     rows = [{"account": "a", "url": "https://i/1", "ratio": 9.0, "hook": "Big one"}, {"account": "b", "url": "https://i/2", "ratio": 4.0, "hook": ""}]
-    added = ideas.from_breakouts(bank, rows, "2026-12-22")
+    added = ideas.from_breakouts(bank, rows, "2026-12-22", threshold=0)  # relevance filter: tests/test_relevance.py
     assert [i["id"] for i in added] == ["idea-002", "idea-003"] and added[0]["status"] == "breakout"
-    assert ideas.from_breakouts(bank, rows) == [] and ideas.check(bank) == []
+    assert ideas.from_breakouts(bank, rows, threshold=0) == [] and ideas.check(bank) == []
     s = {"id": "p1", "idea": "idea-001", "funnel": "top", "schedule": {"instagram": "x"}, "published": {}}
     ideas.sync(bank, [s])
     assert bank["ideas"][0]["status"] == "scheduled" and bank["ideas"][0]["specs"] == ["p1"]

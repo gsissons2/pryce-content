@@ -1,0 +1,553 @@
+{
+ "_about": "Relevance of a breakout (publish/swipe.py -> data/breakouts.json) to Pryce Digital's content: can a website studio for motel, accommodation and trades owners borrow its format or topic? engine/relevance.py scores 0-100: base + niche + account + every matching group's weight (each group counts once) + a moderate boost for very high multiples, minus penalties. Patterns are case-insensitive regular expressions matched on whole words. engine/ideas.py only turns rows at or over `threshold` into ideas, and `python engine/ideas.py triage` drops breakout ideas under it. Rows from one account with near-identical captions (or a long shared opening) are one `series`: the best is kept, the rest get the series id and are hidden. Tune here, then run `python engine/ideas.py triage` and `python engine/relevance.py data/breakouts.json` to see the effect.",
+ "threshold": 45,
+ "base": 35,
+ "niche": {
+  "web": 5,
+  "broad": 0
+ },
+ "accounts": {
+  "_about": "Per-account nudges: + for accounts whose feed is about websites, design, AI tools, marketing or hospitality; - for feeds that are mostly motivation, celebrity, entertainment or lifestyle (still scored, so an on-topic post can climb back).",
+  "uxui_shrut": 6,
+  "thejeremymura": 6,
+  "readymag": 4,
+  "canva": 2,
+  "godaddy": 4,
+  "webflow": 6,
+  "framer": 6,
+  "wix": 6,
+  "wixstudio": 6,
+  "squarespace": 6,
+  "neilpatel": 8,
+  "semrush": 6,
+  "cloudbeds": 12,
+  "brodyautomates": 4,
+  "nataliebarbu": 0,
+  "jasminestar": 2,
+  "amyporterfield": 0,
+  "dickiebush": 2,
+  "garyvee": -25,
+  "marieforleo": -25,
+  "leilahormozi": -20,
+  "danmartell": -20,
+  "grantcardone": -25,
+  "jayshetty": -30,
+  "sahilbloom": -15,
+  "mrbeast": -30,
+  "zachking": -25,
+  "zackdfilms": -25,
+  "businessinsider": -15,
+  "forbes": -10,
+  "ryanserhant": -20,
+  "ambermarieandco": -25,
+  "kevinfigman": -30,
+  "karolainewaysla": -30,
+  "iambeccaluna": -20,
+  "vanessalau.co": -20,
+  "sabrisuby": -10,
+  "codiesanchez": -5,
+  "colinandsamir": -8
+ },
+ "groups": [
+  {
+   "name": "website",
+   "weight": 24,
+   "patterns": [
+    "websites?",
+    "web ?sites?",
+    "web ?design(er|ers)?",
+    "landing pages?",
+    "home ?pages?",
+    "domains?",
+    "seo",
+    "google",
+    "search results?",
+    "ai search",
+    "ai mode",
+    "checkout",
+    "booking (button|page|engine)",
+    "book now",
+    "made with (readymag|canva|framer|webflow|wix|squarespace)",
+    "make your own site",
+    "deploy",
+    "node\\.?js"
+   ]
+  },
+  {
+   "name": "design",
+   "weight": 18,
+   "patterns": [
+    "design(s|ing|ers?)?",
+    "ui",
+    "ux",
+    "colou?rs?",
+    "colou?r palette",
+    "accent",
+    "contrast",
+    "fonts?",
+    "typography",
+    "logos?",
+    "geometric",
+    "layout",
+    "brand(ing)?",
+    "aesthetic",
+    "glow.?up",
+    "redesign(ed)?",
+    "makeover"
+   ]
+  },
+  {
+   "name": "hospitality",
+   "weight": 22,
+   "patterns": [
+    "hotels?",
+    "motels?",
+    "hostels?",
+    "guests?",
+    "guest loyalty",
+    "bookings?",
+    "accommodation",
+    "hospitality",
+    "airbnb",
+    "check.?in",
+    "tradies?",
+    "plumbers?",
+    "electricians?",
+    "(hotel|motel|guest|spare) rooms?",
+    "short.?stays?",
+    "caravan parks?",
+    "b ?& ?bs?"
+   ]
+  },
+  {
+   "name": "small-business",
+   "weight": 15,
+   "patterns": [
+    "small business(es)?",
+    "business owners?",
+    "your business",
+    "running a business",
+    "customers?",
+    "clients?",
+    "leads?",
+    "cost per lead",
+    "abandoned cart",
+    "add to cart",
+    "shoppers?",
+    "store",
+    "sales",
+    "invoice",
+    "billed",
+    "agency",
+    "founders?",
+    "business(es)?",
+    "entrepreneurs?",
+    "black friday",
+    "bfcm",
+    "products?",
+    "sell(ing)?",
+    "buy(ing|s)?",
+    "offers?",
+    "pricing",
+    "prices?"
+   ]
+  },
+  {
+   "name": "marketing",
+   "weight": 15,
+   "patterns": [
+    "marketing",
+    "marketers?",
+    "content",
+    "content creation",
+    "hooks?",
+    "reels?",
+    "posts?",
+    "keywords?",
+    "topics?",
+    "audience",
+    "followers?",
+    "views",
+    "algorithm",
+    "ads?",
+    "campaign",
+    "writing"
+   ]
+  },
+  {
+   "name": "ai-tool",
+   "weight": 14,
+   "patterns": [
+    "ai",
+    "chatgpt",
+    "gpt",
+    "gemini",
+    "googlegemini",
+    "claude",
+    "codex",
+    "cora",
+    "canva",
+    "figma",
+    "framer",
+    "webflow",
+    "wix",
+    "squarespace",
+    "shopify",
+    "readymag",
+    "repo",
+    "open source",
+    "agents?",
+    "automat(e|es|ion|ions|ing)",
+    "tools?",
+    "apps?"
+   ]
+  },
+  {
+   "name": "format-demo",
+   "weight": 12,
+   "patterns": [
+    "try this",
+    "try (adding|changing)",
+    "watch (the|how|this)",
+    "how to",
+    "how (i|we|they) (made|built|use)",
+    "step(s)?",
+    "tutorial",
+    "let him cook",
+    "made (something|this)",
+    "built (a|this|with)",
+    "here'?s how",
+    "in \\d+ (simple )?steps"
+   ]
+  },
+  {
+   "name": "format-transformation",
+   "weight": 14,
+   "patterns": [
+    "transforms?",
+    "transformation",
+    "before (and|&|/) after",
+    "before.?after",
+    "glow.?up",
+    "makeover",
+    "see the magic",
+    "watch the whole",
+    "from .{1,30} to "
+   ]
+  },
+  {
+   "name": "format-list",
+   "weight": 10,
+   "patterns": [
+    "top \\d+",
+    "\\d+ (things|tools|ways|tips|mistakes|signs|types|gifts|books|steps|places)",
+    "ranking",
+    "rate[ds]?",
+    "\\d+ out of 10",
+    "dos? vs\\.? don'?ts?",
+    "vs\\.?",
+    "you need to know"
+   ]
+  },
+  {
+   "name": "format-test-yourself",
+   "weight": 10,
+   "patterns": [
+    "which (one|combination|would you)",
+    "would you (use|pick|choose)",
+    "guess",
+    "pick one",
+    "left or right",
+    "can you (spot|tell)",
+    "pov",
+    "think your",
+    "stop .{1,25}\\. start"
+   ]
+  },
+  {
+   "name": "insight",
+   "weight": 7,
+   "patterns": [
+    "most people don'?t",
+    "biggest insight",
+    "here'?s what",
+    "secret",
+    "mistake",
+    "nobody tells",
+    "the truth about",
+    "stop optimi[sz]ing"
+   ]
+  }
+ ],
+ "offTopic": [
+  {
+   "name": "motivation",
+   "weight": -22,
+   "patterns": [
+    "dreams?",
+    "dream life",
+    "mantra",
+    "fear",
+    "judg(e)?ment",
+    "shame",
+    "happy",
+    "happiness",
+    "confidence",
+    "rejection",
+    "hate",
+    "loser",
+    "losing",
+    "adversity",
+    "mindset",
+    "exceptional",
+    "misunderstood",
+    "shoulds",
+    "admire",
+    "shortcomings",
+    "pay (close )?attention",
+    "you haven'?t (even )?started",
+    "action time",
+    "goal without a plan",
+    "another level",
+    "nothing changes",
+    "vision board",
+    "manifest",
+    "fail publicly",
+    "precious time",
+    "worrying",
+    "life philosophy",
+    "improve your life",
+    "in the arena",
+    "it'?s tough out there",
+    "becom(e|ing) the person",
+    "you deserve",
+    "creating a life"
+   ]
+  },
+  {
+   "name": "relationships",
+   "weight": -22,
+   "patterns": [
+    "husband",
+    "wife",
+    "boyfriend",
+    "girlfriend",
+    "pregnant",
+    "parents",
+    "my kids",
+    "kids'?",
+    "little girls",
+    "anniversary",
+    "sweetheart",
+    "best friends",
+    "made the first move",
+    "josh",
+    "co-?dependent",
+    "dating",
+    "marriage",
+    "santa isn'?t real",
+    "narcisista",
+    "secret we'?ve ever kept"
+   ]
+  },
+  {
+   "name": "celebrity-entertainment",
+   "weight": -22,
+   "patterns": [
+    "avengers",
+    "hollywood",
+    "mtv",
+    "christopher nolan",
+    "imax",
+    "michael caine",
+    "rapper",
+    "songs?",
+    "playlist",
+    "music",
+    "reggaeton",
+    "comic books?",
+    "try guys",
+    "zach king",
+    "owning manhattan",
+    "us open",
+    "macaulay",
+    "home alone",
+    "claw machine",
+    "sparkling wine",
+    "winelibrary",
+    "cork",
+    "puppet",
+    "pirate",
+    "tiktok live",
+    "slide (&|and) reply",
+    "cher horowitz",
+    "feastables",
+    "chocolate",
+    "seaweed",
+    "lawsuit",
+    "crashing your car"
+   ]
+  },
+  {
+   "name": "personal-finance",
+   "weight": -18,
+   "patterns": [
+    "debt",
+    "rich",
+    "rolex",
+    "wealth",
+    "make \\$\\d+k?",
+    "\\$10k",
+    "9.?5",
+    "quit your",
+    "poverty",
+    "mystery box",
+    "grades",
+    "money"
+   ]
+  },
+  {
+   "name": "fitness-food",
+   "weight": -18,
+   "patterns": [
+    "hyrox",
+    "protein",
+    "gym",
+    "workout",
+    "race",
+    "fit",
+    "alwaysfit",
+    "toxic if eaten",
+    "snack",
+    "cookies?",
+    "gingerbread",
+    "stovetop",
+    "buffet",
+    "counter space",
+    "set the table"
+   ]
+  },
+  {
+   "name": "travel-lifestyle",
+   "weight": -20,
+   "patterns": [
+    "maletas",
+    "travel",
+    "vacation",
+    "trip",
+    "hotel robes",
+    "lanterns",
+    "ribbons",
+    "bow",
+    "closet",
+    "junk pile",
+    "reading habits",
+    "romanticize",
+    "side quests",
+    "wardrobe"
+   ]
+  },
+  {
+   "name": "festive-only",
+   "weight": -8,
+   "patterns": [
+    "merry christmas",
+    "happy holidays",
+    "christmas gift",
+    "thanksgiving",
+    "new ?year",
+    "navidad",
+    "velitas",
+    "alborada",
+    "holiday cheers"
+   ]
+  },
+  {
+   "name": "science-trivia",
+   "weight": -15,
+   "patterns": [
+    "star.?nosed mole",
+    "tarantula",
+    "tortoise",
+    "tooth sensor",
+    "mountain bike",
+    "robot learned",
+    "bells?",
+    "konjac",
+    "plants as if"
+   ]
+  }
+ ],
+ "bait": {
+  "_about": "Comment-word asks ('Comment AI to ...', 'comment X and I'll send you ...'). Full penalty unless the rest of the caption hits one of the `substance` groups, then half.",
+  "weight": -25,
+  "patterns": [
+   "comment\\s+[\"“'‘]?[A-Za-z0-9]+[\"”'’]?\\s+(to|for|and|if|&)",
+   "follow me and comment",
+   "comment [\"“'‘][^\"”'’]+[\"”'’]",
+   "dm me",
+   "register for"
+  ],
+  "substance": [
+   "website",
+   "design",
+   "hospitality",
+   "small-business",
+   "marketing"
+  ]
+ },
+ "giveaway": {
+  "weight": -35,
+  "patterns": [
+   "giveaway",
+   "giving (them|it) to you",
+   "for free",
+   "free gift",
+   "use code",
+   "promo code",
+   "savings on",
+   "limited time",
+   "while supplies last",
+   "mystery box",
+   "#\\w*partner",
+   "#ad"
+  ]
+ },
+ "english": {
+  "_about": "Share of words that are common English stopwords; under minRatio (with at least minWords words) the caption counts as not English, unless at least as many words are English as foreign stopwords. Hashtags and handles are ignored.",
+  "minWords": 4,
+  "minRatio": 0.12,
+  "weight": -45,
+  "foreignHashtags": [
+   "latino",
+   "latina",
+   "hispanic",
+   "colombia",
+   "navidad",
+   "medellin",
+   "alborada",
+   "brasil",
+   "españa"
+  ],
+  "foreignHashtagWeight": -30
+ },
+ "emptyHook": -25,
+ "shortHook": {
+  "maxWords": 3,
+  "weight": -8
+ },
+ "multiple": {
+  "_about": "Boost = perLog10 * log10(ratio), capped: 3x ~ +3, 10x +6, 100x +12, more stays +12.",
+  "perLog10": 6,
+  "cap": 12
+ },
+ "series": {
+  "_about": "Two rows from one account are one series when their normalised captions (lower case, digits as #, no emoji or punctuation) share an opening of at least minPrefix characters or are at least minSimilarity alike (difflib).",
+  "minPrefix": 30,
+  "minSimilarity": 0.85
+ },
+ "noTopic": {
+  "_about": "No on-topic group matched at all: nothing a website studio can borrow.",
+  "weight": -10
+ }
+}

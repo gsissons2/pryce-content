@@ -9,7 +9,8 @@ with "idea": "<id>"; `sync` then marks the idea scheduled or posted.
 
     python engine/ideas.py check                # schema, funnel levels, top ideas that read like middle
     python engine/ideas.py plan 28              # pick 28 ideas at the funnel mix, spread over pillars
-    python engine/ideas.py breakouts            # turn new breakouts into ideas to angle
+    python engine/ideas.py breakouts            # turn new breakouts into ideas to angle (relevance >= threshold)
+    python engine/ideas.py triage               # re-score breakout ideas, drop those under the threshold
     python engine/ideas.py sync queue           # mark ideas used by specs in queue/ (and queue/lanes/*)
 """
 from __future__ import annotations
@@ -22,6 +23,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import mix  # noqa: E402
+import relevance  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 BANK = ROOT / "data" / "ideas.json"
@@ -92,26 +94,69 @@ def plan(bank: dict, n: int, cfg: dict | None = None) -> dict[str, list[dict]]:
     return picked
 
 
-def from_breakouts(bank: dict, rows: list[dict], today: str | None = None) -> list[dict]:
-    """New breakout rows become ideas with status 'breakout' (once per post address)."""
+def from_breakouts(bank: dict, rows: list[dict], today: str | None = None, threshold: float | None = None) -> list[dict]:
+    """New breakout rows become ideas with status 'breakout' (once per post address), but only rows whose
+    relevance (engine/relevance.py, scored here if the row has none) is at or over the threshold
+    (config/relevance.json, default 45) and that aren't a hidden repeat in a series."""
     today = today or date.today().isoformat()
+    cfg = relevance.load_config()
+    threshold = cfg.get("threshold", 45) if threshold is None else threshold
+    if any("relevance" not in r for r in rows):  # rows saved before relevance existed: score and group them here
+        rows = relevance.annotate([dict(r) for r in rows], cfg)
     known = {(i.get("source") or {}).get("url") for i in bank.get("ideas", [])}
     n = max([int(i["id"].split("-")[-1]) for i in bank.get("ideas", []) if i.get("id", "").startswith("idea-")] or [0])
     added = []
     for r in sorted(rows, key=lambda r: -float(r.get("ratio") or 0)):
-        if not r.get("url") or r["url"] in known:
+        if not r.get("url") or r["url"] in known or r.get("series"):
+            continue
+        rel = r["relevance"]
+        if rel < threshold:
             continue
         n += 1
         idea = {"id": f"idea-{n:03d}", "title": r.get("hook") or f"Breakout from @{r.get('account')}",
                 "funnel": None, "pillar": None, "format": None, "bigQuestion": "", "hooks": [],
                 "why": f"{r.get('ratio')}x @{r.get('account')}'s usual reach",
                 "source": {"kind": "breakout", "account": r.get("account"), "url": r["url"], "ratio": r.get("ratio"),
-                           "niche": r.get("niche"), "at": r.get("at")},
+                           "niche": r.get("niche"), "at": r.get("at"), "relevance": rel},
                 "status": "breakout", "specs": [], "added": today}
         bank.setdefault("ideas", []).append(idea)
         known.add(r["url"])
         added.append(idea)
     return added
+
+
+def triage(bank: dict, threshold: float | None = None, cfg: dict | None = None) -> list[str]:
+    """Re-score every idea still at status 'breakout' (not pinned) and drop those under the threshold, and the
+    weaker repeats of a series, with a dropReason. Angled ideas (new, picked, scheduled, posted) and pinned ones
+    are never touched. Returns one note per change."""
+    cfg = cfg or relevance.load_config()
+    threshold = cfg.get("threshold", 45) if threshold is None else threshold
+    todo = [i for i in bank.get("ideas", []) if i.get("status") == "breakout" and not i.get("pinned")]
+    rows = []
+    for i in todo:
+        src = i.get("source") or {}
+        hook = i.get("title", "")
+        if hook == f"Breakout from @{src.get('account')}":  # from_breakouts' stand-in title for a Reel with no caption
+            hook = ""
+        rows.append({"hook": hook, "account": src.get("account"), "niche": src.get("niche"),
+                     "ratio": src.get("ratio")})
+    relevance.annotate(rows, cfg)
+    notes = []
+    for i, r in zip(todo, rows):
+        i.setdefault("source", {})["relevance"] = r["relevance"]
+    for g in relevance.group_series(rows, cfg):
+        order = relevance.best_first(rows, g)
+        lead = todo[order[0]]
+        for k in order[1:]:
+            idea = todo[k]
+            idea["status"], idea["dropReason"] = "dropped", f"series: a repeat of {lead['id']} from @{rows[k]['account']}"
+            notes.append(f"{idea['id']} dropped ({idea['dropReason']})")
+    for idea, r in zip(todo, rows):
+        if idea["status"] == "breakout" and r["relevance"] < threshold:
+            why = r["relevanceWhy"] or "nothing on topic"
+            idea["status"], idea["dropReason"] = "dropped", f"relevance {r['relevance']} < {threshold:g} ({why})"
+            notes.append(f"{idea['id']} dropped ({idea['dropReason']})")
+    return notes
 
 
 def sync(bank: dict, specs: list[dict], today: date | None = None) -> list[str]:
@@ -150,6 +195,7 @@ def main(argv: list[str]) -> int:
     p = sub.add_parser("plan")
     p.add_argument("n", type=int)
     sub.add_parser("breakouts")
+    sub.add_parser("triage")
     s = sub.add_parser("sync")
     s.add_argument("queue", nargs="?", default=str(ROOT / "queue"))
     args = ap.parse_args(argv)
@@ -179,6 +225,15 @@ def main(argv: list[str]) -> int:
         print(f"{len(added)} new breakouts added to the idea bank.")
         for i in added:
             print(f"- {i['id']} {i['why']}: {i['title'][:80]} {i['source']['url']}")
+        return 0
+    if args.cmd == "triage":
+        before = sum(1 for i in bank["ideas"] if i.get("status") == "breakout")
+        notes = triage(bank)
+        save(bank)
+        after = sum(1 for i in bank["ideas"] if i.get("status") == "breakout")
+        for m in notes:
+            print(m)
+        print(f"Breakout ideas: {before} before, {after} kept, {before - after} dropped.")
         return 0
     if args.cmd == "sync":
         notes = sync(bank, queue_specs(Path(args.queue)))
