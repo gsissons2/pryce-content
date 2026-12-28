@@ -144,7 +144,7 @@ That is 28 posts a week. Daily slots (Melbourne time):
 |---|---|---|---|
 | Morning video | 07:30 Reel, off grid | 07:15 Short | none |
 | Lunch video | 12:30 Reel, off grid (on grid for at most 2 story videos a week) | 12:15 Short | 12:45 |
-| Evening carousel | 19:00, on grid | none | 19:30 photo post (lands as a draft) |
+| Evening carousel | 19:00, on grid | none | none (19:30 goes to one of the day's other videos instead) |
 | Night video | 20:30 Reel, off grid | none | none |
 
 Rules for volume:
