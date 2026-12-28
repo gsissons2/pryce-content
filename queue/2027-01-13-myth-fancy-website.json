@@ -1,0 +1,109 @@
+{
+ "id": "2027-01-13-myth-fancy-website",
+ "idea": "idea-025",
+ "format": "scene-video",
+ "funnel": "top",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-13T07:30:00+11:00",
+  "youtube": "2027-01-13T07:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "Small business website myth: you need a fancy website to look professional.\n\nMost customers arrive with one or two plain questions. Are you open? What do you sell? How much? How do I book or order? A site full of sliding photos, a menu saved as a picture and a feed that is still loading can look expensive and still answer none of them.\n\nA plain page that answers fast does more. Here is a quick way to check yours tonight:\n1. Open your website on your phone, not your computer.\n2. Write down the two questions customers ask you most.\n3. Count how many seconds it takes to find each answer on the first screen.\n4. If either takes more than a scroll, move it to the top.\n\nNothing here needs a new website. It needs the answers moved to where people look first.\n\nSave this, and try it tonight. Follow for one website fix a day.\n\n#smallbusinessowner #webdesign #websitetips #restaurantowner #australianbusiness",
+  "youtube": {
+   "title": "Myth: your small business needs a fancy website",
+   "description": "Customers arrive with plain questions: are you open, and how do I order or book? A fancy site can look expensive and answer neither. A plain page that answers fast does the job. Tonight, open your site on your phone and time how long the two questions take to answer. Follow for one website fix a day."
+  }
+ },
+ "hooks": [
+  {
+   "text": "Myth: your business needs a fancy website.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "A fancy website can still answer nothing.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Is your website fancy, or fast?",
+   "score": 7
+  },
+  {
+   "text": "Plain websites answer faster than fancy ones.",
+   "score": 6
+  },
+  {
+   "text": "Customers came with two questions. Does your site answer them?",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "scene": "kinetic",
+  "audience": "Business owners",
+  "voice": {
+   "oneTake": true
+  },
+  "phone": {
+   "screen": "corrabelle-before",
+   "side": "right",
+   "focus": "hero"
+  },
+  "beats": [
+   {
+    "text": "Myth: you need a *fancy* website.",
+    "vo": "[firm] Myth: you need a fancy website for your business."
+   },
+   {
+    "tag": "What customers ask first",
+    "text": "Open tonight? How do I *order*?",
+    "vo": "[curious] Customers ask plain things. Open tonight? How do I order?",
+    "phone": {
+     "focus": "menu-photo"
+    }
+   },
+   {
+    "text": "This pizza site answers *neither*.",
+    "vo": "[dry] This pizza site looks lovely, and answers neither.",
+    "phone": {
+     "focus": "order-note"
+    }
+   },
+   {
+    "bg": "blue",
+    "text": "This *plain* page answers both.",
+    "vo": "[upbeat] This plain page answers both.",
+    "phone": {
+     "screen": "corrabelle-after",
+     "focus": "call"
+    }
+   },
+   {
+    "tag": "For a motel or a trade",
+    "text": "Rooms tonight? Can you come *Saturday*?",
+    "vo": "[warm] Yours might be: rooms tonight? Can you come Saturday?"
+   },
+   {
+    "text": "",
+    "vo": "[warm] Save this. Put both answers at the top."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "What do your customers ask first?",
+   "headline": "Save this.",
+   "sub": "Write down the two questions customers ask most. Put both answers at the top of your website."
+  },
+  "trialReel": true
+ },
+ "published": {},
+ "experiment": {
+  "caption": "long",
+  "breadth": "broad",
+  "topic": "fancy-vs-plain",
+  "hookShape": "question"
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "id": "2027-01-16-tanglefern-first-line-story",
+ "idea": "idea-021",
+ "format": "story-video",
+ "funnel": "top",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-16T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Cottage website first line: read yours out loud tonight.\n‘Nestled in the heart of the Otway Ranges’ sounds lovely, but a stranger still can’t tell if you rent a cabin, a tent or a spa. Rebuilt: ‘Three rainforest cottages, each for two.’ Now they know what they’re booking.\n\nWhat does your first line say? Save this. Follow for one website fix a day.\n\n#bnbowner #accommodationmarketing #tourismbusiness #smallbusinessowner #webdesign"
+ },
+ "hooks": [
+  {
+   "text": "Read your website’s first line out loud.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "‘Nestled in the heart of…’ what, exactly?",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Does your first line say what you rent?",
+   "score": 7
+  },
+  {
+   "text": "A stranger can’t tell what you rent.",
+   "score": 7
+  },
+  {
+   "text": "Say your homepage out loud tonight.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "audience": "Cottage owners",
+  "business": "Tanglefern Cottages",
+  "trialReel": true,
+  "voice": {
+   "oneTake": true
+  },
+  "before": {
+   "screen": "screens/tanglefern-before.json"
+  },
+  "after": {
+   "screen": "screens/tanglefern-after.json"
+  },
+  "cta": {
+   "label": "Say your first line out loud",
+   "url": "Save this"
+  },
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Read your first line out loud.",
+    "vo": "[curious] Read your website's first line out loud. One line. Does it say what you rent?"
+   },
+   {
+    "show": "before",
+    "focus": "nestled",
+    "tags": "Nestled in the heart of…",
+    "text": "‘Nestled in the heart…’",
+    "vo": "[warm] This one: ‘Nestled in the heart of the Otways’."
+   },
+   {
+    "show": "before",
+    "focus": "nestled",
+    "tags": "A cabin? A tent? A spa?",
+    "text": "Nestled what? Can't tell.",
+    "vo": "[dry] Nestled what? A stranger can't tell."
+   },
+   {
+    "show": "after",
+    "focus": "answer",
+    "text": "Three rainforest cottages, each for two.",
+    "vo": "[upbeat] Rebuilt: three rainforest cottages, each for two."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "tap": true,
+    "text": "Now they know what they're booking.",
+    "vo": "[pleased] Now they know what they're booking."
+   },
+   {
+    "show": "end",
+    "text": "Say yours out loud.",
+    "vo": "[warm] Say yours out loud. Save this."
+   }
+  ],
+  "closeup": {
+   "before": "nestled",
+   "after": "answer"
+  },
+  "cover": {
+   "bg": "paper",
+   "text": "Read your website’s first line out loud."
+  },
+  "transition": "swipe",
+  "payoff": {
+   "kind": "booked",
+   "title": "Booking confirmed",
+   "sub": "Fern Cottage · Fri 5 to Sun 7 Feb"
+  },
+  "look": {
+   "before": "A typical cottage website",
+   "after": "The same site, rebuilt",
+   "bar": "none",
+   "barText": "Before / after",
+   "pill": "line",
+   "hookTag": "A cottage website, before and after"
+  }
+ },
+ "published": {},
+ "experiment": {
+  "caption": "medium",
+  "breadth": "niche",
+  "topic": "first-line",
+  "hookShape": "test-yourself"
+ }
+}

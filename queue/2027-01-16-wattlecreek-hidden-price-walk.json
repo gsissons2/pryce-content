@@ -1,0 +1,157 @@
+{
+ "id": "2027-01-16-wattlecreek-hidden-price-walk",
+ "idea": "idea-040",
+ "format": "race-video",
+ "funnel": "middle",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-16T12:30:00+11:00",
+  "youtube": "2027-01-16T12:15:00+11:00",
+  "tiktok": "2027-01-16T12:45:00+11:00"
+ },
+ "captions": {
+  "instagram": "Motel website prices: can a guest see your price without tapping?\nOn the usual motel site, three taps in, there’s still no price. So the guest checks Booking.com instead, and books there. Rebuilt, the price for their dates is on the first screen and one tap books it.\n\nComment AUDIT and I’ll check yours on a phone, or go to prycedigital.com/audit.\n\n#motelowner #accommodationmarketing #tourismbusiness #directbookings #smallbusinessowner",
+  "tiktok": "Motel owners: three taps and still no price, so the guest checks Booking.com. Can guests see your price? Comment AUDIT. #motelowner #accommodationmarketing #directbookings",
+  "youtube": {
+   "title": "Motel owners: hidden prices send guests to Booking.com",
+   "description": "A guest wants a price for the Australia Day weekend. On a typical motel website it takes three taps and still shows no price, so they check Booking.com instead. Rebuilt, the price is on the first screen and one tap books it. Free website check: prycedigital.com/audit"
+  }
+ },
+ "hooks": [
+  {
+   "text": "3 taps, and your website still hasn’t shown a price.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "Hidden prices send your guests to Booking.com.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Can a guest see your price without tapping?",
+   "score": 8
+  },
+  {
+   "text": "They want one thing first: the price.",
+   "score": 7
+  },
+  {
+   "text": "‘Rates shown once you select a room.’ They won’t.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "audience": "Motel owners",
+  "mode": "walk",
+  "business": "Wattle Creek Motel",
+  "before": {
+   "screen": "screens/wattlecreek-before.json"
+  },
+  "after": {
+   "screen": "screens/wattlecreek-after-ausday.json"
+  },
+  "clock": "20:05",
+  "labels": {
+   "left": "A typical motel site",
+   "right": "The same site, rebuilt"
+  },
+  "done": {
+   "left": "✕ Gone to Booking.com",
+   "right": "✓ Booked direct"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "8 pm. Where's the price?",
+    "vo": "[curious] Eight pm. A guest on your motel website wants an Australia Day room. Where's the price?"
+   },
+   {
+    "focus": "left-big",
+    "text": "Dates. Then ‘check availability’.",
+    "vo": "[brisk] They type their dates, then tap ‘check availability’.",
+    "left": [
+     {
+      "type": [
+       "23/01/2027",
+       "26/01/2027"
+      ],
+      "into": "engine",
+      "at": 0.3,
+      "cps": 20
+     },
+     {
+      "tap": "engine-button",
+      "at": 3.0
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "Three taps. Still no price.",
+    "vo": "[dry] Three taps. Still no price. So they check Booking.com instead.",
+    "left": [
+     {
+      "lost": true,
+      "at": 0.8
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "Rebuilt: their dates show a price.",
+    "vo": "[upbeat] Rebuilt, their dates show a price. One tap books.",
+    "right": [
+     {
+      "tap": "book",
+      "at": 1.6
+     },
+     {
+      "sheet": true,
+      "at": 1.85
+     }
+    ]
+   },
+   {
+    "focus": "end",
+    "text": "Comment AUDIT.",
+    "vo": "[warm] Show the price. Comment AUDIT for a free check."
+   }
+  ],
+  "sheets": {
+   "left": {
+    "kind": "web",
+    "title": "Select a room type",
+    "sub": "Room rates are displayed once you have selected your room type.",
+    "button": "OK"
+   },
+   "right": {
+    "kind": "booked",
+    "title": "Booking confirmed",
+    "sub": "Queen room · Sat 23 to Tue 26 Jan · booked direct"
+   }
+  },
+  "lost": {
+   "title": "Checking Booking.com instead",
+   "sub": "3 taps · no price shown"
+  },
+  "cta": {
+   "word": "AUDIT",
+   "kicker": "Can guests see your price?",
+   "sub": "A free check of your homepage on a phone, from Pryce Digital."
+  },
+  "trialReel": true
+ },
+ "published": {},
+ "experiment": {
+  "caption": "medium",
+  "breadth": "niche",
+  "topic": "hidden-prices",
+  "hookShape": "number"
+ }
+}

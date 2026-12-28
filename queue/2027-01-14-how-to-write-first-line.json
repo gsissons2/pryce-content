@@ -1,0 +1,128 @@
+{
+ "id": "2027-01-14-how-to-write-first-line",
+ "idea": "idea-023",
+ "format": "stat-carousel",
+ "funnel": "top",
+ "design": 2,
+ "schedule": {
+  "instagram": "2027-01-14T19:00:00+11:00",
+  "tiktok": "2027-01-14T19:30:00+11:00",
+  "linkedin": "2027-01-14T12:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "How to write a homepage headline for a small business website, in three steps. Most first lines say hello. Yours should say what you do.\n\nA first line has one job: a stranger reads it and knows if they’re in the right place. ‘Welcome to our website’ and ‘Quality you can trust’ don’t do that job, and they’re the most common first lines there are.\n\n1. Say what you do, in the words a customer uses. ‘Blocked drains’, not ‘plumbing solutions’.\n2. Say where. Your suburb, or the areas you go to.\n3. Say who it’s for. ‘Cabins for families’, ‘Open tonight’.\n\nPut them together and you get lines like ‘Blocked drains in Geelong, same day’ or ‘Beach cabins for families in Port Fairy’.\n\nThen check it on your phone: read it out loud, show it to someone for a few seconds, and look at what’s around it. If they can’t tell you what you do, try again.\n\nSave this, and rewrite your first line tonight. Follow for one website fix a day.\n\n#smallbusinessowner #webdesign #websitetips #copywriting #australianbusiness",
+  "tiktok": "How to write your website’s first line: what you do, where, and who it’s for. Save this and rewrite yours tonight. #smallbusinessowner #webdesign #websitetips",
+  "linkedin": "How to write a homepage headline for a small business website, in three steps.\n\n1. Say what you do, in the words a customer uses. ‘Blocked drains’, not ‘plumbing solutions’.\n2. Say where. Your suburb, or the areas you go to.\n3. Say who it’s for. ‘Cabins for families’, ‘Open tonight’.\n\nThen read it out loud. Save this, and rewrite your first line tonight. Follow Pryce Digital for one website fix a day.\n\n#smallbusinessowner #webdesign #websitetips"
+ },
+ "hooks": [
+  {
+   "text": "How to write the biggest words on your homepage.",
+   "structure": "how to",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Your first line should say 3 things. Most say hello.",
+   "structure": "3 diagnosis",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Delete ‘Welcome to our website’. Write this instead.",
+   "structure": "4 command",
+   "score": 7
+  },
+  {
+   "text": "What does the first line on your website say?",
+   "structure": "7 test yourself",
+   "score": 6
+  },
+  {
+   "text": "A homepage headline in 3 steps",
+   "structure": "1 promise and proof",
+   "score": 6
+  }
+ ],
+ "alt": [
+  "How to: write the top line of your homepage. 3 things it should say: what you do, where, and who it’s for.",
+  "Three things. 1, what you do, in the words a customer uses: ‘blocked drains’, not ‘plumbing solutions’. 2, where: your suburb, or the areas you go to. 3, who it’s for: ‘cabins for families’, ‘dogs welcome’. Keep it to one short sentence.",
+  "Then check it, on your own phone. 1, read it out loud: does it sound like you talking? 2, show a friend: can they say what you do, straight away? 3, look around it: are they the biggest words on the screen?",
+  "Worth keeping. Save this. Rewrite the top line of your homepage tonight. Follow for one website fix a day."
+ ],
+ "sources": [
+  "No study numbers in this post. The count of 3 is the number of steps."
+ ],
+ "data": {
+  "audience": "Business owners",
+  "hook": "How to write the biggest words on your homepage.",
+  "footer": "Save this for tonight",
+  "coverKicker": "The biggest words on your homepage",
+  "coverStat": {
+   "value": "3",
+   "label": "things they should say: what you do, where, and who it’s for."
+  },
+  "cover": {
+   "layout": "number",
+   "bg": "ink"
+  },
+  "slides": [
+   {
+    "type": "list",
+    "kicker": "The biggest words on your homepage say",
+    "title": "Three things.",
+    "size": 84,
+    "items": [
+     {
+      "title": "What you do",
+      "body": "In their words: ‘blocked drains’, not ‘plumbing solutions’."
+     },
+     {
+      "title": "Where",
+      "body": "Your suburb, or the areas you go to."
+     },
+     {
+      "title": "Who it’s for",
+      "body": "‘Cabins for families.’ ‘Dogs welcome.’"
+     }
+    ],
+    "foot": "Keep it to one short sentence."
+   },
+   {
+    "type": "list",
+    "kicker": "Then check it",
+    "title": "On your own phone.",
+    "size": 84,
+    "items": [
+     {
+      "title": "Read it out loud",
+      "body": "Does it sound like you talking?"
+     },
+     {
+      "title": "Show a friend",
+      "body": "Can they say what you do, straight away?"
+     },
+     {
+      "title": "Look around it",
+      "body": "Are they the biggest words on the screen?"
+     }
+    ],
+    "foot": "On your phone, not your computer"
+   },
+   {
+    "type": "cta",
+    "cta": {
+     "kicker": "Worth keeping",
+     "headline": "Save this. Rewrite the top line of your homepage tonight.",
+     "sub": "Follow for one website fix a day."
+    }
+   }
+  ]
+ },
+ "published": {},
+ "experiment": {
+  "caption": "long",
+  "breadth": "anyone",
+  "topic": "first-line",
+  "hookShape": "question"
+ }
+}

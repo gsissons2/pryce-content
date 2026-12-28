@@ -1,0 +1,116 @@
+{
+ "id": "2027-01-15-first-three-seconds",
+ "idea": "idea-013",
+ "format": "scene-video",
+ "funnel": "top",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-15T07:30:00+11:00",
+  "youtube": "2027-01-15T07:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "Small business website tip: what a new customer looks for in the first 3 seconds. One thing: is this what I need?\nA top line that says ‘Welcome’ answers nothing. One that says what you do, where, and how to book or order answers it in a second. Motel, plumber or café, the rule is the same.\n\nSave this, and read the big words at the top of your own website tonight. Follow for one website fix a day.\n\n#smallbusinessowner #webdesign #websitetips #australianbusiness #smallbusinesstips",
+  "youtube": {
+   "title": "What customers look at first on your website",
+   "description": "Someone opens your website. They don’t look at the logo. They read the first line and ask: is this what I need? A first line that says ‘Welcome’ answers nothing. One that says what you do, and that you’re open, answers it in a second. Save this and read your own first line tonight. Follow for one website fix a day."
+  }
+ },
+ "hooks": [
+  {
+   "text": "Where do customers look in the first 3 seconds on your website?",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "Customers don’t look at your logo first.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Your first line has one second to answer.",
+   "score": 7
+  },
+  {
+   "text": "Read your homepage’s first line like a stranger.",
+   "score": 6
+  },
+  {
+   "text": "‘Welcome’ is the weakest first line you can write.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "scene": "kinetic",
+  "audience": "Business owners",
+  "voice": {
+   "oneTake": true
+  },
+  "phone": {
+   "screen": "fernleaf-before",
+   "side": "right",
+   "focus": "slider"
+  },
+  "beats": [
+   {
+    "text": "Your website: the first 3 *seconds*.",
+    "vo": "[curious] The first three seconds on your website. What do people want?",
+    "phone": {
+     "focus": 0.1
+    }
+   },
+   {
+    "tag": "They want to know",
+    "text": "Is this what I *need*?",
+    "vo": "Just one thing: is this what I need?",
+    "phone": {
+     "focus": 0.3
+    }
+   },
+   {
+    "text": "This café’s top says *welcome*.",
+    "vo": "[dry] This café’s top line just says welcome.",
+    "phone": {
+     "focus": "slider"
+    }
+   },
+   {
+    "bg": "blue",
+    "text": "This one: *brunch*, Northcote, order here.",
+    "vo": "[upbeat] This one: all-day brunch in Northcote, and order here.",
+    "phone": {
+     "screen": "fernleaf-after",
+     "focus": "open-now"
+    }
+   },
+   {
+    "tag": "Motel, plumber, café",
+    "text": "Say what you *do*, first.",
+    "vo": "[warm] Motel, plumber or café: say what you do, first.",
+    "phone": {
+     "screen": "southgate-after",
+     "focus": "hero"
+    }
+   },
+   {
+    "text": "",
+    "vo": "[warm] Save this. Read the top of your website tonight."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "What do the big words at the top of yours say?",
+   "headline": "Save this.",
+   "sub": "Read them like a stranger tonight."
+  },
+  "trialReel": true
+ },
+ "published": {},
+ "experiment": {
+  "caption": "medium",
+  "breadth": "broad",
+  "topic": "first-line",
+  "hookShape": "question"
+ }
+}

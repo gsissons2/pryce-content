@@ -1,0 +1,141 @@
+{
+ "id": "2027-01-17-tidewhistle-more-expensive-race",
+ "idea": "idea-012",
+ "format": "race-video",
+ "funnel": "top",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-17T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Cabin park website: same cabins, two homepages. Which one gets booked?\nOne opens with ‘Welcome to’ and a search form. The other says cabins on the water, dogs welcome, and books in one tap.\n\nWhich one’s yours? Save this. Follow for one website fix a day.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #tourismbusiness #webdesign"
+ },
+ "hooks": [
+  {
+   "text": "Same cabins, two homepages. Which one gets booked?",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Two homepages. Only one feels worth booking.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "‘Welcome to’ or ‘cabins on the water’?",
+   "score": 7
+  },
+  {
+   "text": "Which of these cabin websites feels more expensive?",
+   "score": 7
+  },
+  {
+   "text": "Your homepage sets the price in their head.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "audience": "Cabin park owners",
+  "business": "Tidewhistle Cabins",
+  "before": {
+   "screen": "screens/tidewhistle-before.json"
+  },
+  "after": {
+   "screen": "screens/tidewhistle-after.json"
+  },
+  "clock": "18:20",
+  "labels": {
+   "left": "A typical cabin park site",
+   "right": "The same site, rebuilt"
+  },
+  "done": {
+   "left": "✕ Still searching",
+   "right": "✓ Booked"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "6:20. Same cabins. Which gets booked?",
+    "vo": "[curious] It's 6:20 in the evening. Same cabins, two homepages. Which one gets booked?"
+   },
+   {
+    "focus": "left",
+    "text": "‘Welcome to…’ Then a search form.",
+    "vo": "[dry] This one: ‘Welcome to Tidewhistle Cabins’... then a search form.",
+    "left": [
+     {
+      "tap": "engine",
+      "at": 1.8
+     }
+    ]
+   },
+   {
+    "focus": "right",
+    "text": "Cabins on the water. Dogs welcome.",
+    "vo": "[warm] This one: cabins on the water, and dogs welcome.",
+    "right": [
+     {
+      "tap": "dogs",
+      "at": 0.9
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "It books in one tap.",
+    "vo": "[pleased] And it books in one tap.",
+    "right": [
+     {
+      "tap": "book",
+      "at": 0.6
+     },
+     {
+      "sheet": true,
+      "at": 0.85
+     }
+    ]
+   },
+   {
+    "focus": "end",
+    "text": "Say what's special. Let them book.",
+    "vo": "[warm] Say what's special, and let them book. Save this."
+   }
+  ],
+  "sheets": {
+   "left": {
+    "kind": "web",
+    "title": "Search availability",
+    "sub": "Please enter your dates to search.",
+    "button": "OK"
+   },
+   "right": {
+    "kind": "booked",
+    "title": "Booking confirmed",
+    "sub": "Dog-friendly cabin · Fri 22 to Sun 24 Jan"
+   }
+  },
+  "lost": {
+   "title": "Still searching",
+   "sub": "No price · no cabin shown"
+  },
+  "cta": {
+   "mode": "save",
+   "kicker": "Say what's special. Let them book.",
+   "headline": "Save this.",
+   "sub": "Look at your own homepage tonight."
+  },
+  "trialReel": true
+ },
+ "published": {},
+ "experiment": {
+  "caption": "medium",
+  "breadth": "niche",
+  "topic": "feels-more-expensive",
+  "hookShape": "which-would-you-pick"
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "id": "2027-01-11-thornquill-nine-pm-story",
+ "idea": "idea-015",
+ "format": "story-video",
+ "funnel": "top",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-11T12:30:00+11:00",
+  "youtube": "2027-01-11T12:15:00+11:00",
+  "tiktok": "2027-01-11T12:45:00+11:00"
+ },
+ "captions": {
+  "instagram": "Motel website after hours: what does a guest find when they look you up at 9 pm?\n\nMost motel websites are written for the daytime. Reception is open, someone answers the phone, and the website only has to say hello. But a lot of people plan a trip at night, on the couch, after the kids are in bed. That is when your website is the only one working.\n\nTry this tonight, after 9 pm, on your phone:\n1. Look up your own motel and open the website.\n2. Try to ring. Does the page tell you reception has shut?\n3. Tap Book. Does it take the booking on your own page, or send you to another website?\n4. Count how long it takes to see a price for this Friday.\n\nThe rebuilt version in the video has the dates filled in, the price on the first screen and one Book button that books on the motel's own page. Nobody needs to be awake for it.\n\nSave this. Follow for one website fix a day.\n\n#motelowner #accommodationmarketing #tourismbusiness #smallbusinessowner #webdesign",
+  "tiktok": "Motel owners: look up your own website after 9 pm tonight. Can a guest still book? #motelowner #accommodationmarketing #webdesign",
+  "youtube": {
+   "title": "Motel owners: your website at 9 pm, when reception is shut",
+   "description": "A guest finds a typical motel website at 9 pm. Reception shut at 8 and the Book Now button sends them to another website. Rebuilt, the dates are already in and one press books it on the motel's own page. Try your own website after 9 pm tonight. Follow for one website fix a day."
+  }
+ },
+ "hooks": [
+  {
+   "text": "It’s 9 pm. Can a guest still book your motel?",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "Look up your own motel website after 9 pm tonight.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Reception shut at 8. Your website didn’t.",
+   "score": 7
+  },
+  {
+   "text": "Your website is the only one working at night.",
+   "score": 7
+  },
+  {
+   "text": "Where does your Book Now button go at 9 pm?",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "audience": "Motel owners",
+  "business": "Thornquill Motel",
+  "trialReel": true,
+  "voice": {
+   "oneTake": true
+  },
+  "before": {
+   "screen": "screens/thornquill-before.json"
+  },
+  "after": {
+   "screen": "screens/thornquill-after.json"
+  },
+  "cta": {
+   "label": "Check your website after 9 pm",
+   "url": "Save this"
+  },
+  "beats": [
+   {
+    "show": "hook",
+    "text": "9 pm. Can they book?",
+    "vo": "[curious] Nine pm. A guest finds your motel website. Can they book?"
+   },
+   {
+    "show": "before",
+    "focus": "phone",
+    "tags": "Reception: 8am to 8pm",
+    "text": "Reception shut at eight.",
+    "vo": "[dry] They go to ring you. Reception shut at eight."
+   },
+   {
+    "show": "before",
+    "focus": "booknow",
+    "tap": true,
+    "tags": "They give up here",
+    "text": "Book Now opens a different website.",
+    "vo": "[flat] So they tap Book Now. It opens a different website."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "text": "Rebuilt: pick dates right here.",
+    "vo": "[upbeat] The same website, rebuilt. They pick their dates right here."
+   },
+   {
+    "show": "after",
+    "focus": "booking",
+    "tap": true,
+    "text": "One tap. Booked at 9 pm.",
+    "vo": "[pleased] One tap. Booked at nine pm."
+   },
+   {
+    "show": "end",
+    "text": "Can guests book you after nine?",
+    "vo": "[warm] Can guests book you after nine? Save this."
+   }
+  ],
+  "closeup": {
+   "before": "booknow",
+   "after": "booking"
+  },
+  "cover": {
+   "bg": "ink",
+   "text": "It’s 9 pm. Can a guest still book you?"
+  },
+  "transition": "swipe",
+  "payoff": {
+   "kind": "booked",
+   "title": "Booking confirmed",
+   "sub": "Garden queen · Fri 15 to Sun 17 Jan · booked at 9:04 pm"
+  },
+  "look": {
+   "before": "A typical motel website",
+   "after": "The same site, rebuilt",
+   "bar": "none",
+   "barText": "Before / after",
+   "pill": "line",
+   "hookTag": "A motel website at 9 pm"
+  }
+ },
+ "published": {},
+ "experiment": {
+  "caption": "long",
+  "breadth": "niche",
+  "topic": "after-hours-booking",
+  "hookShape": "question"
+ }
+}

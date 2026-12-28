@@ -1,0 +1,131 @@
+{
+ "id": "2027-01-15-after-hours-call-receipt",
+ "idea": "idea-039",
+ "format": "scene-video",
+ "funnel": "middle",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-15T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Roofer website after hours: what happens when your homepage says ‘office hours, 8 to 4’ and it storms on Saturday night?\n\nThe person with water coming through the ceiling rings you. Nobody answers and the website only gives weekday hours, so they ring the next roofer. A typical emergency job like that, a call-out and two hours of tarp and repair, is around $400, and you never hear about it.\n\nFour things to check on your own homepage tonight:\n1. Does it say whether you take emergency or after-hours calls?\n2. Is there a number someone can press to ring you, right at the top?\n3. If you can’t answer, can they leave a message on the site: name, suburb, what’s wrong?\n4. Does your Google listing show the same hours as your website?\n\nIf you don’t do after-hours work, say that too, and say when you’re back. A clear no beats a caller guessing.\n\nComment AUDIT for a free check of your website. I’ll message you a link to book it, then open your homepage on a phone and tell you what I’d fix first, in plain English.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #plumbingbusiness"
+ },
+ "hooks": [
+  {
+   "text": "Your website says ‘office hours, 8 to 4’. Then it storms.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "A $400 storm job you never heard about.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Saturday night, water through the ceiling. Who do they ring?",
+   "score": 8
+  },
+  {
+   "text": "Does your website say who to call after hours?",
+   "score": 7
+  },
+  {
+   "text": "Your office hours send the night jobs to the next roofer.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "sources": [
+  "The sums: a typical emergency roof call-out of $180 plus 2 hours of tarp and repair at $110 an hour ($220) is $400; typical rates, not a claim about a real business"
+ ],
+ "data": {
+  "scene": "receipt",
+  "audience": "Roofers",
+  "voice": {
+   "oneTake": true
+  },
+  "receipt": {
+   "title": "One Saturday night call",
+   "sub": "Leak in the ceiling · Croydon"
+  },
+  "phone": {
+   "screen": "tarrowby-before",
+   "focus": "hours"
+  },
+  "beats": [
+   {
+    "text": "Office hours, 8 to 4.",
+    "vo": "[dry] Your website says office hours, eight to four. Then it storms on Saturday night.",
+    "lines": [
+     {
+      "head": "MISSED CALL · SAT 9:40 PM"
+     },
+     {
+      "l": "Leak in the ceiling",
+      "r": "Rang you"
+     }
+    ]
+   },
+   {
+    "text": "They ring the next roofer.",
+    "vo": "[flat] Nobody answers, so they ring the next roofer.",
+    "lines": [
+     {
+      "l": "Emergency call-out",
+      "r": "$180.00"
+     },
+     {
+      "l": "Tarp and repair, 2 hours",
+      "r": "$220.00"
+     },
+     {
+      "rule": true
+     },
+     {
+      "l": "The job",
+      "r": "$400.00",
+      "big": true
+     }
+    ]
+   },
+   {
+    "text": "A $400 job, never heard about.",
+    "vo": "[serious] That’s a four hundred dollar job you never heard about.",
+    "lines": [
+     {
+      "l": "Paid to you",
+      "r": "$0.00",
+      "red": true,
+      "big": true
+     }
+    ]
+   },
+   {
+    "text": "After-hours number at the top.",
+    "vo": "[upbeat] Put an after-hours number at the top of your homepage.",
+    "phone": {
+     "screen": "tarrowby-after",
+     "focus": "call"
+    }
+   },
+   {
+    "text": "",
+    "vo": "[warm] Comment AUDIT for a free check."
+   }
+  ],
+  "cta": {
+   "word": "AUDIT",
+   "kicker": "Does your website say who to call at night?",
+   "sub": "Comment the word AUDIT and I’ll message you a link to book a free check of your website."
+  },
+  "trialReel": true
+ },
+ "published": {},
+ "experiment": {
+  "caption": "long",
+  "breadth": "niche",
+  "topic": "after-hours",
+  "hookShape": "number"
+ }
+}

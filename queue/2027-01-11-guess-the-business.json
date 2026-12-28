@@ -1,0 +1,113 @@
+{
+ "id": "2027-01-11-guess-the-business",
+ "idea": "idea-007",
+ "format": "scene-video",
+ "funnel": "top",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-11T07:30:00+11:00",
+  "youtube": "2027-01-11T07:15:00+11:00"
+ },
+ "captions": {
+  "instagram": "Small business website game: guess the business from the big words at the top of its homepage.\n‘Powering your future.’ A bank? A gym? It’s an electrician, and the website never says so. A plumber whose homepage opens with ‘Blocked drain? No hot water?’ is clear in one second.\n\nSave this. Could a stranger guess your business from the top of your website? Follow for one website fix a day.\n\n#smallbusinessowner #webdesign #websitetips #tradiebusiness #australianbusiness",
+  "youtube": {
+   "title": "Guess the business from its website’s first line",
+   "description": "‘Powering your future.’ A bank? A gym? It’s an electrician, and the first line never says so. Compare a plumber’s site that opens with ‘Blocked drain? No hot water?’. Could a stranger guess your business from your first line? Follow for one website fix a day."
+  }
+ },
+ "hooks": [
+  {
+   "text": "Guess the business from its first line.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "‘Powering your future.’ What does this business do?",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Could a stranger guess your business from your website?",
+   "score": 7
+  },
+  {
+   "text": "This electrician’s website never says electrician.",
+   "score": 7
+  },
+  {
+   "text": "Your first line should say what you do.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "scene": "kinetic",
+  "audience": "Business owners",
+  "voice": {
+   "oneTake": true
+  },
+  "phone": {
+   "screen": "coppervane-before",
+   "side": "right",
+   "focus": "stock-hero"
+  },
+  "beats": [
+   {
+    "text": "Guess the business from its *website*.",
+    "vo": "[curious] Can you guess this business from its website? Read the big words at the top.",
+    "phone": {
+     "focus": "header"
+    }
+   },
+   {
+    "tag": "The big words at the top",
+    "text": "‘*Powering* your future.’",
+    "vo": "[dry] Powering your future. A bank? A gym?",
+    "phone": {
+     "focus": "stock-hero"
+    }
+   },
+   {
+    "text": "It’s an *electrician*.",
+    "vo": "[flat] It’s an electrician. The website never says so.",
+    "phone": {
+     "focus": "about"
+    }
+   },
+   {
+    "bg": "blue",
+    "tag": "A plumber’s top line",
+    "text": "‘Blocked *drain*? No hot water?’",
+    "vo": "[upbeat] Now this one. Blocked drain? No hot water?",
+    "phone": {
+     "screen": "southgate-after",
+     "focus": "hero"
+    }
+   },
+   {
+    "bg": "blue",
+    "text": "A *plumber*. Clear in one second.",
+    "vo": "A plumber. Clear in one second."
+   },
+   {
+    "text": "",
+    "vo": "[warm] Save this. Could a stranger guess yours?"
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Could a stranger guess your business?",
+   "headline": "Save this.",
+   "sub": "Read the big words at the top of your website tonight."
+  },
+  "trialReel": true
+ },
+ "published": {},
+ "experiment": {
+  "caption": "medium",
+  "breadth": "broad",
+  "topic": "first-line",
+  "hookShape": "which-would-you-pick"
+ }
+}

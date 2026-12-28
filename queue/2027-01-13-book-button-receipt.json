@@ -1,0 +1,140 @@
+{
+ "id": "2027-01-13-book-button-receipt",
+ "idea": "idea-037",
+ "format": "scene-video",
+ "funnel": "middle",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-13T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Motel website Book button: press yours tonight and see where it goes.\nIf it opens Booking.com, a guest who found you on your own website still costs you commission. Three nights at $150 is $450, and 15% of that is $67.50.\nYour own booking page is the part of your website where guests pick dates, see the price and pay you directly.\n\nI’m Graham from Pryce Digital. Comment AUDIT and I’ll message you a link to a free check of your website: I open your homepage on a phone and tell you what I’d fix first, starting with where your Book button goes.\n\n#motelowner #accommodationmarketing #smallbusinessowner #tourismbusiness #australianbusiness"
+ },
+ "hooks": [
+  {
+   "text": "Where does the Book button on your website go?",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "Your own Book button opens Booking.com.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Booking.com kept $67.50 of a guest who found your website.",
+   "score": 8
+  },
+  {
+   "text": "Press your Book button tonight.",
+   "score": 6
+  },
+  {
+   "text": "3 nights, $450, and $67.50 to Booking.com.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "sources": [
+  "Commission rate: Booking.com says its standard commission is ‘at the global average of around 15 per cent’; operators report 12 to 15 per cent (ABC News, 30 May 2026, abc.net.au/news/2026-05-30/booking-com-price-parity-clauses/106727746)",
+  "The sums: 3 nights at $150 is $450; 15% of $450 is $67.50, leaving $382.50 (a typical rate, not a claim about a real motel)",
+  "Card fees apply to direct bookings and are not included"
+ ],
+ "data": {
+  "scene": "receipt",
+  "audience": "Motel owners",
+  "voice": {
+   "oneTake": true
+  },
+  "receipt": {
+   "title": "One motel booking",
+   "sub": "Queen room · Fri 22 to Mon 25 Jan"
+  },
+  "phone": {
+   "screen": "reedmoor-before",
+   "focus": "book"
+  },
+  "beats": [
+   {
+    "text": "Where does your Book button go?",
+    "vo": "[curious] Press the Book button on your motel website. Where does it go?",
+    "lines": [
+     {
+      "l": "Found you on",
+      "r": "Your website"
+     }
+    ]
+   },
+   {
+    "text": "It opens Booking.com.",
+    "vo": "[dry] It opens Booking.com. So the guest books three nights there.",
+    "lines": [
+     {
+      "l": "Booked through",
+      "r": "Booking.com",
+      "red": true
+     },
+     {
+      "l": "3 nights x $150",
+      "r": "$450.00"
+     }
+    ]
+   },
+   {
+    "text": "Booking.com keeps $67.50.",
+    "vo": "[flat] Booking.com keeps sixty-seven fifty of it.",
+    "lines": [
+     {
+      "l": "Booking.com keeps 15%",
+      "r": "-$67.50",
+      "red": true
+     },
+     {
+      "rule": true
+     },
+     {
+      "l": "You are paid",
+      "r": "$382.50",
+      "big": true
+     }
+    ]
+   },
+   {
+    "text": "Use your own booking page.",
+    "vo": "[upbeat] Use your own booking page. Guests pay you, and you keep the lot.",
+    "phone": {
+     "screen": "reedmoor-after",
+     "focus": "booking"
+    },
+    "lines": [
+     {
+      "rule": true
+     },
+     {
+      "l": "Booked on your own website",
+      "r": "$450.00",
+      "big": true
+     }
+    ]
+   },
+   {
+    "text": "",
+    "vo": "[warm] I’m Graham from Pryce Digital. Comment AUDIT for a free check."
+   }
+  ],
+  "cta": {
+   "word": "AUDIT",
+   "kicker": "No booking page of your own?",
+   "sub": "I’m Graham from Pryce Digital. Comment AUDIT for a free check of your website."
+  },
+  "trialReel": true
+ },
+ "published": {},
+ "experiment": {
+  "caption": "medium",
+  "breadth": "niche",
+  "topic": "book-button",
+  "hookShape": "question"
+ }
+}

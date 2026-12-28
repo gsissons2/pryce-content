@@ -1,0 +1,128 @@
+{
+ "id": "2027-01-16-how-to-ten-second-test",
+ "idea": "idea-019",
+ "format": "stat-carousel",
+ "funnel": "top",
+ "design": 2,
+ "schedule": {
+  "instagram": "2027-01-16T19:00:00+11:00",
+  "tiktok": "2027-01-16T19:30:00+11:00",
+  "linkedin": "2027-01-16T12:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "Website phone test: can a customer call you within ten seconds of opening your site?\n\n1. Open your website on your phone, not your computer.\n2. Start counting, and find your phone number.\n3. Tap it. The call should start.\n\nIf you counted past ten, put a call button at the top of the page.\n\nSave this, and do the test tonight. Follow for one website fix a day.\n\n#smallbusinessowner #webdesign #websitetips #tradiebusiness #australianbusiness",
+  "tiktok": "The ten-second phone test: open your website, find your number, tap it. Save this and try it tonight. #smallbusinessowner #webdesign #websitetips",
+  "linkedin": "Website phone test: can a customer call you within ten seconds of opening your site?\n\n1. Open your website on your phone, not your computer.\n2. Start counting, and find your phone number.\n3. Tap it. The call should start.\n\nIf you counted past ten, put a call button at the top of the page.\n\nSave this, and do the test tonight. Follow Pryce Digital for one website fix a day.\n\n#smallbusinessowner #webdesign #websitetips"
+ },
+ "hooks": [
+  {
+   "text": "How to test your website in ten seconds.",
+   "structure": "how to",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Can someone call you within ten seconds of opening your site?",
+   "structure": "7 test yourself",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Open your website. Start counting.",
+   "structure": "4 command",
+   "score": 7
+  },
+  {
+   "text": "The phone test most websites fail",
+   "structure": "3 diagnosis",
+   "score": 6
+  },
+  {
+   "text": "3 steps, ten seconds, one phone",
+   "structure": "1 promise and proof",
+   "score": 6
+  }
+ ],
+ "alt": [
+  "How to, in plain English. 3 steps. How to test your website in ten seconds, on your own phone.",
+  "The test. 1, open your website on your phone, not your computer. 2, start counting and find your number. 3, tap it: the call should start.",
+  "If it took too long. 1, put a call button at the top. 2, make the number tappable. 3, say when you answer.",
+  "Worth keeping. Save this. Do the test tonight. Follow for one website fix a day."
+ ],
+ "sources": [
+  "No study numbers in this post. The count of 3 is the number of steps; ten seconds is the length of the test, not a finding."
+ ],
+ "data": {
+  "audience": "Business owners",
+  "hook": "How to test your website in ten seconds.",
+  "footer": "Your phone · your website · tonight",
+  "coverKicker": "How to, in plain English",
+  "coverStat": {
+   "value": "3",
+   "label": "steps on your own phone. Can a customer call you before you count to ten?"
+  },
+  "cover": {
+   "layout": "type",
+   "bg": "ink"
+  },
+  "slides": [
+   {
+    "type": "list",
+    "kicker": "Can they call you?",
+    "title": "The test.",
+    "size": 84,
+    "items": [
+     {
+      "title": "Open it on your phone",
+      "body": "Not your computer. Your customers use a phone."
+     },
+     {
+      "title": "Count, and find your number",
+      "body": "Is it on the first screen, or at the bottom?"
+     },
+     {
+      "title": "Tap it",
+      "body": "The call should start. Did it?"
+     }
+    ],
+    "foot": "If you got past ten, keep swiping"
+   },
+   {
+    "type": "list",
+    "kicker": "Took too long?",
+    "title": "Then fix it.",
+    "size": 84,
+    "items": [
+     {
+      "title": "A call button up top",
+      "body": "Big, where a thumb lands first."
+     },
+     {
+      "title": "A number you can tap",
+      "body": "Not a picture of the number."
+     },
+     {
+      "title": "Say when you answer",
+      "body": "‘We pick up seven days’, beside the button."
+     }
+    ],
+    "foot": "Then do the test again"
+   },
+   {
+    "type": "cta",
+    "cta": {
+     "kicker": "Worth keeping",
+     "headline": "Save this. Do the test tonight.",
+     "sub": "Follow for one website fix a day."
+    }
+   }
+  ]
+ },
+ "published": {},
+ "experiment": {
+  "caption": "medium",
+  "breadth": "anyone",
+  "topic": "phone-test",
+  "hookShape": "test-yourself"
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "id": "2027-01-12-never-say-these-words",
+ "idea": "idea-283",
+ "format": "scene-video",
+ "funnel": "top",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-12T20:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Homepage words to never use: three that tell a customer nothing.\n1. Quality. Everyone says it.\n2. You can trust us. Says who?\n3. All areas. Which ones?\nSwap them for what you do and where you do it.\n\nSave this. Which one is on yours? Follow for one website fix a day.\n\n#smallbusinessowner #webdesign #websitetips #tradiebusiness #australianbusiness"
+ },
+ "hooks": [
+  {
+   "text": "Never open your homepage with these 3 words.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "3 words that waste your homepage’s first line.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Delete these words from your website tonight.",
+   "score": 7
+  },
+  {
+   "text": "‘Quality’ tells a customer nothing.",
+   "score": 6
+  },
+  {
+   "text": "Everyone’s homepage says the same 3 words.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "scene": "kinetic",
+  "audience": "Business owners",
+  "voice": {
+   "oneTake": true
+  },
+  "phone": {
+   "screen": "stormwren-before",
+   "side": "right",
+   "focus": "headline"
+  },
+  "beats": [
+   {
+    "text": "Never open your homepage with *these*.",
+    "vo": "[firm] Never open your homepage with these three words."
+   },
+   {
+    "tag": "Word 1",
+    "text": "*Quality*. Everyone says it.",
+    "vo": "One. Quality. Everyone says it.",
+    "phone": {
+     "focus": "headline"
+    }
+   },
+   {
+    "tag": "Word 2",
+    "text": "You can *trust*. Says who?",
+    "vo": "[dry] Two. You can trust us. Says who?",
+    "phone": {
+     "focus": "headline"
+    }
+   },
+   {
+    "tag": "Word 3",
+    "text": "All *areas*. Which ones?",
+    "vo": "Three. All areas. Which ones?",
+    "phone": {
+     "focus": "areas"
+    }
+   },
+   {
+    "bg": "blue",
+    "text": "Say what you *do*, and where.",
+    "vo": "[upbeat] Instead, say what you do, and where.",
+    "phone": {
+     "screen": "stormwren-after",
+     "focus": "headline"
+    }
+   },
+   {
+    "text": "",
+    "vo": "[warm] Save this. Which one is on yours?"
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Which one is on your homepage?",
+   "headline": "Save this.",
+   "sub": "Swap it for what you do, and where."
+  },
+  "trialReel": true
+ },
+ "published": {},
+ "experiment": {
+  "caption": "medium",
+  "breadth": "broad",
+  "topic": "homepage-words",
+  "hookShape": "list"
+ }
+}

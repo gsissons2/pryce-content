@@ -49,8 +49,11 @@
     "kind": "seed",
     "note": "Seeded 22 Dec 2026 from the content-OS reel review"
    },
-   "status": "new",
-   "specs": [],
+   "status": "scheduled",
+   "specs": [
+    "2027-01-13-coppervane-glow-up",
+    "2027-01-15-coppervane-glow-up-story"
+   ],
    "added": "2026-12-22"
   },
   {
@@ -133,8 +136,10 @@
     "kind": "seed",
     "note": "Seeded 22 Dec 2026 from the content-OS reel review"
    },
-   "status": "new",
-   "specs": [],
+   "status": "scheduled",
+   "specs": [
+    "2027-01-17-marramlea-summer-colours"
+   ],
    "added": "2026-12-22"
   },
   {
@@ -154,8 +159,10 @@
     "kind": "seed",
     "note": "Seeded 22 Dec 2026 from the content-OS reel review"
    },
-   "status": "new",
-   "specs": [],
+   "status": "scheduled",
+   "specs": [
+    "2027-01-11-guess-the-business"
+   ],
    "added": "2026-12-22"
   },
   {
@@ -175,8 +182,10 @@
     "kind": "seed",
     "note": "Seeded 22 Dec 2026 from the content-OS reel review"
    },
-   "status": "new",
-   "specs": [],
+   "status": "scheduled",
+   "specs": [
+    "2027-01-12-brindlow-call-first-race"
+   ],
    "added": "2026-12-22"
   },
   {
@@ -196,8 +205,10 @@
     "kind": "seed",
     "note": "Seeded 22 Dec 2026 from the content-OS reel review"
    },
-   "status": "new",
-   "specs": [],
+   "status": "scheduled",
+   "specs": [
+    "2027-01-17-tarrowby-rate-out-of-ten-story"
+   ],
    "added": "2026-12-22"
   },
   {
@@ -217,8 +228,10 @@
     "kind": "seed",
     "note": "Seeded 22 Dec 2026 from the content-OS reel review"
    },
-   "status": "new",
-   "specs": [],
+   "status": "scheduled",
+   "specs": [
+    "2027-01-14-sallowmere-spot-differences-race"
+   ],
    "added": "2026-12-22"
   },
   {
@@ -259,8 +272,10 @@
     "kind": "seed",
     "note": "Seeded 22 Dec 2026 from the content-OS reel review"
    },
-   "status": "new",
-   "specs": [],
+   "status": "scheduled",
+   "specs": [
+    "2027-01-17-tidewhistle-more-expensive-race"
+   ],
    "added": "2026-12-22"
   },
   {
@@ -280,8 +295,10 @@
     "kind": "seed",
     "note": "Seeded 22 Dec 2026 from the content-OS reel review"
    },
-   "status": "new",
-   "specs": [],
+   "status": "scheduled",
+   "specs": [
+    "2027-01-15-first-three-seconds"
+   ],
    "added": "2026-12-22"
   },
   {
@@ -301,8 +318,10 @@
     "kind": "seed",
     "note": "Seeded 22 Dec 2026 from the content-OS reel review"
    },
-   "status": "new",
-   "specs": [],
+   "status": "scheduled",
+   "specs": [
+    "2027-01-13-thistlewick-try-to-book-walk"
+   ],
    "added": "2026-12-22"
   },
   {
@@ -322,8 +341,10 @@
     "kind": "seed",
     "note": "Seeded 22 Dec 2026 from the content-OS reel review"
    },
-   "status": "new",
-   "specs": [],
+   "status": "scheduled",
+   "specs": [
+    "2027-01-11-thornquill-nine-pm-story"
+   ],
    "added": "2026-12-22"
   },
   {
@@ -343,8 +364,10 @@
     "kind": "seed",
     "note": "Seeded 22 Dec 2026 from the content-OS reel review"
    },
-   "status": "new",
-   "specs": [],
+   "status": "scheduled",
+   "specs": [
+    "2027-01-11-mum-reads-your-website"
+   ],
    "added": "2026-12-22"
   },
   {
@@ -406,8 +429,10 @@
     "kind": "seed",
     "note": "Seeded 22 Dec 2026 from the content-OS reel review"
    },
-   "status": "new",
-   "specs": [],
+   "status": "scheduled",
+   "specs": [
+    "2027-01-16-how-to-ten-second-test"
+   ],
    "added": "2026-12-22"
   },
   {
@@ -448,8 +473,10 @@
     "kind": "seed",
     "note": "Seeded 22 Dec 2026 from the content-OS reel review"
    },
-   "status": "new",
-   "specs": [],
+   "status": "scheduled",
+   "specs": [
+    "2027-01-16-tanglefern-first-line-story"
+   ],
    "added": "2026-12-22"
   },
   {
@@ -490,8 +517,10 @@
     "kind": "seed",
     "note": "Seeded 22 Dec 2026 from the content-OS reel review"
    },
-   "status": "new",
-   "specs": [],
+   "status": "scheduled",
+   "specs": [
+    "2027-01-14-how-to-write-first-line"
+   ],
    "added": "2026-12-22"
   },
   {
@@ -532,8 +561,10 @@
     "kind": "seed",
     "note": "Seeded 22 Dec 2026 from the content-OS reel review"
    },
-   "status": "new",
-   "specs": [],
+   "status": "scheduled",
+   "specs": [
+    "2027-01-13-myth-fancy-website"
+   ],
    "added": "2026-12-22"
   },
   {
@@ -553,8 +584,10 @@
     "kind": "seed",
     "note": "Seeded 22 Dec 2026 from the content-OS reel review"
    },
-   "status": "new",
-   "specs": [],
+   "status": "scheduled",
+   "specs": [
+    "2027-01-14-website-or-instagram-chat"
+   ],
    "added": "2026-12-22"
   },
   {
@@ -595,8 +628,10 @@
     "kind": "seed",
     "note": "Seeded 22 Dec 2026 from the content-OS reel review"
    },
-   "status": "new",
-   "specs": [],
+   "status": "scheduled",
+   "specs": [
+    "2027-01-12-list-website-looks-old"
+   ],
    "added": "2026-12-22"
   },
   {
@@ -616,8 +651,10 @@
     "kind": "seed",
     "note": "Seeded 22 Dec 2026 from the content-OS reel review"
    },
-   "status": "new",
-   "specs": [],
+   "status": "scheduled",
+   "specs": [
+    "2027-01-16-flash-easy-to-read"
+   ],
    "added": "2026-12-22"
   },
   {
@@ -700,8 +737,10 @@
     "kind": "seed",
     "note": "Seeded 22 Dec 2026 from the content-OS reel review"
    },
-   "status": "new",
-   "specs": [],
+   "status": "scheduled",
+   "specs": [
+    "2027-01-17-one-button-colour"
+   ],
    "added": "2026-12-22"
   },
   {
@@ -721,8 +760,10 @@
     "kind": "seed",
     "note": "Seeded 22 Dec 2026 from the content-OS reel review"
    },
-   "status": "new",
-   "specs": [],
+   "status": "scheduled",
+   "specs": [
+    "2027-01-14-flash-google-search-check"
+   ],
    "added": "2026-12-22"
   },
   {
@@ -763,8 +804,10 @@
     "kind": "seed",
     "note": "Seeded 22 Dec 2026 from the content-OS reel review"
    },
-   "status": "new",
-   "specs": [],
+   "status": "scheduled",
+   "specs": [
+    "2027-01-12-flash-page-jump"
+   ],
    "added": "2026-12-22"
   },
   {
@@ -784,8 +827,10 @@
     "kind": "seed",
     "note": "Seeded 22 Dec 2026 from the content-OS reel review"
    },
-   "status": "new",
-   "specs": [],
+   "status": "scheduled",
+   "specs": [
+    "2027-01-13-book-button-receipt"
+   ],
    "added": "2026-12-22"
   },
   {
@@ -826,8 +871,10 @@
     "kind": "seed",
     "note": "Seeded 22 Dec 2026 from the content-OS reel review"
    },
-   "status": "new",
-   "specs": [],
+   "status": "scheduled",
+   "specs": [
+    "2027-01-15-after-hours-call-receipt"
+   ],
    "added": "2026-12-22"
   },
   {
@@ -847,8 +894,10 @@
     "kind": "seed",
     "note": "Seeded 22 Dec 2026 from the content-OS reel review"
    },
-   "status": "new",
-   "specs": [],
+   "status": "scheduled",
+   "specs": [
+    "2027-01-16-wattlecreek-hidden-price-walk"
+   ],
    "added": "2026-12-22"
   },
   {
@@ -910,8 +959,10 @@
     "kind": "seed",
     "note": "Seeded 22 Dec 2026 from the content-OS reel review"
    },
-   "status": "new",
-   "specs": [],
+   "status": "scheduled",
+   "specs": [
+    "2027-01-15-pennycress-rebuild-includes"
+   ],
    "added": "2026-12-22"
   },
   {
@@ -5932,6 +5983,113 @@
    "status": "breakout",
    "specs": [],
    "added": "2026-12-27"
+  },
+  {
+   "id": "idea-283",
+   "title": "Words to never put on your homepage",
+   "funnel": "top",
+   "pillar": "myths",
+   "format": "scene-video:kinetic",
+   "bigQuestion": "Which common homepage words tell a customer nothing?",
+   "hooks": [
+    "Never start your homepage with these words.",
+    "3 words that waste your homepage's first line.",
+    "Delete these words from your website tonight."
+   ],
+   "why": "Banned-list shape: people check their own site and comment the worst one they found.",
+   "source": {
+    "kind": "breakout",
+    "note": "Pryce angle written 28 Dec 2026 from breakout idea-123 'NEVER say these words' (ranked list of banned phrases)"
+   },
+   "status": "scheduled",
+   "specs": [
+    "2027-01-12-never-say-these-words"
+   ],
+   "added": "2026-12-28"
+  },
+  {
+   "id": "idea-284",
+   "title": "Ranking homepage first lines, worst to best",
+   "funnel": "top",
+   "pillar": "judge",
+   "format": "list-carousel or scene-video:kinetic",
+   "bigQuestion": "Which kind of first line makes a stranger understand a business fastest?",
+   "hooks": [
+    "Ranking homepage first lines from worst to best.",
+    "We ranked 5 first lines. Where does yours sit?",
+    "Worst to best: the first line on your website."
+   ],
+   "why": "Ranking shape invites people to place their own site in the list.",
+   "source": {
+    "kind": "breakout",
+    "note": "Pryce angle written 28 Dec 2026 from breakout idea-113 'Ranking things that make you rich'"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-28"
+  },
+  {
+   "id": "idea-285",
+   "title": "What AI reads before it recommends a business",
+   "funnel": "top",
+   "pillar": "eyes",
+   "format": "scene-video:kinetic",
+   "bigQuestion": "When someone asks an AI for a business like yours, what does it look at first?",
+   "hooks": [
+    "Before AI recommends a business, it reads this.",
+    "AI search reads your website. What does it find?",
+    "Ask an AI for a plumber near you. Who comes up?"
+   ],
+   "why": "Curiosity about AI search; plain-words how-to with no statistics.",
+   "source": {
+    "kind": "breakout",
+    "note": "Pryce angle written 28 Dec 2026 from breakout idea-119 and idea-197 (AI search reads many places, reviews first)"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-28"
+  },
+  {
+   "id": "idea-286",
+   "title": "Homepage do's and don'ts",
+   "funnel": "top",
+   "pillar": "tonight",
+   "format": "list-carousel",
+   "bigQuestion": "What are the simplest rights and wrongs on a small business homepage?",
+   "hooks": [
+    "Homepage do's and don'ts, in one swipe.",
+    "5 do's and 5 don'ts for your homepage.",
+    "Do this, not that, on your website."
+   ],
+   "why": "Do/don't split is saveable and quick to read.",
+   "source": {
+    "kind": "breakout",
+    "note": "Pryce angle written 28 Dec 2026 from breakout idea-136 'AI DOs vs DON'Ts'"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-28"
+  },
+  {
+   "id": "idea-287",
+   "title": "The one button customers love pressing",
+   "funnel": "top",
+   "pillar": "eyes",
+   "format": "scene-video:kinetic",
+   "bigQuestion": "Which button on a small business website gets pressed the most, and why?",
+   "hooks": [
+    "Customers press one button more than any other.",
+    "The button everyone presses on your website.",
+    "Make this one button impossible to miss."
+   ],
+   "why": "Tactile curiosity hook; ends on a check the owner can do tonight.",
+   "source": {
+    "kind": "breakout",
+    "note": "Pryce angle written 28 Dec 2026 from breakout idea-068 'Your website, but make it a fidget toy'"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-28"
   }
  ]
 }

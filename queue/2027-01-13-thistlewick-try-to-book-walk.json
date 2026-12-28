@@ -1,0 +1,171 @@
+{
+ "id": "2027-01-13-thistlewick-try-to-book-walk",
+ "idea": "idea-014",
+ "format": "race-video",
+ "funnel": "top",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-13T12:30:00+11:00",
+  "youtube": "2027-01-13T12:15:00+11:00",
+  "tiktok": "2027-01-13T12:45:00+11:00"
+ },
+ "captions": {
+  "instagram": "B&B website booking: we tried to book a typical B&B on a phone and counted every tap.\nThe usual site took five taps and still didn’t book. It promised a reply in 24 to 48 hours. Rebuilt, two taps: dates, then book.\n\nHow many taps is yours? Save this. Follow for one website fix a day.\n\n#bnbowner #accommodationmarketing #tourismbusiness #smallbusinessowner #webdesign",
+  "tiktok": "We tried to book a B&B website on a phone and counted the taps. How many is yours? #bnbowner #accommodationmarketing #webdesign",
+  "youtube": {
+   "title": "B&B owners: we counted every tap to book your website",
+   "description": "We tried to book a typical B&B website on a phone. Five taps into an enquiry form, still not booked, with a reply promised in 24 to 48 hours. On the rebuilt site: dates, book, two taps. Count the taps on your own website tonight. Follow for one website fix a day."
+  }
+ },
+ "hooks": [
+  {
+   "text": "We counted every tap to book a B&B website.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "5 taps, and the guest still hasn’t booked.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Can a guest book your B&B on a phone?",
+   "score": 7
+  },
+  {
+   "text": "Count the taps it takes to book your website.",
+   "score": 7
+  },
+  {
+   "text": "An enquiry form is not a booking.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "audience": "B&B owners",
+  "mode": "walk",
+  "business": "Thistlewick Homestead",
+  "before": {
+   "screen": "screens/thistlewick-before.json"
+  },
+  "after": {
+   "screen": "screens/thistlewick-after.json"
+  },
+  "clock": "21:10",
+  "labels": {
+   "left": "A typical B&B site",
+   "right": "The same site, rebuilt"
+  },
+  "done": {
+   "left": "✕ Still not booked",
+   "right": "✓ Booked"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "We counted every tap.",
+    "vo": "[curious] Booking your B&B website on a phone. We counted every tap."
+   },
+   {
+    "focus": "left-big",
+    "text": "It opens a form.",
+    "vo": "[brisk] It opens a form. Name... email... phone... send.",
+    "left": [
+     {
+      "tap": "form",
+      "at": 0.25
+     },
+     {
+      "type": [
+       "Priya Shah",
+       "priya.shah@gmail.com",
+       "0491 570 156"
+      ],
+      "into": "form",
+      "at": 0.7,
+      "cps": 24
+     },
+     {
+      "tap": "form",
+      "at": 3.8
+     },
+     {
+      "sheet": true,
+      "at": 4.05
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "Five taps. Still not booked.",
+    "vo": "[dry] Five taps. Still not booked. Now they wait two days for a reply.",
+    "left": [
+     {
+      "lost": true,
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "Two taps. Booked.",
+    "vo": "[upbeat] Rebuilt: dates, book. Two taps. Booked.",
+    "right": [
+     {
+      "tap": "dates",
+      "at": 0.9
+     },
+     {
+      "tap": "book",
+      "at": 1.7
+     },
+     {
+      "sheet": true,
+      "at": 1.95
+     }
+    ]
+   },
+   {
+    "focus": "end",
+    "text": "Save this.",
+    "vo": "[warm] How many taps is yours? Count them tonight, and save this."
+   }
+  ],
+  "sheets": {
+   "left": {
+    "kind": "web",
+    "title": "Thank you for your enquiry",
+    "sub": "We will reply within 24 to 48 hours.",
+    "button": "OK"
+   },
+   "right": {
+    "kind": "booked",
+    "title": "Booking confirmed",
+    "sub": "Verandah Room · Fri 15 to Sun 17 Jan"
+   }
+  },
+  "lost": {
+   "title": "Still not booked",
+   "sub": "5 taps · reply in 24 to 48 hours"
+  },
+  "cta": {
+   "mode": "save",
+   "kicker": "How many taps is yours?",
+   "headline": "Save this.",
+   "sub": "Count the taps on your own website tonight."
+  },
+  "trialReel": true
+ },
+ "published": {},
+ "experiment": {
+  "caption": "medium",
+  "breadth": "niche",
+  "topic": "taps-to-book",
+  "hookShape": "number"
+ }
+}
