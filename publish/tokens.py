@@ -18,7 +18,7 @@ from .common import PublishError, SkipForNow
 from .http import Http
 
 # Any public image works; Zernio only validates the request in a dry run.
-PREFLIGHT_IMAGE = "https://gsissons2.github.io/pryce-content/previews/pr-1/pipeline-check/slide-01.jpg"
+PREFLIGHT_IMAGE = "https://raw.githubusercontent.com/gsissons2/pryce-content/main/assets/proof/plumber-b/final.jpg"  # on main, never cleaned up
 
 def whoami(http: Http) -> list[str]:
     """Read-only identity checks. Returns problems found."""
