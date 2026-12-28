@@ -13,6 +13,33 @@ jobs:
         run: |
           curl -sfL https://zernio.com/openapi-v2.yaml -o openapi-v2.yaml || curl -sfL https://api.zernio.com/v2/openapi.yaml -o openapi-v2.yaml
           ls -la openapi-v2.yaml
+          pip install -q pyyaml
+          python3 - <<'PY'
+          import yaml, json
+          d = yaml.safe_load(open("openapi-v2.yaml"))
+          paths = d.get("paths", {})
+          keep = [p for p in paths if any(k in p for k in ("/posts", "/media", "/comment", "/automation", "/metrics", "/analytics", "/jobs", "/accounts/{", "creator-info", "/validations"))]
+          print("ALLPATHS", len(paths))
+          for p in sorted(keep): print("PATH", p, sorted(paths[p].keys()))
+          comps = d.get("components", {}).get("schemas", {})
+          def res(x, depth=0, seen=()):
+              if depth > 7: return "..."
+              if isinstance(x, dict):
+                  if "$ref" in x:
+                      n = x["$ref"].split("/")[-1]
+                      if n in seen: return "<" + n + ">"
+                      return res(comps.get(n, {}), depth + 1, seen + (n,))
+                  return {k: res(v, depth + 1, seen) for k, v in x.items() if k not in ("example", "examples", "description", "x-codeSamples")}
+              if isinstance(x, list): return [res(i, depth + 1, seen) for i in x]
+              return x
+          want = ["/v2/posts", "/v2/posts/{postId}", "/v2/posts/validations", "/v2/jobs/{jobId}", "/v2/media/uploads", "/v2/media", "/v2/metrics/posts"]
+          for p in sorted(keep):
+              if p in want or "presign" in p or "upload" in p or "comment" in p or "creator-info" in p or "/jobs" in p:
+                  for m, op in paths[p].items():
+                      if m not in ("get", "post", "put", "patch", "delete"): continue
+                      out = {"params": res(op.get("parameters", [])), "body": res(op.get("requestBody", {})), "resp": res({k: v for k, v in op.get("responses", {}).items() if k.startswith("2")})}
+                      print("OP", m.upper(), p, json.dumps(out)[:12000])
+          PY
       - name: Read-only calls (no posting)
         env:
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
