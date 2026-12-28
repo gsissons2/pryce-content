@@ -1,6 +1,6 @@
 {
   "_about": "Pre-post check (engine/prepost.py). A post scoring under holdBelow fails the PR preview, so its batch cannot auto-post until it is fixed. A spec can set \"prepostOverride\": \"reason\" to post anyway. enabled false shows scores without holding anything. Advisory extras: +3 when data.audience names the reader first (+2 when only the hook's first words do), -3 \"text only: no website on screen\" for a kinetic, flash or receipt video without data.phone; override either under weights (hook.reader_first, visual.text_only). readers and bannedOpeners feed the hook rules (docs/HOOKS.md): a hook should name one of the readers, and must not start with a banned opener. weights is written by the weekly calibration.",
-  "enabled": true,
+  "enabled": false,
   "holdBelow": 60,
   "readers": [
     "motel",
@@ -58,12 +58,18 @@
     "looking for"
   ],
   "weights": {
-    "cover.hook_long": 15.0,
-    "hook.no_number": 6.0
+    "cover.hook_long": 17.5,
+    "hook.no_number": 6.0,
+    "cover.no_number": 4.5,
+    "cta.no_ask": 7.5,
+    "hook.no_reader": 5.5,
+    "idea.screen_line": 4.5,
+    "idea.spoken_line": 4.5,
+    "pace.long_hold": 3.5
   },
   "accuracy": {
-    "posts": 23,
-    "correlation": 0.21,
-    "asOf": "2026-12-21"
+    "posts": 104,
+    "correlation": 0.08,
+    "asOf": "2026-12-28"
   }
 }

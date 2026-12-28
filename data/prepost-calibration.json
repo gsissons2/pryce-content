@@ -305,5 +305,1004 @@
   "score": 100,
   "rules": [],
   "base": {}
+ },
+ {
+  "id": "2026-12-21-sallowmere-glamping-story",
+  "platform": "facebook",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 94,
+  "rules": [
+   "hook.no_number",
+   "pace.long_hold"
+  ],
+  "base": {
+   "hook.no_number": 4,
+   "pace.long_hold": 3
+  }
+ },
+ {
+  "id": "2026-12-21-sallowmere-glamping-story",
+  "platform": "instagram",
+  "at": "2026-12-28",
+  "rel": 52.333,
+  "score": 94,
+  "rules": [
+   "hook.no_number",
+   "pace.long_hold"
+  ],
+  "base": {
+   "hook.no_number": 4,
+   "pace.long_hold": 3
+  }
+ },
+ {
+  "id": "2026-12-21-sallowmere-glamping-story",
+  "platform": "tiktok",
+  "at": "2026-12-28",
+  "rel": 7.08,
+  "score": 94,
+  "rules": [
+   "hook.no_number",
+   "pace.long_hold"
+  ],
+  "base": {
+   "hook.no_number": 4,
+   "pace.long_hold": 3
+  }
+ },
+ {
+  "id": "2026-12-21-sallowmere-glamping-story",
+  "platform": "youtube",
+  "at": "2026-12-28",
+  "rel": 15.0,
+  "score": 94,
+  "rules": [
+   "hook.no_number",
+   "pace.long_hold"
+  ],
+  "base": {
+   "hook.no_number": 4,
+   "pace.long_hold": 3
+  }
+ },
+ {
+  "id": "2026-12-21-tof-list-12-questions",
+  "platform": "facebook",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-21-tof-list-12-questions",
+  "platform": "instagram",
+  "at": "2026-12-28",
+  "rel": 133.833,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-21-tof-list-12-questions",
+  "platform": "tiktok",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-21-tof-price-taps-walk",
+  "platform": "facebook",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 93,
+  "rules": [
+   "hook.no_number",
+   "hook.no_reader"
+  ],
+  "base": {
+   "hook.no_number": 4,
+   "hook.no_reader": 4
+  }
+ },
+ {
+  "id": "2026-12-21-tof-price-taps-walk",
+  "platform": "instagram",
+  "at": "2026-12-28",
+  "rel": 11.583,
+  "score": 93,
+  "rules": [
+   "hook.no_number",
+   "hook.no_reader"
+  ],
+  "base": {
+   "hook.no_number": 4,
+   "hook.no_reader": 4
+  }
+ },
+ {
+  "id": "2026-12-22-burst-pipe-three-days-race",
+  "platform": "youtube",
+  "at": "2026-12-28",
+  "rel": 14.714,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-22-burst-pipe-three-days-race",
+  "platform": "facebook",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-22-burst-pipe-three-days-race",
+  "platform": "instagram",
+  "at": "2026-12-28",
+  "rel": 136.25,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-22-burst-pipe-three-days-race",
+  "platform": "tiktok",
+  "at": "2026-12-28",
+  "rel": 1.8,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-22-tof-arms-length-test",
+  "platform": "facebook",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 94,
+  "rules": [
+   "hook.no_number",
+   "pace.long_hold"
+  ],
+  "base": {
+   "hook.no_number": 4,
+   "pace.long_hold": 3
+  }
+ },
+ {
+  "id": "2026-12-22-tof-arms-length-test",
+  "platform": "instagram",
+  "at": "2026-12-28",
+  "rel": 0.917,
+  "score": 94,
+  "rules": [
+   "hook.no_number",
+   "pace.long_hold"
+  ],
+  "base": {
+   "hook.no_number": 4,
+   "pace.long_hold": 3
+  }
+ },
+ {
+  "id": "2026-12-22-tof-designer-changes-first-story",
+  "platform": "youtube",
+  "at": "2026-12-28",
+  "rel": 15.143,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-22-tof-designer-changes-first-story",
+  "platform": "facebook",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-22-tof-designer-changes-first-story",
+  "platform": "instagram",
+  "at": "2026-12-28",
+  "rel": 10.0,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-22-tof-same-cafe-two-websites",
+  "platform": "facebook",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 99,
+  "rules": [
+   "cover.no_reader"
+  ],
+  "base": {
+   "cover.no_reader": 4
+  }
+ },
+ {
+  "id": "2026-12-22-tof-same-cafe-two-websites",
+  "platform": "instagram",
+  "at": "2026-12-28",
+  "rel": 25.667,
+  "score": 99,
+  "rules": [
+   "cover.no_reader"
+  ],
+  "base": {
+   "cover.no_reader": 4
+  }
+ },
+ {
+  "id": "2026-12-22-tof-same-cafe-two-websites",
+  "platform": "tiktok",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 99,
+  "rules": [
+   "cover.no_reader"
+  ],
+  "base": {
+   "cover.no_reader": 4
+  }
+ },
+ {
+  "id": "2026-12-23-coppervane-electrical",
+  "platform": "facebook",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 94,
+  "rules": [
+   "cover.no_number",
+   "cta.no_ask"
+  ],
+  "base": {
+   "cover.no_number": 4,
+   "cta.no_ask": 5
+  }
+ },
+ {
+  "id": "2026-12-23-coppervane-electrical",
+  "platform": "instagram",
+  "at": "2026-12-28",
+  "rel": 0.083,
+  "score": 94,
+  "rules": [
+   "cover.no_number",
+   "cta.no_ask"
+  ],
+  "base": {
+   "cover.no_number": 4,
+   "cta.no_ask": 5
+  }
+ },
+ {
+  "id": "2026-12-23-coppervane-electrical",
+  "platform": "tiktok",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 94,
+  "rules": [
+   "cover.no_number",
+   "cta.no_ask"
+  ],
+  "base": {
+   "cover.no_number": 4,
+   "cta.no_ask": 5
+  }
+ },
+ {
+  "id": "2026-12-23-roofers-tiles-off-walk",
+  "platform": "facebook",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-23-roofers-tiles-off-walk",
+  "platform": "instagram",
+  "at": "2026-12-28",
+  "rel": 0.917,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-23-tof-open-today-race",
+  "platform": "youtube",
+  "at": "2026-12-28",
+  "rel": 0.571,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-23-tof-open-today-race",
+  "platform": "facebook",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-23-tof-open-today-race",
+  "platform": "instagram",
+  "at": "2026-12-28",
+  "rel": 0.917,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-23-tof-quality-words-story",
+  "platform": "facebook",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 94,
+  "rules": [
+   "idea.screen_line",
+   "idea.spoken_line",
+   "pace.long_hold"
+  ],
+  "base": {
+   "idea.screen_line": 3,
+   "idea.spoken_line": 3,
+   "pace.long_hold": 3
+  }
+ },
+ {
+  "id": "2026-12-23-tof-quality-words-story",
+  "platform": "instagram",
+  "at": "2026-12-28",
+  "rel": 0.5,
+  "score": 94,
+  "rules": [
+   "idea.screen_line",
+   "idea.spoken_line",
+   "pace.long_hold"
+  ],
+  "base": {
+   "idea.screen_line": 3,
+   "idea.spoken_line": 3,
+   "pace.long_hold": 3
+  }
+ },
+ {
+  "id": "2026-12-23-tof-quality-words-story",
+  "platform": "tiktok",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 94,
+  "rules": [
+   "idea.screen_line",
+   "idea.spoken_line",
+   "pace.long_hold"
+  ],
+  "base": {
+   "idea.screen_line": 3,
+   "idea.spoken_line": 3,
+   "pace.long_hold": 3
+  }
+ },
+ {
+  "id": "2026-12-23-tof-quality-words-story",
+  "platform": "youtube",
+  "at": "2026-12-28",
+  "rel": 1.0,
+  "score": 94,
+  "rules": [
+   "idea.screen_line",
+   "idea.spoken_line",
+   "pace.long_hold"
+  ],
+  "base": {
+   "idea.screen_line": 3,
+   "idea.spoken_line": 3,
+   "pace.long_hold": 3
+  }
+ },
+ {
+  "id": "2026-12-24-bnb-sixty-of-400-receipt",
+  "platform": "youtube",
+  "at": "2026-12-28",
+  "rel": 0.857,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-24-bnb-sixty-of-400-receipt",
+  "platform": "facebook",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-24-bnb-sixty-of-400-receipt",
+  "platform": "instagram",
+  "at": "2026-12-28",
+  "rel": 0.25,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-24-list-motel-website",
+  "platform": "facebook",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-24-list-motel-website",
+  "platform": "instagram",
+  "at": "2026-12-28",
+  "rel": 0.167,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-24-list-motel-website",
+  "platform": "tiktok",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-24-tof-one-tap-to-ring-walk",
+  "platform": "youtube",
+  "at": "2026-12-28",
+  "rel": 0.714,
+  "score": 95,
+  "rules": [
+   "hook.first_sentence_long"
+  ],
+  "base": {
+   "hook.first_sentence_long": 8
+  }
+ },
+ {
+  "id": "2026-12-24-tof-one-tap-to-ring-walk",
+  "platform": "facebook",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 95,
+  "rules": [
+   "hook.first_sentence_long"
+  ],
+  "base": {
+   "hook.first_sentence_long": 8
+  }
+ },
+ {
+  "id": "2026-12-24-tof-one-tap-to-ring-walk",
+  "platform": "instagram",
+  "at": "2026-12-28",
+  "rel": 1.167,
+  "score": 95,
+  "rules": [
+   "hook.first_sentence_long"
+  ],
+  "base": {
+   "hook.first_sentence_long": 8
+  }
+ },
+ {
+  "id": "2026-12-24-tof-one-tap-to-ring-walk",
+  "platform": "tiktok",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 95,
+  "rules": [
+   "hook.first_sentence_long"
+  ],
+  "base": {
+   "hook.first_sentence_long": 8
+  }
+ },
+ {
+  "id": "2026-12-24-tof-why-websites-feel-fast-race",
+  "platform": "facebook",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 99,
+  "rules": [
+   "hook.no_reader"
+  ],
+  "base": {
+   "hook.no_reader": 4
+  }
+ },
+ {
+  "id": "2026-12-24-tof-why-websites-feel-fast-race",
+  "platform": "instagram",
+  "at": "2026-12-28",
+  "rel": 1.25,
+  "score": 99,
+  "rules": [
+   "hook.no_reader"
+  ],
+  "base": {
+   "hook.no_reader": 4
+  }
+ },
+ {
+  "id": "2026-12-25-kinetic-holiday-hours",
+  "platform": "facebook",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 97,
+  "rules": [
+   "hook.no_number"
+  ],
+  "base": {
+   "hook.no_number": 4
+  }
+ },
+ {
+  "id": "2026-12-25-kinetic-holiday-hours",
+  "platform": "instagram",
+  "at": "2026-12-28",
+  "rel": 0.333,
+  "score": 97,
+  "rules": [
+   "hook.no_number"
+  ],
+  "base": {
+   "hook.no_number": 4
+  }
+ },
+ {
+  "id": "2026-12-25-kinetic-holiday-hours",
+  "platform": "tiktok",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 97,
+  "rules": [
+   "hook.no_number"
+  ],
+  "base": {
+   "hook.no_number": 4
+  }
+ },
+ {
+  "id": "2026-12-25-kinetic-holiday-hours",
+  "platform": "youtube",
+  "at": "2026-12-28",
+  "rel": 1.571,
+  "score": 97,
+  "rules": [
+   "hook.no_number"
+  ],
+  "base": {
+   "hook.no_number": 4
+  }
+ },
+ {
+  "id": "2026-12-25-race-which-answers-first",
+  "platform": "facebook",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 99,
+  "rules": [
+   "hook.no_reader"
+  ],
+  "base": {
+   "hook.no_reader": 4
+  }
+ },
+ {
+  "id": "2026-12-25-race-which-answers-first",
+  "platform": "instagram",
+  "at": "2026-12-28",
+  "rel": 9.0,
+  "score": 99,
+  "rules": [
+   "hook.no_reader"
+  ],
+  "base": {
+   "hook.no_reader": 4
+  }
+ },
+ {
+  "id": "2026-12-25-sallowmere-glamping",
+  "platform": "facebook",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 99,
+  "rules": [
+   "cover.no_number"
+  ],
+  "base": {
+   "cover.no_number": 4
+  }
+ },
+ {
+  "id": "2026-12-25-sallowmere-glamping",
+  "platform": "instagram",
+  "at": "2026-12-28",
+  "rel": 0.417,
+  "score": 99,
+  "rules": [
+   "cover.no_number"
+  ],
+  "base": {
+   "cover.no_number": 4
+  }
+ },
+ {
+  "id": "2026-12-25-sallowmere-glamping",
+  "platform": "tiktok",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 99,
+  "rules": [
+   "cover.no_number"
+  ],
+  "base": {
+   "cover.no_number": 4
+  }
+ },
+ {
+  "id": "2026-12-26-cafe-website-before-after",
+  "platform": "facebook",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 99,
+  "rules": [
+   "cover.no_reader"
+  ],
+  "base": {
+   "cover.no_reader": 4
+  }
+ },
+ {
+  "id": "2026-12-26-cafe-website-before-after",
+  "platform": "instagram",
+  "at": "2026-12-28",
+  "rel": 34.167,
+  "score": 99,
+  "rules": [
+   "cover.no_reader"
+  ],
+  "base": {
+   "cover.no_reader": 4
+  }
+ },
+ {
+  "id": "2026-12-26-cafe-website-before-after",
+  "platform": "tiktok",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 99,
+  "rules": [
+   "cover.no_reader"
+  ],
+  "base": {
+   "cover.no_reader": 4
+  }
+ },
+ {
+  "id": "2026-12-26-kinetic-seven-things-first",
+  "platform": "facebook",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 100,
+  "rules": [
+   "idea.screen_line"
+  ],
+  "base": {
+   "idea.screen_line": 3
+  }
+ },
+ {
+  "id": "2026-12-26-kinetic-seven-things-first",
+  "platform": "instagram",
+  "at": "2026-12-28",
+  "rel": 0.5,
+  "score": 100,
+  "rules": [
+   "idea.screen_line"
+  ],
+  "base": {
+   "idea.screen_line": 3
+  }
+ },
+ {
+  "id": "2026-12-26-reedmoor-motor-inn-story",
+  "platform": "facebook",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 94,
+  "rules": [
+   "hook.no_number",
+   "pace.long_hold"
+  ],
+  "base": {
+   "hook.no_number": 4,
+   "pace.long_hold": 3
+  }
+ },
+ {
+  "id": "2026-12-26-reedmoor-motor-inn-story",
+  "platform": "instagram",
+  "at": "2026-12-28",
+  "rel": 2.417,
+  "score": 94,
+  "rules": [
+   "hook.no_number",
+   "pace.long_hold"
+  ],
+  "base": {
+   "hook.no_number": 4,
+   "pace.long_hold": 3
+  }
+ },
+ {
+  "id": "2026-12-26-reedmoor-motor-inn-story",
+  "platform": "tiktok",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 94,
+  "rules": [
+   "hook.no_number",
+   "pace.long_hold"
+  ],
+  "base": {
+   "hook.no_number": 4,
+   "pace.long_hold": 3
+  }
+ },
+ {
+  "id": "2026-12-26-reedmoor-motor-inn-story",
+  "platform": "youtube",
+  "at": "2026-12-28",
+  "rel": 1.0,
+  "score": 94,
+  "rules": [
+   "hook.no_number",
+   "pace.long_hold"
+  ],
+  "base": {
+   "hook.no_number": 4,
+   "pace.long_hold": 3
+  }
+ },
+ {
+  "id": "2026-12-26-walk-count-the-presses",
+  "platform": "youtube",
+  "at": "2026-12-28",
+  "rel": 1.286,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-26-walk-count-the-presses",
+  "platform": "facebook",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-26-walk-count-the-presses",
+  "platform": "instagram",
+  "at": "2026-12-28",
+  "rel": 93.167,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-27-kinetic-google-matches-website",
+  "platform": "youtube",
+  "at": "2026-12-28",
+  "rel": 1.0,
+  "score": 100,
+  "rules": [
+   "pace.long_hold"
+  ],
+  "base": {
+   "pace.long_hold": 3
+  }
+ },
+ {
+  "id": "2026-12-27-kinetic-google-matches-website",
+  "platform": "facebook",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 100,
+  "rules": [
+   "pace.long_hold"
+  ],
+  "base": {
+   "pace.long_hold": 3
+  }
+ },
+ {
+  "id": "2026-12-27-kinetic-google-matches-website",
+  "platform": "instagram",
+  "at": "2026-12-28",
+  "rel": 0.25,
+  "score": 100,
+  "rules": [
+   "pace.long_hold"
+  ],
+  "base": {
+   "pace.long_hold": 3
+  }
+ },
+ {
+  "id": "2026-12-27-list-motel-free-listings",
+  "platform": "facebook",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 100,
+  "rules": [
+   "visual.list_few"
+  ],
+  "base": {
+   "visual.list_few": 3
+  }
+ },
+ {
+  "id": "2026-12-27-list-motel-free-listings",
+  "platform": "instagram",
+  "at": "2026-12-28",
+  "rel": 0.417,
+  "score": 100,
+  "rules": [
+   "visual.list_few"
+  ],
+  "base": {
+   "visual.list_few": 3
+  }
+ },
+ {
+  "id": "2026-12-27-list-motel-free-listings",
+  "platform": "tiktok",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 100,
+  "rules": [
+   "visual.list_few"
+  ],
+  "base": {
+   "visual.list_few": 3
+  }
+ },
+ {
+  "id": "2026-12-27-race-which-button",
+  "platform": "youtube",
+  "at": "2026-12-28",
+  "rel": 0.571,
+  "score": 93,
+  "rules": [
+   "hook.no_number",
+   "hook.no_reader"
+  ],
+  "base": {
+   "hook.no_number": 4,
+   "hook.no_reader": 4
+  }
+ },
+ {
+  "id": "2026-12-27-race-which-button",
+  "platform": "facebook",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 93,
+  "rules": [
+   "hook.no_number",
+   "hook.no_reader"
+  ],
+  "base": {
+   "hook.no_number": 4,
+   "hook.no_reader": 4
+  }
+ },
+ {
+  "id": "2026-12-27-race-which-button",
+  "platform": "instagram",
+  "at": "2026-12-28",
+  "rel": 1.667,
+  "score": 93,
+  "rules": [
+   "hook.no_number",
+   "hook.no_reader"
+  ],
+  "base": {
+   "hook.no_number": 4,
+   "hook.no_reader": 4
+  }
+ },
+ {
+  "id": "2026-12-27-race-which-button",
+  "platform": "tiktok",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 93,
+  "rules": [
+   "hook.no_number",
+   "hook.no_reader"
+  ],
+  "base": {
+   "hook.no_number": 4,
+   "hook.no_reader": 4
+  }
+ },
+ {
+  "id": "2026-12-27-story-motel-rebuild-free-check",
+  "platform": "facebook",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 98,
+  "rules": [
+   "cta.no_ask"
+  ],
+  "base": {
+   "cta.no_ask": 5
+  }
+ },
+ {
+  "id": "2026-12-27-story-motel-rebuild-free-check",
+  "platform": "instagram",
+  "at": "2026-12-28",
+  "rel": 1.0,
+  "score": 98,
+  "rules": [
+   "cta.no_ask"
+  ],
+  "base": {
+   "cta.no_ask": 5
+  }
+ },
+ {
+  "id": "2026-12-28-walk-spot-three-changes",
+  "platform": "youtube",
+  "at": "2026-12-28",
+  "rel": 0.286,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-28-walk-spot-three-changes",
+  "platform": "facebook",
+  "at": "2026-12-28",
+  "rel": 0.0,
+  "score": 100,
+  "rules": [],
+  "base": {}
+ },
+ {
+  "id": "2026-12-28-walk-spot-three-changes",
+  "platform": "instagram",
+  "at": "2026-12-28",
+  "rel": 0.167,
+  "score": 100,
+  "rules": [],
+  "base": {}
  }
 ]
