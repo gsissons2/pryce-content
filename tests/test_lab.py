@@ -308,3 +308,10 @@ def test_promote_breakout_takes_the_angle(tmp_path):
                                         "bigQuestion": "Why?", "hooks": ["a", "b"], "why": "shape"}, "Daily angling")
     idea = _j.loads((tmp_path / "data" / "ideas.json").read_text())["ideas"][0]
     assert idea["status"] == "new" and idea["hooks"] == ["a", "b"] and idea["bigQuestion"] == "Why?"
+
+
+def test_public_tiktok_without_url_is_not_a_draft():
+    import lab_data
+    assert not lab_data.is_tiktok_draft({"platform_id": "v_pub_url~v2.123", "url": None})
+    assert lab_data.is_tiktok_draft({"platform_id": "v_inbox_url~abc", "url": None})
+    assert lab_data.is_tiktok_draft({"draft": True})

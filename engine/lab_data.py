@@ -105,8 +105,9 @@ def family(spec: dict) -> str:
 
 def is_tiktok_draft(entry: dict) -> bool:
     """A TikTok publish that went to the creator inbox (ZERNIO_TIKTOK_DRAFT): Zernio gives an inbox
-    platform_id (v_inbox_url~… / p_inbox_url~…) and no public url."""
-    return bool(entry.get("draft")) or "inbox" in str(entry.get("platform_id") or "") or not entry.get("url")
+    platform_id (v_inbox_url~… / p_inbox_url~…). A public post (v_pub_url~…) can have url null for a while,
+    so a missing url alone does not make it a draft (from 29 Dec TikTok videos post publicly by themselves)."""
+    return bool(entry.get("draft")) or "inbox" in str(entry.get("platform_id") or "")
 
 
 def platform_state(spec: dict, platform: str, now: datetime, views: dict) -> dict:
