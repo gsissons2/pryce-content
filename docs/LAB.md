@@ -48,17 +48,28 @@ Every change made in the app is a commit or a label on GitHub, so the real idea 
 
 Fields can be null when a source can't be read; the app shows "not known" rather than failing.
 
+What engine/lab_data.py actually fills in (28 Dec build):
+
+- `posts`: every spec in queue/ and queue/lanes/*/, sorted by time. A platform is listed when it is in the spec's `schedule`, `published` or `failed`. Extra per-platform fields: `handPosted` (TikTok, when ticked off), `error` and `failedAt` (failed / gave-up), `missed: true` (still scheduled but more than 6 h past its slot, so the publisher will never post it).
+- TikTok `draft`: Zernio's inbox drafts are recorded with an inbox `platform_id` (`v_inbox_url~…` / `p_inbox_url~…`) and `url: null`. `mark_tiktok_posted` adds `published.tiktok.handPosted` (and `handPostedBy`), which makes it `posted`.
+- `views`: only where data/goal-progress.json `posts["<spec id>/<platform>"]` has a reading (Instagram and YouTube today; Facebook reads null, TikTok drafts are never read). Otherwise null.
+- `thumb`: only when lab_data.py is given `--media-dir` (a media branch checkout) and `media/<id>/cover.jpg` or `slide-01.jpg` is staged there.
+- `needsYou` failures (`failed` / `gave-up`, last 7 days) carry `action: null`: there is no retry action yet.
+- `running.workflows` and `running.batches` need GITHUB_TOKEN (with actions and pull-requests read); otherwise null. Batches are open `week/*` PRs; `autoApproveAt` = the `preview` check's success + 24 h, null when on hold.
+- Also present: top-level `pillars` (from data/ideas.json), `results.byAccount`, `goal.start` and `goal.asOf`.
+- `breakouts` gets `relevance` / `series` from `engine/relevance.py`'s `annotate(rows)` when that exists; until then they are null and every row is kept. Each idea's `score` is the relevance of its source breakout, else null.
+
 ## Actions (lab-action.yml inputs: action, payload JSON, by)
 
 | Action | What it changes | Owner of that data |
 |---|---|---|
 | `add_idea` {title, funnel, pillar, bigQuestion, hooks[]} | appends to data/ideas.json (status new, source kind "graham") | this lab |
 | `scratch_idea` {id, reason?} | status dropped | this lab |
-| `promote_breakout` {id, title?, funnel?, pillar?} | breakout -> new (pillar/funnel default top) | this lab |
+| `promote_breakout` {id, title?, funnel?, pillar?} | breakout -> new (funnel defaults to top; pillar stays empty unless given, for the writer to set) | this lab |
 | `dismiss_breakout` {id} | status dropped | this lab |
-| `pin_idea` {id} | `pinned: true`, the next writer run must use it | this lab |
+| `pin_idea` {id, pinned?} | `pinned: true` (or `pinned: false` to unpin), the next writer run must use it | this lab |
 | `add_find` {url, note} | dispatches link.yml with the note; the issue lands in the writer's inputs; also adds an idea with status breakout, source kind "find" | this lab |
-| `block_creator` {handle} / `add_creator` {handle, niche} | config/swipe.json block / seeds | this lab |
+| `block_creator` {handle} / `add_creator` {handle, niche: web or broad} | config/swipe.json block / seeds | this lab |
 | `mark_tiktok_posted` {id} | queue spec `published.tiktok.handPosted` = time | socials thread agreed (28 Dec) |
 | `hold_batch` / `approve_batch` {pr} | adds/removes the on-hold label (same as Telegram Hold/Approve) | socials thread's existing rule |
 

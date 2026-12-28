@@ -21,6 +21,8 @@ concurrency:
 permissions:
   contents: write   # commits data/swipe-state.json (the self-updating account list)
   issues: write
+  pull-requests: read   # the Lab's data lists open batch PRs (engine/lab_data.py)
+  actions: read         # and the last run of the main workflows
 
 jobs:
   swipe:
@@ -47,12 +49,15 @@ jobs:
             python -m publish.swipe
           fi
           python engine/ideas.py breakouts
-      - name: Update the Content Lab board (media branch board/index.html; shown in the admin's Content Lab app)
+      - name: Update the Content Lab board and data (media branch board/index.html and lab/lab.json; docs/LAB.md)
         continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python -m publish.media checkout _media
           python engine/ideas.py sync
           python engine/board.py --out _media/board/index.html
+          python engine/lab_data.py --out _media/lab/lab.json --media-dir _media || echo "::warning::lab.json not rebuilt"
           python -m publish.media push _media -m "Content Lab board"
       - name: Save the account list
         run: |

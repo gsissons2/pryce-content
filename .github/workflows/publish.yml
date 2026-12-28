@@ -64,6 +64,8 @@ jobs:
     permissions:
       contents: write   # push the media branch and the queue results
       issues: write
+      pull-requests: read   # the Content Lab data (last step) lists open batch PRs
+      actions: read         # and the last run of the main workflows
       pages: write
       id-token: write
     environment:
@@ -196,3 +198,16 @@ jobs:
             if [ -n "$existing" ]; then gh issue comment "$existing" --body "$body"
             else gh issue create --title "$title" --body "$body"; fi
           done
+
+      # The Content Lab app's data (engine/lab_data.py, docs/LAB.md), so a post shows as posted right away.
+      # Never fails the run, and only pushes when _media is a real checkout of the media branch.
+      - name: Update the Content Lab data (media branch lab/lab.json)
+        if: always() && env.DRY_RUN != 'true'
+        continue-on-error: true
+        timeout-minutes: 5
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -e _media/.git ]; then echo "No media branch checkout, skipped."; exit 0; fi
+          python engine/lab_data.py --out _media/lab/lab.json --media-dir _media
+          python -m publish.media push _media -m "Content Lab data"

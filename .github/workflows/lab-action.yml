@@ -1,0 +1,74 @@
+name: Lab action
+run-name: "Lab: ${{ inputs.action }} by ${{ inputs.by }}"
+
+# One change asked for in the Content Lab app (docs/LAB.md "Actions"): publish/lab_actions.py applies it,
+# this commits what changed to main as "lab: <action> by <by>", then rebuilds the Lab's data
+# (engine/lab_data.py -> media branch lab/lab.json) so the app shows it. Started by the CRM bridge
+# (/api/content-lab/action) with workflow_dispatch. No action deletes a file or changes a post's words or schedule.
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: 'One of the actions in docs/LAB.md (add_idea, scratch_idea, hold_batch, ...)'
+        required: true
+        type: string
+      payload:
+        description: 'The action''s fields as a JSON object'
+        required: false
+        type: string
+        default: '{}'
+      by:
+        description: 'Who asked (shown in the commit message)'
+        required: true
+        type: string
+
+concurrency:
+  group: lab-action
+  cancel-in-progress: false
+
+permissions:
+  contents: write        # data/ideas.json, config/swipe.json, queue/ handPosted; the media branch lab.json
+  issues: write          # PR labels and comments go through the issues API
+  pull-requests: write   # read batch PRs, hold / approve
+  actions: write         # add_find starts link.yml; lab_data reads workflow runs
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      ACTION: ${{ inputs.action }}
+      PAYLOAD: ${{ inputs.payload }}
+      BY: ${{ inputs.by }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -q requests
+      - name: Apply the action
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python -m publish.lab_actions --action "$ACTION" --payload "$PAYLOAD" --by "$BY"
+      - name: Commit the change
+        run: |
+          git add data/ideas.json config/swipe.json queue/ 2>/dev/null || true
+          if git diff --cached --quiet; then echo "No file changed."; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "lab: $ACTION by $BY"
+          for i in 1 2 3; do
+            if git pull -q --rebase --autostash origin main && git push -q origin HEAD:main; then echo "Pushed."; exit 0; fi
+            sleep 5
+          done
+          echo "::error::could not push the Lab change to main"
+          exit 1
+      - name: Rebuild the Lab's data (media branch lab/lab.json)
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python -m publish.media checkout _media
+          python engine/lab_data.py --out _media/lab/lab.json --media-dir _media
+          python -m publish.media push _media -m "Content Lab data"
