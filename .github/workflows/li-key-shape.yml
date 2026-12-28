@@ -1,0 +1,48 @@
+name: LinkedIn key shape (temporary, prints no key characters)
+on:
+  push:
+    branches: [li-key-shape]
+permissions:
+  contents: read
+jobs:
+  shape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Shape only
+        env:
+          K: ${{ secrets.LINKEDIN_PAGE_TOKEN }}
+          OLD: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import os, re, json, string, urllib.request
+          k = os.environ.get("K", ""); old = os.environ.get("OLD", "")
+          s = k.strip()
+          b64url = set(string.ascii_letters + string.digits + "-_")
+          other = sorted({c for c in s if c not in b64url})
+          names = {" ": "space", "\t": "tab", "\n": "newline", "\r": "CR", '"': "double quote", "'": "single quote",
+                   ".": "dot", "+": "plus", "/": "slash", "=": "equals", ":": "colon", "…": "ellipsis"}
+          print("length raw", len(k), "stripped", len(s))
+          print("whitespace around:", k != s, "| internal whitespace:", bool(re.search(r"\s", s)))
+          print("other characters (by name):", [names.get(c, "other non-base64url") for c in other])
+          print("starts with the word Bearer:", s.lower().startswith("bearer"))
+          print("wrapped in quotes:", len(s) > 1 and s[0] in "\"'" and s[-1] == s[0])
+          print("looks like a client id (short, under 20):", len(s) < 20)
+          print("looks like a client secret (16-40 chars, no dashes or underscores):", 16 <= len(s) <= 40 and not set("-_") & set(s))
+          print("starts like a LinkedIn access token (AQ prefix):", s.startswith("AQ"))
+          print("same as the old personal key secret:", bool(old) and s == old.strip())
+          print("old personal key length:", len(old.strip()))
+          def probe(tok, url="https://api.linkedin.com/v2/userinfo"):
+              req = urllib.request.Request(url, headers={"Authorization": "Bearer " + tok, "X-Restli-Protocol-Version": "2.0.0", "LinkedIn-Version": "202511"})
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as r: return r.status, r.read()[:120].decode("utf-8", "replace")
+              except urllib.error.HTTPError as e: return e.code, e.read()[:160].decode("utf-8", "replace")
+          clean = re.sub(r"\s", "", s).strip("\"'")
+          if clean.lower().startswith("bearer"): clean = clean[6:].strip()
+          print("cleaned key differs from stored:", clean != s)
+          for name, url in [("userinfo", "https://api.linkedin.com/v2/userinfo"), ("me", "https://api.linkedin.com/v2/me"),
+                            ("orgAcls", "https://api.linkedin.com/rest/organizationAcls?q=roleAssignee")]:
+              print("probe", name, "stored:", probe(s, url)[0], "cleaned:", probe(clean, url)[0])
+          st, body = probe(s)
+          print("userinfo body:", body.replace(s, "<key>"))
+          PY
