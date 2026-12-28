@@ -128,6 +128,17 @@
    "url": "https://www.youtube.com/watch?v=NuiaOiu85jA",
    "at": "2026-12-28T20:27:21Z",
    "platform_id": "NuiaOiu85jA"
+  },
+  "facebook": {
+   "id": "1163146333254701",
+   "url": "https://www.facebook.com/reel/1163146333254701/",
+   "at": "2026-12-28T20:33:40Z"
+  },
+  "instagram": {
+   "id": "18118264853579592",
+   "url": "https://www.instagram.com/reel/DhgXuwki4eu/",
+   "at": "2026-12-28T20:34:16Z",
+   "trial": "refused"
   }
  },
  "instagramGrid": false
