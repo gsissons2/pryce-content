@@ -150,11 +150,11 @@
   "lost": {
    "title": "Called the next plumber",
    "sub": "5 steps, then a 2 to 3 day wait for a reply"
-  },
-  "audience": "Plumbers"
+  }
  },
  "published": {},
  "experiment": {
-  "caption": "medium"
+  "caption": "medium",
+  "test": "no-niche-label"
  }
 }

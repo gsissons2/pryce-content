@@ -90,7 +90,6 @@
    "headline": "Save this.",
    "sub": "Open your own website on your phone. Can you see a price?"
   },
-  "audience": "Motel owners",
   "phone": {
    "screen": "wattlecreek-before",
    "side": "right",
@@ -99,6 +98,7 @@
  },
  "published": {},
  "experiment": {
-  "caption": "medium"
+  "caption": "medium",
+  "test": "no-niche-label"
  }
 }

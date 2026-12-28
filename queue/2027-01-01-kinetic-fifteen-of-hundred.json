@@ -84,7 +84,6 @@
    "headline": "Save this.",
    "sub": "Count last month's Booking.com bookings."
   },
-  "audience": "Caravan park owners",
   "phone": {
    "screen": "kelpwater-before",
    "side": "right",
@@ -93,6 +92,7 @@
  },
  "published": {},
  "experiment": {
-  "caption": "long"
+  "caption": "long",
+  "test": "no-niche-label"
  }
 }

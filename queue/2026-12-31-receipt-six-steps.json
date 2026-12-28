@@ -136,7 +136,6 @@
    "headline": "Save this.",
    "sub": "Count the steps on your own booking form."
   },
-  "audience": "Motel owners",
   "phone": {
    "screen": "wattlecreek-before",
    "focus": "steps"
@@ -144,6 +143,7 @@
  },
  "published": {},
  "experiment": {
-  "caption": "medium"
+  "caption": "medium",
+  "test": "no-niche-label"
  }
 }

@@ -87,7 +87,6 @@
    "headline": "Save this.",
    "sub": "Press Book on your own website. Where does it go?"
   },
-  "audience": "Motel and B&B owners",
   "phone": {
    "screen": "reedmoor-before",
    "side": "right",
@@ -96,6 +95,7 @@
  },
  "published": {},
  "experiment": {
-  "caption": "medium"
+  "caption": "medium",
+  "test": "no-niche-label"
  }
 }
