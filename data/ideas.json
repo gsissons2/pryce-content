@@ -987,13 +987,17 @@
   },
   {
    "id": "idea-047",
-   "title": "Good colours are just the beginning. Great design is knowing how to balance them. 🎨 Which combination would you use?",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "65.3x @uxui_shrut's usual reach",
+   "title": "Same homepage, four colour combos: which would you pick?",
+   "funnel": "top",
+   "pillar": "judge",
+   "format": "scene-video:flash",
+   "bigQuestion": "Which colour combination makes the same homepage feel most trustworthy?",
+   "hooks": [
+    "Same homepage, four colour combos. Which one would you pick?",
+    "Only the colours change. Watch how different it feels.",
+    "Pick the colours you would trust with your money."
+   ],
+   "why": "Breakout shape: one screen, colours swap on each beat, ends asking which you'd use (65.3x @uxui_shrut)",
    "source": {
     "kind": "breakout",
     "account": "uxui_shrut",
@@ -1003,9 +1007,13 @@
     "at": "2026-11-30",
     "relevance": 97
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "promoted": {
+    "by": "Daily angling",
+    "at": "2026-12-28T21:25:05Z"
+   }
   },
   {
    "id": "idea-048",
