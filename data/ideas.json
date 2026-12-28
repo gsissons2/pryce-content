@@ -6321,6 +6321,50 @@
    "specs": [],
    "added": "2026-12-27",
    "dropReason": "relevance 0 < 45 (account grantcardone -25; motivation -22; nothing on topic -10; 3.1x +3)"
+  },
+  {
+   "id": "idea-283",
+   "title": "Made with Readymag by theunicorn_agency 🐦‍⬛",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "17.8x @readymag's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "readymag",
+    "url": "https://www.instagram.com/reel/DhdTCkxM7WS/",
+    "ratio": 17.8,
+    "niche": "web",
+    "at": "2026-12-27",
+    "relevance": 90
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-28"
+  },
+  {
+   "id": "idea-284",
+   "title": "Growing their business and getting paid more for it sounds like a fair deal. But enterprise clients aren't just buying results. They're buyi",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "6.0x @neilpatel's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "neilpatel",
+    "url": "https://www.instagram.com/reel/Dhdo-POO5zJ/",
+    "ratio": 6.0,
+    "niche": "broad",
+    "at": "2026-12-27",
+    "relevance": 63
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-28"
   }
  ]
 }
