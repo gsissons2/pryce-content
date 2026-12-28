@@ -1,0 +1,43 @@
+name: TikTok one public post (temporary, Graham's test 28 Dec)
+on:
+  push:
+    branches: [tt-once]
+permissions:
+  contents: read
+concurrency:
+  group: tiktok-once
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - name: Post one video publicly on TikTok
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          ZERNIO_TIKTOK_USERNAME: prycedigital
+          ZERNIO_TIKTOK_DRAFT: "false"
+        run: |
+          python3 - <<'PY'
+          import json
+          from types import SimpleNamespace
+          from publish import zernio
+          from publish.http import Http
+          http = Http()
+          spec = json.load(open("queue/2026-12-24-tof-one-tap-to-ring-walk.json"))
+          z = zernio.Zernio(http)
+          yt = http.check(http.request("GET", f"{zernio.BASE}/posts/{spec['published']['youtube']['id']}",
+                                       headers=z._headers()), "read YouTube post").json()
+          url = yt["mediaItems"][0]["url"]
+          print("video", url)
+          assets = SimpleNamespace(kind="video", video="video.mp4", slideshow=None, url=lambda p: url)
+          assert zernio.tiktok_draft("video") is False
+          body, warnings = zernio.tiktok_body(spec, assets, z.account_id("tiktok"))
+          assert body["platforms"][0]["platformOptions"].get("draft") is None
+          res = z.create_and_wait(body, "tiktok", f"pryce-{spec['id']}-tiktok-public-1")
+          print("RESULT", json.dumps(res))
+          PY
