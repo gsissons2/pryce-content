@@ -122,6 +122,13 @@
    "hookTag": "Website rebuild"
   }
  },
- "published": {},
+ "published": {
+  "youtube": {
+   "id": "6b32c615e9212b92eb182715",
+   "url": "https://www.youtube.com/watch?v=NuiaOiu85jA",
+   "at": "2026-12-28T20:27:21Z",
+   "platform_id": "NuiaOiu85jA"
+  }
+ },
  "instagramGrid": false
 }
