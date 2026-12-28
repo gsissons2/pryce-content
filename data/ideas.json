@@ -5792,13 +5792,17 @@
   },
   {
    "id": "idea-259",
-   "title": "These are AI tools I'd rate a 10 out of 10, and each one gets more niche than the last. ChatGPT agent mode checks competitor prices while yo",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "32.7x @neilpatel's usual reach",
+   "title": "Website features I'd rate 10 out of 10",
+   "funnel": "top",
+   "pillar": "judge",
+   "format": "race-video:walk",
+   "bigQuestion": "Which small touches on a business website are actually worth having?",
+   "hooks": [
+    "Five website features I'd rate ten out of ten.",
+    "Each of these website features is more niche than the last.",
+    "Your website has number one. Does it have number five?"
+   ],
+   "why": "Breakout shape: rated ladder, each pick more niche than the last, quick demo per pick (32.7x @neilpatel)",
    "source": {
     "kind": "breakout",
     "account": "neilpatel",
@@ -5808,9 +5812,13 @@
     "at": "2026-12-25",
     "relevance": 91
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
-   "added": "2026-12-26"
+   "added": "2026-12-26",
+   "promoted": {
+    "by": "Daily angling",
+    "at": "2026-12-28T21:36:44Z"
+   }
   },
   {
    "id": "idea-260",
