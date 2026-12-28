@@ -116,7 +116,8 @@
    "barText": "Homepage rebuild",
    "pill": "paper",
    "hookTag": "A roofer’s website, before and after"
-  }
+  },
+  "coverHold": 1.2
  },
  "published": {},
  "experiment": {

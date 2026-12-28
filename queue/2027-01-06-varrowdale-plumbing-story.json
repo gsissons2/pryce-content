@@ -116,7 +116,8 @@
    "barText": "Website redesign",
    "pill": "acc",
    "hookTag": "A plumber’s website, before and after"
-  }
+  },
+  "coverHold": 1.2
  },
  "published": {},
  "experiment": {

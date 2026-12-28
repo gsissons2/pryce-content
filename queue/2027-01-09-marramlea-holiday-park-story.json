@@ -119,7 +119,8 @@
    "barText": "Before / after",
    "pill": "line",
    "hookTag": "A park website, before and after"
-  }
+  },
+  "coverHold": 1.2
  },
  "published": {},
  "experiment": {

@@ -110,7 +110,8 @@
    "barText": "Before / after",
    "pill": "line",
    "hookTag": "A motel website, before and after"
-  }
+  },
+  "coverHold": 1.2
  },
  "published": {},
  "experiment": {

@@ -59,6 +59,10 @@
     return st.map((v, j) => v != null ? v : a + lead + span * j / Math.max(1, list.length));
   }
   // things that appear in a beat (messages, lines, notes) are spaced through the spoken line
+  // Opening rule (28 Dec 2026, views audit: Reels watched ~2.5 s on average): frame 0 already shows the
+  // scene's first real thing (first message, first notification, first receipt line), not an empty phone
+  // that fills in a second later. Beat 0's items up to and including the first real one are on frame 0.
+  const open0 = (i, ts, real) => { if (i !== 0) return ts; const k = real.findIndex(Boolean); return k < 0 ? ts : ts.map((t, j) => j <= k ? -1 : t); };
   const spread = (a, b, n, lead = 0) => Array.from({ length: n }, (_, j) => a + lead + 0.15 + (b - a - lead - 0.5) * j / Math.max(1, n));
 
   const STYLE = `
@@ -245,7 +249,7 @@
     }
     if (sc === "chat") {
       d.beats.forEach((b, i) => {
-        const ms = b.msgs || [], ts = spread(T[i][0], T[i][1], ms.length, lead(i));
+        const ms = b.msgs || [], ts = open0(i, spread(T[i][0], T[i][1], ms.length, lead(i)), ms.map(m => !!m.text));
         ms.forEach((m, j) => {
           const els = [...document.querySelectorAll(`#z [data-b="${i}"][data-j="${j}"]`)];
           els.forEach(el => {
@@ -258,13 +262,13 @@
     if (sc === "receipt") {
       document.querySelectorAll('#z [data-b="-1"]').forEach((el, k) => { Z.items.push({ el, t: 0.05 * k, kind: "line" }); });
       d.beats.forEach((b, i) => {
-        const ls = b.lines || [], ts = spread(T[i][0], T[i][1], ls.length, lead(i));
+        const ls = b.lines || [], ts = open0(i, spread(T[i][0], T[i][1], ls.length, lead(i)), ls.map(l => !l.rule && !l.head));
         ls.forEach((l, j) => { const el = document.querySelector(`#z .rc [data-b="${i}"][data-j="${j}"]`); if (el) { Z.items.push({ el, t: ts[j], kind: "line" }); Z.sfx.push({ at: ts[j], kind: l.big ? "ding" : "key" }); if (!l.big) Z.sfx.push({ at: ts[j] + 0.06, kind: "key" }); } });
       });
     }
     if (sc === "lock") {
       d.beats.forEach((b, i) => {
-        const ns = b.notes || [], ts = spread(T[i][0], T[i][1], ns.length, lead(i));
+        const ns = b.notes || [], ts = open0(i, spread(T[i][0], T[i][1], ns.length, lead(i)), ns.map(() => true));
         ns.forEach((n, j) => { const el = document.querySelector(`#z .note[data-b="${i}"][data-j="${j}"]`); if (el) { Z.items.push({ el, t: ts[j], kind: "note" }); Z.sfx.push({ at: ts[j], kind: "pop" }); } });
       });
     }
