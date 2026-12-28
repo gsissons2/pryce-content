@@ -2949,13 +2949,17 @@
   },
   {
    "id": "idea-133",
-   "title": "Two business owners billed a client $17,700. Same day. Same 30 days to pay. Sixty days later, one of them is still waiting. The difference w",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "6.2x @neilpatel's usual reach",
+   "title": "Two cafés, one street: only one gets the walk-in",
+   "funnel": "top",
+   "pillar": "eyes",
+   "format": "race-video",
+   "bigQuestion": "When two businesses look the same, what on the website decides which one you pick?",
+   "hooks": [
+    "Two cafés, same street, same coffee. You only visit one.",
+    "Same street, same menu. One detail on the website decides it.",
+    "Two identical cafés. Watch which one a hungry stranger picks."
+   ],
+   "why": "Breakout shape: two identical setups side by side, one difference revealed at the end (6.2x @neilpatel)",
    "source": {
     "kind": "breakout",
     "account": "neilpatel",
@@ -2965,9 +2969,13 @@
     "at": "2026-12-21",
     "relevance": 63
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "promoted": {
+    "by": "Daily angling",
+    "at": "2026-12-28T21:48:13Z"
+   }
   },
   {
    "id": "idea-134",
