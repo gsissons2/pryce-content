@@ -32,13 +32,13 @@ jobs:
                   return {k: res(v, depth + 1, seen) for k, v in x.items() if k not in ("example", "examples", "description", "x-codeSamples")}
               if isinstance(x, list): return [res(i, depth + 1, seen) for i in x]
               return x
-          want = ["/v2/posts", "/v2/posts/{postId}", "/v2/posts/validations", "/v2/jobs/{jobId}", "/v2/media/uploads", "/v2/media", "/v2/metrics/posts"]
+          want = ["/posts", "/posts/{postId}", "/posts/validations", "/metrics/posts", "/automations", "/accounts/{accountId}/capabilities", "/accounts"]
           for p in sorted(keep):
-              if p in want or "presign" in p or "upload" in p or "comment" in p or "creator-info" in p or "/jobs" in p:
+              if p in want or p in ("/jobs/{jobId}", "/media/uploads", "/media/uploads/{uploadId}/complete"):
                   for m, op in paths[p].items():
                       if m not in ("get", "post", "put", "patch", "delete"): continue
                       out = {"params": res(op.get("parameters", [])), "body": res(op.get("requestBody", {})), "resp": res({k: v for k, v in op.get("responses", {}).items() if k.startswith("2")})}
-                      print("OP", m.upper(), p, json.dumps(out)[:12000])
+                      print("OP", m.upper(), p, json.dumps(out)[:30000])
           PY
       - name: Read-only calls (no posting)
         env:
