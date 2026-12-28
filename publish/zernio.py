@@ -2,16 +2,22 @@
 
 Both platforms lock unaudited apps to private posts; Zernio's apps are audited.
 
-Checked against Zernio's generated API types (@zernio/node 0.2.1645, Nov 2026):
-- POST /v1/posts with publishNow=true publishes in the same request (the cron decides timing).
-  HTTP 201 on success, 207 when the platform failed. Per-platform options go in
-  platforms[].platformSpecificData (TikTokPlatformData / YouTubePlatformData, camelCase).
-- Idempotency-Key: a retry with the same key within 24 h returns the original post, never a
-  second one. The key includes the attempt number, so a retry after a real failure is a new post.
-- Content-hash dedup: the same content and media to the same account within 24 h is refused with 409.
+Zernio API v2 (https://api.zernio.com/v2; v1 is switched off on 7 Mar 2027). Checked against
+https://zernio.com/openapi-v2.yaml and live read-only calls on 28 Dec 2026:
+- POST /v2/posts with publishNow=true publishes in the same request (the cron decides timing).
+  The answer is the post itself (201, or 202 while it is still publishing), not {"post": ...}.
+  Per-platform options go in platforms[].platformOptions. Unknown fields are refused with
+  400 unknown_field (TikTok's old "mediaType" is gone: the media decides video or photo).
+- Idempotency-Key is required on POST /v2/posts: a retry with the same key returns the original
+  post, never a second one. The key includes the attempt number, so a retry after a real failure is a new post.
+- Errors come as {"error": {"code", "type", "message", "param", "issues", "retryable", ...}};
+  429 rate_limited carries Retry-After.
 - Per-platform status: pending, processing, uploading, published, failed, cancelled. TikTok can sit
   in "uploading" for up to 48 h and settles on its own, so a post Zernio accepted is never re-sent.
-- GET /v1/accounts lists connected accounts (_id, platform, username, isActive, needsReconnection).
+  A failed leg has error.message and, from TikTok, Instagram or Facebook, platformError.
+- GET /v2/accounts lists connected accounts in data[] (id, platform, username, isActive, isEnabled,
+  needsReconnection), with cursor pages. Post ids are the same as v1's.
+- POST /v2/posts/validations checks a post body (and TikTok's daily limit) without creating anything.
   The account ids are looked up from the API key, so the only secret needed is ZERNIO_API_KEY.
 """
 from __future__ import annotations
@@ -22,7 +28,7 @@ from . import accounts, captions
 from .common import PermanentError, PublishError, SkipForNow, UncertainError, env
 from .http import Http
 
-BASE = "https://zernio.com/api/v1"
+BASE = "https://api.zernio.com/v2"
 # Must be one of the levels TikTok reports for the account (Token check prints them).
 # Accounts connected through the TikTok for Business app post videos as public only.
 TIKTOK_PRIVACY = os.environ.get("ZERNIO_TIKTOK_PRIVACY") or "PUBLIC_TO_EVERYONE"
@@ -47,15 +53,48 @@ FAILED = {"failed", "error", "cancelled"}
 NAMES = {"tiktok": "TikTok", "youtube": "YouTube"}
 
 
-def list_accounts(http: Http, key: str) -> list[dict]:
-    r = http.request("GET", f"{BASE}/accounts", headers={"Authorization": f"Bearer {key}"},
-                     dry={"accounts": [{"_id": "<tiktok account>", "platform": "tiktok", "username": "prycedigital",
-                                        "isActive": True},
-                                       {"_id": "<youtube account>", "platform": "youtube", "username": "prycedigital",
-                                        "isActive": True}]})
-    body = http.check(r, "Zernio accounts").json()
-    rows = body if isinstance(body, list) else (body.get("accounts") or body.get("data") or [])
+DRY_ACCOUNTS = {"data": [{"id": "<tiktok account>", "platform": "tiktok", "username": "prycedigital",
+                          "isActive": True, "isEnabled": True},
+                         {"id": "<youtube account>", "platform": "youtube", "username": "prycedigital",
+                          "isActive": True, "isEnabled": True}],
+                "pagination": {"nextCursor": None, "hasMore": False}}
+MAX_PAGES = 20
+
+
+def rows_of(body) -> list[dict]:
+    """The list in a v2 answer (data[]); v1's bare list or {"accounts": [...]} still read."""
+    rows = body if isinstance(body, list) else (body.get("data") or body.get("accounts") or [])
     return [a for a in rows if isinstance(a, dict)]
+
+
+def get_all(http: Http, key: str, path: str, what: str, params: dict | None = None, dry=None) -> list[dict]:
+    """Every row of a v2 list, following pagination.nextCursor."""
+    rows, cursor = [], None
+    for _ in range(MAX_PAGES):
+        q = dict(params or {}, limit=100) | ({"cursor": cursor} if cursor else {})
+        r = http.request("GET", f"{BASE}{path}", headers={"Authorization": f"Bearer {key}"}, params=q,
+                         dry=dry if dry is not None else {"data": []})
+        body = http.check(r, what).json()
+        rows += rows_of(body)
+        page = body.get("pagination") if isinstance(body, dict) else None
+        cursor = (page or {}).get("nextCursor")
+        if not cursor or not (page or {}).get("hasMore", True):
+            break
+    return rows
+
+
+def list_accounts(http: Http, key: str) -> list[dict]:
+    return get_all(http, key, "/accounts", "Zernio accounts", dry=DRY_ACCOUNTS)
+
+
+def error_of(body) -> dict:
+    """The v2 error object ({"code", "message", ...}), or a v1-style flat error, as one dict."""
+    if not isinstance(body, dict):
+        return {}
+    err = body.get("error")
+    if isinstance(err, dict):
+        return err
+    return {"code": body.get("code"), "message": err or body.get("message")}
 
 
 def _id(row: dict) -> str:
@@ -71,7 +110,7 @@ def pick_account(rows: list[dict], platform: str, username: str | None = None) -
     if username:
         want = username.lstrip("@").lower()
         found = [a for a in found if str(a.get("username") or "").lstrip("@").lower() == want]
-    live = [a for a in found if a.get("isActive", True) and not a.get("needsReconnection")]
+    live = [a for a in found if usable(a)]
     if not live:
         if found:
             raise PublishError(f"Zernio: the {name} account needs reconnecting in the Zernio dashboard")
@@ -81,7 +120,12 @@ def pick_account(rows: list[dict], platform: str, username: str | None = None) -
         names = ", ".join(f"@{a.get('username')}" for a in live)
         raise PermanentError(f"Zernio has several {name} accounts ({names}). Set variable "
                              f"ZERNIO_{platform.upper()}_USERNAME to the one to post as.")
-    return str(live[0].get("_id") or live[0].get("id"))
+    return _id(live[0])
+
+
+def usable(row: dict) -> bool:
+    return bool(row.get("isActive", True) and row.get("isEnabled", row.get("enabled", True))
+                and not row.get("needsReconnection"))
 
 
 def idempotency_key(spec: dict, platform: str) -> str:
@@ -132,29 +176,33 @@ class Zernio:
         if not row or row.get("platform") != platform:
             raise SkipForNow(f"{accounts.WAITING} (Zernio has no {name} account with the id listed for "
                              f"{accounts.name_of(lane)}: docs/SETUP.md section L)")
-        if not row.get("isActive", True) or row.get("needsReconnection"):
+        if not usable(row):
             raise PublishError(f"Zernio: the {accounts.name_of(lane)} {name} account needs reconnecting in the Zernio dashboard")
         return want
 
     @staticmethod
     def _entry(body: dict, platform: str) -> tuple[dict, dict]:
-        post = body.get("post") if isinstance(body.get("post"), dict) else body
+        post = body.get("post") if isinstance(body.get("post"), dict) else body   # v2: the post itself
         entry = next((p for p in post.get("platforms") or [] if p.get("platform") == platform), {})
         return post, entry
 
     @staticmethod
     def _error(body: dict, post: dict, entry: dict, platform: str) -> str:
-        result = next((p for p in body.get("platformResults") or [] if p.get("platform") == platform), {})
-        return str(entry.get("errorMessage") or result.get("error") or entry.get("error") or body.get("error")
-                   or post.get("errorMessage") or body.get("message") or "no details given")
+        def text(x):
+            return x.get("message") if isinstance(x, dict) else x
+        plat = entry.get("platformError") if isinstance(entry.get("platformError"), dict) else {}
+        reason = plat.get("reason") or plat.get("message")
+        msg = text(entry.get("error")) or entry.get("errorMessage") or error_of(body).get("message") \
+            or post.get("errorMessage") or "no details given"
+        return f"{msg} ({reason})" if reason and reason not in str(msg) else str(msg)
 
     def _create(self, body: dict, platform: str, idem: str):
         """POST the post. Resends once with the same Idempotency-Key if the answer is lost or a 5xx,
         which returns the original post rather than making a second one."""
         what = f"Zernio create {platform} post"
-        dry = {"message": "dry run", "post": {"_id": "DRYRUN-POST", "status": "published", "platforms": [
+        dry = {"id": "DRYRUN-POST", "status": "published", "platforms": [
             {"platform": platform, "status": "published", "platformPostId": "DRYRUN",
-             "platformPostUrl": f"https://{platform}.example/DRYRUN"}]}}
+             "platformPostUrl": f"https://{platform}.example/DRYRUN"}]}
         for attempt in (1, 2):
             try:
                 r = self.http.request("POST", f"{BASE}/posts", headers=self._headers(idem), json_body=body,
@@ -166,22 +214,24 @@ class Zernio:
                     raise
                 self.http.sleep(30)
                 continue
-            if r.status_code == 409:
+            if r.status_code in (409, 429):
                 try:
-                    err = r.json()
+                    err = error_of(r.json())
                 except ValueError:
                     err = {}
-                if err.get("code") == "idempotency_conflict" and attempt == 1:
+                code = str(err.get("code") or "")
+                busy = r.status_code == 429 or "idempotency" in code
+                if busy and attempt == 1:
                     wait = min(CONFLICT_WAIT_MAX, float((r.headers or {}).get("Retry-After") or 10))
                     self.http.sleep(wait)
                     continue
-                if err.get("code") == "idempotency_conflict":
-                    raise UncertainError(f"{what}: Zernio is still processing the first send. "
+                if busy:
+                    raise UncertainError(f"{what}: Zernio is still busy with the first send ({code or r.status_code}). "
                                          "It may or may not have posted.")
                 raise PermanentError(f"{what}: Zernio refused it as a duplicate of a post made in the last "
-                                     f"24 hours (409: {err.get('error') or err.get('message') or 'duplicate'}). "
+                                     f"24 hours (409: {err.get('message') or code or 'duplicate'}). "
                                      "Check the account; if it is not there, retry it from the Zernio dashboard.")
-            if r.status_code not in (200, 201, 207):
+            if r.status_code not in (200, 201, 202, 207):
                 self.http.check(r, what, final=True)
             return r.json()
         raise UncertainError(f"{what}: no clear answer after a resend.")   # not reached
@@ -189,7 +239,7 @@ class Zernio:
     def create_and_wait(self, body: dict, platform: str, idem: str) -> dict:
         res = self._create(body, platform, idem)
         post, entry = self._entry(res, platform)
-        post_id = post.get("_id") or post.get("id")
+        post_id = post.get("id") or post.get("_id")
         status = (entry.get("status") or post.get("status") or "").lower()
         if status in FAILED:
             raise PublishError(f"Zernio {platform} publish failed: {self._error(res, post, entry, platform)}")
@@ -197,7 +247,7 @@ class Zernio:
             # Accepted but not live yet. Wait a little for the URL; after that Zernio finishes on its own.
             def check():
                 g = self.http.request("GET", f"{BASE}/posts/{post_id}", headers=self._headers(),
-                                      dry={"post": {"_id": post_id, "status": "published"}})
+                                      dry={"id": post_id, "status": "published"})
                 b = self.http.check(g, f"Zernio get post {post_id}").json()
                 p, e = self._entry(b, platform)
                 s = (e.get("status") or p.get("status") or "").lower()
@@ -223,24 +273,28 @@ class Zernio:
 
 
 def tiktok_preflight(http: Http, key: str, account_id: str, image_url: str) -> dict:
-    """Send a TikTok photo post with dryRun=true: Zernio checks the key, the body and the daily limits
-    and answers 200 with a verdict. Nothing is created, scheduled or published."""
-    settings = {"privacyLevel": TIKTOK_PRIVACY, "allowComment": True, "contentPreviewConfirmed": True,
-                "expressConsentGiven": True, "mediaType": "photo", "photoCoverIndex": 0,
-                "description": "Preflight check, never published.", "autoAddMusic": TIKTOK_AUTO_MUSIC}
-    # No publishNow or scheduledFor: if dryRun were ever ignored, Zernio would only save a draft.
-    body = {"content": "Preflight check", "dryRun": True,
+    """Check a TikTok post body with POST /v2/posts/validations: Zernio checks the key, the body and
+    TikTok's daily limit and answers with a verdict. Nothing is created, scheduled or published.
+    Returns {"valid", "canPublish", "reasons", "issues"}."""
+    options = {"privacyLevel": TIKTOK_PRIVACY, "allowComment": True, "contentPreviewConfirmed": True,
+               "expressConsentGiven": True, "photoCoverIndex": 0,
+               "description": "Preflight check, never published.", "autoAddMusic": TIKTOK_AUTO_MUSIC}
+    if tiktok_draft("carousel"):
+        options["draft"] = True
+    body = {"content": "Preflight check",
             "mediaItems": [{"type": "image", "url": image_url}],
-            "platforms": [{"platform": "tiktok", "accountId": account_id, "platformSpecificData": settings}]}
-    r = http.request("POST", f"{BASE}/posts", headers={"Authorization": f"Bearer {key}",
-                                                      "Content-Type": "application/json"},
-                     json_body=body, dry={"dryRun": True, "canPublish": True, "tiktok": []})
+            "platforms": [{"platform": "tiktok", "accountId": account_id, "platformOptions": options}]}
+    r = http.request("POST", f"{BASE}/posts/validations",
+                     headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
+                     json_body=body, dry={"valid": True, "issues": [], "destinations": [
+                         {"platform": "tiktok", "accountId": account_id,
+                          "tiktokDirectPost": {"canPublish": True, "reason": "dry run"}}]})
     res = http.check(r, "Zernio TikTok preflight").json()
-    if res.get("dryRun") is not True:
-        # Zernio ignored dryRun. With no timing set it can only have saved a draft, never a post.
-        raise PermanentError("Zernio did not treat the preflight as a dry run and saved a draft instead. "
-                             "Delete the draft 'Preflight check' in the Zernio dashboard. Nothing was posted.")
-    return res
+    tt = [d.get("tiktokDirectPost") or {} for d in res.get("destinations") or [] if d.get("platform") == "tiktok"]
+    issues = [f"{i.get('severity')}: {i.get('message')}" for i in res.get("issues") or []]
+    can = all(t.get("canPublish") is not False for t in tt) and res.get("valid") is not False
+    return {"valid": res.get("valid"), "canPublish": can, "issues": issues,
+            "reasons": [t.get("reason") for t in tt if t.get("reason")]}
 
 
 def tiktok_body(spec: dict, assets, account_id: str) -> tuple[dict, list[str]]:
@@ -261,16 +315,16 @@ def tiktok_body(spec: dict, assets, account_id: str) -> tuple[dict, list[str]]:
             raise PermanentError(f"{len(assets.slides)} slides, TikTok photo posts take at most {MAX_TIKTOK_PHOTOS}")
         media = [{"type": "image", "url": assets.url(p)} for p in assets.slides]
         content = text["title"]   # photo titles are cut at 90 characters, the full caption goes in description
-        settings.update({"mediaType": "photo", "photoCoverIndex": 0, "description": text["description"],
+        settings.update({"photoCoverIndex": 0, "description": text["description"],
                          "autoAddMusic": TIKTOK_AUTO_MUSIC})
     else:
         media = [{"type": "video", "url": assets.url(assets.video if assets.kind != "carousel" else assets.slideshow)}]
         content = text["caption"]
-        settings.update({"mediaType": "video", "allowDuet": True, "allowStitch": True})
+        settings.update({"allowDuet": True, "allowStitch": True})
     body = {
         "content": content,
         "mediaItems": media,
-        "platforms": [{"platform": "tiktok", "accountId": account_id, "platformSpecificData": settings}],
+        "platforms": [{"platform": "tiktok", "accountId": account_id, "platformOptions": settings}],
         "publishNow": True,
         "metadata": {"specId": spec.get("id")},
     }
@@ -285,8 +339,8 @@ def youtube_body(spec: dict, assets, account_id: str) -> tuple[dict, list[str]]:
         "content": description,
         "mediaItems": [{"type": "video", "url": assets.url(assets.video)}],
         "platforms": [{"platform": "youtube", "accountId": account_id,
-                       "platformSpecificData": {"title": title, "visibility": "public", "madeForKids": False,
-                                                "containsSyntheticMedia": False}}],
+                       "platformOptions": {"title": title, "visibility": "public", "madeForKids": False,
+                                           "containsSyntheticMedia": False}}],
         "publishNow": True,
         "metadata": {"specId": spec.get("id")},
     }

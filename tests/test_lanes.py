@@ -277,12 +277,13 @@ def test_main_zernio_lookup_never_picks_a_lane_channel(cfg):
 def test_lane_youtube_uses_only_its_configured_zernio_account(cfg, monkeypatch):
     cfg(trades={"youtube": "yt-trades"})
     monkeypatch.setenv("ZERNIO_API_KEY", "zk")
-    rows = {"accounts": [{"_id": "yt-main", "platform": "youtube", "username": "prycedigital", "isActive": True},
-                         {"_id": "yt-trades", "platform": "youtube", "username": "tradiefixes", "isActive": True}]}
+    rows = {"data": [{"id": "yt-main", "platform": "youtube", "username": "prycedigital", "isActive": True},
+                     {"id": "yt-trades", "platform": "youtube", "username": "tradiefixes", "isActive": True}],
+            "pagination": {"nextCursor": None, "hasMore": False}}
     t = Transport()
-    t.on("GET", r"/api/v1/accounts$", FakeResponse(200, rows))
-    t.on("POST", r"/api/v1/posts$", FakeResponse(201, {"post": {"_id": "P1", "status": "published", "platforms": [
-        {"platform": "youtube", "status": "published", "platformPostUrl": "https://youtube.com/shorts/x"}]}}))
+    t.on("GET", r"/v2/accounts$", FakeResponse(200, rows))
+    t.on("POST", r"/v2/posts$", FakeResponse(201, {"id": "P1", "status": "published", "platforms": [
+        {"platform": "youtube", "status": "published", "platformPostUrl": "https://youtube.com/shorts/x"}]}))
     s = spec("2026-12-21-trades-a", "trades")
     with mock.patch("requests.request", t):
         zernio.publish_youtube(Http(dry_run=False), s, Assets())
@@ -291,7 +292,7 @@ def test_lane_youtube_uses_only_its_configured_zernio_account(cfg, monkeypatch):
     assert "prycedigital.com/go/yt/trades" in body["content"]
     # the id is listed but Zernio does not have it (or has it under another platform): wait, send nothing
     cfg(trades={"youtube": "yt-gone"})
-    t2 = Transport().on("GET", r"/api/v1/accounts$", FakeResponse(200, rows))
+    t2 = Transport().on("GET", r"/v2/accounts$", FakeResponse(200, rows))
     with mock.patch("requests.request", t2), pytest.raises(SkipForNow, match="waiting"):
         zernio.publish_youtube(Http(dry_run=False), s, Assets())
     assert [c["method"] for c in t2.calls] == ["GET"]

@@ -1,4 +1,4 @@
-"""Comment keyword replies through Zernio's comment automations (POST /v1/comment-automations).
+"""Comment keyword replies through Zernio's comment automations (v2: /v2/automations, kind "comment").
 
 What each platform allows (Zernio docs, Dec 2026):
 - Instagram (and Facebook): a private DM to the commenter, plus an optional public reply.
@@ -17,7 +17,7 @@ import json
 import sys
 from pathlib import Path
 
-from .common import PublishError, SkipForNow
+from .common import PermanentError, PublishError, SkipForNow
 from .http import Http
 from . import zernio
 
@@ -35,21 +35,29 @@ def sets(cfg: dict) -> list[dict]:
 
 
 def body_for(platform: str, cfg: dict, account: dict) -> dict:
+    """A v2 "comment to DM" automation that only gives the public reply (TikTok and YouTube).
+    Same shape as the ones Zernio moved over from v1 (read back 28 Dec 2026)."""
     p = cfg[platform]
+    if platform not in REPLY_ONLY:
+        # Instagram and Facebook keyword DMs run through our own publish/replies.py, not Zernio.
+        raise PermanentError(f"{platform}: Zernio keyword DMs are not set up from here; "
+                             "Instagram and Facebook DMs are sent by publish/replies.py")
     prof = account.get("profileId")
     if isinstance(prof, dict):
         prof = prof.get("_id") or prof.get("id")
-    body = {"profileId": prof, "accountId": str(account.get("_id") or account.get("id")), "name": p["name"],
-            "trigger": "comment", "keywords": list(cfg.get("keywords") or [cfg["keyword"]]), "matchMode": "word",
-            "commentReply": p["commentReply"], "repeatPolicy": {"mode": "once"}, "isActive": True}
-    # TikTok and YouTube only take the public reply; Zernio rejects commentReplyDelaySeconds there
-    if platform not in REPLY_ONLY:
-        body["dmMessage"] = p["dmMessage"]
-        if p.get("buttons"):
-            body["buttons"] = p["buttons"]
-        if p.get("dmDelaySeconds") is not None:
-            body["dmDelaySeconds"] = p["dmDelaySeconds"]
-    return body
+    keywords = list(cfg.get("keywords") or [cfg["keyword"]])
+    return {
+        "name": p["name"],
+        "status": "active",
+        "trigger": {"type": "comment.keyword", "profileId": prof, "accountId": zernio._id(account),
+                    "filter": {"left": {"var": "comment.text"}, "op": "matches_text",
+                               "right": {"keywords": keywords, "mode": "word"}},
+                    "entry": ["reply"]},
+        "graph": {"nodes": [{"id": "reply", "type": "comments.reply",
+                             "config": {"text": p["commentReply"], "secondsAfterTrigger": 0}}],
+                  "edges": []},
+        "limits": {"repeat": {"mode": "once"}},
+    }
 
 
 def plan(cfg: dict, accounts: list[dict], existing: list[dict]) -> tuple[list[dict], list[str]]:
@@ -66,13 +74,15 @@ def plan(cfg: dict, accounts: list[dict], existing: list[dict]) -> tuple[list[di
             except SkipForNow as e:
                 notes.append(f"{platform}: skipped for {words}, {e}")
                 continue
-            account = next(a for a in accounts if str(a.get("_id") or a.get("id")) == acc_id)
+            account = next(a for a in accounts if zernio._id(a) == acc_id)
             if (platform, st[platform]["name"]) in names:
                 notes.append(f"{platform}: already set up ({st[platform]['name']})")
                 continue
+            if platform not in REPLY_ONLY:
+                notes.append(f"{platform}: skipped for {words}, its keyword DMs are sent by publish/replies.py")
+                continue
             todo.append(body_for(platform, st, account))
-            kind = "public reply" if platform in REPLY_ONLY else "DM with a button, plus a public reply"
-            notes.append(f"{platform}: will create '{st[platform]['name']}' ({kind}) for comments with {words}")
+            notes.append(f"{platform}: will create '{st[platform]['name']}' (public reply) for comments with {words}")
     return todo, notes
 
 
@@ -81,20 +91,21 @@ def main(argv: list[str]) -> int:
     key = zernio.env("ZERNIO_API_KEY") if apply else "dry-run"
     http = Http(dry_run=not apply)
     cfg = json.loads(CONFIG.read_text())
-    auth = {"Authorization": f"Bearer {key}"}
     accounts = zernio.list_accounts(http, key)
-    r = http.request("GET", f"{zernio.BASE}/comment-automations", headers=auth, dry={"automations": []})
-    existing = http.check(r, "Zernio comment automations").json().get("automations") or []
+    existing = zernio.get_all(http, key, "/automations", "Zernio comment automations", params={"kind": "comment"})
     todo, notes = plan(cfg, accounts, existing)
     for n in notes:
         print(n)
     for body in todo:
-        r = http.request("POST", f"{zernio.BASE}/comment-automations", headers=auth, json_body=body,
-                         dry={"success": True, "automation": {"id": "<new>"}})
+        idem = f"pryce-automation-{body['trigger']['accountId']}-{body['name']}"[:255]
+        r = http.request("POST", f"{zernio.BASE}/automations",
+                         headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json",
+                                  "Idempotency-Key": idem},
+                         json_body=body, dry={"id": "<new>", "warnings": []})
         res = http.check(r, f"Zernio create comment automation ({body['name']})").json()
         for w in res.get("warnings") or []:
             print(f"  warning: {w}")
-        print(f"  created {res.get('automation', {}).get('id')}")
+        print(f"  created {res.get('id') or (res.get('automation') or {}).get('id')} ({res.get('status', 'active')})")
     if not apply:
         print("\nDry run: nothing created. Run with --apply (workflow input apply=true) to create.")
     return 0

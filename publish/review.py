@@ -1,6 +1,6 @@
 """Monday review: how last week's posts did, written to a GitHub issue the Friday writer reads.
 
-Pulls per-post numbers from Zernio's analytics (GET /v1/analytics?postId=...), which covers the
+Pulls per-post numbers from Zernio (GET /v2/metrics/posts?postId=...), which covers the
 TikTok and YouTube posts Zernio published and any Instagram posts once Instagram is connected
 in Zernio. Groups by format, hook style variant and design, and lists the top and bottom posts.
 
@@ -46,17 +46,22 @@ def posted_in_window(queue: Path, since: datetime) -> list[tuple[dict, str, dict
 
 
 def metrics_for(http: Http, key: str, post_id: str) -> dict:
-    r = http.request("GET", f"{zernio.BASE}/analytics", headers={"Authorization": f"Bearer {key}"},
-                     params={"postId": post_id}, dry={"analytics": {}})
+    """A Zernio post's latest numbers (views, likes, comments, shares, saves, ...) from GET /v2/metrics/posts.
+    Numbers Zernio has not synced yet are left out."""
+    r = http.request("GET", f"{zernio.BASE}/metrics/posts", headers={"Authorization": f"Bearer {key}"},
+                     params={"postId": post_id}, dry={"data": []})
     if r.status_code == 402:
         raise PublishError("Zernio says analytics needs its Analytics add-on on this plan (HTTP 402)")
     if r.status_code == 404:
         return {}
-    body = http.check(r, f"Zernio analytics {post_id}").json()
-    a = body.get("analytics")
-    if a is None and isinstance(body.get("posts"), list) and body["posts"]:
-        a = body["posts"][0].get("analytics")
-    return a or {}
+    body = http.check(r, f"Zernio metrics {post_id}").json()
+    rows = [row for row in zernio.rows_of(body) if str(row.get("postId") or "") in ("", str(post_id))]
+    out: dict = {}
+    for row in rows:
+        for k, v in (row.get("metrics") or {}).items():
+            if isinstance(v, (int, float)) and not isinstance(v, bool):
+                out[k] = out.get(k, 0) + v
+    return out
 
 
 IG_HOST = "https://graph.instagram.com"
