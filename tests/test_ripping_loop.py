@@ -114,5 +114,7 @@ def test_swipe_account_list_improves_itself():
           "candidates": ["newgood", "newbad"], "dropped": {}}
     notes = swipe.update_state(st, cfg, {"newgood": {"reels": 10, "outliers": 1, "mentions": ["Studio.X"]},
                                          "newbad": {"error": "HTTP 400"}, "old": {"reels": 10, "outliers": 0}}, "2026-12-18")
-    assert "newgood" in st["active"] and "newbad" in st["dropped"] and "old" in st["dropped"]
+    assert "newgood" in st["active"] and "newbad" in st["candidates"] and "old" in st["dropped"]  # an error gets a second try
+    swipe.update_state(st, cfg, {"newbad": {"error": "HTTP 400"}}, "2026-12-19")
+    assert "newbad" in st["dropped"]
     assert "studio.x" in st["candidates"] and notes

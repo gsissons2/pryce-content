@@ -7,7 +7,6 @@
     "webflow",
     "framer",
     "uxui_shrut",
-    "iambeccaluna",
     "thejeremymura",
     "webdesign.uiux",
     "creaticdigitalagency",
@@ -134,7 +133,6 @@
     "sahilbloom",
     "stevenbartlett",
     "thediaryofaceo",
-    "mrbeast",
     "chrisbumstead",
     "ryanserhant",
     "roberthaladjian",
@@ -144,7 +142,6 @@
     "colinandsamir",
     "creatorwizard.co",
     "contentcreatorcollective",
-    "jayshetty",
     "tradiemarketing",
     "tradieswebsite",
     "tradesmenmarketing",
@@ -189,9 +186,7 @@
     "aiforbusiness",
     "olivia_moore",
     "vincentrenzi",
-    "zackdfilms",
     "storyteller.ai",
-    "zachking",
     "peterm.mckinnon"
   ],
   "scanPerRun": 60,
@@ -199,6 +194,11 @@
   "stopAtUsage": 75,
   "block": [
     "kevinfigman",
-    "karolainewaysla"
+    "karolainewaysla",
+    "iambeccaluna",
+    "mrbeast",
+    "zackdfilms",
+    "jayshetty",
+    "zachking"
   ]
 }
