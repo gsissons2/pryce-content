@@ -292,7 +292,11 @@ def tiktok_preflight(http: Http, key: str, account_id: str, image_url: str) -> d
     res = http.check(r, "Zernio TikTok preflight").json()
     tt = [d.get("tiktokDirectPost") or {} for d in res.get("destinations") or [] if d.get("platform") == "tiktok"]
     issues = [f"{i.get('severity')}: {i.get('message')}" for i in res.get("issues") or []]
-    can = all(t.get("canPublish") is not False for t in tt) and res.get("valid") is not False
+    errors = [i for i in res.get("issues") or [] if i.get("severity") == "error"]
+    # A draft goes to the TikTok inbox, outside the daily limit, and Zernio answers canPublish false for a
+    # photo draft with the reason "not subject to the daily limit". Only a direct post can be blocked by it.
+    blocked = not options.get("draft") and any(t.get("canPublish") is False for t in tt)
+    can = res.get("valid") is not False and not errors and not blocked
     return {"valid": res.get("valid"), "canPublish": can, "issues": issues,
             "reasons": [t.get("reason") for t in tt if t.get("reason")]}
 

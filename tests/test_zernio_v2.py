@@ -147,6 +147,7 @@ def test_token_check_uses_capabilities_and_validation(monkeypatch, capsys):
         if k.startswith(("IG_", "FB_", "LINKEDIN", "SWIPE", "ZERNIO")):
             monkeypatch.delenv(k, raising=False)
     monkeypatch.setenv("ZERNIO_API_KEY", "zk")
+    monkeypatch.setattr(zernio, "TIKTOK_DRAFT_MODE", "false")   # direct posts: the daily limit applies
     t = (Transport()
          .on("GET", r"/v2/accounts$", R(200, {"data": [
              {"id": "tt1", "platform": "tiktok", "username": "prycedigital", "isActive": True, "isEnabled": True},
@@ -163,3 +164,21 @@ def test_token_check_uses_capabilities_and_validation(monkeypatch, capsys):
     assert any("TikTok cannot publish right now: already posted 15 today" in p for p in problems)
     assert not t.find("POST", r"/v2/posts$")
     assert "posting available True" in capsys.readouterr().out
+
+
+def test_preflight_draft_is_not_blocked_by_the_daily_limit(monkeypatch):
+    # Live answer 28 Dec 2026 for a photo draft: canPublish false, "not subject to the daily limit".
+    monkeypatch.setattr(zernio, "TIKTOK_DRAFT_MODE", "true")
+    draft = {"valid": True, "issues": [], "destinations": [{"platform": "tiktok", "accountId": "tt1",
+             "tiktokDirectPost": {"canPublish": False, "alreadyPostedToday": None,
+                                  "reason": "Draft (Creator Inbox) \u2014 not subject to the daily limit."}}]}
+    t = Transport().on("POST", r"/v2/posts/validations$", R(200, draft))
+    with mock.patch("requests.request", t):
+        res = zernio.tiktok_preflight(http(), "zk", "tt1", "https://x/s.jpg")
+    assert res["canPublish"] is True and t.calls[0]["json"]["platforms"][0]["platformOptions"]["draft"] is True
+    bad = {"valid": False, "issues": [{"severity": "error", "platform": "tiktok", "code": "x", "message": "too big"}],
+           "destinations": []}
+    t = Transport().on("POST", r"/v2/posts/validations$", R(200, bad))
+    with mock.patch("requests.request", t):
+        res = zernio.tiktok_preflight(http(), "zk", "tt1", "https://x/s.jpg")
+    assert res["canPublish"] is False and res["issues"] == ["error: too big"]

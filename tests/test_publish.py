@@ -516,7 +516,8 @@ class TestZernio(Base):
         self.t.on("POST", r"/v2/posts/validations$", R(200, {"valid": True, "issues": [], "destinations": [
             {"platform": "tiktok", "accountId": "tt1", "tiktokDirectPost": {"canPublish": False,
                                                                            "reason": "daily limit reached"}}]}))
-        res = zernio.tiktok_preflight(http(), "zkey", "tt1", "https://x/slide.jpg")
+        with mock.patch.object(zernio, "TIKTOK_DRAFT_MODE", "false"):   # direct posts: the daily limit applies
+            res = zernio.tiktok_preflight(http(), "zkey", "tt1", "https://x/slide.jpg")
         self.assertIs(res["canPublish"], False)
         self.assertEqual(res["reasons"], ["daily limit reached"])
 
