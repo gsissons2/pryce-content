@@ -54,7 +54,8 @@ def body_for(platform: str, cfg: dict, account: dict) -> dict:
                                "right": {"keywords": keywords, "mode": "word"}},
                     "entry": ["reply"]},
         "graph": {"nodes": [{"id": "reply", "type": "comments.reply",
-                             "config": {"text": p["commentReply"], "secondsAfterTrigger": 0}}],
+                             "config": {"text": p["commentReply"], "publicReplyPolicy": "always",
+                                        "secondsAfterTrigger": 0}}],
                   "edges": []},
         "limits": {"repeat": {"mode": "once"}},
     }
