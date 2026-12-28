@@ -117,6 +117,17 @@
    "hookTag": "A test for your website"
   }
  },
- "published": {},
+ "published": {
+  "facebook": {
+   "id": "1935625444139222",
+   "url": "https://www.facebook.com/reel/1935625444139222/",
+   "at": "2026-12-28T01:36:21Z"
+  },
+  "instagram": {
+   "id": "18661152172039168",
+   "url": "https://www.instagram.com/reel/DheVkZihNSM/",
+   "at": "2026-12-28T01:36:54Z"
+  }
+ },
  "instagramGrid": false
 }
