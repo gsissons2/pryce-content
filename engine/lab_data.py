@@ -278,7 +278,7 @@ class GitHubReader:
                 if runs:
                     r = runs[0]
                     row.update(lastRun=r.get("run_started_at") or r.get("created_at"), status=r.get("status"),
-                               conclusion=r.get("conclusion"), url=r.get("html_url"))
+                               conclusion=r.get("conclusion") or r.get("status"), url=r.get("html_url"))
             except Exception:
                 pass
             out.append(row)
@@ -293,6 +293,13 @@ def scan_status(state: dict, rows: list[dict], now: datetime) -> dict:
     week_ago = (now - timedelta(days=7)).strftime("%Y-%m-%d")
     return {"lastRun": last, "active": len(active), "candidates": len(state.get("candidates") or []),
             "breakoutsThisWeek": sum(1 for r in rows if str(r.get("firstSeen") or r.get("at") or "") >= week_ago)}
+
+
+def _relevance_floor() -> int:
+    try:
+        return int(_json(ROOT / "config" / "relevance.json", {}).get("threshold", 45))
+    except (TypeError, ValueError):
+        return 45
 
 
 def annotate_breakouts(rows: list[dict]) -> list[dict]:
@@ -357,6 +364,14 @@ def build(root: Path = ROOT, now: datetime | None = None, media_dir: Path | None
     batches = github.batches() if github else None
     workflows = github.workflows() if github else None
     breakouts = annotate_breakouts(rows)
+    # The app's Promote/Dismiss act on the idea-bank row for the same reel, so a breakout's id is that idea's id.
+    by_url = {(i.get("source") or {}).get("url"): i for i in bank.get("ideas") or [] if (i.get("source") or {}).get("url")}
+    breakouts = [{**r, "id": (by_url.get(r.get("url")) or {}).get("id"),
+                  "ideaStatus": (by_url.get(r.get("url")) or {}).get("status")} for r in breakouts]
+    # Finds shows only what is still worth angling: relevant, not a series repeat, not dropped or already an idea.
+    floor = _relevance_floor()
+    breakouts = [r for r in breakouts if r["ideaStatus"] in (None, "breakout") and not r.get("series")
+                 and (r.get("relevance") is None or r["relevance"] >= floor)]
     rel = {r.get("url"): r.get("relevance") for r in breakouts if r.get("url")}
     ideas = [{**i, "score": rel.get((i.get("source") or {}).get("url"))} for i in bank.get("ideas") or []]
     return {
