@@ -144,7 +144,18 @@
   },
   "audience": "Bathroom renovators"
  },
- "published": {},
+ "published": {
+  "facebook": {
+   "id": "1424105964130333_122109163539589562",
+   "url": "https://www.facebook.com/122100068655589562/posts/122109163539589562",
+   "at": "2026-12-28T08:02:45Z"
+  },
+  "instagram": {
+   "id": "17940005559142570",
+   "url": "https://www.instagram.com/p/DhfB0-uFPu6/",
+   "at": "2026-12-28T08:03:17Z"
+  }
+ },
  "failed": {
   "linkedin": {
    "at": "2026-12-28T01:22:33Z",
