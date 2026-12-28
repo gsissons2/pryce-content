@@ -5,9 +5,7 @@
  "funnel": "top",
  "design": 2,
  "instagramGrid": false,
- "schedule": {
-  "instagram": "2027-01-14T20:30:00+11:00"
- },
+ "schedule": {},
  "captions": {
   "instagram": "Can Google read your website? Google’s free test scores every page out of 100 for search.\nIt checks page titles, headings and descriptions Google uses to show you in search.\nWe tested 12,621 Australian business websites. Over 1 in 3 scored under 90 (34.1%).\n\nTonight, search ‘PageSpeed Insights’, put in your web address and look at the number marked SEO. Save this. Follow for one website fix a day.\n\n#smallbusinessowner #webdesign #websitetips #australianbusiness #smallbusinesstips"
  },
@@ -66,6 +64,7 @@
   "caption": "medium",
   "breadth": "broad",
   "topic": "google-search-score",
-  "hookShape": "number"
+  "hookShape": "number",
+  "test": "one-reel-a-day"
  }
 }

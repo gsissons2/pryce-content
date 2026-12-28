@@ -5,9 +5,7 @@
  "funnel": "top",
  "design": 2,
  "instagramGrid": false,
- "schedule": {
-  "instagram": "2027-01-16T20:30:00+11:00"
- },
+ "schedule": {},
  "captions": {
   "instagram": "Cottage website first line: read yours out loud tonight.\n‘Nestled in the heart of the Otway Ranges’ sounds lovely, but a stranger still can’t tell if you rent a cabin, a tent or a spa. Rebuilt: ‘Three rainforest cottages, each for two.’ Now they know what they’re booking.\n\nWhat does your first line say? Save this. Follow for one website fix a day.\n\n#bnbowner #accommodationmarketing #tourismbusiness #smallbusinessowner #webdesign"
  },
@@ -120,6 +118,7 @@
   "caption": "medium",
   "breadth": "niche",
   "topic": "first-line",
-  "hookShape": "test-yourself"
+  "hookShape": "test-yourself",
+  "test": "one-reel-a-day"
  }
 }

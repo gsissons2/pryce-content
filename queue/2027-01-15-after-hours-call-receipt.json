@@ -5,9 +5,7 @@
  "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
- "schedule": {
-  "instagram": "2027-01-15T20:30:00+11:00"
- },
+ "schedule": {},
  "captions": {
   "instagram": "Roofer website after hours: what happens when your homepage says ‘office hours, 8 to 4’ and it storms on Saturday night?\n\nThe person with water coming through the ceiling rings you. Nobody answers and the website only gives weekday hours, so they ring the next roofer. A typical emergency job like that, a call-out and two hours of tarp and repair, is around $400, and you never hear about it.\n\nFour things to check on your own homepage tonight:\n1. Does it say whether you take emergency or after-hours calls?\n2. Is there a number someone can press to ring you, right at the top?\n3. If you can’t answer, can they leave a message on the site: name, suburb, what’s wrong?\n4. Does your Google listing show the same hours as your website?\n\nIf you don’t do after-hours work, say that too, and say when you’re back. A clear no beats a caller guessing.\n\nComment AUDIT for a free check of your website. I’ll message you a link to book it, then open your homepage on a phone and tell you what I’d fix first, in plain English.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #australianbusiness #plumbingbusiness"
  },
@@ -126,6 +124,7 @@
   "caption": "long",
   "breadth": "niche",
   "topic": "after-hours",
-  "hookShape": "number"
+  "hookShape": "number",
+  "test": "one-reel-a-day"
  }
 }

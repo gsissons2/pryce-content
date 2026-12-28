@@ -5,9 +5,7 @@
  "funnel": "top",
  "design": 2,
  "instagramGrid": false,
- "schedule": {
-  "instagram": "2027-01-17T20:30:00+11:00"
- },
+ "schedule": {},
  "captions": {
   "instagram": "Cabin park website: same cabins, two homepages. Which one gets booked?\nOne opens with ‘Welcome to’ and a search form. The other says cabins on the water, dogs welcome, and books in one tap.\n\nWhich one’s yours? Save this. Follow for one website fix a day.\n\n#caravanparkowner #holidayparkowner #accommodationmarketing #tourismbusiness #webdesign"
  },
@@ -136,6 +134,7 @@
   "caption": "medium",
   "breadth": "niche",
   "topic": "feels-more-expensive",
-  "hookShape": "which-would-you-pick"
+  "hookShape": "which-would-you-pick",
+  "test": "one-reel-a-day"
  }
 }

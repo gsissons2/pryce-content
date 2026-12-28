@@ -5,9 +5,7 @@
  "funnel": "top",
  "design": 2,
  "instagramGrid": false,
- "schedule": {
-  "instagram": "2027-01-12T20:30:00+11:00"
- },
+ "schedule": {},
  "captions": {
   "instagram": "Homepage words to never use: three that tell a customer nothing.\n1. Quality. Everyone says it.\n2. You can trust us. Says who?\n3. All areas. Which ones?\nSwap them for what you do and where you do it.\n\nSave this. Which one is on yours? Follow for one website fix a day.\n\n#smallbusinessowner #webdesign #websitetips #tradiebusiness #australianbusiness"
  },
@@ -103,6 +101,7 @@
   "caption": "medium",
   "breadth": "broad",
   "topic": "homepage-words",
-  "hookShape": "list"
+  "hookShape": "list",
+  "test": "one-reel-a-day"
  }
 }

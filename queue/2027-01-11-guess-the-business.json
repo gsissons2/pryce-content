@@ -6,7 +6,6 @@
  "design": 2,
  "instagramGrid": false,
  "schedule": {
-  "instagram": "2027-01-11T07:30:00+11:00",
   "youtube": "2027-01-11T07:15:00+11:00"
  },
  "captions": {
@@ -108,6 +107,7 @@
   "caption": "medium",
   "breadth": "broad",
   "topic": "first-line",
-  "hookShape": "which-would-you-pick"
+  "hookShape": "which-would-you-pick",
+  "test": "one-reel-a-day"
  }
 }

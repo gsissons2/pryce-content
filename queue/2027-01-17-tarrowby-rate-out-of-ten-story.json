@@ -127,6 +127,7 @@
   "caption": "medium",
   "breadth": "niche",
   "topic": "rate-the-homepage",
-  "hookShape": "test-yourself"
+  "hookShape": "test-yourself",
+  "test": "one-reel-a-day"
  }
 }

@@ -127,6 +127,7 @@
   "caption": "medium",
   "breadth": "niche",
   "topic": "homepage-first-line-electrician",
-  "hookShape": "before/after"
+  "hookShape": "before/after",
+  "test": "one-reel-a-day"
  }
 }

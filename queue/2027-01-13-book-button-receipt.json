@@ -5,9 +5,7 @@
  "funnel": "middle",
  "design": 2,
  "instagramGrid": false,
- "schedule": {
-  "instagram": "2027-01-13T20:30:00+11:00"
- },
+ "schedule": {},
  "captions": {
   "instagram": "Motel website Book button: press yours tonight and see where it goes.\nIf it opens Booking.com, a guest who found you on your own website still costs you commission. Three nights at $150 is $450, and 15% of that is $67.50.\nYour own booking page is the part of your website where guests pick dates, see the price and pay you directly.\n\nI’m Graham from Pryce Digital. Comment AUDIT and I’ll message you a link to a free check of your website: I open your homepage on a phone and tell you what I’d fix first, starting with where your Book button goes.\n\n#motelowner #accommodationmarketing #smallbusinessowner #tourismbusiness #australianbusiness"
  },
@@ -135,6 +133,7 @@
   "caption": "medium",
   "breadth": "niche",
   "topic": "book-button",
-  "hookShape": "question"
+  "hookShape": "question",
+  "test": "one-reel-a-day"
  }
 }

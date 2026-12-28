@@ -6,7 +6,6 @@
  "design": 2,
  "instagramGrid": false,
  "schedule": {
-  "instagram": "2027-01-13T07:30:00+11:00",
   "youtube": "2027-01-13T07:15:00+11:00",
   "tiktok": "2027-01-13T19:30:00+11:00"
  },
@@ -106,6 +105,7 @@
   "caption": "long",
   "breadth": "broad",
   "topic": "fancy-vs-plain",
-  "hookShape": "question"
+  "hookShape": "question",
+  "test": "one-reel-a-day"
  }
 }

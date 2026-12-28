@@ -5,9 +5,7 @@
  "funnel": "top",
  "design": 2,
  "instagramGrid": false,
- "schedule": {
-  "instagram": "2027-01-11T20:30:00+11:00"
- },
+ "schedule": {},
  "captions": {
   "instagram": "Small business website test: could your mum tell what you do from your homepage?\n‘Quality solutions for your home’ sounds fine to you. To anyone else it says nothing. Say what you do, where, and put your number on the first screen.\n\nSave this, and read your first line to someone tonight. Follow for one website fix a day.\n\n#smallbusinessowner #webdesign #websitetips #tradiebusiness #australianbusiness"
  },
@@ -116,6 +114,7 @@
   "caption": "medium",
   "breadth": "broad",
   "topic": "first-line",
-  "hookShape": "test-yourself"
+  "hookShape": "test-yourself",
+  "test": "one-reel-a-day"
  }
 }
