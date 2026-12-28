@@ -47,7 +47,11 @@ jobs:
           print("SEC validations-resp", json.dumps(resp("/posts/validations", "post", "200"))[:8000])
           ab = body("/automations", "post")
           print("SEC automation-trigger", json.dumps(ab["properties"]["trigger"])[:30000])
-          print("SEC automation-steps", json.dumps(ab["properties"]["steps"])[:30000])
+          print("SEC automation-steps-raw", json.dumps(P["/automations"]["post"]["requestBody"])[:3000])
+          import re
+          raw = open("openapi-v2.yaml").read()
+          i = raw.find("Comment to DM")
+          print("SEC raw-near-comment-to-dm", json.dumps(raw[max(0, i - 500): i + 6000]))
           print("SEC automations-get-params", json.dumps(res(P["/automations"]["get"].get("parameters", []))))
           print("SEC metrics-posts-item", json.dumps(resp("/metrics/posts", "get", "200")["properties"]["data"]["items"])[:20000])
           print("SEC capabilities-posting", json.dumps(resp("/accounts/{accountId}/capabilities", "get", "200")["properties"]["posting"])[:8000])
@@ -72,29 +76,9 @@ jobs:
               print("RES", name, st, json.dumps({k: v for k, v in hd.items() if k.lower() in ("location", "retry-after")}), json.dumps(b)[:cut])
           st, _, acc = call("GET", "/accounts?limit=100")
           ids = {a["platform"]: a["id"] for a in acc.get("data", [])}
-          show("post", call("GET", "/posts/6b306f575afbcb5d44f10113"), 3000)
-          show("post-yt", call("GET", "/posts/6b3069f611ad8f7a2559f839"), 1500)
-          show("metrics-plain", call("GET", "/metrics/posts?postId=6b3069f611ad8f7a2559f839"))
-          show("metrics-views", call("GET", "/metrics/posts?postId=6b3069f611ad8f7a2559f839&metrics=views,likes,comments,shares,saves"))
-          show("metrics-tt", call("GET", "/metrics/posts?postId=6b2f1de047ed2f73224df3ca&metrics=views,likes,comments,shares,saves"))
-          show("automations", call("GET", "/automations?kind=comment&limit=20"), 9000)
-          show("caps-tiktok", call("GET", f"/accounts/{ids.get('tiktok')}/capabilities"), 6000)
-          st, _, post = call("GET", "/posts/6b306f575afbcb5d44f10113")
-          vurl = ((post.get("mediaItems") or [{}])[0]).get("url")
-          print("VIDEO", vurl)
-          body = {"content": "Validation only, never published.", "mediaItems": [{"type": "video", "url": vurl}],
-                  "platforms": [{"platform": "tiktok", "accountId": ids.get("tiktok"),
-                                 "platformOptions": {"draft": True, "privacyLevel": "PUBLIC_TO_EVERYONE", "allowComment": True,
-                                                     "allowDuet": True, "allowStitch": True,
-                                                     "contentPreviewConfirmed": True, "expressConsentGiven": True}},
-                                {"platform": "youtube", "accountId": ids.get("youtube"),
-                                 "platformOptions": {"title": "Validation only", "visibility": "public", "madeForKids": False,
-                                                     "containsSyntheticMedia": False}}]}
-          show("validate", call("POST", "/posts/validations", body), 6000)
-          bad = json.loads(json.dumps(body)); bad["platforms"][0]["platformOptions"]["mediaType"] = "video"
-          show("validate-unknown-field", call("POST", "/posts/validations", bad), 3000)
-          bad2 = json.loads(json.dumps(body)); bad2["platforms"][0]["platformOptions"]["description"] = "long caption"
-          show("validate-description", call("POST", "/posts/validations", bad2), 3000)
+          show("auto-detail", call("GET", "/automations/6b176a9ca8d0d199514439ff"), 6000)
+          st, _, lst = call("GET", "/automations?kind=comment&limit=50")
+          print("AUTONAMES", json.dumps([(x.get("platform"), x.get("name"), x.get("status")) for x in lst.get("data", [])]), json.dumps(lst.get("pagination")))
           PY
       - uses: actions/upload-artifact@v4
         with:
