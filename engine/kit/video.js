@@ -388,6 +388,15 @@
       m = 1;
     }
     if (TL.v2 && i === 1 && cold) { prev = camOn(TL.close.b, 1.5 * 1.07); }
+    // data.openScroll (test 28 Dec 2026, views diagnosis): no still card at the start. From frame 0 the camera
+    // travels down the old site like a thumb scroll, from the top of the page to the problem block, and the
+    // next beat starts from there. Use with data.coverOpen false.
+    const scrollOpen = TL.v2 && d.openScroll && TL.close && TL.close.b && !cold;
+    if (scrollOpen && i === 0) {
+      const p = ease(clamp((t - a) / Math.max(0.8, (bEnd - a) * 0.85))), s0 = { z: 1, tx: CAM.x0 - TL.PW / 2, ty: CAM.top }, e = camOn(TL.close.b, 1.35);
+      cur = prev = { z: s0.z + (e.z - s0.z) * p, tx: s0.tx + (e.tx - s0.tx) * p, ty: s0.ty + (e.ty - s0.ty) * p }; m = 1;
+    }
+    if (scrollOpen && i === 1) prev = camOn(TL.close.b, 1.35);
     const cut = TL.v2 && TL.focus[i] && TL.focus[i].many ? cutAt(i, t) : null;
     if (cut) { cur = prev = cut.cam; m = 1; }
     let z = prev.z + (cur.z - prev.z) * m, tx = prev.tx + (cur.tx - prev.tx) * m, ty = prev.ty + (cur.ty - prev.ty) * m;
