@@ -339,6 +339,11 @@
    "url": null,
    "at": "2026-12-24T08:35:04Z",
    "platform_id": "v_inbox_url~v2.7722786056164313094"
+  },
+  "linkedin": {
+   "id": "urn:li:ugcPost:7543233186496065536",
+   "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7543233186496065536/",
+   "at": "2026-12-28T08:35:38Z"
   }
  },
  "hooks": [
