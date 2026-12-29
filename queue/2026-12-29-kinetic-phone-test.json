@@ -130,6 +130,12 @@
    "url": "https://www.instagram.com/reel/Dhg6AeYu1Md/",
    "at": "2026-12-29T01:33:46Z",
    "trial": "refused"
+  },
+  "tiktok": {
+   "id": "6b331263b1a1446278e39800",
+   "url": null,
+   "at": "2026-12-29T01:52:51Z",
+   "platform_id": "v_pub_url~v2.7724537452291098644"
   }
  },
  "instagramGrid": false
