@@ -99,6 +99,17 @@
    "url": "https://www.youtube.com/watch?v=7SLWksj7POs",
    "at": "2026-12-29T20:27:00Z",
    "platform_id": "7SLWksj7POs"
+  },
+  "facebook": {
+   "id": "1646142936834505",
+   "url": "https://www.facebook.com/reel/1646142936834505/",
+   "at": "2026-12-29T20:33:00Z"
+  },
+  "instagram": {
+   "id": "18165492700503679",
+   "url": "https://www.instagram.com/reel/Dhi8clEKlxJ/",
+   "at": "2026-12-29T20:33:31Z",
+   "trial": "refused"
   }
  },
  "experiment": {
