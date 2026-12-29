@@ -1,0 +1,133 @@
+{
+ "id": "2027-01-15-coppervane-glow-up-story",
+ "idea": "idea-002",
+ "format": "story-video",
+ "funnel": "top",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-15T12:30:00+11:00",
+  "youtube": "2027-01-15T12:15:00+11:00",
+  "tiktok": "2027-01-15T12:45:00+11:00"
+ },
+ "captions": {
+  "instagram": "Electrician website: does your first line say what you do?\nThe usual version opens with ‘Powering your future’ and a quote form. Rebuilt, the first line says ‘Power out? We pick up.’, then on call today and one big call button.\n\nDoes your first line say what you do? Save this. Follow for one website fix a day.\n\n#electricalcontractor #tradiebusiness #smallbusinessowner #webdesign #australianbusiness",
+  "tiktok": "An electrician’s homepage, made obvious in under a minute. Does yours say what you do? #electricalcontractor #tradiebusiness #webdesign",
+  "youtube": {
+   "title": "Electricians: does your homepage say what you do?",
+   "description": "A typical electrician's homepage opens with 'Powering your future' and a quote form. Rebuilt, the first line is 'Power out? We pick up.', with on call today and one big call button. Read your own first line tonight: does it say what you do? Follow for one website fix a day."
+  }
+ },
+ "hooks": [
+  {
+   "text": "‘Powering your future’ doesn’t say what you do.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "Power’s out. Does your website say you pick up?",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Read your first line. Does it say what you do?",
+   "score": 7
+  },
+  {
+   "text": "An electrician’s homepage, made plain.",
+   "score": 6
+  },
+  {
+   "text": "What does ‘Powering your future’ even mean?",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "audience": "Electricians",
+  "business": "Coppervane Electrical",
+  "trialReel": true,
+  "voice": {
+   "oneTake": true
+  },
+  "before": {
+   "screen": "screens/coppervane-before.json"
+  },
+  "after": {
+   "screen": "screens/coppervane-after.json"
+  },
+  "cta": {
+   "label": "Read your first line tonight",
+   "url": "Save this"
+  },
+  "beats": [
+   {
+    "show": "hook",
+    "text": "What do they actually do?",
+    "vo": "[curious] An electrician's homepage says ‘Powering your future’. What do they actually do?"
+   },
+   {
+    "show": "before",
+    "focus": "stock-hero",
+    "tags": "A slogan, not the job",
+    "text": "The homepage never says electrician.",
+    "vo": "[dry] The homepage never says electrician."
+   },
+   {
+    "show": "before",
+    "focus": "form",
+    "tags": "A quote form, for a fault",
+    "text": "Power's out. A quote form?",
+    "vo": "[curious] Their power's out tonight. A quote form? They ring someone else."
+   },
+   {
+    "show": "after",
+    "focus": "headline",
+    "text": "Rebuilt: ‘Power out? We pick up.’",
+    "vo": "[upbeat] Same site, rebuilt. First line: power out? We pick up."
+   },
+   {
+    "show": "after",
+    "focus": "call",
+    "tap": true,
+    "text": "On call today. One call button.",
+    "vo": "[pleased] On call today. One big call button."
+   },
+   {
+    "show": "end",
+    "text": "Does yours say what you do?",
+    "vo": "[warm] Does yours say what you do? Save this."
+   }
+  ],
+  "closeup": {
+   "before": "stock-hero",
+   "after": "headline"
+  },
+  "cover": {
+   "bg": "blue",
+   "text": "‘Powering your future’ doesn’t say what you do."
+  },
+  "transition": "swipe",
+  "payoff": {
+   "kind": "call",
+   "title": "Coppervane Electrical",
+   "sub": "calling…"
+  },
+  "look": {
+   "before": "A typical electrician’s site",
+   "after": "The same site, rebuilt",
+   "bar": "none",
+   "barText": "Homepage rebuild",
+   "pill": "paper",
+   "hookTag": "An electrician’s website, before and after"
+  }
+ },
+ "published": {},
+ "experiment": {
+  "caption": "medium",
+  "breadth": "niche",
+  "topic": "homepage-first-line-electrician",
+  "hookShape": "before/after",
+  "test": "one-reel-a-day"
+ }
+}

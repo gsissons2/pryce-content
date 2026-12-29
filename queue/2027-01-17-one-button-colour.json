@@ -1,0 +1,109 @@
+{
+ "id": "2027-01-17-one-button-colour",
+ "idea": "idea-033",
+ "format": "scene-video",
+ "funnel": "top",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "youtube": "2027-01-17T07:15:00+11:00",
+  "tiktok": "2027-01-17T19:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Website design tip: why good websites make every button the same colour.\nPick one colour and use it only for things people press: call, book, get a quote. Then the eye goes straight to it. When everything is coloured, nothing stands out.\n\nSave this. What colour are your buttons? Follow for one website fix a day.\n\n#smallbusinessowner #webdesign #websitetips #tradiebusiness #australianbusiness",
+  "youtube": {
+   "title": "Why every button on a good website is the same colour",
+   "description": "Pick one colour and use it only for things people press: call, book, get a quote. When everything is coloured, nothing stands out. Save this and check your own buttons tonight. Follow for one website fix a day."
+  },
+  "tiktok": "Website design tip: why good websites make every button the same colour.\nPick one colour and use it only for things people press: call, book, get a quote. Then the eye goes straight to it. When everything is coloured, nothing stands out.\n\nSave this. What colour are your buttons? Follow for one website fix a day.\n\n#smallbusinessowner #webdesign #websitetips"
+ },
+ "hooks": [
+  {
+   "text": "Why every button on a good website is the same colour.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "One colour, only for buttons.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "On your website, does anything stand out?",
+   "score": 7
+  },
+  {
+   "text": "Pick one button colour tonight.",
+   "score": 6
+  },
+  {
+   "text": "Too many colours hide your Call button.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "scene": "kinetic",
+  "audience": "Business owners",
+  "voice": {
+   "oneTake": true
+  },
+  "phone": {
+   "screen": "brindlow-before",
+   "side": "right",
+   "focus": "stock-hero"
+  },
+  "beats": [
+   {
+    "tag": "The rule",
+    "text": "One colour, *only* for buttons.",
+    "vo": "[curious] One colour, only for buttons. Good websites all do it.",
+    "phone": {
+     "focus": "header"
+    }
+   },
+   {
+    "tag": "Without the rule",
+    "text": "Nothing says *press* me.",
+    "vo": "[dry] Without it, nothing says press me. Where would you tap?",
+    "phone": {
+     "focus": "pride"
+    }
+   },
+   {
+    "bg": "blue",
+    "tag": "With the rule",
+    "text": "Only the *button* stands out.",
+    "vo": "[upbeat] Here, one colour, only for the button. It stands out.",
+    "phone": {
+     "screen": "brindlow-after",
+     "focus": "quote"
+    }
+   },
+   {
+    "bg": "blue",
+    "text": "Your eye goes *straight* there.",
+    "vo": "So your eye goes straight there."
+   },
+   {
+    "text": "",
+    "vo": "[warm] Save this. What colour are your buttons?"
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "What colour are your buttons?",
+   "headline": "Save this.",
+   "sub": "Pick one colour. Use it only for buttons: call, book, quote."
+  },
+  "trialReel": true
+ },
+ "published": {},
+ "experiment": {
+  "caption": "medium",
+  "breadth": "broad",
+  "topic": "button-colour",
+  "hookShape": "how-it-is-made",
+  "test": "one-reel-a-day"
+ }
+}

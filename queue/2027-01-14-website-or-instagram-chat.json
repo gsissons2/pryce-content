@@ -1,0 +1,118 @@
+{
+ "id": "2027-01-14-website-or-instagram-chat",
+ "idea": "idea-026",
+ "format": "scene-video",
+ "funnel": "top",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "youtube": "2027-01-14T07:15:00+11:00",
+  "tiktok": "2027-01-14T19:30:00+11:00"
+ },
+ "captions": {
+  "instagram": "Do people still check your website, or just your Instagram?\nInstagram gets the look. Your website gets the call. Before they ring, people check you come to their suburb and how to reach you. If your website only says ‘quality renovations’, they ring someone whose site answers.\n\nSave this, and read your website like a stranger tonight. Follow for one website fix a day.\n\n#smallbusinessowner #webdesign #websitetips #tradiebusiness #australianbusiness",
+  "youtube": {
+   "title": "Do customers check your website or just Instagram?",
+   "description": "A customer finds you on Instagram, then checks your website before they ring. If it doesn’t say which suburbs you cover or show your number, they ring the one whose website does. Save this and read your own website like a stranger tonight. Follow for one website fix a day."
+  },
+  "tiktok": "Do people still check your website, or just your Instagram?\nInstagram gets the look. Your website gets the call. Before they ring, people check you come to their suburb and how to reach you. If your website only says ‘quality renovations’, they ring someone whose site answers.\n\nSave this, and read your website like a stranger tonight. Follow for one website fix a day.\n\n#smallbusinessowner #webdesign #websitetips"
+ },
+ "hooks": [
+  {
+   "text": "Your customer found you on Instagram. Then they checked your website.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "Instagram gets the look. Your website gets the call.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Do people still check websites, or just Instagram?",
+   "score": 8
+  },
+  {
+   "text": "They liked your photos. Then your website said nothing.",
+   "score": 7
+  },
+  {
+   "text": "Before they ring, they check your website.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "scene": "chat",
+  "audience": "Business owners",
+  "voice": {
+   "oneTake": true
+  },
+  "chat": {
+   "name": "Jess",
+   "sub": "Your customer, texting her sister"
+  },
+  "beats": [
+   {
+    "text": "Instagram first. Then your website.",
+    "vo": "[curious] Instagram first. Then your customer checks your website.",
+    "msgs": [
+     {
+      "time": "Wed 6:40 pm"
+     },
+     {
+      "from": "me",
+      "text": "Found a bathroom guy on Instagram. Great photos!"
+     },
+     {
+      "from": "them",
+      "text": "Check his website before you ring. Does he come out our way?"
+     }
+    ]
+   },
+   {
+    "text": "Your website: no suburbs, no number.",
+    "vo": "[dry] Your website just says quality renovations. No suburbs, no number.",
+    "msgs": [
+     {
+      "from": "me",
+      "text": "Website just says ‘quality renovations’. No suburbs, no phone number."
+     }
+    ]
+   },
+   {
+    "text": "So they ring someone else.",
+    "vo": "[flat] So they ring someone else, whose website says where, and how to call.",
+    "msgs": [
+     {
+      "from": "them",
+      "text": "Try the one we used. Their site says Geelong and you can ring from it."
+     },
+     {
+      "from": "me",
+      "text": "Rang them. Quote on Friday 👍"
+     }
+    ]
+   },
+   {
+    "text": "",
+    "vo": "[warm] Instagram gets the look. Your website gets the call. Save this."
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Instagram gets the look. Your website gets the call.",
+   "headline": "Save this.",
+   "sub": "Read your website like a stranger tonight."
+  },
+  "trialReel": true
+ },
+ "published": {},
+ "experiment": {
+  "caption": "medium",
+  "breadth": "broad",
+  "topic": "website-vs-instagram",
+  "hookShape": "question",
+  "test": "one-reel-a-day"
+ }
+}

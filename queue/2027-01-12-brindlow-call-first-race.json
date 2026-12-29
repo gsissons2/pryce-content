@@ -1,0 +1,161 @@
+{
+ "id": "2027-01-12-brindlow-call-first-race",
+ "idea": "idea-008",
+ "format": "race-video",
+ "funnel": "top",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-12T12:30:00+11:00",
+  "youtube": "2027-01-12T12:15:00+11:00",
+  "tiktok": "2027-01-12T12:45:00+11:00"
+ },
+ "captions": {
+  "instagram": "Bathroom renovation website: two builders, one customer. Who gets asked to quote?\nOne homepage says ‘quality renovations’ and loads an Instagram feed. The other shows a real job and asks for two photos.\n\nWhich would you message? Save this. Follow for one website fix a day.\n\n#tradiebusiness #smallbusinessowner #webdesign #australianbusiness #renovationbusiness",
+  "tiktok": "Two bathroom builders’ websites, one customer. Who would you ask first? #tradiebusiness #smallbusinessowner #webdesign",
+  "youtube": {
+   "title": "Tradies: two websites, one customer. Who gets asked to quote?",
+   "description": "Same customer, two bathroom renovators' websites. One says 'quality renovations' and loads an Instagram feed. The other shows a real job in Thornbury and asks for two photos. Which would you ask first? Look at your own homepage tonight. Follow for one website fix a day."
+  }
+ },
+ "hooks": [
+  {
+   "text": "Two builders’ websites. Who gets asked to quote?",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Same customer, two websites. Who would you message?",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "‘Quality renovations’ or a real job: which gets the message?",
+   "score": 7
+  },
+  {
+   "text": "Your homepage shows a slogan. Theirs shows a job.",
+   "score": 7
+  },
+  {
+   "text": "Would a stranger know how to ask you for a price?",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "audience": "Tradies",
+  "business": "Brindlow Bathrooms",
+  "before": {
+   "screen": "screens/brindlow-before.json"
+  },
+  "after": {
+   "screen": "screens/brindlow-after.json"
+  },
+  "clock": "20:10",
+  "labels": {
+   "left": "A typical builder’s site",
+   "right": "The same site, rebuilt"
+  },
+  "done": {
+   "left": "✕ Scrolled away",
+   "right": "✓ Photos sent"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "Who gets asked to quote?",
+    "vo": "[curious] One customer, two builders’ websites. Who gets asked to quote?",
+    "left": [
+     {
+      "tap": "stock-hero",
+      "at": 1.0
+     }
+    ],
+    "right": [
+     {
+      "tap": "headline",
+      "at": 1.4
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "A slogan, then Instagram posts.",
+    "vo": "[dry] This one shows a slogan, ‘quality renovations’, then Instagram posts.",
+    "left": [
+     {
+      "tap": "ig",
+      "at": 1.6
+     }
+    ]
+   },
+   {
+    "focus": "left-big",
+    "text": "No job shown. They scroll away.",
+    "vo": "[flat] No job shown, no suburb, no way to ask. They scroll away.",
+    "left": [
+     {
+      "lost": true,
+      "at": 1.2
+     }
+    ]
+   },
+   {
+    "focus": "right-big",
+    "text": "The other asks for bathroom photos.",
+    "vo": "[upbeat] The other, rebuilt, asks the customer for photos of their bathroom.",
+    "right": [
+     {
+      "tap": "quote",
+      "at": 0.6
+     },
+     {
+      "sheet": true,
+      "at": 0.9
+     }
+    ]
+   },
+   {
+    "focus": "end",
+    "text": "Save this.",
+    "vo": "[warm] Show a real job, and make asking easy. Save this."
+   }
+  ],
+  "sheets": {
+   "left": {
+    "kind": "web",
+    "title": "Follow our latest projects",
+    "sub": "Loading Instagram feed…",
+    "button": "OK"
+   },
+   "right": {
+    "kind": "booked",
+    "title": "Photos sent",
+    "sub": "Bathroom in Preston · price range back tomorrow"
+   }
+  },
+  "lost": {
+   "title": "Scrolled away",
+   "sub": "No job shown · no way to ask"
+  },
+  "cta": {
+   "mode": "save",
+   "kicker": "Show a real job. Make asking easy.",
+   "headline": "Save this.",
+   "sub": "Look at your own homepage tonight."
+  },
+  "trialReel": true
+ },
+ "published": {},
+ "experiment": {
+  "caption": "medium",
+  "breadth": "niche",
+  "topic": "which-would-you-pick",
+  "hookShape": "which-would-you-pick",
+  "test": "one-reel-a-day"
+ }
+}

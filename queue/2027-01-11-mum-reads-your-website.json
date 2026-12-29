@@ -1,0 +1,120 @@
+{
+ "id": "2027-01-11-mum-reads-your-website",
+ "idea": "idea-016",
+ "format": "scene-video",
+ "funnel": "top",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {},
+ "captions": {
+  "instagram": "Small business website test: could your mum tell what you do from your homepage?\n‘Quality solutions for your home’ sounds fine to you. To anyone else it says nothing. Say what you do, where, and put your number on the first screen.\n\nSave this, and read your first line to someone tonight. Follow for one website fix a day.\n\n#smallbusinessowner #webdesign #websitetips #tradiebusiness #australianbusiness"
+ },
+ "hooks": [
+  {
+   "text": "Your mum read your website. She still can’t tell what you do.",
+   "score": 9,
+   "picked": true
+  },
+  {
+   "text": "Would your mum understand your homepage?",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "‘Quality solutions.’ Solutions to what?",
+   "score": 7
+  },
+  {
+   "text": "Read your website to someone who has never seen it.",
+   "score": 6
+  },
+  {
+   "text": "Your first line should make sense to your mum.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "scene": "chat",
+  "audience": "Business owners",
+  "voice": {
+   "oneTake": true
+  },
+  "chat": {
+   "name": "Mum",
+   "sub": "Just looked at your website"
+  },
+  "beats": [
+   {
+    "text": "She can’t tell what you do.",
+    "vo": "[dry] Your mum read your website. She can’t tell what you do.",
+    "msgs": [
+     {
+      "time": "Sun 7:12 pm"
+     },
+     {
+      "from": "them",
+      "text": "Had a look at your website, love. What is it you actually do again?"
+     }
+    ]
+   },
+   {
+    "text": "Quality solutions. Solutions to what?",
+    "vo": "[flat] It says quality solutions. Solutions to what?",
+    "msgs": [
+     {
+      "from": "me",
+      "text": "It says it right there! ‘Quality solutions for your home.’"
+     },
+     {
+      "from": "them",
+      "text": "Solutions to what though?"
+     }
+    ]
+   },
+   {
+    "text": "She couldn’t find your number.",
+    "vo": "[dry] And she couldn’t find your number either.",
+    "msgs": [
+     {
+      "from": "them",
+      "text": "And where’s your phone number? I had to ring your sister."
+     }
+    ]
+   },
+   {
+    "text": "What you do, where, your number.",
+    "vo": "[upbeat] So the first line says what you do, where, and your number.",
+    "msgs": [
+     {
+      "from": "me",
+      "text": "Changed it. ‘Bathroom renovations in Geelong. Call 0491 570 156.’"
+     },
+     {
+      "from": "them",
+      "text": "Oh! Now I get it. Love the photos."
+     }
+    ]
+   },
+   {
+    "text": "",
+    "vo": "[warm] Save this. Would your mum get yours?"
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Would your mum get your website?",
+   "headline": "Save this.",
+   "sub": "Read your first line to someone tonight."
+  },
+  "trialReel": true
+ },
+ "published": {},
+ "experiment": {
+  "caption": "medium",
+  "breadth": "broad",
+  "topic": "first-line",
+  "hookShape": "test-yourself",
+  "test": "one-reel-a-day"
+ }
+}

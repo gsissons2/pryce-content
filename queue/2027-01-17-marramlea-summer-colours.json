@@ -1,0 +1,176 @@
+{
+ "id": "2027-01-17-marramlea-summer-colours",
+ "idea": "idea-006",
+ "format": "redesign-carousel",
+ "funnel": "top",
+ "design": 2,
+ "markStyle": "numbers",
+ "schedule": {
+  "instagram": "2027-01-17T19:00:00+11:00",
+  "linkedin": "2027-01-17T12:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "Holiday park website before and after: which homepage feels like summer?\n\nThe usual holiday park homepage opens on a grey booking form: dark bar, six booking steps, empty boxes and no picture of the park at all.\n\nThe same homepage, rebuilt, opens on the beach, uses two warm colours for the things that matter, and puts one cabin, the dates and the button in one box.\n\nWhich would you book from? Save this, and look at your own first screen tonight.\n\n#holidayparkowner #caravanparkowner #tourismbusiness #webdesign #smallbusinessowner",
+  "linkedin": "Holiday park website before and after: which homepage feels like summer?\n\nThe usual holiday park homepage opens on a grey booking form: dark bar, six booking steps, empty boxes and no picture of the park at all.\n\nThe same homepage, rebuilt, opens on the beach, uses two warm colours for the things that matter, and puts one cabin, the dates and the button in one box.\n\nSave this, and look at your own first screen tonight. Follow Pryce Digital for one website fix a day.\n\n#holidayparkowner #tourismbusiness #webdesign"
+ },
+ "hooks": [
+  {
+   "text": "Which homepage feels like summer?",
+   "structure": "which would you pick",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Your park is on the beach. Your homepage is grey.",
+   "structure": "3 diagnosis",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Same holiday park, two homepages. Which would you book?",
+   "structure": "which would you pick",
+   "score": 7
+  },
+  {
+   "text": "Two colours made this park’s website feel like summer.",
+   "structure": "6 outcome",
+   "score": 7
+  },
+  {
+   "text": "Grey forms don’t sell beach holidays.",
+   "structure": "hot take",
+   "score": 6
+  }
+ ],
+ "alt": [
+  "Holiday park owners: website redesign. Which homepage feels like summer? The usual homepage, a grey booking form, beside the redesign with a beach photo, both angled.",
+  "Up close: the usual homepage’s dark grey header and form, next to the redesign’s photo of caravans on the beach.",
+  "The usual homepage, numbered: a dark bar with no photo, a row of six booking steps, and an empty grey search form with no picture of the park.",
+  "The same homepage, rebuilt, numbered: a photo of caravans on the beach, one bright label saying cabins are free this long weekend, and one box with the cabin, the dates and a Book button.",
+  "Someone planning a summer break opens your homepage. Do they feel it? The usual homepage: a grey form, so they scroll on. The same homepage, rebuilt: the beach and one box to book, so they book.",
+  "Know one? Send this to a park owner whose website looks like a form. Save this, and look at your own first screen tonight. Follow for one website fix a day."
+ ],
+ "data": {
+  "audience": "Holiday park owners",
+  "business": "Marramlea Holiday Park",
+  "post": "36",
+  "banner": false,
+  "bannerSub": "For holiday park owners",
+  "footLabel": "Website redesign",
+  "hook": "Which homepage feels like summer?",
+  "hookSub": "Same holiday park, two homepages. One opens on a grey form.",
+  "before": {
+   "screen": "screens/marramlea-before.json",
+   "title": "Grey, before anything.",
+   "stat": "First screen: a grey form",
+   "items": [
+    {
+     "title": "No photo of the park",
+     "body": "A dark bar and a name. Where’s the beach?",
+     "mark": "engine-header",
+     "anchor": {
+      "x": 0.75,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "A booking bar, first",
+     "body": "Six booking steps in a row, before anyone sees a cabin.",
+     "mark": "steps",
+     "anchor": {
+      "x": 0.95,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "An empty grey form",
+     "body": "Boxes to fill in, and nothing to look forward to.",
+     "mark": "engine",
+     "anchor": {
+      "x": 0.93,
+      "y": 0.15
+     }
+    }
+   ]
+  },
+  "after": {
+   "screen": "screens/marramlea-after.json",
+   "title": "Feels like summer.",
+   "stat": "First screen: the beach",
+   "items": [
+    {
+     "title": "The beach, first",
+     "body": "Caravans on the sand, on the first screen.",
+     "mark": "photo-header",
+     "anchor": {
+      "x": 1.0,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "One bright label",
+     "body": "‘Cabins free’ this long weekend, in a colour you can’t miss.",
+     "mark": "ausday",
+     "anchor": {
+      "x": 1.1,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "One box to book",
+     "body": "Pick the cabin and dates, then press Book, in one box.",
+     "mark": "booking",
+     "anchor": {
+      "x": 1.0,
+      "y": 0.85
+     }
+    }
+   ]
+  },
+  "closeup": {
+   "before": 0,
+   "after": 0,
+   "title": "Grey, or the beach?",
+   "beforeTitle": "A grey bar.",
+   "afterTitle": "The beach."
+  },
+  "cover": {
+   "layout": "pair",
+   "bg": "blue",
+   "mark": "engine"
+  },
+  "money": {
+   "kicker": "Planning a summer break, they open your homepage.",
+   "title": "Do they feel it?",
+   "rows": [
+    {
+     "label": "The usual homepage",
+     "note": "A grey form, six booking steps",
+     "value": "Scroll on"
+    },
+    {
+     "label": "The same homepage, rebuilt",
+     "note": "The beach, then one box to book",
+     "value": "Book",
+     "good": true
+    }
+   ],
+   "foot": "Colour and a real photo do the selling before a word is read."
+  },
+  "share": "Send this to a park owner whose website looks like a form.",
+  "cta": {
+   "kicker": "Know one?",
+   "headline": "Send this to a park owner whose website looks like a form.",
+   "sub": "Save this, and look at your own first screen tonight. Follow for one website fix a day.",
+   "shareSub": "Save this, and look at your own first screen tonight. Follow for one website fix a day."
+  },
+  "shareKicker": "Know one?"
+ },
+ "published": {},
+ "experiment": {
+  "caption": "medium",
+  "breadth": "niche",
+  "topic": "summer-colours",
+  "hookShape": "which-would-you-pick"
+ }
+}

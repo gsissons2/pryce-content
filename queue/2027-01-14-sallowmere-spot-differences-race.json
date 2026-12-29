@@ -1,0 +1,165 @@
+{
+ "id": "2027-01-14-sallowmere-spot-differences-race",
+ "idea": "idea-010",
+ "format": "race-video",
+ "funnel": "top",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-14T12:30:00+11:00",
+  "youtube": "2027-01-14T12:15:00+11:00",
+  "tiktok": "2027-01-14T12:45:00+11:00"
+ },
+ "captions": {
+  "instagram": "Glamping website: same tents, two homepages. Can you spot the three differences?\n1. One says ‘a unique experience’. The other says a real bed and your own bathroom.\n2. Only one shows the price for your dates.\n3. One says ‘enquire now’. The other one books.\n\nSave this. Follow for one website fix a day.\n\n#glampingbusiness #accommodationmarketing #tourismbusiness #smallbusinessowner #webdesign",
+  "tiktok": "Same glamping site, two homepages. Spot the three differences? #glampingbusiness #accommodationmarketing #webdesign",
+  "youtube": {
+   "title": "Glamping owners: spot the 3 differences on these homepages",
+   "description": "Same glamping site, two homepages. One says 'a unique experience', hides the price and says 'enquire now'. The other says a real bed and your own bathroom, shows the price for your dates and books on the page. Which three did you spot? Follow for one website fix a day."
+  }
+ },
+ "hooks": [
+  {
+   "text": "Same tents. Two homepages. Spot 3 differences.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Can you spot the 3 differences on these websites?",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "One glamping homepage books. One says ‘enquire’.",
+   "score": 7
+  },
+  {
+   "text": "‘A unique experience’ tells a guest nothing.",
+   "score": 7
+  },
+  {
+   "text": "Which homepage would you book from?",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "audience": "Glamping owners",
+  "business": "Sallowmere Glamping",
+  "before": {
+   "screen": "screens/sallowmere-before.json"
+  },
+  "after": {
+   "screen": "screens/sallowmere-after.json"
+  },
+  "clock": "19:45",
+  "labels": {
+   "left": "A typical glamping site",
+   "right": "The same site, rebuilt"
+  },
+  "done": {
+   "left": "✕ Still enquiring",
+   "right": "✓ Booked"
+  },
+  "voice": {
+   "oneTake": true
+  },
+  "beats": [
+   {
+    "focus": "both",
+    "text": "Same glamping site. Spot 3 differences.",
+    "vo": "[playful] Same glamping site, two homepages. Spot three differences?"
+   },
+   {
+    "focus": "both",
+    "text": "1. Only one says ‘real bed’.",
+    "vo": "[dry] One. Only one says what you get: a real bed and your own bathroom.",
+    "left": [
+     {
+      "tap": "unique",
+      "at": 1.0
+     }
+    ],
+    "right": [
+     {
+      "tap": "answer",
+      "at": 2.6
+     }
+    ]
+   },
+   {
+    "focus": "both",
+    "text": "2. Only one shows the price.",
+    "vo": "[curious] Two. Only one shows the price for your dates.",
+    "right": [
+     {
+      "tap": "booking",
+      "at": 0.9
+     }
+    ]
+   },
+   {
+    "focus": "both",
+    "text": "3. Only one lets you book.",
+    "vo": "[dry] Three. One says enquire. Only one lets you book.",
+    "left": [
+     {
+      "tap": "enquire",
+      "at": 0.7
+     },
+     {
+      "sheet": true,
+      "at": 0.95
+     }
+    ],
+    "right": [
+     {
+      "tap": "book",
+      "at": 1.6
+     },
+     {
+      "sheet": true,
+      "at": 1.85
+     }
+    ]
+   },
+   {
+    "focus": "end",
+    "text": "Show the price. Let them book.",
+    "vo": "[warm] Say what they get, show the price, let them book."
+   }
+  ],
+  "sheets": {
+   "left": {
+    "kind": "web",
+    "title": "Thanks for your enquiry",
+    "sub": "We’ll be in touch with availability and rates.",
+    "button": "OK"
+   },
+   "right": {
+    "kind": "booked",
+    "title": "Booking confirmed",
+    "sub": "Ridge Dome · Fri 15 to Sun 17 Jan"
+   }
+  },
+  "lost": {
+   "title": "Still enquiring",
+   "sub": "No price · no booking"
+  },
+  "cta": {
+   "mode": "save",
+   "kicker": "Say what they get. Show the price. Let them book.",
+   "headline": "Save this.",
+   "sub": "Look for the same three on your own homepage."
+  },
+  "trialReel": true
+ },
+ "published": {},
+ "experiment": {
+  "caption": "medium",
+  "breadth": "niche",
+  "topic": "spot-the-difference",
+  "hookShape": "test-yourself",
+  "test": "one-reel-a-day"
+ }
+}

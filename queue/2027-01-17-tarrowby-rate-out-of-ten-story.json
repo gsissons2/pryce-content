@@ -1,0 +1,133 @@
+{
+ "id": "2027-01-17-tarrowby-rate-out-of-ten-story",
+ "idea": "idea-009",
+ "format": "story-video",
+ "funnel": "top",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {
+  "instagram": "2027-01-17T12:30:00+11:00",
+  "youtube": "2027-01-17T12:15:00+11:00",
+  "tiktok": "2027-01-17T12:45:00+11:00"
+ },
+ "captions": {
+  "instagram": "Roofer website score: we rated a typical roofer’s homepage out of ten, line by line.\n‘Quality roofing solutions’ says nothing. Office hours Monday to Friday don’t help a Saturday leak. Rebuilt: ‘Roof leaking? We’ll make it safe.’, weekend call-outs and one tap to call.\n\nWhat would yours get? Save this. Follow for one website fix a day.\n\n#roofingbusiness #tradiebusiness #smallbusinessowner #webdesign #australianbusiness",
+  "tiktok": "We rated a roofer’s homepage out of ten, line by line. What would yours get? #roofingbusiness #tradiebusiness #webdesign",
+  "youtube": {
+   "title": "Roofers: we rated this homepage out of 10",
+   "description": "A typical roofer's homepage, scored line by line. 'Quality roofing solutions' says nothing, and office hours Monday to Friday don't help a Saturday leak. Rebuilt: 'Roof leaking? We'll make it safe.', weekend call-outs and one tap to call. What would yours get? Follow for one website fix a day."
+  }
+ },
+ "hooks": [
+  {
+   "text": "Let’s rate a roofer’s homepage out of ten.",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "What score would your homepage get, line by line?",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "‘Quality roofing solutions’: two out of ten.",
+   "score": 7
+  },
+  {
+   "text": "A Saturday leak. Your website says office hours.",
+   "score": 7
+  },
+  {
+   "text": "This homepage went from one to ten.",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "data": {
+  "audience": "Roofers",
+  "business": "Tarrowby Roofing",
+  "trialReel": true,
+  "voice": {
+   "oneTake": true
+  },
+  "before": {
+   "screen": "screens/tarrowby-before.json"
+  },
+  "after": {
+   "screen": "screens/tarrowby-after.json"
+  },
+  "cta": {
+   "label": "Score your homepage tonight",
+   "url": "Save this"
+  },
+  "beats": [
+   {
+    "show": "hook",
+    "text": "Would your homepage score ten?",
+    "vo": "[playful] Would your homepage score ten? Let's score a roofer's, line by line."
+   },
+   {
+    "show": "before",
+    "focus": "headline",
+    "tags": "Does it say the job? No",
+    "text": "A slogan: two out of ten.",
+    "vo": "[dry] First line, just a slogan: ‘Quality roofing solutions’. Two out of ten."
+   },
+   {
+    "show": "before",
+    "focus": "hours",
+    "tags": "Closed on Saturdays",
+    "text": "Closed Saturdays? One out of ten.",
+    "vo": "[curious] A Saturday leak? The hours say closed Saturdays. One out of ten."
+   },
+   {
+    "show": "after",
+    "focus": "headline",
+    "text": "‘Roof leaking?’ Nine out of ten.",
+    "vo": "[upbeat] Rebuilt: ‘Roof leaking? We'll make it safe.’ Nine out of ten."
+   },
+   {
+    "show": "after",
+    "focus": "call",
+    "tap": true,
+    "text": "Weekend call-outs, one tap: ten.",
+    "vo": "[pleased] Weekend call-outs. One tap to call. Ten."
+   },
+   {
+    "show": "end",
+    "text": "What would yours score?",
+    "vo": "[warm] What would yours score? Save this."
+   }
+  ],
+  "closeup": {
+   "before": "headline",
+   "after": "headline"
+  },
+  "cover": {
+   "bg": "amber",
+   "text": "We rated a roofer’s homepage out of ten."
+  },
+  "transition": "swipe",
+  "payoff": {
+   "kind": "call",
+   "title": "Tarrowby Roofing",
+   "sub": "calling…"
+  },
+  "look": {
+   "before": "A typical roofer’s site",
+   "after": "The same site, rebuilt",
+   "bar": "none",
+   "barText": "Homepage score",
+   "pill": "paper",
+   "hookTag": "A roofer’s website, rated"
+  }
+ },
+ "published": {},
+ "experiment": {
+  "caption": "medium",
+  "breadth": "niche",
+  "topic": "rate-the-homepage",
+  "hookShape": "test-yourself",
+  "test": "one-reel-a-day"
+ }
+}

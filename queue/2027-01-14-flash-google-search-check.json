@@ -1,0 +1,70 @@
+{
+ "id": "2027-01-14-flash-google-search-check",
+ "idea": "idea-034",
+ "format": "scene-video",
+ "funnel": "top",
+ "design": 2,
+ "instagramGrid": false,
+ "schedule": {},
+ "captions": {
+  "instagram": "Can Google read your website? Google’s free test scores every page out of 100 for search.\nIt checks page titles, headings and descriptions Google uses to show you in search.\nWe tested 12,621 Australian business websites. Over 1 in 3 scored under 90 (34.1%).\n\nTonight, search ‘PageSpeed Insights’, put in your web address and look at the number marked SEO. Save this. Follow for one website fix a day.\n\n#smallbusinessowner #webdesign #websitetips #australianbusiness #smallbusinesstips"
+ },
+ "hooks": [
+  {
+   "text": "Would your website pass Google’s search test?",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Nearly 2 in 3 websites pass Google’s search check.",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "Google gives your website a search score. Know yours?",
+   "score": 7
+  },
+  {
+   "text": "Check your website’s Google score tonight.",
+   "score": 6
+  },
+  {
+   "text": "Is your website in the 2 in 3?",
+   "score": 6
+  }
+ ],
+ "alt": [],
+ "sources": [
+  "Pryce Digital study of 12,621 Australian small-business websites, Google Lighthouse mobile lab test, 2026 (data/lighthouse-2026.json): 65.9% scored good, 90 or more, on the Lighthouse SEO audit (overall_scores.seo.good_pct), so 34.1% scored under 90"
+ ],
+ "data": {
+  "scene": "flash",
+  "audience": "Business owners",
+  "tone": "problem",
+  "bg": "paper",
+  "secs": 7,
+  "flash": {
+   "kicker": "We tested 12,621 business websites",
+   "hook": "Would your website pass Google’s search test?",
+   "qualifier": "Over",
+   "value": "1 in 3",
+   "line": "of them failed Google’s free test for showing up in search.",
+   "source": "Google PageSpeed Insights, phone test, 2026: under 90 out of 100 fails. Exact: 34.1%."
+  },
+  "vo": "[curious] We tested twelve thousand business websites. Over one in three failed Google’s search test.",
+  "phone": {
+   "screen": "thistlewick-after",
+   "side": "left",
+   "focus": "booking"
+  },
+  "trialReel": true
+ },
+ "published": {},
+ "experiment": {
+  "caption": "medium",
+  "breadth": "broad",
+  "topic": "google-search-score",
+  "hookShape": "number",
+  "test": "one-reel-a-day"
+ }
+}

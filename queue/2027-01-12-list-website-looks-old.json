@@ -1,0 +1,212 @@
+{
+ "id": "2027-01-12-list-website-looks-old",
+ "idea": "idea-028",
+ "format": "list-carousel",
+ "funnel": "top",
+ "design": 2,
+ "schedule": {
+  "instagram": "2027-01-12T19:00:00+11:00",
+  "linkedin": "2027-01-12T12:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "Old website signs: 15 things that make a small business website look old, and what to do instead.\n\nPeople decide if you look open, busy and worth calling in a few seconds. Most of what makes a site look old is small, and most of it you can fix without starting again.\n\nThe first screen: photos that slide by themselves, ‘Welcome to our website’, a slogan instead of a sentence, stock photos, too many menu links.\n\nThings people press: a PDF menu or price list, a long form, ‘Click here’ buttons, a number you can’t tap, a Book button that opens a plain page that looks like another business.\n\nSmall details: an old year at the bottom of the page, last season’s notice, an Instagram feed that stopped, tiny grey text, a page that crawls on a phone.\n\nPick the three that are on your site now. Fix one tonight, one this week and one next week. Open your website on your phone first, because that’s where your customers see it.\n\nSave this, and check your own website tonight. Follow for one website fix a day.\n\n#smallbusinessowner #webdesign #websitetips #smallbusinesstips #australianbusiness",
+  "linkedin": "Old website signs: 15 things that make a small business website look old.\n\nThe first screen: photos that slide by themselves, ‘Welcome to our website’, a slogan instead of a sentence, stock photos, too many menu links.\n\nThings people press: a PDF menu or price list, a long form, ‘Click here’ buttons, a number you can’t tap, a Book button that opens a plain page that looks like another business.\n\nSmall details: an old year at the bottom of the page, last season’s notice, an Instagram feed that stopped, tiny grey text, a page that crawls on a phone.\n\nSave this, and check your own website tonight. Follow Pryce Digital for one website fix a day.\n\n#smallbusinessowner #webdesign #websitetips"
+ },
+ "hooks": [
+  {
+   "text": "15 things that make a website look old",
+   "structure": "1 promise and proof",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Your website looks old. These 15 things give it away.",
+   "structure": "3 diagnosis",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "15 signs your website was built years ago",
+   "structure": "1 promise and proof",
+   "score": 7
+  },
+  {
+   "text": "How many of these 15 are on your website?",
+   "structure": "7 test yourself",
+   "score": 7
+  },
+  {
+   "text": "Fix these 15 things and your website looks new",
+   "structure": "6 outcome",
+   "score": 6
+  }
+ ],
+ "alt": [
+  "Business owners: 15 things that make a website look old. A wall of small phones shows older-looking homepages for a glamping site, cottages, a café, a bathroom renovator, a motel and a plumber.",
+  "The first screen. 1, self-sliding photos: nobody waits for them. 2, ‘Welcome to our website’: say what you do, not hello. 3, a slogan, not a sentence. 4, stock photos. 5, too many menu links.",
+  "Things people press. 6, a PDF price list. 7, a form that asks everything. 8, ‘Click here’ buttons. 9, a number you can’t tap. 10, a booking page unlike yours: Book opens a plain grey page that looks like another business.",
+  "Small details. 11, an out-of-date year at the bottom of the page. 12, last season’s notice. 13, an Instagram feed that stopped. 14, tiny grey text. 15, a page that crawls on a phone signal.",
+  "Worth keeping. Save this, and check your own website tonight. Follow for one website fix a day."
+ ],
+ "data": {
+  "audience": "Business owners",
+  "hook": "15 things that make a website look old",
+  "hookSub": "Count how many are on yours tonight.",
+  "footer": "Save this. Check yours tonight.",
+  "cover": {
+   "bg": "blue",
+   "screens": [
+    "sallowmere-before",
+    "tanglefern-before",
+    "fernleaf-before",
+    "brindlow-before",
+    "wattlecreek-before",
+    "varrowdale-before"
+   ]
+  },
+  "groups": [
+   {
+    "title": "The first screen",
+    "items": [
+     {
+      "name": "Self-sliding photos",
+      "why": "Pictures change by themselves at the top. Nobody waits for them.",
+      "visual": {
+       "screen": "sallowmere-before",
+       "focus": "slider"
+      }
+     },
+     {
+      "name": "‘Welcome to our website’",
+      "why": "The words at the top should say what you do, not hello.",
+      "visual": {
+       "screen": "tanglefern-before",
+       "focus": "welcome"
+      }
+     },
+     {
+      "name": "A slogan, not a sentence",
+      "why": "‘Your trusted plumbing professionals’ tells a stranger nothing.",
+      "visual": {
+       "screen": "southgate-before",
+       "focus": "stock-hero"
+      }
+     },
+     {
+      "name": "Stock photos",
+      "why": "Bought photos look like every other website in town.",
+      "visual": {
+       "screen": "brindlow-before",
+       "focus": "stock-hero"
+      }
+     },
+     {
+      "name": "Too many menu links",
+      "why": "Keep the few menu words people need. Hide the rest.",
+      "visual": {
+       "icon": "list"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Things people press",
+    "items": [
+     {
+      "name": "A PDF price list",
+      "why": "People on phones won’t open a download to read it.",
+      "visual": {
+       "screen": "fernleaf-before",
+       "focus": "menu-pdf"
+      }
+     },
+     {
+      "name": "A form that asks everything",
+      "why": "Name, number and what they need is enough.",
+      "visual": {
+       "screen": "thistlewick-before",
+       "focus": "form"
+      }
+     },
+     {
+      "name": "‘Click here’ buttons",
+      "why": "Buttons should say what happens: Call, Book or Order.",
+      "visual": {
+       "icon": "tap"
+      }
+     },
+     {
+      "name": "A number you can’t tap",
+      "why": "On a phone, tapping your number should start the call.",
+      "visual": {
+       "icon": "phone"
+      }
+     },
+     {
+      "name": "A booking page unlike yours",
+      "why": "Book opens a plain grey page that looks like another business.",
+      "visual": {
+       "screen": "wattlecreek-before",
+       "focus": "engine-header"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Small details",
+    "items": [
+     {
+      "name": "An out-of-date year",
+      "why": "An old year at the bottom makes people wonder if you’re open.",
+      "visual": {
+       "icon": "calendar"
+      }
+     },
+     {
+      "name": "Last season’s notice",
+      "why": "A Christmas notice still up says nobody checks this website.",
+      "visual": {
+       "screen": "varrowdale-before",
+       "focus": "notice"
+      }
+     },
+     {
+      "name": "A feed that stopped",
+      "why": "An Instagram feed with old posts looks like you closed.",
+      "visual": {
+       "screen": "fernleaf-before",
+       "focus": "instagram"
+      }
+     },
+     {
+      "name": "Tiny grey text",
+      "why": "If people have to pinch and zoom, they leave.",
+      "visual": {
+       "icon": "words"
+      }
+     },
+     {
+      "name": "A page that crawls",
+      "why": "Huge photos make the page slow on a phone signal.",
+      "visual": {
+       "icon": "bolt"
+      }
+     }
+    ]
+   }
+  ],
+  "cta": {
+   "mode": "save",
+   "kicker": "Worth keeping",
+   "headline": "Save this.",
+   "sub": "Check your own website tonight. Follow for one website fix a day."
+  }
+ },
+ "published": {},
+ "experiment": {
+  "caption": "long",
+  "breadth": "anyone",
+  "topic": "website-looks-old",
+  "hookShape": "list"
+ }
+}

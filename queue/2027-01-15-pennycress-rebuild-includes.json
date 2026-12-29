@@ -1,0 +1,178 @@
+{
+ "id": "2027-01-15-pennycress-rebuild-includes",
+ "idea": "idea-043",
+ "format": "redesign-carousel",
+ "funnel": "bottom",
+ "design": 2,
+ "markStyle": "numbers",
+ "schedule": {
+  "instagram": "2027-01-15T19:00:00+11:00",
+  "linkedin": "2027-01-15T12:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "B&B website rebuild: answer the question guests keep emailing.\n\n‘Can I avoid the stairs?’\n\nThe usual guesthouse homepage has a pretty photo of the stairs, ‘period features’ that never say stairs or step-free, ‘please contact us’ for any question, and a form that gives any room on arrival.\n\nThe rebuild says ‘Step-free room’ on the first photo, writes out each room’s entry, doorways, shower and parking, and books that exact room with the price on your own website.\n\nI rebuild websites for small accommodation businesses and trades. Start with a free check of your website. Comment AUDIT, or go to prycedigital.com/audit\n\n#bnbowner #guesthouseowner #accommodationmarketing #smallbusinessowner #webdesign",
+  "linkedin": "B&B website rebuild: answer the question guests keep emailing.\n\n‘Can I avoid the stairs?’\n\nThe usual guesthouse homepage has a pretty photo of the stairs, ‘period features’ that never say stairs or step-free, ‘please contact us’ for any question, and a form that gives any room on arrival.\n\nThe rebuild says ‘Step-free room’ on the first photo, writes out each room’s entry, doorways, shower and parking, and books that exact room with the price on your own website.\n\nI rebuild websites for small accommodation businesses and trades. Start with a free check of your website. Go to prycedigital.com/audit\n\n#bnbowner #guesthouseowner #accommodationmarketing"
+ },
+ "hooks": [
+  {
+   "text": "Say which room has no stairs.",
+   "structure": "3 diagnosis",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "Guests keep emailing you the same question. Answer it here.",
+   "structure": "2 name the problem",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "What a rebuild of your website includes",
+   "structure": "1 promise and proof",
+   "score": 7
+  },
+  {
+   "text": "A guesthouse homepage, rebuilt, piece by piece",
+   "structure": "how it is made",
+   "score": 7
+  },
+  {
+   "text": "Four things every B&B rebuild gets",
+   "structure": "1 promise and proof",
+   "score": 6
+  }
+ ],
+ "alt": [
+  "B&B owners: website redesign. Say which room has no stairs. Guests keep emailing ‘Can I avoid the stairs?’ The usual guesthouse homepage, angled, with its stair photo ringed.",
+  "Up close: can guests avoid stairs? The usual homepage says ‘Special requirements? Please contact us to discuss.’ The same homepage, rebuilt, writes out every detail: level entry, wide doorways, walk-in shower, parking at the door.",
+  "The usual homepage, numbered: ‘period features’ that never say stairs or step-free, ‘please contact us’ for every question, and a form that gives any room on arrival with no price.",
+  "The same homepage, rebuilt, numbered: ‘Step-free room’ written on the first photo, each room’s entry, doorways, shower and parking in words, and a booking card for that exact room with dates and price.",
+  "A guest who can’t do stairs opens your homepage. The usual homepage: they email, then wait. The same homepage, rebuilt: they read the answer and book.",
+  "Know one? Send this to a B&B owner who keeps getting the stairs email. Free check of your website: comment AUDIT, or go to prycedigital.com/audit."
+ ],
+ "data": {
+  "audience": "B&B owners",
+  "business": "Pennycress House",
+  "post": "35",
+  "banner": false,
+  "bannerSub": "For B&B owners",
+  "footLabel": "Website redesign",
+  "hook": "Say which room has no stairs.",
+  "hookSub": "Guests keep emailing ‘Can I avoid the stairs?’ Here is a B&B homepage, rebuilt to answer it.",
+  "before": {
+   "screen": "screens/pennycress-before.json",
+   "title": "Pretty, but no answers.",
+   "stat": "Stairs or step-free: not said",
+   "items": [
+    {
+     "title": "‘Period features’",
+     "body": "Nice words. A guest who can’t do stairs still can’t tell.",
+     "mark": "rooms-copy",
+     "anchor": {
+      "x": 0.95,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "‘Please contact us’",
+     "body": "So every guest with a question has to email, then wait.",
+     "mark": "contact",
+     "anchor": {
+      "x": 0.97,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "No room to pick",
+     "body": "Any room, given on arrival. No price shown either.",
+     "mark": "engine",
+     "anchor": {
+      "x": 0.93,
+      "y": 0.5
+     }
+    }
+   ]
+  },
+  "after": {
+   "screen": "screens/pennycress-after.json",
+   "title": "The answer, then Book.",
+   "stat": "Stairs or step-free: said on the first photo",
+   "items": [
+    {
+     "title": "Step-free, said up top",
+     "body": "‘Step-free room’ is written on the first photo.",
+     "mark": "stepfree",
+     "anchor": {
+      "x": 1.1,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "Each room, in words",
+     "body": "Entry, doorways, shower and parking, in words.",
+     "mark": "access",
+     "anchor": {
+      "x": 0.62,
+      "y": 0.08
+     }
+    },
+    {
+     "title": "Book that exact room",
+     "body": "Dates, room and price, on your own website.",
+     "mark": "booking",
+     "anchor": {
+      "x": 0.92,
+      "y": 0.5
+     }
+    }
+   ]
+  },
+  "closeup": {
+   "before": 1,
+   "after": 1,
+   "title": "Can guests avoid stairs?",
+   "beforeTitle": "‘Please contact us.’",
+   "afterTitle": "Every detail, written out."
+  },
+  "cover": {
+   "layout": "tilt",
+   "bg": "amber",
+   "mark": "hero"
+  },
+  "money": {
+   "kicker": "A guest who can’t do stairs opens your homepage.",
+   "title": "What happens next?",
+   "rows": [
+    {
+     "label": "The usual homepage",
+     "note": "‘Please contact us’",
+     "value": "They wait"
+    },
+    {
+     "label": "The same homepage, rebuilt",
+     "note": "The answer, then Book",
+     "value": "They book",
+     "good": true
+    }
+   ],
+   "foot": "Every rebuild starts with the questions your guests ask."
+  },
+  "share": "Send this to a B&B owner who keeps getting the stairs email.",
+  "cta": {
+   "kicker": "Know one?",
+   "headline": "Send this to a B&B owner who keeps getting the stairs email.",
+   "sub": "Free check of your website: comment AUDIT, or go to prycedigital.com/audit",
+   "shareSub": "Free check of your website: comment AUDIT, or go to prycedigital.com/audit",
+   "label": "Free check of your website",
+   "url": "prycedigital.com/audit"
+  },
+  "shareKicker": "Know one?"
+ },
+ "published": {},
+ "experiment": {
+  "caption": "medium",
+  "breadth": "niche",
+  "topic": "rebuild-includes",
+  "hookShape": "how-it-is-made"
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "id": "2027-01-13-coppervane-glow-up",
+ "idea": "idea-002",
+ "format": "redesign-carousel",
+ "funnel": "top",
+ "design": 2,
+ "markStyle": "numbers",
+ "schedule": {
+  "instagram": "2027-01-13T19:00:00+11:00",
+  "linkedin": "2027-01-13T12:00:00+11:00"
+ },
+ "captions": {
+  "instagram": "Electrician website before and after: can a stranger tell what you do?\n\nThe usual homepage opens on a slogan, ‘Powering your future’, a stock photo of a light bulb, and ‘Welcome to Coppervane’. Nobody can tell what jobs they do or where.\n\nThe redesign says it in one line: ‘Power out? We pick up.’ Then the suburbs, real job photos and one call button.\n\nRead the first line of your own homepage tonight. Does it say what you do?\n\n#electricalcontractor #tradiebusiness #smallbusinessowner #webdesign #australianbusiness",
+  "linkedin": "Electrician website before and after: can a stranger tell what you do?\n\nThe usual homepage opens on a slogan, ‘Powering your future’, a stock photo of a light bulb, and ‘Welcome to Coppervane’. Nobody can tell what jobs they do or where.\n\nThe redesign says it in one line: ‘Power out? We pick up.’ Then the suburbs, real job photos and one call button.\n\nRead the first line of your own homepage tonight. Follow Pryce Digital for one website fix a day.\n\n#electricalcontractor #tradiebusiness #webdesign"
+ },
+ "hooks": [
+  {
+   "text": "Can you tell what this electrician does?",
+   "structure": "7 test yourself",
+   "score": 8,
+   "picked": true
+  },
+  {
+   "text": "This homepage never says what the electrician does.",
+   "structure": "3 diagnosis",
+   "score": 8,
+   "runnerUp": true
+  },
+  {
+   "text": "One electrician, two homepages. Which one says what they do?",
+   "structure": "which would you pick",
+   "score": 7
+  },
+  {
+   "text": "‘Powering your future’ tells a customer nothing.",
+   "structure": "quote",
+   "score": 7
+  },
+  {
+   "text": "Read this homepage. What does the business fix?",
+   "structure": "7 test yourself",
+   "score": 6
+  }
+ ],
+ "alt": [
+  "Electricians: website redesign. Can you tell what this electrician does? A close crop of the usual homepage’s ‘Welcome to Coppervane’ paragraph, ringed.",
+  "Up close: does it say the job? The usual homepage says a slogan, ‘Powering your future’, over a stock photo of a light bulb. The same homepage, rebuilt, says the job: ‘Power out? We pick up.’",
+  "The usual homepage with numbered problems: a slogan and a bulb instead of a sentence, ‘Welcome to Coppervane’ with years of experience but no jobs named, and a quote form where a call should be.",
+  "The redesign with numbered fixes: the headline ‘Power out? We pick up.’, a map naming Frankston and the Peninsula, and photos of real switchboards and lights they fitted.",
+  "Someone with a tripped switchboard reads your homepage. Do they know what you do? The usual homepage: a slogan, so they guess. The same homepage, rebuilt: the job in one line, so they get it.",
+  "Know one? Send this to an electrician whose homepage says ‘Welcome’. Save this, and read the top line of your own homepage tonight. Follow for one website fix a day."
+ ],
+ "data": {
+  "audience": "Electricians",
+  "business": "Coppervane Electrical",
+  "post": "34",
+  "banner": false,
+  "bannerSub": "For electricians",
+  "footLabel": "Website redesign",
+  "hook": "Can you tell what this electrician does?",
+  "hookSub": "A slogan, a light bulb and ‘Welcome to’. Then the same homepage, rebuilt.",
+  "before": {
+   "screen": "screens/coppervane-before.json",
+   "title": "A slogan, not a job.",
+   "stat": "Top line: ‘Powering your future’",
+   "items": [
+    {
+     "title": "A slogan and a bulb",
+     "body": "‘Powering your future.’ Which jobs, though?",
+     "mark": "stock-hero",
+     "anchor": {
+      "x": 0.9,
+      "y": 0.3
+     }
+    },
+    {
+     "title": "‘Welcome to’",
+     "body": "Years of experience, and not one job named.",
+     "mark": "about",
+     "anchor": {
+      "x": 0.95,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "A form, not a call",
+     "body": "It asks for an email before a word about the work.",
+     "mark": "form",
+     "anchor": {
+      "x": 0.95,
+      "y": 0.25
+     }
+    }
+   ]
+  },
+  "after": {
+   "screen": "screens/coppervane-after.json",
+   "title": "Says the job.",
+   "stat": "Top line: ‘Power out? We pick up.’",
+   "items": [
+    {
+     "title": "The job, in one line",
+     "body": "‘Power out? We pick up.’ Got it in a second.",
+     "mark": "headline",
+     "anchor": {
+      "x": 0.97,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "Where they go",
+     "body": "Frankston and the Peninsula, on a map.",
+     "mark": "area",
+     "anchor": {
+      "x": 1.0,
+      "y": 0.5
+     }
+    },
+    {
+     "title": "Their real work",
+     "body": "Switchboards and lights they fitted, not a bulb.",
+     "mark": "jobs",
+     "anchor": {
+      "x": 1.0,
+      "y": 0.5
+     }
+    }
+   ]
+  },
+  "closeup": {
+   "before": 0,
+   "after": 0,
+   "title": "Does it say the job?",
+   "beforeTitle": "It says a slogan.",
+   "afterTitle": "It says the job."
+  },
+  "cover": {
+   "layout": "crop",
+   "bg": "amber",
+   "mark": "about"
+  },
+  "money": {
+   "kicker": "A tripped switchboard. They open your homepage.",
+   "title": "Do they know what you do?",
+   "rows": [
+    {
+     "label": "The usual homepage",
+     "note": "‘Powering your future’",
+     "value": "A guess"
+    },
+    {
+     "label": "The same homepage, rebuilt",
+     "note": "‘Power out? We pick up.’",
+     "value": "Got it",
+     "good": true
+    }
+   ],
+   "foot": "Top words that name the job beat any slogan."
+  },
+  "share": "Send this to an electrician whose homepage says ‘Welcome’.",
+  "cta": {
+   "kicker": "Know one?",
+   "headline": "Send this to an electrician whose homepage says ‘Welcome’.",
+   "sub": "Save this, and read the top line of your own homepage tonight. Follow for one website fix a day.",
+   "shareSub": "Save this, and read the top line of your own homepage tonight. Follow for one website fix a day."
+  },
+  "shareKicker": "Know one?"
+ },
+ "published": {},
+ "experiment": {
+  "caption": "medium",
+  "breadth": "niche",
+  "topic": "glow-up-first-line",
+  "hookShape": "test-yourself"
+ }
+}
