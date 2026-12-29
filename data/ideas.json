@@ -6546,13 +6546,17 @@
   },
   {
    "id": "idea-289",
-   "title": "The same challenge for both AI models.",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "172.8x @digidop.fr's usual reach",
+   "title": "Same website on a phone and a laptop",
+   "funnel": "top",
+   "pillar": "eyes",
+   "format": "race-video",
+   "bigQuestion": "Does my website look as good on a phone as it does on my laptop?",
+   "hooks": [
+    "Same website, two screens. Only one shows the phone number.",
+    "Your laptop says your website is fine. Your phone disagrees.",
+    "Watch what disappears when this homepage shrinks to a phone."
+   ],
+   "why": "Breakout shape: same challenge, two contenders side by side, verdict at the end (172.8x @digidop.fr)",
    "source": {
     "kind": "breakout",
     "account": "digidop.fr",
@@ -6562,9 +6566,13 @@
     "at": "2026-12-27",
     "relevance": 66
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "promoted": {
+    "by": "Daily angling",
+    "at": "2026-12-29T21:23:22Z"
+   }
   },
   {
    "id": "idea-290",
