@@ -4602,13 +4602,17 @@
   },
   {
    "id": "idea-204",
-   "title": "Struggle to make geometric logos? Try this.",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "6.5x @thejeremymura's usual reach",
+   "title": "Pick website colours from a photo of your shopfront",
+   "funnel": "top",
+   "pillar": "tonight",
+   "format": "scene-video:flash",
+   "bigQuestion": "How do I choose website colours that actually fit my business?",
+   "hooks": [
+    "Stuck picking website colours? Take a photo of your shopfront.",
+    "Your best website colours are already painted on your building.",
+    "One photo of your front door picks your whole colour scheme."
+   ],
+   "why": "Breakout shape: 'struggle with X? try this' one-trick tutorial, result in seconds (6.5x @thejeremymura)",
    "source": {
     "kind": "breakout",
     "account": "thejeremymura",
@@ -4618,9 +4622,13 @@
     "at": "2026-12-23",
     "relevance": 81
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "promoted": {
+    "by": "Daily angling",
+    "at": "2026-12-29T21:36:46Z"
+   }
   },
   {
    "id": "idea-205",
