@@ -6455,6 +6455,94 @@
    "status": "breakout",
    "specs": [],
    "added": "2026-12-28"
+  },
+  {
+   "id": "idea-285",
+   "title": "UI isn’t dead.",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "63.7x @memorisely's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "memorisely",
+    "url": "https://www.instagram.com/reel/Dg7XG1OoO1u/",
+    "ratio": 63.7,
+    "niche": "web",
+    "at": "2026-12-14",
+    "relevance": 69
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-29"
+  },
+  {
+   "id": "idea-286",
+   "title": "🎬 Want to turn raw videos into professional Instagram Reels in minutes?",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "3.8x @inpermation's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "inpermation",
+    "url": "https://www.instagram.com/reel/DgXE9eoRMIp/",
+    "ratio": 3.8,
+    "niche": "web",
+    "at": "2026-11-30",
+    "relevance": 58
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-29"
+  },
+  {
+   "id": "idea-287",
+   "title": "If I were to create a cheese brand, this is how I’d do it!",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "3.6x @girlinbluestudios's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "girlinbluestudios",
+    "url": "https://www.instagram.com/reel/Dg-ekp-oxaD/",
+    "ratio": 3.6,
+    "niche": "web",
+    "at": "2026-12-15",
+    "relevance": 61
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-29"
+  },
+  {
+   "id": "idea-288",
+   "title": "AI loves to box everything in, so if you're designing with it, this is one of the first things to fix.",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "3.4x @memorisely's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "memorisely",
+    "url": "https://www.instagram.com/reel/DgaWKmdObJy/",
+    "ratio": 3.4,
+    "niche": "web",
+    "at": "2026-12-01",
+    "relevance": 75
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-29"
   }
  ]
 }

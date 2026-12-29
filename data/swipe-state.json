@@ -50,6 +50,16 @@
    "outliers": 8,
    "runs": 7
   },
+  "ashi.branding": {
+   "added": "2026-12-29",
+   "dry": 0,
+   "errors": 0,
+   "lastOutlier": "2026-12-29",
+   "lastScan": "2026-12-29T02:31:37.147410+00:00",
+   "niche": "web",
+   "outliers": 1,
+   "runs": 1
+  },
   "brodyautomates": {
    "added": "2026-12-22",
    "dry": 0,
@@ -130,6 +140,26 @@
    "outliers": 54,
    "runs": 7
   },
+  "colours.cafe": {
+   "added": "2026-12-29",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "lastScan": "2026-12-29T02:31:37.147410+00:00",
+   "niche": "web",
+   "outliers": 0,
+   "runs": 1
+  },
+  "dailywebdesign": {
+   "added": "2026-12-29",
+   "dry": 0,
+   "errors": 0,
+   "lastOutlier": "2026-12-29",
+   "lastScan": "2026-12-29T02:31:37.147410+00:00",
+   "niche": "web",
+   "outliers": 2,
+   "runs": 1
+  },
   "danmartell": {
    "added": "2026-12-22",
    "dry": 0,
@@ -190,6 +220,16 @@
    "outliers": 0,
    "runs": 7
   },
+  "focuslabllc": {
+   "added": "2026-12-29",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "lastScan": "2026-12-29T02:31:37.147410+00:00",
+   "niche": "web",
+   "outliers": 0,
+   "runs": 1
+  },
   "forbes": {
    "added": "2026-12-22",
    "dry": 0,
@@ -218,6 +258,16 @@
    "niche": "broad",
    "outliers": 52,
    "runs": 7
+  },
+  "girlinbluestudios": {
+   "added": "2026-12-29",
+   "dry": 0,
+   "errors": 0,
+   "lastOutlier": "2026-12-29",
+   "lastScan": "2026-12-29T02:31:37.147410+00:00",
+   "niche": "web",
+   "outliers": 1,
+   "runs": 1
   },
   "glideapps": {
    "added": "2026-12-22",
@@ -289,6 +339,26 @@
    "outliers": 0,
    "runs": 7
   },
+  "ideo": {
+   "added": "2026-12-29",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "lastScan": "2026-12-29T02:31:37.147410+00:00",
+   "niche": "web",
+   "outliers": 0,
+   "runs": 1
+  },
+  "inpermation": {
+   "added": "2026-12-29",
+   "dry": 0,
+   "errors": 0,
+   "lastOutlier": "2026-12-29",
+   "lastScan": "2026-12-29T02:31:37.147410+00:00",
+   "niche": "web",
+   "outliers": 2,
+   "runs": 1
+  },
   "jasminestar": {
    "added": "2026-12-22",
    "dry": 0,
@@ -328,6 +398,16 @@
    "niche": "broad",
    "outliers": 0,
    "runs": 7
+  },
+  "memorisely": {
+   "added": "2026-12-29",
+   "dry": 0,
+   "errors": 0,
+   "lastOutlier": "2026-12-29",
+   "lastScan": "2026-12-29T02:31:37.147410+00:00",
+   "niche": "web",
+   "outliers": 3,
+   "runs": 1
   },
   "meredithmarsh.co": {
    "added": "2026-12-22",
@@ -369,6 +449,16 @@
    "outliers": 0,
    "runs": 7
   },
+  "outcrowdstudio": {
+   "added": "2026-12-29",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "lastScan": "2026-12-29T02:31:37.147410+00:00",
+   "niche": "web",
+   "outliers": 0,
+   "runs": 1
+  },
   "patflynn": {
    "added": "2026-12-22",
    "dry": 7,
@@ -388,6 +478,16 @@
    "niche": "web",
    "outliers": 0,
    "runs": 7
+  },
+  "ramotion": {
+   "added": "2026-12-29",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "lastScan": "2026-12-29T02:31:37.147410+00:00",
+   "niche": "web",
+   "outliers": 0,
+   "runs": 1
   },
   "readymag": {
    "added": "2026-12-22",
@@ -548,6 +648,16 @@
    "outliers": 0,
    "runs": 7
   },
+  "thefuturishere": {
+   "added": "2026-12-29",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "lastScan": "2026-12-29T02:31:37.147410+00:00",
+   "niche": "web",
+   "outliers": 0,
+   "runs": 1
+  },
   "thejeremymura": {
    "added": "2026-12-22",
    "dry": 1,
@@ -567,6 +677,16 @@
    "niche": "broad",
    "outliers": 0,
    "runs": 7
+  },
+  "uitrends": {
+   "added": "2026-12-29",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "lastScan": "2026-12-29T02:31:37.147410+00:00",
+   "niche": "web",
+   "outliers": 0,
+   "runs": 1
   },
   "uxui_shrut": {
    "added": "2026-12-22",
@@ -624,49 +744,19 @@
    "lastScan": "2026-12-28T19:16:30.075840+00:00",
    "outliers": 0,
    "runs": 8
+  },
+  "zanderwhitehurst": {
+   "added": "2026-12-29",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "lastScan": "2026-12-29T02:31:37.147410+00:00",
+   "niche": "web",
+   "outliers": 0,
+   "runs": 1
   }
  },
  "candidates": [
-  "thefutur",
-  "tourismaustralia",
-  "tradesmenmarketing",
-  "tradieswebsite",
-  "ui.ux.dan",
-  "uidesigndaily",
-  "uxuiprinciples",
-  "vincentrenzi",
-  "webdesignerdepot",
-  "webflowapp",
-  "webflowexpert",
-  "websitedesignbyjess",
-  "wixpartners",
-  "ashi.branding",
-  "girlinbluestudios",
-  "inpermation",
-  "twohabitsdesign",
-  "iamnotmypixels",
-  "ux_ui_wireframes",
-  "dailywebdesign",
-  "uitrends",
-  "uxpuzzles",
-  "interaction_design_foundation",
-  "uxmemo",
-  "wireflow",
-  "outcrowdstudio",
-  "dogstudio_be",
-  "thefuturishere",
-  "focuslabllc",
-  "ideo",
-  "creativedash",
-  "fireart_studio",
-  "ramotion",
-  "shopifypartners",
-  "pixelsupply",
-  "webdesigner.me",
-  "zanderwhitehurst",
-  "memorisely",
-  "gtamarashvili",
-  "colours.cafe",
   "web.inspirations",
   "zn.agency",
   "rene.ui",
@@ -1072,7 +1162,15 @@
   "heyzainkahn",
   "rubenhassid",
   "kevinstratvert",
-  "chasehunterdimond"
+  "chasehunterdimond",
+  "iamnotmypixels",
+  "ux_ui_wireframes",
+  "interaction_design_foundation",
+  "uxmemo",
+  "wireflow",
+  "dogstudio_be",
+  "creativedash",
+  "shopifypartners"
  ],
  "dropped": {
   "10web": "2026-12-28: tried, HTTP 400 Invalid user id",
@@ -1105,11 +1203,13 @@
   "dribbble": "2026-12-22: tried, fewer than 4 Reels",
   "durableai": "2026-12-28: tried, HTTP 400 Invalid user id",
   "erikkennedy_": "2026-12-28: tried, HTTP 400 Invalid user id",
+  "fireart_studio": "2026-12-29: tried, fewer than 4 Reels",
   "foundr": "2026-12-22: tried, fewer than 4 Reels",
   "framer.university": "2026-12-28: tried, HTTP 400 Invalid user id",
   "garyvee_design": "2026-12-28: tried, HTTP 400 Invalid user id",
   "girlboss": "2026-12-22: tried, fewer than 4 Reels",
   "godly.website": "2026-12-28: tried, HTTP 400 Invalid user id",
+  "gtamarashvili": "2026-12-29: tried, fewer than 4 Reels",
   "heyalexbrown": "2026-12-28: tried, HTTP 400 Invalid user id",
   "hormozi.clips": "2026-12-28: tried, HTTP 400 Invalid user id",
   "hospitalitymarketing": "2026-12-28: tried, HTTP 400 Invalid user id",
@@ -1150,6 +1250,7 @@
   "olivia_moore": "2026-12-28: tried, HTTP 400 Invalid user id",
   "onepagelove": "2026-12-28: tried, HTTP 400 Invalid user id",
   "peterm.mckinnon": "2026-12-28: tried, HTTP 400 Invalid user id",
+  "pixelsupply": "2026-12-29: tried, fewer than 4 Reels",
   "plumbingmarketing": "2026-12-28: tried, HTTP 400 Invalid user id",
   "rachelpedersen.co": "2026-12-28: tried, HTTP 400 Invalid user id",
   "ranwebdev": "2026-12-28: tried, HTTP 400 Invalid user id",
@@ -1175,11 +1276,27 @@
   "the.web.designer": "2026-12-22: tried, fewer than 4 Reels",
   "thebrandingpeople": "2026-12-28: tried, HTTP 400 Invalid user id",
   "thebusinesspodcast": "2026-12-28: tried, HTTP 400 Invalid user id",
+  "thefutur": "2026-12-29: tried, HTTP 400 Invalid user id",
   "therundownai": "2026-12-23: tried, fewer than 4 Reels",
+  "tourismaustralia": "2026-12-29: tried, HTTP 400 Invalid user id",
+  "tradesmenmarketing": "2026-12-29: tried, HTTP 400 Invalid user id",
+  "tradieswebsite": "2026-12-29: tried, HTTP 400 Invalid user id",
+  "twohabitsdesign": "2026-12-29: tried, fewer than 4 Reels",
   "ui.gradient": "2026-12-22: tried, fewer than 4 Reels",
+  "ui.ux.dan": "2026-12-29: tried, HTTP 400 Invalid user id",
+  "uidesigndaily": "2026-12-29: tried, HTTP 400 Invalid user id",
   "uxdesignmastery": "2026-12-22: tried, fewer than 4 Reels",
   "uxplanet": "2026-12-22: tried, fewer than 4 Reels",
+  "uxpuzzles": "2026-12-29: tried, fewer than 4 Reels",
+  "uxuiprinciples": "2026-12-29: tried, HTTP 400 Invalid user id",
+  "vincentrenzi": "2026-12-29: tried, HTTP 400 Invalid user id",
+  "webdesigner.me": "2026-12-29: tried, fewer than 4 Reels",
+  "webdesignerdepot": "2026-12-29: tried, HTTP 400 Invalid user id",
   "webdesignmastery": "2026-12-22: tried, fewer than 4 Reels",
+  "webflowapp": "2026-12-29: tried, HTTP 400 Invalid user id",
+  "webflowexpert": "2026-12-29: tried, HTTP 400 Invalid user id",
+  "websitedesignbyjess": "2026-12-29: tried, HTTP 400 Invalid user id",
+  "wixpartners": "2026-12-29: tried, HTTP 400 Invalid user id",
   "wordpress": "2026-12-22: tried, fewer than 4 Reels",
   "zachking": "blocked in config/swipe.json (off-topic)",
   "zackdfilms": "blocked in config/swipe.json (off-topic)"
@@ -1898,5 +2015,14 @@
   "websitedesignbyjess",
   "wixpartners"
  ],
- "tries": {}
+ "tries": {
+  "creativedash": 1,
+  "dogstudio_be": 1,
+  "iamnotmypixels": 1,
+  "interaction_design_foundation": 1,
+  "shopifypartners": 1,
+  "ux_ui_wireframes": 1,
+  "uxmemo": 1,
+  "wireflow": 1
+ }
 }
