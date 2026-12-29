@@ -6458,13 +6458,17 @@
   },
   {
    "id": "idea-285",
-   "title": "UI isn’t dead.",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "63.7x @memorisely's usual reach",
+   "title": "Websites aren't dead, even with AI answering",
+   "funnel": "top",
+   "pillar": "myths",
+   "format": "story-video",
+   "bigQuestion": "If people ask AI for answers now, does my website still matter?",
+   "hooks": [
+    "Everyone says websites are dead. AI still reads yours first.",
+    "AI answers the question. Then it sends people somewhere. Where?",
+    "Websites aren't dead. The messy ones are just invisible now."
+   ],
+   "why": "Breakout shape: two-word contrarian hot take, then the proof on screen (63.7x @memorisely)",
    "source": {
     "kind": "breakout",
     "account": "memorisely",
@@ -6474,9 +6478,13 @@
     "at": "2026-12-14",
     "relevance": 69
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "promoted": {
+    "by": "Daily angling",
+    "at": "2026-12-29T21:27:37Z"
+   }
   },
   {
    "id": "idea-286",
