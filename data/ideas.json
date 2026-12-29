@@ -6842,13 +6842,17 @@
   },
   {
    "id": "idea-301",
-   "title": "After Samantha realized an AI-generated logo wasn’t the best route for her brand, she reached out to me about creating a full brand identity",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "5.8x @kenzigreendesign's usual reach",
+   "title": "The logo that looked fine until it hit the van",
+   "funnel": "top",
+   "pillar": "glow-up",
+   "format": "story-video",
+   "bigQuestion": "Will a quick logo still look right on my sign, van and website?",
+   "hooks": [
+    "This logo looked fine on screen. Then it hit the van.",
+    "A quick logo, a big sign, and one blurry problem.",
+    "Watch one logo shrink to a website tab icon and vanish."
+   ],
+   "why": "Breakout shape: client story, the quick option failed, then the fix revealed (5.8x @kenzigreendesign)",
    "source": {
     "kind": "breakout",
     "account": "kenzigreendesign",
@@ -6858,9 +6862,13 @@
     "at": "2026-12-04",
     "relevance": 77
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "promoted": {
+    "by": "Daily angling",
+    "at": "2026-12-29T21:41:02Z"
+   }
   },
   {
    "id": "idea-302",
