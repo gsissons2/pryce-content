@@ -93,7 +93,14 @@
    "focus": "book"
   }
  },
- "published": {},
+ "published": {
+  "youtube": {
+   "id": "6b3417843127fb3b27c1752d",
+   "url": "https://www.youtube.com/watch?v=7SLWksj7POs",
+   "at": "2026-12-29T20:27:00Z",
+   "platform_id": "7SLWksj7POs"
+  }
+ },
  "experiment": {
   "caption": "medium",
   "test": "no-niche-label"
