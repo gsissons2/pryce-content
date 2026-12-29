@@ -6543,6 +6543,226 @@
    "status": "breakout",
    "specs": [],
    "added": "2026-12-29"
+  },
+  {
+   "id": "idea-289",
+   "title": "The same challenge for both AI models.",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "172.8x @digidop.fr's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "digidop.fr",
+    "url": "https://www.instagram.com/reel/DheH4Q_uDa5/",
+    "ratio": 172.8,
+    "niche": "web",
+    "at": "2026-12-27",
+    "relevance": 66
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-29"
+  },
+  {
+   "id": "idea-290",
+   "title": "This is what $16 worth of Claude Opus tokens looks like.",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "23.7x @digidop.fr's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "digidop.fr",
+    "url": "https://www.instagram.com/reel/Dhd2Om-ubS0/",
+    "ratio": 23.7,
+    "niche": "web",
+    "at": "2026-12-27",
+    "relevance": 62
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-29"
+  },
+  {
+   "id": "idea-291",
+   "title": "We imagined what UFC Miami’s ticketing experience could look like in 3D with Claude 😏",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "22.3x @digidop.fr's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "digidop.fr",
+    "url": "https://www.instagram.com/reel/DhXcVahuPbF/",
+    "ratio": 22.3,
+    "niche": "web",
+    "at": "2026-12-25",
+    "relevance": 62
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-29"
+  },
+  {
+   "id": "idea-292",
+   "title": "We built a 3D espresso machine in C++ just to follow one drop. ☕️",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "18.8x @digidop.fr's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "digidop.fr",
+    "url": "https://www.instagram.com/reel/Dhfnz3_OSPZ/",
+    "ratio": 18.8,
+    "niche": "web",
+    "at": "2026-12-28",
+    "relevance": 60
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-29"
+  },
+  {
+   "id": "idea-293",
+   "title": "4 Amazing sites for UI motion inspiration",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "11.0x @janm_ux's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "janm_ux",
+    "url": "https://www.instagram.com/reel/DhLY34kx3hv/",
+    "ratio": 11.0,
+    "niche": "web",
+    "at": "2026-12-20",
+    "relevance": 64
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-29"
+  },
+  {
+   "id": "idea-294",
+   "title": "How to design like Apple in Claude",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "10.1x @janm_ux's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "janm_ux",
+    "url": "https://www.instagram.com/reel/Dg-9fPqRmnv/",
+    "ratio": 10.1,
+    "niche": "web",
+    "at": "2026-12-15",
+    "relevance": 90
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-29"
+  },
+  {
+   "id": "idea-295",
+   "title": "How to design interactive 3Ds in Claude",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "5.9x @janm_ux's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "janm_ux",
+    "url": "https://www.instagram.com/reel/DhQjzBdBGfH/",
+    "ratio": 5.9,
+    "niche": "web",
+    "at": "2026-12-22",
+    "relevance": 89
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-29"
+  },
+  {
+   "id": "idea-296",
+   "title": "Comment “PROMPT” and I’ll send you the prompt, website link, and Higgsfield’s 70% OFF Black Friday deal! 🍑",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "4.5x @rgrimdesign's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "rgrimdesign",
+    "url": "https://www.instagram.com/reel/DgX5zE3iE17/",
+    "ratio": 4.5,
+    "niche": "web",
+    "at": "2026-11-30",
+    "relevance": 70
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-29"
+  },
+  {
+   "id": "idea-297",
+   "title": "3 UX/UI Claude skills to try with Opus 5.6",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "4.1x @janm_ux's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "janm_ux",
+    "url": "https://www.instagram.com/reel/DhazZDEhMvI/",
+    "ratio": 4.1,
+    "niche": "web",
+    "at": "2026-12-26",
+    "relevance": 76
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-29"
+  },
+  {
+   "id": "idea-298",
+   "title": "🎀 How to get stitches and tape to follow the curves of your 3D model in Adobe Substance 3D Painter!",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "3.0x @schoolofmotion's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "schoolofmotion",
+    "url": "https://www.instagram.com/reel/DhBHBX_T1sf/",
+    "ratio": 3.0,
+    "niche": "web",
+    "at": "2026-12-16",
+    "relevance": 55
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-29"
   }
  ]
 }

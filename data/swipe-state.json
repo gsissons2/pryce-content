@@ -30,6 +30,16 @@
    "outliers": 0,
    "runs": 6
   },
+  "alenn.design": {
+   "added": "2026-12-29",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "lastScan": "2026-12-29T11:20:26.039223+00:00",
+   "niche": "web",
+   "outliers": 0,
+   "runs": 1
+  },
   "ambermarieandco": {
    "added": "2026-12-22",
    "dry": 0,
@@ -58,6 +68,16 @@
    "lastScan": "2026-12-29T02:31:37.147410+00:00",
    "niche": "web",
    "outliers": 1,
+   "runs": 1
+  },
+  "ashleyferreiradesign": {
+   "added": "2026-12-29",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "lastScan": "2026-12-29T11:20:26.039223+00:00",
+   "niche": "web",
+   "outliers": 0,
    "runs": 1
   },
   "brodyautomates": {
@@ -120,6 +140,16 @@
    "outliers": 14,
    "runs": 7
   },
+  "codebydennis": {
+   "added": "2026-12-29",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "lastScan": "2026-12-29T11:20:26.039223+00:00",
+   "niche": "web",
+   "outliers": 0,
+   "runs": 1
+  },
   "codiesanchez": {
    "added": "2026-12-22",
    "dry": 0,
@@ -170,6 +200,26 @@
    "outliers": 53,
    "runs": 7
   },
+  "deryakba": {
+   "added": "2026-12-29",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "lastScan": "2026-12-29T11:20:26.039223+00:00",
+   "niche": "web",
+   "outliers": 0,
+   "runs": 1
+  },
+  "designbarbiana": {
+   "added": "2026-12-29",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "lastScan": "2026-12-29T11:20:26.039223+00:00",
+   "niche": "web",
+   "outliers": 0,
+   "runs": 1
+  },
   "dickiebush": {
    "added": "2026-12-23",
    "dry": 0,
@@ -179,6 +229,16 @@
    "niche": "broad",
    "outliers": 3,
    "runs": 7
+  },
+  "digidop.fr": {
+   "added": "2026-12-29",
+   "dry": 0,
+   "errors": 0,
+   "lastOutlier": "2026-12-29",
+   "lastScan": "2026-12-29T11:20:26.039223+00:00",
+   "niche": "web",
+   "outliers": 9,
+   "runs": 1
   },
   "directbookingsuccess": {
    "added": "2026-12-23",
@@ -190,6 +250,16 @@
    "outliers": 0,
    "runs": 7
   },
+  "draplin": {
+   "added": "2026-12-29",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "lastScan": "2026-12-29T11:20:26.039223+00:00",
+   "niche": "web",
+   "outliers": 0,
+   "runs": 1
+  },
   "entrepreneur": {
    "added": "2026-12-22",
    "dry": 7,
@@ -199,6 +269,16 @@
    "niche": "broad",
    "outliers": 0,
    "runs": 7
+  },
+  "fazurrehman": {
+   "added": "2026-12-29",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "lastScan": "2026-12-29T11:20:26.039223+00:00",
+   "niche": "web",
+   "outliers": 0,
+   "runs": 1
   },
   "figma": {
    "added": "2026-12-22",
@@ -359,6 +439,16 @@
    "outliers": 2,
    "runs": 1
   },
+  "janm_ux": {
+   "added": "2026-12-29",
+   "dry": 0,
+   "errors": 0,
+   "lastOutlier": "2026-12-29",
+   "lastScan": "2026-12-29T11:20:26.039223+00:00",
+   "niche": "web",
+   "outliers": 4,
+   "runs": 1
+  },
   "jasminestar": {
    "added": "2026-12-22",
    "dry": 0,
@@ -369,6 +459,36 @@
    "outliers": 16,
    "runs": 7
   },
+  "jessicahische": {
+   "added": "2026-12-29",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "lastScan": "2026-12-29T11:20:26.039223+00:00",
+   "niche": "web",
+   "outliers": 0,
+   "runs": 1
+  },
+  "jessicavwalsh": {
+   "added": "2026-12-29",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "lastScan": "2026-12-29T11:20:26.039223+00:00",
+   "niche": "web",
+   "outliers": 0,
+   "runs": 1
+  },
+  "kellybadakdesign": {
+   "added": "2026-12-29",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "lastScan": "2026-12-29T11:20:26.039223+00:00",
+   "niche": "web",
+   "outliers": 0,
+   "runs": 1
+  },
   "leilahormozi": {
    "added": "2026-12-22",
    "dry": 0,
@@ -378,6 +498,16 @@
    "niche": "broad",
    "outliers": 39,
    "runs": 7
+  },
+  "makeitbetterthan": {
+   "added": "2026-12-29",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "lastScan": "2026-12-29T11:20:26.039223+00:00",
+   "niche": "web",
+   "outliers": 0,
+   "runs": 1
   },
   "marieforleo": {
    "added": "2026-12-22",
@@ -449,6 +579,16 @@
    "outliers": 0,
    "runs": 7
   },
+  "omayma.ux": {
+   "added": "2026-12-29",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "lastScan": "2026-12-29T11:20:26.039223+00:00",
+   "niche": "web",
+   "outliers": 0,
+   "runs": 1
+  },
   "outcrowdstudio": {
    "added": "2026-12-29",
    "dry": 1,
@@ -489,6 +629,16 @@
    "outliers": 0,
    "runs": 1
   },
+  "ransegall": {
+   "added": "2026-12-29",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "lastScan": "2026-12-29T11:20:26.039223+00:00",
+   "niche": "web",
+   "outliers": 0,
+   "runs": 1
+  },
   "readymag": {
    "added": "2026-12-22",
    "dry": 0,
@@ -498,6 +648,16 @@
    "niche": "web",
    "outliers": 24,
    "runs": 7
+  },
+  "rgrimdesign": {
+   "added": "2026-12-29",
+   "dry": 0,
+   "errors": 0,
+   "lastOutlier": "2026-12-29",
+   "lastScan": "2026-12-29T11:20:26.039223+00:00",
+   "niche": "web",
+   "outliers": 1,
+   "runs": 1
   },
   "rowancheung": {
    "added": "2026-12-23",
@@ -538,6 +698,16 @@
    "niche": "broad",
    "outliers": 8,
    "runs": 7
+  },
+  "schoolofmotion": {
+   "added": "2026-12-29",
+   "dry": 0,
+   "errors": 0,
+   "lastOutlier": "2026-12-29",
+   "lastScan": "2026-12-29T11:20:26.039223+00:00",
+   "niche": "web",
+   "outliers": 1,
+   "runs": 1
   },
   "semrush": {
    "added": "2026-12-22",
@@ -618,6 +788,16 @@
    "outliers": 0,
    "runs": 6
   },
+  "thebrandbarbie": {
+   "added": "2026-12-29",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "lastScan": "2026-12-29T11:20:26.039223+00:00",
+   "niche": "web",
+   "outliers": 0,
+   "runs": 1
+  },
   "thecopywriterclub": {
    "added": "2026-12-23",
    "dry": 7,
@@ -668,6 +848,16 @@
    "outliers": 4,
    "runs": 7
   },
+  "thosemomentsdesignco": {
+   "added": "2026-12-29",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "lastScan": "2026-12-29T11:20:26.039223+00:00",
+   "niche": "web",
+   "outliers": 0,
+   "runs": 1
+  },
   "tradiemarketing": {
    "added": "2026-12-23",
    "dry": 7,
@@ -677,6 +867,16 @@
    "niche": "broad",
    "outliers": 0,
    "runs": 7
+  },
+  "ui.aida": {
+   "added": "2026-12-29",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "lastScan": "2026-12-29T11:20:26.039223+00:00",
+   "niche": "web",
+   "outliers": 0,
+   "runs": 1
   },
   "uitrends": {
    "added": "2026-12-29",
@@ -707,6 +907,16 @@
    "niche": "broad",
    "outliers": 14,
    "runs": 7
+  },
+  "velvetspectrum": {
+   "added": "2026-12-29",
+   "dry": 1,
+   "errors": 0,
+   "lastOutlier": null,
+   "lastScan": "2026-12-29T11:20:26.039223+00:00",
+   "niche": "web",
+   "outliers": 0,
+   "runs": 1
   },
   "webdesign.uiux": {
    "added": "2026-12-22",
@@ -757,46 +967,6 @@
   }
  },
  "candidates": [
-  "web.inspirations",
-  "zn.agency",
-  "rene.ui",
-  "welovewebdesign",
-  "codebydennis",
-  "janm_ux",
-  "motocms",
-  "jessicahische",
-  "draplin",
-  "sagmeisterwalsh",
-  "vanschneider",
-  "davidairey",
-  "pentagram",
-  "sagihaviv",
-  "schoolofmotion",
-  "sketch",
-  "ransegall",
-  "charlimarietv",
-  "willpatersondesign",
-  "muzli.design",
-  "digidop.fr",
-  "jessicavwalsh",
-  "designseeds",
-  "velvetspectrum",
-  "kellybadakdesign",
-  "thebrandbarbie",
-  "rgrimdesign",
-  "alenn.design",
-  "ui.aida",
-  "designbarbiana",
-  "jzcreativespace.jpg",
-  "deryakba",
-  "thosemomentsdesignco",
-  "ashleyferreiradesign",
-  "makeitbetterthan",
-  "fazurrehman",
-  "jkmahbub",
-  "uiux.abhinay",
-  "omayma.ux",
-  "taliasaccount",
   "theemmaroseagency",
   "obalit",
   "moonfulmama",
@@ -1170,7 +1340,18 @@
   "wireflow",
   "dogstudio_be",
   "creativedash",
-  "shopifypartners"
+  "shopifypartners",
+  "zn.agency",
+  "sagmeisterwalsh",
+  "vanschneider",
+  "davidairey",
+  "sagihaviv",
+  "sketch",
+  "charlimarietv",
+  "willpatersondesign",
+  "muzli.design",
+  "jkmahbub",
+  "uiux.abhinay"
  ],
  "dropped": {
   "10web": "2026-12-28: tried, HTTP 400 Invalid user id",
@@ -1199,6 +1380,7 @@
   "design.dissent": "2026-12-28: tried, HTTP 400 Invalid user id",
   "designbetter": "2026-12-28: tried, HTTP 400 Invalid user id",
   "designcourse": "2026-12-28: tried, HTTP 400 Invalid user id",
+  "designseeds": "2026-12-29: tried, fewer than 4 Reels",
   "desigtutorials": "2026-12-28: tried, HTTP 400 Invalid user id",
   "dribbble": "2026-12-22: tried, fewer than 4 Reels",
   "durableai": "2026-12-28: tried, HTTP 400 Invalid user id",
@@ -1224,6 +1406,7 @@
   "jayshetty": "blocked in config/swipe.json (off-topic)",
   "jessechorng": "2026-12-28: tried, HTTP 400 Invalid user id",
   "justinwelsh": "2026-12-28: tried, HTTP 400 Invalid user id",
+  "jzcreativespace.jpg": "2026-12-29: tried, fewer than 4 Reels",
   "karolainewaysla": "blocked in config/swipe.json (off-topic)",
   "kevinfigman": "blocked in config/swipe.json (off-topic)",
   "kevinpowell.co": "2026-12-28: tried, HTTP 400 Invalid user id",
@@ -1241,6 +1424,7 @@
   "mikedillard": "2026-12-28: tried, HTTP 400 Invalid user id",
   "milesbeckler": "2026-12-22: tried, fewer than 4 Reels",
   "minimal.gallery": "2026-12-28: tried, HTTP 400 Invalid user id",
+  "motocms": "2026-12-29: tried, fewer than 4 Reels",
   "moz": "2026-12-23: tried, fewer than 4 Reels",
   "mrbeast": "blocked in config/swipe.json (off-topic)",
   "nicksaraev": "2026-12-23: tried, fewer than 4 Reels",
@@ -1249,12 +1433,14 @@
   "nocodedevs": "2026-12-28: tried, HTTP 400 Invalid user id",
   "olivia_moore": "2026-12-28: tried, HTTP 400 Invalid user id",
   "onepagelove": "2026-12-28: tried, HTTP 400 Invalid user id",
+  "pentagram": "2026-12-29: tried, fewer than 4 Reels",
   "peterm.mckinnon": "2026-12-28: tried, HTTP 400 Invalid user id",
   "pixelsupply": "2026-12-29: tried, fewer than 4 Reels",
   "plumbingmarketing": "2026-12-28: tried, HTTP 400 Invalid user id",
   "rachelpedersen.co": "2026-12-28: tried, HTTP 400 Invalid user id",
   "ranwebdev": "2026-12-28: tried, HTTP 400 Invalid user id",
   "relume.io": "2026-12-28: tried, HTTP 400 Invalid user id",
+  "rene.ui": "2026-12-29: tried, fewer than 4 Reels",
   "roberthaladjian": "2026-12-28: tried, HTTP 400 Invalid user id",
   "roofingmarketing": "2026-12-28: tried, HTTP 400 Invalid user id",
   "searchenginejournal": "2026-12-28: tried, HTTP 400 Invalid user id",
@@ -1272,6 +1458,7 @@
   "startupgrind": "2026-12-28: tried, HTTP 400 Invalid user id",
   "stevenbartlett": "2026-12-28: tried, HTTP 400 Invalid user id",
   "storyteller.ai": "2026-12-28: tried, HTTP 400 Invalid user id",
+  "taliasaccount": "2026-12-29: tried, fewer than 4 Reels",
   "the.designers.guide": "2026-12-22: tried, fewer than 4 Reels",
   "the.web.designer": "2026-12-22: tried, fewer than 4 Reels",
   "thebrandingpeople": "2026-12-28: tried, HTTP 400 Invalid user id",
@@ -1290,12 +1477,14 @@
   "uxpuzzles": "2026-12-29: tried, fewer than 4 Reels",
   "uxuiprinciples": "2026-12-29: tried, HTTP 400 Invalid user id",
   "vincentrenzi": "2026-12-29: tried, HTTP 400 Invalid user id",
+  "web.inspirations": "2026-12-29: tried, fewer than 4 Reels",
   "webdesigner.me": "2026-12-29: tried, fewer than 4 Reels",
   "webdesignerdepot": "2026-12-29: tried, HTTP 400 Invalid user id",
   "webdesignmastery": "2026-12-22: tried, fewer than 4 Reels",
   "webflowapp": "2026-12-29: tried, HTTP 400 Invalid user id",
   "webflowexpert": "2026-12-29: tried, HTTP 400 Invalid user id",
   "websitedesignbyjess": "2026-12-29: tried, HTTP 400 Invalid user id",
+  "welovewebdesign": "2026-12-29: tried, fewer than 4 Reels",
   "wixpartners": "2026-12-29: tried, HTTP 400 Invalid user id",
   "wordpress": "2026-12-22: tried, fewer than 4 Reels",
   "zachking": "blocked in config/swipe.json (off-topic)",
@@ -2016,13 +2205,24 @@
   "wixpartners"
  ],
  "tries": {
+  "charlimarietv": 1,
   "creativedash": 1,
+  "davidairey": 1,
   "dogstudio_be": 1,
   "iamnotmypixels": 1,
   "interaction_design_foundation": 1,
+  "jkmahbub": 1,
+  "muzli.design": 1,
+  "sagihaviv": 1,
+  "sagmeisterwalsh": 1,
   "shopifypartners": 1,
+  "sketch": 1,
+  "uiux.abhinay": 1,
   "ux_ui_wireframes": 1,
   "uxmemo": 1,
-  "wireflow": 1
+  "vanschneider": 1,
+  "willpatersondesign": 1,
+  "wireflow": 1,
+  "zn.agency": 1
  }
 }
