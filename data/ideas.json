@@ -6672,13 +6672,17 @@
   },
   {
    "id": "idea-294",
-   "title": "How to design like Apple in Claude",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "10.1x @janm_ux's usual reach",
+   "title": "Make your homepage feel like Apple's in three moves",
+   "funnel": "top",
+   "pillar": "tonight",
+   "format": "race-video:walk",
+   "bigQuestion": "How do big brands make a simple homepage look so polished?",
+   "hooks": [
+    "Apple's homepage follows three rules. Your website can borrow them.",
+    "Three moves make any homepage feel polished. Watch them land.",
+    "This café homepage gets the Apple treatment in three moves."
+   ],
+   "why": "Breakout shape: 'design like a famous brand' how-to, each step shown on screen (10.1x @janm_ux)",
    "source": {
     "kind": "breakout",
     "account": "janm_ux",
@@ -6688,9 +6692,13 @@
     "at": "2026-12-15",
     "relevance": 90
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "promoted": {
+    "by": "Daily angling",
+    "at": "2026-12-29T21:31:32Z"
+   }
   },
   {
    "id": "idea-295",
