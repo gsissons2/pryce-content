@@ -32,6 +32,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import ideas as idea_bank  # noqa: E402
 import mix  # noqa: E402
 
+sys.path.insert(1, str(Path(__file__).resolve().parent.parent))
+try:
+    from publish.common import CAROUSEL_FORMATS  # noqa: E402
+except Exception:  # pragma: no cover
+    CAROUSEL_FORMATS = {"redesign-carousel", "stat-carousel", "list-carousel"}
+
 ROOT = Path(__file__).resolve().parent.parent
 MEL = ZoneInfo("Australia/Melbourne")
 REPO = os.environ.get("GITHUB_REPOSITORY") or "gsissons2/pryce-content"
@@ -99,8 +105,9 @@ def family(spec: dict) -> str:
 
 def is_tiktok_draft(entry: dict) -> bool:
     """A TikTok publish that went to the creator inbox (ZERNIO_TIKTOK_DRAFT): Zernio gives an inbox
-    platform_id (v_inbox_url~… / p_inbox_url~…) and no public url."""
-    return bool(entry.get("draft")) or "inbox" in str(entry.get("platform_id") or "") or not entry.get("url")
+    platform_id (v_inbox_url~… / p_inbox_url~…). A public post (v_pub_url~…) can have url null for a while,
+    so a missing url alone does not make it a draft (from 29 Dec TikTok videos post publicly by themselves)."""
+    return bool(entry.get("draft")) or "inbox" in str(entry.get("platform_id") or "")
 
 
 def platform_state(spec: dict, platform: str, now: datetime, views: dict) -> dict:
@@ -176,6 +183,9 @@ def build_posts(specs: list[dict], now: datetime, views: dict, media_dir: Path |
     posts = []
     for s in specs:
         platforms = list(dict.fromkeys([*(s.get("schedule") or {}), *(s.get("published") or {}), *(s.get("failed") or {})]))
+        if s.get("format") in CAROUSEL_FORMATS and "tiktok" not in (s.get("published") or {}):
+            # Graham 28 Dec: TikTok gets real videos only; publish/run.py skips a carousel's TikTok slot.
+            platforms = [p for p in platforms if p != "tiktok"]
         at = mix.when(s)
         posts.append({
             "id": s["id"], "account": account(s), "format": s.get("format"), "family": family(s),

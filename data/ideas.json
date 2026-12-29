@@ -1038,13 +1038,17 @@
   },
   {
    "id": "idea-047",
-   "title": "Good colours are just the beginning. Great design is knowing how to balance them. 🎨 Which combination would you use?",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "65.3x @uxui_shrut's usual reach",
+   "title": "Same homepage, four colour combos: which would you pick?",
+   "funnel": "top",
+   "pillar": "judge",
+   "format": "scene-video:flash",
+   "bigQuestion": "Which colour combination makes the same homepage feel most trustworthy?",
+   "hooks": [
+    "Same homepage, four colour combos. Which one would you pick?",
+    "Only the colours change. Watch how different it feels.",
+    "Pick the colours you would trust with your money."
+   ],
+   "why": "Breakout shape: one screen, colours swap on each beat, ends asking which you'd use (65.3x @uxui_shrut)",
    "source": {
     "kind": "breakout",
     "account": "uxui_shrut",
@@ -1054,9 +1058,13 @@
     "at": "2026-11-30",
     "relevance": 97
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "promoted": {
+    "by": "Daily angling",
+    "at": "2026-12-28T21:25:05Z"
+   }
   },
   {
    "id": "idea-048",
@@ -1098,9 +1106,14 @@
     "at": "2026-11-28",
     "relevance": 99
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropped": {
+    "by": "Daily angling",
+    "at": "2026-12-28T21:52:12Z",
+    "reason": "dismissed breakout"
+   }
   },
   {
    "id": "idea-050",
@@ -1120,9 +1133,14 @@
     "at": "2026-12-14",
     "relevance": 84
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropped": {
+    "by": "Daily angling",
+    "at": "2026-12-28T22:00:03Z",
+    "reason": "dismissed breakout"
+   }
   },
   {
    "id": "idea-051",
@@ -1142,9 +1160,14 @@
     "at": "2026-12-04",
     "relevance": 91
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropped": {
+    "by": "Daily angling",
+    "at": "2026-12-28T21:56:13Z",
+    "reason": "dismissed breakout"
+   }
   },
   {
    "id": "idea-052",
@@ -1185,9 +1208,14 @@
     "at": "2026-12-09",
     "relevance": 83
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropped": {
+    "by": "Daily angling",
+    "at": "2026-12-28T22:04:18Z",
+    "reason": "dismissed breakout"
+   }
   },
   {
    "id": "idea-054",
@@ -1426,9 +1454,14 @@
     "at": "2026-11-27",
     "relevance": 91
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropped": {
+    "by": "Daily angling",
+    "at": "2026-12-28T21:28:36Z",
+    "reason": "dismissed breakout"
+   }
   },
   {
    "id": "idea-065",
@@ -1497,13 +1530,17 @@
   },
   {
    "id": "idea-068",
-   "title": "Your website, but make it a fidget toy. 👀",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "6.4x @canva's usual reach",
+   "title": "Tiny touches that make a website satisfying to use",
+   "funnel": "top",
+   "pillar": "build",
+   "format": "story-video",
+   "bigQuestion": "What makes some websites feel good to tap through, and others feel dead?",
+   "hooks": [
+    "Watch what happens when you tap this button.",
+    "This website feels satisfying to use. Here's why.",
+    "Small details make a website feel alive. Watch closely."
+   ],
+   "why": "Breakout shape: motion from the first frame, a finger playing with satisfying taps, no talk needed (6.4x @canva)",
    "source": {
     "kind": "breakout",
     "account": "canva",
@@ -1513,9 +1550,13 @@
     "at": "2026-12-20",
     "relevance": 71
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "promoted": {
+    "by": "Daily angling",
+    "at": "2026-12-28T21:44:23Z"
+   }
   },
   {
    "id": "idea-069",
@@ -1600,9 +1641,14 @@
     "at": "2026-12-17",
     "relevance": 83
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropped": {
+    "by": "Daily angling",
+    "at": "2026-12-28T22:08:18Z",
+    "reason": "dismissed breakout"
+   }
   },
   {
    "id": "idea-073",
@@ -2296,9 +2342,14 @@
     "at": "2026-12-20",
     "relevance": 54
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropped": {
+    "by": "Daily angling",
+    "at": "2026-12-28T21:32:37Z",
+    "reason": "dismissed breakout"
+   }
   },
   {
    "id": "idea-104",
@@ -2340,9 +2391,14 @@
     "at": "2026-12-02",
     "relevance": 66
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropped": {
+    "by": "Daily angling",
+    "at": "2026-12-28T22:24:08Z",
+    "reason": "dismissed breakout"
+   }
   },
   {
    "id": "idea-106",
@@ -2974,13 +3030,17 @@
   },
   {
    "id": "idea-133",
-   "title": "Two business owners billed a client $17,700. Same day. Same 30 days to pay. Sixty days later, one of them is still waiting. The difference w",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "6.2x @neilpatel's usual reach",
+   "title": "Two cafés, one street: only one gets the walk-in",
+   "funnel": "top",
+   "pillar": "eyes",
+   "format": "race-video",
+   "bigQuestion": "When two businesses look the same, what on the website decides which one you pick?",
+   "hooks": [
+    "Two cafés, same street, same coffee. You only visit one.",
+    "Same street, same menu. One detail on the website decides it.",
+    "Two identical cafés. Watch which one a hungry stranger picks."
+   ],
+   "why": "Breakout shape: two identical setups side by side, one difference revealed at the end (6.2x @neilpatel)",
    "source": {
     "kind": "breakout",
     "account": "neilpatel",
@@ -2990,9 +3050,13 @@
     "at": "2026-12-21",
     "relevance": 63
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "promoted": {
+    "by": "Daily angling",
+    "at": "2026-12-28T21:48:13Z"
+   }
   },
   {
    "id": "idea-134",
@@ -3400,9 +3464,14 @@
     "at": "2026-12-12",
     "relevance": 63
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "dropped": {
+    "by": "Daily angling",
+    "at": "2026-12-28T22:20:01Z",
+    "reason": "dismissed breakout"
+   }
   },
   {
    "id": "idea-152",
@@ -4550,9 +4619,14 @@
     "at": "2026-12-22",
     "relevance": 90
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "dropped": {
+    "by": "Daily angling",
+    "at": "2026-12-28T22:16:23Z",
+    "reason": "dismissed breakout"
+   }
   },
   {
    "id": "idea-203",
@@ -4901,13 +4975,17 @@
   },
   {
    "id": "idea-218",
-   "title": "Impeccable strips the AI look out of your websites.",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "7.8x @brodyautomates's usual reach",
+   "title": "How to spot a website made by AI",
+   "funnel": "top",
+   "pillar": "eyes",
+   "format": "race-video:walk",
+   "bigQuestion": "What gives away that a website was thrown together by AI?",
+   "hooks": [
+    "You can spot an AI-made website in five seconds.",
+    "Five signs this website was made by AI.",
+    "Customers can tell a website was made by AI. Here's how."
+   ],
+   "why": "Breakout shape: scroll a real-looking site and call out each tell as it appears (7.8x @brodyautomates)",
    "source": {
     "kind": "breakout",
     "account": "brodyautomates",
@@ -4917,9 +4995,13 @@
     "at": "2026-12-22",
     "relevance": 82
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
-   "added": "2026-12-24"
+   "added": "2026-12-24",
+   "promoted": {
+    "by": "Daily angling",
+    "at": "2026-12-28T21:40:38Z"
+   }
   },
   {
    "id": "idea-219",
@@ -5825,13 +5907,17 @@
   },
   {
    "id": "idea-259",
-   "title": "These are AI tools I'd rate a 10 out of 10, and each one gets more niche than the last. ChatGPT agent mode checks competitor prices while yo",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "32.7x @neilpatel's usual reach",
+   "title": "Website features I'd rate 10 out of 10",
+   "funnel": "top",
+   "pillar": "judge",
+   "format": "race-video:walk",
+   "bigQuestion": "Which small touches on a business website are actually worth having?",
+   "hooks": [
+    "Five website features I'd rate ten out of ten.",
+    "Each of these website features is more niche than the last.",
+    "Your website has number one. Does it have number five?"
+   ],
+   "why": "Breakout shape: rated ladder, each pick more niche than the last, quick demo per pick (32.7x @neilpatel)",
    "source": {
     "kind": "breakout",
     "account": "neilpatel",
@@ -5841,9 +5927,13 @@
     "at": "2026-12-25",
     "relevance": 91
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
-   "added": "2026-12-26"
+   "added": "2026-12-26",
+   "promoted": {
+    "by": "Daily angling",
+    "at": "2026-12-28T21:36:44Z"
+   }
   },
   {
    "id": "idea-260",
@@ -6375,45 +6465,45 @@
   },
   {
    "id": "idea-283",
-   "title": "Words to never put on your homepage",
-   "funnel": "top",
-   "pillar": "myths",
-   "format": "scene-video:kinetic",
-   "bigQuestion": "Which common homepage words tell a customer nothing?",
-   "hooks": [
-    "Never start your homepage with these words.",
-    "3 words that waste your homepage's first line.",
-    "Delete these words from your website tonight."
-   ],
-   "why": "Banned-list shape: people check their own site and comment the worst one they found.",
+   "title": "Made with Readymag by theunicorn_agency 🐦‍⬛",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "17.8x @readymag's usual reach",
    "source": {
     "kind": "breakout",
-    "note": "Pryce angle written 28 Dec 2026 from breakout idea-123 'NEVER say these words' (ranked list of banned phrases)"
+    "account": "readymag",
+    "url": "https://www.instagram.com/reel/DhdTCkxM7WS/",
+    "ratio": 17.8,
+    "niche": "web",
+    "at": "2026-12-27",
+    "relevance": 90
    },
-   "status": "scheduled",
-   "specs": [
-    "2027-01-12-never-say-these-words"
-   ],
+   "status": "breakout",
+   "specs": [],
    "added": "2026-12-28"
   },
   {
    "id": "idea-284",
-   "title": "Ranking homepage first lines, worst to best",
-   "funnel": "top",
-   "pillar": "judge",
-   "format": "list-carousel or scene-video:kinetic",
-   "bigQuestion": "Which kind of first line makes a stranger understand a business fastest?",
-   "hooks": [
-    "Ranking homepage first lines from worst to best.",
-    "We ranked 5 first lines. Where does yours sit?",
-    "Worst to best: the first line on your website."
-   ],
-   "why": "Ranking shape invites people to place their own site in the list.",
+   "title": "Growing their business and getting paid more for it sounds like a fair deal. But enterprise clients aren't just buying results. They're buyi",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "6.0x @neilpatel's usual reach",
    "source": {
     "kind": "breakout",
-    "note": "Pryce angle written 28 Dec 2026 from breakout idea-113 'Ranking things that make you rich'"
+    "account": "neilpatel",
+    "url": "https://www.instagram.com/reel/Dhdo-POO5zJ/",
+    "ratio": 6.0,
+    "niche": "broad",
+    "at": "2026-12-27",
+    "relevance": 63
    },
-   "status": "new",
+   "status": "breakout",
    "specs": [],
    "added": "2026-12-28"
   },
@@ -6475,6 +6565,50 @@
    "source": {
     "kind": "breakout",
     "note": "Pryce angle written 28 Dec 2026 from breakout idea-068 'Your website, but make it a fidget toy'"
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2026-12-28"
+  },
+  {
+   "id": "idea-288",
+   "title": "Words to never put on your homepage",
+   "funnel": "top",
+   "pillar": "myths",
+   "format": "scene-video:kinetic",
+   "bigQuestion": "Which common homepage words tell a customer nothing?",
+   "hooks": [
+    "Never start your homepage with these words.",
+    "3 words that waste your homepage's first line.",
+    "Delete these words from your website tonight."
+   ],
+   "why": "Banned-list shape: people check their own site and comment the worst one they found.",
+   "source": {
+    "kind": "breakout",
+    "note": "Pryce angle written 28 Dec 2026 from breakout idea-123 'NEVER say these words' (ranked list of banned phrases)"
+   },
+   "status": "scheduled",
+   "specs": [
+    "2027-01-12-never-say-these-words"
+   ],
+   "added": "2026-12-28"
+  },
+  {
+   "id": "idea-289",
+   "title": "Ranking homepage first lines, worst to best",
+   "funnel": "top",
+   "pillar": "judge",
+   "format": "list-carousel or scene-video:kinetic",
+   "bigQuestion": "Which kind of first line makes a stranger understand a business fastest?",
+   "hooks": [
+    "Ranking homepage first lines from worst to best.",
+    "We ranked 5 first lines. Where does yours sit?",
+    "Worst to best: the first line on your website."
+   ],
+   "why": "Ranking shape invites people to place their own site in the list.",
+   "source": {
+    "kind": "breakout",
+    "note": "Pryce angle written 28 Dec 2026 from breakout idea-113 'Ranking things that make you rich'"
    },
    "status": "new",
    "specs": [],

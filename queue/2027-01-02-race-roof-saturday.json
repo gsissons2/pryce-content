@@ -132,11 +132,11 @@
   "lost": {
    "title": "Called the next roofer",
    "sub": "It is Saturday 7:10 am and the office opens Monday"
-  },
-  "audience": "Roofers"
+  }
  },
  "published": {},
  "experiment": {
-  "caption": "long"
+  "caption": "long",
+  "test": "no-niche-label"
  }
 }

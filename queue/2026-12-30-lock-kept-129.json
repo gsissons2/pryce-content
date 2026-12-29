@@ -102,11 +102,11 @@
    "kicker": "Try it tonight",
    "headline": "Save this.",
    "sub": "Book a night on your own website. How many steps did it take?"
-  },
-  "audience": "Caravan park owners"
+  }
  },
  "published": {},
  "experiment": {
-  "caption": "medium"
+  "caption": "medium",
+  "test": "no-niche-label"
  }
 }

@@ -115,6 +115,18 @@
    "sub": "Ask your website person to make your phone number or Book button the biggest thing."
   }
  },
- "published": {},
+ "published": {
+  "facebook": {
+   "id": "1806014994559639",
+   "url": "https://www.facebook.com/reel/1806014994559639/",
+   "at": "2026-12-28T09:36:00Z"
+  },
+  "instagram": {
+   "id": "18138385618751018",
+   "url": "https://www.instagram.com/reel/DhfMdeOuWsq/",
+   "at": "2026-12-28T09:36:31Z",
+   "trial": "refused"
+  }
+ },
  "instagramGrid": false
 }

@@ -7,7 +7,8 @@
   "breadth": "business-owner",
   "topic": "rebuild-offer-trade",
   "hookShape": "before/after",
-  "caption": "medium"
+  "caption": "medium",
+  "test": "no-niche-label"
  },
  "schedule": {
   "instagram": "2026-12-29T07:30:00+11:00",
@@ -52,7 +53,6 @@
  ],
  "data": {
   "trialReel": true,
-  "audience": "Business owners",
   "business": "Varrowdale Plumbing",
   "before": {
    "screen": "screens/varrowdale-before.json"
@@ -122,6 +122,24 @@
    "hookTag": "Website rebuild"
   }
  },
- "published": {},
+ "published": {
+  "youtube": {
+   "id": "6b32c615e9212b92eb182715",
+   "url": "https://www.youtube.com/watch?v=NuiaOiu85jA",
+   "at": "2026-12-28T20:27:21Z",
+   "platform_id": "NuiaOiu85jA"
+  },
+  "facebook": {
+   "id": "1163146333254701",
+   "url": "https://www.facebook.com/reel/1163146333254701/",
+   "at": "2026-12-28T20:33:40Z"
+  },
+  "instagram": {
+   "id": "18118264853579592",
+   "url": "https://www.instagram.com/reel/DhgXuwki4eu/",
+   "at": "2026-12-28T20:34:16Z",
+   "trial": "refused"
+  }
+ },
  "instagramGrid": false
 }

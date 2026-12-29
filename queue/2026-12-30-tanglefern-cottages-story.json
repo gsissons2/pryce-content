@@ -93,8 +93,7 @@
    "bar": "thin",
    "barText": "Before and after",
    "pill": "acc"
-  },
-  "audience": "Cottage owners"
+  }
  },
  "published": {},
  "instagramGrid": false,
@@ -123,6 +122,7 @@
   }
  ],
  "experiment": {
-  "caption": "medium"
+  "caption": "medium",
+  "test": "no-niche-label"
  }
 }

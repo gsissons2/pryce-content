@@ -53,7 +53,6 @@
    "source": "Pryce Digital study, 12,621 Australian websites, Google’s lab test, 2026. Google calls 2.5 seconds good. Exact figure: 88.3%."
   },
   "vo": "[dry] Nearly nine in ten websites we tested took over two and a half seconds to open.",
-  "audience": "Accommodation owners",
   "phone": {
    "screen": "reedmoor-before",
    "side": "right"
@@ -61,6 +60,7 @@
  },
  "published": {},
  "experiment": {
-  "caption": "medium"
+  "caption": "medium",
+  "test": "no-niche-label"
  }
 }

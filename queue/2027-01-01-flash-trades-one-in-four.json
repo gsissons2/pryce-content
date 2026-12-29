@@ -58,7 +58,6 @@
    "source": "Pryce Digital study, 2,049 Australian trade websites, Google’s lab test, 2026. 23.2% scored under 50 out of 100."
   },
   "vo": "[dry] Nearly one in four trade websites we tested were too slow on a phone, by Google’s test.",
-  "audience": "Tradies",
   "phone": {
    "screen": "coppervane-before",
    "side": "right"
@@ -66,6 +65,7 @@
  },
  "published": {},
  "experiment": {
-  "caption": "medium"
+  "caption": "medium",
+  "test": "no-niche-label"
  }
 }

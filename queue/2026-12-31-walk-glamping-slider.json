@@ -153,11 +153,11 @@
   "lost": {
    "title": "Booked on Booking.com",
    "sub": "Booking.com keeps $87 of this $580 stay"
-  },
-  "audience": "Glamping owners"
+  }
  },
  "published": {},
  "experiment": {
-  "caption": "medium"
+  "caption": "medium",
+  "test": "no-niche-label"
  }
 }

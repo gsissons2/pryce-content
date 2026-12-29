@@ -7,7 +7,8 @@
   "breadth": "business-owner",
   "topic": "phone-test",
   "hookShape": "test-yourself",
-  "caption": "medium"
+  "caption": "medium",
+  "test": "no-niche-label"
  },
  "schedule": {
   "instagram": "2026-12-29T12:30:00+11:00",
@@ -55,7 +56,6 @@
  "data": {
   "scene": "kinetic",
   "trialReel": true,
-  "audience": "Business owners",
   "voice": {
    "oneTake": true
   },
