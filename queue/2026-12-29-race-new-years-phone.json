@@ -157,6 +157,17 @@
    "url": null,
    "at": "2026-12-29T08:37:55Z",
    "platform_id": "v_pub_url~v2.7724641961110390805"
+  },
+  "facebook": {
+   "id": "3053583825010146",
+   "url": "https://www.facebook.com/reel/3053583825010146/",
+   "at": "2026-12-29T09:32:42Z"
+  },
+  "instagram": {
+   "id": "18022922618967322",
+   "url": "https://www.instagram.com/reel/Dhhw4SzOZvI/",
+   "at": "2026-12-29T09:33:16Z",
+   "trial": "refused"
   }
  }
 }
