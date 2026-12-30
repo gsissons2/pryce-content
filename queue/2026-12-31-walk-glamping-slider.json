@@ -155,7 +155,25 @@
    "sub": "Booking.com keeps $87 of this $580 stay"
   }
  },
- "published": {},
+ "published": {
+  "youtube": {
+   "id": "6b356b0b0e5666bede17933a",
+   "url": "https://www.youtube.com/watch?v=RKVcyIBmN7Y",
+   "at": "2026-12-30T20:35:40Z",
+   "platform_id": "RKVcyIBmN7Y"
+  },
+  "facebook": {
+   "id": "1776145623934000",
+   "url": "https://www.facebook.com/reel/1776145623934000/",
+   "at": "2026-12-30T20:36:04Z"
+  },
+  "instagram": {
+   "id": "18036970055685212",
+   "url": "https://www.instagram.com/reel/Dhlhl7DM19t/",
+   "at": "2026-12-30T20:36:56Z",
+   "trial": "refused"
+  }
+ },
  "experiment": {
   "caption": "medium",
   "test": "no-niche-label"
