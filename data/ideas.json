@@ -2688,13 +2688,17 @@
   },
   {
    "id": "idea-120",
-   "title": "If you run marketing for clients, try this. Once a month, ask ChatGPT what their customers would ask. Then report which businesses it names.",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "18.3x @neilpatel's usual reach",
+   "title": "The once-a-month AI question for your business",
+   "funnel": "top",
+   "pillar": "tonight",
+   "format": "race-video:walk",
+   "bigQuestion": "When a customer asks ChatGPT for a business like mine, does it name me?",
+   "hooks": [
+    "Ask ChatGPT this once a month about your business.",
+    "Type what your customers would ask. See who it names.",
+    "New year job: find out if AI knows your business."
+   ],
+   "why": "Breakout shape: one-step monthly ritual shown on a real phone screen, then the reveal of who gets named (18.3x @neilpatel)",
    "source": {
     "kind": "breakout",
     "account": "neilpatel",
@@ -2704,9 +2708,13 @@
     "at": "2026-12-20",
     "relevance": 100
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "promoted": {
+    "by": "Daily angling",
+    "at": "2026-12-30T21:40:25Z"
+   }
   },
   {
    "id": "idea-121",
