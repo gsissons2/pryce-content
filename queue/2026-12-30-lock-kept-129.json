@@ -104,7 +104,14 @@
    "sub": "Book a night on your own website. How many steps did it take?"
   }
  },
- "published": {},
+ "published": {
+  "tiktok": {
+   "id": "6b34c5bab5a7f3f6f9693c1d",
+   "url": null,
+   "at": "2026-12-30T08:50:18Z",
+   "platform_id": "v_pub_url~v2.7725016459293853697"
+  }
+ },
  "experiment": {
   "caption": "medium",
   "test": "no-niche-label"
