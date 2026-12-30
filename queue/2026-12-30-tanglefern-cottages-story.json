@@ -95,7 +95,18 @@
    "pill": "acc"
   }
  },
- "published": {},
+ "published": {
+  "facebook": {
+   "id": "1703300671454241",
+   "url": "https://www.facebook.com/reel/1703300671454241/",
+   "at": "2026-12-30T01:39:12Z"
+  },
+  "instagram": {
+   "id": "18146319253550038",
+   "url": "https://www.instagram.com/reel/DhjffCXAYap/",
+   "at": "2026-12-30T01:39:45Z"
+  }
+ },
  "instagramGrid": false,
  "hooks": [
   {
