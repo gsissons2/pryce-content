@@ -146,7 +146,13 @@
   "audience": "Caravan park owners",
   "share": "Send this to a park owner whose prices are a PDF."
  },
- "published": {},
+ "published": {
+  "linkedin": {
+   "id": "urn:li:ugcPost:7543845233936195584",
+   "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7543845233936195584/",
+   "at": "2026-12-30T01:07:42Z"
+  }
+ },
  "experiment": {
   "caption": "long"
  }
