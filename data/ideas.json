@@ -6699,13 +6699,17 @@
   },
   {
    "id": "idea-293",
-   "title": "4 Amazing sites for UI motion inspiration",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "11.0x @janm_ux's usual reach",
+   "title": "4 free sites designers use for website ideas",
+   "funnel": "top",
+   "pillar": "tonight",
+   "format": "race-video:walk",
+   "bigQuestion": "Where do designers go to find good ideas for a website?",
+   "hooks": [
+    "Four free sites designers use for website ideas.",
+    "Save these four sites before you touch your website.",
+    "Designers don't start from a blank page. They start here."
+   ],
+   "why": "Breakout shape: numbered resource list, each site shown scrolling on a real screen (11.0x @janm_ux)",
    "source": {
     "kind": "breakout",
     "account": "janm_ux",
@@ -6715,9 +6719,13 @@
     "at": "2026-12-20",
     "relevance": 64
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "promoted": {
+    "by": "Daily angling",
+    "at": "2026-12-30T21:32:06Z"
+   }
   },
   {
    "id": "idea-294",
