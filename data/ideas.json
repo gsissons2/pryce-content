@@ -6639,13 +6639,17 @@
   },
   {
    "id": "idea-291",
-   "title": "We imagined what UFC Miami’s ticketing experience could look like in 3D with Claude 😏",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "22.3x @digidop.fr's usual reach",
+   "title": "What if booking a haircut felt this easy?",
+   "funnel": "top",
+   "pillar": "glow-up",
+   "format": "story-video",
+   "bigQuestion": "What would booking something everyday look like if the website was designed well?",
+   "hooks": [
+    "Booking a haircut online shouldn't take seven taps.",
+    "Here's a booking page redesigned from scratch.",
+    "Watch this booking page go from clunky to one tap."
+   ],
+   "why": "Breakout shape: a famous everyday experience reimagined as a concept redesign, shown working on screen (22.3x @digidop.fr)",
    "source": {
     "kind": "breakout",
     "account": "digidop.fr",
@@ -6655,9 +6659,13 @@
     "at": "2026-12-25",
     "relevance": 62
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "promoted": {
+    "by": "Daily angling",
+    "at": "2026-12-30T21:23:18Z"
+   }
   },
   {
    "id": "idea-292",
