@@ -7007,6 +7007,72 @@
    "status": "breakout",
    "specs": [],
    "added": "2026-12-29"
+  },
+  {
+   "id": "idea-306",
+   "title": "Google now locks search results after page 3 🔒",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "5.4x @wpbeginner's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "wpbeginner",
+    "url": "https://www.instagram.com/reel/DhFuORCPcW1/",
+    "ratio": 5.4,
+    "niche": "web",
+    "at": "2026-12-18",
+    "relevance": 68
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-30"
+  },
+  {
+   "id": "idea-307",
+   "title": "Google's spam update just dropped. Check your traffic 📉",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "3.6x @wpbeginner's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "wpbeginner",
+    "url": "https://www.instagram.com/reel/DgrrhfqKHlD/",
+    "ratio": 3.6,
+    "niche": "web",
+    "at": "2026-12-08",
+    "relevance": 67
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-30"
+  },
+  {
+   "id": "idea-308",
+   "title": "Common Errors 101: How to Fix WordPress Errors 😁",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "3.3x @wpbeginner's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "wpbeginner",
+    "url": "https://www.instagram.com/reel/DghhMF2KenF/",
+    "ratio": 3.3,
+    "niche": "web",
+    "at": "2026-12-04",
+    "relevance": 55
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-30"
   }
  ]
 }
