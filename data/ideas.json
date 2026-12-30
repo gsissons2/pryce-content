@@ -6669,13 +6669,17 @@
   },
   {
    "id": "idea-292",
-   "title": "We built a 3D espresso machine in C++ just to follow one drop. ☕️",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "18.8x @digidop.fr's usual reach",
+   "title": "Follow one tap through a website",
+   "funnel": "top",
+   "pillar": "build",
+   "format": "race-video",
+   "bigQuestion": "What actually happens in the second after someone taps a button on a website?",
+   "hooks": [
+    "This is everything that happens after you tap one button.",
+    "Follow one tap from your thumb to the business.",
+    "One tap, one second, six things happen."
+   ],
+   "why": "Breakout shape: obsessive follow-one-thing journey, the camera tracks a single drop from start to finish (18.8x @digidop.fr)",
    "source": {
     "kind": "breakout",
     "account": "digidop.fr",
@@ -6685,9 +6689,13 @@
     "at": "2026-12-28",
     "relevance": 60
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "promoted": {
+    "by": "Daily angling",
+    "at": "2026-12-30T21:27:21Z"
+   }
   },
   {
    "id": "idea-293",
