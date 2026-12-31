@@ -7518,13 +7518,17 @@
   },
   {
    "id": "idea-325",
-   "title": "We just asked ChatGPT to park the car 💀",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "46.0x @digidop.fr's usual reach",
+   "title": "Three AIs describe the same homepage",
+   "funnel": "top",
+   "pillar": "eyes",
+   "format": "race-video",
+   "bigQuestion": "What does AI actually think my website says about my business?",
+   "hooks": [
+    "We asked three AIs to describe one homepage.",
+    "ChatGPT read this website and got the business wrong.",
+    "Watch what AI says this website is selling."
+   ],
+   "why": "Breakout shape: deadpan AI experiment on a real screen, punchline in the first second (46.0x @digidop.fr)",
    "source": {
     "kind": "breakout",
     "account": "digidop.fr",
@@ -7534,9 +7538,13 @@
     "at": "2026-12-30",
     "relevance": 64
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "promoted": {
+    "by": "Daily angling",
+    "at": "2026-12-31T21:23:08Z"
+   }
   },
   {
    "id": "idea-326",
