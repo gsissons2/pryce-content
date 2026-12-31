@@ -7292,13 +7292,17 @@
   },
   {
    "id": "idea-314",
-   "title": "Coca-cola’s 2026 Christmas ad finally dropped and they didn’t use AI this time!🎄 cocacola #cocacola #cocacolachristmas #marketing",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "55.7x @nogood.io's usual reach",
+   "title": "Big brands are ditching AI photos. Should you?",
+   "funnel": "top",
+   "pillar": "myths",
+   "format": "story-video",
+   "bigQuestion": "Should my website use real photos or AI images?",
+   "hooks": [
+    "A big brand just ditched AI images. Your website should notice.",
+    "Real photo or AI photo? Customers can tell in a second.",
+    "Why your phone photos beat AI images on a website."
+   ],
+   "why": "Breakout shape: quick news reaction to a big-brand move, then what it means for you (55.7x @nogood.io)",
    "source": {
     "kind": "breakout",
     "account": "nogood.io",
@@ -7308,9 +7312,13 @@
     "at": "2026-12-03",
     "relevance": 74
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "promoted": {
+    "by": "Daily angling",
+    "at": "2026-12-31T21:41:21Z"
+   }
   },
   {
    "id": "idea-315",
