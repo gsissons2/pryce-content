@@ -63,7 +63,25 @@
    "side": "right"
   }
  },
- "published": {},
+ "published": {
+  "youtube": {
+   "id": "6b36bb7f3b9b2825d58045ee",
+   "url": "https://www.youtube.com/watch?v=Ujn9CFy8ct0",
+   "at": "2026-12-31T20:31:12Z",
+   "platform_id": "Ujn9CFy8ct0"
+  },
+  "facebook": {
+   "id": "1433013375387652",
+   "url": "https://www.facebook.com/reel/1433013375387652/",
+   "at": "2026-12-31T20:31:38Z"
+  },
+  "instagram": {
+   "id": "18136370926831261",
+   "url": "https://www.instagram.com/reel/DhoF4XNJzH-/",
+   "at": "2026-12-31T20:32:12Z",
+   "trial": "refused"
+  }
+ },
  "experiment": {
   "caption": "medium",
   "test": "no-niche-label"
