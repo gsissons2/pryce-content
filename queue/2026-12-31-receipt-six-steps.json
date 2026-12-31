@@ -141,7 +141,14 @@
    "focus": "steps"
   }
  },
- "published": {},
+ "published": {
+  "youtube": {
+   "id": "6b35afd75f39568b31602437",
+   "url": "https://www.youtube.com/watch?v=7jGpi-uWNpw",
+   "at": "2026-12-31T01:29:11Z",
+   "platform_id": "7jGpi-uWNpw"
+  }
+ },
  "experiment": {
   "caption": "medium",
   "test": "no-niche-label"
