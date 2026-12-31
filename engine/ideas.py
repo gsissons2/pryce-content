@@ -125,6 +125,48 @@ def from_breakouts(bank: dict, rows: list[dict], today: str | None = None, thres
     return added
 
 
+REMIX_PILLAR = "remix"
+
+
+def from_winners(bank: dict, winners: list[dict], today: str | None = None) -> list[dict]:
+    """Monday review winners become ready-to-use ideas in their own "remix" pillar, so plan() hands one
+    to every batch (it takes pillars in turn). Added 1 Jan 2027: the review had listed 5 winners in two
+    weeks and none were remixed while the step lived only in an issue. Once per winning spec."""
+    today = today or date.today().isoformat()
+    bank.setdefault("pillars", {}).setdefault(REMIX_PILLAR, "Remixes of our own winners: same loss, new hook, other format or industry")
+    have = {(i.get("source") or {}).get("of") for i in bank.get("ideas", []) if (i.get("source") or {}).get("kind") == "remix"}
+    n = max([int(i["id"].split("-")[-1]) for i in bank.get("ideas", []) if i.get("id", "").split("-")[-1].isdigit()] or [0])
+    by_id = {i["id"]: i for i in bank.get("ideas", [])}
+    added = []
+    for w in winners:
+        spec = w.get("spec") or {}
+        sid = spec.get("id") or w.get("id")
+        if not sid or sid in have:
+            continue
+        parent = by_id.get(spec.get("idea") or "") or {}
+        hook = w.get("hook") or ""
+        spare = [h["text"] for h in spec.get("hooks") or [] if isinstance(h, dict) and not h.get("picked") and h.get("text")]
+        other = "a carousel" if "video" in (spec.get("format") or "") else "a story-video or race-video"
+        n += 1
+        idea = {"id": f"idea-{n:03d}", "title": f"Remix of a winner: {hook}"[:120],
+                "funnel": spec.get("funnel") or parent.get("funnel") or "top", "pillar": REMIX_PILLAR,
+                "format": f"same as {spec.get('format', '?')}, or {other}",
+                "bigQuestion": parent.get("bigQuestion") or f"The question behind \"{hook}\", asked for a new business or trade.",
+                "hooks": (spare[:2] + [
+                    f"Same angle, new opening line for the loss in \"{hook}\"",
+                    f"Same hook as {other}",
+                    "Same problem, a different accommodation or trade business"])[:5],
+                "why": f"Beat the rest of its week on {w.get('platform')} (review score {w.get('score')}).",
+                "source": {"kind": "remix", "of": sid, "platform": w.get("platform"), "parentIdea": spec.get("idea")},
+                "status": "new", "specs": [], "added": today}
+        if idea["funnel"] == "top" and mix.not_top_reasons(as_spec(idea)):
+            idea["funnel"] = "middle"  # its words read middle (money, OTA): file it there, as check() would ask
+        bank.setdefault("ideas", []).append(idea)
+        have.add(sid)
+        added.append(idea)
+    return added
+
+
 def triage(bank: dict, threshold: float | None = None, cfg: dict | None = None) -> list[str]:
     """Re-score every idea still at status 'breakout' (not pinned) and drop those under the threshold, and the
     weaker repeats of a series, with a dropReason. Angled ideas (new, picked, scheduled, posted) and pinned ones

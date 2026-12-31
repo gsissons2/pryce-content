@@ -221,6 +221,15 @@ def main(argv: list[str]) -> int:
                      "hook": hook_of(spec), "variantOf": spec.get("variantOf"),
                      "m": m, "spec": spec})
     text = report(rows, args.days)
+    if args.issue:  # live run: winners go into the idea bank so the writer remixes them (engine/ideas.py)
+        sys.path.insert(0, str(ROOT / "engine"))
+        import ideas
+        bank = ideas.load()
+        added = ideas.from_winners(bank, [{**r, "score": round(score(r["m"]), 1)} for r in winners(rows)])
+        if added:
+            ideas.save(bank)
+            text += "\n\nAdded to the idea bank (pillar \"remix\", picked by `ideas.py plan`): " + \
+                ", ".join(f"`{i['id']}` from `{i['source']['of']}`" for i in added)
     if args.calibrate:
         sys.path.insert(0, str(ROOT / "engine"))
         import calibrate

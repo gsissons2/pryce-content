@@ -203,7 +203,7 @@ From published retention studies and what designer accounts that grow do (source
 
 ## Remix and swipe (Graham, 18 Dec 2026)
 
-- **Remix winners.** Each winner in the weekly review gets 2 or 3 new specs next week, from its three remix lines: same angle with a new hook, same hook in the other format, same idea for another accommodation or trade. Tag each `"remixOf": "<winner id>"`. Remixes count toward the weekly mix; they don't add to it. Never repost the winner itself.
+- **Remix winners.** The Monday review adds each winner to the idea bank as a `remix` pillar idea (status new), so `python engine/ideas.py plan N` hands you one in every batch. Each winner gets 2 or 3 new specs, from its three remix lines: same angle with a new hook, same hook in the other format, same idea for another accommodation or trade. Tag each `"remixOf": "<winner id>"` and `"idea": "<the remix idea id>"`. Remixes count toward the weekly mix; they don't add to it. Never repost the winner itself.
 - **Swipe file.** Our niche is web design studios and website builders; our audience is still accommodation and trades owners. Watch the top 5 Reels in the issue (its pace column is measured from the video). For each, note the hook's structure (a number, a time, a quote, an opinion, a question), how fast it gets to the point and how it ends. Use 2 of those structures, rewritten for our owners, among this batch's five-hook sets (step 4a) and name them in the PR body ("Hook structure from the swipe file: price-first number"). A structure that keeps winning gets added to `docs/HOOKS.md`. Copy structure only, never their words, footage, music or look. Close the issue.
 - **Trial reels.** Every off-grid short video sets `data.trialReel: true` (see Daily mix).
 

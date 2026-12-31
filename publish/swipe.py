@@ -369,7 +369,9 @@ def main(argv: list[str]) -> int:
     else:
         rows = fresh
     rows = _relevance().visible(rows)  # off-topic, non-English, bait and series repeats stay out of the digest
-    rows = sorted(rows, key=lambda r: (-(r.get("relevance") or 0), -r["ratio"]))[: cfg["top"]]
+    # web design studios and website builders first, then broad creators (coordinator call, 1 Jan 2027:
+    # 303 of the first 414 breakouts were broad business creators, mostly motivational clips)
+    rows = sorted(rows, key=lambda r: (r.get("niche") != "web", -(r.get("relevance") or 0), -r["ratio"]))[: cfg["top"]]
     if args.issue:
         watch(rows)
     text = report(rows, problems[:30] + ([f"...and {len(problems) - 30} more"] if len(problems) > 30 else []), cfg["days"], changes[:40])

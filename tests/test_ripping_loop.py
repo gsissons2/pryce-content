@@ -129,3 +129,19 @@ def test_calibration_skips_platforms_that_gave_no_numbers():
             {"id": "c", "platform": "instagram", "m": {"views": 40}, "spec": spec}]
     hist = calibrate.record(rows, review.score, prepost.run, datetime(2026, 12, 28, tzinfo=timezone.utc), [])
     assert [h["id"] for h in hist] == ["c"]
+
+
+def test_winners_become_remix_ideas_once():
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "engine"))
+    import ideas
+    bank = {"pillars": {"eyes": "x"}, "ideas": [{"id": "idea-007", "funnel": "top", "pillar": "eyes", "status": "posted",
+                                                "bigQuestion": "Can guests find the price?", "hooks": ["a", "b", "c"]}]}
+    spec = {"id": "s1", "format": "race-video", "funnel": "top", "idea": "idea-007",
+            "hooks": [{"text": "Picked", "picked": True}, {"text": "Runner up"}]}
+    w = [{"id": "s1", "platform": "instagram", "hook": "How many presses until a price?", "spec": spec, "score": 9}]
+    added = ideas.from_winners(bank, w, "2027-01-04")
+    assert len(added) == 1 and added[0]["pillar"] == "remix" and added[0]["status"] == "new"
+    assert added[0]["bigQuestion"] == "Can guests find the price?" and added[0]["hooks"][0] == "Runner up"
+    assert added[0]["id"] == "idea-008" and "remix" in bank["pillars"]
+    assert ideas.from_winners(bank, w) == []  # never twice for the same winner
+    assert not ideas.check(bank)
