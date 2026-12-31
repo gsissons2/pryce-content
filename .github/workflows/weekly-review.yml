@@ -33,10 +33,10 @@ jobs:
       - name: Save what the pre-post check learned
         if: vars.WEEKLY_REVIEW != 'off'
         run: |
-          git add config/prepost.json data/prepost-calibration.json
+          git add config/prepost.json data/prepost-calibration.json data/ideas.json
           if git diff --cached --quiet; then echo "Nothing learned this week."; exit 0; fi
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-            commit -q -m "Pre-post check: weekly calibration from real results [skip ci]"
+            commit -q -m "Weekly review: calibration and winner remixes into the idea bank [skip ci]"
           for i in 1 2 3; do
             if git pull -q --rebase --autostash origin main && git push -q origin HEAD:main; then echo "Pushed."; exit 0; fi
             sleep 5

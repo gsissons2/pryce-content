@@ -8,7 +8,8 @@
   "myths": "Myths and hot takes about websites, Google and AI",
   "build": "Behind the build: how websites and our posts get made",
   "money": "Money and leaks: what a weak website costs (middle)",
-  "offer": "What we build and how to start (bottom)"
+  "offer": "What we build and how to start (bottom)",
+  "remix": "Remixes of our own winners: same loss, new hook, other format or industry"
  },
  "ideas": [
   {
@@ -7810,6 +7811,129 @@
    "status": "breakout",
    "specs": [],
    "added": "2026-12-31"
+  },
+  {
+   "id": "idea-335",
+   "title": "Remix of a winner: 5 taps and guests can’t book.",
+   "funnel": "middle",
+   "pillar": "remix",
+   "format": "same as race-video, or a carousel",
+   "bigQuestion": "The question behind \"5 taps and guests can’t book.\", asked for a new business or trade.",
+   "hooks": [
+    "Booking.com keeps $60 of a $400 weekend when guests can’t book on your website.",
+    "Count the taps it takes to book a room on your website.",
+    "Same angle, new opening line for the loss in \"5 taps and guests can’t book.\"",
+    "Same hook as a carousel",
+    "Same problem, a different accommodation or trade business"
+   ],
+   "why": "Beat the rest of its week on tiktok.",
+   "source": {
+    "kind": "remix",
+    "of": "2026-12-20-bnb-five-taps-walk",
+    "platform": "tiktok",
+    "parentIdea": null
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2027-01-01"
+  },
+  {
+   "id": "idea-336",
+   "title": "Remix of a winner: Don’t open your website with ‘Welcome to’.",
+   "funnel": "top",
+   "pillar": "remix",
+   "format": "same as redesign-carousel, or a story-video or race-video",
+   "bigQuestion": "The question behind \"Don’t open your website with ‘Welcome to’.\", asked for a new business or trade.",
+   "hooks": [
+    "Same angle, new opening line for the loss in \"Don’t open your website with ‘Welcome to’.\"",
+    "Same hook as a story-video or race-video",
+    "Same problem, a different accommodation or trade business"
+   ],
+   "why": "Beat the rest of its week on tiktok.",
+   "source": {
+    "kind": "remix",
+    "of": "2026-12-20-tanglefern-cottages",
+    "platform": "tiktok",
+    "parentIdea": null
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2027-01-01"
+  },
+  {
+   "id": "idea-337",
+   "title": "Remix of a winner: Quote forms lose burst pipe jobs.",
+   "funnel": "middle",
+   "pillar": "remix",
+   "format": "same as race-video, or a carousel",
+   "bigQuestion": "The question behind \"Quote forms lose burst pipe jobs.\", asked for a new business or trade.",
+   "hooks": [
+    "This website’s quote form takes 3 business days to reply. The pipe burst today.",
+    "One press on your website can ring you.",
+    "Same angle, new opening line for the loss in \"Quote forms lose burst pipe jobs.\"",
+    "Same hook as a carousel",
+    "Same problem, a different accommodation or trade business"
+   ],
+   "why": "Beat the rest of its week on instagram.",
+   "source": {
+    "kind": "remix",
+    "of": "2026-12-22-burst-pipe-three-days-race",
+    "platform": "instagram",
+    "parentIdea": null
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2027-01-01"
+  },
+  {
+   "id": "idea-338",
+   "title": "Remix of a winner: 12 questions your website should answer",
+   "funnel": "top",
+   "pillar": "remix",
+   "format": "same as list-carousel, or a story-video or race-video",
+   "bigQuestion": "The question behind \"12 questions your website should answer\", asked for a new business or trade.",
+   "hooks": [
+    "12 things a stranger asks your website",
+    "Answer these 12 questions on your website.",
+    "Same angle, new opening line for the loss in \"12 questions your website should answer\"",
+    "Same hook as a story-video or race-video",
+    "Same problem, a different accommodation or trade business"
+   ],
+   "why": "Beat the rest of its week on instagram.",
+   "source": {
+    "kind": "remix",
+    "of": "2026-12-21-tof-list-12-questions",
+    "platform": "instagram",
+    "parentIdea": null
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2027-01-01"
+  },
+  {
+   "id": "idea-339",
+   "title": "Remix of a winner: How many presses until a price?",
+   "funnel": "top",
+   "pillar": "remix",
+   "format": "same as race-video, or a carousel",
+   "bigQuestion": "The question behind \"How many presses until a price?\", asked for a new business or trade.",
+   "hooks": [
+    "Same motel, 2 websites. Count the presses.",
+    "3 presses and still no price.",
+    "Same angle, new opening line for the loss in \"How many presses until a price?\"",
+    "Same hook as a carousel",
+    "Same problem, a different accommodation or trade business"
+   ],
+   "why": "Beat the rest of its week on instagram.",
+   "source": {
+    "kind": "remix",
+    "of": "2026-12-26-walk-count-the-presses",
+    "platform": "instagram",
+    "parentIdea": null
+   },
+   "status": "new",
+   "specs": [],
+   "added": "2027-01-01"
   }
  ]
 }

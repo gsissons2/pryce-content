@@ -3,7 +3,7 @@
  "threshold": 45,
  "base": 35,
  "niche": {
-  "web": 5,
+  "web": 15,
   "broad": 0
  },
  "accounts": {
