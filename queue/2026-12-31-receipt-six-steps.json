@@ -158,6 +158,12 @@
    "url": "https://www.instagram.com/reel/DhmDnBzNheT/",
    "at": "2026-12-31T01:33:53Z",
    "trial": "refused"
+  },
+  "tiktok": {
+   "id": "6b35b56dc5ccf1667b9cc84b",
+   "url": null,
+   "at": "2026-12-31T01:53:02Z",
+   "platform_id": "v_pub_url~v2.7725279542847473685"
   }
  },
  "experiment": {
