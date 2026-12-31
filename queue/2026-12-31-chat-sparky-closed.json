@@ -102,7 +102,19 @@
    "sub": "I’ll send you a link to book it. I look at your website on a phone and tell you what to fix first."
   }
  },
- "published": {},
+ "published": {
+  "facebook": {
+   "id": "1469499108541325",
+   "url": "https://www.facebook.com/reel/1469499108541325/",
+   "at": "2026-12-31T09:36:45Z"
+  },
+  "instagram": {
+   "id": "18203170786400867",
+   "url": "https://www.instagram.com/reel/Dhm67uRvMMn/",
+   "at": "2026-12-31T09:37:14Z",
+   "trial": "refused"
+  }
+ },
  "experiment": {
   "caption": "medium",
   "test": "no-niche-label"
