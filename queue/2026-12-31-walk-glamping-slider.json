@@ -172,6 +172,12 @@
    "url": "https://www.instagram.com/reel/Dhlhl7DM19t/",
    "at": "2026-12-30T20:36:56Z",
    "trial": "refused"
+  },
+  "tiktok": {
+   "id": "6b36130ff1097dcade929810",
+   "url": null,
+   "at": "2026-12-31T08:32:31Z",
+   "platform_id": "v_pub_url~v2.7725382977751926805"
   }
  },
  "experiment": {
