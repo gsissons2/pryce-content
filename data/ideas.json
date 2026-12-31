@@ -6234,13 +6234,17 @@
   },
   {
    "id": "idea-271",
-   "title": "3 seconds x 3 times per day = your entire content creation opportunity.",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "10.1x @jasminestar's usual reach",
+   "title": "Three minutes a week keeps a website fresh",
+   "funnel": "top",
+   "pillar": "tonight",
+   "format": "race-video:walk",
+   "bigQuestion": "How little time can I spend on my website and still keep it fresh?",
+   "hooks": [
+    "Three minutes a week is your whole website routine.",
+    "Minute one: check your opening hours. Here's the rest.",
+    "Your website needs three minutes, not a whole weekend."
+   ],
+   "why": "Breakout shape: tiny-number formula on screen, then the routine walked step by step (10.1x @jasminestar, 591k views)",
    "source": {
     "kind": "breakout",
     "account": "jasminestar",
@@ -6250,9 +6254,13 @@
     "at": "2026-12-26",
     "relevance": 58
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
-   "added": "2026-12-27"
+   "added": "2026-12-27",
+   "promoted": {
+    "by": "Daily angling",
+    "at": "2026-12-31T21:37:09Z"
+   }
   },
   {
    "id": "idea-272",
