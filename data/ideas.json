@@ -7548,13 +7548,17 @@
   },
   {
    "id": "idea-326",
-   "title": "🔵 Max vs 🟣 Ultra",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "26.5x @digidop.fr's usual reach",
+   "title": "Dark or light: which homepage gets the tap?",
+   "funnel": "top",
+   "pillar": "judge",
+   "format": "race-video",
+   "bigQuestion": "Should my website be dark or light?",
+   "hooks": [
+    "Same homepage, dark and light. Which one would you tap?",
+    "Dark mode or light mode? Your customers already picked.",
+    "Ten seconds. Two homepages. Pick one."
+   ],
+   "why": "Breakout shape: 10-second side-by-side versus with two colour tags, viewer picks (26.5x @digidop.fr)",
    "source": {
     "kind": "breakout",
     "account": "digidop.fr",
@@ -7564,9 +7568,13 @@
     "at": "2026-12-30",
     "relevance": 59
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "promoted": {
+    "by": "Daily angling",
+    "at": "2026-12-31T21:27:42Z"
+   }
   },
   {
    "id": "idea-327",
