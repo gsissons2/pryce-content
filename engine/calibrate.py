@@ -67,10 +67,19 @@ def relative(rows: list[dict], score) -> list[dict]:
     return out
 
 
+METRIC_KEYS = ("views", "likes", "comments", "shares", "saves")
+
+
+def measured(m: dict) -> bool:
+    """False when a platform gave us no numbers at all: Facebook without read_insights, TikTok posts
+    that sat as inbox drafts. Those zeros aren't results, and on 31 Dec they were 49 of 104 rows."""
+    return any((m or {}).get(k) for k in METRIC_KEYS)
+
+
 def record(rows: list[dict], score, prepost_run, now: datetime, history: list[dict]) -> list[dict]:
     """Add this week's measured posts (replacing an earlier entry for the same post and platform)."""
     seen = {(h["id"], h["platform"]): k for k, h in enumerate(history)}
-    for r in relative(rows, score):
+    for r in relative([r for r in rows if measured(r.get("m"))], score):
         pp = prepost_run(r["spec"])
         entry = {"id": r["id"], "platform": r["platform"], "at": now.strftime("%Y-%m-%d"), "rel": r["rel"],
                  "score": pp["score"], "rules": sorted({f["rule"] for f in pp["fixes"] if f.get("pts")}),

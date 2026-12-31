@@ -58,18 +58,14 @@
     "looking for"
   ],
   "weights": {
-    "cover.hook_long": 17.5,
-    "hook.no_number": 6.0,
-    "cover.no_number": 4.5,
-    "cta.no_ask": 7.5,
+    "hook.no_number": 5.0,
     "hook.no_reader": 5.5,
     "idea.screen_line": 4.5,
-    "idea.spoken_line": 4.5,
     "pace.long_hold": 3.5
   },
   "accuracy": {
-    "posts": 104,
-    "correlation": 0.08,
+    "posts": 55,
+    "correlation": -0.06,
     "asOf": "2026-12-28"
   }
 }
