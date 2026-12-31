@@ -118,3 +118,14 @@ def test_swipe_account_list_improves_itself():
     swipe.update_state(st, cfg, {"newbad": {"error": "HTTP 400"}}, "2026-12-19")
     assert "newbad" in st["dropped"]
     assert "studio.x" in st["candidates"] and notes
+
+
+def test_calibration_skips_platforms_that_gave_no_numbers():
+    import calibrate
+    from datetime import datetime, timezone
+    spec = {"id": "x", "format": "redesign-carousel", "data": {"hook": "Your site hides the price."}, "captions": {}}
+    rows = [{"id": "a", "platform": "facebook", "m": {}, "spec": spec},
+            {"id": "b", "platform": "tiktok", "m": {"views": 0, "likes": 0}, "spec": spec},
+            {"id": "c", "platform": "instagram", "m": {"views": 40}, "spec": spec}]
+    hist = calibrate.record(rows, review.score, prepost.run, datetime(2026, 12, 28, tzinfo=timezone.utc), [])
+    assert [h["id"] for h in hist] == ["c"]
