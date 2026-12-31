@@ -105,7 +105,13 @@
   ],
   "audience": "Tradies and motel owners"
  },
- "published": {},
+ "published": {
+  "linkedin": {
+   "id": "urn:li:ugcPost:7544207086511910913",
+   "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7544207086511910913/",
+   "at": "2026-12-31T01:05:34Z"
+  }
+ },
  "experiment": {
   "caption": "long"
  }
