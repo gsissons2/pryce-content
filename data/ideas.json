@@ -7229,6 +7229,50 @@
    "status": "breakout",
    "specs": [],
    "added": "2026-12-30"
+  },
+  {
+   "id": "idea-312",
+   "title": "Airbnb refunded a guest for a 74 night stay for THIS!",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "5.0x @boostlyuk's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "boostlyuk",
+    "url": "https://www.instagram.com/reel/Dg7hoyLNDtB/",
+    "ratio": 5.0,
+    "niche": "broad",
+    "at": "2026-12-14",
+    "relevance": 61
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-31"
+  },
+  {
+   "id": "idea-313",
+   "title": "Here is how to easily make custom star brush in adobe illustrator!",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "4.1x @dutchly_designs's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "dutchly_designs",
+    "url": "https://www.instagram.com/reel/Dg71Ze0CnWu/",
+    "ratio": 4.1,
+    "niche": "web",
+    "at": "2026-12-14",
+    "relevance": 56
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2026-12-31"
   }
  ]
 }
