@@ -147,6 +147,17 @@
    "url": "https://www.youtube.com/watch?v=7jGpi-uWNpw",
    "at": "2026-12-31T01:29:11Z",
    "platform_id": "7jGpi-uWNpw"
+  },
+  "facebook": {
+   "id": "3404562556408783",
+   "url": "https://www.facebook.com/reel/3404562556408783/",
+   "at": "2026-12-31T01:33:19Z"
+  },
+  "instagram": {
+   "id": "18022695581746875",
+   "url": "https://www.instagram.com/reel/DhmDnBzNheT/",
+   "at": "2026-12-31T01:33:53Z",
+   "trial": "refused"
   }
  },
  "experiment": {
