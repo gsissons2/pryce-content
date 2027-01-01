@@ -8080,9 +8080,14 @@
     "at": "2026-12-26",
     "relevance": 49
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2027-01-01"
+   "added": "2027-01-01",
+   "dropped": {
+    "by": "Daily angling",
+    "at": "2027-01-01T21:44:20Z",
+    "reason": "dismissed breakout"
+   }
   },
   {
    "id": "idea-345",
