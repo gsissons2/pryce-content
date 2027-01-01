@@ -91,7 +91,18 @@
    "pill": "paper"
   }
  },
- "published": {},
+ "published": {
+  "facebook": {
+   "id": "2922107414850903",
+   "url": "https://www.facebook.com/reel/2922107414850903/",
+   "at": "2027-01-01T01:37:17Z"
+  },
+  "instagram": {
+   "id": "18113075207204233",
+   "url": "https://www.instagram.com/reel/Dhoo22pTwab/",
+   "at": "2027-01-01T01:37:51Z"
+  }
+ },
  "hooks": [
   {
    "text": "Your website’s PDF prices lose bookings.",
