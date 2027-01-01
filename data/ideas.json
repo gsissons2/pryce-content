@@ -8134,9 +8134,14 @@
     "at": "2026-12-30",
     "relevance": 45
    },
-   "status": "breakout",
+   "status": "dropped",
    "specs": [],
-   "added": "2027-01-01"
+   "added": "2027-01-01",
+   "dropped": {
+    "by": "Daily angling",
+    "at": "2027-01-01T21:52:25Z",
+    "reason": "dismissed breakout"
+   }
   },
   {
    "id": "idea-347",
