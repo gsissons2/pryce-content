@@ -8268,13 +8268,17 @@
   },
   {
    "id": "idea-354",
-   "title": "If I had 24 hours alone with your Airbnb, I’d be looking at a lot more than just the cushions. 👀",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "17.8x @thehostedhomecollective's usual reach",
+   "title": "One hour with your website: what I'd fix first",
+   "funnel": "top",
+   "pillar": "tonight",
+   "format": "race-video:walk",
+   "bigQuestion": "If I only had an hour to improve my website, where should I start?",
+   "hooks": [
+    "Give me one hour with your website. Here's my order.",
+    "One hour, one homepage, the first five things I'd change.",
+    "If your website gets one hour this week, spend it here."
+   ],
+   "why": "Breakout shape: 'if I had 24 hours with your place, I'd look at...' expert walk-through in priority order (17.8x @thehostedhomecollective)",
    "source": {
     "kind": "breakout",
     "account": "thehostedhomecollective",
@@ -8284,9 +8288,13 @@
     "at": "2026-12-18",
     "relevance": 65
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
-   "added": "2027-01-01"
+   "added": "2027-01-01",
+   "promoted": {
+    "by": "Daily angling",
+    "at": "2027-01-01T21:31:59Z"
+   }
   },
   {
    "id": "idea-355",
