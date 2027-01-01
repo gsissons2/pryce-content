@@ -1,0 +1,419 @@
+<!DOCTYPE html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Pryce Content Lab</title>
+<style>
+:root{--ink:#0B0B0B;--ink2:#121212;--ink3:#1A1A1A;--paper:#F4F1EA;--dim:#8A867D;--blue:#8DC8E8}
+*{box-sizing:border-box}body{margin:0;background:var(--ink);color:var(--paper);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif}
+header{padding:28px 28px 8px;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+h1{font:400 34px/1 Georgia,"Gloock",serif;margin:0}h1 b{color:var(--blue);font-weight:400}
+h2{font:600 13px/1 inherit;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin:34px 0 14px}
+nav a{color:var(--paper);text-decoration:none;margin-left:16px;opacity:.7}nav a:hover{opacity:1}
+main{padding:0 28px 60px}.meta{color:var(--dim);font-size:12px}.empty{color:var(--dim)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:18px}
+.stat{background:var(--ink2);border:1px solid #222;border-radius:14px;padding:16px}.big{font:800 40px/1 "Big Shoulders Display",Impact,sans-serif;color:var(--blue)}
+.stat .lbl{margin:6px 0 2px;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.brk{display:block;background:var(--ink2);border:1px solid #222;border-radius:12px;padding:12px;color:inherit;text-decoration:none}
+.brk:hover{border-color:var(--blue)}.brk .x{font:800 28px/1 "Big Shoulders Display",Impact,sans-serif;color:var(--blue)}.brk .hook{margin:6px 0}
+.kanban{display:grid;grid-template-columns:repeat(4,minmax(220px,1fr));gap:12px;overflow-x:auto}
+.col{background:var(--ink2);border-radius:14px;padding:10px;max-height:720px;overflow-y:auto}.col h3{font-size:14px;margin:4px 4px 10px}.n{color:var(--dim);font-weight:400}
+.card{background:var(--ink3);border-left:3px solid var(--c);border-radius:10px;padding:10px;margin-bottom:8px}
+.card .top{display:flex;justify-content:space-between;align-items:center}.card .t{font-weight:600;margin:6px 0 3px}.card .q{color:#c9c5bb;font-size:13px}
+.pill{font-size:11px;font-weight:700;color:var(--ink);background:var(--c);border-radius:99px;padding:2px 8px}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(150px,1fr));gap:8px;overflow-x:auto}
+.day{background:var(--ink2);border-radius:12px;padding:8px;min-height:120px}.day h4{margin:2px 4px 8px;font-size:12px;color:var(--dim);font-weight:500}.day h4 b{color:var(--paper)}
+.post{background:color-mix(in srgb,var(--c) 16%,var(--ink3));border-left:3px solid var(--c);border-radius:8px;padding:6px 8px;margin-bottom:6px}
+.post .t{font-size:13px}.post.posted{opacity:.55}.post.failed{outline:1px solid #FF5C5C}
+.lane{background:#2a2a2a;border-radius:6px;padding:0 5px}
+.mixrow{display:grid;grid-template-columns:170px 1fr;gap:12px;align-items:center;margin-bottom:10px}
+.bar{display:flex;height:22px;border-radius:8px;overflow:hidden;background:#222}.aim .bar{opacity:.5}
+.legend span{display:inline-flex;align-items:center;gap:6px;margin-right:14px;font-size:13px}.legend i{width:10px;height:10px;border-radius:3px;background:var(--c)}
+details{margin-top:10px}summary{cursor:pointer;color:var(--amber,#F5B841)}.warn{color:#c9c5bb;font-size:13px}
+footer{padding:20px 28px;color:var(--dim);font-size:12px}
+</style></head><body>
+<header><div><div class="meta">PRYCE DIGITAL</div><h1>Content <b>Lab</b></h1></div>
+<nav><a href="#breakouts">Breakouts</a><a href="#ideas">Idea bank</a><a href="#calendar">Calendar</a><a href="#mix">Funnel mix</a></nav></header>
+<main>
+<div class="stats"><div class="stat"><div class="big">235</div><div class="lbl">creators scanned daily</div><div class="meta">broad 139 · web 96 · 193 waiting</div></div><div class="stat"><div class="big">275</div><div class="lbl">breakouts this week</div><div class="meta">posts that beat their own median</div></div><div class="stat"><div class="big">81</div><div class="lbl">ideas ready</div><div class="meta">71 top · 8 middle · 2 bottom</div></div><div class="stat"><div class="big">41</div><div class="lbl">posts queued</div><div class="meta">all accounts, from today</div></div></div>
+<div class="legend" style="margin-top:16px"><span style="--c:#8DC8E8"><i></i>Top of funnel</span><span style="--c:#F5B841"><i></i>Middle of funnel</span><span style="--c:#FF5C5C"><i></i>Bottom of funnel</span></div>
+<h2 id="breakouts">Breakouts: posts beating their own account's usual numbers</h2><div class="grid"><a class="brk" href="https://www.instagram.com/reel/DhoED_Kx6eZ/" target="_blank" rel="noopener">
+<div class="x">2058.2x</div><div class="meta">@hookagency · broad · 2026-12-31</div>
+<div class="hook">This life hack might save you😂🪝📈</div>
+<div class="meta">1636231 views ·  comments</div></a><a class="brk" href="https://www.instagram.com/reel/DhoPZ3LOBr-/" target="_blank" rel="noopener">
+<div class="x">235.2x</div><div class="meta">@digidop.fr · web · 2026-12-31</div>
+<div class="hook">Same brief. Two AI models. Zero drones. ✈️</div>
+<div class="meta">1310502 views · 131 comments</div></a><a class="brk" href="https://www.instagram.com/reel/DhoARMNO19R/" target="_blank" rel="noopener">
+<div class="x">123.3x</div><div class="meta">@digidop.fr · web · 2026-12-31</div>
+<div class="hook">We made this drone shot without a drone ✈️</div>
+<div class="meta">686882 views · 115 comments</div></a><a class="brk" href="https://www.instagram.com/reel/DhqCt29ujnF/" target="_blank" rel="noopener">
+<div class="x">79.2x</div><div class="meta">@garyvee · broad · 2027-01-01</div>
+<div class="hook">Hope your 2027 is remarkable</div>
+<div class="meta">161270 views · 132 comments</div></a><a class="brk" href="https://www.instagram.com/reel/Dgco2sAzwk_/" target="_blank" rel="noopener">
+<div class="x">49.9x</div><div class="meta">@stephaniebuildsit · broad · 2026-12-02</div>
+<div class="hook">Great detail by Alex at his build in VA! We did this at Altitude Adjustment as well and it’s so smart! Venting</div>
+<div class="meta">377827 views · 52 comments</div></a><a class="brk" href="https://www.instagram.com/reel/DhTdAukIOHq/" target="_blank" rel="noopener">
+<div class="x">38.8x</div><div class="meta">@sarabendrick · broad · 2026-12-23</div>
+<div class="hook">One of the best gifts my husband and I gave to ourselves was getting rid of this old deck. It was pretty fun t</div>
+<div class="meta">285196 views · 68 comments</div></a><a class="brk" href="https://www.instagram.com/reel/DgrmkFCpZhy/" target="_blank" rel="noopener">
+<div class="x">28.3x</div><div class="meta">@tradiesai · broad · 2026-12-08</div>
+<div class="hook">Client Series : Jax Plumbing and Roofing</div>
+<div class="meta">44359 views · 14 comments</div></a><a class="brk" href="https://www.instagram.com/reel/DhoABQHvwi6/" target="_blank" rel="noopener">
+<div class="x">22.9x</div><div class="meta">@leilahormozi · broad · 2026-12-31</div>
+<div class="hook">Most people don’t quit because it’s hard. They quit because they think it will always be this hard.</div>
+<div class="meta">79959 views · 35 comments</div></a><a class="brk" href="https://www.instagram.com/reel/DhFXSLJSFuw/" target="_blank" rel="noopener">
+<div class="x">17.8x</div><div class="meta">@thehostedhomecollective · broad · 2026-12-18</div>
+<div class="hook">If I had 24 hours alone with your Airbnb, I’d be looking at a lot more than just the cushions. 👀</div>
+<div class="meta">9790 views · 12 comments</div></a><a class="brk" href="https://www.instagram.com/reel/DhoE4LCxzR5/" target="_blank" rel="noopener">
+<div class="x">14.6x</div><div class="meta">@hookagency · broad · 2026-12-31</div>
+<div class="hook">Nothing to see here👀😂</div>
+<div class="meta">11639 views ·  comments</div></a><a class="brk" href="https://www.instagram.com/reel/DgtC5hazK-w/" target="_blank" rel="noopener">
+<div class="x">14.0x</div><div class="meta">@daisylanecompany · broad · 2026-12-08</div>
+<div class="hook">Create a sublimation bookmark using the same materials as a key fob wristlet! #sublimation #sublimationprintin</div>
+<div class="meta">31692 views · 455 comments</div></a><a class="brk" href="https://www.instagram.com/reel/Dg_4V1PxjFo/" target="_blank" rel="noopener">
+<div class="x">11.7x</div><div class="meta">@ladycontractor · broad · 2026-12-16</div>
+<div class="hook">🚨 While y’all are waiting for Detroit’s next HOT neighborhood, I’m paying attention to what the city is PLANNI</div>
+<div class="meta">48923 views · 207 comments</div></a><a class="brk" href="https://www.instagram.com/reel/DhoEa0sRmX8/" target="_blank" rel="noopener">
+<div class="x">10.4x</div><div class="meta">@hookagency · broad · 2026-12-31</div>
+<div class="hook">This one’s for the boys 😂🪝📈</div>
+<div class="meta">8268 views ·  comments</div></a><a class="brk" href="https://www.instagram.com/reel/DgipFtTy8nD/" target="_blank" rel="noopener">
+<div class="x">10.3x</div><div class="meta">@buildertrend · broad · 2026-12-04</div>
+<div class="hook">Builderbond Scottsdale is a wrap! Thank you to everyone who attended, it was an amazing day spent with industr</div>
+<div class="meta">12579 views · 26 comments</div></a><a class="brk" href="https://www.instagram.com/reel/DhoDJQVRM04/" target="_blank" rel="noopener">
+<div class="x">10.0x</div><div class="meta">@hookagency · broad · 2026-12-31</div>
+<div class="hook">What do you think this is🤔</div>
+<div class="meta">7949 views ·  comments</div></a><a class="brk" href="https://www.instagram.com/reel/Dhon28hOcVn/" target="_blank" rel="noopener">
+<div class="x">9.7x</div><div class="meta">@dmitrylipinskiy · broad · 2027-01-01</div>
+<div class="hook">This is how competitive market is. Want to save on roofing underlayment? DM me!</div>
+<div class="meta">30194 views · 11 comments</div></a><a class="brk" href="https://www.instagram.com/reel/DhoW9rEBale/" target="_blank" rel="noopener">
+<div class="x">9.6x</div><div class="meta">@garyvee · broad · 2026-12-31</div>
+<div class="hook">Supposed to supposed to supposed to supposed to …. I am so tired of hearing this … there’s no such thing as “I</div>
+<div class="meta">19542 views · 10 comments</div></a><a class="brk" href="https://www.instagram.com/reel/DgvlC0gxdDE/" target="_blank" rel="noopener">
+<div class="x">9.1x</div><div class="meta">@daisylanecompany · broad · 2026-12-09</div>
+<div class="hook">Sublimation tip for pressing metal sublimation blanks! #sublimation #sublimationprinting #sublimationtips #dai</div>
+<div class="meta">20654 views · 5 comments</div></a></div>
+<h2 id="ideas">Idea bank</h2><div class="kanban"><div class="col"><h3>Breakouts to angle <span class="n">69</span></h3><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">AI can create designs, but the magic is in the details. 👀🔥</div><div class="q"></div><div class="meta">from @uxui_shrut, 16.0x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">and of course they’re all made with Readymag 🩷</div><div class="q"></div><div class="meta">from @readymag, 10.6x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">Brazilian designers you need to know 🩵</div><div class="q"></div><div class="meta">from @readymag, 7.6x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">Made with Readymag by getmarriedordie 💒</div><div class="q"></div><div class="meta">from @readymag, 6.4x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">POV: The magic isn’t in adding more elements, it’s in choosing the right effects.</div><div class="q"></div><div class="meta">from @uxui_shrut, 6.3x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">Buying without leaving the chat sounded like the future. OpenAI launched Instant Checkout in September 2025 and scaled it back six months la</div><div class="q"></div><div class="meta">from @neilpatel, 6.9x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">You might not have opted in, but you could already be in. Shopify turns on checkout inside Google AI Mode and Gemini by default for eligible</div><div class="q"></div><div class="meta">from @neilpatel, 4.3x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">Every marketer now has the same AI tools you do. Content got cheap, getting seen got easier, and getting chosen got a lot harder.</div><div class="q"></div><div class="meta">from @neilpatel, 4.1x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">If a shopper only saves your product in Google, your store never sees the add to cart. So your abandoned cart flow never starts. When the pr</div><div class="q"></div><div class="meta">from @neilpatel, 4.0x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">Guest loyalty is a long game, and madmonkeyhostels is getting a head start.</div><div class="q"></div><div class="meta">from @cloudbeds, 29.3x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">Here&#x27;s what most people don&#x27;t realize about AI search. Before it recommends your business, it looks at Google Reviews, Yelp, Trustpilot, Red</div><div class="q"></div><div class="meta">from @neilpatel, 4.7x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">Small business is, actually, all around ❤️</div><div class="q"></div><div class="meta">from @godaddy, 3.1x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">I made this 3D documentary from a voice memo with GPT-6.3 Astra in Codex.</div><div class="q"></div><div class="meta">from @brodyautomates, 7.3x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">This repo copies the editing styles of the biggest YouTube channels.</div><div class="q"></div><div class="meta">from @brodyautomates, 7.2x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">A cheaper lead isn&#x27;t much of a win if nobody can sell to them. Lower cost per lead looks great on a report. But if your sales team can&#x27;t clo</div><div class="q"></div><div class="meta">from @neilpatel, 6.8x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">Taste Skill gives your AI actual taste.</div><div class="q"></div><div class="meta">from @brodyautomates, 4.4x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">You can keep fighting to make the click cheaper. I&#x27;d also work on making the customer relationship more valuable. My buddy&#x27;s gas station giv</div><div class="q"></div><div class="meta">from @neilpatel, 4.7x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">You can have a great product and still miss why people buy it. Try selling me riding gear for my daughter by explaining the technical featur</div><div class="q"></div><div class="meta">from @neilpatel, 4.2x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">Made with Readymag by theunicorn_agency 🐦‍⬛</div><div class="q"></div><div class="meta">from @readymag, 17.8x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">Growing their business and getting paid more for it sounds like a fair deal. But enterprise clients aren&#x27;t just buying results. They&#x27;re buyi</div><div class="q"></div><div class="meta">from @neilpatel, 6.0x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">🎬 Want to turn raw videos into professional Instagram Reels in minutes?</div><div class="q"></div><div class="meta">from @inpermation, 3.8x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">AI loves to box everything in, so if you&#x27;re designing with it, this is one of the first things to fix.</div><div class="q"></div><div class="meta">from @memorisely, 3.4x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">This is what $16 worth of Claude Opus tokens looks like.</div><div class="q"></div><div class="meta">from @digidop.fr, 23.7x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">How to design interactive 3Ds in Claude</div><div class="q"></div><div class="meta">from @janm_ux, 5.9x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">3 UX/UI Claude skills to try with Opus 5.6</div><div class="q"></div><div class="meta">from @janm_ux, 4.1x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">Not every unexpected interaction is a bad experience. Sometimes, a little friction can lead to a better journey. 🍞✨</div><div class="q"></div><div class="meta">from @uxui_shrut, 4.3x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">Made with Readymag by sadti_______, zehnuhrdreissig, and sorryidroppedmyphone 💿</div><div class="q"></div><div class="meta">from @readymag, 4.1x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">Google now locks search results after page 3 🔒</div><div class="q"></div><div class="meta">from @wpbeginner, 5.4x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">Google&#x27;s spam update just dropped. Check your traffic 📉</div><div class="q"></div><div class="meta">from @wpbeginner, 3.6x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">Common Errors 101: How to Fix WordPress Errors 😁</div><div class="q"></div><div class="meta">from @wpbeginner, 3.3x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">Most creators spend everything on production and almost nothing on the two levers that actually matter. Topic. Angle. That&#x27;s it. Nail those </div><div class="q"></div><div class="meta">from @neilpatel, 17.3x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">31% of consumers use TikTok or Instagram to discover what to buy, but only 11% use them to make the final decision.</div><div class="q"></div><div class="meta">from @neilpatel, 4.7x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">Being good at ChatGPT doesn&#x27;t mean you&#x27;re good at marketing. We analyzed over 3,000 pieces of content. Human-written pages averaged 2 minute</div><div class="q"></div><div class="meta">from @neilpatel, 3.9x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">Airbnb refunded a guest for a 74 night stay for THIS!</div><div class="q"></div><div class="meta">from @boostlyuk, 5.0x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">Spotify has officially teased their Spotify Wrapped for 2026!🎶 spotify #spotifywrapped #spotify #predictions #marketing</div><div class="q"></div><div class="meta">from @nogood.io, 42.7x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">What Is Branding? 4 Minute Crash Course.</div><div class="q"></div><div class="meta">from @thechrisdo, 10.4x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">The price I quote today is the lowest it will ever be.</div><div class="q"></div><div class="meta">from @thechrisdo, 5.4x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">How to get your clients to reveal their real budget!</div><div class="q"></div><div class="meta">from @thechrisdo, 5.3x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">My Airbnb guests already know their door code before they book 🤷🏿‍♂️</div><div class="q"></div><div class="meta">from @tonyjrobinson, 4.7x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">For a long time, tech could build more sophisticated products and people automatically wanted them because it made them feel sophisticated, </div><div class="q"></div><div class="meta">from @mirandadoesbrands, 3.8x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">It was a spin off of one that originally got 40 million views!  This time coming in at just over 1.5 million on Instagram alone!</div><div class="q"></div><div class="meta">from @the_ladyplumber, 11.5x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">T3 Code is absolutely crazy when it comes to marketing. SEO, copywriting, design, new editing styles, and YouTube research, all from one app</div><div class="q"></div><div class="meta">from @ericosiu, 6.0x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">These are 6 steps to unslop any UI design! Just ask your AI agent for these!👇🔥</div><div class="q"></div><div class="meta">from @janm_ux, 5.6x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">At NP Digital, we audit over 100 businesses every month. These are the mistakes that push visitors away. No phone number. No reviews. A cont</div><div class="q"></div><div class="meta">from @neilpatel, 4.2x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">How to design Figma UI with ClaudeOpus 5.6</div><div class="q"></div><div class="meta">from @janm_ux, 3.2x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">Same prompt. Is the bottom shot worth the extra 2h 15m? 👀</div><div class="q"></div><div class="meta">from @digidop.fr, 1311.0x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">What happens after the gap? 🦅</div><div class="q"></div><div class="meta">from @digidop.fr, 367.6x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">Same lake. Opposite turns.</div><div class="q"></div><div class="meta">from @digidop.fr, 29.2x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">Fable 5.2, are you okay? 😂</div><div class="q"></div><div class="meta">from @digidop.fr, 24.7x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">For the people you wish you could keep in your pocket. ❄️</div><div class="q"></div><div class="meta">from @canva, 15.7x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">a little more effort, a lot more love. 🎄</div><div class="q"></div><div class="meta">from @breeje.work, 11.2x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">Pause. Light the tree. Meet your 2027. 🎄</div><div class="q"></div><div class="meta">from @colours.cafe, 7.4x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">Turns out I just needed a power tool for my hair. 😂</div><div class="q"></div><div class="meta">from @construction2style, 6.8x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">What if we went skiing in Paris? 🗼🎿</div><div class="q"></div><div class="meta">from @digidop.fr, 6.6x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">The Creative Union Survey says 62% of surveyed freelancers reported losing income at least once in their career because a client outright re</div><div class="q"></div><div class="meta">from @kenzigreendesign, 6.1x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">Wrapping up the year with seven takeaways from our ambassadors.</div><div class="q"></div><div class="meta">from @readymag, 5.3x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">Le Small biz life. For all those that celebrate. 💅🏽​</div><div class="q"></div><div class="meta">from @godaddy, 5.3x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">This is one of those tools I definitely have no use for but love watching it do its thing, the amount of power just to chomp tires like this</div><div class="q"></div><div class="meta">from @krugerconstruction, 4.0x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">Client Series : Jax Plumbing and Roofing</div><div class="q"></div><div class="meta">from @tradiesai, 28.3x</div></div><div class="card" style="--c:#8A867D">
+<div class="top"><span class="pill" style="--c:#8A867D">Not set</span><span class="meta"></span></div>
+<div class="t">If I had 24 hours alone with your Airbnb, I’d be looking at a lot more than just the cushions. 👀</div><div class="q"></div><div class="meta">from @thehostedhomecollective, 17.8x</div></div><p class="meta">and 9 more</p></div><div class="col"><h3>Ready to use <span class="n">81</span></h3><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Glow-ups</span></div>
+<div class="t">Same café, three decades of websites</div><div class="q">What did a café website look like in 1999, 2012 and now, and which era is yours stuck in?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Glow-ups</span></div>
+<div class="t">60-second glow-up of a plumber&#x27;s homepage</div><div class="q">Can a homepage go from confusing to obvious in one minute?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Glow-ups</span></div>
+<div class="t">Rebuilding a website from a napkin sketch</div><div class="q">Can a scribble on a napkin become a real homepage?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Glow-ups</span></div>
+<div class="t">One website, three budgets</div><div class="q">What changes between a cheap, a middle and a premium version of the same homepage?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Glow-ups</span></div>
+<div class="t">Fixing the font that makes a business look cheap</div><div class="q">Which single font change makes a homepage look more expensive?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Glow-ups</span></div>
+<div class="t">Before and after: colours that feel like summer</div><div class="q">How do colours change the feeling of a holiday park homepage?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Judge it</span></div>
+<div class="t">Guess the business from its website (logo hidden)</div><div class="q">Can you tell what a business does from its homepage alone?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Judge it</span></div>
+<div class="t">Which website would you call first?</div><div class="q">Two tradies, two websites, who gets the call?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Judge it</span></div>
+<div class="t">Rate this homepage out of 10</div><div class="q">What score does an ordinary homepage get, line by line?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Judge it</span></div>
+<div class="t">Spot the 3 differences between these websites</div><div class="q">Can you find what changed between two near-identical homepages?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Judge it</span></div>
+<div class="t">Real or fake: is this business still open?</div><div class="q">Which signs on a website make a business look closed?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Judge it</span></div>
+<div class="t">Which homepage feels more expensive?</div><div class="q">Same motel, two homepages: which one would you pay more to stay at?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Through the customer&#x27;s eyes</span></div>
+<div class="t">What customers look at in the first 3 seconds</div><div class="q">Where do eyes land first on a homepage?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Through the customer&#x27;s eyes</span></div>
+<div class="t">Watch a customer try to book (screen recording)</div><div class="q">How many taps does a real person need to book or call?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Through the customer&#x27;s eyes</span></div>
+<div class="t">Your website at 9pm vs 9am</div><div class="q">What does a customer find when they look you up after hours?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Through the customer&#x27;s eyes</span></div>
+<div class="t">What your mum sees on your website</div><div class="q">What does a non-techy person make of a typical homepage?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Through the customer&#x27;s eyes</span></div>
+<div class="t">Google your own business like a stranger</div><div class="q">What does a stranger find when they search your business name?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Through the customer&#x27;s eyes</span></div>
+<div class="t">Ask ChatGPT to find a business like yours</div><div class="q">Who does AI recommend when someone asks for a café or plumber near them, and why?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Fix it tonight</span></div>
+<div class="t">The 10-second phone test</div><div class="q">Can someone call you within 10 seconds of opening your site?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Fix it tonight</span></div>
+<div class="t">Squint test: what stands out on your homepage</div><div class="q">What&#x27;s left when you blur your eyes at your homepage?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Fix it tonight</span></div>
+<div class="t">Read your first line out loud</div><div class="q">Does the first line on your site say what you do?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Fix it tonight</span></div>
+<div class="t">3 photos every business website needs</div><div class="q">Which three photos make people trust a business?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Fix it tonight</span></div>
+<div class="t">Write a homepage headline in 3 steps</div><div class="q">How do you write a first line that says what you do, where, and for who?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Fix it tonight</span></div>
+<div class="t">The holiday hours checklist</div><div class="q">Where do your holiday hours need to show so nobody gets caught out?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Myths and hot takes about websites, Google and AI</span></div>
+<div class="t">Myth: you need a fancy website</div><div class="q">Does a plain website beat a fancy one for small businesses?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Myths and hot takes about websites, Google and AI</span></div>
+<div class="t">Do people still use websites, or just Instagram?</div><div class="q">Where do customers check before they buy: Instagram, Google or your site?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Myths and hot takes about websites, Google and AI</span></div>
+<div class="t">Can AI build your website?</div><div class="q">What does an AI-built website get right, and what does it miss?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Myths and hot takes about websites, Google and AI</span></div>
+<div class="t">Things that make a website look old</div><div class="q">Which small details date a website instantly?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Myths and hot takes about websites, Google and AI</span></div>
+<div class="t">Website red flags customers notice</div><div class="q">What makes a customer leave a website in seconds?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Behind the build</span></div>
+<div class="t">How our posts make themselves</div><div class="q">How does one idea become a week of videos without filming?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Behind the build</span></div>
+<div class="t">How a website gets built, sped up</div><div class="q">What happens between a sketch and a live website?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Behind the build</span></div>
+<div class="t">Designer reacts: the best small business website we found</div><div class="q">What does a great small business website do that most don&#x27;t?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Behind the build</span></div>
+<div class="t">Why every button is the same colour</div><div class="q">Why do good websites keep one colour for every button?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Behind the build</span></div>
+<div class="t">What a website looks like to Google</div><div class="q">What does Google actually read on your homepage?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Judge it</span></div>
+<div class="t">Website or menu board: which explains the business better?</div><div class="q">Does the café&#x27;s chalkboard explain more than its website?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Through the customer&#x27;s eyes</span></div>
+<div class="t">The website that works at 2% battery</div><div class="q">What does a customer with a dying phone need to find first?</div></div><div class="card" style="--c:#F5B841">
+<div class="top"><span class="pill" style="--c:#F5B841">Middle</span><span class="meta">Money and leaks</span></div>
+<div class="t">The Book button that sends guests to Booking.com</div><div class="q">Where does your Book button actually go, and what does that cost?</div></div><div class="card" style="--c:#F5B841">
+<div class="top"><span class="pill" style="--c:#F5B841">Middle</span><span class="meta">Money and leaks</span></div>
+<div class="t">The quote form that loses urgent jobs</div><div class="q">Why does a long quote form lose the burst-pipe customer?</div></div><div class="card" style="--c:#F5B841">
+<div class="top"><span class="pill" style="--c:#F5B841">Middle</span><span class="meta">Money and leaks</span></div>
+<div class="t">What a missed after-hours call is worth</div><div class="q">How much work rings at night and goes to voicemail?</div></div><div class="card" style="--c:#F5B841">
+<div class="top"><span class="pill" style="--c:#F5B841">Middle</span><span class="meta">Money and leaks</span></div>
+<div class="t">Hidden room prices send guests elsewhere</div><div class="q">What happens when guests can&#x27;t see a price?</div></div><div class="card" style="--c:#F5B841">
+<div class="top"><span class="pill" style="--c:#F5B841">Middle</span><span class="meta">Money and leaks</span></div>
+<div class="t">Slow website, lost job</div><div class="q">What happens in the seconds a slow site takes to open?</div></div><div class="card" style="--c:#F5B841">
+<div class="top"><span class="pill" style="--c:#F5B841">Middle</span><span class="meta">Money and leaks</span></div>
+<div class="t">Before/after: the motel that took bookings back</div><div class="q">What changed when a motel moved bookings to its own site?</div></div><div class="card" style="--c:#FF5C5C">
+<div class="top"><span class="pill" style="--c:#FF5C5C">Bottom</span><span class="meta">What we build and how to start (bottom)</span></div>
+<div class="t">What a Pryce website rebuild includes</div><div class="q">What do you get, step by step, when we rebuild your site?</div></div><div class="card" style="--c:#FF5C5C">
+<div class="top"><span class="pill" style="--c:#FF5C5C">Bottom</span><span class="meta">What we build and how to start (bottom)</span></div>
+<div class="t">Free website check: what we look at</div><div class="q">What happens when you ask us to check your site?</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Behind the build</span></div>
+<div class="t">Let us cook: building a homepage live, start to finish</div><div class="q">What does it look like to build a small business homepage from nothing?</div><div class="meta">from @canva, 93.6x</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Glow-ups</span></div>
+<div class="t">POV: one accent colour transforms a café homepage</div><div class="q">How much does one bold accent colour change a plain homepage?</div><div class="meta">from @uxui_shrut, 82.6x</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Judge it</span></div>
+<div class="t">Same homepage, four colour combos: which would you pick?</div><div class="q">Which colour combination makes the same homepage feel most trustworthy?</div><div class="meta">from @uxui_shrut, 65.3x</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Behind the build</span></div>
+<div class="t">Tiny touches that make a website satisfying to use</div><div class="q">What makes some websites feel good to tap through, and others feel dead?</div><div class="meta">from @canva, 6.4x</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Fix it tonight</span></div>
+<div class="t">Delete the most annoying step on your website</div><div class="q">What&#x27;s the one step on my website that makes people give up?</div><div class="meta">from @codiesanchez, 4.8x</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Fix it tonight</span></div>
+<div class="t">Let AI take 3 website jobs off your plate</div><div class="q">Which website chores can AI do for a business owner tonight?</div><div class="meta">from @nataliebarbu, 1043.7x</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Myths and hot takes about websites, Google and AI</span></div>
+<div class="t">The biggest thing we&#x27;ve learnt building small business websites</div><div class="q">What&#x27;s the one lesson every small business website gets wrong?</div><div class="meta">from @semrush, 85.9x</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Myths and hot takes about websites, Google and AI</span></div>
+<div class="t">Where AI hears about your business (mostly not your website)</div><div class="q">Where do ChatGPT and Google&#x27;s AI actually learn about a local business?</div><div class="meta">from @neilpatel, 18.6x</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Fix it tonight</span></div>
+<div class="t">The once-a-month AI question for your business</div><div class="q">When a customer asks ChatGPT for a business like mine, does it name me?</div><div class="meta">from @neilpatel, 18.3x</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Fix it tonight</span></div>
+<div class="t">Stop writing for keywords, write for questions</div><div class="q">What should a small business page say so Google and AI pick it?</div><div class="meta">from @semrush, 18.0x</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Myths and hot takes about websites, Google and AI</span></div>
+<div class="t">Never say these words on your website</div><div class="q">Which common website phrases make customers trust you less?</div><div class="meta">from @danmartell, 12.7x</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Through the customer&#x27;s eyes</span></div>
+<div class="t">Two cafés, one street: only one gets the walk-in</div><div class="q">When two businesses look the same, what on the website decides which one you pick?</div><div class="meta">from @neilpatel, 6.2x</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Judge it</span></div>
+<div class="t">Your website, Wrapped</div><div class="q">If your website had a Spotify-Wrapped style year review, what would it say?</div><div class="meta">from @cloudbeds, 100.2x</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Myths and hot takes about websites, Google and AI</span></div>
+<div class="t">Why the café next door having a great website helps you</div><div class="q">Is a competitor&#x27;s good website bad news, or a free lesson?</div><div class="meta">from @colinandsamir, 76.8x</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Fix it tonight</span></div>
+<div class="t">Pick website colours from a photo of your shopfront</div><div class="q">How do I choose website colours that actually fit my business?</div><div class="meta">from @thejeremymura, 6.5x</div></div><div class="card" style="--c:#8DC8E8">
+<div class="top"><span class="pill" style="--c:#8DC8E8">Top</span><span class="meta">Judge it</span></div>
+<div class="t">Slide into our DMs: we rate your website live</div><div class="q">What happens when owners send us their website and we answer on camera?</div><div class="meta">from @garyvee, 29.0x</div></div><p class="meta">and 21 more</p></div><div class="col"><h3>Scheduled <span class="n">0</span></h3></div><div class="col"><h3>Posted <span class="n">0</span></h3></div></div>
+<h2 id="calendar">Next 14 days</h2><div class="cal"><div class="day"><h4>Fri <b>1 Jan</b></h4><div class="post posted" style="--c:#8DC8E8" title="2027-01-01-flash-trades-one-in-four">
+<div class="meta">07:30 · Video  · ✓</div>
+<div class="t">Slow website? The customer rings someone else.</div></div><div class="post posted" style="--c:#8DC8E8" title="2027-01-01-kelpwater-caravan-park-story">
+<div class="meta">12:30 · Story  · ✓</div>
+<div class="t">Your website’s PDF prices lose bookings.</div></div><div class="post posted" style="--c:#8DC8E8" title="2027-01-01-thistlewick-homestead">
+<div class="meta">19:00 · Carousel  · ✓</div>
+<div class="t">Your enquiry form can’t say yes tonight.</div></div><div class="post posted" style="--c:#8DC8E8" title="2027-01-01-kinetic-fifteen-of-hundred">
+<div class="meta">20:30 · Video  · ✓</div>
+<div class="t">$15 of every $100 a guest pays never reaches you.</div></div></div><div class="day"><h4>Sat <b>2 Jan</b></h4><div class="post queued" style="--c:#8DC8E8" title="2027-01-02-race-roof-saturday">
+<div class="meta">07:30 · Race </div>
+<div class="t">Can a customer call you from your website at 7 am on a Saturday?</div></div><div class="post queued" style="--c:#8DC8E8" title="2027-01-02-brindlow-bathrooms-story">
+<div class="meta">12:30 · Story </div>
+<div class="t">Does your website show your work?</div></div><div class="post queued" style="--c:#8DC8E8" title="2027-01-02-best-industries">
+<div class="meta">19:00 · Carousel </div>
+<div class="t">Plumbing websites average 64 out of 100 for speed.</div></div><div class="post queued" style="--c:#F5B841" title="2027-01-02-receipt-book-button">
+<div class="meta">20:30 · Video </div>
+<div class="t">The Book button on your website opens Booking.com.</div></div></div><div class="day"><h4>Sun <b>3 Jan</b></h4><div class="post queued" style="--c:#8DC8E8" title="2027-01-03-kinetic-five-second-test">
+<div class="meta">07:30 · Video </div>
+<div class="t">A 5-second test: does your website show a price?</div></div><div class="post queued" style="--c:#8DC8E8" title="2027-01-03-walk-plumber-taps">
+<div class="meta">12:30 · Race </div>
+<div class="t">Your website takes 5 steps to reach you. It should take 1.</div></div><div class="post queued" style="--c:#FF5C5C" title="2027-01-03-tidewhistle-cabins">
+<div class="meta">19:00 · Carousel </div>
+<div class="t">Your website never says you take dogs.</div></div><div class="post queued" style="--c:#8DC8E8" title="2027-01-03-flash-nine-in-ten">
+<div class="meta">20:30 · Video </div>
+<div class="t">Is your website slow to open on a phone?</div></div></div><div class="day"><h4>Mon <b>4 Jan</b></h4><div class="post queued" style="--c:#8DC8E8" title="2027-01-04-tradies-one-in-four">
+<div class="meta">07:30 · Video </div>
+<div class="t">A slow website loses you the job.</div></div><div class="post queued" style="--c:#8DC8E8" title="2027-01-04-thornquill-motel-story">
+<div class="meta">12:30 · Story </div>
+<div class="t">Your Book button costs you $48.</div></div><div class="post queued" style="--c:#8DC8E8" title="2027-01-04-five-phone-checks">
+<div class="meta">19:00 · Carousel </div>
+<div class="t">How to check your website on your phone.</div></div><div class="post queued" style="--c:#F5B841" title="2027-01-04-kelpwater-printer-walk">
+<div class="meta">20:30 · Race </div>
+<div class="t">Guests must print your booking form.</div></div></div><div class="day"><h4>Tue <b>5 Jan</b></h4><div class="post queued" style="--c:#8DC8E8" title="2027-01-05-australia-day-receipt">
+<div class="meta">07:30 · Video </div>
+<div class="t">Your Book button costs you $81.</div></div><div class="post queued" style="--c:#8DC8E8" title="2027-01-05-coppervane-blackout-race">
+<div class="meta">12:30 · Race </div>
+<div class="t">Your website’s form loses urgent jobs.</div></div><div class="post queued" style="--c:#8DC8E8" title="2027-01-05-stormwren-roofing">
+<div class="meta">19:00 · Carousel </div>
+<div class="t">‘Servicing all areas’ loses you local jobs.</div></div><div class="post queued" style="--c:#F5B841" title="2027-01-05-motels-hide-the-price">
+<div class="meta">20:30 · Video </div>
+<div class="t">13 of 15 motel homepages hide prices.</div></div></div><div class="day"><h4>Wed <b>6 Jan</b></h4><div class="post queued" style="--c:#8DC8E8" title="2027-01-06-dogs-text-570">
+<div class="meta">07:30 · Video </div>
+<div class="t">Your site never mentions dogs. It cost $570.</div></div><div class="post queued" style="--c:#8DC8E8" title="2027-01-06-varrowdale-plumbing-story">
+<div class="meta">12:30 · Story </div>
+<div class="t">Does your website still say closed?</div></div><div class="post queued" style="--c:#8DC8E8" title="2027-01-06-taps-do-nothing">
+<div class="meta">19:00 · Carousel </div>
+<div class="t">Guests tap Book on your site and nothing happens.</div></div><div class="post queued" style="--c:#8DC8E8" title="2027-01-06-roofers-missed-calls">
+<div class="meta">20:30 · Video </div>
+<div class="t">3 missed calls. Your website took no message.</div></div></div><div class="day"><h4>Thu <b>7 Jan</b></h4><div class="post queued" style="--c:#8DC8E8" title="2027-01-07-tradies-pagespeed-check">
+<div class="meta">07:30 · Video </div>
+<div class="t">Nearly 1 in 4 tradie websites are slow.</div></div><div class="post queued" style="--c:#8DC8E8" title="2027-01-07-southgate-seven-boxes-walk">
+<div class="meta">12:30 · Race </div>
+<div class="t">Your long quote form loses jobs.</div></div><div class="post queued" style="--c:#8DC8E8" title="2027-01-07-thornquill-motel">
+<div class="meta">19:00 · Carousel </div>
+<div class="t">Your Book button opens Booking.com.</div></div><div class="post queued" style="--c:#F5B841" title="2027-01-07-park-pdf-group-chat">
+<div class="meta">20:30 · Video </div>
+<div class="t">Guests can’t book on your website.</div></div></div><div class="day"><h4>Fri <b>8 Jan</b></h4><div class="post queued" style="--c:#8DC8E8" title="2027-01-08-motel-price-flash">
+<div class="meta">07:30 · Video </div>
+<div class="t">Can a guest see your room price?</div></div><div class="post queued" style="--c:#8DC8E8" title="2027-01-08-stormwren-roofing-story">
+<div class="meta">12:30 · Story </div>
+<div class="t">‘All areas’ loses you local jobs.</div></div><div class="post queued" style="--c:#8DC8E8" title="2027-01-08-fifteen-dollars">
+<div class="meta">19:00 · Carousel </div>
+<div class="t">Booking.com keeps $15 of every $100.</div></div><div class="post queued" style="--c:#F5B841" title="2027-01-08-google-says-closed">
+<div class="meta">20:30 · Video </div>
+<div class="t">Google may still say you’re closed.</div></div></div><div class="day"><h4>Sat <b>9 Jan</b></h4><div class="post queued" style="--c:#8DC8E8" title="2027-01-09-own-guest-81">
+<div class="meta">07:30 · Video </div>
+<div class="t">Your website can cost you $81 a weekend.</div></div><div class="post queued" style="--c:#8DC8E8" title="2027-01-09-marramlea-holiday-park-story">
+<div class="meta">12:30 · Story </div>
+<div class="t">Guests can’t see your cabin price.</div></div><div class="post queued" style="--c:#8DC8E8" title="2027-01-09-varrowdale-plumbing">
+<div class="meta">19:00 · Carousel </div>
+<div class="t">Your website still says ‘closed’.</div></div><div class="post queued" style="--c:#8DC8E8" title="2027-01-09-same-email-again">
+<div class="meta">20:30 · Video </div>
+<div class="t">Guests email you the same question.</div></div></div><div class="day"><h4>Sun <b>10 Jan</b></h4><div class="post queued" style="--c:#8DC8E8" title="2027-01-10-dogs-welcome-flash">
+<div class="meta">07:30 · Video </div>
+<div class="t">Does your website say ‘dogs welcome’?</div></div><div class="post queued" style="--c:#8DC8E8" title="2027-01-10-wattle-creek-six-steps-race">
+<div class="meta">12:30 · Race </div>
+<div class="t">Your booking page takes 6 steps.</div></div><div class="post queued" style="--c:#8DC8E8" title="2027-01-10-how-to-get-more-calls">
+<div class="meta">19:00 · Carousel </div>
+<div class="t">How to get more calls from your website.</div></div><div class="post queued" style="--c:#F5B841" title="2027-01-10-holiday-week-receipt">
+<div class="meta">20:30 · Video </div>
+<div class="t">Booking.com kept $168 of this week.</div></div></div><div class="day"><h4>Mon <b>11 Jan</b></h4><div class="post queued" style="--c:#F5B841" title="2026-12-27-gullhaven-apartments">
+<div class="meta">19:00 · Carousel </div>
+<div class="t">New Year’s guests can’t book on your website tonight.</div></div></div><div class="day"><h4>Tue <b>12 Jan</b></h4></div><div class="day"><h4>Wed <b>13 Jan</b></h4></div><div class="day"><h4>Thu <b>14 Jan</b></h4></div></div>
+<h2 id="mix">Funnel mix, main account</h2><div class="mixrow"><div class="lbl">Week of 28 Dec<br><span class="meta">23 / 3 / 2 of 28</span></div><div class="bar"><div style="width:82.1%;background:#8DC8E8"></div><div style="width:10.7%;background:#F5B841"></div><div style="width:7.1%;background:#FF5C5C"></div></div></div><div class="mixrow"><div class="lbl">Week of 4 Jan<br><span class="meta">23 / 5 / 0 of 28</span></div><div class="bar"><div style="width:82.1%;background:#8DC8E8"></div><div style="width:17.9%;background:#F5B841"></div><div style="width:0.0%;background:#FF5C5C"></div></div></div><div class="mixrow"><div class="lbl">Week of 11 Jan<br><span class="meta">0 / 1 / 0 of 1</span></div><div class="bar"><div style="width:0.0%;background:#8DC8E8"></div><div style="width:100.0%;background:#F5B841"></div><div style="width:0.0%;background:#FF5C5C"></div></div></div><div class="mixrow aim"><div class="lbl">Aim<br><span class="meta">80 / 15 / 5</span></div><div class="bar"><div style="width:80%;background:#8DC8E8"></div><div style="width:15%;background:#F5B841"></div><div style="width:5%;background:#FF5C5C"></div></div></div><details><summary>12 posts to fix</summary><ul class="warn"><li>2026-12-28-motels-after-hours-race is marked top of funnel but has a money sum (&quot;$3&quot;). Make it a true top post or mark it middle.</li><li>2026-12-29-parks-steps-to-a-price-walk is marked top of funnel but has a money sum (&quot;$5&quot;). Make it a true top post or mark it middle.</li><li>2026-12-30-kinetic-own-guest is marked top of funnel but has a money sum (&quot;$4&quot;); an OTA commission angle (&quot;booking.com&quot;); a cost or loss framing (&quot;costs you&quot;). Make it a true top post or mark it middle.</li><li>2026-12-30-lock-kept-129 is marked top of funnel but has a money sum (&quot;$5&quot;); an OTA commission angle (&quot;booking.com&quot;). Make it a true top post or mark it middle.</li><li>2026-12-30-tanglefern-cottages-story is marked top of funnel but has a money sum (&quot;$5&quot;); a cost or loss framing (&quot;loses bookings&quot;). Make it a true top post or mark it middle.</li><li>2026-12-31-receipt-six-steps is marked top of funnel but has a money sum (&quot;$4&quot;); an OTA commission angle (&quot;booking.com&quot;); a cost or loss framing (&quot;loses guests&quot;). Make it a true top post or mark it middle.</li><li>2026-12-31-walk-glamping-slider is marked top of funnel but has a money sum (&quot;$5&quot;); an OTA commission angle (&quot;booking.com&quot;). Make it a true top post or mark it middle.</li><li>2027-01-01-kelpwater-caravan-park-story is marked top of funnel but has a money sum (&quot;$4&quot;); a cost or loss framing (&quot;lose bookings&quot;). Make it a true top post or mark it middle.</li><li>2027-01-01-kinetic-fifteen-of-hundred is marked top of funnel but has a money sum (&quot;$1&quot;); an OTA commission angle (&quot;booking.com&quot;); a cost or loss framing (&quot;cost you&quot;). Make it a true top post or mark it middle.</li><li>2027-01-01-thistlewick-homestead is marked top of funnel but has a money sum (&quot;$2&quot;); an OTA commission angle (&quot;booking.com&quot;). Make it a true top post or mark it middle.</li><li>2027-01-04-five-phone-checks is marked top of funnel but has an OTA commission angle (&quot;booking.com&quot;); a cost or loss framing (&quot;costs you&quot;). Make it a true top post or mark it middle.</li><li>2027-01-04-thornquill-motel-story is marked top of funnel but has a money sum (&quot;$4&quot;); an OTA commission angle (&quot;booking.com&quot;); a cost or loss framing (&quot;costs you&quot;). Make it a true top post or mark it middle.</li></ul></details>
+</main><footer>Built 01 Jan 2027, 17:41 UTC from the pryce-content repo. Breakouts are for studying structure only: never copy words, footage, music or looks.</footer>
+</body></html>
