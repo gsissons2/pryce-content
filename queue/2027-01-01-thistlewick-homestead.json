@@ -145,7 +145,13 @@
   "audience": "B&B owners",
   "share": "Send this to a B&B owner who still uses an enquiry form."
  },
- "published": {},
+ "published": {
+  "linkedin": {
+   "id": "urn:li:ugcPost:7544569630166638592",
+   "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7544569630166638592/",
+   "at": "2027-01-01T01:06:11Z"
+  }
+ },
  "experiment": {
   "caption": "medium"
  }
