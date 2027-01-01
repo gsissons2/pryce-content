@@ -134,7 +134,14 @@
    "sub": "It is Saturday 7:10 am and the office opens Monday"
   }
  },
- "published": {},
+ "published": {
+  "youtube": {
+   "id": "6b380c3c8fd658d380fa6af5",
+   "url": "https://www.youtube.com/watch?v=Imbpr2BoXdU",
+   "at": "2027-01-01T20:28:12Z",
+   "platform_id": "Imbpr2BoXdU"
+  }
+ },
  "experiment": {
   "caption": "long",
   "test": "no-niche-label"
