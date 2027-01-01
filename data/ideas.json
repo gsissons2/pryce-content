@@ -6527,13 +6527,17 @@
   },
   {
    "id": "idea-283",
-   "title": "Made with Readymag by theunicorn_agency 🐦‍⬛",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "17.8x @readymag's usual reach",
+   "title": "Scroll a website that feels like a magazine",
+   "funnel": "top",
+   "pillar": "build",
+   "format": "race-video:walk",
+   "bigQuestion": "Why do some websites feel special just to scroll through?",
+   "hooks": [
+    "Watch what happens when this homepage starts to scroll.",
+    "This café website scrolls like a magazine. Here's the trick.",
+    "Three scroll moments that make a small website feel premium."
+   ],
+   "why": "Breakout shape: pure screen-recorded scroll of a beautiful site, moving from frame 0, no talking (17.8x @readymag)",
    "source": {
     "kind": "breakout",
     "account": "readymag",
@@ -6543,9 +6547,13 @@
     "at": "2026-12-27",
     "relevance": 90
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
-   "added": "2026-12-28"
+   "added": "2026-12-28",
+   "promoted": {
+    "by": "Daily angling",
+    "at": "2027-01-01T21:40:24Z"
+   }
   },
   {
    "id": "idea-284",
