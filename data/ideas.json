@@ -7952,13 +7952,17 @@
   },
   {
    "id": "idea-340",
-   "title": "Same prompt. Is the bottom shot worth the extra 2h 15m? 👀",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "1311.0x @digidop.fr's usual reach",
+   "title": "Five minutes or five hours: can you tell?",
+   "funnel": "top",
+   "pillar": "judge",
+   "format": "race-video",
+   "bigQuestion": "Does a website that took hours really look better than a quick one?",
+   "hooks": [
+    "One homepage took five minutes. The other took five hours.",
+    "Can you tell which website took all weekend?",
+    "Is the slow version of this homepage worth the wait?"
+   ],
+   "why": "Breakout shape: same prompt, quick version vs slow version side by side, viewer judges if the extra time shows (1311.0x @digidop.fr)",
    "source": {
     "kind": "breakout",
     "account": "digidop.fr",
@@ -7968,9 +7972,13 @@
     "at": "2026-12-26",
     "relevance": 52
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
-   "added": "2027-01-01"
+   "added": "2027-01-01",
+   "promoted": {
+    "by": "Daily angling",
+    "at": "2027-01-01T21:23:15Z"
+   }
   },
   {
    "id": "idea-341",
