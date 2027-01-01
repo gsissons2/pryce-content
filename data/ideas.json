@@ -7709,13 +7709,17 @@
   },
   {
    "id": "idea-330",
-   "title": "These are 6 steps to unslop any UI design! Just ask your AI agent for these!👇🔥",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "5.6x @janm_ux's usual reach",
+   "title": "Stop your website looking made by AI",
+   "funnel": "top",
+   "pillar": "tonight",
+   "format": "race-video:walk",
+   "bigQuestion": "My website was made with AI. How do I stop it looking like everyone else's?",
+   "hooks": [
+    "Six changes that stop a website looking made by AI.",
+    "Your AI website looks like everyone's. Fix these six things.",
+    "Customers can spot an AI website. Here's how to hide it."
+   ],
+   "why": "Breakout shape: numbered steps to 'unslop' a design, each step shown changing the screen (5.6x @janm_ux)",
    "source": {
     "kind": "breakout",
     "account": "janm_ux",
@@ -7725,9 +7729,13 @@
     "at": "2026-12-29",
     "relevance": 98
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "promoted": {
+    "by": "Daily angling",
+    "at": "2027-01-01T21:36:10Z"
+   }
   },
   {
    "id": "idea-331",
