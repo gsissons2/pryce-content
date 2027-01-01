@@ -8312,13 +8312,17 @@
   },
   {
    "id": "idea-356",
-   "title": "Same brief. Two AI models. Zero drones. ✈️",
-   "funnel": null,
-   "pillar": null,
-   "format": null,
-   "bigQuestion": "",
-   "hooks": [],
-   "why": "235.2x @digidop.fr's usual reach",
+   "title": "Same brief, two AI website builders",
+   "funnel": "top",
+   "pillar": "judge",
+   "format": "race-video",
+   "bigQuestion": "If I give two AI tools the same brief, which website comes out better?",
+   "hooks": [
+    "Same café, same brief, two AI tools. Pick the winner.",
+    "Two AI builders got one sentence. Look what came back.",
+    "Which AI made the homepage you would actually tap?"
+   ],
+   "why": "Breakout shape: one brief, two AI outputs split screen, reveal and vote (235.2x @digidop.fr)",
    "source": {
     "kind": "breakout",
     "account": "digidop.fr",
@@ -8328,9 +8332,13 @@
     "at": "2026-12-31",
     "relevance": 76
    },
-   "status": "breakout",
+   "status": "new",
    "specs": [],
-   "added": "2027-01-01"
+   "added": "2027-01-01",
+   "promoted": {
+    "by": "Daily angling",
+    "at": "2027-01-01T21:27:43Z"
+   }
   },
   {
    "id": "idea-357",
