@@ -8235,6 +8235,72 @@
    "status": "breakout",
    "specs": [],
    "added": "2027-01-01"
+  },
+  {
+   "id": "idea-353",
+   "title": "Client Series : Jax Plumbing and Roofing",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "28.3x @tradiesai's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "tradiesai",
+    "url": "https://www.instagram.com/reel/DgrmkFCpZhy/",
+    "ratio": 28.3,
+    "niche": "broad",
+    "at": "2026-12-08",
+    "relevance": 59
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2027-01-01"
+  },
+  {
+   "id": "idea-354",
+   "title": "If I had 24 hours alone with your Airbnb, I’d be looking at a lot more than just the cushions. 👀",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "17.8x @thehostedhomecollective's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "thehostedhomecollective",
+    "url": "https://www.instagram.com/reel/DhFXSLJSFuw/",
+    "ratio": 17.8,
+    "niche": "broad",
+    "at": "2026-12-18",
+    "relevance": 65
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2027-01-01"
+  },
+  {
+   "id": "idea-355",
+   "title": "Why Content on your business social media is important. Small business. FMCG. Furniture. Real estate. Jewellery brand. Cafe and restaurant. ",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "4.4x @hashtagbusinessonline's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "hashtagbusinessonline",
+    "url": "https://www.instagram.com/reel/DhTKz8VNbxd/",
+    "ratio": 4.4,
+    "niche": "broad",
+    "at": "2026-12-23",
+    "relevance": 87
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2027-01-01"
   }
  ]
 }
