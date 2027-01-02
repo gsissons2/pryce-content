@@ -88,7 +88,18 @@
    "hookTag": "A renovator’s website, before and after"
   }
  },
- "published": {},
+ "published": {
+  "facebook": {
+   "id": "1164911702981677",
+   "url": "https://www.facebook.com/reel/1164911702981677/",
+   "at": "2027-01-02T01:37:01Z"
+  },
+  "instagram": {
+   "id": "18083418437750209",
+   "url": "https://www.instagram.com/reel/DhrNn0stpPm/",
+   "at": "2027-01-02T01:37:36Z"
+  }
+ },
  "instagramGrid": false,
  "experiment": {
   "caption": "medium",
