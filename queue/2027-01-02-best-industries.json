@@ -132,7 +132,13 @@
   },
   "audience": "Plumbers"
  },
- "published": {},
+ "published": {
+  "linkedin": {
+   "id": "urn:li:ugcPost:7544931537935556608",
+   "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7544931537935556608/",
+   "at": "2027-01-02T01:04:17Z"
+  }
+ },
  "design": 2,
  "experiment": {
   "caption": "medium"
