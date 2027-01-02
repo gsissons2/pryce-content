@@ -112,7 +112,19 @@
    "focus": "engine"
   }
  },
- "published": {},
+ "published": {
+  "facebook": {
+   "id": "4633041020271988",
+   "url": "https://www.facebook.com/reel/4633041020271988/",
+   "at": "2027-01-02T09:36:10Z"
+  },
+  "instagram": {
+   "id": "18116610260224315",
+   "url": "https://www.instagram.com/reel/DhsEdRzTjHM/",
+   "at": "2027-01-02T09:36:45Z",
+   "trial": "refused"
+  }
+ },
  "experiment": {
   "caption": "medium",
   "test": "no-niche-label"
