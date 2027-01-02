@@ -8589,6 +8589,28 @@
    "status": "breakout",
    "specs": [],
    "added": "2027-01-01"
+  },
+  {
+   "id": "idea-365",
+   "title": "Sometimes, one unexpected detail changes everything.",
+   "funnel": null,
+   "pillar": null,
+   "format": null,
+   "bigQuestion": "",
+   "hooks": [],
+   "why": "9.0x @uxui_shrut's usual reach",
+   "source": {
+    "kind": "breakout",
+    "account": "uxui_shrut",
+    "url": "https://www.instagram.com/reel/DhpzlTEPZJS/",
+    "ratio": 9.0,
+    "niche": "web",
+    "at": "2027-01-01",
+    "relevance": 52
+   },
+   "status": "breakout",
+   "specs": [],
+   "added": "2027-01-02"
   }
  ]
 }
